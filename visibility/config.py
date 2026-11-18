@@ -98,6 +98,15 @@ class Settings:
     anthropic_model: str = field(default_factory=lambda: os.environ.get("ANTHROPIC_MODEL", "claude-haiku-5-5"))
     anthropic_search_tool: str = field(default_factory=lambda: os.environ.get("ANTHROPIC_SEARCH_TOOL",
                                                                               "web_search_20250305"))
+    anthropic_force_search: bool = field(default_factory=lambda: os.environ.get("ANTHROPIC_FORCE_SEARCH", "true")
+                                         .lower() in ("1", "true", "yes"))
+    # Credits you hold per service, for the usage monitor (USD for paid APIs, calls for search APIs)
+    credits: dict = field(default_factory=lambda: {
+        "openai": float(os.environ.get("CREDIT_OPENAI_USD", "5")),
+        "claude": float(os.environ.get("CREDIT_CLAUDE_USD", "15")),
+        "google": float(os.environ.get("CREDIT_SERPER_CALLS", "2500")),
+        "aio": float(os.environ.get("CREDIT_SERPAPI_CALLS", "250")),
+    })
     gemini_grounding: bool = field(default_factory=lambda: os.environ.get("GEMINI_GROUNDING", "true").lower()
                                    in ("1", "true", "yes"))
 

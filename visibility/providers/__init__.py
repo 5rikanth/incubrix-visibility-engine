@@ -261,7 +261,8 @@ def claude_search(question: str, market: str, s) -> tuple[dict, dict]:
                     json={"model": s.anthropic_model, "max_tokens": 1500,
                           "messages": [{"role": "user", "content": question}],
                           "tools": [{"type": s.anthropic_search_tool, "name": "web_search", "max_uses": 3,
-                                     "user_location": {"type": "approximate", "country": m["country"]}}]})
+                                     "user_location": {"type": "approximate", "country": m["country"]}}],
+                          **({"tool_choice": {"type": "any"}} if s.anthropic_force_search else {})})
     text, cits, consulted = [], [], []
     for b in raw.get("content", []) or []:
         if b.get("type") == "text":
@@ -272,7 +273,9 @@ def claude_search(question: str, market: str, s) -> tuple[dict, dict]:
         elif b.get("type") == "web_search_tool_result" and isinstance(b.get("content"), list):
             consulted += [_cit(r.get("url", ""), r.get("title", "")) for r in b["content"] if r.get("url")]
     used = any(b.get("type") == "server_tool_use" for b in raw.get("content", []) or [])
-    return {"location_setting": f"user_location.country={m['country']}", "model": raw.get("model", s.anthropic_model),
+    return {"location_setting": f"user_location.country={m['country']}"
+                                + (", tool_choice=any (search required)" if s.anthropic_force_search else ""),
+            "model": raw.get("model", s.anthropic_model),
             "answer_text": "".join(text), "citations": dedupe(cits or consulted),
             "sources_consulted": dedupe(consulted), "web_search_used": used}, raw
 

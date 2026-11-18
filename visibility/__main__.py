@@ -28,6 +28,29 @@ def markets_fn(args):
     return lambda e: gm if e == "google" else aio if e == "aio" else am
 
 
+def print_usage(store, s) -> None:
+    """Usage monitor: everything this tracker has spent, per service, against the credits you hold."""
+    rows = store.rows()
+    calls, usd = {}, {}
+    for r in rows:
+        calls[r["engine"]] = calls.get(r["engine"], 0) + (r.get("calls") or 0)
+        usd[r["engine"]] = usd.get(r["engine"], 0.0) + (r.get("cost_usd") or 0.0)
+    print("\nUSAGE (all runs so far, from this tracker's own log)")
+    for e in sorted(calls):
+        if e in ("openai", "claude"):
+            used, cap, unit = usd[e], s.credits[e], "$"
+        elif e in ("google", "aio"):
+            used, cap, unit = calls[e], s.credits[e], "calls"
+        else:
+            print(f"  {e:8s} {calls[e]:5d} calls   free tier")
+            continue
+        pct = 100 * used / cap if cap else 0
+        flag = "  <-- WARNING: over 80% used" if pct >= 80 else ""
+        shown = f"${used:.2f} of ${cap:.2f}" if unit == "$" else f"{int(used)} of {int(cap)} calls"
+        print(f"  {e:8s} {calls[e]:5d} calls   {shown} ({pct:.0f}%){flag}")
+    print("  (check real charges on platform.openai.com and console.anthropic.com usage pages)")
+
+
 def main(argv=None):
     ap = argparse.ArgumentParser(prog="visibility", description=__doc__,
                                  formatter_class=argparse.RawDescriptionHelpFormatter)
@@ -111,6 +134,7 @@ def main(argv=None):
         print(f"run {run_id}: {len(qs)} questions x engines {engines}")
         stats = run(s, qs, run_id, engines, markets_fn(args), args.notes)
         print(json.dumps(stats, indent=1))
+        print_usage(store, s)
         return
 
     if args.cmd == "report":
@@ -163,6 +187,7 @@ def main(argv=None):
         return
 
     if args.cmd == "status":
+        print_usage(store, s)
         for r in store.runs():
             rows = store.rows(r["run_id"])
             ok = sum(x["status"] == "ok" for x in rows)
