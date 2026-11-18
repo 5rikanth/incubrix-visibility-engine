@@ -7,6 +7,7 @@
   python -m visibility brief --question-id q001 [--run-id day1]  -> briefs/q001.md
   python -m visibility status                                   runs, checks and spend so far
   python -m visibility audit [--site https://incubrix.com]      technical audit -> reports/audit-<date>/audit.md
+  python -m visibility targets --run-id day1 [--also day2]      cited third-party pages -> citation_targets.csv
 """
 from __future__ import annotations
 
@@ -93,6 +94,11 @@ def main(argv=None):
     au.add_argument("--max-pages", type=int, default=40)
     au.add_argument("--no-psi", action="store_true", help="skip Google PageSpeed Insights")
     au.add_argument("--out", default="reports")
+    tg = sub.add_parser("targets", help="rank the third-party pages that engines cite")
+    tg.add_argument("--run-id", required=True)
+    tg.add_argument("--also", default="", help="more run ids to include, comma-separated")
+    tg.add_argument("--top", type=int, default=60)
+    tg.add_argument("--out", default="reports")
     pr = sub.add_parser("probe", help="diagnose Gemini: which models answer, with and without Search grounding")
     pr.add_argument("--models", default="gemini-flash-lite-latest,gemini-flash-latest,gemini-2.5-flash-lite,gemini-3.5-flash-lite")
     md = sub.add_parser("models")
@@ -160,6 +166,13 @@ def main(argv=None):
         rd = run_audit(args.site, s.data_dir, Path(args.out), args.max_pages, not args.no_psi,
                        os.environ.get("PSI_API_KEY", ""))
         print(f"audit written to {rd}/audit.md (+ findings.csv); raw evidence in {s.data_dir}/audit/")
+        return
+
+    if args.cmd == "targets":
+        from .targets import build_targets
+        runs = [args.run_id] + [x for x in args.also.split(",") if x]
+        path = build_targets(store, s.data_dir, runs, Path(args.out) / "+".join(runs), args.top)
+        print(f"citation targets written to {path} (all cited pages: {path.parent / 'cited_pages_all.csv'})")
         return
 
     if args.cmd == "brief":

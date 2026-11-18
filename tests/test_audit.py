@@ -52,3 +52,15 @@ def _fast_init(orig):
     def init(self, out, delay=1.0):
         orig(self, out, delay=0)
     return init
+
+
+def test_targets_clean_and_classify():
+    from visibility import targets as t
+    assert t.clean("https://www.Example.com/blog/x/?utm_source=openai&id=3") == "https://example.com/blog/x?id=3"
+    assert t.page_type("https://www.reddit.com/r/podcasting/comments/1", "") == "community thread"
+    assert t.page_type("https://site.com/blog/best-ai-clip-tools", "12 Best AI Clip Tools") == "list / comparison article"
+    assert t.owner("https://opus.pro/tools/x") == "competitor"
+    assert t.owner("https://support.google.com/youtube/answer/1") == "platform / reference"
+    raw = {"normalised": {"citations": [{"url": "https://a.com/x?utm_source=openai", "title": "A"},
+                                         {"url": "https://www.google.com/goto?url=abc", "title": "B"}]}}
+    assert t.cited_urls(raw, "openai") == [("https://a.com/x?utm_source=openai", "A")]
