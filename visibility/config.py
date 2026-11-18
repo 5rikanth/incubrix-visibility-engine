@@ -95,6 +95,7 @@ class Settings:
     openai_force_search: bool = field(default_factory=lambda: os.environ.get("OPENAI_FORCE_SEARCH", "true").lower()
                                       in ("1", "true", "yes"))
     groq_model: str = field(default_factory=lambda: os.environ.get("GROQ_MODEL", ""))
+    groq_max_tokens: int = field(default_factory=lambda: int(os.environ.get("GROQ_MAX_TOKENS", "800")))
     anthropic_model: str = field(default_factory=lambda: os.environ.get("ANTHROPIC_MODEL", "claude-haiku-5-5"))
     anthropic_search_tool: str = field(default_factory=lambda: os.environ.get("ANTHROPIC_SEARCH_TOOL",
                                                                               "web_search_20250305"))

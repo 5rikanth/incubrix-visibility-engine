@@ -246,10 +246,13 @@ def groq_chat(question: str, market: str, s) -> tuple[dict, dict]:
         raise EngineError("GROQ_MODEL is not set: run 'python -m visibility models groq' and put one in .env", False)
     raw = http_json("POST", "https://api.groq.com/openai/v1/chat/completions", s,
                     headers={"Authorization": f"Bearer {s.groq_key}"},
-                    json={"model": s.groq_model, "messages": [{"role": "user", "content": question}]})
-    text = ((raw.get("choices") or [{}])[0].get("message") or {}).get("content", "")
-    return {"location_setting": "none (no web access; model knowledge only)", "model": raw.get("model", s.groq_model),
-            "answer_text": text, "citations": [], "web_search_used": False}, raw
+                    json={"model": s.groq_model, "max_tokens": s.groq_max_tokens,
+                          "messages": [{"role": "user", "content": question}]})
+    choice = (raw.get("choices") or [{}])[0]
+    text = (choice.get("message") or {}).get("content", "")
+    return {"location_setting": f"none (no web access; model knowledge only; max_tokens={s.groq_max_tokens})",
+            "model": raw.get("model", s.groq_model), "answer_text": text, "citations": [], "web_search_used": False,
+            "truncated": choice.get("finish_reason") == "length"}, raw
 
 
 def claude_search(question: str, market: str, s) -> tuple[dict, dict]:

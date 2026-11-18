@@ -22,7 +22,7 @@ log = logging.getLogger("visibility")
 
 MIN_INTERVAL_S = {  # spacing between calls to one engine (free-tier rate limits); override with env
     "gemini": float(os.environ.get("MIN_INTERVAL_GEMINI_S", "7")),
-    "groq": float(os.environ.get("MIN_INTERVAL_GROQ_S", "2.5")),
+    "groq": float(os.environ.get("MIN_INTERVAL_GROQ_S", "50")),   # free tier: 1,000 output tokens/min
     "perplexity": float(os.environ.get("MIN_INTERVAL_PERPLEXITY_S", "1.5")),
     "openai": float(os.environ.get("MIN_INTERVAL_OPENAI_S", "0.5")),
     "aio": float(os.environ.get("MIN_INTERVAL_AIO_S", "1")),
