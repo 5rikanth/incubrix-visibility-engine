@@ -87,11 +87,14 @@ class Settings:
 
     openai_model: str = field(default_factory=lambda: os.environ.get("OPENAI_MODEL", "gpt-5-mini"))
     openai_search_tool: str = field(default_factory=lambda: os.environ.get("OPENAI_SEARCH_TOOL", "web_search"))
-    gemini_model: str = field(default_factory=lambda: os.environ.get("GEMINI_MODEL", "gemini-2.5-flash"))
-    perplexity_model: str = field(default_factory=lambda: os.environ.get("PERPLEXITY_MODEL", "sonar"))
+    gemini_model: str = field(default_factory=lambda: os.environ.get("GEMINI_MODEL", "gemini-flash-latest"))
+    perplexity_model: str = field(default_factory=lambda: os.environ.get("PERPLEXITY_MODEL", ""))   # "" = Perplexity default
+    perplexity_effort: str = field(default_factory=lambda: os.environ.get("PERPLEXITY_EFFORT", "low"))
     perplexity_url: str = field(default_factory=lambda: os.environ.get(
-        "PERPLEXITY_URL", "https://api.perplexity.ai/chat/completions"))
-    groq_model: str = field(default_factory=lambda: os.environ.get("GROQ_MODEL", "llama-3.3-70b-versatile"))
+        "PERPLEXITY_URL", "https://api.perplexity.ai/v1/agent"))
+    openai_force_search: bool = field(default_factory=lambda: os.environ.get("OPENAI_FORCE_SEARCH", "true").lower()
+                                      in ("1", "true", "yes"))
+    groq_model: str = field(default_factory=lambda: os.environ.get("GROQ_MODEL", ""))
     anthropic_model: str = field(default_factory=lambda: os.environ.get("ANTHROPIC_MODEL", "claude-sonnet-4-5"))
 
     timeout_s: float = field(default_factory=lambda: float(os.environ.get("VIS_TIMEOUT_S", "90")))

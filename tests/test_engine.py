@@ -128,8 +128,10 @@ CANNED = {
                "groundingMetadata": {"webSearchQueries": ["x"], "groundingChunks": [
                    {"web": {"uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/abc",
                             "title": "descript.com"}}]}}]},
-    "perplexity": {"model": "sonar", "choices": [{"message": {"content": "Vizard or Klap."}}],
-                   "search_results": [{"url": "https://vizard.ai/blog", "title": "Vizard"}]},
+    "perplexity": {"model": "pplx", "output": [
+        {"type": "search_results", "results": [{"id": 1, "url": "https://vizard.ai/blog", "title": "Vizard"}]},
+        {"type": "message", "content": [{"type": "output_text", "text": "Vizard or Klap [web:1]."}]}],
+        "usage": {"cost": {"currency": "USD", "total_cost": 0.004}}},
     "groq": {"model": "llama", "choices": [{"message": {"content": "CapCut is popular."}}]},
 }
 
@@ -138,13 +140,26 @@ CANNED = {
 def test_assistant_parsers(engine, monkeypatch):
     monkeypatch.setattr(providers, "http_json", lambda *a, **k: CANNED[engine])
     from visibility.config import Settings
-    out, raw = providers.ENGINES[engine]("q", "us", Settings())
+    st = Settings()
+    st.groq_model = "test-model"
+    out, raw = providers.ENGINES[engine]("q", "us", st)
     s = score(engine, out)
     if engine == "openai":
         assert s["mentioned"] and s["cited"] and "OpusClip" in s["competitors"]
     if engine == "gemini":
         assert s["cited_domains"] == ["descript.com"]
     if engine == "perplexity":
-        assert "vizard.ai" in s["cited_domains"]
+        assert "vizard.ai" in s["cited_domains"] and out["actual_cost_usd"] == 0.004
     if engine == "groq":
         assert s["competitors"] == ["CapCut"] and out["citations"] == []
+
+
+def test_aio_domain_from_favicon(monkeypatch):
+    raw = {"ai_overview": {"text_blocks": [{"snippet": "Use OpusClip."}], "references": [
+        {"title": "Viral clips", "link": "https://www.google.com/goto?url=CAESbQHEIkXX", "source": "YouTube",
+         "source_icon": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://www.youtube.com&client=AIM"}]}}
+    monkeypatch.setattr(providers, "http_json", lambda *a, **k: raw)
+    from visibility.config import Settings
+    out, _ = providers.google_aio("q", "us", Settings())
+    assert out["aio"]["sources"][0]["domain"] == "youtube.com"
+    assert score("aio", out)["aio_source_domains"] == ["youtube.com"]

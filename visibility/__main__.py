@@ -62,6 +62,8 @@ def main(argv=None):
     b.add_argument("--out", default="briefs")
 
     sub.add_parser("status")
+    md = sub.add_parser("models")
+    md.add_argument("engine", choices=["gemini", "groq", "openai"])
 
     args = ap.parse_args(argv)
     load_dotenv(args.env)
@@ -122,6 +124,12 @@ def main(argv=None):
         out.mkdir(parents=True, exist_ok=True)
         (out / f"{args.question_id}.md").write_text(md, encoding="utf-8")
         print(f"brief written to {out / (args.question_id + '.md')}")
+        return
+
+    if args.cmd == "models":
+        from .providers import list_models
+        for name in list_models(args.engine, s):
+            print(name)
         return
 
     if args.cmd == "status":

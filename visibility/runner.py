@@ -101,7 +101,8 @@ def run(settings, questions: list[dict], run_id: str, engines: list[str], market
                                          "competitor_domains", "cited_domains", "aio_source_domains")},
                    "answer_excerpt": (out.get("answer_text") or "")[:500], "raw_path": raw_path, "raw_sha256": sha,
                    "latency_s": round(time.monotonic() - t, 2),
-                   "cost_usd": round(settings.unit_cost.get(e, 0) * calls, 5), "calls": calls}
+                   "cost_usd": round(out["actual_cost_usd"] if out.get("actual_cost_usd") is not None
+                                     else settings.unit_cost.get(e, 0) * calls, 5), "calls": calls}
             status = "ok"
         except EngineError as exc:
             row = {**base, "status": "error", "error": str(exc)[:800], "latency_s": round(time.monotonic() - t, 2),

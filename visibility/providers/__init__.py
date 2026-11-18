@@ -38,16 +38,25 @@ def domain_of(url: str) -> str:
 
 
 def resolve_google_redirect(url: str) -> str:
-    """google.com/url?q=... or google.com/goto?url=... -> real target URL."""
+    """google.com/url?q=... or google.com/goto?url=... -> real target URL (when the parameter is a URL)."""
     if not url:
         return url
     p = urlparse(url)
     if p.netloc.endswith("google.com") and p.path in ("/url", "/goto"):
         qs = parse_qs(p.query)
         for k in ("url", "q"):
-            if qs.get(k):
+            if qs.get(k) and unquote(qs[k][0]).startswith("http"):
                 return unquote(qs[k][0])
     return url
+
+
+def domain_from_icon(icon_url: str) -> str:
+    """Google favicon URLs carry the source site: ...faviconV2?url=https://www.youtube.com&... -> youtube.com"""
+    try:
+        qs = parse_qs(urlparse(icon_url or "").query)
+        return domain_of(qs["url"][0]) if qs.get("url") else ""
+    except (ValueError, KeyError, IndexError):
+        return ""
 
 
 def http_json(method: str, url: str, settings, *, headers=None, params=None, json=None) -> dict:
@@ -134,7 +143,14 @@ def google_aio(question: str, market: str, s) -> tuple[dict, dict]:
         aio = raw2.get("ai_overview") or aio
         raw = {"search": raw, "ai_overview_followup": raw2}
         followed = True
-    refs = [_cit(r.get("link", ""), r.get("title", "") or r.get("source", "")) for r in aio.get("references", []) or []]
+    refs = []
+    for r in aio.get("references", []) or []:
+        c = _cit(r.get("link", ""), r.get("title", ""))
+        if c["domain"] in ("google.com", "") or "goto?" in c["url"]:
+            # link is an opaque Google redirect token: take the real site from the favicon URL
+            c["domain"] = domain_from_icon(r.get("source_icon", "")) or c["domain"]
+        c["source_name"] = r.get("source", "")
+        refs.append(c)
     ab = (raw.get("search", raw) if followed else raw).get("answer_box") or {}
     out = {
         "location_setting": f"serpapi gl={m['gl']} hl={m['hl']} location={m['location']}",
@@ -156,6 +172,8 @@ def openai_search(question: str, market: str, s) -> tuple[dict, dict]:
     body = {"model": s.openai_model, "input": question,
             "tools": [{"type": s.openai_search_tool,
                        "user_location": {"type": "approximate", "country": m["country"]}}]}
+    if s.openai_force_search:   # measure live web answers with citations (documented method choice)
+        body["tool_choice"] = "required"
     raw = http_json("POST", "https://api.openai.com/v1/responses", s,
                     headers={"Authorization": f"Bearer {s.openai_key}"}, json=body)
     text, cits = [], []
@@ -168,7 +186,9 @@ def openai_search(question: str, market: str, s) -> tuple[dict, dict]:
                         if a.get("type") == "url_citation":
                             cits.append(_cit(a.get("url", ""), a.get("title", "")))
     used = any(i.get("type", "").startswith("web_search") for i in raw.get("output", []))
-    return {"location_setting": f"user_location.country={m['country']}", "model": raw.get("model", s.openai_model),
+    return {"location_setting": f"user_location.country={m['country']}"
+                                + (", tool_choice=required" if s.openai_force_search else ""),
+            "model": raw.get("model", s.openai_model),
             "answer_text": "\n".join(text), "citations": dedupe(cits), "web_search_used": used}, raw
 
 
@@ -194,20 +214,33 @@ def gemini_search(question: str, market: str, s) -> tuple[dict, dict]:
 
 
 def perplexity_search(question: str, market: str, s) -> tuple[dict, dict]:
-    m = MARKETS[market]
-    body = {"model": s.perplexity_model, "messages": [{"role": "user", "content": question}],
-            "web_search_options": {"user_location": {"country": m["country"]}}}
+    """Perplexity Agent API (POST /v1/agent): answer text in output[type=message], sources in
+    output[type=search_results].results[].url; actual cost in usage.cost.total_cost."""
+    body = {"input": question, "tools": [{"type": "web_search"}]}
+    if s.perplexity_model:
+        body["model"] = s.perplexity_model
+    if s.perplexity_effort:
+        body["effort"] = s.perplexity_effort
     raw = http_json("POST", s.perplexity_url, s, headers={"Authorization": f"Bearer {s.perplexity_key}"}, json=body)
-    text = ((raw.get("choices") or [{}])[0].get("message") or {}).get("content", "")
-    cits = [_cit(r.get("url", ""), r.get("title", "")) for r in raw.get("search_results", []) or []]
-    if not cits:
-        cits = [_cit(u) for u in raw.get("citations", []) or []]
-    return {"location_setting": f"web_search_options.user_location.country={m['country']}",
-            "model": raw.get("model", s.perplexity_model), "answer_text": text, "citations": dedupe(cits),
-            "web_search_used": True}, raw
+    text, cits = [], []
+    for item in raw.get("output", []) or []:
+        if item.get("type") == "message":
+            for c in item.get("content", []) or []:
+                if c.get("type") == "output_text":
+                    text.append(c.get("text", ""))
+        elif item.get("type") == "search_results":
+            cits += [_cit(r.get("url", ""), r.get("title", "")) for r in item.get("results", []) or []]
+        elif item.get("type") == "fetch_url_results":
+            cits += [_cit(r.get("url", ""), r.get("title", "")) for r in item.get("contents", []) or []]
+    cost = ((raw.get("usage") or {}).get("cost") or {}).get("total_cost")
+    return {"location_setting": "not set (Agent API exposes no country parameter in the quickstart)",
+            "model": raw.get("model", s.perplexity_model or "perplexity-default"), "answer_text": "\n".join(text),
+            "citations": dedupe(cits), "web_search_used": bool(cits), "actual_cost_usd": cost}, raw
 
 
 def groq_chat(question: str, market: str, s) -> tuple[dict, dict]:
+    if not s.groq_model:
+        raise EngineError("GROQ_MODEL is not set: run 'python -m visibility models groq' and put one in .env", False)
     raw = http_json("POST", "https://api.groq.com/openai/v1/chat/completions", s,
                     headers={"Authorization": f"Bearer {s.groq_key}"},
                     json={"model": s.groq_model, "messages": [{"role": "user", "content": question}]})
@@ -233,6 +266,21 @@ def claude_search(question: str, market: str, s) -> tuple[dict, dict]:
                     cits.append(_cit(c["url"], c.get("title", "")))
     return {"location_setting": f"user_location.country={m['country']}", "model": raw.get("model", s.anthropic_model),
             "answer_text": "".join(text), "citations": dedupe(cits), "web_search_used": True}, raw
+
+
+def list_models(engine: str, s) -> list[str]:
+    if engine == "gemini":
+        raw = http_json("GET", "https://generativelanguage.googleapis.com/v1beta/models", s,
+                        headers={"x-goog-api-key": s.gemini_key}, params={"pageSize": 200})
+        return [m["name"].removeprefix("models/") for m in raw.get("models", [])
+                if "generateContent" in m.get("supportedGenerationMethods", [])]
+    if engine == "groq":
+        raw = http_json("GET", "https://api.groq.com/openai/v1/models", s, headers={"Authorization": f"Bearer {s.groq_key}"})
+        return sorted(m["id"] for m in raw.get("data", []))
+    if engine == "openai":
+        raw = http_json("GET", "https://api.openai.com/v1/models", s, headers={"Authorization": f"Bearer {s.openai_key}"})
+        return sorted(m["id"] for m in raw.get("data", []))
+    raise SystemExit(f"model listing not supported for {engine}")
 
 
 # --------------------------------------------------------------------------- mock (tests)
