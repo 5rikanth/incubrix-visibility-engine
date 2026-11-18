@@ -8,6 +8,8 @@
 | Page checks | `pages/checks.md` (all pass), `pages/claims_to_verify.md` | `python -m visibility pages` |
 | 30 citation targets | `citation_plan.md`, `citation_plan.csv` | `python -m visibility targets` + `output/src/citation_plan.py` |
 | 20 technical fixes | `fixes/` (after the site audit) | `python -m visibility audit` |
+| 5 observations, 3 opportunities | `insight.md` | my review of the site and product + day-1 data |
+| 90-day launch kit | `launch_kit.md` | written from the day-1 data |
 
 ## Publishing the pages
 
