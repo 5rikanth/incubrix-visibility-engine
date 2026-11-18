@@ -27,6 +27,11 @@ def _first_index(text: str, regs) -> int | None:
     return min(hits) if hits else None
 
 
+def find_competitors(text: str) -> list[str]:
+    """Competitor names that appear anywhere in a text."""
+    return sorted(n for n, regs in _COMP_RE.items() if _first_index(text, regs) is not None)
+
+
 def is_brand_domain(domain: str) -> bool:
     return any(domain == d or domain.endswith("." + d) for d in BRAND["domains"])
 

@@ -129,3 +129,58 @@ def build_targets(store, data_dir: Path, run_ids: list[str], out_dir: Path, top:
         w.writeheader()
         w.writerows(rows)
     return path
+
+
+def check_pages(csv_path: Path, data_dir: Path, url_col: str = "title_or_page_url") -> Path:
+    """Fetch each target page once (polite, robots.txt respected) and record whether it already mentions
+    IncuBrix and which competitors it names. Raw HTML is kept as evidence."""
+    import hashlib
+    import time
+    from datetime import datetime, timezone
+    from urllib.robotparser import RobotFileParser
+
+    import httpx
+
+    from .scoring import find_competitors
+
+    ua = "IncuBrixVisibilityAudit/1.0 (citation-plan check; respects robots.txt)"
+    raw_dir = data_dir / "raw" / "target_pages"
+    raw_dir.mkdir(parents=True, exist_ok=True)
+    rows = list(csv.DictReader(open(csv_path, encoding="utf-8")))
+    out, robots = [], {}
+    with httpx.Client(headers={"User-Agent": ua}, timeout=30, follow_redirects=True) as c:
+        for r in rows:
+            url = r[url_col]
+            host = urlparse(url).netloc
+            if host not in robots:
+                rp = RobotFileParser()
+                try:
+                    rp.parse(c.get(f"https://{host}/robots.txt").text.splitlines())
+                except httpx.HTTPError:
+                    rp.parse([])
+                robots[host] = rp
+            rec = {"item_id": r.get("item_id", ""), "url": url,
+                   "checked_at": datetime.now(timezone.utc).isoformat(timespec="seconds")}
+            if not robots[host].can_fetch(ua, url):
+                rec.update(status="skipped: robots.txt disallows")
+            else:
+                try:
+                    resp = c.get(url)
+                    text = resp.text
+                    name = hashlib.sha256(url.encode()).hexdigest()[:12] + ".html"
+                    (raw_dir / name).write_text(text, encoding="utf-8")
+                    low = text.lower()
+                    rec.update(status=resp.status_code, mentions_incubrix="incubrix" in low,
+                               competitors_named=";".join(find_competitors(text)), raw=f"raw/target_pages/{name}")
+                except httpx.HTTPError as exc:
+                    rec.update(status=f"error: {type(exc).__name__}")
+            out.append(rec)
+            print(f"  {rec['item_id']} {rec['status']} incubrix={rec.get('mentions_incubrix')} {url[:70]}")
+            time.sleep(1)
+    path = csv_path.with_name(csv_path.stem + "_page_check.csv")
+    keys = ["item_id", "url", "checked_at", "status", "mentions_incubrix", "competitors_named", "raw"]
+    with open(path, "w", newline="", encoding="utf-8") as fh:
+        w = csv.DictWriter(fh, fieldnames=keys)
+        w.writeheader()
+        w.writerows(out)
+    return path

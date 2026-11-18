@@ -64,3 +64,49 @@ def test_targets_clean_and_classify():
     raw = {"normalised": {"citations": [{"url": "https://a.com/x?utm_source=openai", "title": "A"},
                                          {"url": "https://www.google.com/goto?url=abc", "title": "B"}]}}
     assert t.cited_urls(raw, "openai") == [("https://a.com/x?utm_source=openai", "A")]
+
+
+def test_find_competitors():
+    from visibility.scoring import find_competitors
+    assert find_competitors("Try Descript or OpusClip, not IncuBrix") == ["Descript", "OpusClip"]
+
+
+def test_pages_build_and_checks(tmp_path):
+    from visibility import pages
+    md = """---
+id: P01
+title: "How to Turn a Podcast Into Short Video Clips"
+seo_title: "How to Turn a Podcast Into Video Clips"
+slug: guides/a.html
+meta_description: "Turn a podcast episode into vertical video clips in 6 steps: pick moments, keep them short, add captions."
+primary_query: "how to turn a podcast into video clips"
+date_published: "2026-11-23"
+claims_to_verify:
+  - "feature X"
+---
+
+# How to Turn a Podcast Into Short Video Clips
+
+To turn a podcast into video clips, pick moments and cut them. Then post them.
+
+## FAQ
+
+**How long should a clip be?**
+Under 3 minutes.
+
+## Sources
+
+- [A](https://a.com) [B](https://b.com) [C](https://c.com)
+
+[x](b.html) [y](c.html) [z](d.html)
+"""
+    (tmp_path / "P01-a.md").write_text(md)
+    for n in "bcd":
+        (tmp_path / f"P0{ord(n) - 96}-{n}.md").write_text(md.replace("P01", f"P0{ord(n) - 96}").replace("guides/a.html", f"guides/{n}.html").replace("(b.html)", "(a.html)").replace(f"({n}.html)", "(a.html)"))
+    out = pages.build(tmp_path)
+    assert out.exists()
+    items = pages.jsonld(*pages.parse_front_matter(md), "https://incubrix.com")
+    assert [i["@type"] for i in items] == ["Article", "FAQPage", "BreadcrumbList"]
+    assert not pages.validate_jsonld(items)
+    assert items[1]["mainEntity"][0]["acceptedAnswer"]["text"] == "Under 3 minutes."
+    assert "- [ ] feature X" in (tmp_path / "claims_to_verify.md").read_text()

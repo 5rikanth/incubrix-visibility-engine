@@ -8,6 +8,8 @@
   python -m visibility status                                   runs, checks and spend so far
   python -m visibility audit [--site https://incubrix.com]      technical audit -> reports/audit-<date>/audit.md
   python -m visibility targets --run-id day1 [--also day2]      cited third-party pages -> citation_targets.csv
+  python -m visibility check-pages --file output/citation_plan.csv   does each target page already name IncuBrix?
+  python -m visibility pages [--src output/pages]                build HTML + JSON-LD and run page quality checks
 """
 from __future__ import annotations
 
@@ -99,6 +101,11 @@ def main(argv=None):
     tg.add_argument("--also", default="", help="more run ids to include, comma-separated")
     tg.add_argument("--top", type=int, default=60)
     tg.add_argument("--out", default="reports")
+    cp = sub.add_parser("check-pages", help="fetch each citation target once and record IncuBrix/competitor mentions")
+    cp.add_argument("--file", default="output/citation_plan.csv")
+    pg = sub.add_parser("pages", help="build publish-ready HTML with JSON-LD and check every page")
+    pg.add_argument("--src", default="output/pages")
+    pg.add_argument("--site", default="https://incubrix.com")
     pr = sub.add_parser("probe", help="diagnose Gemini: which models answer, with and without Search grounding")
     pr.add_argument("--models", default="gemini-flash-lite-latest,gemini-flash-latest,gemini-2.5-flash-lite,gemini-3.5-flash-lite")
     md = sub.add_parser("models")
@@ -173,6 +180,17 @@ def main(argv=None):
         runs = [args.run_id] + [x for x in args.also.split(",") if x]
         path = build_targets(store, s.data_dir, runs, Path(args.out) / "+".join(runs), args.top)
         print(f"citation targets written to {path} (all cited pages: {path.parent / 'cited_pages_all.csv'})")
+        return
+
+    if args.cmd == "check-pages":
+        from .targets import check_pages
+        path = check_pages(Path(args.file), s.data_dir)
+        print(f"page check written to {path}")
+        return
+
+    if args.cmd == "pages":
+        from .pages import build
+        print(f"checks written to {build(Path(args.src), args.site)}; HTML in {Path(args.src) / 'html'}")
         return
 
     if args.cmd == "brief":
