@@ -143,12 +143,19 @@ PLAN = {
 
 def main():
     rows = json.loads(SEL.read_text(encoding="utf-8"))
+    chk_path = Path("output/citation_plan_page_check.csv")
+    chk = {r["url"]: r for r in csv.DictReader(open(chk_path, encoding="utf-8"))} if chk_path.exists() else {}
     out = []
     for i, r in enumerate(rows, 1):
         key = next(k for k in PLAN if k in r["url"])
         kind, page, angle = PLAN[key]
         why = (f"Cited by {r['engines']} engine(s) ({r['engine_list'].replace(';', ', ')}) for {r['questions']} of "
                f"our 100 questions on {r['evidence'].split('/')[0]}; no engine named IncuBrix in any of these answers.")
+        c = chk.get(r["url"])
+        if c:
+            st = str(c.get("status"))
+            why += (" Page checked " + c["checked_at"][:10] + ": it does not mention IncuBrix." if st == "200" and
+                    c.get("mentions_incubrix") == "False" else f" Page check {c['checked_at'][:10]}: {st} (not read).")
         out.append({"item_id": f"C{i:02d}", "type": "Citation target", "target_question_ids": r["question_ids"],
                     "title_or_page_url": r["url"], "draft_or_evidence_url":
                     "reports/day1/cited_pages_all.csv; raw: data/raw/" + r["evidence"].split(";")[0] + ".json",
