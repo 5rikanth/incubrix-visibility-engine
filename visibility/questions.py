@@ -42,7 +42,8 @@ JUNK = re.compile(r"\b(login|log in|sign in|sign up|apk|mod|crack|download|reddi
 OFF_TARGET = re.compile(r"(\$\s?\d|\bmake money\b|\bmoney\b|\bmonetiz|\bearn\b|\bhow much does\b|\bconsidered viral\b|"
                         r"\b\d+[ -]\d+[ -]?\d*\s+rule\b|\brule (for|on) (instagram|youtube|tiktok|social)\b|"
                         r"\bactivate subtitles\b|\biphone\b|\bcamera roll\b|\billegal\b|\btoo late\b|"
-                        r"\bwithout making videos\b|\bhow many (youtube )?views\b|\b\d+m\b)", re.I)
+                        r"\bwithout making videos\b|\bhow many (youtube )?views\b|\b\d+m\b|\bturn off\b|\bhashtags?\b|"
+                        r"\bbest time\b|\bexcel\b|\bchrome\b)", re.I)
 # Questions where a creator tool (like IncuBrix) can be the answer get priority.
 PRODUCT_INTENT = re.compile(r"\b(tool|tools|app|apps|software|ai|generator|editor|platform|best|alternative|"
                             r"alternatives|vs|automatic|automatically|auto|free|turn|convert|repurpose|clip|clips|"
@@ -97,7 +98,8 @@ def acceptable(q: str) -> bool:
 
 def topic_key(q: str) -> str:
     """Rough topic signature used to cap near-identical variants ('how to grow a podcast fast/on spotify/...')."""
-    t = [w for w in normalise(q).split() if w not in STOP and not w.isdigit()]
+    verbs = {"track", "check", "find", "measure", "monitor", "see", "get", "make", "use", "do", "create", "know"}
+    t = [w for w in normalise(q).split() if w not in STOP and w not in verbs and not w.isdigit()]
     return " ".join(sorted(t[:2]))
 
 
