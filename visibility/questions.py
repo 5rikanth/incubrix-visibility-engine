@@ -38,6 +38,16 @@ IN_SCOPE = re.compile(r"\b(video|videos|clip|clips|short|shorts|reel|reels|podca
                       r"descript|capcut|vizard|veed|faceless|viral|grow|social media|transcript)\b", re.I)
 JUNK = re.compile(r"\b(login|log in|sign in|sign up|apk|mod|crack|download|reddit|near me|jobs?|salary|"
                   r"customer service|phone number|promo|coupon|discount code|stock|ipo|net worth)\b", re.I)
+# Not winnable by a creator tool: monetisation maths, platform trivia, viewer-side or device-specific how-tos.
+OFF_TARGET = re.compile(r"(\$\s?\d|\bmake money\b|\bmoney\b|\bmonetiz|\bearn\b|\bhow much does\b|\bconsidered viral\b|"
+                        r"\b\d+[ -]\d+[ -]?\d*\s+rule\b|\brule (for|on) (instagram|youtube|tiktok|social)\b|"
+                        r"\bactivate subtitles\b|\biphone\b|\bcamera roll\b|\billegal\b|\btoo late\b|"
+                        r"\bwithout making videos\b|\bhow many (youtube )?views\b|\b\d+m\b)", re.I)
+# Questions where a creator tool (like IncuBrix) can be the answer get priority.
+PRODUCT_INTENT = re.compile(r"\b(tool|tools|app|apps|software|ai|generator|editor|platform|best|alternative|"
+                            r"alternatives|vs|automatic|automatically|auto|free|turn|convert|repurpose|clip|clips|"
+                            r"schedule|scheduler|caption|captions|subtitle|subtitles|voice|avatar|script)\b", re.I)
+MAX_PER_TOPIC = 2
 
 CATEGORIES = [
     ("comparison", re.compile(r"\b(vs|versus|alternative|alternatives|compare|comparison|better than)\b", re.I)),
@@ -81,7 +91,14 @@ def near_dup(a: str, b: str) -> bool:
 
 def acceptable(q: str) -> bool:
     words = q.split()
-    return 3 <= len(words) <= 16 and q.isascii() and IN_SCOPE.search(q) and not JUNK.search(q)
+    return bool(3 <= len(words) <= 16 and q.isascii() and IN_SCOPE.search(q) and not JUNK.search(q)
+                and not OFF_TARGET.search(q))
+
+
+def topic_key(q: str) -> str:
+    """Rough topic signature used to cap near-identical variants ('how to grow a podcast fast/on spotify/...')."""
+    t = [w for w in normalise(q).split() if w not in STOP and not w.isdigit()]
+    return " ".join(sorted(t[:2]))
 
 
 def collect(settings, store, seeds=None, market="us") -> list[dict]:
@@ -120,13 +137,18 @@ def load_manual(path: Path) -> list[dict]:
 
 
 def select(cands: list[dict], target: int = 100) -> list[dict]:
-    pool = []
-    # questions phrased as questions first, then PAA, then autocomplete (stable order)
+    pool, per_topic = [], {}
+    # product-intent questions first, then PAA before autocomplete (stable, deterministic order)
     pri = {"manual": 0, "people_also_ask": 1, "google_autocomplete": 2}
-    for c in sorted(cands, key=lambda c: (pri.get(c["source_type"], 3), c["seed"], c["question"])):
+    for c in sorted(cands, key=lambda c: (0 if PRODUCT_INTENT.search(c["question"]) else 1,
+                                          pri.get(c["source_type"], 3), c["seed"], c["question"])):
         q = c["question"]
         if not acceptable(q) or any(near_dup(q, p["question"]) for p in pool):
             continue
+        tk = topic_key(q)
+        if per_topic.get(tk, 0) >= MAX_PER_TOPIC:
+            continue
+        per_topic[tk] = per_topic.get(tk, 0) + 1
         pool.append({**c, "category": categorise(q)})
     by_cat: dict[str, list] = {}
     for c in pool:

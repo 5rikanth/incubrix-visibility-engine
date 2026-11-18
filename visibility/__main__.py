@@ -61,6 +61,8 @@ def main(argv=None):
     c = sub.add_parser("collect")
     c.add_argument("--target", type=int, default=100)
     c.add_argument("--market", default="us")
+    c.add_argument("--reselect", action="store_true",
+                   help="re-run selection on data/question_candidates.json without new API calls")
 
     for name in ("run", "smoke"):
         r = sub.add_parser(name)
@@ -99,8 +101,11 @@ def main(argv=None):
 
     if args.cmd == "collect":
         from .questions import collect, load_manual, select, write_candidates, write_questions
-        cands = collect(s, store, market=args.market) + load_manual(s.data_dir / "questions_manual.csv")
-        write_candidates(cands, s.data_dir / "question_candidates.json")
+        if args.reselect:
+            cands = json.loads((s.data_dir / "question_candidates.json").read_text(encoding="utf-8"))
+        else:
+            cands = collect(s, store, market=args.market) + load_manual(s.data_dir / "questions_manual.csv")
+            write_candidates(cands, s.data_dir / "question_candidates.json")
         chosen = select(cands, args.target)
         write_questions(chosen, s.data_dir / "questions.csv")
         cats = {}

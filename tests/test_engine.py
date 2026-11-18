@@ -171,3 +171,14 @@ def test_aio_domain_from_favicon(monkeypatch):
     out, _ = providers.google_aio("q", "us", Settings())
     assert out["aio"]["sources"][0]["domain"] == "youtube.com"
     assert score("aio", out)["aio_source_domains"] == ["youtube.com"]
+
+
+def test_off_target_and_topic_cap():
+    assert not acceptable("How much does a podcast with 10,000 listeners make?")
+    assert not acceptable("What is the 5 5 5 rule for Instagram?")
+    assert not acceptable("How do I add captions to an iPhone video?")
+    mk = lambda q: {"question": q, "source_type": "google_autocomplete", "seed": "s", "source_detail": "",
+                    "source_url": "u", "collected_at": ""}
+    chosen = select([mk("how to grow a podcast"), mk("how to grow a podcast fast"), mk("how to grow a podcast audience"),
+                     mk("how to grow a podcast on spotify")], 10)
+    assert len(chosen) <= 3
