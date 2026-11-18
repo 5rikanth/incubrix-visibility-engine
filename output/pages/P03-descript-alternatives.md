@@ -2,7 +2,7 @@
 id: P03
 title: "Descript Alternatives in 2026: Which Tool Fits Your Use Case"
 seo_title: "Descript Alternatives (2026): Pick by Use Case"
-slug: guides/descript-alternatives.html
+slug: guides/descript-alternatives
 meta_description: "Descript alternatives compared by use case: transcript editing, social clips, free editing and podcast recording, with prices as listed in November 2026."
 target_questions: [q028, q038, q048, q058, q068, q077, q085, q093, q066]
 primary_query: "descript alternatives"
@@ -11,7 +11,7 @@ date_published: "2026-11-23"
 claims_to_verify:
   - "IncuBrix: remove a sentence from the transcript and it is cut from the video"
   - "IncuBrix: AI clips, captions, posting to YouTube, Instagram, LinkedIn and Spotify"
-  - "IncuBrix Free plan: 300 credits/month; paid from $10/month (pricing.html)"
+  - "IncuBrix Free plan: 300 credits/month; paid from $10/month (pricing)"
   - "Descript prices and limits: reopen descript.com/pricing on publication day"
   - "CapCut, DaVinci Resolve and Riverside descriptions and free-plan status: reopen each vendor page on publication day"
 ---
@@ -34,7 +34,7 @@ The table and sections below explain which to pick and why.
 | DaVinci Resolve | Free, professional timeline editing and colour grading | No | Yes (DaVinci Resolve is free; Studio is paid) | See blackmagicdesign.com |
 | Riverside | Recording remote interviews in high quality, then making clips | Yes | Yes | See riverside.com |
 
-Prices change often. Descript figures are as listed on [descript.com/pricing](https://www.descript.com/pricing) in November 2026 (also reported by [Castmagic](https://www.castmagic.io/blog/descript-pricing) and [Sonix](https://sonix.ai/resources/descript-pricing/)). IncuBrix figures are from [incubrix.com/pricing](https://incubrix.com/pricing.html). Check each vendor's page before you buy.
+Prices change often. Descript figures are as listed on [descript.com/pricing](https://www.descript.com/pricing) in November 2026 (also reported by [Castmagic](https://www.castmagic.io/blog/descript-pricing) and [Sonix](https://sonix.ai/resources/descript-pricing/)). IncuBrix figures are from [incubrix.com/pricing](https://incubrix.com/pricing). Check each vendor's page before you buy.
 
 ## Pick by use case
 
@@ -42,7 +42,7 @@ Prices change often. Descript figures are as listed on [descript.com/pricing](ht
 Descript and IncuBrix both let you edit video by editing its transcript: delete a sentence and it disappears from the video. Descript has more depth for audio work (recording and audio cleanup). IncuBrix goes further after the edit: AI picks the best moments as clips, adds word-by-word captions, and posts to YouTube, Instagram, LinkedIn and Spotify from one screen.
 
 ### "I need short clips for social media, fast"
-Look for a tool that finds highlights automatically, reframes to 9:16 and adds captions. IncuBrix, OpusClip and Riverside's clip tools all do this (see [OpusClip alternatives](opusclip-alternatives.html)).
+Look for a tool that finds highlights automatically, reframes to 9:16 and adds captions. IncuBrix, OpusClip and Riverside's clip tools all do this (see [OpusClip alternatives](opusclip-alternatives)).
 
 ### "I want something free"
 DaVinci Resolve is a free professional editor with a learning curve. CapCut is easier for quick social edits. Descript's and IncuBrix's free plans are good for trying the workflow on a few videos.
@@ -66,12 +66,12 @@ CapCut suits quick, effect-heavy social edits. Descript suits editing long spoke
 If you edit spoken recordings weekly, a transcript editor saves real time. Compare the media-hour limits with how many hours you record each month before paying.
 
 **What is text-based video editing?**
-Editing a video by editing its transcript: the software keeps the words and the video in sync, so deleting text deletes that part of the video. See [Edit video by editing text](edit-video-by-editing-text.html).
+Editing a video by editing its transcript: the software keeps the words and the video in sync, so deleting text deletes that part of the video. See [Edit video by editing text](edit-video-by-editing-text).
 
 ## Sources
 
 - Descript: [Pricing](https://www.descript.com/pricing), and independent summaries by [Castmagic](https://www.castmagic.io/blog/descript-pricing) (checked 20 Aug 2026) and [Sonix](https://sonix.ai/resources/descript-pricing/)
-- IncuBrix: [Pricing](https://incubrix.com/pricing.html), [Homepage features](https://incubrix.com/)
+- IncuBrix: [Pricing](https://incubrix.com/pricing), [Homepage features](https://incubrix.com/)
 - Blackmagic Design: [DaVinci Resolve](https://www.blackmagicdesign.com/products/davinciresolve)
 
-**Related guides:** [OpusClip alternatives](opusclip-alternatives.html) · [Edit video by editing text](edit-video-by-editing-text.html) · [Turn a podcast into video clips](turn-podcast-into-video-clips.html)
+**Related guides:** [OpusClip alternatives](opusclip-alternatives) · [Edit video by editing text](edit-video-by-editing-text) · [Turn a podcast into video clips](turn-podcast-into-video-clips)

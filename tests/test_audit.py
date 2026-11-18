@@ -77,7 +77,7 @@ def test_pages_build_and_checks(tmp_path):
 id: P01
 title: "How to Turn a Podcast Into Short Video Clips"
 seo_title: "How to Turn a Podcast Into Video Clips"
-slug: guides/a.html
+slug: guides/a
 meta_description: "Turn a podcast episode into vertical video clips in 6 steps: pick moments, keep them short, add captions."
 primary_query: "how to turn a podcast into video clips"
 date_published: "2026-11-23"
@@ -98,11 +98,11 @@ Under 3 minutes.
 
 - [A](https://a.com) [B](https://b.com) [C](https://c.com)
 
-[x](b.html) [y](c.html) [z](d.html)
+[x](b) [y](c) [z](d)
 """
     (tmp_path / "P01-a.md").write_text(md)
     for n in "bcd":
-        (tmp_path / f"P0{ord(n) - 96}-{n}.md").write_text(md.replace("P01", f"P0{ord(n) - 96}").replace("guides/a.html", f"guides/{n}.html").replace("(b.html)", "(a.html)").replace(f"({n}.html)", "(a.html)"))
+        (tmp_path / f"P0{ord(n) - 96}-{n}.md").write_text(md.replace("P01", f"P0{ord(n) - 96}").replace("guides/a", f"guides/{n}").replace("(b)", "(a)").replace(f"({n})", "(a)"))
     out = pages.build(tmp_path)
     assert out.exists()
     items = pages.jsonld(*pages.parse_front_matter(md), "https://incubrix.com")
@@ -110,3 +110,18 @@ Under 3 minutes.
     assert not pages.validate_jsonld(items)
     assert items[1]["mainEntity"][0]["acceptedAnswer"]["text"] == "Under 3 minutes."
     assert "- [ ] feature X" in (tmp_path / "claims_to_verify.md").read_text()
+
+
+def test_fix_validators():
+    from visibility import fixes as fx
+    assert not fx.validate_llms("# X\n\n> summary\n\n## Docs\n\n- [A](https://a.com/x): about A\n")
+    assert fx.validate_llms("no title\n- [A](http://a.com)")
+    sm = ('<?xml version="1.0"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
+          '<url><loc>https://a.com/</loc><lastmod>2026-11-23</lastmod></url></urlset>')
+    assert not fx.validate_sitemap(sm)
+    assert fx.validate_sitemap(sm.replace("<lastmod>2026-11-23</lastmod>", ""))
+    snip = ('<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":'
+            '[{"@type":"Question","name":"Is it free?","acceptedAnswer":{"@type":"Answer","text":"Yes, there is a free plan."}}]}</script>')
+    items = fx.extract_jsonld(snip)
+    assert not fx.validate_jsonld(items, "<p>Is it free?</p><p>Yes, there is a free plan.</p>")
+    assert fx.validate_jsonld(items, "<p>Is it free?</p><p>No.</p>")        # answer must match the live page

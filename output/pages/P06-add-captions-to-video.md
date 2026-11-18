@@ -2,7 +2,7 @@
 id: P06
 title: "How to Add Captions or Subtitles to a Video (Free and Automatic Options)"
 seo_title: "How to Add Captions or Subtitles to a Video"
-slug: guides/add-captions-to-video.html
+slug: guides/add-captions-to-video
 meta_description: "Add captions to a video three ways: automatic captions on YouTube, a caption file (SRT or VTT), or burned-in captions for Shorts and Reels. Steps and formats."
 target_questions: [q009, q019, q029, q039, q049, q059, q069, q078, q018, q062, q071, q080]
 primary_query: "how to add subtitles to a video"
@@ -77,4 +77,4 @@ SRT for most uses: it is simple and widely supported. Use VTT when a web player 
 - Pope Tech: [A complete guide for adding captions to YouTube videos](https://blog.pope.tech/2024/05/24/a-complete-guide-for-adding-captions-to-youtube-videos/)
 - W3C: [WebVTT: The Web Video Text Tracks Format](https://www.w3.org/TR/webvtt1/)
 
-**Related guides:** [Turn a podcast into video clips](turn-podcast-into-video-clips.html) · [Turn a long video into Shorts](long-video-to-youtube-shorts.html) · [Edit video by editing text](edit-video-by-editing-text.html)
+**Related guides:** [Turn a podcast into video clips](turn-podcast-into-video-clips) · [Turn a long video into Shorts](long-video-to-youtube-shorts) · [Edit video by editing text](edit-video-by-editing-text)

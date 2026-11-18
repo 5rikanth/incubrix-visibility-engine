@@ -1,0 +1,320 @@
+[
+ {
+  "fix_id": "F01",
+  "page_url": "https://incubrix.com/llms.txt",
+  "problem": "No llms.txt: AI assistants and agents get no curated summary of the site and its key pages.",
+  "evidence_check": {
+   "url": "https://incubrix.com/llms.txt",
+   "status": 404
+  },
+  "fix_summary": "Add /llms.txt (llmstxt.org format) with a factual product summary and links to product, pricing, FAQ and the 10 guides.",
+  "code_file": "code/F01-llms.txt",
+  "kind": "llms",
+  "wrap": "none",
+  "impact": "High",
+  "effort": "Low"
+ },
+ {
+  "fix_id": "F02",
+  "page_url": "https://incubrix.com/",
+  "problem": "Homepage has no structured data, so search engines and AI systems cannot read the company's name, logo, contact and social profiles as facts.",
+  "evidence_check": {
+   "url": "https://incubrix.com/",
+   "pattern": "application/ld\\+json",
+   "expect": "absent"
+  },
+  "fix_summary": "Add Organization + WebSite JSON-LD (legal name, logo, address, support email, sameAs profiles).",
+  "code_file": "code/F02-organization-website.html",
+  "kind": "jsonld",
+  "wrap": "head",
+  "impact": "High",
+  "effort": "Low"
+ },
+ {
+  "fix_id": "F03",
+  "page_url": "https://incubrix.com/pricing",
+  "problem": "Pricing page has no structured data for the product and its six plans.",
+  "evidence_check": {
+   "url": "https://incubrix.com/pricing",
+   "pattern": "application/ld\\+json",
+   "expect": "absent"
+  },
+  "fix_summary": "Add SoftwareApplication JSON-LD with one Offer per plan (price, currency, monthly unit).",
+  "code_file": "code/F03-software-application.html",
+  "kind": "jsonld",
+  "wrap": "head",
+  "impact": "Medium",
+  "effort": "Low"
+ },
+ {
+  "fix_id": "F04",
+  "page_url": "https://incubrix.com/faq",
+  "problem": "FAQ page has 18 visible questions but no FAQPage markup.",
+  "evidence_check": {
+   "url": "https://incubrix.com/faq",
+   "pattern": "application/ld\\+json",
+   "expect": "absent"
+  },
+  "fix_summary": "Add FAQPage JSON-LD whose text matches the visible FAQ word for word.",
+  "code_file": "code/F04-faqpage.html",
+  "kind": "jsonld",
+  "wrap": "head",
+  "impact": "Medium",
+  "effort": "Low"
+ },
+ {
+  "fix_id": "F05",
+  "page_url": "https://incubrix.com/sitemap.xml",
+  "problem": "Sitemap has no lastmod dates (0 of 12 URLs) and uses changefreq, which Google ignores; new guide pages are not listed.",
+  "evidence_check": {
+   "url": "https://incubrix.com/sitemap.xml",
+   "pattern": "<lastmod>",
+   "expect": "absent"
+  },
+  "fix_summary": "Replace sitemap.xml: lastmod on every URL, no changefreq, add /guides/ and the 10 guides.",
+  "code_file": "code/F05-sitemap.xml",
+  "kind": "sitemap",
+  "wrap": "none",
+  "impact": "Medium",
+  "effort": "Low"
+ },
+ {
+  "fix_id": "F06",
+  "page_url": "https://incubrix.com/",
+  "problem": "Four nav links to the app use http:// instead of https://.",
+  "evidence_check": {
+   "url": "https://incubrix.com/",
+   "pattern": "href=\"http://app\\.incubrix\\.com",
+   "expect": "present"
+  },
+  "fix_summary": "Change the four hrefs to https://app.incubrix.com/... .",
+  "code_file": "code/F06-https-app-links.html",
+  "kind": "html",
+  "wrap": "body",
+  "impact": "Medium",
+  "effort": "Low"
+ },
+ {
+  "fix_id": "F07",
+  "page_url": "https://incubrix.com/",
+  "problem": "Internal links point to .html file names (pricing.html) while canonical tags and the sitemap use /pricing, so every page has two URLs.",
+  "evidence_check": {
+   "url": "https://incubrix.com/",
+   "pattern": "href=\"pricing\\.html\"",
+   "expect": "present"
+  },
+  "fix_summary": "Link to the canonical extensionless URLs on every page.",
+  "code_file": "code/F07-canonical-internal-links.html",
+  "kind": "html",
+  "wrap": "body",
+  "impact": "Medium",
+  "effort": "Low"
+ },
+ {
+  "fix_id": "F08",
+  "page_url": "https://incubrix.com/",
+  "problem": "No Twitter/X card tags on any page; shared links fall back to a small preview.",
+  "evidence_check": {
+   "url": "https://incubrix.com/",
+   "pattern": "twitter:card",
+   "expect": "absent"
+  },
+  "fix_summary": "Add twitter:card, title, description and image tags.",
+  "code_file": "code/F08-twitter-card.html",
+  "kind": "html",
+  "wrap": "head",
+  "impact": "Low",
+  "effort": "Low"
+ },
+ {
+  "fix_id": "F09",
+  "page_url": "https://incubrix.com/",
+  "problem": "og:image has no width, height or alt text.",
+  "evidence_check": {
+   "url": "https://incubrix.com/",
+   "pattern": "og:image:width",
+   "expect": "absent"
+  },
+  "fix_summary": "Add og:image:width, og:image:height, og:image:alt and og:site_name.",
+  "code_file": "code/F09-og-image-details.html",
+  "kind": "html",
+  "wrap": "head",
+  "impact": "Low",
+  "effort": "Low"
+ },
+ {
+  "fix_id": "F10",
+  "page_url": "https://incubrix.com/",
+  "problem": "The favicon is the full JPG logo (assets/incubrix-logo.jpg); there is no ICO, no 48-px-multiple PNG and no apple-touch-icon for Google Search results and phones.",
+  "evidence_check": {
+   "url": "https://incubrix.com/",
+   "pattern": "rel=\"icon\" href=\"https://incubrix.com/assets/incubrix-logo\\.jpg\"",
+   "expect": "present"
+  },
+  "fix_summary": "Add favicon.ico, a 192 x 192 PNG and an apple-touch-icon.",
+  "code_file": "code/F10-favicon.html",
+  "kind": "html",
+  "wrap": "head",
+  "impact": "Low",
+  "effort": "Low"
+ },
+ {
+  "fix_id": "F11",
+  "page_url": "https://incubrix.com/",
+  "problem": "None of the 14 homepage images has width and height attributes (same on about, waitlist, pricing, team, careers), which causes layout shift.",
+  "evidence_check": {
+   "url": "https://incubrix.com/",
+   "pattern": "<img(?![^>]*width=)[^>]*>",
+   "expect": "present"
+  },
+  "fix_summary": "Add real width and height to every <img>; do not lazy-load the first visible image.",
+  "code_file": "code/F11-image-dimensions.html",
+  "kind": "html",
+  "wrap": "body",
+  "impact": "Medium",
+  "effort": "Medium"
+ },
+ {
+  "fix_id": "F12",
+  "page_url": "https://incubrix.com/",
+  "problem": "Homepage meta description reads 'turns one content into' and contains a stray '|'.",
+  "evidence_check": {
+   "url": "https://incubrix.com/",
+   "pattern": "turns one content into",
+   "expect": "present"
+  },
+  "fix_summary": "Rewrite the meta and og descriptions (141 to 156 characters).",
+  "code_file": "code/F12-home-meta-description.html",
+  "kind": "html",
+  "wrap": "head",
+  "impact": "Low",
+  "effort": "Low"
+ },
+ {
+  "fix_id": "F13",
+  "page_url": "https://incubrix.com/",
+  "problem": "Content Performance is 'Rolling out now' in the nav and 'Coming soon' in the homepage section.",
+  "evidence_check": {
+   "url": "https://incubrix.com/",
+   "pattern": "Rolling out now",
+   "expect": "present"
+  },
+  "fix_summary": "Use one status for Content Performance on every page (ready-to-paste text for both cases).",
+  "code_file": "code/F13-content-performance-status.html",
+  "kind": "html",
+  "wrap": "body",
+  "impact": "High",
+  "effort": "Low"
+ },
+ {
+  "fix_id": "F14",
+  "page_url": "https://incubrix.com/",
+  "problem": "Homepage, FAQ and How It Works list different publishing platforms (Bluesky only on the homepage; TikTok in the How It Works example).",
+  "evidence_check": {
+   "url": "https://incubrix.com/",
+   "pattern": "Bluesky",
+   "expect": "present"
+  },
+  "fix_summary": "One platform sentence on all three pages.",
+  "code_file": "code/F14-platforms-one-sentence.html",
+  "kind": "html",
+  "wrap": "body",
+  "impact": "High",
+  "effort": "Low"
+ },
+ {
+  "fix_id": "F15",
+  "page_url": "https://incubrix.com/how-it-works",
+  "problem": "Homepage says IncuBrix schedules posts; How It Works says scheduling is 'Soon to be available'.",
+  "evidence_check": {
+   "url": "https://incubrix.com/how-it-works",
+   "pattern": "Soon to be available",
+   "expect": "present"
+  },
+  "fix_summary": "Use the true scheduling status on both pages.",
+  "code_file": "code/F15-scheduling-status.html",
+  "kind": "html",
+  "wrap": "body",
+  "impact": "High",
+  "effort": "Low"
+ },
+ {
+  "fix_id": "F16",
+  "page_url": "https://incubrix.com/pricing",
+  "problem": "Plan cards say '300 credits / month' but the pricing FAQ says 'There are no monthly limits' and allowances can be used 'within a 1-year period'.",
+  "evidence_check": {
+   "url": "https://incubrix.com/pricing",
+   "pattern": "1-year period",
+   "expect": "present"
+  },
+  "fix_summary": "Make cards and FAQ say the same thing (text for both possible policies).",
+  "code_file": "code/F16-credits-wording.html",
+  "kind": "html",
+  "wrap": "body",
+  "impact": "High",
+  "effort": "Low"
+ },
+ {
+  "fix_id": "F17",
+  "page_url": "https://incubrix.com/faq",
+  "problem": "Footer says 'See you on launch day.' although Creator Studio is live.",
+  "evidence_check": {
+   "url": "https://incubrix.com/faq",
+   "pattern": "See you on launch day",
+   "expect": "present"
+  },
+  "fix_summary": "Replace the footer line with 'Creator Studio is live. Start free.'",
+  "code_file": "code/F17-launch-copy.html",
+  "kind": "html",
+  "wrap": "body",
+  "impact": "Low",
+  "effort": "Low"
+ },
+ {
+  "fix_id": "F18",
+  "page_url": "https://incubrix.com/",
+  "problem": "Mobile menu 'Creator Studio' goes to waitlist.html; desktop goes to the live app.",
+  "evidence_check": {
+   "url": "https://incubrix.com/",
+   "pattern": "href=\"waitlist\\.html\"",
+   "expect": "present"
+  },
+  "fix_summary": "Point the mobile link to https://app.incubrix.com/.",
+  "code_file": "code/F18-mobile-menu-link.html",
+  "kind": "html",
+  "wrap": "body",
+  "impact": "Medium",
+  "effort": "Low"
+ },
+ {
+  "fix_id": "F19",
+  "page_url": "https://incubrix.com/guides/",
+  "problem": "There is no guides or resources hub, so new answer pages would have no internal links pointing at them.",
+  "evidence_check": {
+   "url": "https://incubrix.com/",
+   "pattern": "/guides",
+   "expect": "absent"
+  },
+  "fix_summary": "Create /guides/ listing the 10 guides and link it from the nav and footer.",
+  "code_file": "code/F19-guides-hub.html",
+  "kind": "html",
+  "wrap": "document",
+  "impact": "High",
+  "effort": "Medium"
+ },
+ {
+  "fix_id": "F20",
+  "page_url": "https://incubrix.com/manifesto",
+  "problem": "The manifesto page has 2 internal links; every other page has 13 or more.",
+  "evidence_check": {
+   "url": "https://incubrix.com/manifesto",
+   "internal_links_max": 2
+  },
+  "fix_summary": "Add the standard footer navigation.",
+  "code_file": "code/F20-manifesto-nav.html",
+  "kind": "html",
+  "wrap": "body",
+  "impact": "Low",
+  "effort": "Low"
+ }
+]

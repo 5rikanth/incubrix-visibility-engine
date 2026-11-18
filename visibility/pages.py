@@ -154,7 +154,7 @@ def check_page(meta: dict, body: str, slugs: set[str]) -> list[tuple[str, bool, 
     src = sections(body).get("Sources", "")
     ext = re.findall(r"\]\((https?://[^)]+)\)", src)
     res.append(("at least 3 external sources", len(set(ext)) >= 3, f"{len(set(ext))}"))
-    internal = set(re.findall(r"\]\(([a-z0-9-]+\.html)\)", body))
+    internal = set(re.findall(r"\]\(([a-z0-9-]+)\)", body))
     broken = [l for l in internal if f"guides/{l}" not in slugs]
     res.append(("at least 3 internal links, none broken", len(internal) >= 3 and not broken,
                 f"{len(internal)} internal" + (f"; broken: {broken}" if broken else "")))
@@ -228,7 +228,7 @@ def build(src: Path, site: str = "https://incubrix.com") -> Path:
         claims.append(f"## {meta['id']}: {meta['title']}")
         claims += [f"- [ ] {c}" for c in meta.get("claims_to_verify", [])] + [""]
         try:
-            (out_dir / Path(meta["slug"]).name).write_text(render_html(meta, body, items, site), encoding="utf-8")
+            (out_dir / (Path(meta["slug"]).name + ".html")).write_text(render_html(meta, body, items, site), encoding="utf-8")
             (out_dir / (Path(meta["slug"]).stem + ".jsonld.json")).write_text(
                 json.dumps(items, indent=1, ensure_ascii=False), encoding="utf-8")
         except ImportError:

@@ -2,7 +2,7 @@
 id: P07
 title: "Text-Based Video Editing: How to Edit a Video by Editing Its Transcript"
 seo_title: "Text-Based Video Editing: Edit Video by Text"
-slug: guides/edit-video-by-editing-text.html
+slug: guides/edit-video-by-editing-text
 meta_description: "Text-based video editing lets you cut a video by deleting words in its transcript. How it works, when it beats a timeline editor, and a step-by-step workflow."
 target_questions: [q066, q006, q016, q026, q075, q047]
 primary_query: "edit video by editing text"
@@ -46,7 +46,7 @@ Use text editing for the rough cut of anything spoken; switch to a timeline edit
 
 ## In IncuBrix
 
-In IncuBrix you edit video like you edit text: remove a sentence from the transcript and it is cut from the video. If a line was misspoken, you can type the corrected sentence and have it narrated in your cloned voice instead of re-recording. Then IncuBrix can pull the best moments into clips, add captions and post them. See [Clone your voice for video](clone-your-voice-for-video.html) for the consent and disclosure rules.
+In IncuBrix you edit video like you edit text: remove a sentence from the transcript and it is cut from the video. If a line was misspoken, you can type the corrected sentence and have it narrated in your cloned voice instead of re-recording. Then IncuBrix can pull the best moments into clips, add captions and post them. See [Clone your voice for video](clone-your-voice-for-video) for the consent and disclosure rules.
 
 ## Limits to know
 
@@ -60,7 +60,7 @@ In IncuBrix you edit video like you edit text: remove a sentence from the transc
 For spoken content, AI handles transcription, filler removal, clip selection and captions well. You still decide what to keep and check every cut.
 
 **Is there an AI that can edit my video?**
-Yes. Text-based editors (Descript, IncuBrix and others) and AI clipping tools automate much of a spoken-word edit. See [Descript alternatives](descript-alternatives.html).
+Yes. Text-based editors (Descript, IncuBrix and others) and AI clipping tools automate much of a spoken-word edit. See [Descript alternatives](descript-alternatives).
 
 **What is the difference between text-based editing and a timeline?**
 A timeline shows clips and tracks over time; a text-based editor shows the words. Both cut the same video. Text is faster for speech; timelines are better for visual work.
@@ -71,4 +71,4 @@ A timeline shows clips and tracks over time; a text-based editor shows the words
 - YouTube Help: [Supported subtitle and closed caption files](https://support.google.com/youtube/answer/2734698) (transcripts and caption files)
 - Descript: [Pricing and plans](https://www.descript.com/pricing) (another text-based editor, for comparison)
 
-**Related guides:** [Descript alternatives](descript-alternatives.html) · [Add captions to a video](add-captions-to-video.html) · [Clone your voice for video](clone-your-voice-for-video.html)
+**Related guides:** [Descript alternatives](descript-alternatives) · [Add captions to a video](add-captions-to-video) · [Clone your voice for video](clone-your-voice-for-video)

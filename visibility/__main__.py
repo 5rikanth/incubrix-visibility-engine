@@ -10,6 +10,7 @@
   python -m visibility targets --run-id day1 [--also day2]      cited third-party pages -> citation_targets.csv
   python -m visibility check-pages --file output/citation_plan.csv   does each target page already name IncuBrix?
   python -m visibility pages [--src output/pages]                build HTML + JSON-LD and run page quality checks
+  python -m visibility fixes [--audit data/audit/<date>]         confirm each fix's evidence and validate its code
 """
 from __future__ import annotations
 
@@ -106,6 +107,10 @@ def main(argv=None):
     pg = sub.add_parser("pages", help="build publish-ready HTML with JSON-LD and check every page")
     pg.add_argument("--src", default="output/pages")
     pg.add_argument("--site", default="https://incubrix.com")
+    fx = sub.add_parser("fixes", help="confirm the evidence for each technical fix and validate the fix code")
+    fx.add_argument("--dir", default="output/fixes")
+    fx.add_argument("--audit", default=None, help="audit folder (default: the newest under data/audit/)")
+    fx.add_argument("--no-w3c", action="store_true", help="skip the W3C HTML checker (offline)")
     pr = sub.add_parser("probe", help="diagnose Gemini: which models answer, with and without Search grounding")
     pr.add_argument("--models", default="gemini-flash-lite-latest,gemini-flash-latest,gemini-2.5-flash-lite,gemini-3.5-flash-lite")
     md = sub.add_parser("models")
@@ -191,6 +196,12 @@ def main(argv=None):
     if args.cmd == "pages":
         from .pages import build
         print(f"checks written to {build(Path(args.src), args.site)}; HTML in {Path(args.src) / 'html'}")
+        return
+
+    if args.cmd == "fixes":
+        from .fixes import run as run_fixes
+        audit = Path(args.audit) if args.audit else sorted((s.data_dir / "audit").iterdir())[-1]
+        print(f"report written to {run_fixes(Path(args.dir), audit, not args.no_w3c)}")
         return
 
     if args.cmd == "brief":

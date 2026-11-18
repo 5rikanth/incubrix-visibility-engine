@@ -15,7 +15,7 @@ Each line is a claim one of the pages makes. Tick it only after checking it in t
 ## P03: Descript Alternatives in 2026: Which Tool Fits Your Use Case
 - [ ] IncuBrix: remove a sentence from the transcript and it is cut from the video
 - [ ] IncuBrix: AI clips, captions, posting to YouTube, Instagram, LinkedIn and Spotify
-- [ ] IncuBrix Free plan: 300 credits/month; paid from $10/month (pricing.html)
+- [ ] IncuBrix Free plan: 300 credits/month; paid from $10/month (pricing)
 - [ ] Descript prices and limits: reopen descript.com/pricing on publication day
 - [ ] CapCut, DaVinci Resolve and Riverside descriptions and free-plan status: reopen each vendor page on publication day
 

@@ -2,7 +2,7 @@
 id: P02
 title: "How to Turn a Long Video Into YouTube Shorts (With or Without AI)"
 seo_title: "How to Turn a Long Video Into YouTube Shorts"
-slug: guides/long-video-to-youtube-shorts.html
+slug: guides/long-video-to-youtube-shorts
 meta_description: "Turn a long YouTube video into Shorts: pick self-contained moments, keep each under 3 minutes, frame 9:16, add captions, and link back to the full video."
 target_questions: [q005, q011, q015, q061, q070, q074, q095, q099, q087, q001]
 primary_query: "how to turn a long video into shorts"
@@ -75,4 +75,4 @@ Not if each Short is a distinct moment that gives viewers a reason to watch the 
 - YouTube Help: [Create YouTube Shorts](https://support.google.com/youtube/answer/10343433)
 - YouTube Help: [YouTube channel monetization policies](https://support.google.com/youtube/answer/1311392)
 
-**Related guides:** [Turn a podcast into video clips](turn-podcast-into-video-clips.html) · [OpusClip alternatives](opusclip-alternatives.html) · [Add captions to a video](add-captions-to-video.html)
+**Related guides:** [Turn a podcast into video clips](turn-podcast-into-video-clips) · [OpusClip alternatives](opusclip-alternatives) · [Add captions to a video](add-captions-to-video)

@@ -2,7 +2,7 @@
 id: P01
 title: "How to Turn a Podcast Episode Into Short Video Clips"
 seo_title: "How to Turn a Podcast Into Short Video Clips"
-slug: guides/turn-podcast-into-video-clips.html
+slug: guides/turn-podcast-into-video-clips
 meta_description: "Turn a podcast episode into vertical video clips in 6 steps: pick moments, keep them under 3 minutes, frame 9:16, add captions, post to Shorts and Reels."
 target_questions: [q021, q031, q065, q010, q040, q050]
 primary_query: "how to turn a podcast into video clips"
@@ -28,12 +28,12 @@ A 45-second clip of your best answer can reach people scrolling short-video feed
 2. **Choose 3 to 5 moments per episode.** More is not better: weak clips teach the feed that your account is skippable.
 3. **Cut each clip to one idea, under 3 minutes.** Open on the most interesting sentence, not the lead-in ("So, yeah, great question..."). Aim for 20 to 90 seconds unless the idea needs more time.
 4. **Reframe to 9:16.** Keep the speaker's face in the centre of a 1080 × 1920 frame. For two-person shows, switch framing to whoever is talking.
-5. **Add captions.** Captions help viewers who watch with the sound off, and make the clip accessible. Burned-in captions (part of the picture) show everywhere; upload a caption file as well where the platform supports it (see [How to add captions to a video](add-captions-to-video.html)).
+5. **Add captions.** Captions help viewers who watch with the sound off, and make the clip accessible. Burned-in captions (part of the picture) show everywhere; upload a caption file as well where the platform supports it (see [How to add captions to a video](add-captions-to-video)).
 6. **Publish with context.** Write a title that states the idea ("Why we stopped posting daily"), name the episode and link to it. On Spotify, video episodes can be published through Spotify for Creators on the web ([Spotify Support](https://support.spotify.com/us/creators/article/publishing-videos/)).
 
 ## Doing it with IncuBrix
 
-In IncuBrix you upload the episode, let the AI pick its best moments as clips, and adjust each clip by editing its transcript: delete a sentence from the text and it is cut from the video. You can then add word-by-word captions in your own fonts and colours and post the clips to YouTube, Instagram and Spotify from one screen. The [Free plan](https://incubrix.com/pricing.html) includes 300 credits a month, so you can try it on one episode before paying.
+In IncuBrix you upload the episode, let the AI pick its best moments as clips, and adjust each clip by editing its transcript: delete a sentence from the text and it is cut from the video. You can then add word-by-word captions in your own fonts and colours and post the clips to YouTube, Instagram and Spotify from one screen. The [Free plan](https://incubrix.com/pricing) includes 300 credits a month, so you can try it on one episode before paying.
 
 ## Audio-only podcast? Three options
 
@@ -70,4 +70,4 @@ Agree on it before recording. Tell guests you will post short clips on social pl
 - Spotify Support: [Publishing videos](https://support.spotify.com/us/creators/article/publishing-videos/)
 - YouTube Help: [Supported subtitle and closed caption files](https://support.google.com/youtube/answer/2734698)
 
-**Related guides:** [Turn a long video into YouTube Shorts](long-video-to-youtube-shorts.html) · [Add captions to a video](add-captions-to-video.html) · [Post one video to every platform](post-video-to-multiple-platforms.html)
+**Related guides:** [Turn a long video into YouTube Shorts](long-video-to-youtube-shorts) · [Add captions to a video](add-captions-to-video) · [Post one video to every platform](post-video-to-multiple-platforms)

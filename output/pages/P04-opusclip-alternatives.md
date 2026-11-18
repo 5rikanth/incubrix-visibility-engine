@@ -2,7 +2,7 @@
 id: P04
 title: "OpusClip Alternatives: How to Choose an AI Clipping Tool"
 seo_title: "OpusClip Alternatives: How to Choose a Clip Tool"
-slug: guides/opusclip-alternatives.html
+slug: guides/opusclip-alternatives
 meta_description: "Looking for an OpusClip alternative? Compare AI clipping tools on what matters: clip quality, editing, captions, watermark on free plans, languages and posting."
 target_questions: [q008, q041, q051, q086, q094, q022, q070]
 primary_query: "opus clip alternative"
@@ -70,6 +70,6 @@ Check each tool's current free plan: watermark rules change. Export one test cli
 - Castmagic: [OpusClip pricing 2026](https://www.castmagic.io/blog/opus-clip-pricing) (checked 20 Aug 2026)
 - Creatify: [OpusClip pricing plans](https://creatify.ai/blog/opusclip-pricing-plans-and-what-you-ll-actually-pay-in-2026)
 - eesel: [OpusClip pricing in 2026](https://eesel.ai/blog/opusclip-pricing)
-- IncuBrix: [Homepage features](https://incubrix.com/) and [Pricing](https://incubrix.com/pricing.html)
+- IncuBrix: [Homepage features](https://incubrix.com/) and [Pricing](https://incubrix.com/pricing)
 
-**Related guides:** [Descript alternatives](descript-alternatives.html) · [Turn a long video into Shorts](long-video-to-youtube-shorts.html) · [Add captions to a video](add-captions-to-video.html)
+**Related guides:** [Descript alternatives](descript-alternatives) · [Turn a long video into Shorts](long-video-to-youtube-shorts) · [Add captions to a video](add-captions-to-video)

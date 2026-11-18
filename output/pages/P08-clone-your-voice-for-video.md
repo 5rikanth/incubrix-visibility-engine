@@ -2,7 +2,7 @@
 id: P08
 title: "How to Clone Your Own Voice for Video Narration (and Stay Within YouTube's Rules)"
 seo_title: "How to Clone Your Voice for Video Narration"
-slug: guides/clone-your-voice-for-video.html
+slug: guides/clone-your-voice-for-video
 meta_description: "Clone your own voice for narration: record clean samples, train the voice, type the script. Plus consent, and when YouTube requires an altered-content label."
 target_questions: [q034, q054, q098, q014, q024, q082, q090, q017, q067, q044]
 primary_query: "how to clone my voice for video"
@@ -37,7 +37,7 @@ To clone your own voice, record a few minutes of clean speech, upload it to a vo
 - Narrating explainers or tutorials from a script.
 - Keeping a consistent narrator across a series.
 
-In IncuBrix, you record once and can then type narration to fix or add lines in your cloned voice, inside the same editor where you edit the video by its transcript ([Edit video by editing text](edit-video-by-editing-text.html)).
+In IncuBrix, you record once and can then type narration to fix or add lines in your cloned voice, inside the same editor where you edit the video by its transcript ([Edit video by editing text](edit-video-by-editing-text)).
 
 ## YouTube's rules on AI voices
 
@@ -68,4 +68,4 @@ Yes: many tools offer stock AI voices, and some, including IncuBrix, let you use
 - YouTube Official Blog: [How we're helping creators disclose altered or synthetic content](https://blog.youtube/news-and-events/disclosing-ai-generated-content)
 - YouTube Help: [YouTube channel monetization policies](https://support.google.com/youtube/answer/1311392)
 
-**Related guides:** [Make an AI avatar video of yourself](ai-avatar-video-of-yourself.html) · [Edit video by editing text](edit-video-by-editing-text.html) · [Content repurposing](content-repurposing.html)
+**Related guides:** [Make an AI avatar video of yourself](ai-avatar-video-of-yourself) · [Edit video by editing text](edit-video-by-editing-text) · [Content repurposing](content-repurposing)

@@ -2,7 +2,7 @@
 id: P05
 title: "Content Repurposing: What It Is and a Workflow to Turn One Video Into 10 Posts"
 seo_title: "Content Repurposing: Turn One Video Into 10 Posts"
-slug: guides/content-repurposing.html
+slug: guides/content-repurposing
 meta_description: "Content repurposing means turning one piece of content into new formats for other channels. Here is a simple workflow to turn one video into 10 posts."
 target_questions: [q045, q025, q035, q055, q083, q091, q099, q042, q052]
 primary_query: "how to repurpose content"
@@ -32,7 +32,7 @@ Start from one 20-to-60-minute recording: a podcast, webinar, interview or talk.
 
 1. **Get the transcript.** Everything else is built from it.
 2. **Mark 5 key moments.** Strong opinions, clear how-tos, stories, numbers.
-3. **Make 3 to 5 short clips** (vertical, under 3 minutes, captioned) for YouTube Shorts and Instagram Reels. See [Turn a long video into YouTube Shorts](long-video-to-youtube-shorts.html).
+3. **Make 3 to 5 short clips** (vertical, under 3 minutes, captioned) for YouTube Shorts and Instagram Reels. See [Turn a long video into YouTube Shorts](long-video-to-youtube-shorts).
 4. **Write 2 text posts** for LinkedIn from the two strongest ideas, in your own words, with a line pointing to the full video.
 5. **Write 1 newsletter section** summarising the episode and linking to it.
 6. **Post 1 quote or carousel** with the single best line.
@@ -69,6 +69,6 @@ As long as each piece adds something new for that channel. Space them out over d
 
 - YouTube Help: [YouTube channel monetization policies](https://support.google.com/youtube/answer/1311392)
 - YouTube Help: [Understand three-minute YouTube Shorts](https://support.google.com/youtube/answer/15424877)
-- IncuBrix: [How IncuBrix works](https://incubrix.com/how-it-works.html)
+- IncuBrix: [How IncuBrix works](https://incubrix.com/how-it-works)
 
-**Related guides:** [Post one video to every platform](post-video-to-multiple-platforms.html) · [Turn a podcast into video clips](turn-podcast-into-video-clips.html) · [Descript alternatives](descript-alternatives.html)
+**Related guides:** [Post one video to every platform](post-video-to-multiple-platforms) · [Turn a podcast into video clips](turn-podcast-into-video-clips) · [Descript alternatives](descript-alternatives)

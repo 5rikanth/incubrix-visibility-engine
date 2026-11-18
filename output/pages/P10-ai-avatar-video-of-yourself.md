@@ -2,7 +2,7 @@
 id: P10
 title: "How to Make an AI Avatar Video of Yourself (and When to Use One)"
 seo_title: "How to Make an AI Avatar Video of Yourself"
-slug: guides/ai-avatar-video-of-yourself.html
+slug: guides/ai-avatar-video-of-yourself
 meta_description: "Make an AI avatar of yourself: record a short training clip, create the avatar, type a script. When avatars help, consent, and YouTube's disclosure rules."
 target_questions: [q004, q002, q012, q073, q027, q037, q057, q007, q064]
 primary_query: "how to make my own ai avatar for videos"
@@ -23,7 +23,7 @@ To make an AI avatar of yourself, record a short, well-lit video of you talking 
 - **A training clip:** you facing the camera, even lighting, plain background, natural speech. The tool's instructions set the length.
 - **Your consent and verification:** reputable tools ask you to confirm the face is yours.
 - **A script:** short sentences read more naturally.
-- **Optional voice clone:** so the avatar sounds like you ([Clone your voice for video](clone-your-voice-for-video.html)).
+- **Optional voice clone:** so the avatar sounds like you ([Clone your voice for video](clone-your-voice-for-video)).
 
 ## Step by step
 
@@ -33,7 +33,7 @@ To make an AI avatar of yourself, record a short, well-lit video of you talking 
 4. **Generate and review.** Watch for lip-sync errors, odd gestures and mispronounced names.
 5. **Add captions and publish**, with the AI disclosure where required.
 
-In IncuBrix, a digital avatar delivers scripts you never filmed: a lip-synced talking-head version of you for any script. The [pricing page](https://incubrix.com/pricing.html) lists avatar videos on every plan, including the Free plan.
+In IncuBrix, a digital avatar delivers scripts you never filmed: a lip-synced talking-head version of you for any script. The [pricing page](https://incubrix.com/pricing) lists avatar videos on every plan, including the Free plan.
 
 ## When an avatar helps, and when it does not
 
@@ -71,6 +71,6 @@ Yes. Avatar tools turn a script into a talking-presenter video. Other text-to-vi
 - YouTube Help: [Disclosing use of altered or synthetic content](https://support.google.com/youtube/answer/14328491)
 - YouTube Help: [YouTube channel monetization policies](https://support.google.com/youtube/answer/1311392)
 - TechRepublic: [YouTube tightens monetization rules for AI-generated and low-quality content](https://www.techrepublic.com/fr/article/news-youtube-ai-video-monetization-rules/) (21 July 2026)
-- IncuBrix: [Pricing](https://incubrix.com/pricing.html)
+- IncuBrix: [Pricing](https://incubrix.com/pricing)
 
-**Related guides:** [Clone your voice for video](clone-your-voice-for-video.html) · [Content repurposing](content-repurposing.html) · [Edit video by editing text](edit-video-by-editing-text.html)
+**Related guides:** [Clone your voice for video](clone-your-voice-for-video) · [Content repurposing](content-repurposing) · [Edit video by editing text](edit-video-by-editing-text)

@@ -2,7 +2,7 @@
 id: P09
 title: "How to Post One Video to YouTube, Instagram, LinkedIn and Spotify at Once"
 seo_title: "Post One Video to Multiple Platforms at Once"
-slug: guides/post-video-to-multiple-platforms.html
+slug: guides/post-video-to-multiple-platforms
 meta_description: "Post one video to several platforms at once: make a version per platform (length, shape, captions), then publish from one tool. Limits for each platform."
 target_questions: [q081, q089, q097, q020, q060]
 primary_query: "post one video to multiple platforms"
@@ -32,7 +32,7 @@ To post one video to several platforms at once, first make a version for each pl
 
 1. **Start from the master video** (the full-length, highest-quality export).
 2. **Make the versions:** a vertical clip under 3 minutes for Shorts and Reels, a square or vertical cut for LinkedIn, and the full 16:9 episode for YouTube long-form and Spotify.
-3. **Add captions to each version.** Burned-in captions on short clips; a caption file on long videos ([How to add captions](add-captions-to-video.html)).
+3. **Add captions to each version.** Burned-in captions on short clips; a caption file on long videos ([How to add captions](add-captions-to-video)).
 4. **Write per-platform text.** A searchable title for YouTube, a hook plus hashtags for Instagram, a short professional post for LinkedIn.
 5. **Publish from one place** with a cross-posting tool, or from each platform's own app.
 6. **Check each post after it goes live**: crop, captions and links.
@@ -68,6 +68,6 @@ Export the master in high quality, then a 9:16 vertical version at 1080 × 1920 
 - Social Media Today: [Instagram officially expands Reels length to 3 minutes](https://www.socialmediatoday.com/news/instagram-officially-expands-reels-length-3-minutes/737766/)
 - LinkedIn Help: [Video sharing troubleshooting](https://www.linkedin.com/help/linkedin/answer/a548372)
 - Spotify Support: [Publishing videos](https://support.spotify.com/us/creators/article/publishing-videos/)
-- IncuBrix: [FAQ](https://incubrix.com/faq.html)
+- IncuBrix: [FAQ](https://incubrix.com/faq)
 
-**Related guides:** [Content repurposing](content-repurposing.html) · [Turn a long video into Shorts](long-video-to-youtube-shorts.html) · [Turn a podcast into video clips](turn-podcast-into-video-clips.html)
+**Related guides:** [Content repurposing](content-repurposing) · [Turn a long video into Shorts](long-video-to-youtube-shorts) · [Turn a podcast into video clips](turn-podcast-into-video-clips)
