@@ -87,9 +87,13 @@ def main(argv=None):
         from .questions import read_questions
         from .runner import run
         qpath = Path(args.questions) if args.questions else s.data_dir / "questions.csv"
-        if not qpath.exists():
+        if qpath.exists():
+            qs = read_questions(qpath)
+        elif args.cmd == "smoke":   # smoke test works before the question set exists
+            qs = [{"question_id": "q000", "question": "how to turn a podcast into short clips",
+                   "category": "repurposing", "source_type": "smoke_test"}]
+        else:
             sys.exit(f"{qpath} not found. Run 'python -m visibility collect' first.")
-        qs = read_questions(qpath)
         if args.only:
             ids = set(args.only.split(","))
             qs = [q for q in qs if q["question_id"] in ids]
