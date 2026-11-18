@@ -95,7 +95,11 @@ class Settings:
     openai_force_search: bool = field(default_factory=lambda: os.environ.get("OPENAI_FORCE_SEARCH", "true").lower()
                                       in ("1", "true", "yes"))
     groq_model: str = field(default_factory=lambda: os.environ.get("GROQ_MODEL", ""))
-    anthropic_model: str = field(default_factory=lambda: os.environ.get("ANTHROPIC_MODEL", "claude-sonnet-4-5"))
+    anthropic_model: str = field(default_factory=lambda: os.environ.get("ANTHROPIC_MODEL", "claude-haiku-5-5"))
+    anthropic_search_tool: str = field(default_factory=lambda: os.environ.get("ANTHROPIC_SEARCH_TOOL",
+                                                                              "web_search_20250305"))
+    gemini_grounding: bool = field(default_factory=lambda: os.environ.get("GEMINI_GROUNDING", "true").lower()
+                                   in ("1", "true", "yes"))
 
     timeout_s: float = field(default_factory=lambda: float(os.environ.get("VIS_TIMEOUT_S", "90")))
     max_retries: int = field(default_factory=lambda: int(os.environ.get("VIS_MAX_RETRIES", "3")))

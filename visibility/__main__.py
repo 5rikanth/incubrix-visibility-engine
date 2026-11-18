@@ -18,7 +18,7 @@ from pathlib import Path
 from .config import Settings, load_dotenv
 from .store import Store
 
-DEFAULT_ENGINES = "google,aio,openai,gemini,perplexity,groq"
+DEFAULT_ENGINES = "google,aio,openai,claude,gemini,groq"
 
 
 def markets_fn(args):
@@ -65,7 +65,7 @@ def main(argv=None):
     pr = sub.add_parser("probe", help="diagnose Gemini: which models answer, with and without Search grounding")
     pr.add_argument("--models", default="gemini-flash-lite-latest,gemini-flash-latest,gemini-2.5-flash-lite,gemini-3.5-flash-lite")
     md = sub.add_parser("models")
-    md.add_argument("engine", choices=["gemini", "groq", "openai"])
+    md.add_argument("engine", choices=["gemini", "groq", "openai", "claude"])
 
     args = ap.parse_args(argv)
     load_dotenv(args.env)
@@ -135,8 +135,12 @@ def main(argv=None):
                 body = {"contents": [{"role": "user", "parts": [{"text": "best tool to turn a podcast into clips?"}]}]}
                 if grounded:
                     body["tools"] = [{"google_search": {}}]
-                r = httpx.post(f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
-                               headers={"x-goog-api-key": s.gemini_key}, json=body, timeout=60)
+                try:
+                    r = httpx.post(f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
+                                   headers={"x-goog-api-key": s.gemini_key}, json=body, timeout=60)
+                except httpx.HTTPError as exc:
+                    print(f"{model:28s} grounded={grounded!s:5s} network error: {type(exc).__name__}")
+                    continue
                 detail = ""
                 if r.status_code != 200:
                     try:

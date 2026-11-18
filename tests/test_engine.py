@@ -133,10 +133,15 @@ CANNED = {
         {"type": "message", "content": [{"type": "output_text", "text": "Vizard or Klap [web:1]."}]}],
         "usage": {"cost": {"currency": "USD", "total_cost": 0.004}}},
     "groq": {"model": "llama", "choices": [{"message": {"content": "CapCut is popular."}}]},
+    "claude": {"model": "claude-haiku-5-5", "content": [
+        {"type": "server_tool_use", "name": "web_search"},
+        {"type": "web_search_tool_result", "content": [{"url": "https://www.veed.io/tools", "title": "VEED"}]},
+        {"type": "text", "text": "VEED and Kapwing both work.", "citations": [
+            {"type": "web_search_result_location", "url": "https://www.kapwing.com/x", "title": "Kapwing"}]}]},
 }
 
 
-@pytest.mark.parametrize("engine", ["openai", "gemini", "perplexity", "groq"])
+@pytest.mark.parametrize("engine", ["openai", "gemini", "perplexity", "groq", "claude"])
 def test_assistant_parsers(engine, monkeypatch):
     monkeypatch.setattr(providers, "http_json", lambda *a, **k: CANNED[engine])
     from visibility.config import Settings
@@ -152,6 +157,9 @@ def test_assistant_parsers(engine, monkeypatch):
         assert "vizard.ai" in s["cited_domains"] and out["actual_cost_usd"] == 0.004
     if engine == "groq":
         assert s["competitors"] == ["CapCut"] and out["citations"] == []
+    if engine == "claude":
+        assert s["cited_domains"] == ["kapwing.com"] and set(s["competitors"]) == {"VEED", "Kapwing"}
+        assert out["web_search_used"] and out["sources_consulted"][0]["domain"] == "veed.io"
 
 
 def test_aio_domain_from_favicon(monkeypatch):

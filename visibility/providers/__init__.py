@@ -195,9 +195,10 @@ def openai_search(question: str, market: str, s) -> tuple[dict, dict]:
 
 def gemini_search(question: str, market: str, s) -> tuple[dict, dict]:
     url = f"https://generativelanguage.googleapis.com/v1beta/models/{s.gemini_model}:generateContent"
-    raw = http_json("POST", url, s, headers={"x-goog-api-key": s.gemini_key},
-                    json={"contents": [{"role": "user", "parts": [{"text": question}]}],
-                          "tools": [{"google_search": {}}]})
+    body = {"contents": [{"role": "user", "parts": [{"text": question}]}]}
+    if s.gemini_grounding:
+        body["tools"] = [{"google_search": {}}]
+    raw = http_json("POST", url, s, headers={"x-goog-api-key": s.gemini_key}, json=body)
     cand = (raw.get("candidates") or [{}])[0]
     text = "".join(p.get("text", "") for p in cand.get("content", {}).get("parts", []))
     gm = cand.get("groundingMetadata", {}) or {}
@@ -209,7 +210,8 @@ def gemini_search(question: str, market: str, s) -> tuple[dict, dict]:
         if w.get("title") and "." in w.get("title", ""):
             c["domain"] = w["title"].lower().removeprefix("www.")
         cits.append(c)
-    return {"location_setting": "provider default (Gemini API has no location parameter)",
+    return {"location_setting": ("provider default (Gemini API has no location parameter)" if s.gemini_grounding
+                                 else "none (Search grounding off: model knowledge only)"),
             "model": raw.get("modelVersion", s.gemini_model), "answer_text": text, "citations": dedupe(cits),
             "web_search_used": bool(gm.get("webSearchQueries")), "search_queries": gm.get("webSearchQueries", [])}, raw
 
@@ -251,22 +253,28 @@ def groq_chat(question: str, market: str, s) -> tuple[dict, dict]:
 
 
 def claude_search(question: str, market: str, s) -> tuple[dict, dict]:
+    """Anthropic Messages API + server web search tool. Cited sources come from text-block citations;
+    pages the search returned are kept as 'consulted' (stored in the raw file)."""
     m = MARKETS[market]
     raw = http_json("POST", "https://api.anthropic.com/v1/messages", s,
                     headers={"x-api-key": s.anthropic_key, "anthropic-version": "2023-06-01"},
                     json={"model": s.anthropic_model, "max_tokens": 1500,
                           "messages": [{"role": "user", "content": question}],
-                          "tools": [{"type": "web_search_20250305", "name": "web_search", "max_uses": 3,
+                          "tools": [{"type": s.anthropic_search_tool, "name": "web_search", "max_uses": 3,
                                      "user_location": {"type": "approximate", "country": m["country"]}}]})
-    text, cits = [], []
-    for b in raw.get("content", []):
+    text, cits, consulted = [], [], []
+    for b in raw.get("content", []) or []:
         if b.get("type") == "text":
             text.append(b.get("text", ""))
             for c in b.get("citations", []) or []:
                 if c.get("url"):
                     cits.append(_cit(c["url"], c.get("title", "")))
+        elif b.get("type") == "web_search_tool_result" and isinstance(b.get("content"), list):
+            consulted += [_cit(r.get("url", ""), r.get("title", "")) for r in b["content"] if r.get("url")]
+    used = any(b.get("type") == "server_tool_use" for b in raw.get("content", []) or [])
     return {"location_setting": f"user_location.country={m['country']}", "model": raw.get("model", s.anthropic_model),
-            "answer_text": "".join(text), "citations": dedupe(cits), "web_search_used": True}, raw
+            "answer_text": "".join(text), "citations": dedupe(cits or consulted),
+            "sources_consulted": dedupe(consulted), "web_search_used": used}, raw
 
 
 def list_models(engine: str, s) -> list[str]:
@@ -278,6 +286,10 @@ def list_models(engine: str, s) -> list[str]:
     if engine == "groq":
         raw = http_json("GET", "https://api.groq.com/openai/v1/models", s, headers={"Authorization": f"Bearer {s.groq_key}"})
         return sorted(m["id"] for m in raw.get("data", []))
+    if engine == "claude":
+        raw = http_json("GET", "https://api.anthropic.com/v1/models", s,
+                        headers={"x-api-key": s.anthropic_key, "anthropic-version": "2023-06-01"}, params={"limit": 100})
+        return [m["id"] for m in raw.get("data", [])]
     if engine == "openai":
         raw = http_json("GET", "https://api.openai.com/v1/models", s, headers={"Authorization": f"Bearer {s.openai_key}"})
         return sorted(m["id"] for m in raw.get("data", []))
@@ -319,7 +331,7 @@ ENGINE_LABELS = {
     "google": "Google Search (organic, via Serper)",
     "aio": "Google AI Overview (via SerpApi)",
     "openai": "ChatGPT-family model with web search (OpenAI API)",
-    "gemini": "Gemini with Google Search grounding (Gemini API)",
+    "gemini": "Gemini (Gemini API; web search only if grounding is enabled)",
     "perplexity": "Perplexity (API, live web)",
     "groq": "Open model via Groq (no web access)",
     "claude": "Claude with web search (Anthropic API)",
