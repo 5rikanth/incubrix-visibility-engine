@@ -57,11 +57,13 @@ def summarise(rows: list[dict]) -> dict:
             comp.update(r["competitors"])
     brand_mentions = sum(bool(r["mentioned"]) for r in ok if r["engine"] in ASSISTANTS or r["engine"] == "aio")
     domains = Counter()
+    # 'google.com' here is an AI Overview link Google kept as an opaque redirect (no real site): not a citation target
+    UNRESOLVED = {"google.com", "www.google.com"}
     for r in ok:
         if r["engine"] in ASSISTANTS:
-            domains.update(r["cited_domains"])
+            domains.update(d for d in r["cited_domains"] if d not in UNRESOLVED)
         if r["engine"] == "aio":
-            domains.update(r["aio_source_domains"])
+            domains.update(d for d in r["aio_source_domains"] if d not in UNRESOLVED)
         if r["engine"] == "google" and r.get("answer_box_domain"):
             domains.update([r["answer_box_domain"]])
     errors = [r for r in rows if r["status"] != "ok"]
