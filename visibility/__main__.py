@@ -1,0 +1,135 @@
+"""Command line.
+
+  python -m visibility collect [--target 100]                 collect + select questions -> data/questions.csv
+  python -m visibility smoke [--engines ...]                    1 question through each engine (check keys)
+  python -m visibility run --run-id day1 [--engines ...] [--limit N] [--google-markets us,uk,in]
+  python -m visibility report --run-id day2 [--compare day1]   -> reports/<run>/report.md, visibility.csv
+  python -m visibility brief --question-id q001 [--run-id day1]  -> briefs/q001.md
+  python -m visibility status                                   runs, checks and spend so far
+"""
+from __future__ import annotations
+
+import argparse
+import json
+import sys
+from datetime import datetime
+from pathlib import Path
+
+from .config import Settings, load_dotenv
+from .store import Store
+
+DEFAULT_ENGINES = "google,aio,openai,gemini,perplexity,groq"
+
+
+def markets_fn(args):
+    gm = args.google_markets.split(",")
+    am = args.assistant_markets.split(",")
+    aio = args.aio_markets.split(",")
+    return lambda e: gm if e == "google" else aio if e == "aio" else am
+
+
+def main(argv=None):
+    ap = argparse.ArgumentParser(prog="visibility", description=__doc__,
+                                 formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument("--env", default=".env", help="path to the .env file with API keys")
+    ap.add_argument("--data", default=None, help="data folder (default: ./data)")
+    sub = ap.add_subparsers(dest="cmd", required=True)
+
+    c = sub.add_parser("collect")
+    c.add_argument("--target", type=int, default=100)
+    c.add_argument("--market", default="us")
+
+    for name in ("run", "smoke"):
+        r = sub.add_parser(name)
+        r.add_argument("--run-id", default=None)
+        r.add_argument("--engines", default=DEFAULT_ENGINES)
+        r.add_argument("--questions", default=None)
+        r.add_argument("--limit", type=int, default=None)
+        r.add_argument("--only", default=None, help="comma-separated question ids")
+        r.add_argument("--google-markets", default="us,uk,in")
+        r.add_argument("--aio-markets", default="us")
+        r.add_argument("--assistant-markets", default="us")
+        r.add_argument("--notes", default="")
+
+    rp = sub.add_parser("report")
+    rp.add_argument("--run-id", required=True)
+    rp.add_argument("--compare", default=None)
+    rp.add_argument("--out", default="reports")
+
+    b = sub.add_parser("brief")
+    b.add_argument("--question-id", required=True)
+    b.add_argument("--run-id", default=None)
+    b.add_argument("--out", default="briefs")
+
+    sub.add_parser("status")
+
+    args = ap.parse_args(argv)
+    load_dotenv(args.env)
+    s = Settings()
+    if args.data:
+        s.data_dir = Path(args.data)
+    store = Store(s.data_dir)
+
+    if args.cmd == "collect":
+        from .questions import collect, load_manual, select, write_candidates, write_questions
+        cands = collect(s, store, market=args.market) + load_manual(s.data_dir / "questions_manual.csv")
+        write_candidates(cands, s.data_dir / "question_candidates.json")
+        chosen = select(cands, args.target)
+        write_questions(chosen, s.data_dir / "questions.csv")
+        cats = {}
+        for q in chosen:
+            cats[q["category"]] = cats.get(q["category"], 0) + 1
+        print(f"{len(cands)} candidates -> {len(chosen)} questions written to {s.data_dir / 'questions.csv'}")
+        print("by category:", json.dumps(cats))
+        return
+
+    if args.cmd in ("run", "smoke"):
+        from .questions import read_questions
+        from .runner import run
+        qpath = Path(args.questions) if args.questions else s.data_dir / "questions.csv"
+        if not qpath.exists():
+            sys.exit(f"{qpath} not found. Run 'python -m visibility collect' first.")
+        qs = read_questions(qpath)
+        if args.only:
+            ids = set(args.only.split(","))
+            qs = [q for q in qs if q["question_id"] in ids]
+        if args.cmd == "smoke":
+            qs, args.google_markets = qs[:1], args.google_markets.split(",")[0]
+            args.run_id = args.run_id or "smoke-" + datetime.now().strftime("%Y%m%d-%H%M%S")
+        elif args.limit:
+            qs = qs[:args.limit]
+        run_id = args.run_id or datetime.now().strftime("%Y-%m-%d")
+        engines = [e.strip() for e in args.engines.split(",") if e.strip()]
+        print(f"run {run_id}: {len(qs)} questions x engines {engines}")
+        stats = run(s, qs, run_id, engines, markets_fn(args), args.notes)
+        print(json.dumps(stats, indent=1))
+        return
+
+    if args.cmd == "report":
+        from .report import build
+        out = build(store, args.run_id, Path(args.out), args.compare)
+        print(f"report written to {out}/report.md (+ visibility.csv, citations.csv)")
+        return
+
+    if args.cmd == "brief":
+        from .brief import brief_for
+        md = brief_for(store, args.question_id, args.run_id)
+        out = Path(args.out)
+        out.mkdir(parents=True, exist_ok=True)
+        (out / f"{args.question_id}.md").write_text(md, encoding="utf-8")
+        print(f"brief written to {out / (args.question_id + '.md')}")
+        return
+
+    if args.cmd == "status":
+        for r in store.runs():
+            rows = store.rows(r["run_id"])
+            ok = sum(x["status"] == "ok" for x in rows)
+            cost = sum(x.get("cost_usd") or 0 for x in rows)
+            calls = {}
+            for x in rows:
+                calls[x["engine"]] = calls.get(x["engine"], 0) + (x.get("calls") or 0)
+            print(f"{r['run_id']}: {ok}/{len(rows)} ok, est. ${cost:.2f}, calls {calls}, started {r['started_at']}")
+
+
+if __name__ == "__main__":
+    main()
