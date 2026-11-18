@@ -6,6 +6,7 @@
   python -m visibility report --run-id day2 [--compare day1]   -> reports/<run>/report.md, visibility.csv
   python -m visibility brief --question-id q001 [--run-id day1]  -> briefs/q001.md
   python -m visibility status                                   runs, checks and spend so far
+  python -m visibility audit [--site https://incubrix.com]      technical audit -> reports/audit-<date>/audit.md
 """
 from __future__ import annotations
 
@@ -87,6 +88,11 @@ def main(argv=None):
     b.add_argument("--out", default="briefs")
 
     sub.add_parser("status")
+    au = sub.add_parser("audit", help="technical SEO/AEO/GEO audit of a site, raw evidence saved")
+    au.add_argument("--site", default="https://incubrix.com")
+    au.add_argument("--max-pages", type=int, default=40)
+    au.add_argument("--no-psi", action="store_true", help="skip Google PageSpeed Insights")
+    au.add_argument("--out", default="reports")
     pr = sub.add_parser("probe", help="diagnose Gemini: which models answer, with and without Search grounding")
     pr.add_argument("--models", default="gemini-flash-lite-latest,gemini-flash-latest,gemini-2.5-flash-lite,gemini-3.5-flash-lite")
     md = sub.add_parser("models")
@@ -146,6 +152,14 @@ def main(argv=None):
         from .report import build
         out = build(store, args.run_id, Path(args.out), args.compare)
         print(f"report written to {out}/report.md (+ visibility.csv, citations.csv)")
+        return
+
+    if args.cmd == "audit":
+        import os
+        from .audit import run_audit
+        rd = run_audit(args.site, s.data_dir, Path(args.out), args.max_pages, not args.no_psi,
+                       os.environ.get("PSI_API_KEY", ""))
+        print(f"audit written to {rd}/audit.md (+ findings.csv); raw evidence in {s.data_dir}/audit/")
         return
 
     if args.cmd == "brief":
