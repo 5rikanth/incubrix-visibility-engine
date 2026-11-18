@@ -161,7 +161,8 @@ def google_aio(question: str, market: str, s) -> tuple[dict, dict]:
                        **_cit(ab.get("link", ""), ab.get("title", ""))} if ab else {"present": False},
         "answer_text": _aio_text(aio),
         "citations": refs,
-        "extra_calls": 1 if followed else 0,
+        # the page_token follow-up is not billed by SerpApi (dashboard verified: 2 searches for 2 checks)
+        "extra_calls": 0,
     }
     return out, raw
 

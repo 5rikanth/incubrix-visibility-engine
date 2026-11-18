@@ -62,6 +62,8 @@ def main(argv=None):
     b.add_argument("--out", default="briefs")
 
     sub.add_parser("status")
+    pr = sub.add_parser("probe", help="diagnose Gemini: which models answer, with and without Search grounding")
+    pr.add_argument("--models", default="gemini-flash-lite-latest,gemini-flash-latest,gemini-2.5-flash-lite,gemini-3.5-flash-lite")
     md = sub.add_parser("models")
     md.add_argument("engine", choices=["gemini", "groq", "openai"])
 
@@ -124,6 +126,30 @@ def main(argv=None):
         out.mkdir(parents=True, exist_ok=True)
         (out / f"{args.question_id}.md").write_text(md, encoding="utf-8")
         print(f"brief written to {out / (args.question_id + '.md')}")
+        return
+
+    if args.cmd == "probe":
+        import httpx
+        for model in args.models.split(","):
+            for grounded in (False, True):
+                body = {"contents": [{"role": "user", "parts": [{"text": "best tool to turn a podcast into clips?"}]}]}
+                if grounded:
+                    body["tools"] = [{"google_search": {}}]
+                r = httpx.post(f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
+                               headers={"x-goog-api-key": s.gemini_key}, json=body, timeout=60)
+                detail = ""
+                if r.status_code != 200:
+                    try:
+                        err = r.json()["error"]
+                        quotas = [v.get("quotaMetric", "") + " limit=" + str(v.get("quotaValue", "?"))
+                                  for d in err.get("details", []) for v in d.get("violations", [])]
+                        detail = (err.get("message", "")[:160] + " | " + "; ".join(quotas))[:400]
+                    except Exception:
+                        detail = r.text[:300]
+                else:
+                    gm = r.json()["candidates"][0].get("groundingMetadata", {})
+                    detail = f"ok, grounding sources: {len(gm.get('groundingChunks', []))}"
+                print(f"{model:28s} grounded={grounded!s:5s} HTTP {r.status_code}  {detail}")
         return
 
     if args.cmd == "models":
