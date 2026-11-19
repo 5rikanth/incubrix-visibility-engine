@@ -18,9 +18,19 @@ COLS = ["question_id", "question", "intent", "source_type", "source_url", "marke
         "answer_box_or_ai_overview", "quoted_source_url", "chatgpt", "gemini", "perplexity", "claude_or_copilot",
         "competitors_named", "check_date_day1", "check_date_day2", "changed_on_day2", "raw_answers_url",
         "priority", "notes"]
-INTENT = {"clips_shorts": "how-to: clips and Shorts", "best_tool": "best tool", "publishing": "how-to: publishing",
-          "voice_avatar": "how-to: voice and avatar", "repurposing": "how-to: repurposing", "editing": "how-to: editing",
-          "other": "informational", "comparison": "comparison", "captions": "how-to: captions", "growth": "growth"}
+# Workbook dropdown values (tab 02_QUESTIONS). "best tool" questions are shortlist questions, so Comparison.
+INTENT = {"comparison": "Comparison", "best_tool": "Comparison"}  # everything else: Informational
+DETAIL_COLS = ["question_id", "category", "google_detail", "ai_overview_detail", "chatgpt_detail", "gemini_detail",
+               "groq_detail", "claude_detail", "changes_detail"]
+
+
+def flag(rows, q, engine):
+    seen = [rows[(d, q, engine, "us")] for d in DAYS if (d, q, engine, "us") in rows and rows[(d, q, engine, "us")]["status"] == "ok"]
+    if any(r["cited"] for r in seen):
+        return "Cited"
+    if any(r["mentioned"] for r in seen):
+        return "Mentioned"
+    return "Not mentioned"
 
 
 def js(s):
@@ -67,7 +77,7 @@ def main():
     dates = {d: c.execute("select substr(min(checked_at),1,10) from checks where run_id=?", (d,)).fetchone()[0] for d in DAYS}
     targets, quoted = page_targets(), cited_urls()
     qs = list(csv.DictReader(open("data/questions.csv", encoding="utf-8")))
-    out = []
+    out, detail = [], []
     for q in qs:
         qid = q["question_id"]
         # Google organic, 3 markets
@@ -113,32 +123,48 @@ def main():
             changed += "; AI Overview not re-checked on day 2"
         src_url = q["source_url"] or f"https://www.google.com/search?q={quote_plus(q['seed'])}&gl=us"
         pages = targets.get(qid, [])
+        a = a2 if not aio_missing else a1
+        box = any((rows.get(("day2", qid, "google", m)) or {"answer_box_present": 0})["answer_box_present"] for m in ("us", "uk", "in"))
+        aio_on = bool(a and a["status"] == "ok" and a["aio_present"])
+        h = "Both" if (aio_on and box) else "AI Overview" if aio_on else "Answer box" if box else "None"
+        ranked = any(r["google_position"] is not None for k, r in rows.items() if k[1] == qid and k[2] == "google")
         out.append({
-            "question_id": qid, "question": q["question"], "intent": INTENT.get(q["category"], q["category"]),
+            "question_id": qid, "question": q["question"], "intent": INTENT.get(q["category"], "Informational"),
             "source_type": "Google People also ask" if q["source_type"] == "people_also_ask" else "Google autocomplete",
-            "source_url": src_url,
-            "market": "US (Google organic also UK and IN)",
-            "google_position": " | ".join(pos),
-            "answer_box_or_ai_overview": " | ".join(aio),
+            "source_url": src_url, "market": "US",
+            "google_position": "ranked, see notes" if ranked else "Not in top 20",
+            "answer_box_or_ai_overview": h,
             "quoted_source_url": quoted.get(qid, "none cited"),
-            "chatgpt": ai_cell(rows, qid, "openai"),
-            "gemini": ai_cell(rows, qid, "gemini"),
-            "perplexity": "Not measured: no Perplexity API credits were bought (budget rule). Replaced by an open "
-                          "model via Groq: " + ai_cell(rows, qid, "groq"),
-            "claude_or_copilot": ai_cell(rows, qid, "claude"),
+            "chatgpt": flag(rows, qid, "openai"), "gemini": flag(rows, qid, "gemini"),
+            "perplexity": "Not measured",
+            "claude_or_copilot": flag(rows, qid, "claude"),
             "competitors_named": ", ".join(n for n, _ in comp.most_common(8)) or "none named on either day",
             "check_date_day1": dates["day1"], "check_date_day2": dates["day2"],
-            "changed_on_day2": changed,
-            "raw_answers_url": f"{REPO}data/raw/day2/openai/us/{qid}.json (same path pattern for day1/day2 and "
-                               "aio, claude, gemini, google/us|uk|in, groq, openai)",
+            "changed_on_day2": "Yes" if changes else "No",
+            "raw_answers_url": f"{REPO}data/raw/day2/openai/us/{qid}.json",
             "priority": "High" if pages else ("Medium" if sum(comp.values()) >= 10 else "Low"),
             "notes": (f"Targeted by page {', '.join(pages)}. " if pages else "") +
-                     f"Question source: {q['source_detail']}.",
+                     "Google organic checked in US, UK and IN; AI engines in US. "
+                     + ("AI Overview from day 1 (day 2 hit the SerpApi quota). " if aio_missing else "")
+                     + ("Day-2 change: " + "; ".join(changes) + ". " if changes else "")
+                     + "Perplexity not measured (no credits bought); an open model via Groq was checked instead: "
+                     + flag(rows, qid, "groq") + ". Raw files for every engine and day: data/raw/<day>/<engine>/<market>/"
+                     + qid + ".json. Per-engine detail: output/visibility_detail.csv.",
+        })
+        detail.append({
+            "question_id": qid, "category": q["category"], "google_detail": " | ".join(pos),
+            "ai_overview_detail": " | ".join(aio), "chatgpt_detail": ai_cell(rows, qid, "openai"),
+            "gemini_detail": ai_cell(rows, qid, "gemini"), "groq_detail": ai_cell(rows, qid, "groq"),
+            "claude_detail": ai_cell(rows, qid, "claude"), "changes_detail": changed,
         })
     with open("output/visibility.csv", "w", newline="", encoding="utf-8") as f:
         w = csv.DictWriter(f, fieldnames=COLS)
         w.writeheader()
         w.writerows(out)
+    with open("output/visibility_detail.csv", "w", newline="", encoding="utf-8") as f:
+        w = csv.DictWriter(f, fieldnames=DETAIL_COLS)
+        w.writeheader()
+        w.writerows(detail)
     pr = Counter(r["priority"] for r in out)
     print(f"output/visibility.csv: {len(out)} rows; priority {dict(pr)}")
 

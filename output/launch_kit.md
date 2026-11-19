@@ -18,11 +18,11 @@ time, and IncuBrix is not yet anywhere in the results.
 ## 2. Who we target first
 
 Podcasters, coaches and founders who record long-form video or audio and want short clips and posts from it.
-They are named on IncuBrix's homepage, IncuBrix's live features (transcript editing, AI clips, captions,
-publishing) solve their job, and 40 of the 100 measured questions are theirs: repurposing (11), clips and Shorts (11),
+They are named on IncuBrix's homepage, IncuBrix's live features (AI clips, transcript editing, captions,
+publishing to 8 platforms and podcast apps via RSS, all checked in the app on 19 Nov) solve their job, and 40 of the 100 measured questions are theirs: repurposing (11), clips and Shorts (11),
 captions (8), and comparisons such as Descript or OpusClip alternatives (10).
 
-**Not first:** TikTok-scheduling questions (TikTok is on IncuBrix's roadmap, not live), and generic "AI video
+**Not first:** TikTok-scheduling questions (in the app, TikTok is in test mode with private posts only, and there is no scheduling yet), and generic "AI video
 generator" questions, where giants dominate.
 
 ## 3. Channels and why
@@ -50,7 +50,7 @@ generator" questions, where giants dominate.
 
 | Week | Fix and build | Publish | Earn mentions | Measure |
 |---|---|---|---|---|
-| 1 (23 Nov) | Developer applies the **high-priority technical fixes** (robots.txt, sitemap, llms.txt, titles and descriptions, structured data, canonical host). Product owner settles the **one true answer** for platforms, scheduling and credits, and the site is updated (observations 1–4). | — | Claim the G2 profile | Set up Google Search Console and Bing Webmaster Tools; submit the sitemap. Record the baseline for organic sign-ups (analytics: sign-ups by landing page). |
+| 1 (23 Nov) | Developer applies the **high-priority technical fixes** (robots.txt, sitemap, llms.txt, titles and descriptions, structured data, canonical host). Product owner settles the **one true answer** for platforms, scheduling and credits, and the site is updated (insight observation 3; fixes F13–F16). Turn on captions by default (observation 4). | — | Claim the G2 profile | Set up Google Search Console and Bing Webmaster Tools; submit the sitemap. Record the baseline for organic sign-ups (analytics: sign-ups by landing page). |
 | 2 | Remaining fixes; `/guides/` section and template | P03 Descript alternatives, P04 OpusClip alternatives, P01 Podcast to clips | Pitch alternatives-list owners (C08–C16) | Weekly tracker run #1 (`python -m visibility run --run-id w2`) |
 | 3 | Internal links from homepage and feature pages to guides | P02 Long video to Shorts, P05 Repurposing, P06 Captions | Pitch editorial lists (C01–C07) | Tracker #2; Search Console: indexed pages |
 | 4 | — | P07 Text editing, P08 Voice cloning, P09 Multi-platform posting, P10 Avatars | Pitch podcast hosts (C23–C26), repurposing guides (C17–C22) | **Day-30 review** against targets below |
@@ -96,7 +96,7 @@ measurements (`python -m visibility status`).
 
 | Risk | What we do |
 |---|---|
-| Pages claim features that are not live, or the site contradicts itself | Product owner confirms every line in `output/pages/claims_to_verify.md` before publishing; fix observations 1–4 in week 1 |
+| Pages claim features that are not live, or the site contradicts itself | Product owner confirms every line in `output/pages/claims_to_verify.md` before publishing; settle the mismatches in insight observation 3 in week 1 |
 | AI answers vary from day to day | Judge trends over several weekly runs, never one check; every raw answer is stored with its SHA-256 |
 | Pages are not indexed quickly | Sitemap + Search Console inspection; internal links from the homepage; fixes first |
 | Comparison pages go out of date or look biased | Monthly fact check of competitor prices; disclosure on every comparison; say where another tool is better |

@@ -1,0 +1,152 @@
+area,check,result,url,detail,evidence
+site,robots.txt present,pass,https://incubrix.com/robots.txt,3 lines; 1 Sitemap line(s),raw/ae2ef5823e62.body
+site,AI and search crawlers allowed on /,pass,https://incubrix.com/robots.txt,"all of GPTBot, OAI-SearchBot, ChatGPT-User, ClaudeBot, Claude-SearchBot, PerplexityBot, Google-Extended, Googlebot, Bingbot, CCBot, Applebot-Extended may fetch /",raw/ae2ef5823e62.body
+site,sitemap is valid XML,pass,https://incubrix.com/sitemap.xml,12 URLs; lastmod on 0/12,raw/b0f2012d9455.body
+site,/llms.txt present,fail,https://incubrix.com/llms.txt,HTTP 404 text/plain; charset=utf-8,raw/d469052318cc.body
+site,/llms-full.txt present,warn,https://incubrix.com/llms-full.txt,HTTP 404 text/plain; charset=utf-8,raw/bd33ecf40ccf.body
+site,"one canonical host (http/https, www/non-www)",pass,https://incubrix.com,"http://incubrix.com/ -> https://incubrix.com/ (200, 2 hop); http://www.incubrix.com/ -> https://incubrix.com/ (200, 3 hop); https://incubrix.com/ -> https://incubrix.com/ (200, 1 hop); https://www.incubrix.com/ -> https://incubrix.com/ (200, 2 hop)",
+site,unknown URLs return 404,pass,https://incubrix.com/this-page-should-not-exist-2db7366e,HTTP 404,raw/e73a1b82176c.body
+page,"title present, 15-60 characters",pass,https://incubrix.com/,55 chars: 'IncuBrix | Create With Purpose. Publish Without Limits.',raw/115eb00f32a7.body
+page,meta description 70-160 characters,pass,https://incubrix.com/,"141 chars: 'IncuBrix turns one content into clips, captions, voiceovers, and posts for every platform | then publishes and tracks it all from one screen.'",raw/115eb00f32a7.body
+page,canonical link,pass,https://incubrix.com/,['https://incubrix.com/'],raw/115eb00f32a7.body
+page,not blocked by noindex,pass,https://incubrix.com/,no robots meta,raw/115eb00f32a7.body
+page,mobile viewport,pass,https://incubrix.com/,"width=device-width, initial-scale=1.0",raw/115eb00f32a7.body
+page,html lang,pass,https://incubrix.com/,en,raw/115eb00f32a7.body
+page,exactly one H1,pass,https://incubrix.com/,1 H1: ['Create With Purpose. Publish Without Limits.'],raw/115eb00f32a7.body
+page,Open Graph title/description/image,pass,https://incubrix.com/,"has og:description, og:image, og:title, og:type, og:url",raw/115eb00f32a7.body
+page,structured data (JSON-LD),warn,https://incubrix.com/,types: none,raw/115eb00f32a7.body
+page,images have alt text,pass,https://incubrix.com/,0 of 13 images without alt,raw/115eb00f32a7.body
+page,content readable without JavaScript,pass,https://incubrix.com/,4131 characters of text in the raw HTML; 5914 bytes of inline script,raw/115eb00f32a7.body
+page,compressed response,pass,https://incubrix.com/,br,raw/115eb00f32a7.body
+page,"title present, 15-60 characters",pass,https://incubrix.com/pricing,39 chars: 'Pricing | IncuBrix Creator Studio Plans',raw/a596b6a84012.body
+page,meta description 70-160 characters,pass,https://incubrix.com/pricing,"111 chars: 'Simple, credit-based pricing for your creator business: Free, Starter, Essential, Growth, Scale, and Pro plans.'",raw/a596b6a84012.body
+page,canonical link,pass,https://incubrix.com/pricing,['https://incubrix.com/pricing'],raw/a596b6a84012.body
+page,not blocked by noindex,pass,https://incubrix.com/pricing,no robots meta,raw/a596b6a84012.body
+page,mobile viewport,pass,https://incubrix.com/pricing,"width=device-width, initial-scale=1.0",raw/a596b6a84012.body
+page,html lang,pass,https://incubrix.com/pricing,en,raw/a596b6a84012.body
+page,exactly one H1,pass,https://incubrix.com/pricing,1 H1: ['Simple Pricing'],raw/a596b6a84012.body
+page,Open Graph title/description/image,pass,https://incubrix.com/pricing,"has og:description, og:image, og:title, og:type, og:url",raw/a596b6a84012.body
+page,structured data (JSON-LD),warn,https://incubrix.com/pricing,types: none,raw/a596b6a84012.body
+page,images have alt text,pass,https://incubrix.com/pricing,0 of 7 images without alt,raw/a596b6a84012.body
+page,content readable without JavaScript,pass,https://incubrix.com/pricing,2727 characters of text in the raw HTML; 2049 bytes of inline script,raw/a596b6a84012.body
+page,compressed response,pass,https://incubrix.com/pricing,br,raw/a596b6a84012.body
+page,"title present, 15-60 characters",pass,https://incubrix.com/about,55 chars: 'About Us | IncuBrix | Building the Future of CreatorOps',raw/2378aec4bf18.body
+page,meta description 70-160 characters,pass,https://incubrix.com/about,"121 chars: 'IncuBrix unifies AI-assisted creation, intelligent repurposing, and multi-platform publishing into one seamless workflow.'",raw/2378aec4bf18.body
+page,canonical link,pass,https://incubrix.com/about,['https://incubrix.com/about'],raw/2378aec4bf18.body
+page,not blocked by noindex,pass,https://incubrix.com/about,no robots meta,raw/2378aec4bf18.body
+page,mobile viewport,pass,https://incubrix.com/about,"width=device-width, initial-scale=1.0",raw/2378aec4bf18.body
+page,html lang,pass,https://incubrix.com/about,en,raw/2378aec4bf18.body
+page,exactly one H1,pass,https://incubrix.com/about,1 H1: ['IncuBrixBuilding the Future of CreatorOps'],raw/2378aec4bf18.body
+page,Open Graph title/description/image,pass,https://incubrix.com/about,"has og:description, og:image, og:title, og:type, og:url",raw/2378aec4bf18.body
+page,structured data (JSON-LD),warn,https://incubrix.com/about,types: none,raw/2378aec4bf18.body
+page,images have alt text,pass,https://incubrix.com/about,0 of 14 images without alt,raw/2378aec4bf18.body
+page,content readable without JavaScript,pass,https://incubrix.com/about,5110 characters of text in the raw HTML; 2049 bytes of inline script,raw/2378aec4bf18.body
+page,compressed response,pass,https://incubrix.com/about,br,raw/2378aec4bf18.body
+page,"title present, 15-60 characters",pass,https://incubrix.com/how-it-works,40 chars: 'How IncuBrix Works | From Idea to Impact',raw/36c6b840655b.body
+page,meta description 70-160 characters,pass,https://incubrix.com/how-it-works,"111 chars: 'See how creators turn ideas into content, reach, and growth with IncuBrix: creation, publishing, and analytics.'",raw/36c6b840655b.body
+page,canonical link,pass,https://incubrix.com/how-it-works,['https://incubrix.com/how-it-works'],raw/36c6b840655b.body
+page,not blocked by noindex,pass,https://incubrix.com/how-it-works,no robots meta,raw/36c6b840655b.body
+page,mobile viewport,pass,https://incubrix.com/how-it-works,"width=device-width, initial-scale=1.0",raw/36c6b840655b.body
+page,html lang,pass,https://incubrix.com/how-it-works,en,raw/36c6b840655b.body
+page,exactly one H1,pass,https://incubrix.com/how-it-works,1 H1: ['How IncuBrix Works'],raw/36c6b840655b.body
+page,Open Graph title/description/image,pass,https://incubrix.com/how-it-works,"has og:description, og:image, og:title, og:type, og:url",raw/36c6b840655b.body
+page,structured data (JSON-LD),warn,https://incubrix.com/how-it-works,types: none,raw/36c6b840655b.body
+page,images have alt text,pass,https://incubrix.com/how-it-works,0 of 2 images without alt,raw/36c6b840655b.body
+page,content readable without JavaScript,pass,https://incubrix.com/how-it-works,2634 characters of text in the raw HTML; 2049 bytes of inline script,raw/36c6b840655b.body
+page,compressed response,pass,https://incubrix.com/how-it-works,br,raw/36c6b840655b.body
+page,"title present, 15-60 characters",pass,https://incubrix.com/contact,28 chars: 'Contact & Support | IncuBrix',raw/48acd0509d42.body
+page,meta description 70-160 characters,pass,https://incubrix.com/contact,"88 chars: 'Found a bug, have an idea, or just want to say hi? The IncuBrix team is ready to listen.'",raw/48acd0509d42.body
+page,canonical link,pass,https://incubrix.com/contact,['https://incubrix.com/contact'],raw/48acd0509d42.body
+page,not blocked by noindex,pass,https://incubrix.com/contact,no robots meta,raw/48acd0509d42.body
+page,mobile viewport,pass,https://incubrix.com/contact,"width=device-width, initial-scale=1.0",raw/48acd0509d42.body
+page,html lang,pass,https://incubrix.com/contact,en,raw/48acd0509d42.body
+page,exactly one H1,pass,https://incubrix.com/contact,1 H1: ['How can we help you today?'],raw/48acd0509d42.body
+page,Open Graph title/description/image,pass,https://incubrix.com/contact,"has og:description, og:image, og:title, og:type, og:url",raw/48acd0509d42.body
+page,structured data (JSON-LD),warn,https://incubrix.com/contact,types: none,raw/48acd0509d42.body
+page,images have alt text,pass,https://incubrix.com/contact,0 of 3 images without alt,raw/48acd0509d42.body
+page,content readable without JavaScript,pass,https://incubrix.com/contact,3033 characters of text in the raw HTML; 3399 bytes of inline script,raw/48acd0509d42.body
+page,compressed response,pass,https://incubrix.com/contact,br,raw/48acd0509d42.body
+page,"title present, 15-60 characters",warn,https://incubrix.com/waitlist,61 chars: 'IncuBrix | Every creator deserves a crew. Yours just arrived.',raw/f09dd7e54beb.body
+page,meta description 70-160 characters,pass,https://incubrix.com/waitlist,"143 chars: 'IncuBrix is the customized content studio for podcasters, YouTubers and creators stuck in one format. Creator Studio is live. Start free today.'",raw/f09dd7e54beb.body
+page,canonical link,pass,https://incubrix.com/waitlist,['https://incubrix.com/waitlist'],raw/f09dd7e54beb.body
+page,not blocked by noindex,pass,https://incubrix.com/waitlist,no robots meta,raw/f09dd7e54beb.body
+page,mobile viewport,pass,https://incubrix.com/waitlist,"width=device-width, initial-scale=1.0",raw/f09dd7e54beb.body
+page,html lang,pass,https://incubrix.com/waitlist,en,raw/f09dd7e54beb.body
+page,exactly one H1,pass,https://incubrix.com/waitlist,1 H1: ['Every creator deserves a crew. Yours just arrived.'],raw/f09dd7e54beb.body
+page,Open Graph title/description/image,pass,https://incubrix.com/waitlist,"has og:description, og:image, og:title, og:type, og:url",raw/f09dd7e54beb.body
+page,structured data (JSON-LD),warn,https://incubrix.com/waitlist,types: none,raw/f09dd7e54beb.body
+page,images have alt text,pass,https://incubrix.com/waitlist,0 of 15 images without alt,raw/f09dd7e54beb.body
+page,content readable without JavaScript,pass,https://incubrix.com/waitlist,4188 characters of text in the raw HTML; 9166 bytes of inline script,raw/f09dd7e54beb.body
+page,compressed response,pass,https://incubrix.com/waitlist,br,raw/f09dd7e54beb.body
+page,"title present, 15-60 characters",pass,https://incubrix.com/faq,43 chars: 'FAQ | IncuBrix | Frequently Asked Questions',raw/ac825b934418.body
+page,meta description 70-160 characters,pass,https://incubrix.com/faq,"127 chars: 'Everything you need to know about IncuBrix | getting started, features, pricing, brand partnerships, data privacy, and support.'",raw/ac825b934418.body
+page,canonical link,pass,https://incubrix.com/faq,['https://incubrix.com/faq'],raw/ac825b934418.body
+page,not blocked by noindex,pass,https://incubrix.com/faq,no robots meta,raw/ac825b934418.body
+page,mobile viewport,pass,https://incubrix.com/faq,"width=device-width, initial-scale=1.0",raw/ac825b934418.body
+page,html lang,pass,https://incubrix.com/faq,en,raw/ac825b934418.body
+page,exactly one H1,pass,https://incubrix.com/faq,1 H1: ['Frequently Asked Questions'],raw/ac825b934418.body
+page,Open Graph title/description/image,pass,https://incubrix.com/faq,"has og:description, og:image, og:title, og:type, og:url",raw/ac825b934418.body
+page,structured data (JSON-LD),warn,https://incubrix.com/faq,types: none,raw/ac825b934418.body
+page,images have alt text,pass,https://incubrix.com/faq,0 of 2 images without alt,raw/ac825b934418.body
+page,content readable without JavaScript,pass,https://incubrix.com/faq,5059 characters of text in the raw HTML; 2050 bytes of inline script,raw/ac825b934418.body
+page,compressed response,pass,https://incubrix.com/faq,br,raw/ac825b934418.body
+page,"title present, 15-60 characters",pass,https://incubrix.com/team,19 chars: 'Our Team | IncuBrix',raw/8ba145d88655.body
+page,meta description 70-160 characters,pass,https://incubrix.com/team,122 chars: 'Meet the IncuBrix leadership and advisory team building the future of creator operations and AI-powered content platforms.',raw/8ba145d88655.body
+page,canonical link,pass,https://incubrix.com/team,['https://incubrix.com/team'],raw/8ba145d88655.body
+page,not blocked by noindex,pass,https://incubrix.com/team,no robots meta,raw/8ba145d88655.body
+page,mobile viewport,pass,https://incubrix.com/team,"width=device-width, initial-scale=1.0",raw/8ba145d88655.body
+page,html lang,pass,https://incubrix.com/team,en,raw/8ba145d88655.body
+page,exactly one H1,pass,https://incubrix.com/team,1 H1: ['Meet the team building the future of creator operations'],raw/8ba145d88655.body
+page,Open Graph title/description/image,pass,https://incubrix.com/team,"has og:description, og:image, og:title, og:type, og:url",raw/8ba145d88655.body
+page,structured data (JSON-LD),warn,https://incubrix.com/team,types: none,raw/8ba145d88655.body
+page,images have alt text,pass,https://incubrix.com/team,0 of 4 images without alt,raw/8ba145d88655.body
+page,content readable without JavaScript,pass,https://incubrix.com/team,2022 characters of text in the raw HTML; 2050 bytes of inline script,raw/8ba145d88655.body
+page,compressed response,pass,https://incubrix.com/team,br,raw/8ba145d88655.body
+page,"title present, 15-60 characters",pass,https://incubrix.com/privacy,25 chars: 'Privacy Policy | IncuBrix',raw/3d1de53a59e7.body
+page,meta description 70-160 characters,pass,https://incubrix.com/privacy,"80 chars: 'How IncuBrix collects, uses, and protects your data. Last updated 24 March 2026.'",raw/3d1de53a59e7.body
+page,canonical link,pass,https://incubrix.com/privacy,['https://incubrix.com/privacy'],raw/3d1de53a59e7.body
+page,not blocked by noindex,pass,https://incubrix.com/privacy,no robots meta,raw/3d1de53a59e7.body
+page,mobile viewport,pass,https://incubrix.com/privacy,"width=device-width, initial-scale=1.0",raw/3d1de53a59e7.body
+page,html lang,pass,https://incubrix.com/privacy,en,raw/3d1de53a59e7.body
+page,exactly one H1,pass,https://incubrix.com/privacy,1 H1: ['Privacy Policy'],raw/3d1de53a59e7.body
+page,Open Graph title/description/image,pass,https://incubrix.com/privacy,"has og:description, og:image, og:title, og:type, og:url",raw/3d1de53a59e7.body
+page,structured data (JSON-LD),warn,https://incubrix.com/privacy,types: none,raw/3d1de53a59e7.body
+page,images have alt text,pass,https://incubrix.com/privacy,0 of 2 images without alt,raw/3d1de53a59e7.body
+page,content readable without JavaScript,pass,https://incubrix.com/privacy,17012 characters of text in the raw HTML; 2050 bytes of inline script,raw/3d1de53a59e7.body
+page,compressed response,pass,https://incubrix.com/privacy,br,raw/3d1de53a59e7.body
+page,"title present, 15-60 characters",pass,https://incubrix.com/terms,27 chars: 'Terms of Service | IncuBrix',raw/bf1890763b23.body
+page,meta description 70-160 characters,pass,https://incubrix.com/terms,95 chars: 'The agreement between IncuBrix Pte. Ltd. and users of the platform. Last updated 24 March 2026.',raw/bf1890763b23.body
+page,canonical link,pass,https://incubrix.com/terms,['https://incubrix.com/terms'],raw/bf1890763b23.body
+page,not blocked by noindex,pass,https://incubrix.com/terms,no robots meta,raw/bf1890763b23.body
+page,mobile viewport,pass,https://incubrix.com/terms,"width=device-width, initial-scale=1.0",raw/bf1890763b23.body
+page,html lang,pass,https://incubrix.com/terms,en,raw/bf1890763b23.body
+page,exactly one H1,pass,https://incubrix.com/terms,1 H1: ['Terms of Service'],raw/bf1890763b23.body
+page,Open Graph title/description/image,pass,https://incubrix.com/terms,"has og:description, og:image, og:title, og:type, og:url",raw/bf1890763b23.body
+page,structured data (JSON-LD),warn,https://incubrix.com/terms,types: none,raw/bf1890763b23.body
+page,images have alt text,pass,https://incubrix.com/terms,0 of 2 images without alt,raw/bf1890763b23.body
+page,content readable without JavaScript,pass,https://incubrix.com/terms,14781 characters of text in the raw HTML; 2050 bytes of inline script,raw/bf1890763b23.body
+page,compressed response,pass,https://incubrix.com/terms,br,raw/bf1890763b23.body
+page,"title present, 15-60 characters",pass,https://incubrix.com/manifesto,26 chars: 'What we believe — IncuBrix',raw/a9635d34a455.body
+page,meta description 70-160 characters,pass,https://incubrix.com/manifesto,"110 chars: 'A short letter from the people building IncuBrix. Five beliefs about creators, their hours, and their Sundays.'",raw/a9635d34a455.body
+page,canonical link,pass,https://incubrix.com/manifesto,['https://incubrix.com/manifesto'],raw/a9635d34a455.body
+page,not blocked by noindex,pass,https://incubrix.com/manifesto,no robots meta,raw/a9635d34a455.body
+page,mobile viewport,pass,https://incubrix.com/manifesto,"width=device-width, initial-scale=1.0",raw/a9635d34a455.body
+page,html lang,pass,https://incubrix.com/manifesto,en,raw/a9635d34a455.body
+page,exactly one H1,pass,https://incubrix.com/manifesto,1 H1: [''],raw/a9635d34a455.body
+page,Open Graph title/description/image,pass,https://incubrix.com/manifesto,"has og:description, og:image, og:title, og:type, og:url",raw/a9635d34a455.body
+page,structured data (JSON-LD),warn,https://incubrix.com/manifesto,types: none,raw/a9635d34a455.body
+page,images have alt text,pass,https://incubrix.com/manifesto,0 of 0 images without alt,raw/a9635d34a455.body
+page,content readable without JavaScript,pass,https://incubrix.com/manifesto,2993 characters of text in the raw HTML; 10631 bytes of inline script,raw/a9635d34a455.body
+page,compressed response,pass,https://incubrix.com/manifesto,br,raw/a9635d34a455.body
+page,"title present, 15-60 characters",pass,https://incubrix.com/careers,"54 chars: 'Careers | IncuBrix, Build the Creator Operating System'",raw/acd4521c8c2a.body
+page,meta description 70-160 characters,pass,https://incubrix.com/careers,"141 chars: 'Join the team building the Creator Operating System. Open engineering roles, a creator-obsessed culture, and a mission to end The Second Job.'",raw/acd4521c8c2a.body
+page,canonical link,pass,https://incubrix.com/careers,['https://incubrix.com/careers'],raw/acd4521c8c2a.body
+page,not blocked by noindex,pass,https://incubrix.com/careers,no robots meta,raw/acd4521c8c2a.body
+page,mobile viewport,pass,https://incubrix.com/careers,"width=device-width, initial-scale=1.0",raw/acd4521c8c2a.body
+page,html lang,pass,https://incubrix.com/careers,en,raw/acd4521c8c2a.body
+page,exactly one H1,pass,https://incubrix.com/careers,1 H1: ['Build the operating system the creator economy runs on.'],raw/acd4521c8c2a.body
+page,Open Graph title/description/image,pass,https://incubrix.com/careers,"has og:description, og:image, og:title, og:type, og:url",raw/acd4521c8c2a.body
+page,structured data (JSON-LD),warn,https://incubrix.com/careers,types: none,raw/acd4521c8c2a.body
+page,images have alt text,pass,https://incubrix.com/careers,0 of 2 images without alt,raw/acd4521c8c2a.body
+page,content readable without JavaScript,pass,https://incubrix.com/careers,4497 characters of text in the raw HTML; 5258 bytes of inline script,raw/acd4521c8c2a.body
+page,compressed response,pass,https://incubrix.com/careers,br,raw/acd4521c8c2a.body
