@@ -9,11 +9,11 @@ primary_query: "descript alternatives"
 schema: [Article, FAQPage, BreadcrumbList]
 date_published: "2026-11-23"
 claims_to_verify:
-  - "IncuBrix: remove a sentence from the transcript and it is cut from the video"
-  - "IncuBrix: AI clips, captions, posting to YouTube, Instagram, LinkedIn and Spotify"
-  - "IncuBrix Free plan: 300 credits/month; paid from $10/month (pricing)"
-  - "Descript prices and limits: reopen descript.com/pricing on publication day"
-  - "CapCut, DaVinci Resolve and Riverside descriptions and free-plan status: reopen each vendor page on publication day"
+  - "[x] Titled, scored AI clips; captions; publishing platforms (output/evidence/claims/02-clips-review-3-clips.png, 11-publishing-platforms.png, 09-captions-panel-word-highlight.png)"
+  - "[x] Free plan 300 credits/month; Starter $10/month (output/evidence/claims/21-plan-billing.png)"
+  - "[~] Transcript Delete cuts the video (selection and Delete prompt seen; cut not tested) (output/evidence/claims/08-transcript-select-8-words.png)"
+  - "[ ] Descript prices and limits: reopen descript.com/pricing on publication day"
+  - "[ ] CapCut, DaVinci Resolve and Riverside descriptions and free-plan status: reopen each vendor page on publication day"
 ---
 
 # Descript Alternatives in 2026: Which Tool Fits Your Use Case
@@ -39,7 +39,7 @@ Prices change often. Descript figures are as listed on [descript.com/pricing](ht
 ## Pick by use case
 
 ### "I edit long interviews and want to cut by deleting text"
-Descript and IncuBrix both let you edit video by editing its transcript: delete a sentence and it disappears from the video. Descript has more depth for audio work (recording and audio cleanup). IncuBrix goes further after the edit: AI picks the best moments as clips, adds word-by-word captions, and posts to YouTube, Instagram, LinkedIn and Spotify from one screen.
+Descript and IncuBrix both let you edit video by editing its transcript: delete a sentence and it disappears from the video. Descript has more depth for audio work (recording and audio cleanup). IncuBrix goes further after the edit: AI picks the best moments as titled, scored clips, you can switch on word-by-word captions, and you can post to YouTube, Instagram, LinkedIn and other connected platforms from one screen, with full episodes sent to Spotify and Apple Podcasts through an RSS feed.
 
 ### "I need short clips for social media, fast"
 Look for a tool that finds highlights automatically, reframes to 9:16 and adds captions. IncuBrix, OpusClip and Riverside's clip tools all do this (see [OpusClip alternatives](opusclip-alternatives)).

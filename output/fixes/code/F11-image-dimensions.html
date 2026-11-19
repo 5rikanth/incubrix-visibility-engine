@@ -5,3 +5,16 @@
 <img src="/assets/incubrix-logo.jpg" alt="IncuBrix logo" loading="lazy">
 <!-- after (use the file's real pixel size) -->
 <img src="/assets/incubrix-logo.jpg" alt="IncuBrix logo" width="160" height="40">
+
+<!-- Page weight (PageSpeed Insights, 18 Nov 2026, output/evidence/pagespeed/): the homepage transfers about 86 MB
+     (88,459 KiB) on desktop, mobile LCP is 4.0 s in the lab, and the field Core Web Vitals assessment fails on LCP.
+     Along with width/height, serve images at display size in a modern format and keep the hero light: -->
+<picture>
+  <source type="image/avif" srcset="/assets/hero-800.avif 800w, /assets/hero-1600.avif 1600w" sizes="(max-width: 800px) 100vw, 800px">
+  <source type="image/webp" srcset="/assets/hero-800.webp 800w, /assets/hero-1600.webp 1600w" sizes="(max-width: 800px) 100vw, 800px">
+  <img src="/assets/hero-1600.jpg" alt="IncuBrix Creator Studio" width="1600" height="900" fetchpriority="high">
+</picture>
+<!-- Background or hero videos: use a poster image and preload="none", and start playback after load. -->
+<video poster="/assets/hero-poster.webp" preload="none" muted playsinline loop width="1280" height="720">
+  <source src="/assets/hero-720p.mp4" type="video/mp4">
+</video>

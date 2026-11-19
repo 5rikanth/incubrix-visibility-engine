@@ -9,9 +9,11 @@ primary_query: "how to make my own ai avatar for videos"
 schema: [Article, FAQPage, BreadcrumbList]
 date_published: "2026-11-23"
 claims_to_verify:
-  - "IncuBrix: 'A digital avatar delivers scripts you never filmed' / 'lip-synced talking-head version of you for any script' (homepage)"
-  - "IncuBrix pricing page lists 'Avatar videos' on every plan including Free (300 credits/month) - confirm how many credits one avatar video uses"
-  - "IncuBrix: what footage and consent step avatar creation requires (check in product)"
+  - "[x] Avatar videos on paid plans only (Starter $10+); Free ✗ in the app (output/evidence/claims/21-plan-billing.png)"
+  - "[x] Avatar ≈5–12 credits/s; avatar photo setup ≈150 credits once (output/evidence/claims/23-credit-costs-voice-media-1.png)"
+  - "[x] Free-plan AI Video Producer offers no avatar step (output/evidence/claims/18-ai-video-producer-settings.png, 19-ai-video-producer-avatar-request.png)"
+  - "[ ] Avatar output quality, footage and consent step: not tested (needs a paid plan); not claimed"
+  - "[x] Website pricing agrees: the Free card marks Avatar videos as not included (li class=no)"
 ---
 
 # How to Make an AI Avatar Video of Yourself (and When to Use One)
@@ -33,7 +35,7 @@ To make an AI avatar of yourself, record a short, well-lit video of you talking 
 4. **Generate and review.** Watch for lip-sync errors, odd gestures and mispronounced names.
 5. **Add captions and publish**, with the AI disclosure where required.
 
-In IncuBrix, a digital avatar delivers scripts you never filmed: a lip-synced talking-head version of you for any script. The [pricing page](https://incubrix.com/pricing) lists avatar videos on every plan, including the Free plan.
+IncuBrix offers avatar videos on its paid plans, from Starter at $10 a month (1,000 credits); in the app, the Free plan does not include them. The app's credit guide puts avatar video at roughly 5 to 12 credits per second, plus about 150 credits once to set up an avatar from a photo, so a 30-second avatar video costs roughly 150 to 360 credits. Test one short script before making a series.
 
 ## When an avatar helps, and when it does not
 
@@ -58,7 +60,7 @@ Never create an avatar of another person without their explicit, written permiss
 Record a short clip of yourself talking to camera, upload it to an avatar tool, confirm it is you, then type scripts for the avatar to say.
 
 **Is there a free AI avatar generator?**
-Some tools, including IncuBrix, include avatar videos on a free plan with monthly limits. Check how many videos the free allowance covers.
+Some tools offer a few free avatar minutes; others, including IncuBrix, keep avatar videos on paid plans. Compare the cost per second of avatar video, not just the plan price, and test a 30-second script first.
 
 **What is the best AI avatar video generator?**
 The best one is the one whose avatar of you passes a close look: test lip-sync, gestures and voice on a 30-second script before committing. Also compare consent controls and how your footage is stored.

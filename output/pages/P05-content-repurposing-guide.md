@@ -9,9 +9,9 @@ primary_query: "how to repurpose content"
 schema: [Article, FAQPage, BreadcrumbList]
 date_published: "2026-11-23"
 claims_to_verify:
-  - "IncuBrix: clips from a long video, captions, voice-cloned narration fixes"
-  - "IncuBrix: 'Input your idea or content and let the platform transform it into multiple formats' (how-it-works.html), including LinkedIn posts and newsletter content"
-  - "IncuBrix: post to YouTube, Instagram, LinkedIn and Spotify from one screen"
+  - "[x] AI clips, captions (output/evidence/claims/01-upload-ai-clips-producer.png, 09-captions-panel-word-highlight.png)"
+  - "[x] AI post text per platform in the publish step (output/evidence/claims/12-publish-step3-generating-post-captions.png)"
+  - "[x] Platforms and RSS podcast distribution (output/evidence/claims/11-publishing-platforms.png, 13-publish-rss-feed-spotify.png)"
 ---
 
 # Content Repurposing: What It Is and a Workflow to Turn One Video Into 10 Posts
@@ -49,7 +49,7 @@ That is 10 or more pieces from one recording, each made for its channel.
 
 ## Doing it with IncuBrix
 
-IncuBrix is built around this workflow. You upload one recording, the AI pulls the best moments into clips, you adjust each clip by editing its transcript, and you add captions. You can also turn the content into other formats such as LinkedIn posts, then publish to YouTube, Instagram, LinkedIn and Spotify from one screen.
+IncuBrix is built around this workflow. You upload one recording, the AI pulls the best moments into clips, you adjust each clip by editing its transcript, and you add captions. When you publish, IncuBrix writes post text for each platform with AI, and you can post to YouTube, Instagram, LinkedIn and other connected platforms from one screen, with the full episode going to Spotify and Apple Podcasts through an RSS feed.
 
 ## FAQ
 

@@ -9,10 +9,10 @@ primary_query: "opus clip alternative"
 schema: [Article, FAQPage, BreadcrumbList]
 date_published: "2026-11-23"
 claims_to_verify:
-  - "IncuBrix: AI cuts an uploaded video into ready-to-post clips; clips editable by transcript"
-  - "IncuBrix: free-plan exports with or without watermark (not stated on incubrix.com; check in product)"
-  - "IncuBrix: caption languages available today (100+ languages is marked 'coming soon' on the homepage)"
-  - "OpusClip plan details: reopen opus.pro/pricing on publication day"
+  - "[x] No watermark on a Free-plan export, 1080×1920 (output/evidence/claims/06-rendered-clip-frames.png)"
+  - "[x] Captions and publishing platforms (output/evidence/claims/11-publishing-platforms.png, 09-captions-panel-word-highlight.png)"
+  - "[ ] Caption languages: not claimed (100+ languages is 'coming soon' on the homepage)"
+  - "[ ] OpusClip plan details: reopen opus.pro/pricing on publication day"
 ---
 
 # OpusClip Alternatives: How to Choose an AI Clipping Tool
@@ -38,7 +38,7 @@ OpusClip turns long videos into short captioned clips. As of November 2026 its p
 
 ## Alternatives by reason for leaving
 
-**"I want to fine-tune clips, not just accept them."** IncuBrix lets you edit a clip by editing its transcript: delete a sentence and it is cut from the video. You can then add word-by-word captions and post to YouTube, Instagram, LinkedIn and Spotify from one screen. Descript also edits by transcript, with stronger audio tools.
+**"I want to fine-tune clips, not just accept them."** IncuBrix lets you edit a clip by editing its transcript: delete a sentence and it is cut from the video. You can then switch on word-by-word captions and post to YouTube, Instagram, LinkedIn and other connected platforms from one screen. In our test on the Free plan (19 November 2026), the exported 1080×1920 clip had no watermark. Descript also edits by transcript, with stronger audio tools.
 
 **"I need clips in Hindi or another language."** Test any tool with a 2-minute sample of your own audio before you commit, and check caption accuracy by hand. Language lists on marketing pages do not tell you how well a tool handles your accent or Hinglish.
 

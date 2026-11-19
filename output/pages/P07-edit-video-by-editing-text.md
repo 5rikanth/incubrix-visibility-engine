@@ -9,8 +9,9 @@ primary_query: "edit video by editing text"
 schema: [Article, FAQPage, BreadcrumbList]
 date_published: "2026-11-23"
 claims_to_verify:
-  - "IncuBrix: 'Edit video like you edit text. Remove a sentence from the transcript and it's cut from the video.'"
-  - "IncuBrix: type narration to fix lines with your cloned voice ('Record once, narrate forever')"
+  - "[~] Select transcript text → timeline highlight → Delete (cut not tested) (output/evidence/claims/08-transcript-select-8-words.png)"
+  - "[x] Voice clone exists: ≥30 s sample (output/evidence/claims/15-clone-voice-requirements-consent.png)"
+  - "[ ] Typing replacement narration into an existing video: not tested; wording kept general"
 ---
 
 # Text-Based Video Editing: How to Edit a Video by Editing Its Transcript
@@ -46,7 +47,7 @@ Use text editing for the rough cut of anything spoken; switch to a timeline edit
 
 ## In IncuBrix
 
-In IncuBrix you edit video like you edit text: remove a sentence from the transcript and it is cut from the video. If a line was misspoken, you can type the corrected sentence and have it narrated in your cloned voice instead of re-recording. Then IncuBrix can pull the best moments into clips, add captions and post them. See [Clone your voice for video](clone-your-voice-for-video) for the consent and disclosure rules.
+In IncuBrix you edit video like you edit text: select a sentence in the transcript, the matching part of the timeline is highlighted, and pressing Delete removes it. IncuBrix also lets you clone your voice (from at least 30 seconds of audio) for AI narration, so a misspoken line can be replaced without re-recording. Then IncuBrix can pull the best moments into clips, add captions and post them. See [Clone your voice for video](clone-your-voice-for-video) for the consent and disclosure rules.
 
 ## Limits to know
 

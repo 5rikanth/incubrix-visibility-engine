@@ -9,9 +9,9 @@ primary_query: "how to add subtitles to a video"
 schema: [Article, FAQPage, BreadcrumbList]
 date_published: "2026-11-23"
 claims_to_verify:
-  - "IncuBrix: word-by-word captions in your fonts and colours (homepage 'Captions')"
-  - "IncuBrix: caption file export (SRT/VTT) - not stated on incubrix.com; check in product, otherwise remove that sentence"
-  - "Translation into 100+ languages is 'coming soon' on the homepage: do not claim it"
+  - "[x] Captions panel with Word Highlight, off by default (output/evidence/claims/09-captions-panel-word-highlight.png)"
+  - "[x] Transcript download as SRT, VTT and TXT (output/evidence/claims/07-editor-transcript-srt-vtt-export.png)"
+  - "[x] Translation into 100+ languages not claimed ('coming soon' on the homepage)"
 ---
 
 # How to Add Captions or Subtitles to a Video (Free and Automatic Options)
@@ -48,7 +48,7 @@ Steps: export the transcript as SRT from your editor, open YouTube Studio > Subt
 
 On short vertical clips, large captions in the centre of the frame keep viewers with the sound off following along. Keep lines short (one or two lines), use high contrast, and keep text out of the bottom area where platform buttons and descriptions cover the video.
 
-In IncuBrix, captions are added word by word in your own fonts and colours as part of making each clip, so every version you post already has them.
+In IncuBrix, open a clip in the editor and use the Captions panel: switch captions on (they are off by default), choose a font preset, size, position and colour, and use Word Highlight for word-by-word captions. You can also download the transcript as an SRT, VTT or TXT file to upload to YouTube.
 
 ## Accessibility checklist
 

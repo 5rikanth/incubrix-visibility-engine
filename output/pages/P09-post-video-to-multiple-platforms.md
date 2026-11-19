@@ -9,10 +9,11 @@ primary_query: "post one video to multiple platforms"
 schema: [Article, FAQPage, BreadcrumbList]
 date_published: "2026-11-23"
 claims_to_verify:
-  - "IncuBrix: posts to YouTube, Instagram, LinkedIn and Spotify from one screen (FAQ); homepage also lists Bluesky - confirm which are live"
-  - "IncuBrix: resizes, captions and formats each version for its platform"
-  - "IncuBrix: scheduling - homepage says 'Schedules and posts', how-it-works says scheduling is 'Soon to be available'; confirm before mentioning scheduling"
-  - "TikTok is on IncuBrix's roadmap (FAQ), not live: do not claim TikTok posting"
+  - "[x] Operational: YouTube, Instagram, LinkedIn, Facebook, Pinterest, Bluesky, Tumblr and Dailymotion (output/evidence/claims/11-publishing-platforms.png)"
+  - "[x] Threads limited testing; TikTok test mode, private posts only (output/evidence/claims/11-publishing-platforms.png)"
+  - "[x] Spotify/Apple Podcasts via IncuBrix-hosted RSS feed (output/evidence/claims/13-publish-rss-feed-spotify.png)"
+  - "[x] AI post text per platform (output/evidence/claims/12-publish-step3-generating-post-captions.png)"
+  - "[x] No scheduling option seen in the publish flow: no scheduling claim"
 ---
 
 # How to Post One Video to YouTube, Instagram, LinkedIn and Spotify at Once
@@ -39,7 +40,7 @@ To post one video to several platforms at once, first make a version for each pl
 
 ## Using IncuBrix
 
-IncuBrix posts to YouTube, Instagram, LinkedIn and Spotify from one screen, and it resizes, captions and formats each version for its platform, so you do not export and re-upload files for each account. TikTok is on IncuBrix's roadmap and not available yet; for TikTok, use TikTok's own app or TikTok Studio.
+IncuBrix's publish screen lists YouTube, Instagram, LinkedIn, Facebook, Pinterest, Bluesky, Tumblr and Dailymotion as operational, and it writes post text for each platform with AI, so you do not re-upload and re-write for each account. Spotify, Apple Podcasts and other podcast apps are reached through an IncuBrix-hosted RSS feed rather than a direct upload. As of 19 November 2026, Threads is in limited testing and TikTok is in test mode with private posts only, so for TikTok use TikTok's own app or TikTok Studio. We did not see a scheduling option, so post at the time you want the video to go live, or schedule in each platform's own tool.
 
 ## Mistakes to avoid
 

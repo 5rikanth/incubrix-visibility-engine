@@ -214,8 +214,10 @@ def build(src: Path, site: str = "https://incubrix.com") -> Path:
               "Results Test (paste each HTML file in code mode); results are in `validation/`.", "",
               "| Page | Check | Result | Detail |", "|---|---|---|---|"]
     claims = ["# Product claims to verify in IncuBrix before publishing", "",
-              "Each line is a claim one of the pages makes. Tick it only after checking it in the product (screenshot "
-              "into `output/pages/validation/claims/`). Remove or reword any claim that fails.", ""]
+              "Each line is a claim one of the pages makes. [x] = checked in the product (screenshot in "
+              "`output/evidence/claims/`, notes in its FINDINGS.md), [~] = partly checked, [ ] = still open or "
+              "deliberately not claimed. Remove or reword any claim that fails.", ""]
+    tally = {"[x]": 0, "[~]": 0, "[ ]": 0}
     all_ok = True
     for p, meta, body in pages:
         items = jsonld(meta, body, site)
@@ -226,7 +228,11 @@ def build(src: Path, site: str = "https://incubrix.com") -> Path:
             all_ok &= ok
             report.append(f"| {meta['id']} | {name} | {'pass' if ok else '**FAIL**'} | {detail} |")
         claims.append(f"## {meta['id']}: {meta['title']}")
-        claims += [f"- [ ] {c}" for c in meta.get("claims_to_verify", [])] + [""]
+        for c in meta.get("claims_to_verify", []):
+            mark, text = (c[:3], c[4:]) if c[:3] in tally else ("[ ]", c)
+            tally[mark] += 1
+            claims.append(f"- {mark} {text}")
+        claims.append("")
         try:
             (out_dir / (Path(meta["slug"]).name + ".html")).write_text(render_html(meta, body, items, site), encoding="utf-8")
             (out_dir / (Path(meta["slug"]).stem + ".jsonld.json")).write_text(
@@ -236,5 +242,7 @@ def build(src: Path, site: str = "https://incubrix.com") -> Path:
     report.insert(3, f"**Overall: {'all checks pass' if all_ok else 'some checks fail'}** ({len(pages)} pages)")
     report.insert(4, "")
     (src / "checks.md").write_text("\n".join(report) + "\n", encoding="utf-8")
+    claims.insert(3, "")
+    claims.insert(4, f"**Status:** {tally['[x]']} verified, {tally['[~]']} partly verified, {tally['[ ]']} open or not claimed.")
     (src / "claims_to_verify.md").write_text("\n".join(claims) + "\n", encoding="utf-8")
     return src / "checks.md"

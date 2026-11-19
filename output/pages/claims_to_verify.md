@@ -1,56 +1,66 @@
 # Product claims to verify in IncuBrix before publishing
 
-Each line is a claim one of the pages makes. Tick it only after checking it in the product (screenshot into `output/pages/validation/claims/`). Remove or reword any claim that fails.
+Each line is a claim one of the pages makes. [x] = checked in the product (screenshot in `output/evidence/claims/`, notes in its FINDINGS.md), [~] = partly checked, [ ] = still open or deliberately not claimed. Remove or reword any claim that fails.
+
+**Status:** 31 verified, 3 partly verified, 6 open or not claimed.
 
 ## P01: How to Turn a Podcast Episode Into Short Video Clips
-- [ ] IncuBrix AI cuts an uploaded long video into ready-to-post clips (homepage: 'Long video, best moments')
-- [ ] IncuBrix adds word-by-word captions in your fonts and colours (homepage: 'Captions')
-- [ ] IncuBrix publishes to YouTube, Instagram and Spotify from one screen (homepage 'Content Publishing'; FAQ lists YouTube, Instagram, LinkedIn, Spotify)
+- [x] AI cuts an uploaded long video into titled, scored clips (output/evidence/claims/01-upload-ai-clips-producer.png, 02-clips-review-3-clips.png)
+- [x] Captions panel: font preset, size, position, colour, Word Highlight; off by default (output/evidence/claims/09-captions-panel-word-highlight.png)
+- [x] Publish screen: 8 operational platforms; Spotify/Apple Podcasts via IncuBrix RSS feed (output/evidence/claims/11-publishing-platforms.png, 13-publish-rss-feed-spotify.png)
+- [x] Free plan 300 credits/month; clips ≈3 credits per minute of source (output/evidence/claims/21-plan-billing.png, 23-credit-costs-voice-media-1.png)
+- [~] Transcript selection highlights the timeline and offers Delete; the cut itself was not tested (output/evidence/claims/08-transcript-select-8-words.png)
 
 ## P02: How to Turn a Long Video Into YouTube Shorts (With or Without AI)
-- [ ] IncuBrix AI cuts an uploaded long video into ready-to-post clips
-- [ ] IncuBrix resizes, captions and formats each version for its platform
-- [ ] IncuBrix posts to YouTube from one screen
+- [x] AI clips from an uploaded long video (output/evidence/claims/01-upload-ai-clips-producer.png)
+- [x] Export is 1080×1920 vertical (output/evidence/claims/06-rendered-clip-frames.png)
+- [x] Captions switched on in the editor (output/evidence/claims/09-captions-panel-word-highlight.png)
+- [x] YouTube listed as operational (output/evidence/claims/11-publishing-platforms.png)
 
 ## P03: Descript Alternatives in 2026: Which Tool Fits Your Use Case
-- [ ] IncuBrix: remove a sentence from the transcript and it is cut from the video
-- [ ] IncuBrix: AI clips, captions, posting to YouTube, Instagram, LinkedIn and Spotify
-- [ ] IncuBrix Free plan: 300 credits/month; paid from $10/month (pricing)
+- [x] Titled, scored AI clips; captions; publishing platforms (output/evidence/claims/02-clips-review-3-clips.png, 11-publishing-platforms.png, 09-captions-panel-word-highlight.png)
+- [x] Free plan 300 credits/month; Starter $10/month (output/evidence/claims/21-plan-billing.png)
+- [~] Transcript Delete cuts the video (selection and Delete prompt seen; cut not tested) (output/evidence/claims/08-transcript-select-8-words.png)
 - [ ] Descript prices and limits: reopen descript.com/pricing on publication day
 - [ ] CapCut, DaVinci Resolve and Riverside descriptions and free-plan status: reopen each vendor page on publication day
 
 ## P04: OpusClip Alternatives: How to Choose an AI Clipping Tool
-- [ ] IncuBrix: AI cuts an uploaded video into ready-to-post clips; clips editable by transcript
-- [ ] IncuBrix: free-plan exports with or without watermark (not stated on incubrix.com; check in product)
-- [ ] IncuBrix: caption languages available today (100+ languages is marked 'coming soon' on the homepage)
+- [x] No watermark on a Free-plan export, 1080×1920 (output/evidence/claims/06-rendered-clip-frames.png)
+- [x] Captions and publishing platforms (output/evidence/claims/11-publishing-platforms.png, 09-captions-panel-word-highlight.png)
+- [ ] Caption languages: not claimed (100+ languages is 'coming soon' on the homepage)
 - [ ] OpusClip plan details: reopen opus.pro/pricing on publication day
 
 ## P05: Content Repurposing: What It Is and a Workflow to Turn One Video Into 10 Posts
-- [ ] IncuBrix: clips from a long video, captions, voice-cloned narration fixes
-- [ ] IncuBrix: 'Input your idea or content and let the platform transform it into multiple formats' (how-it-works.html), including LinkedIn posts and newsletter content
-- [ ] IncuBrix: post to YouTube, Instagram, LinkedIn and Spotify from one screen
+- [x] AI clips, captions (output/evidence/claims/01-upload-ai-clips-producer.png, 09-captions-panel-word-highlight.png)
+- [x] AI post text per platform in the publish step (output/evidence/claims/12-publish-step3-generating-post-captions.png)
+- [x] Platforms and RSS podcast distribution (output/evidence/claims/11-publishing-platforms.png, 13-publish-rss-feed-spotify.png)
 
 ## P06: How to Add Captions or Subtitles to a Video (Free and Automatic Options)
-- [ ] IncuBrix: word-by-word captions in your fonts and colours (homepage 'Captions')
-- [ ] IncuBrix: caption file export (SRT/VTT) - not stated on incubrix.com; check in product, otherwise remove that sentence
-- [ ] Translation into 100+ languages is 'coming soon' on the homepage: do not claim it
+- [x] Captions panel with Word Highlight, off by default (output/evidence/claims/09-captions-panel-word-highlight.png)
+- [x] Transcript download as SRT, VTT and TXT (output/evidence/claims/07-editor-transcript-srt-vtt-export.png)
+- [x] Translation into 100+ languages not claimed ('coming soon' on the homepage)
 
 ## P07: Text-Based Video Editing: How to Edit a Video by Editing Its Transcript
-- [ ] IncuBrix: 'Edit video like you edit text. Remove a sentence from the transcript and it's cut from the video.'
-- [ ] IncuBrix: type narration to fix lines with your cloned voice ('Record once, narrate forever')
+- [~] Select transcript text → timeline highlight → Delete (cut not tested) (output/evidence/claims/08-transcript-select-8-words.png)
+- [x] Voice clone exists: ≥30 s sample (output/evidence/claims/15-clone-voice-requirements-consent.png)
+- [ ] Typing replacement narration into an existing video: not tested; wording kept general
 
 ## P08: How to Clone Your Own Voice for Video Narration (and Stay Within YouTube's Rules)
-- [ ] IncuBrix: 'Record once, narrate forever: clone your voice and type narration to fix lines' (homepage)
-- [ ] IncuBrix: what consent or voice-verification step the product requires before cloning (not stated on incubrix.com; check in product and quote it)
+- [x] Sample: MP3/WAV, ≥30 s, ≤10 MB, one speaker; upload, record or URL (output/evidence/claims/15-clone-voice-requirements-consent.png)
+- [x] Consent checkbox wording (output/evidence/claims/15-clone-voice-requirements-consent.png)
+- [x] Voiceover ≈1.7–8.7 credits/min (output/evidence/claims/23-credit-costs-voice-media-1.png)
 
 ## P09: How to Post One Video to YouTube, Instagram, LinkedIn and Spotify at Once
-- [ ] IncuBrix: posts to YouTube, Instagram, LinkedIn and Spotify from one screen (FAQ); homepage also lists Bluesky - confirm which are live
-- [ ] IncuBrix: resizes, captions and formats each version for its platform
-- [ ] IncuBrix: scheduling - homepage says 'Schedules and posts', how-it-works says scheduling is 'Soon to be available'; confirm before mentioning scheduling
-- [ ] TikTok is on IncuBrix's roadmap (FAQ), not live: do not claim TikTok posting
+- [x] Operational: YouTube, Instagram, LinkedIn, Facebook, Pinterest, Bluesky, Tumblr and Dailymotion (output/evidence/claims/11-publishing-platforms.png)
+- [x] Threads limited testing; TikTok test mode, private posts only (output/evidence/claims/11-publishing-platforms.png)
+- [x] Spotify/Apple Podcasts via IncuBrix-hosted RSS feed (output/evidence/claims/13-publish-rss-feed-spotify.png)
+- [x] AI post text per platform (output/evidence/claims/12-publish-step3-generating-post-captions.png)
+- [x] No scheduling option seen in the publish flow: no scheduling claim
 
 ## P10: How to Make an AI Avatar Video of Yourself (and When to Use One)
-- [ ] IncuBrix: 'A digital avatar delivers scripts you never filmed' / 'lip-synced talking-head version of you for any script' (homepage)
-- [ ] IncuBrix pricing page lists 'Avatar videos' on every plan including Free (300 credits/month) - confirm how many credits one avatar video uses
-- [ ] IncuBrix: what footage and consent step avatar creation requires (check in product)
+- [x] Avatar videos on paid plans only (Starter $10+); Free ✗ in the app (output/evidence/claims/21-plan-billing.png)
+- [x] Avatar ≈5–12 credits/s; avatar photo setup ≈150 credits once (output/evidence/claims/23-credit-costs-voice-media-1.png)
+- [x] Free-plan AI Video Producer offers no avatar step (output/evidence/claims/18-ai-video-producer-settings.png, 19-ai-video-producer-avatar-request.png)
+- [ ] Avatar output quality, footage and consent step: not tested (needs a paid plan); not claimed
+- [x] Website pricing agrees: the Free card marks Avatar videos as not included (li class=no)
 

@@ -9,8 +9,9 @@ primary_query: "how to clone my voice for video"
 schema: [Article, FAQPage, BreadcrumbList]
 date_published: "2026-11-23"
 claims_to_verify:
-  - "IncuBrix: 'Record once, narrate forever: clone your voice and type narration to fix lines' (homepage)"
-  - "IncuBrix: what consent or voice-verification step the product requires before cloning (not stated on incubrix.com; check in product and quote it)"
+  - "[x] Sample: MP3/WAV, ≥30 s, ≤10 MB, one speaker; upload, record or URL (output/evidence/claims/15-clone-voice-requirements-consent.png)"
+  - "[x] Consent checkbox wording (output/evidence/claims/15-clone-voice-requirements-consent.png)"
+  - "[x] Voiceover ≈1.7–8.7 credits/min (output/evidence/claims/23-credit-costs-voice-media-1.png)"
 ---
 
 # How to Clone Your Own Voice for Video Narration (and Stay Within YouTube's Rules)
@@ -37,7 +38,7 @@ To clone your own voice, record a few minutes of clean speech, upload it to a vo
 - Narrating explainers or tutorials from a script.
 - Keeping a consistent narrator across a series.
 
-In IncuBrix, you record once and can then type narration to fix or add lines in your cloned voice, inside the same editor where you edit the video by its transcript ([Edit video by editing text](edit-video-by-editing-text)).
+In IncuBrix, you upload, record or link a sample of one speaker (MP3 or WAV, at least 30 seconds, up to 10 MB) and tick a consent box confirming you have the rights to the voice and consent to AI cloning. You can then type narration in that voice; voiceover costs roughly 1.7 to 8.7 credits per minute, depending on the voice. See [Edit video by editing text](edit-video-by-editing-text) for fixing lines in a transcript.
 
 ## YouTube's rules on AI voices
 

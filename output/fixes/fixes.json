@@ -161,13 +161,13 @@
  {
   "fix_id": "F11",
   "page_url": "https://incubrix.com/",
-  "problem": "None of the 14 homepage images has width and height attributes (same on about, waitlist, pricing, team, careers), which causes layout shift.",
+  "problem": "None of the 14 homepage images has width and height attributes (same on about, waitlist, pricing, team, careers), which causes layout shift. PageSpeed Insights: homepage about 86 MB on desktop, mobile lab LCP 4.0 s, field CWV failing on LCP.",
   "evidence_check": {
    "url": "https://incubrix.com/",
    "pattern": "<img(?![^>]*width=)[^>]*>",
    "expect": "present"
   },
-  "fix_summary": "Add real width and height to every <img>; do not lazy-load the first visible image.",
+  "fix_summary": "Add real width and height to every <img>; do not lazy-load the first visible image; serve images at display size as AVIF/WebP and keep hero media light.",
   "code_file": "code/F11-image-dimensions.html",
   "kind": "html",
   "wrap": "body",
@@ -215,7 +215,7 @@
    "pattern": "Bluesky",
    "expect": "present"
   },
-  "fix_summary": "One platform sentence on all three pages.",
+  "fix_summary": "One platform sentence on all three pages, matching the app's publish screen (8 operational platforms, podcast apps via RSS, Threads and TikTok in testing).",
   "code_file": "code/F14-platforms-one-sentence.html",
   "kind": "html",
   "wrap": "body",
@@ -231,7 +231,7 @@
    "pattern": "Soon to be available",
    "expect": "present"
   },
-  "fix_summary": "Use the true scheduling status on both pages.",
+  "fix_summary": "The app has no scheduling option yet: say 'coming soon' on both pages and drop 'Schedules' from the homepage.",
   "code_file": "code/F15-scheduling-status.html",
   "kind": "html",
   "wrap": "body",
@@ -247,7 +247,7 @@
    "pattern": "1-year period",
    "expect": "present"
   },
-  "fix_summary": "Make cards and FAQ say the same thing (text for both possible policies).",
+  "fix_summary": "Make the FAQ match the cards and the app: a monthly allowance, plus 90-day top-ups; adds a short 'what a credit buys' answer.",
   "code_file": "code/F16-credits-wording.html",
   "kind": "html",
   "wrap": "body",

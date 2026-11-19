@@ -9,9 +9,11 @@ primary_query: "how to turn a podcast into video clips"
 schema: [Article, FAQPage, BreadcrumbList]
 date_published: "2026-11-23"
 claims_to_verify:
-  - "IncuBrix AI cuts an uploaded long video into ready-to-post clips (homepage: 'Long video, best moments')"
-  - "IncuBrix adds word-by-word captions in your fonts and colours (homepage: 'Captions')"
-  - "IncuBrix publishes to YouTube, Instagram and Spotify from one screen (homepage 'Content Publishing'; FAQ lists YouTube, Instagram, LinkedIn, Spotify)"
+  - "[x] AI cuts an uploaded long video into titled, scored clips (output/evidence/claims/01-upload-ai-clips-producer.png, 02-clips-review-3-clips.png)"
+  - "[x] Captions panel: font preset, size, position, colour, Word Highlight; off by default (output/evidence/claims/09-captions-panel-word-highlight.png)"
+  - "[x] Publish screen: 8 operational platforms; Spotify/Apple Podcasts via IncuBrix RSS feed (output/evidence/claims/11-publishing-platforms.png, 13-publish-rss-feed-spotify.png)"
+  - "[x] Free plan 300 credits/month; clips ≈3 credits per minute of source (output/evidence/claims/21-plan-billing.png, 23-credit-costs-voice-media-1.png)"
+  - "[~] Transcript selection highlights the timeline and offers Delete; the cut itself was not tested (output/evidence/claims/08-transcript-select-8-words.png)"
 ---
 
 # How to Turn a Podcast Episode Into Short Video Clips
@@ -33,7 +35,7 @@ A 45-second clip of your best answer can reach people scrolling short-video feed
 
 ## Doing it with IncuBrix
 
-In IncuBrix you upload the episode, let the AI pick its best moments as clips, and adjust each clip by editing its transcript: delete a sentence from the text and it is cut from the video. You can then add word-by-word captions in your own fonts and colours and post the clips to YouTube, Instagram and Spotify from one screen. The [Free plan](https://incubrix.com/pricing) includes 300 credits a month, so you can try it on one episode before paying.
+In IncuBrix you upload the episode, let the AI pick its best moments as clips, and adjust each clip by editing its transcript: delete a sentence from the text and it is cut from the video. In the editor's Captions panel you can switch on captions, pick the font, size, position and colour, and use Word Highlight for word-by-word captions (they are off until you turn them on). From the publish screen you can post the clips to YouTube, Instagram, LinkedIn, Facebook, Pinterest, Bluesky, Tumblr and Dailymotion, and the full episode can go to Spotify, Apple Podcasts and other podcast apps through an IncuBrix-hosted RSS feed. The Free plan includes 300 credits a month, and clip-making costs about 3 credits per minute of source video, so a one-hour episode uses roughly 180 credits.
 
 ## Audio-only podcast? Three options
 

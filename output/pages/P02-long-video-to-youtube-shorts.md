@@ -9,9 +9,10 @@ primary_query: "how to turn a long video into shorts"
 schema: [Article, FAQPage, BreadcrumbList]
 date_published: "2026-11-23"
 claims_to_verify:
-  - "IncuBrix AI cuts an uploaded long video into ready-to-post clips"
-  - "IncuBrix resizes, captions and formats each version for its platform"
-  - "IncuBrix posts to YouTube from one screen"
+  - "[x] AI clips from an uploaded long video (output/evidence/claims/01-upload-ai-clips-producer.png)"
+  - "[x] Export is 1080×1920 vertical (output/evidence/claims/06-rendered-clip-frames.png)"
+  - "[x] Captions switched on in the editor (output/evidence/claims/09-captions-panel-word-highlight.png)"
+  - "[x] YouTube listed as operational (output/evidence/claims/11-publishing-platforms.png)"
 ---
 
 # How to Turn a Long Video Into YouTube Shorts (With or Without AI)
@@ -46,7 +47,7 @@ YouTube's Shorts creation tools in the app let you record or assemble clips that
 
 AI clipping tools transcribe the video, suggest the strongest moments, reframe them vertically and add captions. You still review every clip: AI picks are a starting point, not a final edit.
 
-In IncuBrix, you upload the long video, the AI pulls the best moments into clips, and you fix any clip by editing its transcript (deleting a sentence cuts it from the video). IncuBrix then resizes and captions each version and posts it to YouTube from one screen.
+In IncuBrix, you upload the long video, the AI pulls the best moments into clips, and you fix any clip by editing its transcript (deleting a sentence cuts it from the video). IncuBrix exports each clip as a 1080×1920 vertical video, lets you switch on styled captions in the editor's Captions panel, and posts it to YouTube (and other connected accounts) from one screen.
 
 ## How to choose good moments
 
