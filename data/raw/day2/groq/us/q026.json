@@ -1,0 +1,89 @@
+{
+ "meta": {
+  "run_id": "day2",
+  "question_id": "q026",
+  "engine": "groq",
+  "market": "us",
+  "question": "Is there an AI that can edit my video?",
+  "checked_at": "2026-11-19T03:15:56+00:00",
+  "prompt": "Is there an AI that can edit my video?",
+  "location_setting": "none (no web access; model knowledge only; max_tokens=800)",
+  "model": "qwen/qwen3.8-27b"
+ },
+ "normalised": {
+  "location_setting": "none (no web access; model knowledge only; max_tokens=800)",
+  "model": "qwen/qwen3.8-27b",
+  "answer_text": "Yes, there are several AI-powered tools available that can edit videos for you. The specific tool you should use depends on what kind of editing you want to do (e.g., cutting, adding captions, removing background, generating footage, or creating a video from a script).\n\nHere’s a breakdown of the most popular AI video editors by use case:\n\n### 1. **For Fast-Social Media Clips & Auto-Editing**\n- **Opus Clip**: Turns long videos into short, viral clips for TikTok, Reels, or Shorts. It identifies highlight moments, adds captions, and reframes vertically.\n- **Descript**: Edit video by editing text. You can remove filler words (“um,” “uh”), silence, or entire segments just by deleting the text in the transcript. Great for podcasts, vlogs, and interviews.\n- **CapCut**: Free and widely used. Has AI-powered auto-captions, background removal, and auto-editing templates. Excellent for TikTok/Instagram creators.\n- **Adobe Premiere Pro (with Firefly FX)**: Includes AI features like text-based video editing, automatic audio cleanup, and object tracking.\n\n### 2. **For Professional/High-End Editing**\n- **Adobe Premiere Pro & After Effects**: Now includes integrated AI features (like Speech-to-Text, Rotoscoping Assistant for object masking, and Auto-Reframe).\n- **DaVinci Resolve**: Has AI-powered face detection, color correction, magic mask, and dialogue isolation.\n- **Final Cut Pro** (macOS): Uses AI for “Magnetic Timeline” and object tracking.\n\n### 3. **For AI-Generated Video or Visual Effects**\n- **Runway ML (Gen-2 & Gen-3)**: Allows you to generate video from text or images, extend clips, remove objects, and change styles using AI.\n- **Pika Labs**: Great for generating short AI video clips from prompts or images.\n- **HeyGen**: Enables you to create realistic AI avatars that can speak your script. Also allows you to change the language of a video with accurate lip-sync.\n- **Synthesia**: Similar to HeyGen, focused on creating corporate training or explainer videos with AI avatars.\n\n### 4. **For Specific Tasks**\n- **Remove Background**: **CapCut**, **Runway**, or **Unscreen**.\n- **Enhance/Upscale Video**: **Topaz Video AI** (industry standard for AI upscaling, noise reduction, and frame interpolation).\n- **Auto-Captions**: **CapCut**, **Descript**, **Veed.io**, or **Zapier** via API.\n- **Voice Cloning/Enhancement**: **ElevenLabs**, **Adobe Podcast (Enhance Speech)**.\n\n### How to Choose?\n- **If you want to edit quickly for TikTok/Reels**: Try **Opus Clip** or **CapCut**.\n- **If you’re a podcast host or YouTuber**: Try **Descript** (edit by transcript) or **Adobe Premiere Pro**.\n- **If you want to create video from nothing**: Try **Runway**, **Pika**, or **HeyGen**.\n- **If you need to enhance video quality**: Try **Topaz Video AI**.\n\nWould you like a recommendation based on your specific video type (e.g., podcast, tutorial, social media, film project)?",
+  "citations": [],
+  "web_search_used": false,
+  "truncated": false
+ },
+ "score": {
+  "mentioned": false,
+  "cited": false,
+  "google_position": null,
+  "first_mention_rank": null,
+  "competitors": [
+   "Adobe Premiere",
+   "CapCut",
+   "DaVinci Resolve",
+   "Descript",
+   "ElevenLabs",
+   "HeyGen",
+   "OpusClip",
+   "Synthesia",
+   "VEED"
+  ],
+  "competitors_in_order": [
+   "OpusClip",
+   "Descript",
+   "CapCut",
+   "Adobe Premiere",
+   "DaVinci Resolve",
+   "HeyGen",
+   "Synthesia",
+   "VEED",
+   "ElevenLabs"
+  ],
+  "competitor_domains": [],
+  "cited_domains": [],
+  "answer_box_present": false,
+  "answer_box_domain": null,
+  "aio_present": false,
+  "aio_source_domains": [],
+  "score": 0
+ },
+ "response": {
+  "id": "chatcmpl-5e76dcfa-caa3-4074-a7d6-60e03f6f26bb",
+  "object": "chat.completion",
+  "created": 1795058159,
+  "model": "qwen/qwen3.8-27b",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "Yes, there are several AI-powered tools available that can edit videos for you. The specific tool you should use depends on what kind of editing you want to do (e.g., cutting, adding captions, removing background, generating footage, or creating a video from a script).\n\nHere’s a breakdown of the most popular AI video editors by use case:\n\n### 1. **For Fast-Social Media Clips & Auto-Editing**\n- **Opus Clip**: Turns long videos into short, viral clips for TikTok, Reels, or Shorts. It identifies highlight moments, adds captions, and reframes vertically.\n- **Descript**: Edit video by editing text. You can remove filler words (“um,” “uh”), silence, or entire segments just by deleting the text in the transcript. Great for podcasts, vlogs, and interviews.\n- **CapCut**: Free and widely used. Has AI-powered auto-captions, background removal, and auto-editing templates. Excellent for TikTok/Instagram creators.\n- **Adobe Premiere Pro (with Firefly FX)**: Includes AI features like text-based video editing, automatic audio cleanup, and object tracking.\n\n### 2. **For Professional/High-End Editing**\n- **Adobe Premiere Pro & After Effects**: Now includes integrated AI features (like Speech-to-Text, Rotoscoping Assistant for object masking, and Auto-Reframe).\n- **DaVinci Resolve**: Has AI-powered face detection, color correction, magic mask, and dialogue isolation.\n- **Final Cut Pro** (macOS): Uses AI for “Magnetic Timeline” and object tracking.\n\n### 3. **For AI-Generated Video or Visual Effects**\n- **Runway ML (Gen-2 & Gen-3)**: Allows you to generate video from text or images, extend clips, remove objects, and change styles using AI.\n- **Pika Labs**: Great for generating short AI video clips from prompts or images.\n- **HeyGen**: Enables you to create realistic AI avatars that can speak your script. Also allows you to change the language of a video with accurate lip-sync.\n- **Synthesia**: Similar to HeyGen, focused on creating corporate training or explainer videos with AI avatars.\n\n### 4. **For Specific Tasks**\n- **Remove Background**: **CapCut**, **Runway**, or **Unscreen**.\n- **Enhance/Upscale Video**: **Topaz Video AI** (industry standard for AI upscaling, noise reduction, and frame interpolation).\n- **Auto-Captions**: **CapCut**, **Descript**, **Veed.io**, or **Zapier** via API.\n- **Voice Cloning/Enhancement**: **ElevenLabs**, **Adobe Podcast (Enhance Speech)**.\n\n### How to Choose?\n- **If you want to edit quickly for TikTok/Reels**: Try **Opus Clip** or **CapCut**.\n- **If you’re a podcast host or YouTuber**: Try **Descript** (edit by transcript) or **Adobe Premiere Pro**.\n- **If you want to create video from nothing**: Try **Runway**, **Pika**, or **HeyGen**.\n- **If you need to enhance video quality**: Try **Topaz Video AI**.\n\nWould you like a recommendation based on your specific video type (e.g., podcast, tutorial, social media, film project)?"
+    },
+    "logprobs": null,
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "queue_time": 0.047970272,
+   "prompt_tokens": 22,
+   "prompt_time": 0.001487976,
+   "completion_tokens": 713,
+   "completion_time": 1.513921668,
+   "total_tokens": 735,
+   "total_time": 1.515409644
+  },
+  "usage_breakdown": null,
+  "system_fingerprint": "fp_a1293f40b5",
+  "x_groq": {
+   "id": "req_01m7rwvjcsexat5pfjt9fpdwbz",
+   "seed": 1757073744
+  },
+  "service_tier": "on_demand"
+ }
+}

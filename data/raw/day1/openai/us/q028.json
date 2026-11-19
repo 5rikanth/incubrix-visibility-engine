@@ -1,0 +1,342 @@
+{
+ "meta": {
+  "run_id": "day1",
+  "question_id": "q028",
+  "engine": "openai",
+  "market": "us",
+  "question": "Compare Descript alternatives",
+  "checked_at": "2026-11-18T08:50:44+00:00",
+  "prompt": "Compare Descript alternatives",
+  "location_setting": "user_location.country=US, tool_choice=required",
+  "model": "gpt-5-mini-2025-08-07"
+ },
+ "normalised": {
+  "location_setting": "user_location.country=US, tool_choice=required",
+  "model": "gpt-5-mini-2025-08-07",
+  "answer_text": "Thanks — I can give a concise, use-case‑focused comparison. Quick question before I go deeper: which of these matters most to you — (A) remote multi‑track recording quality, (B) transcript‑first text editing of audio/video, (C) fast/cheap automatic transcription & captions, (D) pro NLE integration and finishing, or (E) budget / open‑source options? Answer that and I’ll tailor the comparison and recommend one or two replacements.\n\nIf you want a quick general comparison now, here are the common Descript alternatives, what they do best, and the main tradeoffs:\n\n- Riverside — Best if your primary need is high‑quality remote recording plus built‑in text editing. Records separate local tracks, gives transcripts and text‑driven editing/clip tools, and exports for NLEs. Good for podcasters who need studio‑quality source files. ([riverside.com](https://riverside.com/pricing?utm_source=openai))\n\n- VEED — Browser‑based video editor that offers “Edit with Script” (text‑based editing), auto‑subtitles, clean‑audio tools and lots of AI production helpers. Easier for social clips and quick video repurposing than a full NLE. ([veed.io](https://www.veed.io/blog/introducing-veed-3-0?utm_source=openai))\n\n- Kapwing — Lightweight, browser editor notable for “Trim with Transcript” and quick auto‑transcription + caption workflows. Good for fast social clips and simple transcript edits without heavy software. ([kapwing.com](https://www.kapwing.com/help/how-to-use-trim-with-transcript/?utm_source=openai))\n\n- Trint — Focused transcription platform with a collaborative transcript editor, captioning/translation and long‑form transcription tooling (vocab/custom words, exports to caption/video workflows). Best if accurate team transcription + transcript editing is the goal. ([info.trint.com](https://info.trint.com/knowledge/trint-editor-trint-help-center?utm_source=openai))\n\n- Otter.ai — Meeting & real‑time transcription powerhouse with integrations (Zoom/Teams/Meet), searchable notes, and team admin features. Pick this for meeting capture and fast searchable transcripts rather than heavy editing. ([otter.ai](https://otter.ai/features?msockid=3499095ebcd4693d36891f93bd66682e&utm_source=openai))\n\n- Adobe / Premiere + Adobe Podcast (Enhanced Speech) — If you need full professional finishing, Premiere/Adobe’s tools (and Adobe’s “enhanced speech”/AI speech tools) give deeper timeline control, color/graphics and advanced audio repair — but with a steeper learning curve than Descript’s text‑first UI. Good for teams already in Creative Cloud. ([digitalcameraworld.com](https://www.digitalcameraworld.com/tech/live/the-biggest-lightroom-and-photoshop-updates-could-be-just-around-the-corner-heres-how-to-watch-adobe-maxs-biggest-announcements?utm_source=openai))\n\nOther useful mentions\n- VEED/Kapwing/Riverside compete most directly with Descript’s transcript‑editing workflow.\n- Services like Sonix, Rev, Temi, and Sonix/Trint are alternatives if you only need accurate, language‑coverage transcription and captioning rather than editing.\n- Tools such as Zencastr, SquadCast and Podcastle focus more on remote recording workflows (some of these also added editor features).\n\nHow to choose (short guide)\n- If you edit by text and want a Descript‑like editor: try VEED or Kapwing first (fast browser tools). ([veed.io](https://www.veed.io/tools/text-based-video-editing?utm_source=openai))\n- If you need the best remote audio/video source files: Riverside. ([riverside.com](https://riverside.com/pricing?utm_source=openai))\n- If you mainly need transcription, captions, translations and collaborative transcript workflows: Trint or Otter (Otter for meetings; Trint for media teams). ([info.trint.com](https://info.trint.com/knowledge/trint-editor-trint-help-center?utm_source=openai))\n- If you need professional finishing and deep timeline control: move into Premiere/Resolve workflows and pair with a transcription tool. ([digitalcameraworld.com](https://www.digitalcameraworld.com/tech/live/the-biggest-lightroom-and-photoshop-updates-could-be-just-around-the-corner-heres-how-to-watch-adobe-maxs-biggest-announcements?utm_source=openai))\n\nWould you like:\n- a one‑page side‑by‑side feature+price matrix for 4–6 of these tools, or\n- a recommendation tailored to a specific workflow (podcast, YouTube interview editing, meeting capture, or social clips)?\n\nTell me which option and which workflow and I’ll produce the detailed comparison (I can include export formats, team/collab features, language support, and current plan names/limits).",
+  "citations": [
+   {
+    "url": "https://riverside.com/pricing?utm_source=openai",
+    "title": "Plans & Pricing - Riverside",
+    "domain": "riverside.com"
+   },
+   {
+    "url": "https://www.veed.io/blog/introducing-veed-3-0?utm_source=openai",
+    "title": "Meet VEED 3.0: Your Complete AI Production Studio",
+    "domain": "veed.io"
+   },
+   {
+    "url": "https://www.kapwing.com/help/how-to-use-trim-with-transcript/?utm_source=openai",
+    "title": "How to Use Trim with Transcript in Kapwing",
+    "domain": "kapwing.com"
+   },
+   {
+    "url": "https://info.trint.com/knowledge/trint-editor-trint-help-center?utm_source=openai",
+    "title": "Trint Editor",
+    "domain": "info.trint.com"
+   },
+   {
+    "url": "https://otter.ai/features?msockid=3499095ebcd4693d36891f93bd66682e&utm_source=openai",
+    "title": "Otter's Voice Meeting & Real-time Transcription Features | Otter.ai",
+    "domain": "otter.ai"
+   },
+   {
+    "url": "https://www.digitalcameraworld.com/tech/live/the-biggest-lightroom-and-photoshop-updates-could-be-just-around-the-corner-heres-how-to-watch-adobe-maxs-biggest-announcements?utm_source=openai",
+    "title": "You probably missed some major photo and video editing news this week. Here's a recap of the biggest news from Adobe Max",
+    "domain": "digitalcameraworld.com"
+   },
+   {
+    "url": "https://www.veed.io/tools/text-based-video-editing?utm_source=openai",
+    "title": "Text-Based Video Editing - Edit Videos With Text - VEED",
+    "domain": "veed.io"
+   }
+  ],
+  "web_search_used": true
+ },
+ "score": {
+  "mentioned": false,
+  "cited": false,
+  "google_position": null,
+  "first_mention_rank": null,
+  "competitors": [
+   "Adobe Premiere",
+   "Descript",
+   "Kapwing",
+   "Podcastle",
+   "Riverside",
+   "VEED"
+  ],
+  "competitors_in_order": [
+   "Descript",
+   "Riverside",
+   "VEED",
+   "Kapwing",
+   "Adobe Premiere",
+   "Podcastle"
+  ],
+  "competitor_domains": [
+   "Kapwing",
+   "Riverside",
+   "VEED"
+  ],
+  "cited_domains": [
+   "digitalcameraworld.com",
+   "info.trint.com",
+   "kapwing.com",
+   "otter.ai",
+   "riverside.com",
+   "veed.io"
+  ],
+  "answer_box_present": false,
+  "answer_box_domain": null,
+  "aio_present": false,
+  "aio_source_domains": [],
+  "score": 0
+ },
+ "response": {
+  "id": "resp_0fdde899df8e1f6e006afd66e5c12887d0930136bc68ba61ab",
+  "object": "response",
+  "created_at": 1794991845,
+  "status": "completed",
+  "access_programs": null,
+  "background": false,
+  "billing": {
+   "payer": "developer"
+  },
+  "completed_at": 1794991872,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "image": {
+   "context_compression": "disabled"
+  },
+  "incomplete_details": null,
+  "input_transformations": [],
+  "instructions": null,
+  "max_output_tokens": null,
+  "max_tool_calls": null,
+  "model": "gpt-5-mini-2025-08-07",
+  "moderation": null,
+  "output": [
+   {
+    "id": "rs_0fdde899df8e1f6e006afd66e7162087d09dbc8b98a4cd64ce",
+    "type": "reasoning",
+    "content": [],
+    "encrypted_content": "gAAAAABq_WcDBWfIK-IZoJfpx48MiNcEiDq60_kJXExmnnero0bji7JHqw0OOoTvaJXfeHPDnGrTZU0RmOykU52RYHjJEIaQGL-EG5_q_mTo_SdPkmK59aK0fKrd3R5OuXcDhkwkBBCisNfo8YmUCL9q7WUiU5n-MVD1NYMEBs1vEIt5bQmjXxTbDQBEJd5_A9UuXMgMOcwaOj_GgW6nytdWLJTwD4TZ5dNkBpKns_dqfWzlvjwSw_H_nXHHOAGfeSSp3Eg0IUnE-fJdlRmt6OqFVsNoUTq6To-od_qDTl3gCytOatVjBGqtRo4as-L_Vg_G7cdRWWcW0WSDFfo4duHYADMWcWqb_s2qIBuan-uGqmd24xYwJzezV9WCgJAbj9lORAsUG6kPqSqgoN7GNT95RdhKdPFOIWkcfUAMD79J1D2z-AMMCTf7Suqx34a79ILzTn-5Vhf8C1-lcvAKcQikPiTV6Ny_EeDnmP9FI5iG5afIEZSay0b6SEdRdvhGFG4CBD_ybD_30nJfxUgczbm3TKC-MktaiWQ6qupZT8pkGbBckbuiISkUc2ekBj4PZwUTWdbhV8aVlhEsoE98Zhdp3zHoELs8o2mdREN8VqxlRjC1mBRfBI6ZtM0nTyP4at0iQ183NSSE66CJ6LdGSQDAfotxxPkG3H-VT8NmjPkkWSuuE5TdvGTKbYheSXJrqX1Uui8lLtYFyq_1mje9iEci1dinj1mhjUynfVCMprwccd-2bfF6kOOMZ87TCvaplX32D6S8pImuX-tPORAJWWvd34QjYIFv3uOYGYzrugrPb5REK2Xf-PL9ORhNbtVaNt4lbA2qWJqPiLeivpYywa7j0ee3bBbt0hNot2q8NcBk_FjXUHTpZ31mo63dfHH8SnCb-heYKEa6MHlGDf70l2KhsysY_uprk61xedBWmhhl8i4fHj5mT_7eg0Cx0knOxIwh4M6XWrUYU7aU8vXeSw96dVwiN8O5lzyJPtHdopr8PnhP0uOkQ5XHZmKZ2EQC28H2PCoUgFPzBnbOieMIV7OT7Ey3gl5uchLrxj58FmTCtmHDVLJ8bPq1L82RylBDRfSTnvc9LqoaNkp45q-kPJdnlBWi6MeXKMYR2ZFxABB2YwKDOiTWJROd4lkbCB7O9FQHbtXOD6cnOROyAJ-jVav-q3HL9m6r_nNtvLVDDZTeSpHCGaAlQBuw6mwc2mVJHIo7R8FfGoutjBVp0ZZmo-3zgsDySoTkGAbgWDFF-HNRhg4_XEYbaAV9151Ke16j3LOVn90tJuLzrEBcDNdtbCM050qBcfDm_2c_YBBu9o-wgZaNBQIQIr7dEgZmEX-MdasXs4LraOsC-Q9BXKH0T1Ayr-KXT0mjKN1_lhuTM02VHyLEuwX2cVY_MzcfWs3MWzitr86laMJpzyBybDYNZ6vLm_BFLR2NtBZ_xiyvwimYBPr-pPg_Q3RM4yuzg3IokUSEHeDABM2HDOqde8GnqscH4-SrD7y6tpWtLucF8zLUBG8w3iotvDBJzZ7V99st_6k6jM2xYYk7TImkzQ704z6qkmWds5fOT6Ed9_z6aA09jlx0sERTqQYqkGNjnrlLsQu6to5tAtqpOTRocLB5YplSsYdtgb1mtcqzBTEgLoD0APm7-2ngS08LtOUdGGPyqzjy5rIIE-5XuaGFkDi9k6SkC_JJnwYChD4q_nbGnEHptUwgDJDxTiyuq-EmSKqKlKMS88rI_NJsi-nQ-jTdKgUy1JBTbPd7vWnI91HrKkYAPvMPE-eR2z-pHuC8JElOatL0UeMA7hzq5N_VE_JtlPe6IUSfId3PMe-g-nKGm3D1RZ0nG-VYCtQfejdFwLenlXTGqgzOdLVNoPO8zP30E6dc3sw97fl-zGGrtXhSl5TanHE6b81XWi5p3L4dZwddu5H2xrgLRVrS81iyE4DBhLxA2btb1zl5h9weW2kVL-EnrWaK549q8Y6uQFE1MMeOZtTZob3G62ZpvYiqjxTS5wZixfivl1_g5yZTPPN8RsUcL6ArDrPIG-_ZmPjRKhczgqOzOKjWl8HJ80UIt1rLFd0RNYaRylN810S9yVpVfhfD2UBsr6h_ktSpDwMhhkxqJNux7LxdMMe1800ZqQhHCyJ6REuln9weLcrZ_71nLe27v604iuvWE7aIOxJLvaSebSNOZd7Otn3EuN0geDu9JNqiZqyb4PfZC2F2oqfU0apQDm1wtn82XM3sFbV_mUguI8YAhna7VLECPbCPFdhsdAhQPvd513XpHHMbKO7_lS_E18ElqNcDzBgY6d1A995XNq9-u0q-FJslZFy2MoNsTs7sFBHnyjNO91uOOPoB1p8rN6bv5EmCk3nL5TP3d1yT166jINVTpWfo6aIEUN5CBrmgZvx8B6TfilZ9aSa_fhXTz56JISC9FmZGgzOZEvwhjcioT_llmBz_gojF-4yxAauDtLRkLTEMT--rpf11cTvZJyZ_Ypr59PA7LSBeNbCENDF1ce5NZGDtErv3fC_NEVt3dx06DDiqd98-juVDqJ5X9Vgn91bW3JbJnTxnIur_zTfrxlfN0qKTJPxeNkITDwSkbbJvKDDUOqG2SjB9eEiES0MqPrUhPyKqVovissl0NczN8axGFYk6hgoYH6h6UM8DMugmEZyVd3YTs3j6EYfucPxeUaE-iJXEqqugrcki_CikinjChm6bs5m3d8MQDiqvPGQhu2qYDpCooLvaROMF-QsJrOz_61m8mb8OV2te-DQeO7VEmwfiFLXqXj8I54Zz-og3YRI2DVDzYRsaGsQiuc3p2z5fvQDEVhSdjX00xlnwQsZE1W6Maivwzr5H8Ak3u6mSSy4yI6k2WhzZEjK_F091N09MQf5cj5fMVc_HQ3xFXw9P8esQ3sZeds3j9s1_LIyEH9hrmpz9X9Pcxldpn420HBgGM8Svvtq0k7MlNA59JNupTapY_3z0aHzM7Mk6k-tmFabAhO7BwONbRg7r3nFnmN-UHXam8rmGk3vD9FC2q4_7o62Qow4KCrkY2eyMaIbpsYvTao-b3gZ7dzn6LzLWNN4iz0N6yoV8Eqv0itz6K8gi6V2fKLL6F-rukzjUPy-yzo0HNN1c3raD3crOTKfcUTuoonscrMkpG3k-8IWPXtgMUO7FWoGyBm_C7ydZytUTDQs-6Wei66iY6cnt1BOd_LuV7iFWZKUmURgPj_FuS_HGAvGp5BnGxpSPfQcdxPlbK-jj7sevwbJOd7YMxEOjJNJcDo6k0IintpIEpKrV26B2bO3l1iY7N9qYZAdHtxknAUi40xF4hB8aFZN8FmrE7T7n7z_NpLL3BQTeNN1tOiegy2HTk4VBfTgQJ1gEVQO9Tg-Nb1DeZ03drpEjXX8yQ-pfEWAw1a4i-iKaixXoZfimUHWtCCSWKiv_rskLtKcBysrQQgCeIFbeXwr9VR3N-wZwm_H8-V6C9txbPlB8qm2VLgYhEEMWM3S6Wb6gRk5f7qdZkThyVyRJ3-pDgIENVrloIbo5t9U_ta182KJ383f_23l_IwUU-Y1b45C3XZBtSNfB5ARj9rhsEh5ccPo5jGjFARCvswy-51JK6w278P4yhA-Rmgk4eFDAPB1Kw6ntBp1k642S96e2AvN10nMkpe2Gve79Pf3y2-vLpoETH-h-XgleduLF36pzuQrrqjCwtUyQKfH9quR-N-2Xglotbht7TjFhaXC192Ey6vriYB32jg9tFvU6ZGCla3pmBPcoEh7slD2Q4nFyJ-5GO_bEKZcyko1Dewu1xRVhjnkBp1qA4mbKzanebr38gZ1Hdhe5KHN-XDhx9JGDSf904BW1EV48hLAuSvKKE32kJJ91MFtoMlZtp7mfDl6ILBuF_m82MdFpn6xb3yAK0BUOwre0X5xaOeWhSFZMJ3GxHtYk2j1Il_evW36VgcGfh8toXtyyfLLJYu-5abl9ggMNAfClO4gw8JzQyyqwUAbKHerAhNqSa84PMj-SusTijhYUMRQfLHQjl9lDiOd3Hq_ZzMuTGXeAbMR-vT19BF7N4hxURmOrVQ6G7lTpR3pvQsHB6KDh28nccjy1V0S8a0RBHQMyVVkU_sPxVwYoqrCl90bB_FjHySJtFdxg5ZtE896T8Grg0X4K9_wKujWIFSm-Yps-G3rnnPfjzVj9Kd9qYlX1kYz_UQZRW5aWU6pg16bRZPXcGwi7oZ7Ws8PO1SxllR1bDq5X7RFzGyUK_i6ghK_W04nywX2w1U1R63lcgUUdjW9avhr75BVnnFceOllVkbXn3R1cTGTMiPsBIcXdE7F0Vc6X5p5RQulhKfEpNB8afafhihsAE_ssbDQAjYYmzzNdz-XVZwgfiWN-Q14bq9bUfPThr5m7DRLe0CvjWBrOHKy1Zad0HEDY3XAZFfnyw3fIeagEGROl0GNXVv4gkG44qmkiaaKrqkJmECC9441lI9RQhEU-yTYhidQFBGMwAb0N9qislooDvYI-zQt_XDAkGSnLJx4tAM7ex_XCukJ4_HF7TL8CgesnUHVRR_FqkJLc7lx1DERI2nIRtlWR-c9dlg9zozUyoRBIYcOjQE-MK11g0HXbi3xdnbIoA3YibPCzjtJk1nczczEOarItxQknXoFt_OsHDhVR8jEawB-SFDvGncG69WBOz_2MzS8RSWV5EBgnbV2K3GRtzj3mCKwQNqu49lpuVndB7NcSRk6EoaNL9i0HFlQEs2OHFhWxYO8czO40q1P42m14riaVYEoW63BjpC4_4_hNXQOOYeY6PcDR7OAoaIvOLiftWFv7mPNw20nH6dzfQ6mh6kg-H8IoqiyVSrJ1mHxiHoEocipSxvF4iBRhHD45m7GP68UMtz9kAN1SjK0beSXyYK_FiJ28xvA11OedcLAxCsQKD3fpQsdeBdzOGnBmI170Y3vw1HlAdCRAdPoD9aeAVEeZWASEJ1dARKgq3pdvyEZbD769ARr385prf3CDWvworJPbfIno2jYva7Fc3sGklj161-AkbR9AbeJmTcnGV3JcTobcGm_eQhGB-L9AU33mOWl_demoNrZpU58nwAuiAISYL6y9gG1mnxX51SDtSS-ZNvpLNberVtJIJmqUzWQyRxo4RVnd-mbmJvOsbwgTQ3BS6wH-o_PXOBUEIOpvz02ocdd7-7zG5x9v3Vych8uHNNFQvxoxSC7kH1HL1jn-ka3pzVXCkA6rtbp0L7321XyMTLHUl1hD1arJX6cl_F3SHWXUBqihjdbPzezeLOiCgtgfr9vrgtzy6DNdol126NMKlGOdfi6k6DBteDnhZsnt1A_nXYFToLqOJtsuyNP6cdGhKnyCaOyClSrlJCqk6dngLc-9FO3uaeP98nqW5d9MoPk1BoLb-r3K2vHcNNXam_KGDvsWA5Kk2gxVhGgmSaTsc73f8on36oDML-uCy2bUG21bluZkSRpLGbNhdX4iMLLa6BSOitS6gJvdU0TpZrcevGgGRquSAxHAqj57xNGUTxSaqbTwOJwK9xOraCKKZLAxdjZP3SKeUbnVBaTv31vzpuAl4dYHaQONOBdi5U8caQVysovQ14y2bARcX98FPMUdgRni6mu4KV0cE823T_DiQZSucFWnudeRBIGhHbqTZj_8Az3KNMiuzkhJypxUt5J70aCJ4T6o4qYaTIvnubM4f6-Q93gbFWdHdznNvHzMJybrcGm8r_5nsOTkV94RKmqtJPvaS1qz2Esv9I9BEyv4xTP-F57jDJyDbFPlwR9j-pUGBUzHYEIxSbK9BWBdKcAmLFV9JAdfODVn688GLHrqGb3J910li4WeMvh07G5rrOlJVBcFNQIB14NnUYS3JgcvCZoyxoH621sfMo1sZhqUSbedX3TMT2v8BR7iGEi5ZQmD7i33RSJzWAk6mhhFDJhjQYVwctRA_cqFKE0d_5mTVklVD-l5eG7hVR6OPkJJmlXmMuROqAjVwXF3BddqoJc_53zx6bWS961mDcH86KCBrGyuzEkRDxA-w2JTM_HkYr-aPdb-zMANbF_xJcXv6-UnGYF8dL39KHrb",
+    "summary": []
+   },
+   {
+    "id": "ws_0fdde899df8e1f6e006afd66eb354887d0a5026ec8ef8535dc",
+    "type": "web_search_call",
+    "status": "completed",
+    "action": {
+     "type": "search",
+     "queries": [
+      "Descript alternatives 2026 list",
+      "best alternatives to Descript 2025 2026",
+      "Riverside.fm features multitrack recording 2026",
+      "Otter.ai features transcription 2026",
+      "Kapwing transcript based video editor 2026",
+      "VEED transcript editor features 2026",
+      "Trint features 2026",
+      "Sonix transcription features 2026",
+      "Adobe Podcast Project Shasta overdub 2026"
+     ],
+     "query": "Descript alternatives 2026 list"
+    }
+   },
+   {
+    "id": "rs_0fdde899df8e1f6e006afd66eea05487d0ae389cb57a1ac28c",
+    "type": "reasoning",
+    "content": [],
+    "encrypted_content": "gAAAAABq_WcDNS05SShXnWrEPHHhhsG7DYDZQigTMuLUEUDkO-AlXsXqI5DG9X0TVBe2LKnFv6giKuO73fURPSY1WEt6or2dfIrbK0RXIqDyot6IK8LjBSbzeJ1SUxMjc61fEZji8gtrw3E8wRCHSgTx8ZdAh1Dd8Khp-MQoae1r08oUAoRWVZF_gQSg4ihvMu1ev7RM_iIyLXz-j7DpQJc1vJDVu1ULwp0bzumuUJszkLl9BgUQmJRe2UlyCBz0dnNZmxCAxEL2LgVGqzbW1XrRxHyKYWnmA-Y2q6tLaR3JgmsgkINAUJ-dGDwVOyKLebzzgFZn5UFXKNv88vVwlsGBvKmIyRmIkTNzskAdSLJY8p1adgKu7CTALAToWYSBouC05CMjSXYdJYuDbJQ9yBkBWKsrd1ohyqrJ1E436_tHMduh6yBVdic96uvbuKgfxpHAjI_G0sK_LQGV4xpClVCwHpI3O-vkuvYGsdpfQWu2IgrfIqeEupQVFMgtbaUs2V2mYT4nUfiu53y46v4crqsjLk_kc73wwwDx8ZHcXvEz00DJjMV3zuWHzk4WjBWUBel4BflaIjY9sEfxgOS8VqRz3WPnrTgArSxlcQ4bRKLNJrEtGYHcpKHM9ngVequRQZhx9N_AtZ3vArgvInR59Qe-_le4A_1UUAHPZUvs1353sJ__YJ9aHvYKVX6y0UF9TCHEoUf3Dw3lZZPyhbZbR4D_-t1qHZHyOlnLsPihY96EVD47N0g0WbblqQ3M7vqRnMnSVUrIK7UJsslmStG5vXBBBfrnuWMaM8B6Aex-R9PPk691no0FUXQiOXNiayXW_StPM5fxp225sg-3SJLaX0sjxO3_J7iuYuRteSStn6KlC8II6Yd9rzyZ_AiAU6cY_zz4s57I6SIjeJ1VF9LF1q2I3v4iwdF5p8cNAFnzyX7a3XyAbSgHnoIcArHCLpVcFP7Ck5sF9DfNCRoFcvsIK9eyGAY2kwTcDkEYvNCsNSd-PD_EVYJrJ1vQBBnDOze-bjj4Puu--6xBCuH4AqAwQr0H4gGiM_AgqLaTIrDjriTukVe6MOAmrxxgHTnd2X1UiHH3soA6FA_WlDgVVAmevMZTPENRWrc4RxKv5SeCkfVabQZuG5LudNHk509MMHawCYYRVhKKumzRics4w_wKX6eFUCDvGF1K5u7PUdgYYaInzUFk7ryD0_i_rof56Aqndx0BGQCqgSrH9y_0gGFRwJFA03ZVuksI-OIoxSLvJ7xGa0Ayc6KF_OaU3Co5WzJbPhzKIfRvB-nGuDH9kyayXiqX7Vak1MXDqvySC86oXP-50wwQAzSaaoOYDTVpMFueWNKePMLSzflMIZsLL6VHYWPgDTgT-AnEELQ6HTdkZs6VnRVEsLaJfgEAbZ2m3T4RXyXSIIescSRS7lK_K5GejwoybzvDT2x2cRvqQIUnMRTuVLwThNjK2jTRUP_XON6FyxLXK28z2OQc9QyU7vmBHiCCE-BIgWaZvEBM4NLr6zhVafV-sMwfjhUVpubkEXGFDRtz_GZuTvTkElJf-hSllLJp5IVSEpMw34jzKznfqvQb8J13IRYWmSMOrP-LAJKD48onYV9RkBt-D7IMuJ3dio3iMbidnAaoQLWhS2ZV4aXaohZ5Pr-ue9Y8AzyEG-bN_M0jOw1PjwU56frGMjY86Us2EBHaA2o_3j1WBHJmBwXJwRokFdzq0zfacw2ySz16qqhuqLladUAjzpPWp9B32wkFHJzG0gSZtLtxXlwPX0RQnhYIckBnP7DTYjLGlXO9qNuJjVCyNS-gE_GpZ5x7rkhKv5kLY5TrYdLDfXAS6OhrNg3MwRMcut-bX3TY3pdyq5hRO-oCQkpSKd9XXUaowfNA5gGeejYCjPH4E6DrzORol1h1HkOxZbqeaAkDv1rujdge5cIsmcbekD_-zkRYQD4mmEdVA1s6m5jHvemY5TAlPFSZcZklFVGapRxl_Wjc-OJOYQCWJ0u1G9GCXzQCrUWQuDDcZgIMz_AASa7778spF9G5ifPBtuwWq7EXFyFCRDaDxCWUExRYldFU26tSHqSGs37-fSDZ7IrtnwTa-IciIT6LIz6jbaGHw02-wcIUhGFFNe7OnT4IPWdeZVwVEROWQ1vAxpOiG42Vet8jDW7HfQI92Ravq4jUyQXKhDcitNacLHyyq3l_IjSaVKuXpPuR7qh0H_oJjYcVNhWlHcDhzS3zQKFv0ZwhlSCXNIBwXBldQqVgxmCwcVDgAX0hdu1d90hyZCz9IGEI7KQIXsLja9w51oer0MDTRmjdSEnhod8aAIT6bXwp8PUT67F3KZfsZI0aZRstiqwDNInFLkFviqVBIjYsEFBnf9MscFsn5d-iGj2ftSfoH39f8WyfMcP-xMwjfioW5YACrWmG8CjtFHoJXWw2b34t8IMbALozkg6CIpeQmBXav6C8wNZTnJOkyWjoFaKZCLWyE5H35SyskxnPQV9oyphkix2Dy8W81vS8tMmA8VA7S4mO3NR6kEVct4ZoERUV8TWTE7BdJWYhk0Ll-no9wDiX3EeYcc1m-G104fGG6R2Hovestbs4Pn9o6wZqMLKQHVmGOMZdhckXbKA2XLHEPGjZTfeYcx0UQT1mkUAwgpeqvrs0jL7R926Erdc8cI0OMG6CDBr3hXHKZanAPgKseRJFyOiaRhoKdx8AdCNC07E_Gtwg9jgDBu_EbJcyYPfe0K145Uv2rC2KfHu_B2jBE75yrNKMfUgDw6aPey-pD1ustakRnPyKzfzVpS2nz_yHIS2FdSMI_IQl7nEeFm6aUo8glTtOgmpan4Y9VoNVlzR4hLKBgnBPlqQuc2dst2ALvY5k7cNKfTpv1DxtaqjOm8DQFh6AO8RcXu0JjdTQlWP7iOKawHG4HmLoDMuBQr8p1nDHQ26aAwczGH3lzT1A8fPg12SH96Gfl71qvB0L_ZwniOICc-V19ODjCafiowKOdRyhykzwgLEYUNUq-gEIPULD44Jipc-9yKpGX_pbAlrUW9aUD8RZK0CWzaTg_wwg8jG_suBsJwehhCF9uw4r8PYO07wuzUlKmKJcaBBScUbNCWNCzaAX__s28y1c6QIOEB7UGh9IjfSVw525SOgGNnJTHn2HNU14AqZAOlzzYixgl6_CvoJYHFkiU8fuFSGMKOZjWaSVPowgbG4Vmt4NbRcvqo90CnUe-j17NBvFhODtrgQ5ot8ALjWdSn4mYq-l7Ff9qD4EREYCB7b23IA-wBHaOs8Pc2ypI5Y4PdkAw-vfzQr4n-gdgI8eR7CL3UGtDGvAxrupwbnAdB90d6c5rdJ8YPhe2t9s6fkYE7_kS6jAjmWPhqenpq4QcilPChziRV5yyJWIjBWLkBly76wJsAHZ9_c72-f9zV4DTWuYx1VSew6sg2Ind646bS5ZKe8GmseFDpeSNUpp2dg_dWtWi4dyP5hClr5AfNGN5Zwuxrc8-D1j_6wOkKBzuHC-vhd6_8JCva_38UfBSoAWmMj_iV6KlBuQWz70mYrMR1iOuQNwOZihKg_zISGBQMYHICIQcakWUAxyI_ldUHeZDbX9J5XQBJPFdVgTBFtnx6uO7D1Ah33Ai4KHZCn-hHc4FhFg-1Kp0PpTStLrYe84LRKmQJIdqSrfP6GbKDn2yd_p9VZCOnOt6Tb8h9i5UhInOanWLLmV87Kg6uoc3-U1FalM0mCqFAi2PSHhmz06kYlAejQWbbglaXt7TufFEmNdv71ECQDLdTxXcdNC6LYjDMIOzrA-6tOO7z_JWDx2hZ3egaH8opMA-CgEYYt82n7x57msntvqphJnOMhC1Uty3vt2ERL91H7H_9SQ5IQ9Vwr4ozmQmDDSyOQtjcm4x7RfL6RoO4ZwF8cxUABBhXD-hKkNzzeXVj-sFDwJzcrcX8u3vkMp6UKR51Li8xUnCuJfEBA-aQrJlu2g67l05PFIB_vZ9y7ZX8slg_5jXiFhOAGIq9Iw38WUXdqyb38lVZnda7XIbjWsvs224Y_HqcvtJVDD-3zW092_n5jXBmrv5fUO_fuUO-4TgSsUjqT7UgFcjhX1T3QW8WcqHZOGPLVb_gN5dN1AAmiSm4ql-G6E-9E2ljUPlNczoZBP80xlcP2KxqspPLFewWIUCIlabeBbh8YPUPUkXRu3x_lmcSs652NGj5D73IIMM_fxxyXcaCtKWMBW86i1Hb9cgq9fGI_64KDZSZpNWECr2y51o0LNeHym59a4a1qD6gPc8aChCZAGd2XjAcLenYHBCZuaoW_bWHIZ_1Pfe56_AFnrXI6VaW-kjdd1YmQYR-GI4SeDRB2YJWVebetoZ1g-636rx2Wj_Xxk5imgoPujgh1M_mMPH5jLZsKu0QXPjHHgeJZ-EcJIlGBJi_OyFVXdZQJqz1Ymxuq47kg7cELxvQGoE3mfgkY_pCTkTnpz9JEVHGbSFMa8V0PDD2H2Voe1KN-scbJTUeT_N5--FHzwAP5vUA-bXjGlKdn7MLdS3dx4ZqvzXOw879aRwpEbIHm0ofl8a4u6IRC4IwFM8J4o6Ihn_vBfGqWsBS_qMTUziyLPSODsBydZvo9DbMNxRh-z9oWdYGCrWEzqXL6UtWZkJwIvhbQLViGwQ_uJOXUb_ij7MOx--4e9meoeCHZxzSV3Q1298RjLOF4xESrRkn8Nb07Wm9DQQNwNeh7ESphbYSDgdZ1OXvrs8AOPgO5YSGPOh3Y4EpNXWjGdM4w7_F7q7V8mbSXCJ98SZPjDquecbwZ2yt3kRpcvjGLiieozkKIIrozpmtFtX9QqyUaCYWCq-npQrM44VHoaICKaqs9JwcvU7Ysq-PS2f4gNEsNfE2_bomzxzGiwGU_gD89J5k6KlfzSRWdgkuyIkzp6Yyd9kp1QcinFD9HAqoM8vm6QP2e4IntuvLonATaF9ghR9mJvx0klw9uGHk1vFJFaVFO-UFGt0MG1ImmmkiSczU_UcDxEFkNZE1YgsAOCGsh44ltRiyq7rhzaCslRjNfyTyn5Zi7bcdI8PPkO52BFLWh3rm5QOScs_DwY5b0vweLKSzbM4WbOx1IoRUIAPMqJAQQU_q5extWYIoB9sgvk_36qQRKocKCVtJXWT_S7paZcp12IrehqZ1z9_T-fWKwijobPskNi0oLMAuZWlYihydq7410JyjqZiNmAcSfyp8rg0w-4LC7Rmy1kqyNfBYRX7ur-R2DKjsxXWCpLeN2KI6IfKcZGETReZWAhkaYBongWDWcZXM0ziP8TAG8raw6iNT5C5yT7Mdx5Se0S6UGbp53CfPbsTctwk8z9p4JVlRCr4qApbkEeBIMCTNNFoDsvnY10ivpJh1lIPKjbb4VHmpf1xUdmCG8ojTKvA5ltZmHdTgoHETjNHTZ4PMVIev5JQj18HE_Va42J3Y0q4KjOMVq9KX8AWjjrC_opHDRo0u4mw0luyRNtq1QCOt952FcjjiIEVzEq5z1Cqhr6q2xO8mBkiqdRqZrVL5jvayofMJDJO1vPKqU1EUcRsW6p6jcMcw4nLKJvXZZmIy9SDdjgQrfplBkMQabkb1s_zzVfOXdwUXn6mgopLrMEU5aAAjr2v7kBhRUdjRYlsBg0E6mhaox1hJnnnKMcuJWZSgKhA5FU4oSMLS8ElPAkKEXrhe0-UlKNSVUoyKzGgpT_my5mpWLMvxV0WoKH3aDXggQ7u-NdH2ngsydBMpOLBdT0JG_5MHqhqYEF4fEqcPK2vwYjOtygH6ab2_-P0q3_ygNCNGxmVCKFK6coVuuxwwtqdmPvu_S7-RZ0dXlcJPAX5JFDqG7c_3VW6eZYxQ6Tc9PjF5N4RMV7i7vzYOauTEqV6IKG0ryBnpTpLVqi47DDBZjsD0wLPM-QxQkYBhhkcviSyWihyreM1qw0KHP1joiyvIM37ts-p1NNjgyyu503IQGeKa7NTxtDyKDpFIJACyU_s-NRMl1x7xh4Dy-OjBzhWGpuW0E3EVEerSiBP6f0lE2AhbKOKfhBuy0vXRvoYwqKuC4C9tjOFAXHvVtNTkyGXAQ-fSDN4QD3gCiEyxAhSn8uhaRM8IJ1cV2la-rphjGntQWIpd6VUG2y7MwNsLHmeaCykGAKnI0JbGrIg3JumNudgyyGZ8--V5d-a4kOsCeFxW5wf64dNSDZYjqXmp7AjbRT",
+    "summary": []
+   },
+   {
+    "id": "ws_0fdde899df8e1f6e006afd66f1818087d09ab1ea0ed33ce6ff",
+    "type": "web_search_call",
+    "status": "completed",
+    "action": {
+     "type": "search",
+     "queries": [
+      "Riverside.fm features text-based editing unlimited text-based editing Riverside Pro 2026 features page",
+      "Kapwing Trim with Transcript feature text-based editing Kapwing features 2026",
+      "VEED text-based editing features 'Edit with Script' VEED 2026 features",
+      "Otter.ai features transcription meeting notes 2026 Otter features page",
+      "Trint features 'Trint Editor' transcription editing 2026 features page"
+     ],
+     "query": "Riverside.fm features text-based editing unlimited text-based editing Riverside Pro 2026 features page"
+    }
+   },
+   {
+    "id": "rs_0fdde899df8e1f6e006afd66f3c65487d0824c212a0aad2aba",
+    "type": "reasoning",
+    "content": [],
+    "encrypted_content": "gAAAAABq_WcDNEneHGDSxALlqhqqEZuxrnQXXBOuZ2qeUPRxhA67N34viD25rvZsstUUzrLjol4gTlodlTsbcts4wEJY3JEqlZ2kkILsaQdxb9R7pCyl-bSACRcmbasbIdEZuylju1IseapiF31YbABWUF2ltXrNhGH6P_-X-irxDJM3Je7u_6-XexvpDgqO9q_DoGttMeFpyBE9mV0nMKPvHxKnIvBs5G3__DGYHrBxfuvWdrSqqjJ22zLLlxNIER8QkSsrISTw2Y6Pk3QaL9qLZoobipBbVS7PSiA6xGtwV_wQmt5z5AE-GI-gyVi1FubwE9Z9y_vh_uL6LcONA0uYPwwboYB64sUPioZZIpaWGDsKfNGM3TLTNbG_0EMNMeE7CrFhulpff3sC0TLIoPdaR4B8741SA_JMgXOKByuT5h5RFHUOXn3TeSWIJlKMd9OOriflNbBWfDBUR3rux65RvULSx5iLpzPwf4hHQsEs-QBe4CBdtcUQEtXbksH4Q-8lrtpuw7mKBGjpstuojty8-HanrMTDkArUbA8W0BYeYj2V1KDhdF7VzfGm3S9goVzEDFZFOEvNEgyd6XsS-Bq0NSpS9OFCUbLIv3f0qvxrUO5RRNaJ1cBxRIuwLQw_Teo0xJkhqL0Yx8q9xxdw2UrKqDT7M63Iw20UkdwFdrWtrku8P36C8RXiEegOO7nPK6dsbKmdQoEJtNbMRDkw6BPjGaPI653FzkWtzZjw0V7t8UWhtqnmYxuN2CbzZliwqFhZKX0dHsZ8maiy99Ao8Z7ahp33tZYllVBzoLS7Tvb8rQQfCfGdluayypi62vUtNHr8EWgfErWhwpE3rG_eStxMR09MQE7zqd7nsk_0rHLgPCgNlv99pE5tbAvQUnJbT2MEpzA-Kw97qN5J-8s6lNSiuxR4ckzD4B8EqXvJJJqTy7gjj-BCZIM_K5d_pJAkX1y2YSA62dI2XzXVAr7nQt5zCsS5GzpvKp7r8jObApPOL55DFJSLTGkXNAuHauLSpyQJZPxQ1gqLM1DWdQD8ImuJds0dqe-7Xq9dakcSEppMixH_bVLJwUZa59Oi3CtUYP_1pAmbxi8AiyRGS3gmRiJQzVhX-hKEi-bboo-LF-KhZ3i8oV2CQGAiWGWzXTbrFuXNql5KmPMBYtYJrH5xXQ9uEif8S7lfdylbGoiKMWxLsC47gw4LpYjG-bPehQ70HViyqTCzBGkl9kTDDzHRtv-O6W7A6SsNuRTt8VioR11GB7wdANrH9RtSOAtsH-qCXhU6Ohi6GB6L9NgKh_aawW7xfic1Qp7gQI_cnNMxIZarTzP0NB0pnsIeBzvZMHKJNS-omWKvHXPmkmSC-yUUgOR4NL_nI4CYbkMFOqBR4mhSSqll1Y-g3aCU9D6oFpnLVd4Tbg74Oe2L-9n1oDTVzDsC_Cvt1aq6sssfnsGBU7sqcldo4I8yHAlJuAsivqgBd50W90MyahA2geOGaNpqPc97I0Anoj9eXnr_-60fDeFPzik7FEfxz1-lT5wM6mPjdBU3JNgyqCisHLz0iaDNKhSAYqFrYyaqJayJ0GMcAPZBBCohk5yprd8K3nai6vXECKpOeWil0WgcX13tUaSMLLQ1aMiCa36eY65NlUh5VMb6IrigoTBQal2zpLy_ixA39cWJnpuqyeFunsIhEG5mjHMjNQ4UNWd5wCZy9htjNbgZnIzIO2LDN7VVLm9SlKwhVTl1B4_1_9nQFA4Ynp7h9wTsTewveoUFBWozQN6vT-5xMx981oKEbOjDB5GzFQybYZV2yUmnCt9OhqHCXgL8RWPrX_1-EgZevA5rTeDvLpPtj5FI5PuEB0LNxn_79meLePX1xmIlb-dvWkoQfPMcnYohm7xGq8ds36Jr4S6SmvMuhl5uUwv8BOLbse1giLgKlQGlG1XGUCRxKQlGbMCcjCLFwAKyMkWcJv-ONQpvvqa0NSzU5-I1cwx4JjG9isURU9hJDzzbtpkUa1I1gPp7mFpj8413hzDMjhiwdILxTkTov4UbeBMsQ7z0k-FS30DmcvScIav-lTv4Qzwtdj7mwdQPdavKVcxQ0L_aE84YGHoF7y5JUnpi1QLfH2qK9U7hgWe-kzAlj7yQbCPBafVtUm8-HJLzBybc5TW2hkyMGwjrL1anE4TYPbX0WmniWW-TvakH3dOPQB7FC7-mY_JKYDkqPwOZdXh8bMWdC_Ts--M92MLcXNffvmnrSEEWgz2vqVMKet88nRUTabFLU-gBX5ilfaYqfpkeloxa6ILOE90Ci4NeUB1G1JRH98OhUzOgfjLVhO2loaLQBl634wLNU6dtPtV6MWyq7FNoBVX4ich6LU2aSpuTkhztF8WsqeBSLsQZ91AzhySTKU4JAae_JIUoLFHtSF7C4vjO1_rj-BR8OKsGD9SAgYbdIuyC9HOVtIzK-6vZbOzsHDVM9w3CPnS7rKGfEqtpabXeQoasu0Hn1bzNu19-IuZZU8BeYOuQtcIe8n80HQWtAhNwyhAS-F6ViGRCfdccpFmPz6KKr-M6F6oBJ61uBTqcnRuyIFdVhS1c-6IQlPfUWLrAmFd0GuyssXkisn80ZcClrpKNZcb0_ue4R_9zCMqQQlCVq3eIAe1H8xPozkzke22Wed5FXckFf5CTQfZHNnx904TTJwWLPwZs-YVhLlH4NtHXIQJFxuRa9GbK1mwdq-VH29EfEBv6tX_A83AXtkH0HkZbPbWPklJtHUBXYN5t7cyH7eZ_ZXS3BqC8L_ypcgZuig-yNkxonTkFafPtvsUu5ikYO6Oduh8u6XdBERX-ut91ZzVoGUolgQG1E7FRGW5nIwPCxJczLvDTHTRPruSMnDb_n7b1_rJUHQ5zsSEghFgcR5rc_mPrvL3a3HfLnUW_gJ9TAhUf8DQduuvViqqKmvJoj8_fZ7NYLaicaksmvrVobRAMOmIzlG44BzKteCC_W8X7gf7w21jveBO7fre-mEEZ_u-QOBXaCHRhMHx0ALCJtQ2E6xClTMHZSIPYxY29UgDxAGDMXf2c7aWsXH9VVgFydijADK_Wh1xUW5HV-hvFwLPCHIyPQrLezZUDDNg550dIjJGncL0I0BKk35oHg7oG4i2OJjRSlj-sy7BmVmB6PCz5SBLXhf9jvUS3akWyGz6hV1tnV_3sF3jZIeJDI71DXEhP6FArGIOBG6UqDEKYLqYCb-yrQSblf6f0ezomVYcdaLy43-887WLQnBnet2g1u2NoxooGkYdVFnrvLAp0eiphX8q4VjuJbmUeO9ClwXSmOImr-PoLaYGV6r_l222e6Y41ysOYLodbA7OQLiSpBkXF3mo_yhD2xbrAvQZ3uBinjjgNhJJmM_O4al-N5bzyq8354VKbAcU6iv4gqkCV2RiT6BpmKNXXNhPxjkYeb9Z47-1ogXTBeSaBJtq6FcSHr_bwIV_dGEBNXxF8s-TLyL6hCtDgWr9biKk_5I7wofqHa4XgwjGVS59Md4ixoyj6H4TCFnLnBY84w9QuJ4hQSa4iPxYKq2xCB6xW2l5uQspduZ3T7A1otRwwfLFfJUkHJDKiz1jXRwH6mOWIbIAfEhvbV6Yk4IiN8VLvSO7Vp4uc9j484sW14KPB2G2WV6abzhBZ_wiJezbogpaxTQX9TFAHx_NI-fPblF6M7nGDSwhphrOaAxE1Yp3sX5tUjbuGAnANiUxX5kwzuaDo-5YAcvNRY39EehfYFzkHqPSke5PKJ9zEhoCIR1UBg5Sth8RkdnnCZs6LYKI0C8KNTMicZ2Gal_6pPiTp_MSnQMwJTeEJyYBu1xr8DVCj6ABDnWavi8DTEkMKR6iXneT7tuzVNXsFx13ST40vyqnGwt7GwE1Mom_C0Q3qpNyKrz_PwcnEvuoAxtW7Afj2pp6SABgSAkX6X9AmI8ewEMStHWl0U2RuT7fBSiuIKUSiHcNsYMlhxE_nR8bvThEJ-OOFyGJAj69FgijCL1wfoqUVy1_eMmOqfgDhFfTK71ZOOaWEQTtrjUYoBSwdbV04BrRs1tSGctx62wXpwm5iFQJI10HEst6cRYvtEMl-7lRsqjeammp6OfOtReFz7J_9Wjk90nkk5BQ8yA4-OUexV1g0LAJc5P9GI0kn4Hi1EXBoXJDPO3GCKr-sdPVp7aoGv2qVReNYgKjA90_hxNPgOYF-PQlGbeUfhoTUMMyHAUeCEGITTOguBobzMdBYqDdVXcFwxziiL78Y4-2ZHkwW3Bg_LZ-ee5iMSnDjWVZDJnwUbFR6FfrbVtWsT04aq-_Z1ZXC7xhX1096tehPoOG94mo1nz0Q_FbKz2nAz4nFS3uPNWcwan3HPvboMFFDHgkoQpxDGkG7lnTvvIeAry3Hu9MqtIdNjRFsnLjoKBh6fZi81TIkKyFRCsYGStsni7CDbfjnKNkt6I0EUZbr4UJrlaVv8hmFA2VsPsK0llKIeanLSvAy8Al3uPmHYrvF7zkCm0pqt4rUUkQY8-NMQMp1QP0yxxRNqnoi9k20MeOmsliDeGhNZ3wBHQ1MX_lXQWFiwOxJrerGEY9AkDdDciIpfBiVIlmWcHamLhLFV5CmxkP6GWkNlJCFKUGVQ1Z68iFQqZpqWpD3mWtPDkwS2lNlsaEZXu8tIzdvkglxg5-E4yRrwPRf4vHF-aqyBUN-RQSj2lW3JwIHXFxChL3CDK7X8bHAffqpF_3AExuCwGvRYilEk08UpoJj9At5MhQOjMU_t9hBBEV-Y0LI8rCaCwvw8NEHICuj7xR6ivrj08d_-GHbJh8EWrrPPkQVcAVPEw6qRSTtZ17m7w1sgHG9w_-Jo7K0GL9VSUgTOQlKO7OmrSm4AN-1mSdEfV6dxDM7cOzyyLFth-Bua-EcgJw1Ov4I-tzdKO1TunzwtvcFZvHVh1Li1UmJJCE2l-M1W0WvKQLM4KgYblmMhJFFanbLXe9XKTSYS3ijJYo3EVKhb8KnCvsJr6Smd6fBuGabXnNVI5BefTEdHKbNnolfoJb0aA_-pSoqjD64c0Wy0wBa2sXVKkGpdgY9ij8qOBYcr0n-TC3C--BnXEtfFB8Jfq0yuQlgmF7J01ja_ACblT5hP3ITGg92XjalCFeUGw5py2eBvxTYMgmq43mzycJ9_TVx6m6agrQQ1Tx5SEe0GGFxTsfC_JUjwE9dB6Q8jiIdLXLZ0LHJ792abbsH54eHaAxJi04SVXk1qQuiMMdyF9J1V-FPR-DX6cOxmYD-NDJqt3uSfe9XUwKnX28V-B1AaGglbzMDAgA04LoEOBL_QftZaqfqXSOsp4GJAeKyXtcQg_iigD0QqGWrU1pqAniUj_CR6MbfX_eApvvjpLDqPkkqDTJHM55Uomo3Noa_GMw9ShBzrN-jLZM8xL0skbEBGhdvwTO1eCHLthxXPkW8uudErqZIeW0Bie5SNRDE-b7MSfmBytqxp2YF33SMPl0-ishZn8uZJhyIiRSM6U1YHYsElXpvgMVf6DDv76Edgk4B6wy9IdBtemlnE0Kob9W31wKJf_OFa2yjYdF565ZCkjIQLgVN8LklxEbmX6y8TtXlsHDAeL6MQ0zy8xmQlvTzrBoo8zSvVWT_005KosARRuBW0Wa6qm2lWiyyaCQIqGVsj8qfgxPXEIT3QSywDkukh1qbSHenUrJvp511QBDWpQiDQXahJtonW0I-kLR39bjSmShITAQrO_YcwEt9kSZVHPSkRTxn2OrbqZTYmLv7HqZXCsUdwnTFgxuctMTp9-dG9VFr-f1hW9J1nIjCYLBrnGHLchj3OHTN57ogmUI4AtXP0M5Q_MKryk5k0yj6jpDnKuDsk61sq4I-Pr7KXNUOMiaqh4zM-jw0Gb-vWIO7HvppyxFZBd_YAhgA67ByBaDfl1zxx_JWbDmt56woTltSr4eWlmx5HN2Zlf8fYcnL_ArN0lu_C40IzhqhcdcTGej9uTALFilKAVZXja31QUM3i4NusE7tI5o3hrAwBMcEv5cyqeWo55chNtl-YorwwZp59rZvHm02PS-a7khZO2uOPJM6jQjN8B6wM9YGpf3FUOYqSLCTHQ2DTryK6YYx38k1E2f2TdSpfI2_yh5k1Ge8HvKh9wfukQ1xiEDME1KQjHWYVJ3TLsneI-nV4vRmm96axV782Fq13Rb56eW36s1RfAvG6jU6nL6iIFipHsJxI6tPmeyADmYO2Re17VPnRC7fLfEKXC9uoXzvwShqlhBIoTTzq2DehvGEOxoePPVVrZMc8kF4INBIURqo9YkxdrzdoLFvOO4J6qTTlm7V0usnrxnAYT9HFxG9_P49NFmvhsu7vOiAOxVnH8Kf16SK4XOUuFNvjbWOdzqx1Po-OlOnAe3fAEaWBuektyAeg_ajdGOxPPZ_SQjS4mJOWINJFbmi84G1hAgX2uHKO940ZW8CfZuQCCtHLPTyBJHt5N5FglyAkwIFUNk5VKcAzKKLdortKmtNK-iqJAyViWqUpPf-2KDlvn93slir5h0tmv3mqlpxQi9_XEwW8ziuFtVZWpUdGmJuzeV5j1k18XFQ57anBgjYTsrWhKJc7Pk2Be27Kms5frm0Jl8l005YZyZNImgQTK3EyfzVwzKQgt5YMps9W99yT0vnvCWjnSsZwc4cDScOD2kqA8RFLkALrGB9ylQP1BCmLOVd2g9cGWDuHVfhzmWV_tdrPXvL0xv1tlQsswESnBrXfoC26vvBDL19Pe1uW4Bm7dTw-mxU7-Ku2qx9VxzSEgCPJrPXWu1Btwb2uteG-65Ai0G1GQ03qrPqisjiEgrmMmM6vCZE8e2Mjt2cN6ru36wTZXMszb_EGcPW-1UvMsMmMQGuOeGyJSYDGNnpn0cyjXshIM_Vd8Ps4-TrIyvu7rKmdV7oFKeI1LnTYblAsa0CMJwRd_ZqzObWEfMIgbOcTaGD7gQUSGMyhYXBJTYi4LshjDIxq-int6Bsv0WeBKOiRM0CnG79AkvvNPvBZ-p-vUMPwHEqyFS8zbEDq_P7yrLRSg2koNrIIsk0DPVRDF_L8W6R6nJRMcy37QX1729s-vqvHBayEW6wh3Y1XwnpayZkLaEKlHQ1e7N6IQ5mDOPz_U9elIujmQy3xBavXaSalATBXsXUg1eyzb2DJuosfcjtJM98GzTNi0fX3CgfBZbNQQC9GCKXfRb9pw6hdflGvfZyoD88h79yj_iI4p92k7VatpzdPnWr1aEVJb3oSyT8qWA6xrVHwmU59Bg8ld7u-q__owWCPW5wqpZ_bwg0a-nCP6I-r6Gf15f85_pDIL3cte0GGx1qZ8whO1qdRaCV_p0iUZ0YKxq0YhHXSBKes-hXlVZPIgRPk7D0cO3JhHHVN09QCB5BfqpElKIQnC82d3djT4-4T03MPgC0PtlPelMsnntK9arAf9wN3BbqM8H16XOYGU5n9--eUrw0uzmRWnvF23bFNany_LyTANzlUrf_beXTzVu7YHDkuJhMtqGW0ZE68FntinQ97XN2Hpo0y1ufmfHnO2gKv_ojs9lRnyt_tiXM6QbW-Tyf0qiiZqnNZiZiw7sx9D_f201oc5xEaPUuHb66xVWZNWTU3ViNR00U8YEWNppYzwNr8ubvdZnxt4dxaeM0wkkiDPXljbeRrIvTbCkkwSKJWzbsnAEVPSOqN2RCqOuhAxpPYt6fcBovA7YiiAAbOHmxiJqXbgQ0pxSzd7CoDdzBGAdQu-c_483fARluEyiEMhEnZYUXfKcOihCbVOodIpi7FZTGCe6KGiq4ePsMM4ZYTachryHKzO0MAaMPE8v5Phn3ZPzoy5ECTlmfKLmj3xo2mpIdf69SpT8PScsk5WTIy6frzt0nrcycIIzegfyfhO-qe27b7uR_hjVIE-0pk_KL9LfbHdzhWVIwN70bZ3_UGXRPflpIYOK0pH2aRgN_9wFk32VKctbQjrO2FFdwLijtHb0T3HBEnhNaS9mRKLHqjSlEoDvdiAnDVQQn19GtX2C9oyMFujJxy_NogFsRIUc11YZ6wHPteoJ3H7-6M0CREgBgasf8QmOr159NrUK_vjEnTub_YB6LOTGXA0ww5BI8w0tnhx2vpcZYEiCbL9xqGsIZqfaWp6IS28ChWIlVYAlZUJylKvUHXw8WjmZU37SzrDfnMGL4iv1Tdh2spcNhWavY7cXJUNJjeJJhL7Cjof7Y5zSGm2AyUWzcQOKr73ZHsBwhLzhKHwEJD1nmp2_vBtHuLaasxkodiwQ-2j-wOCxJWIrlX6OxMuozUMCCwGC2LnKkhodlswUz5h74mOauDv9wsz8I3roJXmxpB9FHfSQlZRiiOkvgdrQyJvl53mIYejiPC39yxAjDVqwXSbg2nWnHqaJBENSt9ZVoHsL2PaY-YjAtm6jmHyZz3CGNGPdSbZWm1U3KnuYapePPyODXEKOxRwPKShRAbGZ8E6R6c3EzqNqI1tlGwH4oCf1mFL1eNWOKwItBC_sH086ZAcsbPNP1w3zaqTXDPWDk66ryJwTFOnXfFaFCOWp7B0aTMCbF5FO_tcr09EJyMgSRkWU4vBLh_DNzAvu_wFoCEMOmBjeVJ90MWbGp3laHMwqhRs5kzELQsCSelYu0SFrjE6s9cyP_cJ0qY4GhU-gFxN3KXzK372VIkweAwQ2GxfrOi2luEr0s67BdktEbmrR5clWpkSqxk5BRFnNR1hwJeV2vRF6UQwjGWFOzba8DokoajGKnhZhfJensAwwejxmRl9MqacxIp_qcgDAZznUxapkcSVXZ42iEPEeGlHt8UAEBNWhvZuxCsANayYZqZuqO0GA4XwOJ4bOanMM4ZAirHeRKqKDsv7OlSgg-ZSpHt-i7S-UyaQW_yFIuEAn1QWLZH1y3JJfWMlIARsuzhl8_OFmy1P4bR-37VFHmqQqoAKK3SQC4Rz8pYRreLHarjJW7pOYp9A53V4qoDGFyyUUPHb8Q0eMYN5arb0vaAyobmzN1RypmejIJM0hXec0zKIU89HTvOqjGyzjzNDvtjJn6hFPq0gEDATKgIOo1Doa_CAqVEU4V7I65FwCditoApDF8hvXRCZtrqSWjvKT-fTP5HDJhRJGAOFl9Na1_k347hIqaf2SKXuwS38clS_cgAgZ74D9jfAlQxg65jbSiFHfNvGq_lK22bQ6UVGMh1WbVqgv889hHeEzA02E3-pcdKsApi0pAoMyFYqQjK_WDuTXmg0YD2RIk8MiajfzFegu4qKpz-XFTNDuNCk3UMRuCH7Ljrdj7sNMFb0CzFSwZvb4rzF8dSoZyx8AbiihkXFwtQpYZF1n0Yfvtp4VB0vPIj23XwLAsxJBUfERduxRFbS-w4iV_QhS3IUQknEjgNtxHbNxjtw33oHAhm95Mu5SnUwzpw8AWjNisu90HbO9QSICJnt1G13XHHv_SIk-yp1es6bkp1ejw3yHY6G_cMtWK2svyPQX4jM4nbO0jjYko4jOvAR6UKC-1jlzSOZnyKqGA7yOvuK-x8DQ2aXZgZrCdG75GbsiypZ6kYRXJs7Af8WUWKenrvcYsG2GPVBbSn-V18tDM_VDgJkaecuYSJ2_zk6D7I3YW0rSVzQWAgPGTzqdd5uAh-WLwu3Oi7LlKYq0Ct7pCWI66tymhlY8-5gQEdQx0l_sBFKSanj_VbGZqhia89JtDs5clH7NKZeQWIK_gGMIdqVg1sY4aEfSpbtuaRcEgfp5_2GHqMSXO3Au-nJMRDpTPrhs6elT68EYkthD8dMu3PFPcAxI0CgXR3cYt0VfSWg0I2c6IvtR-OjYMgSSxHZhEQfiyd0IT7sjRygMNWqo4jgZeZh843XJvcMhcGAqcpEDLZAdieEKkTMQ0JQhNi2kUoWCKKSQE-ir4E6AysmmWRwOi3Q9mW_T8YxSXDFRzgoq8mkzzzbVBLb0RfTs2ff4raokwVB9RZ4_5xC23wDzeP4z_oHdlIqLWVsrABce9Xezy-IgU8QD1HbesBwXBKvfKw7OAi4mE4jiKo5DXs3I-JhcvNw8EZaJzePzitmWTkvCg2P8z120W53PvYV_TP2KZfC39Doayq3zynmKRoc6nlXRbX9Gu8WU25g7Yy0ScjwFKMgOG-_9hG_qYou86ap-WeNde1l_dxdv0PM7fiumq4Foq3SREXFWX6mpabgeCLO9rn5KGzHSHpS5zOsAzYCJK5kfKvRMS8o5sum3thipSkcmg_vOQZ0p07rvw3NhsgsbuYrnuebJIzJoBnqCGlwf2zGMtwzRu8rk_1lSJIAE_6X1g9C2sZ-pYDx3m_wDVWM5gVWSWUF3S3sKkDFWK2pXHMKq2C1iGCyGrBIKXm3Z0YymdsdVy92NAj2AJqkMAidWLCXo33ZH_FfmUEAK8JESVHB7kFwcNNnTf15sVk2H8VDkOzxBKBUDZJ-iqRdZw-__GIilKhmi5ekBU2qJ9sFzzwSx7xOKW-9kEy4R4aTOlea1BrfI4S5gCRGEKU6fiKvpke59cPl0waB5Z2l3pQ3gVbxNRkb0jBQ1LgEtVQajgwMrVpSTMWbUKxgIu7A80GLE3QdnfvOn4HNtkM1CPoj951RXoqwsI2W3Reo5ibELV5ymiXI8M_6YgsI2TTcYxoOqOetbnRymktHzDCwda2HmIgttnmJ2GwKneFxxIBg==",
+    "summary": []
+   },
+   {
+    "id": "msg_0fdde899df8e1f6e006afd66f9866087d0a566b1e407fdf10c",
+    "type": "message",
+    "status": "completed",
+    "content": [
+     {
+      "type": "output_text",
+      "annotations": [
+       {
+        "type": "url_citation",
+        "end_index": 897,
+        "start_index": 831,
+        "title": "Plans & Pricing - Riverside",
+        "url": "https://riverside.com/pricing?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 1202,
+        "start_index": 1126,
+        "title": "Meet VEED 3.0: Your Complete AI Production Studio",
+        "url": "https://www.veed.io/blog/introducing-veed-3-0?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 1504,
+        "start_index": 1408,
+        "title": "How to Use Trim with Transcript in Kapwing",
+        "url": "https://www.kapwing.com/help/how-to-use-trim-with-transcript/?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 1875,
+        "start_index": 1774,
+        "title": "Trint Editor",
+        "url": "https://info.trint.com/knowledge/trint-editor-trint-help-center?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 2202,
+        "start_index": 2104,
+        "title": "Otter's Voice Meeting & Real-time Transcription Features | Otter.ai",
+        "url": "https://otter.ai/features?msockid=3499095ebcd4693d36891f93bd66682e&utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 2769,
+        "start_index": 2551,
+        "title": "You probably missed some major photo and video editing news this week. Here's a recap of the biggest news from Adobe Max",
+        "url": "https://www.digitalcameraworld.com/tech/live/the-biggest-lightroom-and-photoshop-updates-could-be-just-around-the-corner-heres-how-to-watch-adobe-maxs-biggest-announcements?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 3395,
+        "start_index": 3314,
+        "title": "Text-Based Video Editing - Edit Videos With Text - VEED",
+        "url": "https://www.veed.io/tools/text-based-video-editing?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 3529,
+        "start_index": 3463,
+        "title": "Plans & Pricing - Riverside",
+        "url": "https://riverside.com/pricing?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 3790,
+        "start_index": 3689,
+        "title": "Trint Editor",
+        "url": "https://info.trint.com/knowledge/trint-editor-trint-help-center?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 4146,
+        "start_index": 3928,
+        "title": "You probably missed some major photo and video editing news this week. Here's a recap of the biggest news from Adobe Max",
+        "url": "https://www.digitalcameraworld.com/tech/live/the-biggest-lightroom-and-photoshop-updates-could-be-just-around-the-corner-heres-how-to-watch-adobe-maxs-biggest-announcements?utm_source=openai"
+       }
+      ],
+      "logprobs": [],
+      "text": "Thanks — I can give a concise, use-case‑focused comparison. Quick question before I go deeper: which of these matters most to you — (A) remote multi‑track recording quality, (B) transcript‑first text editing of audio/video, (C) fast/cheap automatic transcription & captions, (D) pro NLE integration and finishing, or (E) budget / open‑source options? Answer that and I’ll tailor the comparison and recommend one or two replacements.\n\nIf you want a quick general comparison now, here are the common Descript alternatives, what they do best, and the main tradeoffs:\n\n- Riverside — Best if your primary need is high‑quality remote recording plus built‑in text editing. Records separate local tracks, gives transcripts and text‑driven editing/clip tools, and exports for NLEs. Good for podcasters who need studio‑quality source files. ([riverside.com](https://riverside.com/pricing?utm_source=openai))\n\n- VEED — Browser‑based video editor that offers “Edit with Script” (text‑based editing), auto‑subtitles, clean‑audio tools and lots of AI production helpers. Easier for social clips and quick video repurposing than a full NLE. ([veed.io](https://www.veed.io/blog/introducing-veed-3-0?utm_source=openai))\n\n- Kapwing — Lightweight, browser editor notable for “Trim with Transcript” and quick auto‑transcription + caption workflows. Good for fast social clips and simple transcript edits without heavy software. ([kapwing.com](https://www.kapwing.com/help/how-to-use-trim-with-transcript/?utm_source=openai))\n\n- Trint — Focused transcription platform with a collaborative transcript editor, captioning/translation and long‑form transcription tooling (vocab/custom words, exports to caption/video workflows). Best if accurate team transcription + transcript editing is the goal. ([info.trint.com](https://info.trint.com/knowledge/trint-editor-trint-help-center?utm_source=openai))\n\n- Otter.ai — Meeting & real‑time transcription powerhouse with integrations (Zoom/Teams/Meet), searchable notes, and team admin features. Pick this for meeting capture and fast searchable transcripts rather than heavy editing. ([otter.ai](https://otter.ai/features?msockid=3499095ebcd4693d36891f93bd66682e&utm_source=openai))\n\n- Adobe / Premiere + Adobe Podcast (Enhanced Speech) — If you need full professional finishing, Premiere/Adobe’s tools (and Adobe’s “enhanced speech”/AI speech tools) give deeper timeline control, color/graphics and advanced audio repair — but with a steeper learning curve than Descript’s text‑first UI. Good for teams already in Creative Cloud. ([digitalcameraworld.com](https://www.digitalcameraworld.com/tech/live/the-biggest-lightroom-and-photoshop-updates-could-be-just-around-the-corner-heres-how-to-watch-adobe-maxs-biggest-announcements?utm_source=openai))\n\nOther useful mentions\n- VEED/Kapwing/Riverside compete most directly with Descript’s transcript‑editing workflow.\n- Services like Sonix, Rev, Temi, and Sonix/Trint are alternatives if you only need accurate, language‑coverage transcription and captioning rather than editing.\n- Tools such as Zencastr, SquadCast and Podcastle focus more on remote recording workflows (some of these also added editor features).\n\nHow to choose (short guide)\n- If you edit by text and want a Descript‑like editor: try VEED or Kapwing first (fast browser tools). ([veed.io](https://www.veed.io/tools/text-based-video-editing?utm_source=openai))\n- If you need the best remote audio/video source files: Riverside. ([riverside.com](https://riverside.com/pricing?utm_source=openai))\n- If you mainly need transcription, captions, translations and collaborative transcript workflows: Trint or Otter (Otter for meetings; Trint for media teams). ([info.trint.com](https://info.trint.com/knowledge/trint-editor-trint-help-center?utm_source=openai))\n- If you need professional finishing and deep timeline control: move into Premiere/Resolve workflows and pair with a transcription tool. ([digitalcameraworld.com](https://www.digitalcameraworld.com/tech/live/the-biggest-lightroom-and-photoshop-updates-could-be-just-around-the-corner-heres-how-to-watch-adobe-maxs-biggest-announcements?utm_source=openai))\n\nWould you like:\n- a one‑page side‑by‑side feature+price matrix for 4–6 of these tools, or\n- a recommendation tailored to a specific workflow (podcast, YouTube interview editing, meeting capture, or social clips)?\n\nTell me which option and which workflow and I’ll produce the detailed comparison (I can include export formats, team/collab features, language support, and current plan names/limits)."
+     }
+    ],
+    "role": "assistant"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "in_memory",
+  "reasoning": {
+   "context": "current_turn",
+   "effort": "medium",
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "store": true,
+  "temperature": 1.0,
+  "text": {
+   "format": {
+    "type": "text"
+   },
+   "verbosity": "medium"
+  },
+  "tool_choice": "required",
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "total_tokens": 0
+   },
+   "web_search": {
+    "num_requests": 2
+   }
+  },
+  "tools": [
+   {
+    "type": "web_search",
+    "return_token_budget": "default",
+    "search_content_types": [
+     "text"
+    ],
+    "search_context_size": "medium",
+    "user_location": {
+     "type": "approximate",
+     "city": null,
+     "country": "US",
+     "region": null,
+     "timezone": null
+    }
+   }
+  ],
+  "top_logprobs": 0,
+  "top_p": 1.0,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 13766,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    },
+    "cached_tokens": 3456
+   },
+   "output_tokens": 2493,
+   "output_tokens_details": {
+    "reasoning_tokens": 1472
+   },
+   "total_tokens": 16259
+  },
+  "user": null,
+  "metadata": {}
+ }
+}

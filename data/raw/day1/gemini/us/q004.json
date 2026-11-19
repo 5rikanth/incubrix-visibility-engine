@@ -1,0 +1,73 @@
+{
+ "meta": {
+  "run_id": "day1",
+  "question_id": "q004",
+  "engine": "gemini",
+  "market": "us",
+  "question": "How do I make my own AI avatar for videos?",
+  "checked_at": "2026-11-18T08:55:15+00:00",
+  "prompt": "How do I make my own AI avatar for videos?",
+  "location_setting": "none (Search grounding off: model knowledge only)",
+  "model": "gemini-3.5-flash-lite"
+ },
+ "normalised": {
+  "location_setting": "none (Search grounding off: model knowledge only)",
+  "model": "gemini-3.5-flash-lite",
+  "answer_text": "Creating your own AI video avatar involves a few steps: recording source footage, processing it through an AI avatar generator, and then using that avatar to speak any script you type. \n\nHere is a step-by-step guide on how to do it, ranging from the easiest consumer methods to more advanced workflows.\n\n---\n\n### Method 1: The Easiest Way (Using AI Avatar Platforms)\nMost people use dedicated AI video platforms like **HeyGen, Synthesia, D-ID, or Elai**. These platforms handle all the complex machine learning behind the scenes. \n\n#### Step 1: Prepare Your Recording Setup\nTo get a professional-looking avatar, your source video needs to be high quality.\n*   **Camera:** Use a 4K camera or a recent smartphone on a tripod.\n*   **Lighting:** Use a three-point lighting setup (or sit facing a bright, even window). Avoid harsh shadows.\n*   **Audio:** Use a lapel mic or a good directional microphone. Clean audio is crucial because the AI will clone your voice or sync with it.\n*   **Background:** Stand in front of a solid, neutral-colored background (like a clean office or a green screen). This makes it easier for the AI to \"cut you out.\"\n\n#### Step 2: Record Your Footage\n*   Stand still with your feet shoulder-width apart.\n*   Keep your arms mostly relaxed by your sides or use natural, subtle hand gestures within the frame. Avoid flailing wildly.\n*   Look directly into the camera lens, not at a screen.\n*   Record yourself speaking normally for 2 to 5 minutes. Many platforms also require you to read a specific consent script to prevent deepfake abuse.\n\n#### Step 3: Upload and Train\n1.  Sign up for a platform like **HeyGen** or **Synthesia** (note: custom avatar creation usually requires a paid tier).\n2.  Go to the \"Avatar\" section and select **Create Custom Avatar** (or \"Instant Avatar\").\n3.  Upload your video file.\n4.  Wait for the platform to process the video (this can take anywhere from 30 minutes to 24 hours).\n\n#### Step 4: Generate Videos\nOnce your avatar is ready:\n1.  Type or paste your script into the text box.\n2.  Select a voice (you can usually upload an audio clip to clone your exact voice, or choose an AI stock voice).\n3.  Click **Generate**, and the AI will output a video of your digital twin speaking your script.\n\n---\n\n### Method 2: The Open-Source / Advanced Way (Free & Private)\nIf you have technical skills (Python, command line) and a powerful computer with an NVIDIA GPU, you can create avatars using open-source tools without paying a subscription fee.\n\n1.  **SadTalker / Wav2Lip:** These are open-source models that take a single photo of you and an audio file, and animate the mouth to match the speech.\n2.  **HeyGem / MuseTalk:** Newer open-source real-time lip-syncing models.\n3.  **Process:** You record a video, extract audio, train a lightweight model locally using GitHub repositories, and render the video locally. *(Warning: This has a very steep learning curve).*\n\n---\n\n### Tips for the Best Results\n*   **Clothing:** Wear solid colors. Avoid complex patterns, stripes, or logos, as they can shimmer or glitch when the AI renders them.\n*   **Hair:** Tie long hair back or keep it neat. Loose, flying hair is very hard for AI to render accurately and creates visual \"glitches\" around the head.\n*   **Scripting:** When using your avatar later, write natural pauses into your script using punctuation so the AI avatar blinks and pauses like a real human.",
+  "citations": [],
+  "web_search_used": false,
+  "search_queries": []
+ },
+ "score": {
+  "mentioned": false,
+  "cited": false,
+  "google_position": null,
+  "first_mention_rank": null,
+  "competitors": [
+   "HeyGen",
+   "Synthesia"
+  ],
+  "competitors_in_order": [
+   "HeyGen",
+   "Synthesia"
+  ],
+  "competitor_domains": [],
+  "cited_domains": [],
+  "answer_box_present": false,
+  "answer_box_domain": null,
+  "aio_present": false,
+  "aio_source_domains": [],
+  "score": 0
+ },
+ "response": {
+  "candidates": [
+   {
+    "content": {
+     "parts": [
+      {
+       "text": "Creating your own AI video avatar involves a few steps: recording source footage, processing it through an AI avatar generator, and then using that avatar to speak any script you type. \n\nHere is a step-by-step guide on how to do it, ranging from the easiest consumer methods to more advanced workflows.\n\n---\n\n### Method 1: The Easiest Way (Using AI Avatar Platforms)\nMost people use dedicated AI video platforms like **HeyGen, Synthesia, D-ID, or Elai**. These platforms handle all the complex machine learning behind the scenes. \n\n#### Step 1: Prepare Your Recording Setup\nTo get a professional-looking avatar, your source video needs to be high quality.\n*   **Camera:** Use a 4K camera or a recent smartphone on a tripod.\n*   **Lighting:** Use a three-point lighting setup (or sit facing a bright, even window). Avoid harsh shadows.\n*   **Audio:** Use a lapel mic or a good directional microphone. Clean audio is crucial because the AI will clone your voice or sync with it.\n*   **Background:** Stand in front of a solid, neutral-colored background (like a clean office or a green screen). This makes it easier for the AI to \"cut you out.\"\n\n#### Step 2: Record Your Footage\n*   Stand still with your feet shoulder-width apart.\n*   Keep your arms mostly relaxed by your sides or use natural, subtle hand gestures within the frame. Avoid flailing wildly.\n*   Look directly into the camera lens, not at a screen.\n*   Record yourself speaking normally for 2 to 5 minutes. Many platforms also require you to read a specific consent script to prevent deepfake abuse.\n\n#### Step 3: Upload and Train\n1.  Sign up for a platform like **HeyGen** or **Synthesia** (note: custom avatar creation usually requires a paid tier).\n2.  Go to the \"Avatar\" section and select **Create Custom Avatar** (or \"Instant Avatar\").\n3.  Upload your video file.\n4.  Wait for the platform to process the video (this can take anywhere from 30 minutes to 24 hours).\n\n#### Step 4: Generate Videos\nOnce your avatar is ready:\n1.  Type or paste your script into the text box.\n2.  Select a voice (you can usually upload an audio clip to clone your exact voice, or choose an AI stock voice).\n3.  Click **Generate**, and the AI will output a video of your digital twin speaking your script.\n\n---\n\n### Method 2: The Open-Source / Advanced Way (Free & Private)\nIf you have technical skills (Python, command line) and a powerful computer with an NVIDIA GPU, you can create avatars using open-source tools without paying a subscription fee.\n\n1.  **SadTalker / Wav2Lip:** These are open-source models that take a single photo of you and an audio file, and animate the mouth to match the speech.\n2.  **HeyGem / MuseTalk:** Newer open-source real-time lip-syncing models.\n3.  **Process:** You record a video, extract audio, train a lightweight model locally using GitHub repositories, and render the video locally. *(Warning: This has a very steep learning curve).*\n\n---\n\n### Tips for the Best Results\n*   **Clothing:** Wear solid colors. Avoid complex patterns, stripes, or logos, as they can shimmer or glitch when the AI renders them.\n*   **Hair:** Tie long hair back or keep it neat. Loose, flying hair is very hard for AI to render accurately and creates visual \"glitches\" around the head.\n*   **Scripting:** When using your avatar later, write natural pauses into your script using punctuation so the AI avatar blinks and pauses like a real human.",
+       "thoughtSignature": "EokBCoYBAWkUfRMv6FI1hrJWo+2BddwdgljXC0PfnD5KsFtOlRApdMCF/85hePAacH2iwLopk8MQO9DBByoltqY3d9Dl66YHTbNQOqA/9Es+li6UWzbBo43z4DcWuYG2+VNdTGaLyhSkPbOtyr2V+wjBQCc4ODB63YNftQExGd11C7YEmCIc7LbQkf0="
+      }
+     ],
+     "role": "model"
+    },
+    "finishReason": "STOP",
+    "index": 0
+   }
+  ],
+  "usageMetadata": {
+   "promptTokenCount": 12,
+   "candidatesTokenCount": 817,
+   "totalTokenCount": 829,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 12
+    }
+   ],
+   "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.5-flash-lite",
+  "responseId": "9Gf9aoyrM4jNmNMP5J-imA0"
+ }
+}

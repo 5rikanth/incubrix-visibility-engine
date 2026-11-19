@@ -1,0 +1,288 @@
+{
+ "meta": {
+  "run_id": "day2",
+  "question_id": "q090",
+  "engine": "openai",
+  "market": "us",
+  "question": "ai voiceover for youtube",
+  "checked_at": "2026-11-19T02:43:19+00:00",
+  "prompt": "ai voiceover for youtube",
+  "location_setting": "user_location.country=US, tool_choice=required",
+  "model": "gpt-5-mini-2025-08-07"
+ },
+ "normalised": {
+  "location_setting": "user_location.country=US, tool_choice=required",
+  "model": "gpt-5-mini-2025-08-07",
+  "answer_text": "I can help — do you want: (A) a quick how-to workflow + tool recommendations, (B) a script written for a specific video and formatted for TTS, or (C) a ready-to-copy prompt/SSML for a specific AI voice (e.g., ElevenLabs, Murf)? Tell me which and what your video is (topic, length, tone).\n\nWhile you choose, here’s a short, actionable guide you can use now.\n\n1) Quick 5-step workflow\n- Write a tight narration script timed to your edit (read ~130–160 words per minute for natural pacing).  \n- Choose a TTS/voice-cloning tool that fits your budget and licensing needs (examples below).  \n- Generate short test clips, fix pronunciations and pacing (many tools let you edit phonemes or use SSML).  \n- Clean and edit audio (remove breaths, smooth loudness, add subtle room reverb if needed).  \n- Sync to video, add captions/subtitles, and when publishing follow YouTube disclosure/monetization guidance. ([playht-ai.com](https://playht-ai.com/create-ai-voice-for-youtube-videos/?utm_source=openai))\n\n2) Which tools to consider (pick by use case)\n- ElevenLabs — best for very natural narration and cloning your own voice; good for creators who need high-quality, expressive reads. ([beststacked.com](https://beststacked.com/best-ai-voice-tools?utm_source=openai))  \n- Murf / WellSaid Labs — solid choices for e-learning, explainer or corporate-style narration with team/workflow features. ([rankite.com](https://rankite.com/blog/best-ai-voiceover-tools?utm_source=openai))  \n- PlayHT, Narakeet, Amazon Polly / Google Cloud TTS — good if you need scalable or API-based production (and different price models). ([rankite.com](https://rankite.com/blog/best-ai-voiceover-tools?utm_source=openai))\n\n3) YouTube rules & monetization (short)\n- As of Nov 19, 2026, YouTube requires creators to obey its content/monetization policies (channels with repetitive/mass-produced content can be denied monetization) — using AI voiceovers is allowed but you must ensure the overall content demonstrates unique creator value and follows policy. ([support.google.com](https://support.google.com/youtubecreatorstudio/answer/1311392?hl=en&utm_source=openai))  \n- YouTube also uses tools/labels for synthetic content and may apply labels or SynthID when content is synthetic/manipulated; be careful with deceptive cloning or celebrity voices. Always check the tool’s commercial/licensing terms and get written permission before cloning another person’s voice. ([storage.googleapis.com](https://storage.googleapis.com/transparencyreport/report-downloads/dsa-risk-assessment_2025-8-28_2025-8-28_en_v1.pdf?utm_source=openai))\n\n4) Practical tips to make AI voiceovers sound human\n- Use shorter sentences and explicit punctuation (periods create pauses); insert SSML breaks for dramatic timing.  \n- Vary sentence length and add parenthetical performance notes in your prompt: e.g., “[warm, slightly upbeat]” or “[pause 400ms]” where needed.  \n- Generate multiple takes and pick the best; layer a subtle human breath track if needed; apply light compression and a de-esser. ([voiceoverwise.com](https://voiceoverwise.com/blog/ai-voiceover-for-youtube?utm_source=openai))\n\n5) Sample prompt + minimal SSML (copy into ElevenLabs/PlayHT/etc.)\n- Plain prompt: “Narrate in a clear, friendly, mid‑tempo voice. Warm, confident delivery. Emphasize the phrase ‘save time and money’.”  \n- SSML snippet example (conceptual — tools differ): <speak><prosody rate=\"medium\" pitch=\"default\">Welcome to our channel.</prosody><break time=\"400ms\"/>Today we’ll show you how to...</speak>  \n(Adapt SSML to your chosen tool’s syntax.) ([playht-ai.com](https://playht-ai.com/create-ai-voice-for-youtube-videos/?utm_source=openai))\n\n6) Licensing & ethics checklist before you publish\n- Confirm the tool’s commercial license for use on YouTube.  \n- Don’t clone a public figure or another creator without written permission.  \n- Add captions and, when appropriate, an “AI-generated voice” disclosure in the description if your content could be misleading. ([rankite.com](https://rankite.com/blog/best-ai-voiceover-tools?utm_source=openai))\n\nIf you want, I can immediately:\n- Draft a 60–90 second script for your topic and pace it for TTS, or  \n- Produce a ready-to-paste ElevenLabs prompt with performance directions and SSML breaks for a specific tone, or  \n- Recommend the best tool and plan (cost estimate) if you tell me expected monthly minutes and whether you want voice cloning.\n\nWhich would you like me to do next?",
+  "citations": [
+   {
+    "url": "https://playht-ai.com/create-ai-voice-for-youtube-videos/?utm_source=openai",
+    "title": "How to Create an AI Voice for YouTube Videos (2026) – PlayHT",
+    "domain": "playht-ai.com"
+   },
+   {
+    "url": "https://beststacked.com/best-ai-voice-tools?utm_source=openai",
+    "title": "Best AI Voice Tools 2026: ElevenLabs vs Murf vs WellSaid",
+    "domain": "beststacked.com"
+   },
+   {
+    "url": "https://rankite.com/blog/best-ai-voiceover-tools?utm_source=openai",
+    "title": "Best AI Voiceover Tools in 2026: 8 Tools Compared",
+    "domain": "rankite.com"
+   },
+   {
+    "url": "https://support.google.com/youtubecreatorstudio/answer/1311392?hl=en&utm_source=openai",
+    "title": "YouTube channel monetization policies - YouTube Studio App Help Center",
+    "domain": "support.google.com"
+   },
+   {
+    "url": "https://storage.googleapis.com/transparencyreport/report-downloads/dsa-risk-assessment_2025-8-28_2025-8-28_en_v1.pdf?utm_source=openai",
+    "title": "YouTube | Description of Service and Associated Risk Profile",
+    "domain": "storage.googleapis.com"
+   },
+   {
+    "url": "https://voiceoverwise.com/blog/ai-voiceover-for-youtube?utm_source=openai",
+    "title": "How to Make an AI Voiceover for YouTube | VoiceoverWise",
+    "domain": "voiceoverwise.com"
+   }
+  ],
+  "web_search_used": true
+ },
+ "score": {
+  "mentioned": false,
+  "cited": false,
+  "google_position": null,
+  "first_mention_rank": null,
+  "competitors": [
+   "ElevenLabs"
+  ],
+  "competitors_in_order": [
+   "ElevenLabs"
+  ],
+  "competitor_domains": [],
+  "cited_domains": [
+   "beststacked.com",
+   "playht-ai.com",
+   "rankite.com",
+   "storage.googleapis.com",
+   "support.google.com",
+   "voiceoverwise.com"
+  ],
+  "answer_box_present": false,
+  "answer_box_domain": null,
+  "aio_present": false,
+  "aio_source_domains": [],
+  "score": 0
+ },
+ "response": {
+  "id": "resp_07b3d1fc0073441c006afe6248908c87d0a5dfecb999b662b3",
+  "object": "response",
+  "created_at": 1795056200,
+  "status": "completed",
+  "access_programs": null,
+  "background": false,
+  "billing": {
+   "payer": "developer"
+  },
+  "completed_at": 1795056232,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "image": {
+   "context_compression": "disabled"
+  },
+  "incomplete_details": null,
+  "input_transformations": [],
+  "instructions": null,
+  "max_output_tokens": null,
+  "max_tool_calls": null,
+  "model": "gpt-5-mini-2025-08-07",
+  "moderation": null,
+  "output": [
+   {
+    "id": "rs_07b3d1fc0073441c006afe62494cc087d0820b5c2f30ef0273",
+    "type": "reasoning",
+    "content": [],
+    "encrypted_content": "gAAAAABq_mJqrZz-robnL4wE-NCw8lBFwjFaBiqStB4U2Hxuyrg18SyY38eRzLtC8-N26vgt-DYf6rKm1GQAtat197HVZ6cusf4rOU5X-3BZONsI-vEQw9trFMJFsxo7gxtAo2kgmvHd6izDW0FRubDGZY9vsXC03MsFlUPX59mycAYtRybbPKCRQsD7agE4IW4mk1-fz0bYioA2ixgGVDQ-j5oTVTirpceirSEJG1oNGdg5oq6gsPy4T907FLSNmR6IHghRhlWUxusWM6tkOeFpos2xmsVKTKRIkcJkbAUFQyJEJb9I2oe3Qv7fxtf__3EVpbywqnDXGuJFxeMUQMuH7KD0GW1ufdrdEON5FvzdfFyuTVUXMApC0mYx2oj9u7alTe_Fs8swpDz2NqV7lZGeAMTn2ILzSFQ2r2cegXW3PJ5JMVm-hOpN-iDMqCWjlT80muvhNvIjweH99yD0g89FzkXPjzVtsmFYxtInR_vc8KgVhPfOqpd-3YEoUlHg7Ub3KnETDwfBvVFJkMVwW-te6ZhWXDvQGjyvdyCUK2p5NP-tpcsKv_O0y1eISJIPSbF6AxLdXVsn3Govh7rjqUB-T5qPvT1B8pM8WiaxSoxWO7HQ5tXg_DpFqmPte7jT-ptQNWpHJ5exTaZ20BQcpy3ai4973dY2I_QyemeLEFepKgt2to7_tdTwTZw3hQ4cBXxCGQvRYsNrBOXJwxbOqmEGoTHsgI0T9LL7oD352evRksci8eRKOIOdL2FYxEtmXVd3yXxyK80pUhyKPfULXf9EvO4UG_jqAwJaq25cKrGHadqMpzWTsIZzm1gJMubLoyuxRYHef1mDHu47i-G6tN1ufnRGtz4HqznuwGuKfTp-cogK3Q3its83qyHUadoGZAt9QTXMEAOlTixl7RI1gOFWOiBMsg741mt-lp8EAuc4SEwfsIuzj2Ltfy3dcgqY4A8ezlwEfTrJ8PeAMkmiwmb7CMfp1rml9ghthH8Qd5auHo4KGmApuIS636eQXT8JKDsWtjB3-MBZTrgiMzqzvua7MEbrDYcjM5zAqeqPOSw95xgqNj_Y4kRoMSg2WT8DM5cZUsmuFdQyeR2GWWNNb3-2W8bP6Zy46Uqdysb41bm9Lva0wfo2LXVpRcOi95NU-gt8jOuhGTstLrZaYeYkyJMzRedtTSGi5Vi5mfEo3s7bT_2tGZWIhAxJS2xLmruG9VWo7YpBU1SUJqpRowD0rBT99zOzvrJCEbfQ_ttYWqt17wLp7dIKJVaFH-O7PPc6xBrFmI3Jck4eQo-KuPGskHxof3q3D2EQtdAGniQ2kZEGTeFDwnpJOe1WLS85E7tSloF0TS54iZoVPQ4mRnAjRP6vq31dJADBioq3rcUjFLys0-wZonz74Q3RR4uWMwisHuOI1Np50TdjonoDQiFCxrlV3rqdJyT4xwe8kAF9QsTnGOCUlJONcskYSJQLX0ErgQHauTYrfHxafvDXFP7xeUCOwoU2GBNsHYLKQjF2YmQIBGcQTCCKy-tpGYL6Y2u8l7bNlMYzMcx3yiPIypIs_SNhc6I33p13qyxTNQrPO9LtGDmujEy9kbZlg4kbkCyAN-zuI6rndiLoHF5XYxItaeshgls7qYGv_uI_LnFKqDBNn99Gsrt618Kbewu6OAw0jwK6pMw9EA6hMgSQqWgNvlBn8_l4kiQae1hXIu6gleD4nliXqzR-PDg1QQ8yZiy5c31_hoUAN3rfwIqYs2TuDeMc84yUoQxt8NcpM0rAMhJ4_c8zZ1VUzCv4HgBeTh-VmPzEW5dXu1fKLcBYR823sX5qUWUY-U-7DcxEnlcQxzNbuYLOdPvd5S6wahng-Y-BU_HpyhadtrfGS167DIp24IDK1SLeY82ELBRMchp8mOKas8Q1oq9opOzeY7V1aSl1hv10TwtEBX5VRkefl7GXAKEpefuDYxFj0ejLnbe1ocCoPuYzl8dxh18i-yKWxxA6ShOnhNxrMIWVEyrokbcVbcRBMYcMngsVZVbe6UNG_QfbQV3Gtrc5RnbeQXrfxhKlPP3ed2E2U0vZUA_lWGq5N0z7mQzn0pI1_H3x5vaNvtA2D6Il95NwEkfpDArTlxZ6ekXFybMMBdgEPSG3on9ZHV-8kOmHGxGXyleaA-zvFHegcGLjNgVzFYGyocgfOlXTHLUyuGNcgk257pTYlXDSwfHQ5RabG_hdcqs8OSjluw-sd_s3vi1QxjRVvpSg1FlkEdAIjSwOxnIdrwmdJnrFD_JNR-0MHnawhNKezK5soZKFQBPY8Y7zpvCIQWguS-1ynhtAOfrbL2XYZG_qI7Z7CEg72WR0O7PDPS-Wt2xgdKBOYtG2GuAWqZOcWJy_D5XUHPVTyBf-DIRJShtjwdDO_Vgd6wyIgX6qgg0RxXnMCM9kTKP8B6AMLH9W1jNaZ0JDF7FZqyQSZfiVNqBDXWboOD-aGnBOIh4JBZZKMKXYaXBk9tVMAgERnh4vFqQ33JM86cw_5eRoW-Je5ZTOlv_wcxcMNlYLtBNw9fQX5DnripnkD2aqSD0jBqchRO4-poMNDe6ieYK3rIu1FrWtZnbZUxKfKGz-3-L4Uqh1bpHPVdzz5V8hyuhga9wOFijlXuhZDLzh5G3Xt1bB4gUD7U7kAr8amklkX7mTBycMzXtSVShqySMdQIkKY2KnOgXlyY0oLlE_npcD7yONjEK2o5uW6_dzA0juhgiXPKGUd7skmKISOabnl-BzUx0gz6OnuBLx0q0PeAP7DQvNIeaPYq-OKjDWtt26466lJ6l3ZebWg3Gp-Hq32BPi22tR9_0B-a9agO_SHmg6PiiEo-afVdx6kdvTgOHKEgSE33J54wWSjIRwy5iElu0iRrESlkf1DoTZix84mCDnTcPeccPN7bEgoz-azo-gqYxUnz99yQ9MkMRJ-1GFus1iBz2cxPSsiRCwYLpYo7mCc_F39Z9WPa_oGxIwmHqb_oyHM8iTbWvC9T-SpZGDXzUlvCdoak4hCy-GBEQ4eByP3CtAvdw9-hIqdpnC3B_6AsiOiIaTE_P5060m80UwGXmazM3MIJWsjPZYDozjH13j6OBOutFar526kcTJd_7S77SLTCvhq7y5hp7PxU8OqxmSTMWIP-gP9E5dMKZFsFb4clbiodd-LHsFL-QbL2tSUau_V63c3BveKY7slZw2YOAAFEu5BtW44buZVu_MSsz4_sO3ZQnt7Ifrk0syIx3UodAoJGpdMvMrJelnxPb0UE3Mbwc7DvrexM_No_F_fCQkUKE-7cBaMdapr04JrbcmsbD0TogxwZpnrWiFAQnjylz2wHTfwWMeJ4e8HlKzx4af5hlo0XZ1v9G7Sa7FrPVtoB24rN1LXyDGzDbe2PAWfUY0i2osGe2FHYxvGiG0EW8saVFnOd9n8xLHtG3IdPx7oHcbSqscerR5N0xJimP26xhAXulB1UDHQ0rRF-9nLXvKOUMGIovHGzMDoxmp4wkPYXxlQFbNwabLVBe9PRcT2CVf7EelzPVj5DuYdZDApSUyBp3kfwe5ql_mROsdA10Ymhhz-CbRIf4esNOcX_KAMKjcLAzRlEvhHMEe7xKQGuFUYHQJAMF-pvTdBHyjAXNe66rD1bYEqJZIf8mfNzhJakXrbuFTkXKW9X6vcObWqD0sO7TWSq8RLe0wGFzcDSQwFrUxQcSB9eh7QsrU6eXU-B0tTxAsq_NTbABTKOSiTFqti4tjLdXE8lqaBDhv27y_eGknGWBkl27NmBLpbI1CaO479nNgCpyqfs7HN3_GaXDSjP9RDcfx67Ygp0kFs5i5bgr9CPRVXNI3ndjjaz1_0JrZSJn8mNpjarhKUVtuIb0rkNcZgaf6R_Yb94UkNyZVf68yFEBGuNYgWd6ZcQ1Bafwan44V_TzXfvQrpXxFBs2pZJwprtZQRUBadwKLMDxQ2OcjBicYFK0F5kDDP9ixLVDAvcQx_8E7iXYrN25WkkwckDRsh6Io15BrJ7tzMF1irYWsx20UI33egh-l_T5K3WLMNX4iPF_DN7ja5nghlHy8WAo012WfXyhweM7LqnHSor56sQuecRj2nfHpLj9c-xD35YG8_GqBwzj_BNxCpvLyarJBe-2lg46bqKtzKcgicfWrY9mtx5SomY-zxDbChMMYycQJ7akyTecgJbR00aI7cpmEomhkWIbjl5P_LNHyPRM12BvzP4a7Vr-HCV3BiZ8TmDpzlaxSvPO_qAtT9nLSmziXSZY_IAisSAUTGgOrIhvepUmYLNMLMySCKVIajiQSwa5ruxakfD0FyGeAEJ0i7YYW7GslrCZWrc5y3JA-YPBuVNFqMpZXXu79Wt6gX-NPcFy1IcTumxG-mvDjox1gYYh3xXifcwJuTziD7HWRNHzqtdGDW3Odfz7AKQUwXrLZU1UuSqLYTEvjsYMPqLTlMhIuENrWHDrTzPAgvkSdq29idBPiqQNkP4XClKUu0WBsq105kBdvM1bksbGl4FVYtdIDDtPiQ44SBjsa4b2wE48V4J_1idbCT73WfAJjO2HjjkdVE5jEpYHo1WAAK9RYdQNepcxWWgINoQoZwTDEEX7D3gVzSdjgmJldu4JaBy1XA179GLpd0vYqOCOGHARr2KLriBFx768VJOMz-vdy_Q2CQWNGsyWiQaERIfGyxXD5GL3MU42B8NkdMsC1LOPoBCGxKNsXpHmdQ55BRX1DMt8E7VVGfEIfgeALTNUeHdY84fR8Gn3oj1G6XJ_unK2M8VzHg4WZzCay6G0Ii4t-4ZWyq_t9YAw5e4U0yQIZVMkLf17HVAYBcslWc4lpGg1Xniqyv0LcWbUcdQxfwR4BUZkjjtdflCw4L3JYte_Zsp5v14IQP_GLlvGpCCzvBZD21T48Py_Xbn3ZhHkctHOQYpLG32yuYemLbuOaabOF-7u99RXApxbRsrtzvwP01UbthmXoedZUwOV_EzCO_ecCmpKG2iujb47k2W_EJjMjmzYAsugkoyqxFnpzfHFciLdEvUb1",
+    "summary": []
+   },
+   {
+    "id": "ws_07b3d1fc0073441c006afe624d232887d0b680809294a5b8f2",
+    "type": "web_search_call",
+    "status": "completed",
+    "action": {
+     "type": "search",
+     "queries": [
+      "best AI voiceover tools 2026",
+      "YouTube policy on synthetic and AI-generated content 2026",
+      "YouTube monetization policy AI voices 2026",
+      "how to create AI voiceover for YouTube tutorial 2026"
+     ],
+     "query": "best AI voiceover tools 2026"
+    }
+   },
+   {
+    "id": "rs_07b3d1fc0073441c006afe624f6e8887d083f0a220f6c1933f",
+    "type": "reasoning",
+    "content": [],
+    "encrypted_content": "gAAAAABq_mJqNMCepSXTyNVDzqhJy7_f7Ji8U1c_Cd9RUt3g13msMF2kjsEfYvesM8YGgSaCXlh3FOXF0xqRmunhunm9v-nwv5uTvkwLNEpjg_1R8AKtPEDQaQsmSH5tlQ2hBiEzrkOtV-tLRReB-vifz33e9rBOphMtrJ6funEXdFDnqsxMt7X67UcQObtPf7wudMFFj7_318db_aWcnTNXoCANA0o3tZipJduC5svNKtljVkCn4yQBL40FMcbqOe92kG0C_g5wK5sZ3Auk3HDpoVHzAUyLRPMLqD3Vefy-MAECkmDe42byd7-azQgjCQ82RX3lLNzjjOduuKzioqw2JHLeQU1zN_pU_7J4wCYtcqnXel_szytM9ATN4-oIbP4TUrCJREnXVxDq2RRv8_75BBfUPL40m9hyUha46qvjiZyC5f_4cW8o_PncL0wAJ2JdwkvpDP3bw-KHY2t1OUwFI2hZZAzvJmxvkKr9v6hWTK143uW4ivVq44792VEiimgP9t4zC9HEGkI3QfX2EopWz5m-igOA6mJalxAUue6KvCp8v3ZRvLsJHQTvuWmv5pXYvK9G3PcxDRNSB4ZRVhmu5r-KwV_Tup7rl9Cwa5L4tZawHrBuNYtZ2RGWAhZc5AP1Ut6-OUyArbBrglci7I696jZgWtqRc7xo0lFpc79pU-ced8-MxzjSE9XU-yzVJM7XSSTk41bVjjZkTjPmLIXlYhqUquBkGAfZBoQ32Lq-PVpR8LPNd5o73cjUE9szT0mCw_ahcyqTW17t0MV1Bff3QukwoGyMrNMn41__1trwSvZuwXBtOvIhXWN6ksf4MQ3V3nbDuXxHR5IG3fWW1bEfi3qKlBykLEX7xRn27bzqZepnBVhUVn1b6cK5Ik_Crr6j8nUyceRtv7icwQ2Yx6sbWpvebEJKPaSFfUuLvvHHiLbAq7CzuuYae4MB-sqH75i7LGmxvbzT_Xp-mrt2DNj4DmTefYGDHWNrYbFtK6EWL33PcdtKXkMabUXU9pk6VUpRqGHpbvl8BwYLhE_6t4AESJjlhamufmA1kFfO9te2Cydp-H-DZxstHayCK5XNzn4YOGUqUNssFCXOGLwzHlBc5grtuQVvID46TU9CvU0pWO4GDqc19asdLg2EWRfbEcz8ThaIxjK5Fp4brKefQOSelW2U5qY9VS4dtLvTATdPSf8MKj8VSEWyvygyHTaqUEjjTwXdEQh0VgdihnTIvHWnSEmLkaKk_VzVwM-h6j6anNpXgu7GKFQWTkuIc3yI5UWbxvcFw0Ks3f8Bu7iUUbQeMbOju0CqBASkYJcYw4Uu6L_PIRERE1mgqTSnKKbek_OVXeLg6e4-DKc_NRG7ZEyN5VNuxiT0qoVcAhhjryESBD4gbP4EMf_zljDvswvhymjMMBayqJepZZmD1ij2pmPsrchFZIKr6T7zmuVUGeBk45tEskatdAO67rR0WEW3KqbPLzITQxuiTytumwuZ6eRlcHl5M_XlVfC9nDYWFHEMVNyE1m4PW3NzvlaHMd10h-OlTKvacHUty9YV1GPEad0vX3UnXQQwnpB0ftWbYWWQbkwqQVr8QhPqudw4y4EOu3hqCbhWL1gJTCngU8JDY_P9vBR4PVyk78PQ7GKjQJdrLRr8onJy8u-hCYx74DPbU9ZwJwRwVWIMS4JQldWNKq96Wj171kzM46rt3Ar7MzwQ0ae5We72xXAIIl04hm0sXBZRCHO9md7VhnbSsfL4550IgLDXZQkrMGjJ0bwxR_lpoAwwn9CbypBWnP_b_LSY4qDVxAxOEXZMdXc2h8oxWMgrhtNMkMMmLZmPf_4omiIV2Be3fL-9M0zFoDyocJRXmuKPZ_z-DQu50n1GGPFqUE-QKqnU__MLUVnTUM8yGihbvpaQKVTxIjr8-Q_aE3kiepnjtCI7soeap7aRVWgPDdm2WsK8Rj2rcVRfpk4w_MzPKWH-hP3L_3aHo0JuuVqftiHOGpntN4adXwg1nbBmTtlkXc4t4gTkKaZkP9agB0KqvOUb8yPlk6a9RUJt4bKs8xFGfFwsU89Vdjmyt-8GcuBK3o42Md_Z5ZvBQ-BMLlJh-5BMP7PLpbDk3Mm2VrWeEJk9DHtnPnPoTjteBicIO9SmIh_Gy4jj2V5vq2nrSS61r_jrqzRNNzmLevU6wChEudr4NGEf6gQHbmXYrPc55taed5j1kuIkGNzyGW5cfjxemtKfsB_8y7uVpz6bTY245ddtqcDM7h_rrZpeCkH3tNCtp8T4Jl8CTzw3LCXleUSzg9wxZPCtnEdWHgtiCkuDLZXB7DBs9nFwHHN-kYIoFUpMEYUkiXod0gDsTb9RSCLilWMjefFRGqKTtd0r7PImgfjg8u1rso4nq32CpkbdSpdNxjvKaLl8C4a8ab7zXOtDxAQSSwrJGJ0YCw0nQ6Xo2EIL9Vp_qTC6Do2u3KIpIg1yUnydzstchAb4WRoYDimV9OJJFx03fA7LHbyX6UVklrKGpEGHz2WWcgPSZ9FlCdFh0oECKR2Ha-9IY3Y0hr0cA9Mm-Jd2eQQfCfmhXpJZymljMgdb7ogBfWdiX0Tk4OPgLpt5eqXO63YxX0hFO-zD2cwYb9kt0zAf_UITgvK6bNASQBLlU9-2rk_zeGJAC5mIn7mOrpDiFoaShe1NPnC_lyTjePJDn6NN8cItM7RRKbJnLf9rZPquAQoeCPl0u0fBcpqITM53ebZUKPjutMl9gxZ5Qx8DQDTzCkoOuTGm4-UiDL746cn4l3Vkd8mz-XpME00ZomNdSKzF-U97TQWyY1VBqFACm8XIN-6sjx7oMDrq2ZsLLdHMgoVieOmNAE_RPXTjTxyPJrFuN3VPsvmukkvo9_0-4g-g9-bEnqhlHLy5PYnnqZS1qe7lqPSBbQMDXr8Wm4FgKH9VgHrWO0WhCYiR3k0O1y1vZAg7Q4piOM7B9Tt5jobO3tKzeqZCdXo9u88NsrRmxlvecYUKnXJKX1Sl4J9OB0mBekHNybk0r2EUtISHTslpUHv-Sysex35NMUbKy224IOrI8lI40zsggCj0EQ9eL38aO8V2EhYKz5PuUyPh4zUZ_CMTpohEzPdkiGrkAI3rqixQjl7dEYOVE5rH3EJkLwDpyUSVBg5DjbuQLVRmN21_h9bZqUDF2xoZYGjQDb3ZGji5zA-iEX_xD_mbB4ukY4bLz5IVpc1UzbgrCZKu209pbgx4ihJphG_-ymvWVV-Xbq7kTX8hdoNCoqH0t0m67_F63u8435C75qzunTi2H-fLVm9TIi7gA8H2Yu5d-PLR2QQ7xtrOf9Dg4WT2s8yRE1Eo2SNs_HMH5ZFsTqFJs1Ng-sokadwaNP6sc1OdqhACcV7tnngH9vQDGJZCkoxzZ28uzaLGAIDOjmEjPnpYo62-atYEoPBYNdl4RsWx4rNL7psi_d3bLjzDtZ1-reqswOhj70U56Jmw2Ms6XruvPVBWvVZapgrTuBC19NB1mnFlV_Ky63ScXSN97NTsNZGS6wqp5x4dpvHEPLOQp2hFXPGQ7P5P8Uc8rF7K3mX25m0XpXw4aWbdMD8p_KI47P80d0CpIYMTUCBckuQCiJVhtw37AO9tTqZqN8xpTHdqkeHQwytP-JOOi-IPap7lU1NDrQLEOUsnoG26Bi-du7zO0IpQtz8UfbZybPtaZQ7_jS4kAY-KArD32p_nvOyS8BBFzF_qMcVMX7zJEjY0aUKmk9kMsyCuwY4CracrxjklbNOhgZT4pMI1uwEBkO848KTlbz1PHftTALy0-EAhIw5fhE1QaK7Tf0QHw28ZmLPKzx_qDkE6t8mXQdBOGZFTFvQMOlVNSYkSoynGIm7NgQ6Pu6rJlcXgF-pmfe7I75YldHI_gcs4iGhQiekY0RT2c4QNcGwgt8vSlKJsO3ZEqwxO9g3teAVeNsE_UzbRy01X2x_rWGtfrWcOUq4k_mD4GKbOpZBdccStzid1XOVJYb1X0kSKY695w7MjI0GkV4-RkaRJCzNoDP-tkD0zHldQLKLJVsThVfV46e42jckc_f6uxrP3BHjWi7z0x-CtuBhh9bL3nZheMls4kUxPnxkmNNab6Cs4pEG7LoDvK7cHUp8LHZ3xecr3DzRlHMyGEDvwVuSMGq4_zbVuoYTekkF7_-fpSXmEaDvIxe3yij7seG9Dmci7iwONsfzJ30Pbx8s21X12S01WjBg1IdLDhOApr33zEOT-JS10lrvPehBJwVaV2Odz94ChTQuV8fZ2m3s5D1hR8a0S7MCMgTZ5-bV1yxOwm5oumw8ErU5tYXLxhbj40ZRHOWHYOo-CQ-QLRKfaDd9C_VS4wNkFjtd3lSrAwO5VUx0BfdaArN_T9WNWr5kkwxG8CfNSocWLhQhOLquNt8WedVklKBO9XrnL8IIyUNh4t6qhQVhOwQw8gl7XXcxI2sV3iEUPzmGBqybqtVmnpz3MZ60YcFB4o-BcCvkeX3oxLvjCl90w7OE4vq7OWu83xdjxQ_FPzdz75W91WwkklMjp-TPEJax4p4p3cggb81JGgifTpKRgMQ_bq2lNuxJpI7AnJMiQ48J6rqK2160wgLPlF25Fc9g8OU5s2rRlS_YcRdQZ4hrAtm7voAeUxXLPbZEevlEcXaLMjUMzhL-BRf_iNwTJ2CbzYulJ3UcZ6u4eY08wTG1dRFyreffB7ydjF4nmlteGRnFXUwxIk41nehlTYEZG3Sm1ZlojbgEaTLLXSF6TdGH4WZJ0aVvxpiAVVAaMYHjYiAfkS3pNA_cV5vk6F2kWWji8nA5nlGEXevRbeOY_PX8-6kN_hABa0gSzQn0lEpvmyatAACu3p-FPeNuWab6-X-N1FBgAsMtvX1_rACmZy1DIKg_h_jD1fd7jMixCk6yDVt_nGbl5MlkLjbUgJ1ecpp9gO2I7OBju2gXJxOXgjlChBvMgk5QimGRoaNMiasVRvXKknlO2e0k37My0USGmXFSZH5n4Gg7s-iENr9cmlx2-owJObULKF2Jm_mN5QbfNm5bGU2utpMGbtIsKmImipTVyNQTowv2d4h7E6ztzaPC2jqmii0aNuunKvVGIomkM04bwsmxryNgRHuE0VFEDMKGI5-5E9a9WS8yc-2HjnhTjSSm4Rm5EY7UcZMQOfrsRbejT1A_GdvX21OuwpSiL0RoFY8VjgN1D2Jf37sNdUiDQLDVQPBCISXTH_IRyJIUhuG8dpf3Ls0LFooH3e1xr2lYc0j-gHIblQdBQa7tuVnx3wTP6i3s2Vci-wSXG7crihWZRJkH4ADhcRonQUSiPQBrYwUztz1s0W27PQHIP1m02-iMmJV0-q6Dxw--nNKX3Zwe5JhE3ayn56ZedBH3PvZpSxfaZAYEKDpgHzQLXcM59LzhoWjwpcz0uaO8i-S5bkKOg_mA8fdvRQZCdyP9cZfOKZWd-KH2vr_TozRgtcr8osr2eiFxbwHewUn4Cbdbv_jZ3_0U-Ezoe2fOaWkUEk5NQMJdNynNZ7XDdhjAogbRPPL41uQyKe_1FTAE-pSv1Wha58gV4qPeDSYbHRATlGhVsaBcZOayc1jl2YgQS0-eVreNS4tfDfpUnKsXk3qG1natYT4FQwqTEPBO0Klb99S3NSgDAt3Xiujl8S8IXzJDazaIIEwklHTcwfLGtPu6ynGqkMo7sHi7FO1WdXzgS_EYEIIs9smRrCwb-MRBWkY1Ln-bAcxeQjchaLsW4Hge43TZ9tMsr5otEVwFzFKZFD4BjZlK8GNBtYr-c152SjWhFLeP3M1Vv-qyKcyFsML0ctLvhku-tob9Amv_RNYW4pSTRMxRWQZbZl1vpZVW4qRD0KIZDtmbCsIAWv3KTYFbiGyDFTxuuCRedtoRugNMLOH6moS9k0L5DoAi5LHU80JoZSGnh7KiCHhSUJ49NALsrGMNbu5W6fmP_NsiupPMEiIw6jtQBZbirFUqK7GKRUfqayr281eivodgv2jMWpKPkRV0OTAA4QREeMAh6ZEGpuggWrL0Uj4RUYYDLX-2Ng_qNfjdqhN4fuS9KZA-PSu5mX5k1Fgaolu7HVsahm5eiRVCxd24z8WXV1b25PQklgrQTWsM8ZLrQkzmwny_QX3feCxtCK_aGFbECyVYKD3liCQkOlpE91TkpZzmBF3LB1b8_1tw8mvCvDaPn68GX9mYcFu1E7LI4_oM-yGrAzoKGBT98Rk5hsTytRRQWT6Ff2ckSvTcp9pJYiFnevRrC81cM_CyNDfj99QrUq7xV1F0E3OFqbuEAtavQrwzJhKBcOljytyaymM2HQ-uocW-AVanJjf0NU1OPUl7DnlFF15f6gGg-xQhrpBEMSyIA4uh4-aV1vsLMMLGyVcolq4IZSTnQV42x_etVBXsx15WLTZ1WpN6DTh8ILqJTH6iJG3yds5KG1r0OXkIsLEgZ--Zbi-dzfSPVFrr-eZ38Y03vU1ug5vfzzo2XscOFZpPjR_CGXKcRkvNcbE2HJ2bPeuzH02kG90NcL0ZHwVSpBVoDUF0QCH_VZFKDR7OyFavqZO4BZPTDX6YlmVFOuXatMGO2q-TE77siM6P30C24n1FOL214Tyz7OqlakrBDchtVdCsUrodb0M5XxKvGaH6QsYgqMqHkgFZXksbmd81NUlmjv5QS6eSF8Gkh_yQxausKp17z80OIzVUbnB7GqtVArYDZXrIj4la7kgF3V_AdG5Usjxob39dcOADmZeVV8e9zNHjJaiFIKgElzJFzKadnpGDolnbQojHcTB21SeHOBPHx7ZTZbBEvDjqjcA0AAb6EoWvdEs6Dc1lDgZ4wRNZFzl-aFCbspSIV6UNmh4y5Nho5GBSlKrhEmgF5SBbG_f5BTCNahBTTqtKWI3nwrimT77-gGp0VAXSOnF2du765H3lckjchS15pulJLrfYPYhqlcA10grO01_6omik38Z82SuizgySxWiFAqjyRg9MlAestDHUqNAzfKfWe2RhLA6OEZVm_sofg2DpVs_VFwtDSTUsflhp9d-XS6NIGy3iRjQ-OMSG6Sw_J17lB2pP7OFz3mSexu4hKqTHpq3b91Ht-qcXOu2TkUBm4gsk9KoZwVLMSQttHgWoERafxmbvKrI8QrNkLEzuIEJZsBFAwjiqzvRgs4EFOTH9hk7b5swj44iaqbHRqpOVrG1-7jWVlRLtCsksHtQ3DhVZny2G2xdtlpW5Y7IxPYaTCtamfNmGzA-TVb0SPQuJcAsuy9-H6WvNpd5KOHrsnKzRqtXIo5m8214P1-eG6HH1P6gaSGNwC4R6cenF71o6JCi8WT1XaeZjl_W-9luCLzKZ9_3NBlA3C6AR_nFDuIumOkwpbq0EXwrYMpyYf9Zw627ftzLlsh9SUpSWw0FIwcwfTScOaypeTo99FUcDp_JVMzpb-SENkkaXNcvIYhh0_52QXkW1KZ4oPU8-C0tpKQOh2jbA1tngW_PzM9e0ewp9qv3VxKrv4pK2Q0FKV2K61KnAoyT3Z1JPIbve6eRxukXW2o_zzuYE4lPyf4NFmNMW1xg8H7s8dubexFSVFOVKtvKOcHzGC3yHF6s0c1J9ydSb2sY85r6FpB3eoYTO8ZrhGep2FjkI_nrzfYe4DeE0rGCYpv7ChvFCMG9-uuum-m-ENxFg-prd0ttnZGt_b6cOE7tI8FX7lRS6Vs0afKzhFSFmq2Z7iiJsUPcTJ5BiVbUnImRGPRnqOX0OFPtmxSWflhCdELz8zzp1hzhP1oBXr3vFaZDwW9TA8rJzsY8-p4bthcBpE5MaHBsmx37mwMTsv4IznxZ_UqBb6aG4gjXldc-Ex0N5c8BWuTihF7GIxTZJ-G6m5Z3ZKlHQiiV4Pr9YdsrD0K6qQilnSd7Q0nt8dHW0_b4o2B-CbidMtYceBDpkxmnRbEPRY4TwRiJpVxjo-jVeQuJ6KlGSPDLUtuixQjVrg-Ccrt3VRe2yiqyG0lIb98A2GhxaF_GXDzyHBY8CWRXgjdU_K-Zt_s8cm4DRciAW3D3G5qYA_Q5KfnNONx9yX4ZPsMWE9kl9bj9aeWljHzcxSAjC_xRmESpFYOVqCikiK5bw1Sl8Rq1pqfg0sN-VUTo_hEYR0LqpsCj10jzhuIzgAPMf-ylfbwXyt9qtAUJy_JBekxXQMF6xC2_RavKgnqluC1M_j3gG6oFLvULX9Jguz4YH0VsjOMNpfGUiq16kN_3HCWJwpFM9o0prxRqSkejVBLvexE3-n6ut0sbik3Or0iex3ebkHQBXUuqMZOzGQuWbSUoM9X9KCoUivgeyVONPrkxANrt6j7kqL0VH_33VSKEDy21ys-P2TRcjNfUU2l4qys9O7I1HJExijGYlH06PNBzw9f_Bz4C_Imk2HaHAoFiCAiS95u_6QLqdMu2QEE1_q5wl9rAgcs9mk5fhNsOBRR222xC7zaYY1giEhcXwhgXvHvmV5vBAAL4ShNbbRAQuJcDicI_nSMxH9HHpsRmNjDlJGeeS2DU5ryr1nYIAALJQXkA8EP4Xyilc98Cjt53yg5wepVpPDkMPvY2HP7LLLxwO3W5-F78c2z3HeQ8Drh1x2nRtJL6zinHnXOTcvP_tanQk2NDb1LhbvCOrY47xF8FTT5I7OOoPfMzKLKHJ4mEFUahpCbLJBgaHNr1D9E5ULJvx-nAmuS9X5hCY_YATkiK1HHjRsDSoBVD6XyULCR3WVwjKBGx3Wxsg72QO-9mxDtG8xD0HuvEgXj7LVvUvbzKxTfj-U-F26KigmU_1oA6T_CtzD8ULEBd0rx_znBjOfOPuNB_06yeQYU7faP0RTOodFxb7beRiPfEylivREzZZhgacEzIrGYvT18L-QMgtF2Zxl51ccDdp2vkEQoqR0Filf2E2hD3_0HoJpObEe51Z81py-jWxE3cFpe1pvE0Mi74e0d0Wc9YFsoAO5rszRsyBj1-S0HB8CbGIGEwBCO8rNtnTUUIBsrKFnlcf8oQbEdcjgvoI3w9zMTFK1sr0PxyKOOhcWrbSdwHcnbxow9gnqlWacg5neV81cfH5ojJz5LYaohwFF_9NnnniylFGMQu8YENTJBeBjBltCw9JkXkEhh08N_-E1vEZyzxpnc0NeiRBDY9GsDiUChe4MWUOckbiqmkKiLhv50FTNEyCT7pe2khvWZMiMo8BwIsRoNxULcq89XO6euBrNyRMJgDk_y7eWHnuXIQvDn70aGa1ebYDSrnU06eye45fmWucjXxfOO3T0UoRE2A9L4dZKGNszhQKhjFflHZi_0onVXSfoxe-xMokCMnIaalI3OWq5V6VDr4P7OPv6-fsZBZKKNHHCPMv2ehv9uXRZUP1IZ6F5KhaL27tqq7uTwlLPx-rTkmyHKDPKj8Y1o_MBcKI4A_ynKHl4VqzsoKvd1FD3S4TSbniCrH804ROs_xHXX8jADCF7ua-mSmEaRALBJlQCKT_7vV1CpGvyaThrB5WVkCY3MM89_BXbLmdyydgc6o3GtD04m9FuwhdKXu2H57ucsZU8SI_0MM1biGsKm5nzodf0y6H8vpnsCZsGTvRWzn4PRrH2J4CkCtbBUPDInRq7ooQ5rly62bgtLO1tGGy0u7bwMfkfO27sqar3EtOLeHW5-O0ZKtaBsARk6ppHk-dZpYUvbA2_16mQL2Rm9K7fu_xNtMb_gEXxAhOeMHxRex9l9GrtZ48tMqf9A8FmrRNqj2VeO6PpO8g_lwO3c_WBrnMJW54NLbZFuL4xdB6wqwCxHD33CwyHRRgjrcY90fq0oSxq2AUiqM4miwnuDak4XVdaUo_Ity3cZ_Vvtvf8iBZdcFa3dn_wTFb9INKcYNOsA8lwHp0pqktXM6ZK21b6GOVFlKE1OaPVwYaBs6Wp7FNwzjOWnBRAVKTypwFUb6EFV4gF30gqNAtP0CXIwoBLnu47zyULxOHckC6EbnFcMqmReLXAK7JgQWSeMQ8rmlOmhlRqASNmZxj359ZX7_C5qwi45SUQJz4LNQ9-rfKvf4k6LoxUWi1OQuC77STOoNEAtt0hHus1n9CttbVXL1ti38IINTU5PNr2MsBKFTkmdLoV9D1lD2JPiTeXpTYqotliakQPGziRWcaS_HlVwFe0O599mm0wC5SKWyPjGHCpeeBgyYDh66aGapkqV77uiMQUui_itE1iduwGb5zzMODtmuBdkTStdHwVsCTRt_cPZSmVnRNCx-BuZEaD1UBiqXzLTSbMtjSYIs1l9v6dYfMK8t42RJLycoDORWh-6Oiu_LEZ3kGISWcHHlUsHvc2gT2u3U9ArUoRNL8ZBrFLrzcHfd-VnNG8wmrPM6p0GVLB6tXyrZoy3_MAcBg3VAVY0cAsLsUQLVY0ENVGg_HmZ3jkBPLMInk3iv4nxAun6hWUeECA4PdJGvU-TIYnxJE-PviuyN0YQxFwPqJPm_oS9IgUXLVzsn3jRb8J9w==",
+    "summary": []
+   },
+   {
+    "id": "msg_07b3d1fc0073441c006afe625a583487d092ca0e4c8caff76a",
+    "type": "message",
+    "status": "completed",
+    "content": [
+     {
+      "type": "output_text",
+      "annotations": [
+       {
+        "type": "url_citation",
+        "end_index": 993,
+        "start_index": 899,
+        "title": "How to Create an AI Voice for YouTube Videos (2026) – PlayHT",
+        "url": "https://playht-ai.com/create-ai-voice-for-youtube-videos/?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 1257,
+        "start_index": 1175,
+        "title": "Best AI Voice Tools 2026: ElevenLabs vs Murf vs WellSaid",
+        "url": "https://beststacked.com/best-ai-voice-tools?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 1466,
+        "start_index": 1383,
+        "title": "Best AI Voiceover Tools in 2026: 8 Tools Compared",
+        "url": "https://rankite.com/blog/best-ai-voiceover-tools?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 1686,
+        "start_index": 1603,
+        "title": "Best AI Voiceover Tools in 2026: 8 Tools Compared",
+        "url": "https://rankite.com/blog/best-ai-voiceover-tools?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 2131,
+        "start_index": 2021,
+        "title": "YouTube channel monetization policies - YouTube Studio App Help Center",
+        "url": "https://support.google.com/youtubecreatorstudio/answer/1311392?hl=en&utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 2594,
+        "start_index": 2432,
+        "title": "YouTube | Description of Service and Associated Risk Profile",
+        "url": "https://storage.googleapis.com/transparencyreport/report-downloads/dsa-risk-assessment_2025-8-28_2025-8-28_en_v1.pdf?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 3136,
+        "start_index": 3040,
+        "title": "How to Make an AI Voiceover for YouTube | VoiceoverWise",
+        "url": "https://voiceoverwise.com/blog/ai-voiceover-for-youtube?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 3672,
+        "start_index": 3578,
+        "title": "How to Create an AI Voice for YouTube Videos (2026) – PlayHT",
+        "url": "https://playht-ai.com/create-ai-voice-for-youtube-videos/?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 4078,
+        "start_index": 3995,
+        "title": "Best AI Voiceover Tools in 2026: 8 Tools Compared",
+        "url": "https://rankite.com/blog/best-ai-voiceover-tools?utm_source=openai"
+       }
+      ],
+      "logprobs": [],
+      "text": "I can help — do you want: (A) a quick how-to workflow + tool recommendations, (B) a script written for a specific video and formatted for TTS, or (C) a ready-to-copy prompt/SSML for a specific AI voice (e.g., ElevenLabs, Murf)? Tell me which and what your video is (topic, length, tone).\n\nWhile you choose, here’s a short, actionable guide you can use now.\n\n1) Quick 5-step workflow\n- Write a tight narration script timed to your edit (read ~130–160 words per minute for natural pacing).  \n- Choose a TTS/voice-cloning tool that fits your budget and licensing needs (examples below).  \n- Generate short test clips, fix pronunciations and pacing (many tools let you edit phonemes or use SSML).  \n- Clean and edit audio (remove breaths, smooth loudness, add subtle room reverb if needed).  \n- Sync to video, add captions/subtitles, and when publishing follow YouTube disclosure/monetization guidance. ([playht-ai.com](https://playht-ai.com/create-ai-voice-for-youtube-videos/?utm_source=openai))\n\n2) Which tools to consider (pick by use case)\n- ElevenLabs — best for very natural narration and cloning your own voice; good for creators who need high-quality, expressive reads. ([beststacked.com](https://beststacked.com/best-ai-voice-tools?utm_source=openai))  \n- Murf / WellSaid Labs — solid choices for e-learning, explainer or corporate-style narration with team/workflow features. ([rankite.com](https://rankite.com/blog/best-ai-voiceover-tools?utm_source=openai))  \n- PlayHT, Narakeet, Amazon Polly / Google Cloud TTS — good if you need scalable or API-based production (and different price models). ([rankite.com](https://rankite.com/blog/best-ai-voiceover-tools?utm_source=openai))\n\n3) YouTube rules & monetization (short)\n- As of Nov 19, 2026, YouTube requires creators to obey its content/monetization policies (channels with repetitive/mass-produced content can be denied monetization) — using AI voiceovers is allowed but you must ensure the overall content demonstrates unique creator value and follows policy. ([support.google.com](https://support.google.com/youtubecreatorstudio/answer/1311392?hl=en&utm_source=openai))  \n- YouTube also uses tools/labels for synthetic content and may apply labels or SynthID when content is synthetic/manipulated; be careful with deceptive cloning or celebrity voices. Always check the tool’s commercial/licensing terms and get written permission before cloning another person’s voice. ([storage.googleapis.com](https://storage.googleapis.com/transparencyreport/report-downloads/dsa-risk-assessment_2025-8-28_2025-8-28_en_v1.pdf?utm_source=openai))\n\n4) Practical tips to make AI voiceovers sound human\n- Use shorter sentences and explicit punctuation (periods create pauses); insert SSML breaks for dramatic timing.  \n- Vary sentence length and add parenthetical performance notes in your prompt: e.g., “[warm, slightly upbeat]” or “[pause 400ms]” where needed.  \n- Generate multiple takes and pick the best; layer a subtle human breath track if needed; apply light compression and a de-esser. ([voiceoverwise.com](https://voiceoverwise.com/blog/ai-voiceover-for-youtube?utm_source=openai))\n\n5) Sample prompt + minimal SSML (copy into ElevenLabs/PlayHT/etc.)\n- Plain prompt: “Narrate in a clear, friendly, mid‑tempo voice. Warm, confident delivery. Emphasize the phrase ‘save time and money’.”  \n- SSML snippet example (conceptual — tools differ): <speak><prosody rate=\"medium\" pitch=\"default\">Welcome to our channel.</prosody><break time=\"400ms\"/>Today we’ll show you how to...</speak>  \n(Adapt SSML to your chosen tool’s syntax.) ([playht-ai.com](https://playht-ai.com/create-ai-voice-for-youtube-videos/?utm_source=openai))\n\n6) Licensing & ethics checklist before you publish\n- Confirm the tool’s commercial license for use on YouTube.  \n- Don’t clone a public figure or another creator without written permission.  \n- Add captions and, when appropriate, an “AI-generated voice” disclosure in the description if your content could be misleading. ([rankite.com](https://rankite.com/blog/best-ai-voiceover-tools?utm_source=openai))\n\nIf you want, I can immediately:\n- Draft a 60–90 second script for your topic and pace it for TTS, or  \n- Produce a ready-to-paste ElevenLabs prompt with performance directions and SSML breaks for a specific tone, or  \n- Recommend the best tool and plan (cost estimate) if you tell me expected monthly minutes and whether you want voice cloning.\n\nWhich would you like me to do next?"
+     }
+    ],
+    "role": "assistant"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "in_memory",
+  "reasoning": {
+   "context": "current_turn",
+   "effort": "medium",
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "store": true,
+  "temperature": 1.0,
+  "text": {
+   "format": {
+    "type": "text"
+   },
+   "verbosity": "medium"
+  },
+  "tool_choice": "required",
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "total_tokens": 0
+   },
+   "web_search": {
+    "num_requests": 1
+   }
+  },
+  "tools": [
+   {
+    "type": "web_search",
+    "return_token_budget": "default",
+    "search_content_types": [
+     "text"
+    ],
+    "search_context_size": "medium",
+    "user_location": {
+     "type": "approximate",
+     "city": null,
+     "country": "US",
+     "region": null,
+     "timezone": null
+    }
+   }
+  ],
+  "top_logprobs": 0,
+  "top_p": 1.0,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 8937,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    },
+    "cached_tokens": 3456
+   },
+   "output_tokens": 2011,
+   "output_tokens_details": {
+    "reasoning_tokens": 896
+   },
+   "total_tokens": 10948
+  },
+  "user": null,
+  "metadata": {}
+ }
+}

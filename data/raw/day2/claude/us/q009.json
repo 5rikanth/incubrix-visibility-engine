@@ -1,0 +1,355 @@
+{
+ "meta": {
+  "run_id": "day2",
+  "question_id": "q009",
+  "engine": "claude",
+  "market": "us",
+  "question": "How can I add subtitles to a video?",
+  "checked_at": "2026-11-19T02:43:46+00:00",
+  "prompt": "How can I add subtitles to a video?",
+  "location_setting": "user_location.country=US, tool_choice=any (search required)",
+  "model": "claude-haiku-5-5"
+ },
+ "normalised": {
+  "location_setting": "user_location.country=US, tool_choice=any (search required)",
+  "model": "claude-haiku-5-5",
+  "answer_text": "There are three common routes, depending on whether you want a separate subtitle file or text burned into the picture.\n\n**1. Auto-generate subtitles in an online editor**\nTools like Kapwing and VEED can transcribe the speech for you. In Kapwing, you upload the clip, open the Subtitles tool, and pick Auto Subtitles, and exporting the project hardcodes the subtitles into the video. VEED works similarly: upload the video, click 'Subtitles,' and hit the 'Auto-subtitle' button. Auto-generated text can contain errors, so proofread it before exporting.\n\n**2. Upload an SRT file to a platform like YouTube (no re-encoding)**\nKeep the video untouched and attach a subtitle file. In YouTube Studio, select Subtitles from the left menu, click ADD LANGUAGE and select your language, and then under \"Subtitles\", click ADD. From there you can upload a file, choosing whether it already has timing. Viewers can then turn captions on or off.\n\n**3. Burn subtitles in with a free tool**\nThis is useful when you need the text permanently visible, such as for social media.\n- **HandBrake:** Open your file and use the Subtitles tab to add your subtitle track, and it will burn the subtitles in during encoding.\n- **FFmpeg (command line):** Run `ffmpeg -i input.mp4 -vf subtitles=subtitles.srt output.mp4`. The `-vf subtitles=` filter draws the SRT file into the frames. You can also style the text, for example with a font size and typeface in `force_style`.\n\n**Tips**\n- Subtitle files are usually SRT or VTT. You can write one yourself in a text editor or create one with a free tool like Aegisub, which lets you export subtitles once you're done editing.\n- To watch with subtitles in VLC, open the video, then use the subtitle menu to load your file.\n\nTell me which device or platform you're using (Windows, Mac, phone, YouTube, Premiere, etc.) and I can give you more specific steps.",
+  "citations": [
+   {
+    "url": "https://www.kapwing.com/subtitles",
+    "title": "Auto-Subtitle Generator — 99% Accurate (Free)",
+    "domain": "kapwing.com"
+   },
+   {
+    "url": "https://www.veed.io/tools/add-subtitles",
+    "title": "Add Subtitles to Video Online - Try for Free, 99.9% Accuracy - VEED",
+    "domain": "veed.io"
+   },
+   {
+    "url": "https://support.google.com/youtube/answer/2734796?hl=en",
+    "title": "Add subtitles & captions - YouTube Help",
+    "domain": "support.google.com"
+   },
+   {
+    "url": "https://humtech.ucla.edu/instructional-support/using-video-ccle__trashed/adding-subtitles-to-media/",
+    "title": "How To – Adding Subtitles to Videos",
+    "domain": "humtech.ucla.edu"
+   }
+  ],
+  "sources_consulted": [
+   {
+    "url": "https://www.kapwing.com/subtitles",
+    "title": "Auto-Subtitle Generator — 99% Accurate (Free)",
+    "domain": "kapwing.com"
+   },
+   {
+    "url": "https://fliki.ai/blog/how-to-add-subtitle-to-a-video",
+    "title": "How to Add Subtitles to a Video (Every Method, Explained Simply) - Fliki",
+    "domain": "fliki.ai"
+   },
+   {
+    "url": "https://www.veed.io/tools/add-subtitles",
+    "title": "Add Subtitles to Video Online - Try for Free, 99.9% Accuracy - VEED",
+    "domain": "veed.io"
+   },
+   {
+    "url": "https://www.happyscribe.com/tools/add-subtitles-to-video",
+    "title": "Add Subtitles to Video Online - Free & Automatic",
+    "domain": "happyscribe.com"
+   },
+   {
+    "url": "https://support.google.com/youtube/answer/2734796?hl=en",
+    "title": "Add subtitles & captions - YouTube Help",
+    "domain": "support.google.com"
+   },
+   {
+    "url": "https://www.gumlet.com/learn/how-to-add-subtitles-to-video/",
+    "title": "How to Add Subtitles to a Video? - Gumlet",
+    "domain": "gumlet.com"
+   },
+   {
+    "url": "https://wayin.ai/blog/add-video-captions/",
+    "title": "How to Add Subtitles to a Video: A Step-by-Step Guide",
+    "domain": "wayin.ai"
+   },
+   {
+    "url": "https://videogenius.com/guides/add-subtitles-to-video.html",
+    "title": "How to Add Subtitles to a Video",
+    "domain": "videogenius.com"
+   },
+   {
+    "url": "https://www.mindstudio.ai/capabilities/add-subtitles-to-video",
+    "title": "Add Subtitles To Video",
+    "domain": "mindstudio.ai"
+   },
+   {
+    "url": "https://humtech.ucla.edu/instructional-support/using-video-ccle__trashed/adding-subtitles-to-media/",
+    "title": "How To – Adding Subtitles to Videos",
+    "domain": "humtech.ucla.edu"
+   }
+  ],
+  "web_search_used": true
+ },
+ "score": {
+  "mentioned": false,
+  "cited": false,
+  "google_position": null,
+  "first_mention_rank": null,
+  "competitors": [
+   "Adobe Premiere",
+   "Kapwing",
+   "VEED"
+  ],
+  "competitors_in_order": [
+   "Kapwing",
+   "VEED",
+   "Adobe Premiere"
+  ],
+  "competitor_domains": [
+   "Kapwing",
+   "VEED"
+  ],
+  "cited_domains": [
+   "humtech.ucla.edu",
+   "kapwing.com",
+   "support.google.com",
+   "veed.io"
+  ],
+  "answer_box_present": false,
+  "answer_box_domain": null,
+  "aio_present": false,
+  "aio_source_domains": [],
+  "score": 0
+ },
+ "response": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011ChBX1VniE2iVfqbEQsaDc",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "server_tool_use",
+    "id": "srvtoolu_01SjihzPkaDuz89q3JKLUxzc",
+    "name": "web_search",
+    "input": {
+     "query": "how to add subtitles to a video"
+    }
+   },
+   {
+    "type": "web_search_tool_result",
+    "tool_use_id": "srvtoolu_01SjihzPkaDuz89q3JKLUxzc",
+    "content": [
+     {
+      "type": "web_search_result",
+      "title": "Auto-Subtitle Generator — 99% Accurate (Free)",
+      "url": "https://www.kapwing.com/subtitles",
+      "encrypted_content": "Es8NCioIFhgCIiRiMjZiZmU3NS1iZTU5LTQxZDctYTE0Yi1lNDNhMzAwNWM2MTkSDKuytwikn5my/f/YbRoM74X7k87tgHlabcVQIjCGUd5YitRj5NcgixcITdkw1SXu1Fz9Kav9ZodFAuNMCth/QnSDxn/Vlwk1AyRCZJYq0gwByW/DDsiehJAGYpk2iPRugBPriZ4U93yYaIqzumS2qQDNw/QloSkaSkvwUReAuNQM/GRMwweZXRDPW1wnTP+G7vfEKizqaOm139l0RmmuHgKtsgddAoN1KX24py2Bu9mNDUDVI+l+fVUkM6ciRG4yfRkt80IBwe8o6SSYtDfYnm87Xy6JReUfLTEzme1AaIjRZd3L/ZF3YprQpjQB1mTnU562J+i2BxtzA2wttoXOFg7IdusaP5R52/zH0P22rk93bplcvyQZfmap/1yczej+N267G+mKYMETh2HfApfeLs7Lp3qMuOiidPmzziZCzcU2tAdjQDE8IChh7LpFatXoh9E1nbZl5QbeElCSIQ113bz2TrkbSV7O0KDzXUttz+NLt5dYJBs8OOmK4ZL9mG2rLMomwu5kymRoWyMPSTVroajht/kAhoGy5pL97Kbpfm5qSWdrQZwPUQIdELLhQePePCM/oRcpMKfFwu+w9FH4IbNR46ieemCo3JJsyih9RezuOX378dM0STxaJBzDs9L5wtBLBoKstmhKd2mUfk7Q7fbla7LgS1YhEEPIHX+zklPILzAVCIUNmU60jWNXC08H1kDXovO+mNFJGF2Kd1kg71lpXUNHsX6lsGLuVIcisLwqzUsoZZGaeC1fktrfb1u99mtkTnxdHlPLfmcWNgwYqkAQSs3MgCCcakndrAkgHUP0Qyr0q7ZV627ZPgC2Eqh0VH4Uj7GY2HI+uMk9ZU1AD+PqRJvJtYalXG1CV1tlDvA1Lx5YNrV0z2+EGyg5cnf16XVXwfL7sGVAVr4rS3YyhYL20gIQ2qcz5IiWH74lJQbIea5aSnVAVxtRjP3n8sDQPN9POpQcLzK1rivC7lH81nkoxMKNFxxdubA4es1Dp5pXRqKzh4EnCqAbKqMSImrCYpBw5YvZEyVGtFT7ygaNVH0tg92QMPDJZ4f9xUphZTdBUA0jbiH0w85n+Asbrw2fJBW8N1CcRrfdH/Nbs+6DLg3ySerq0NVGgHNFLikylnZNQ84LdN5gTnrR7me8q9hJsFg1YCGQX8ZWIofTiYHjFZ7N6K2RDMscjBoY31pYqnBuKpE7+7ObEIKn1IPb2OlBNLlhHr13YnQ9iyQessXZ4zrWTazRqYeDgJyOUJAkZAXIsgMBcjb3NRfm2MRWYQ7uIo9Uk8UMS01erYXWHkMLFc68QVc3u9Nri+IJGuCfILHWlO9x0IQmniwXb4omWq7lF/Q6Ft9TipIF1JDg/7TPAC3CHvol5JthXbVTTAd/BGpSOm8WWuOj8ziFqv0l4sGwywMCumcXXZNga0TawaMlaZKti0ETiZegX3r03dd3w3kkeKN4QTRdUOVklxcklCObNqEuK9hoogX/5bUV3iidk5Ensy0gMoyh5cQk+u8gZNbhbZe0L+FFz9R+JqxV58blUUkbTIm1Z+lRe1kldYfLhE0ZHOO6FD13CVsVI+6UfFY2+TDMA7ZZRCiyN/Sc66fZ8J0KuHDyoFN5FtiaabDFfC1awPSp9U97DKVjnHvXKt4vUhH/EURXxtD4gXA2hR2F6uYdn00v8eg6cVSOIPmowSMuGR5HY+w/oAtzTAdPYE0RoQVLIqs6jBO/+YIzKOJ+Io20C7qHEXjVZsbHFzw5ygiZn5+BDaYoQS48cd3hIkn5vmGwNMMtrqqTt1vKtoCikdIFNc33J/kxDnFvwF55rzkRG3GkG1WhQp0ZDE+EOj0QlxAGcCn92hr1mHPq7P/0XNoHIzl8y75rLAFo9+8eFgz+T+vVyVY2FoUr0tkwdBAhp6RE5j3nraA9c9l57RH7zHeBo4u6hohwl2z+bc0S10wHWF0D2jw2rx1ktwyzWYezkX0oFxTIUh7gtFIjicaKeslaC6n5Q0IykAZWFjFXfmnv2i33TNcjcvfI3TfQpXB3vvLiZR/KUvWbh4r6rhmYP3D/fWWGHkWOYriF/BDDJ8bDJllOPBbJaTE+EXQpwoxGc2qoac3aSHqcXLa5cCYgBWi7BLD7ewMwyqRgK/S18Q2LobSC0z/jYZ7Gt86IC1l6VD/D5UI64ihJOgTOF3MjV1aEgaMO/lJ8td1b4iXj2MOAEj+u5aRezd4Ri68a9+qYOjCuTGPsV/T6pbno97Ob/uRYMMYIqO+50pxVHol8+YyiGAM=",
+      "page_age": "161 days ago"
+     },
+     {
+      "type": "web_search_result",
+      "title": "How to Add Subtitles to a Video (Every Method, Explained Simply) - Fliki",
+      "url": "https://fliki.ai/blog/how-to-add-subtitle-to-a-video",
+      "encrypted_content": "EtMNCioIFhgCIiRiMjZiZmU3NS1iZTU5LTQxZDctYTE0Yi1lNDNhMzAwNWM2MTkSDEV1aQluaInYYp+P3RoMYkxIZsNZxRRBylDdIjA31RNE5p3Gp0eajHp+Hz/EXuchENNSSy7B7M5f21C5N2Js2LZ+P2bzJdoNB2Ns5f8q1gzBtcpMHTtHS+yqCSkr5Xs9uI4pxyLuPdqx8VLTrwwezBUF6GalY+H4PSgd+X8qS6HNv80MEqEdsRn+Xdo2GjEtWeQu85x7D1AIajeBmYz3w/LwxjfeUGCv5iHeD+tX6oDFcVIi2XYfrdWVzPUzHb79zcqXqZEN3fHsHEawAdBIfiT7YEAE4Cti+n1wQDxumTOXFWVrO5QnilwBfrtVNFhv2gJLoYLn+GKWyQ2OJ10vCjCXWbN1MSnVQeWvjOsbqAeTUNwK7YOWXS6Y6br9x74YYm2lcR4N7akZq+Q/jE84pBYkB4Os4r3ann07PFVLwPAsO2COoRZTzRhf3xcY/0wC6DeCExZ00oQmyMJZU7NwllkbeG425pR5UnvmKwkOphbMc+EgROm5UBNNKA00PgTBRBMLT06tcWU8ObwaR9/89u6H4+FFR7QD04s0bC2mBbBw1Zm/CZNpK4fYUWpguRMoGPj8ZHtAQEjaUIOdFyHhx2oKc1fJMCe7m6bG6fHifdbGGrVJaop/jY86ks+pvnoNQe1rCG2TsrBUnFBn8gavhttLtPmaGCqs6SzEMvFwoDJYWNVlHpCoLMwY4wqQl5JVoylQzfe/WvrpihwlICJjxM0sKZFF6uusimmEbvPuIDFTfgHX67YrBudSjpCjslNJkLzyWhRMtGPxb2yTQEcLbsOqLGL3VhMnvXuwEEoG2cN2iiuPItAVkRz1AteIFwFHd8at+TOvvgbaw/P9Q1hE84jCtDG9xcLu6V4LQE4BDP2MZ3CSEg0gl2Y4OQ653pFpMhm+ZR9KUUeuyapo5sHxVV7JqyOvEa25c6pRjUuTlR6g9pw//Tc0BGcamnvkZ9INk5a3Mh2ZD4Hc8fZCAjzJQaoX56SPh6+s3rhxtKwvfIT3ZwY+HyfuhpQqC8I4lutqzrmbmZMZ4LLkkHrlKC3FmJMo6oR0ZAg0c8vohPgLbZmvYFJYh7gNsxVs82x7sVglj6/DLdJ+CYF00TaqR+lZ69OaeqGA3NhrmRVLsWOluONGuXPPjRs70qP/khFSw0mTrfX8pMfidLXhq4mw4xm1LQILWWkJva7qvKFWJ2dOlDV2vZQM07YXCnVurp/8gL8xv+zBf8bz/9vafes8QSEc+FalSPD8pyOu9j9sXuxSr3c67g8nAgZLPH22p0i2oLKjsCUZJDZtRNEeZkje5LquZs3IoLqJDUnBnraAhbGWfeNilu4nDQQ8xZgyNq0FROry/yPfOUa6NqCnn+tbKzEYuFZwnT1sxCzc7n6eJmB9p9SVgC+Q8ORDd/0iGkK77N+HpdEqEZeXKLHLYC51VytJIKMw4mc+SHWhJTDkvsvetfHKjiEL/S4sO3hnVM5dOf0kPBEdu/ljOvcfIcUHBAuEr+0ep46hyv4n6F6o2AA8SkTeGTi2dKrb+LAlHAIvO8pf/sH/wplj/6v9GoPSeMG24mzyUEb0x1VVfNjMkn2NOck8BHqOPHWuvfn1ZfpzoopfU0p26XDlqVZm3FIkkSP26ZFMWAK4bSPpAvLAcOuoaekC+Fz+hgLRolkSdT9ngzL3WG0O3IJWVV2XWm1ijnoliz0elR5wS0QKKIu+uxuBdEnbFwdcxFpzKpMx6UHzcQs0x+DgO2/YUJN1wGSsZxRDB2QeOCfhxtw1GsIZEaHFt3h4wwKtW7RvZDSg3fzp11Y3Vu/70R1ynIM5e8+WbqXpJUBjLMQSiTOkoQtf93IjUxgQgNkvxmp4H/LmhSu4vCIOVb8CvXfEVtAMBI+6Ub4xZ8txGUprhEzn5ssKFWQCXq2FmBEFQN2ygFCEBIgIJfd2KEH7TB1UFTiD45cktvudI0gcezbbmRNFQjWSkuaPgaf8osgjte7nEn4DRDhI6QM6rBGnqe3UHyWLCcX6koob2xixVJ1eOKJswKGEadZdT2MMkKNliar/tcOm93U7A0EEJQm08KJoOQuXKG6Ho5WOkyQi3pffacQY7+LGPs9cUCFqyId2gagc95nNgzjdjMzyYF6lSgweI57Z2jQN0b55DzdO7CyIxbiAuknfCPtqiveS4v/Y735nPO403Q+NGJNADNX5AnAbdSwZJK3O8kTPPSD2FwbSA6IPiDKxmKGHF8V4lv0vj2XaDcKVBxnbJkPgPAAi/3nFYgD0HjnsumzurVanNrUn5xgD",
+      "page_age": "66 days ago"
+     },
+     {
+      "type": "web_search_result",
+      "title": "Add Subtitles to Video Online - Try for Free, 99.9% Accuracy - VEED",
+      "url": "https://www.veed.io/tools/add-subtitles",
+      "encrypted_content": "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",
+      "page_age": "8 days ago"
+     },
+     {
+      "type": "web_search_result",
+      "title": "Add Subtitles to Video Online - Free & Automatic",
+      "url": "https://www.happyscribe.com/tools/add-subtitles-to-video",
+      "encrypted_content": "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",
+      "page_age": "254 days ago"
+     },
+     {
+      "type": "web_search_result",
+      "title": "Add subtitles & captions - YouTube Help",
+      "url": "https://support.google.com/youtube/answer/2734796?hl=en",
+      "encrypted_content": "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",
+      "page_age": "2023 days ago"
+     },
+     {
+      "type": "web_search_result",
+      "title": "How to Add Subtitles to a Video? - Gumlet",
+      "url": "https://www.gumlet.com/learn/how-to-add-subtitles-to-video/",
+      "encrypted_content": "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",
+      "page_age": "834 days ago"
+     },
+     {
+      "type": "web_search_result",
+      "title": "How to Add Subtitles to a Video: A Step-by-Step Guide",
+      "url": "https://wayin.ai/blog/add-video-captions/",
+      "encrypted_content": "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",
+      "page_age": "124 days ago"
+     },
+     {
+      "type": "web_search_result",
+      "title": "How to Add Subtitles to a Video",
+      "url": "https://videogenius.com/guides/add-subtitles-to-video.html",
+      "encrypted_content": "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",
+      "page_age": null
+     },
+     {
+      "type": "web_search_result",
+      "title": "Add Subtitles To Video",
+      "url": "https://www.mindstudio.ai/capabilities/add-subtitles-to-video",
+      "encrypted_content": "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",
+      "page_age": null
+     },
+     {
+      "type": "web_search_result",
+      "title": "How To – Adding Subtitles to Videos",
+      "url": "https://humtech.ucla.edu/instructional-support/using-video-ccle__trashed/adding-subtitles-to-media/",
+      "encrypted_content": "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",
+      "page_age": null
+     }
+    ],
+    "caller": {
+     "type": "direct"
+    }
+   },
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQSuQkKEAgUGAI4AUIIdGhpbmtpbmcSDMp2gT1mbom1Czz5jhoM9dBzj68dn8Po1++MIjAU6QQc3G9hPh7EouArdOZCQDmglFvb58hjsgL8DvtzRzO9gX2HoJUxUjlZQxe8twAq1gje/tXg/aTwszUiwB5uYGCZUHVO6CB8+6ti6ZVayfPVvMkx88Cp9wDPW2a5Adr+XH0XsPSYt4VGnUFcLBKCpkuJ0WfDJJGQhGknC0aVLyz9KlvRG2pjYamynpjHBmcIBaw76peMdwtKoDU/5snfCage9n+OKGS1/2fpC89qhSMmVzHtC2+6oOV+eQa6G4sk29V9HudXSuVTRtWyAnRDrZQm9d+6GRzKSFrkClwJTOEM5FH+z56WrzF3glbp5Jk5dOmySwAmCfaIF8n82qVTz2A5tlIkaxYt5JH/mUiGnAYsK+44UMweiD2Jsdk168fLZ1pISRbdXSXSfCvCUZHlTanyMjimeTkQtkgZ248v4GQhjSYVUccWIXSlubxKU5caVCXq8g/f2x0I3dQfNMa7G4PsWBYpxHn/IvO60l6fi+QtvTm6CzIWuTINHxV8eFNNMT6mNP4NX+q5giAd1raLrB1LPN1rqhgAXAI0bejafzUlQLAlNNVcH4yF/orqUSfKlu7FZFp93jLVVRWPAdbCJZSC8rC+enMDKl0bUNyanmAwLAC1PpJSxm1a/GWFmzMYrLEEYj4FLpmcXE3hfnVRamvVs9iIihojTrAitgzrfigYbOJ2QorxsJ17/dtPQAPVkYEAmT8e0mt6O7ZWd2sAwRxYg2P4aNfXovevk3/joFLOfKjOpiPoaPJaG4S2W86z0o6dw6Nd8x+cnMOhnLOfVAHJc93AQ7ry15PG4UlSWXtiYmJQqBQkNFwUP+KqCdkTYrAroRkza7H25LyNaEi2qWkhRdNnjBRGSakXz+m3zTX2VXtwdaeOcMz/y0NsrZXJMP87QwB82aJhXGDajU2S+lDUXTIV/YdUJ2e1kMQAFhYGTiA2ZrTBIpheMWu/zPZdLlfVVVjhPSVZN4F1WRcLU8oyY4/c1q1N0d8m2F2NNBQpYVq2Eq6CDoLUjh75lds4bjyaPEAaZwHei4zGzcHylx/c5lIu1/vGF0nFsHxe4dpLW8MQgLsQqUhzSqCBvBPOjzMqwFb+EUnpbPkjftvuVY0QY8AuBms/9KPEDv1RP8FbYFUkgppP70aV0fQOs3OwkmH5PwKzQ67L7483CcK1RRjgIz3uZZBbLUtU1utUad7LNzHuWKBGqLd0EKKE6inZilzLWmTxmKTKMNvIwifBgYm3ShJJ1ZCXxaeeOKEbHHWOd8M4w46e+9WxuwVnm6H3Sb02YHBTUcVkk8w/z2KN8NKpVZpHqf/0eYuP870eQLUwrkz0Ys1S6gWCmZZDHALLkh3XMOmxo8YPnonUQ5ufxyXMcqt1jo6iCe+49Dmes+Do1Mk1skWxs0L6+A7GJsz/t2YUEWqA3QmeR2K0LyIpNqaFbUfe9eRJ/lhKyQ07+wS7fKzMgl/NJ3t6R3mBRPB+7vk7BFaerltSoYCkZUY4ZJkwPZQJbk62z/37utddoKGBXSmyJeOR0RNR8PxotJL0vevFqOSfA5oYAQ=="
+   },
+   {
+    "type": "text",
+    "text": "There are three common routes, depending on whether you want a separate subtitle file or text burned into the picture.\n\n**1. Auto-generate subtitles in an online editor**\nTools like Kapwing and VEED can transcribe the speech for you. In Kapwing, you upload the clip, open the Subtitles tool, and pick Auto Subtitles, and "
+   },
+   {
+    "citations": [
+     {
+      "type": "web_search_result_location",
+      "cited_text": "Step 3 Export or download Select the \"Export Project\" option in the top-right corner to hardcode your subtitles into the video and download the final ...",
+      "url": "https://www.kapwing.com/subtitles",
+      "title": "Auto-Subtitle Generator — 99% Accurate (Free)",
+      "encrypted_index": "Eo8BCioIFhgCIiRiMjZiZmU3NS1iZTU5LTQxZDctYTE0Yi1lNDNhMzAwNWM2MTkSDMeTUYFKA4OakZjWoxoMMQEytt7cC3puIsvMIjCJ0mbCNzP8znbPHx3OJ6g9TthPq/T19kf/NR8FNVN8EpKhvGtYsiCtC/QFENysVEIqEyfZ8p+tLJaxTRh0aR5287b5wfIYBA=="
+     }
+    ],
+    "type": "text",
+    "text": "exporting the project hardcodes the subtitles into the video"
+   },
+   {
+    "type": "text",
+    "text": ". VEED works similarly: "
+   },
+   {
+    "citations": [
+     {
+      "type": "web_search_result_location",
+      "cited_text": "**Upload video, click ‘Subtitles,’ and hit the ‘Auto-subtitle’ button**.\n\n",
+      "url": "https://www.veed.io/tools/add-subtitles",
+      "title": "Add Subtitles to Video Online - Try for Free, 99.9% Accuracy - VEED",
+      "encrypted_index": "Eo8BCioIFhgCIiRiMjZiZmU3NS1iZTU5LTQxZDctYTE0Yi1lNDNhMzAwNWM2MTkSDPHpYsQ4NU5p8lpQchoME4nPJfvor17lKnyVIjC1Zxd8Cz0gyl5daKlO7C+YOPUwWm3JEJzsME0n73jGRplTo9gIZ8eGEyrXAEuHVREqE6A0NgrN0IoHViXKIU/PvOy0pMYYBA=="
+     }
+    ],
+    "type": "text",
+    "text": "upload the video, click 'Subtitles,' and hit the 'Auto-subtitle' button."
+   },
+   {
+    "type": "text",
+    "text": " Auto-generated text can contain errors, so proofread it before exporting.\n\n**2. Upload an SRT file to a platform like YouTube (no re-encoding)**\nKeep the video untouched and attach a subtitle file. In YouTube Studio, "
+   },
+   {
+    "citations": [
+     {
+      "type": "web_search_result_location",
+      "cited_text": "From the left menu, select **Subtitles**.\n",
+      "url": "https://support.google.com/youtube/answer/2734796?hl=en",
+      "title": "Add subtitles & captions - YouTube Help",
+      "encrypted_index": "Eo8BCioIFhgCIiRiMjZiZmU3NS1iZTU5LTQxZDctYTE0Yi1lNDNhMzAwNWM2MTkSDAYDrewV3prj5LXdcxoM/K0yiv0CTwZrosaSIjDBDpB0UYVcIP7EiTSg2eyXYVQZAPrL9IiTdTc9s3i2VWnmL8ZukQVSFyGoYBNz/NAqE8vX7yMFR0GCmHieameboY/0h0AYBA=="
+     }
+    ],
+    "type": "text",
+    "text": "select Subtitles from the left menu"
+   },
+   {
+    "type": "text",
+    "text": ", "
+   },
+   {
+    "citations": [
+     {
+      "type": "web_search_result_location",
+      "cited_text": "Click **ADD LANGUAGE** and select your language.\n",
+      "url": "https://support.google.com/youtube/answer/2734796?hl=en",
+      "title": "Add subtitles & captions - YouTube Help",
+      "encrypted_index": "EpABCioIFhgCIiRiMjZiZmU3NS1iZTU5LTQxZDctYTE0Yi1lNDNhMzAwNWM2MTkSDPcOP9xYtg0naq5OBxoM/s5J4oJvVcqV5vtlIjDsITo0EnpFeISwfoWoLOAqDlS9eUbZQBfxbrn2Eou1aXWk5L2Q4b7iyES318BIj5IqFOs36xCFlFl8P5IjH45o/wSoyhUaGAQ="
+     }
+    ],
+    "type": "text",
+    "text": "click ADD LANGUAGE and select your language"
+   },
+   {
+    "type": "text",
+    "text": ", and then "
+   },
+   {
+    "citations": [
+     {
+      "type": "web_search_result_location",
+      "cited_text": "Under \"Subtitles\", click **ADD**.\n",
+      "url": "https://support.google.com/youtube/answer/2734796?hl=en",
+      "title": "Add subtitles & captions - YouTube Help",
+      "encrypted_index": "EpABCioIFhgCIiRiMjZiZmU3NS1iZTU5LTQxZDctYTE0Yi1lNDNhMzAwNWM2MTkSDB2sWlAwxLylOux6vxoMjghr/j61N7VcLcJpIjCCQNz1hJlxsLUduTg1cu60kcy6vbEVakOLH4fegha5uhygDxU2yDx+uK+Kha7evGAqFKg3a7pvDzo4HkELvZOnnTPkLNfDGAQ="
+     }
+    ],
+    "type": "text",
+    "text": "under \"Subtitles\", click ADD"
+   },
+   {
+    "type": "text",
+    "text": ". From there you can upload a file, choosing whether it already has timing. Viewers can then turn captions on or off.\n\n**3. Burn subtitles in with a free tool**\nThis is useful when you need the text permanently visible, such as for social media.\n- **HandBrake:** Open your file and use the Subtitles tab to add your subtitle track, and it will burn the subtitles in during encoding.\n- **FFmpeg (command line):** Run `ffmpeg -i input.mp4 -vf subtitles=subtitles.srt output.mp4`. The `-vf subtitles=` filter draws the SRT file into the frames. You can also style the text, for example with a font size and typeface in `force_style`.\n\n**Tips**\n- Subtitle files are usually SRT or VTT. You can write one yourself in a text editor or create one with a free tool like Aegisub, which lets you "
+   },
+   {
+    "citations": [
+     {
+      "type": "web_search_result_location",
+      "cited_text": "Select “Export Subtitles…” (not “Save Subtitles”).\n\n",
+      "url": "https://humtech.ucla.edu/instructional-support/using-video-ccle__trashed/adding-subtitles-to-media/",
+      "title": "How To – Adding Subtitles to Videos",
+      "encrypted_index": "EpABCioIFhgCIiRiMjZiZmU3NS1iZTU5LTQxZDctYTE0Yi1lNDNhMzAwNWM2MTkSDMrizMoZjtDhpOdjkBoM34yTq6xfL8jP4iC4IjB+AlBYopH9uM6yT3KlUXzzMBOBGso4W3ZXwbomFN7EImLEm1h4K3mPtTRLdheeSUEqFMUjkXT802hfaA2CpBFbYQC6eDb7GAQ="
+     }
+    ],
+    "type": "text",
+    "text": "export subtitles"
+   },
+   {
+    "type": "text",
+    "text": " once you're done editing.\n- To watch with subtitles in VLC, open the video, then use the subtitle menu to load your file.\n\nTell me which device or platform you're using (Windows, Mac, phone, YouTube, Premiere, etc.) and I can give you more specific steps."
+   }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 15811,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 1054,
+   "output_tokens_details": {
+    "thinking_tokens": 220
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard",
+   "server_tool_use": {
+    "web_search_requests": 1,
+    "web_fetch_requests": 0
+   }
+  },
+  "diagnostics": null
+ }
+}

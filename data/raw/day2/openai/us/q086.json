@@ -1,0 +1,400 @@
+{
+ "meta": {
+  "run_id": "day2",
+  "question_id": "q086",
+  "engine": "openai",
+  "market": "us",
+  "question": "opus clip alternative for hindi language",
+  "checked_at": "2026-11-19T02:43:16+00:00",
+  "prompt": "opus clip alternative for hindi language",
+  "location_setting": "user_location.country=US, tool_choice=required",
+  "model": "gpt-5-mini-2025-08-07"
+ },
+ "normalised": {
+  "location_setting": "user_location.country=US, tool_choice=required",
+  "model": "gpt-5-mini-2025-08-07",
+  "answer_text": "I ran a quick check and here are practical Opus Clip–style alternatives that explicitly support Hindi (transcription/subtitles and/or clipping/dubbing). Pick by which feature you need most (auto‑clip/highlight, accurate Hindi ASR, easy caption styling, or dubbing).\n\nTop picks — short summaries and what they support\n- Vizard — AI clipping + auto transcription that lists Hindi in its supported languages (closest to Opus Clip for automated short‑form creation). ([help.vizard.ai](https://help.vizard.ai/en/articles/8767561-what-languages-are-supported?utm_source=openai))  \n- VEED — browser editor with one‑click auto‑subtitles, subtitle translation and styling; VEED lists Hindi as a supported language for subtitle generation. Good for captions + quick edits. ([support.veed.io](https://support.veed.io/en/articles/6971225-languages-we-support-for-subtitle-generation-and-translation?utm_source=openai))  \n- Kapwing — browser editor with auto‑subtitles, support for Hindi (and Hinglish/Romanized Hindi options), plus simple clip/trim tools and subtitle exports. ([kapwing.com](https://www.kapwing.com/subtitles/video/hindi?utm_source=openai))  \n- Pictory — automatic transcription, subtitle generation and AI dubbing that includes Hindi; useful if you want quick scene extraction + voiceover in Hindi. ([kb.pictory.ai](https://kb.pictory.ai/en/articles/8468861-how-to-transcribe-and-caption-non-english-videos?utm_source=openai))  \n- Wisecut — focused on auto‑cuts (removing silences, making shorter clips) and subtitle generation; documentation/community posts indicate Hindi support. Good if your priority is automated pacing + captions. ([help.wisecut.video](https://help.wisecut.video/article/error-when-creating-a-project-on-wisecut?utm_source=openai))  \n- Descript — full text‑based editing (edit the transcript to edit the audio/video); Descript lists Hindi transcription support in beta (so test for your accent/recording). ([descript.canny.io](https://descript.canny.io/changelog/version-34-release?utm_source=openai))\n\nIf you need the most accurate Hindi transcripts (for better automatic clipping/captioning)\n- Consider doing transcription with a dedicated ASR model (OpenAI Whisper or a Hindi‑fine‑tuned Whisper variant / other ASR providers), then import the transcript into an editor to auto‑clip or style captions. Whisper supports Hindi but accuracy can vary, and fine‑tuned Hindi models exist that improve WER — so always test on a sample of your audio. ([developers.openai.com](https://developers.openai.com/api/docs/guides/text-to-speech?utm_source=openai))\n\nPractical recommendations / workflow\n- If you want Opus Clip–style “upload long video → automatic short clips” in Hindi: try Vizard first, then VEED or Wisecut. (Test 1–2 representative videos to check highlight selection and transcript quality.) ([help.vizard.ai](https://help.vizard.ai/en/articles/8767561-what-languages-are-supported?utm_source=openai))  \n- If captions accuracy is most important: generate a transcript with a high‑quality ASR (or a Hindi‑fine‑tuned Whisper) and then use Kapwing/VEED/Pictory to burn or style subtitles. ([huggingface.co](https://huggingface.co/zindagi-technologies/whisper-small-hindi?utm_source=openai))  \n- If you need text‑based video editing (delete filler words by editing text): test Descript’s Hindi beta on short samples before committing. ([descript.canny.io](https://descript.canny.io/changelog/version-34-release?utm_source=openai))\n\nNotes / caveats\n- “Hindi support” and real accuracy differ by accent, background noise, and whether you want Devanagari vs Roman (Hinglish) output — always run a short test. ASR accuracy for Hindi is improving but variable; fine‑tuned models can help. ([aividgen.app](https://aividgen.app/hindi-speech-to-text-benchmark/?utm_source=openai))\n\nIf you want, I can:\n- Suggest the single best choice for your exact use case (YouTube shorts, podcasts, lectures, social Reels, etc.) — tell me what you publish and which features you prioritize (auto‑clipping, highest subtitle accuracy, Hinglish/Roman script, dubbing).  \n- Run a side‑by‑side quick feature/price comparison for 2–3 tools you care about.\n\nWhich features matter most for your Hindi videos?",
+  "citations": [
+   {
+    "url": "https://help.vizard.ai/en/articles/8767561-what-languages-are-supported?utm_source=openai",
+    "title": "What languages are supported? | Vizard | Help Center",
+    "domain": "help.vizard.ai"
+   },
+   {
+    "url": "https://support.veed.io/en/articles/6971225-languages-we-support-for-subtitle-generation-and-translation?utm_source=openai",
+    "title": "Languages we support for subtitle generation and translation | VEED Help Center",
+    "domain": "support.veed.io"
+   },
+   {
+    "url": "https://www.kapwing.com/subtitles/video/hindi?utm_source=openai",
+    "title": "Generate Hindi Video Subtitles — Online",
+    "domain": "kapwing.com"
+   },
+   {
+    "url": "https://kb.pictory.ai/en/articles/8468861-how-to-transcribe-and-caption-non-english-videos?utm_source=openai",
+    "title": "How to transcribe and caption non-English videos? | Pictory Help Center",
+    "domain": "kb.pictory.ai"
+   },
+   {
+    "url": "https://help.wisecut.video/article/error-when-creating-a-project-on-wisecut?utm_source=openai",
+    "title": "Wisecut Help Center | Error When Creating a Project on Wisecut (Project failed)",
+    "domain": "help.wisecut.video"
+   },
+   {
+    "url": "https://descript.canny.io/changelog/version-34-release?utm_source=openai",
+    "title": "Version 34 Release | Descript Changelog",
+    "domain": "descript.canny.io"
+   },
+   {
+    "url": "https://developers.openai.com/api/docs/guides/text-to-speech?utm_source=openai",
+    "title": "Text to speech | OpenAI API",
+    "domain": "developers.openai.com"
+   },
+   {
+    "url": "https://huggingface.co/zindagi-technologies/whisper-small-hindi?utm_source=openai",
+    "title": "zindagi-technologies/whisper-small-hindi · Hugging Face",
+    "domain": "huggingface.co"
+   },
+   {
+    "url": "https://aividgen.app/hindi-speech-to-text-benchmark/?utm_source=openai",
+    "title": "Hindi Speech-to-Text Accuracy Benchmark (2026) | AIVidGen",
+    "domain": "aividgen.app"
+   }
+  ],
+  "web_search_used": true
+ },
+ "score": {
+  "mentioned": false,
+  "cited": false,
+  "google_position": null,
+  "first_mention_rank": null,
+  "competitors": [
+   "Descript",
+   "Kapwing",
+   "OpusClip",
+   "Pictory",
+   "VEED",
+   "Vizard",
+   "Wisecut"
+  ],
+  "competitors_in_order": [
+   "OpusClip",
+   "Vizard",
+   "VEED",
+   "Kapwing",
+   "Pictory",
+   "Wisecut",
+   "Descript"
+  ],
+  "competitor_domains": [
+   "Kapwing",
+   "Pictory",
+   "VEED",
+   "Vizard",
+   "Wisecut"
+  ],
+  "cited_domains": [
+   "aividgen.app",
+   "descript.canny.io",
+   "developers.openai.com",
+   "help.vizard.ai",
+   "help.wisecut.video",
+   "huggingface.co",
+   "kapwing.com",
+   "kb.pictory.ai",
+   "support.veed.io"
+  ],
+  "answer_box_present": false,
+  "answer_box_domain": null,
+  "aio_present": false,
+  "aio_source_domains": [],
+  "score": 0
+ },
+ "response": {
+  "id": "resp_0b1631992afd0c0f006afe6246633487d0b27abd5611ed333c",
+  "object": "response",
+  "created_at": 1795056198,
+  "status": "completed",
+  "access_programs": null,
+  "background": false,
+  "billing": {
+   "payer": "developer"
+  },
+  "completed_at": 1795056245,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "image": {
+   "context_compression": "disabled"
+  },
+  "incomplete_details": null,
+  "input_transformations": [],
+  "instructions": null,
+  "max_output_tokens": null,
+  "max_tool_calls": null,
+  "model": "gpt-5-mini-2025-08-07",
+  "moderation": null,
+  "output": [
+   {
+    "id": "rs_0b1631992afd0c0f006afe6246cd0887d09e914e8550186ee6",
+    "type": "reasoning",
+    "content": [],
+    "encrypted_content": "gAAAAABq_mJ4AL-Ee3H6LuGAJlIiGiA_R2FGpqAhKjrgeo1J7YRgCHE6TO3aDDZM1NFlPRo_qDHHJctB9TQGdDckBDsscsERHxknVLlu_0aST7hOabs6iHxBoJdY0Pfx0H6FLL-We2tU0knFjOhCswuHtFPdR5nxC30uPP-HzrZCdZ8pztqx3UC6yxbLMSKGuJcQEkDsVWRKBAg94NZsu6nClxXkrSWwHzAmTsG2KUiF0jfuVSwcQxZk9c6rzzWizLnnIz8Xn_uL2kE6yub2JY88tWBBTGU37PHPklrJDALLfC3ply78tNdksDTn4N9Jpi_qbREpI2ybFm-TwypjnTszCo1BmWVoVqTnO2VpVBoF7YsDGLW6Bgx8Darrgu3KkKDRTSyxxRp0pBc0GxV_Cuq6Y62mRPys58FTl2FvtxsLoKHH4cZIdBXL7b2nABlH5dDYjUKs1YakR0JZVY_LylTN_3-rg4TLqrD7t0Qp8rkdT7FUIJZJoA27niDou4qMISbf704bkhnh81njkVHQ_tPR1RDsAjkvWzVE0JaBqI7TX5QXLzrdxje9_vK_BnBpXA6zNUV-Y2NcAOSJZE_Iehis5QVKJyx0_G51ZmKwCCAQ3CywN1iLuE-fUl6b7C6y2qUyLXBT-yW6RKSFfwl9V5ZYBrfadGu7shicI5tvTsRJhmJirhachU_eSSnT8dtNbNB12D7CWPCaOr44rbNVZZSn9flBk33rEPzeeNEjIEPBEloigrVacEIbm_80V30SvOgNFg8idxbFYGksUNw7Umgsr8f_eyHrN82hXewxwHpWlVD1hecai8KLbVbCGLpPVCDyiohfzIVcs97w8OMBeoS5w07uhQfou6OzMnVcjoFa8ev5hg8iNtwNXe_Ss2Wc6aktn2E1FevhL7qX4rWFTR2lpUYtP_NQRPDjrA_pC_8nKQLVfdCqmahNPL0mNdid9S1yXqauItURsq5iP5G_TBen188OunRyMbWaWktV7XmOfcQFkyMzpscsP9-amTm1jWIb5GDLWdp0p7IrUAxzQ6I6yms1r4_m6wJDalXQaeCL67SChM78AthB4lr4S9HqcHQaYQ1jZs7i-fXdWAm5yNKlqyd9IXdfa2hDj5Be3VH2tpThGU4yTe8pRlYh8MbdMvJiljBXm7RYsz5x9pyEtxALVzcAqUhv15avK3LL5JFxQco4lxJMDl1dlk8MnHG20sZLr5ubVNIdfUJgdH3J9e73fYCireKXPmjNtW6qADVH6wGHKm7oe-ZuZ7MwHdT6RC8FFsmaQhA-gw6E3vHCN_R3F7RdeXW2W3CNq55-7h7kyXd1wnTSD1S7ErT4t08iMelQim1JylZ_U0_lUvrI7ttBcnn6joTSof-ll03RZWBih_uOzm0SdBjxyVLRVm8ege6k1eESZUponZEg5jQekdlGZjKNHW5ChgJoFeATAtr18n7N6fVqJp7DOHiNDxsw-Dico-KaZC5Pb5TDr6v5MxZigtGBXA66Obgl9ek-Z6m8Jvg0p3I9K1JqYaViEbGoN9F9nVRDdifDKqozIPV4dDLLbNzZRGPYkabt_NiwEb0IW7KkenSE1azyNThng7gLZEm5wfpuU7K33hgCkj3yBcZ9e0RbgYKBZt7boV2fhxa1KvqFpiFVdPypFDivZMqxVFtY64N424RZkGJvVWXEDyc7JIDZ_gtl28D6dTPj0l-m_XM0QzhU9N3r0C8W1T0YM1dJXh5XlYgagO-oplTFW16hhLlDmbv7D9kunDAEV3M20w9JLMAn5qAuKNlsFNKVafcy9Hqyn0RG4FmDNdxlGmKwRrw57rwpUUasfiUo4MHX1Ivwjr1lQL3dZ_0GeQH9gEBx1E4sr5u0quwM7ZWNmsB5XLuBN__lM2fmrFVOP13-_iJWu644S2U7Lpse0saoXpo8FLd6nID41B3suo2ZHmBpqLkWycV_X3dpmlqCpllkda1DBE26qITisugHqe_tKnaQOHC5ns9Cn-5eafkzZMWPIF9wufXuoVOCCJnTRsAxhd7-ROAeDN6A3Ezbe7UoeurtfLrr6nwdKi--ku_U15y0POSAb1b6OYOU1hZV3uiCV8zfbMNBk7K8A-wzuZSktdiw0l5pXAWHHDo6ho8GqFbmb2Cgv06ATIpO19aft2fH_bTld_KmBXKRXU-6dD8uSuAwKFzxBsyGxgIz5v9K5QH1CKIlO80JgeoqGzL6F_ru5psRLIyGta0KIcPIWGEaSC7gXkLzQGjmBo0gt6RPoMbmTDvgD-9xOtjUUv51rKGtVySQdrvguJUFAmo6qO06DRmcV_61N4ZwMjJCSRil9n9YtTUuQqlbAQ02Js48Avt4BMNPqk3vO8e3Wn9bboc9ZKGOmfIQNxKAfCHPX8Q_jpjhy5Gnlp_sDVYepIgEbQoh1EnQgJ9e_Nqyun6HRdWutWp9Wtr31vtfYrlyL25Wf8VOhi2ckX60kl2mXSCe16pZXE63idDW9KRbHfdaqADRylD_nsAeAn59IFFpSvGZJRSQjkh8Fy8w5tvIyJ-sMw0itwB2Y2Ig5NE0ja9Evkqn8iKK2dEhaKT0ZqYoVQNTDa97G3Rkq7hLjL1k4WBEWSvp14M5XW5GJ4mrjSC4BfPf8emLf_v6EqipgAC86FceumoGIPtbd1u0CsCjMrKVOa2_65HZExHEQNyGEFFRS-ueLXxp4IeZY2OjReK1MJoOMckTmEHxF2NTKKBURRiD2gQsDw6HLlrowJxmpgB5aou7DQdH2jnSTffTNWdkQV2pkMOW3_1Hfu2FzqHK365D7dq519VUUlgniVruA8zzk3uHSFB9B-3Rupz4ru2efQQFH7rmrU4TvVJXz6ROsjmbHoofaz-undiWvGjo6VSpHvWe6OmgXLWI1CkKrRAcWTUCeMbt9WLXckmRSQMgLy9dIX_4ZO3rDFjRGdNDYG0sFBKbW2C2HFgyZB88QuQARfBC39NXocOxGPHIDz8ZrQYeo47w6buyCt0ksUAYXj_dbcANEONeH-0YjgyzBgHPMNxstK58pU1guKFisWESnicYBeEmqXhDP0QV948eLNSqyNqeh45PDVdYIuHCpGDQp9DHIXn8tBxNW1FJ6VK2SSuUFjCNvmJpJO-R48m9kjO1dZ15j-hO8vAL8XXJK5PFxcyw6i7uvzwncvLbxpJRGwOm8J7z_sXGOhk5eEuaQUZE5fJVTaj6pMkWoSGuI_YdMY4u3zE3nDDuCH8YtQM3PtjjV0HuadNLiYuEGShjfTJLyfPMntV41QkwmB9JQ4OtvgV2ZMzvYyDdrznB4zM_41HJCA4wdS5hRG4q_9RRJbZmmlaNODCSZGmJIeVBdh23cbV12XHjZ_Oy--5UlRXMj-TjffLf0orJFuntpaKRnt-kpMQMtFW2nmA-qChhODbKZyaNtgU_HS6nAHKsfQFqD-Pd5l-I4V_4quhdG-85RP5u9NoYpb771-38Ux5g_A8JqPf7IFbszbh9qbNLUPhaG1SnobCIlBCbh3OXTYPZ4EP8ma1t7C4uNG5b0iqj9QtWIUQXXJuXXo7gLHJ3xKsa_7u7NMV_x2_4cHMq2D6irPMDPfCsEcolUrenKIKP0AGClFisJt-WYSRF-MfEt6_zFPYKE7nXS7d8iN0u9nbuCL7dKB-vzT-YXiUQI03iKMTcTObABBR-daG3yBUK3BEQCB-GrC1W2luqa0KyDZBJ_HuBpgXe32l4YGxj_vkGA24Kgmd0L2fjuD4TTcUTv8O2CFCeuGwiuLcmkL0ARh3WcKdWCY9ZY7EUYCbDL4nA_ubGvEecefFu82Pkhp7n6mskYRz-sId2CulndiqADuwrmCnMN3eVCNU_yfYv1GOILiFeaNlg-SMfWHwA0_vaf5bwRT4IrFDDvkHeJUxVQWwNm9WsHRkGheN66RA_K4IS3w1WiMd6_177lCnx1_82NsEDlzMK1ECwgKuBDwh4WfA_fYDUJeDVhT1jQ4RtNyFfkgpJAexCIEWkZEvRJZaIS3M-VRNnNLhwrh3sGpuv8DHwe2h9DeI9OTTCwir2skM-19FIzRY190RliotfLKo0ju97YQKJJcSl0EnzDnL-7YvYtcVHEfVTAMrsaY1vv4zk1QDBI90eXkHfmP7iEscO2MK1Vc7jyZTkS9hVQUpSpmmrYUon8vIlJ_pqv53LKNxb8nma7632EaS4zJXakCQWZp_DhY26PjsATljQDT8ivH931Z1mw2TejntD0oCegmssFGyw0aMekQfTCJ476RaQkt2F87aLhJzTb0ZzcFANhh7LvXdPHL6hLOtdmDZeSYbL3sylxP_jEk0gE8c8GwWcshJQ8ToRiJ_kC-6MGR9eWBE8RXld7UtBXQz4E0BEQ6qAUb15mizVXmYuKqvBm1OdYu-spDAcppEtFypN8Rq0z26F0dTL23l2ldsXNbsTqwmXG9tJ6_wWi_2sCQbwbwxMO7V6C1pXFP1mlaN8uMu5jq7ozoFBsYpBPSqo3RJaLdGcMurBKgwCl8VMC573BIrSObUnjRUFogBm3tS1OhAF6PFHNBeQG5-slidzvED9rhMOUyaDNukD5Jfwz9uA83Sc7nOGiBwWE8bmFkBCWCA478AlT_pqcZ68f7lOTo8k-rjhqXUMK3jN7Tw9_WIwNXjAjuLk6wqX8Z-VgCbchFsF6N9JS_joCdrqYxguCVQ8uQ6kPHLlVu9zeaFHrXAW-5_0I-bGZzVZgDRdUPJH2xf4hDP1rQ76VckyeTII9QBwQkldKID5unmrFYV8dqnxSIPV1qfIA4YNqF5BGt2FF6OiH8R9Ib2alBakyrF3EavhfRufz342QJyKPnCtEotQl_HyPymm3StOGv2FzMg5A-4U2jwb5camvAQseUShocXVInb8_6AZT43lnhY0ryEMkEjMegPGuI7OGZ5d4Kp3iVnQOkfbAF8FPLRTT-q1Q_zOFCtsmH6JCCRzunIaJOd9genIfO7eIiRF9s58QpZwh3eWRCCS6wLeGMCfeTXp8_sMae83u9kHpWeuiG2yvhFBxEgEBclgF8gGfiATjUIxmD2rRQjl1ZzU4R7515SLilO5Xpw28ekSHsIxxPPm_x_Ij0HpHoQZH8wXzNL4DHHEHAv92RvNH3rv0-bl4GnAfHJTl_v_WpwM7auNemeZMFYfc7CdjW0m2WZh2WO5Cv21SZofvM9pSLdhcA7-JFFQ5tm1TP8olxjFS7uvj1IhR4-vf0X1_EVqLhKpnH3ieJNJwUKQUFfcUlt66zXYZMZ3w8vHJd8yQKdTFAynG7WwisUKETMkGnQv5JciHJRfG5zlh-cGBBzFF6twq7EkbrlQbKoPNBMwHI7faCMBCduVPN51uzdgI55F2Tfk_sT8XSeGL9mGF7v_snosdWoEn9wDxnSo3IhPj_Lii5EushoHoY_PNeHM6RbdcQMF9QFLRi4u2U0hmo4C-j1SjsIV0uwk_vD50XHtT_JI8-xh5KxqiXEyY-va-QkO_K5aw3CyXmzVpthbXUJ2v8Wh6FKWprgFC_5o4dmipXNharS9xuyPgvpvfDwYFQ_opw4Qu1VYnVG_MB_P1Qls_E7r_thBJg7WQHZpsGPP7PqY0YQEMjoPlttEta7vForNVeSOOnNKRP1dJk8JVN8wt7g4Yxn8bdKbGy11s1r1xPG8D8oT33HFIqSeoxzh5oF9JVFMoX3daWlT95YqYYVLKKQvpT1yo9ynGzOdQqqAwNEcvUxekDJV9cals1_AIKPTt67L0Pqg-dmx_8OfFnYTUUBo5OscaRZiSkjmmcdElYe0L7ARVl4p6mAFGpafc6J0Rx4ytXW-1jnd2sFxwsWc-2r8Xo4qq7vjcfVWG3g3pnJz2YRwC7ISyM8UQfPBgsbn-xJOJfnm21MJ3MO7S6H2o2jvrMIYDrOTfgSl_WaZiCbDMBvjZuTqHV-hG6yffgiUCUNuPpylELP5DdYKilU87bYfaJ2QQoH8kXtteY_s-JbS5VcqDab1sRByLPtVpdTu08F1s8pBZ-oGDF9U8_g=",
+    "summary": []
+   },
+   {
+    "id": "ws_0b1631992afd0c0f006afe624bd23487d0a9fc62694eca5f77",
+    "type": "web_search_call",
+    "status": "completed",
+    "action": {
+     "type": "search",
+     "queries": [
+      "Opus Clip alternative Hindi",
+      "Kapwing Hindi subtitles support",
+      "Veed.io Hindi subtitles support automatic transcription Hindi",
+      "Descript Hindi transcription support"
+     ],
+     "query": "Opus Clip alternative Hindi"
+    }
+   },
+   {
+    "id": "rs_0b1631992afd0c0f006afe624e620887d0abb82ffa1817b193",
+    "type": "reasoning",
+    "content": [],
+    "encrypted_content": "gAAAAABq_mJ4xhsH0I_ac7jIVyabLuKcXU_kiHfUhXM6QQS7y27_I4mzUWxvPDMOtfDn1Zj8yB5JC0pUkKbmKd-JPpqa9FuWiqCTUeIXd0ttXR4t8sfw6Smsy5ka6Mr0rixaU6YudU1HnpcNAVcBZxQ2bZYH1c4YQI_RO2vkhPxJK5LVcKaeJ8JRM49Cc_3y-K4UKktP5zMUmxIQ4gL_PMmUIxmgLRYbMOxzpDGWgWvqRy7kt0OA4Df9K__W0g2jVHUB_PJnwJVNzhTwZE2aE69OQV7sQCMn6muZCmXY8KcvTZOtrDl87ODoHFfh3OTM6TZZXI11OxY1Sqv1meGZriN48Xqzk0QPlUjjkiJ-zqxLCXiMCfOFeAbMYIl7d-WufucoBEqriDiD4Rz4LDTnMFEAlDBSLCpQxClj_ElprdPeFuZcRYBS2kcpwxQnHIg18_mEkJ8GLShLMoSjgaitM_bUA8m7ufi2RayrR2JfRkXCBWlx1EEVsDfwOLcUjARVieKASpOP74pGre49UO71URP3uOFZ6lm8MM_QqEbVX2NgSX1WpfLYtDoKdOxE-hfKFGoxiq3f5b9PhBs9HxGH5rfzcv-Kp18-uVvWzWuE5U3cUKwnWdD0S01YcZY6hTdEWNigMNGguFYzpcbwqkgqYpSEIWlybrvIb7jthe8zduNsbh3TkndkO-2F74ptRvFZv14ho6p00D4L3VMJTVimM3hL9llaUt6blhTYqCESfzECa8zWurTPy_W7bLbJo9_i5QPY27DupiPzHs5xYiQWUO9B4WI7lDuTLybPgtoVIg_SDRNBpM5ePqjPQK3XF4djvbM8CYrFDCFAYwXUDg3PvnXXbPsHQ1FU_SO96R2GFRXuMB739Nk8zSwuyPoCzd0ZLpZA-M1pHSfMzxEBRbZtM9B4o2zsGJqRkyVIpQoF-a67b2kG8pxWpvuppUAOQ1ipC7QU_0TF3E8WveJrQ8Tjcg_PvHTjqnIWs9ezqDbpjDZbe6Old53c6sw9YfTSBoQyqroyRVG8Oo88E55sMXXWwItHjWoplgNJPo4BrktriF3QOLNLy2jRz7cTszbV1DxF939vKIMEcLLEumeo8YPKLyBZxU2BXwfImDbZKiXWSZ6-YUP2Xcpr4Nr2ZMyDQ6NRcEcAJsY0MtcvMC48cg-ijw1NhJPiKyvGG33WMeNGbehMF7US51NIe5FBqyEGjT2wGYK7BSTl0RlIo17nGwfesTZkpFOOTvbHyPlqnMd0wKzw2d-rFebWJP_FUmzUHS_7_8fBnKR0BtfEn48Z4chEBoSUXeHs0Z2uiHgOpBmIPY8T44-IFa3Qo7_iq4iBxE8Ogx4qwcXtious8EV912y7e_DiqhE1KgaqoCXKxkN1STjpZtusbiFm9x2-RgOCQ55q_Lp7B6i9_n3hFwRatKnTLbwJfg80U7h3gETIOJCXiPO8iEeD1eniQOhXkcfPi9K-hp9lFeHXe661Q3Pa0A_eMaftT_7vdNhDPdJyRMIKh1xPrlqKhJV2eljKr4fm4bmCok8MUDhFZJDdC-XDVoUR7KrYNZzMagGdClvucf02czT1FMyjdI-keIi72PdJX6F9s0XmYqnm0_dDTD756aPIQX6Qdu3-rskbedBoou8CVkjE4LiU0DkXrn_y8wvW7rtZZ8mBnts-xLbSC7h1MgPkkOmyMQsrZbUgrYhouyEqrkh6avZ1mT8ZxIsja2vtFmOISUqqQH0vsWQfCQajYzWWVtZ_Si5x1OE5a-RM36bEYelQb6RbqbtrbWoJW9y3DE_q_j-e3NBbvrj5PpE5SleJzsIjLvYzbazi3dQTm2pmqycbG3eoddQ766tEbK786INQAHtn2rlO0oeqRXVgVTxV-sDcl4GjOZ4m3tHBbl5YSqejAcpfZ9OD2_82WmLs08p6GLfvLVldMZbBC7Tpwgjk7fgux9nWlRv-uAoWnsv4_qRDeM0_jcZkBD95jdk-54MS3zIZIgXccl9gUXewh9u1gErFzw0P9v2h5Wm-PeGcohA5txwsVliaI8gVM8RHj5nQWxqoKpTSu5DBzXMXRm9NIHbky6MKjk5YgvZRHW4Go7m1uaOwQvEbexQ5MHHI9T_L5gTwWAmJTjFum_MvHOvKIUyErfbU5DWRQMVkG_sCddTVpiKE5wCjx_i3EHS3sszJg_taiYt39WX_jOKvSi3x_jKeUiq7Fl3seo_h1Qeia0TxPbYo5O0RTNAfU9U6mbgybBwwzuBN5c2ikVGUNZjW2TWeyTQoE6OIAdMn0wR7qPURhpDE6zUgDxCSW4JFkmjFDYwVruiq8fj33-kSQWJ1VvweZTC8tfUOq19cX7syaon0eEL5BKETgtZSB89nn6gLlbUmep19FqUjEi-9jm8hSRoYXl24vC9c4t3mqNdtWPDZq80qh5W87AhNjL2PxNLM6cgNR3nErUXn88ay28nQMXPZxf8LkV-1zEI21FSQKPje1Nh77D1Jbba5z93AqihkB1fiM7fhiUhHSa9E7OvqmFJzIBR1uZ1GlKvgekR90LfLWFJ5BmrLAvrspz_06vAf78ZpvMLc0NJgBgbzyuPg5BgVFt0J6-wpFOqIr8x3fEdke-OzzqcTEHMQG_YdeEz6wXZt7wZazB0Jq22oUYMFxiZCwoCwdoCXT0Ho7ouf0mKrYytzKNtJ9CR2VN5fYRd14DRe-jZvcAxYjgUBbeJAZELrZHvLNmsQeokK01Vrp6g4atcPHtGYqdQVgoI0Y_NwAnXTchHsymD95xrNk3jHnfF_YMpRQDURtJO-fnR6EV701LP3yQqn4WjMvSdbTUS6dexuYgWFhoV0X8y3WuTfC-tw94D4XomV3MaJAiRs1tyD4gpiwrgXzbUp8M0wpWGsWxKt4GbEyn7cLk5FuZQ6C5AJNmiEgR8kIiDbR4aDO0fcdEAp2U4a9TCIC5cagy1Kxplq5V3mca1ta5XWW6hjcFSm3PEcFM66ASnwu2oTGWlCrWuyjSIwtJD1AEekNPChP7upSk77-n0OsrP05HMegurHv9hAHLnw3lua1STf-gOlXgYQIEmXFU4I1wL8WRApShW91RwkR3BA1nKXqVv6YjJI0fK0ZdxhOG9g8tXW-3KIUNFum5TwyPh78g67fExX-JzALm8p6RfdNpEb1IXNO97negtnQkhDaBlRaUzS8vEYXq8ENMb3kDMH_l6cZp52ywxvwayQdwzGI11muDnGwOQh7acNSLqk92UlXGb2JUWvuNW84GW1ggPRuuxTLsXUTvWzdqjDPulAHZsPLdvNlYp6oNk_PHg11e7SWPy-muxqIB5TjFa-B0x4MSdGgU4F5DftQCZQh2OyQstIgLjGf8C8u9yGeLvpK2NX27UKB5Rs1AmyLe-BqtBLFm6_3uQAwVyM9BKD_D3F1AqwuCLop9DtRj_vKMYLdzSXNiBR2_A1UKw2uauDuTl1p9sJ7FVwPV7BnI84q8attC4UxW3xMiKyoyCOfddeud3te7ZjAy0WgAulcXSipzreDHugweaBEqot7BRvOk35SBcsQsw9E3JGuhq8tlxMliTkLLnRavCCBF6nd2oi--XwUTflMe6pStg7CHxzl_nCrDQ6rRqxkvYUS273kCirGOag2o6T5BiR3dBykL8ZOwoCY8hRiFlekVK_c4ZafnqSZVZQ_OLGiIy40VCz4GpVf7wRwh1Suq7sQJ2GO9DgmsCGRFvlMK3CBvzNr5ywQuyD7EHlLNavO48Jjp0OruaUDfNYNcjSXIiCTUfMalYdOvs3EJGsdyDGBmTEPjc93ZxqyifvwMu1aE9Z68yKbjQfAm5KqgRvXndrUmIdR8tzvRPWJUan8fIAZZvIzHetX6PTpPHsfR2zZzP9235S82LfJ9E_DcvqxQgXpoZHcCgeKHILUt3SJPigZUTCxRjusxG3LJK-rabRWimneEcLA56fkV0A-V7KTQ68WFLLaS6wQj2dDVG0GUrKflLcLiUA3EMyUZ6jpxjHCmLgzmCm4F8u_M11dBbHDd0RKDvYG2QEhP_PJV2U57a00LqQs6-7Usn5FW_W4lr80dvvyIjIsvOvug9JLi1Yr3spsA_pPE3nOV7O-cwmKeO0h66GL6c464bvPSKmeMLeyhUe62rV35owKXNgHWzzIS8m9O238_n5E5tMLz_WWJ-84qT3Ls6P7cJ4DUWG5tPCdAiKXxm_USH7Jy8yBLBmaFwU556GVMaXsyIFU9cbb-IAPll3W-wabqdir2FtpmR2VMwdE0VklryaR4LRAoBGJRcBaM8y43m6CZ6FqRisgXTNbn9UKL1bXBlWRPSuwrnLsAPMkzXhDucc107sBG8O8SMOJVs-cFxs7nTGe4mVXbeCuXZVNH3JnwXXubgH3VhAWXNqfpE45kdYpfi6g2kdTltypRNdIkluSXgNHSUcyVWCRBx6L1EP-xNCUn3zQgCNPWXYCQFgSJ8_UUwBXyj-mAjf65n6jRjAShjnpborNip8-fdQ3kw9-B235K6c31MSDBMigFn9eWNI86zG6hptMv4pEXn9qCOnats6Z52W_hE6Gg_BEeKlbG8JOZo-DujIK0fxajOemX1yYdZTlOwkREvpaWCki4b1jFzFf6W28q34vJuFxEIz_GNrcj6UrjgqQhwtzvgELff4PoGpFjjPsXzpKpUVJyOPsEBuzTLJPJavDQA9m_Bksp5hntoc0RlgoJeqrr3vCIOzdAyDuv6asha63NJaImAUmvfc4zPvs4zHVshN0P7VfH_WAHN_WVXXyBTsmAT7oVeB4Qa2Jmz0m6sW_9k0MtgwcYP_cWq5PjCeBYh757CNn0eWaixyqNqJw5lVqB0XmT1euvgP1bK0JTr2rgjivJC44RngIE2AawkWRiv1WGHo-slYea4LtxVDXPNesnAGHbLL0tsj5fAPU-LTWwScZFKgf9Z62o-YDADnucjy35VCbSHihyNx4Pp-vxRnE2t3QPYJR-SKNumSZtvMFnefmBXCrIIy3do5kJQofDK_dqW5MvrMzoGG9CetJbkQY_zZld_e67nbFVs6YV0UpYVYcuTjtxYRnXlL7f-43WWDOazTQsTfrRijU20AFz_BW4Ea5NvyPEEHzN5Te8q1TI6P611O9Jvrs8pDC4jxvhCWl7XZhdlf4naJLgUs0PNgxq8Hg3Tbg2dMhijJ1uMvYZ1L13HDQIsxYAAZ2U6RPnvFcdqz-8uPZhO2Px4FSfdN1-q849LkO-YAQzfnB3XkelSUC0A8SdtcKEAiWoLLwDaPqPKCQK-5Z-xC0OckGIB7yBcMwxIaPkPbTPiNRpDanU_5SXqrCAp73Vw2zvKYWRqadvDfgyp09So9hskKu3MZINqhMtmoBSb40HP9YDgh870EHY9u3La7SDLGBAdW-1p8ZjWUe2OJtjn5mtC44g9SyWdd9Gz_GB3-oIYUOlveHfvqAcqYa7czBlfycKvfiR78ncGpOROd1uk3lDNguwikzsAy6Z4-qdB01kCXlq1GR_gFht9DNgfBGYCUfXES5Zfn2au3Dwp-MfL6giUuY84E0qMT10OIFcfsGDudiAP_gGwgy8KyO6tRi4zBa5GdICzZnl-eGmNI",
+    "summary": []
+   },
+   {
+    "id": "ws_0b1631992afd0c0f006afe6252a86087d0b65c2df63bd5ad64",
+    "type": "web_search_call",
+    "status": "completed",
+    "action": {
+     "type": "search",
+     "queries": [
+      "Kapwing Hindi subtitles support site:kapwing.com",
+      "Vizard Hindi language support Vizard.ai Hindi",
+      "Pictory Hindi subtitles support Pictory ai languages",
+      "Wisecut Hindi subtitles support"
+     ],
+     "query": "Kapwing Hindi subtitles support site:kapwing.com"
+    }
+   },
+   {
+    "id": "rs_0b1631992afd0c0f006afe6254d4e487d0afb3ce66b3f9040c",
+    "type": "reasoning",
+    "content": [],
+    "encrypted_content": "gAAAAABq_mJ47O3-XYvRdDmDT_TIB6vWaX1KDK2zLMIuJovM1rtOAw5z04hOWLwyYcFbSIyaLZMT4ZiiMKQoHxtzQGEpeYmN2NxZVS2lGB8pYZjFqfAMv50-kGMCxUO2-fvblCnXbhm1sJ1XYysNO3jIJONPFcW-PQkBgX_oUt-CWBKzFcTMSUf-0k3wZK4W_RN3AAccTplZNVJS2FkpgtrU7oaKSddAIQlib0ABiRd2T-8RhCb1w4Zms2wZjf81ObZ0zorYqm8CTcP7IeiSnm9Kz7r3T0lr6XLdUtywvNIHCgVrA9hLOpgtPo1XCYkdIPLKOqDfqdRzbvcihWENFyg1DwP_DWNDu47_fIVeAQFIn9HPi5nMIy_v6vQ_IYp3F-hsb7l8_hE8QGjuph4TbGdC81OrgLnbk7Fv5lYQlvj6hX-TbdcRKJMDPj6NiC4yUuC_afvC1783vc_Ih0MQfyhKn5QGuhCZI-Jh6ZhoaLwjXHa7BbuxdxNpSkiF6Kw7un-hG5-WXpH9rJfMXRpGXWsZ_SutCmvTpArkdTJdp8qO2enLk5He6tp4iDrq487ttuFFawlkblQtMQ_KcAGPQYidoyD11nVnHJLT2zEKTeA9DrozskH2QJz81VIQrUK-kWMLsosuw_sRBtOUeuYVx9eNFnDwo9M7b_cdcDj1GwdcTWE2HwGoRAHq4ZbHTZJ4OMtWr4JXjpBhYuoTYIz_JnYPyD4BHw46z5_j_hOMq8jhPfA-bzD7YslcSYpLtMJtZGS-cLgpAc5I4QDPgMds2Zsmpd9cJUarYOHovfN8OKybn4AdUUwkHvkjeO7kA0E2GGAEuJ6VeSUSu0XMCF5o_pgtIHWtRzo6LX4RjRYhAlqPPXPBV3NQFD_EkLE-CAqbKezK2Qvxp6rRWTZNwsl_O5-DEWPefghZ0mnuWKAhVambcnyBq0_GBQxE0GhGpyT_UF-Pb0H4JLpl19-QdEjmAddmDMoSsrftlIEswT5L49kqyW29N7z9-4GYOeXqWcSobH7UPiB1AWBsNij8B853qZmKqndFy_jlZAIPweYSyD0ZoiZXcfaSpBPniye-JU-LL-hRKOsQlMqdqxSc-vU17szVKUmkEWb3zkEzeX1A0dSOZIALkr-tzT9oItiaPe9xJciANwvXBsfV0WhGQylPfmQENr5ntaBjdeA17NWHNGSFLARdBQUxBC5MSg9-X1FfY_Y0doojW8egvOnuwTI8-Rq2vD6p3qbRP2c8JcD30NggV3z9aC3xOGU1B2BA4JtAULLBseDx6GACs8Pk9VPtYa0F8TsBuDEnbpa48wI8LJbb0L41omJxKIcvOYi-xgH4xG4a-_GzsTIx0PEcCVgRzF7pWG1YxF8UlyzTUBVZ62uOI0OBebN0LRJTkVlcSWd14j86oWiHcbbEO6pMjkI8mFbxvce-NtCHlQLxglNcObGNfOQh-bY7ldhxuNmcShEpv1Qb4fGVpbRQGY_ZHE39Hc9vfrzsrZpm_QbxRcqufJ-SZyoHhP4YCXsLqXuQMyd8MIJBj5T0NbDA4xB3VeTrlPrc5DNiXm8ccMKRtik-akZMwJqbQHvU7i4gXXYOSxqhYn2K4SB5EEYPmHZ9dy_gvSPB11HPCXdvNAVc5uUR-NJ54SdtcgqU9iYu2qjqIzFLaHQT8y3aa4m8nsqXHQgN7VRfZbHPueyKxUyhgorHpZWT7C4GyrnNgnZJ33h-1N7LOlptxxUBwpeU14pOXkhHIxVwN6JB89VWF2uahGfL1suwJR7LhpudG8BiZScIYd6oTr7rLJ1MBFiXklgOIh4V5w5Hhyo9xTfVtKhc36Z9fNkCYTB-HmgYNVOcSvaC9SpeH1XPKEJnuBzPnr7t_icGlqZPWC1iV5yIpDdz8ZpyOwBaL6XdS56RKXCvL87IpF2tBEstAUVArACyL8g5RvQGkBDSgjQo2LhnnBTtSPSi814sG3iEQt6H2Nvm3-IeDQauHM_E51nM-gFiBVaEVMMyfT6MrTRgwPDywMh-JICrVX77tiWVfYEbsAYiCs5occPYB4BRQLcDiPOIqSxCHB7DYX6IcPMTknvuTdRDrp5BtRl_bsnc_SpBcqH7Fc0JuT2Sw92JH4IKXAmkJyO1rsc2KOA4C7owCwbHYEWkRWahITv9Up2px-XvfeuO8BvsoKYGu1tmZrE8GB1cTHarfsxShUX3CPVm1RIDYiebd0N7wTeF2ikUFwz6YRZNE497lc6o3Eilz1JlafKmndrzN51ixsPGNZ5h_BvNWVWluyJQz-xkUDkAd5_Pq0DbHyNeOVK-Mvw5pwHcjVPj4bix5Crg3ovO3QIjGHUmhIFAlpsQB8ekUKPUgUDtwq2VMeFnu_JZY6us0PXVHrYHB02q7W-mMNEnI0FgB75mDQw2IOsYS5h9De7e_7rtEhKq0avphB5aNdNMDBytx5q5yOsSTAzI5OlgeEiK11UEtjqb4KvgDzqEsG8XCHvlNkPAwztnNQTM8gWteUfRtwRJe1-Gn3gh-MoSKlXfqORXvl0ldFyFiqLJXwg13-Jxmr9YEJA4AUOiegOH9b9e16e3b4FRwmxdenKR7M7DFlKixHETTG9FfNcI-exwGsLKlveuFi3MPRSgZIb86n03Amn63lbGIKxYR8Mq-ey_NBLQpWWq3GB_clWvOgr94CiSXRi9Yw82N6KcsIdc5_0jr85e8bMfC1HTfdX1tjIMN6riBe9h3WO_P-ZtNmDamQxBQRdDHMEXWFuDKLbzZ6jz9e1D_XlVht0GfDYqBQ7Ykcxrzv3vkIfASkmshK8PvDAfJzESsZBfnb9wuaXIhbwRXXl4L7EvMnOmKRrFVcs7dhliv1ZZV1S9K0oKDD77PvrZdmPrD-XPL7QQ65_yQ63BiRhBhMytKeWNBqORZjubyBugWJFYaK7t6nZI1TNNubpq07Ug0INjB0ZLZzk4B86PqJoFrK20btMH-s-X5fBT_4rpFW-qZF5imgs4Q14VWCFPCtxfVaZLB_kUBF0mftu-9ToEtVew5Wl9OrFZ_x5MB5zUTUNazxh_eFhLRfZyJz357OvU6hDpRsjW6jMTN02spo1sh29X3QutHeialmv0eUK8qHGtj8jr5VggKqG2TSUGOk58A4SlQbPAog4jdCxAKrbkBrTvjRaAEd4E94Qf4e3s3hFrUEssimCG5VkFPEFgZAZW7ULb9Ss8QUJonb3XnYjsYncugqFVu27Po2nCiXD4_WI0T6OdZaKRU8prCdMfSvssB6cj7aLvc55cGquDfIsqVDOr4ENe8m57rUpoTYstZis-J-08LhvgcGg7VIIxZPvG5UDad73nO2r9HD2meXYGxANB0N8QLx7ST6dfC2HXOPI_vitQejl31lBA5kG1AasNdH_QDKfESnc5BqedZyvtLvkQWYuE5Syln-6LnA7RVzYjzxONhLmAhV0W_Z5S2ebx12lso-jQk3clNm7uF5CSD-JgcGkqpSIYf_1wvccj7EOI4ksl6-W90rugLhQl1FLCCRqEkqTlziUu4t4298t3PaJTzLF5pmO3pxT4YOrdGOrc8DFPdHQz8IgarXWkaWJMxCqrNRjqk1iZmXIASs12f1yceBSv9-LovwW0XkMTUILlCwji_Qr_KVYxLeiJHkF4OjoZ-dK8sHeHoZPu-3Ua-sULqH1hC0eehotlYOJs8OihNTBwBCfWJhfMG_lG0CLUxJ3Zg4FQyn07UY1TeE8aflUwzDcMG8bJZ1i-lNcneYCuOE2ZNRkJnP_Ryzgi593W6N4nLq2eU-wDnr7NOgnbr0KKPV9dyNBj3Sv4-wH60x6yGAPRc-O0fcdxz4MAp3dM_I1buFL8acUrjlbgzid8Fu1_QGDFBDY3UKuhxkMrVUwAl1XdJfv5c3Uz_pbnIm6kmJsnwrdp_Phi-It8P83q",
+    "summary": []
+   },
+   {
+    "id": "ws_0b1631992afd0c0f006afe6256ff5887d0b52ce68432d854e9",
+    "type": "web_search_call",
+    "status": "completed",
+    "action": {
+     "type": "search",
+     "queries": [
+      "Kapwing Hindi subtitles support site:kapwing.com help",
+      "Kapwing auto-subtitle Hindi Kapwing languages list"
+     ],
+     "query": "Kapwing Hindi subtitles support site:kapwing.com help"
+    }
+   },
+   {
+    "id": "rs_0b1631992afd0c0f006afe6259aad087d0979b96b14fa35d0e",
+    "type": "reasoning",
+    "content": [],
+    "encrypted_content": "gAAAAABq_mJ4NJgEU0uwL-b-yTehJEYxrCpzb1O3YD4Yo5ilo2SIoIyRaKa-Ch0d5A8VN4o6Q6ENCctr4Ujo4dWcrPgdw6qEcDk5Yu5i6dnEXsE1qzpZIiGpMSZXu71d1R1gEdaV6KF8yJ1a_tlXbTFs1_sI-U98ttEu6q1RzQJQNZOSk7-UxciZwECY8FBDeUfBpQtjTV6Et_edPR0mL0_XHomurm-onrygsmddMLW4YLzxfBfwuvUhPmLYlPJggEluDrtx9dpnm1SOCjYI5HsBO1O3uDrwQ7tocGmAEjgm6O1-PU3nEc13LUiygvemqSiZbE90bcpnjZ9hJq41dTJs_SaNWdRtuybBzoj2NIiG9xHsVPTE_jnWtFwd-o5-PLOmaDZkUPtriMDyhDlesYKSw3SOeyZeKoDByKAPo_4VKUNq64PZ2LIxT5LjteDZ9Jhhc2gE2NW1e67kFClmV9iQPuruma2tv2XTttsQAsEBTN8n05MMWDHnZupR2vEuYhL5Tj8UELmpG0PgQZDRlQ7_xGzwGojCQtpRA3G3aEtx5iw6tx4EdIaYcD6u0Oan1bh1BLPX4fYbBaKkf55vDe15-Z_eF6KelHE0RniuQbE6JAaIOTGP5iQCFVzb5Peqwjf_ZGFJ46fmNpZazokdekE-qR15fxxtx-nAMK4T9gbM3PcUxiWBHUnEWyXHi3E2edk1FRb6xtjSu5VeJRRodgHt4VO9_j0kSLEIIduOm2jFrW2RWXU_woF_cVaHD9kOXDQ0cryBxl9nddPvAUcLh1H4U4CGZ_Eb80pkFJVqfBFMt10sJyCkLpus6zZZ3CybppkI6k_gDT8k7sX9rEE3uCZGWXNHfYqyydXkbGKyNDyMMX3oHMYUEylbIKKQhoLm1Hodrv6ZOvbtETbUNVaCmfjJufGScGJzXhyKf-OvQvHSaBMf7gsqREVuRziJEtdcrJxe9m-FEaw1mAUVmKqIipilu7Mh1WRURQ-NIkgrS0f0fCl7JFoN9PEgqOCBnTgXOc37sZTUmc53m_zFIveieqpt4COu6WtUmh-OoAs1SKMvetTqrqsZ4HN7ANfhhDjtQIrC2sKGOLZcIl50kZ6f4eGcG_2U-12WeW4UzTPJhb9G18zX_z8ziyDvHqopwZlUaGtqMew1ImF8_j4HUWhcbrw1BJO8qgO0KQBsQ3BYz39x19keJ_Jf46XvqI0yRBOuVUilq92PAeNb3RtA6lGyrCT4PIuGIwNRGoCEIweOBqPxrqMxG2jXhJiU8jHOM9922gh92ai0muMdmqoQbiwdavS9hpLhjherz4txZbRcZ6_EvMKeWfE21Fb97hUGbWQzXW9SVUvTXpDgdrUlLXPIFYHs8c8Ic84I5rbxk8c_liNfQRxg1Tfx0mBKdspJrzNLEm1342pIwIembkq_UjyfFMiXBukVYhh61l7QmV0t5NPq4b-LxEJPpAvJQJ4AZY7CAxvOhIYk8Zo9eiSXAnhPiQsB1OZp7wvIsNw6c7_xHlH3E9dC07y1T7L_DeHpqREuuSW0nRTWDASGBCDIO70QexfJfhuaT86Vuq7xz0aDGvRMjxDe7oLQQQKdAhVlHadXV7_y4zgUJzH28vnSQ5u6FcXZRu0NhLfCEnr3JxG6uSsuNR9U7KgNuwPlSvzhRuzsHaZfX0GAIsW7gO6_92hzhGFv7ux8UPTjqEsalHeTfEt7EBDt-qgWi1SXnRrwW5b7AGfsKvnGUkG3o5p4-S5-vYU7OF7l0NAwUPI2VHzDVpif18vpnXUP6Dwo7njIpuMDNYWX4K7oLrq7OI-QJyeYo0WjSuq6m3xZqMc4YXd2sRu39hxFoVJILIxfW_W5CVedSilz77Uy86Q3-XED57h7RlRL9L4xq0NAjuhDajExWZog6NuB9ijnh4VqtdDYgeVpl1WaiFLh03YzQRdJuoM_BirIGqo4vFKzc-A7ph21LEQvGAQiYIBhNQfFRrExttjORt2dpeOJh-O6KZ5qgu5-9XXjwZS_tr9V0xxLSVYdMAkZSTY_7yt8p_PdKbbGGz0O36YPi3EC8pfcY2r2zf2pEd4PMQsK3NPZ2JhUuidy8IwSnfWgGfNtPFd1Y-YP-cu30w7wZNPbC3N4n7EfFXWsPef4m7M8BaRC8e89ZIwV4VSN8u0U_xzoe5zgGwBkTH3H2BoE_ZrEYenUxmz9pyzLy-iaV468RCPZmQMfAoc6a5Lu8-oa5V7e9SZ9jKA3Y39ZJvh-Mac2qKAgchRvXYFaefDVfNmLR6VU_sgPSKQIFTxN-J3sAXl0vc8Cuhc8-bkyv9sDQ-R5NV5iUc2xBTHyw5tslwUHbKjRqnWoMgu5Z7QkORTnh8-lfDMTyAKFZQGZsXrEcqqcj6vtVHxh_yaX1Q_WawlayHjQgDvxqTiP1MyLPa-FWv3UHtVdD7g_Hr1lYOhnW7vpXMnUjUd5f3vBYIw3tbY0uvdLrEKlQAA8yyqIFHhyghzdtgJviHBQJQYMQlYPi6L8QE_QWO3q44IK-JiVcjHKK5aUJuTcoSEtSDPRtbCruBcgy9SvhMcwqXMYfcWeysBf_S5W6bkx8GwX0MJgEZckh5vIblBP10vglArE7ZLh3rOHf6tchvUEi3mieehdrvIkWZXpjzlRp2iX67oJ-kFXniWn4lDC0Ky-44MX4GV3VOmRjjwQ1tGcu0W0mMyDCTnweUWX5qN-Upr3PxuxYD4WT_5x8X4hg6yKkXlMFh63Y-DjSbsmSSH_YWaQIAyDyL3xo1nDUjj4gZ5giaZhNsm1AEZzcebcDWzeqT6j8d3MtJRy-D9qqF72ghnQ5HXUkpB95_Kk6zJLPuWZuvNcQ9H5H-U_9S0R6vsQau5cg6MfHRI3cWAOJSGd5rkvPD3ptchSktcqxC6hrBk9L62xspdoQQ65LBKdbKmVZBBNFhachXkAyqWWVlhaQpvDF43970O8sBZ0DVdWBQMQnWw8x-KObYdixi5FzE0dJlYCgk5Qkz4ygcb2QchqvZOpSj4LgEQb1CBNg8QtGmoaKiq6Zb1ZNaZaXkeWUDIWsB2UFPhqqGifwwdfYKnuLNDxGvPThqB9UlcW3OeclPYcxo1s36Bu9yeaxiou1SeTYC38YNZF-HxpqqVObksithmaC6rX7DV-bo1brNRDOESAyYZIXeTlNkrMyPBIbK-57NPLuhCHX6qZUnKDzJZlTxSPJnXtRXmzNGZgvrcwcSQISpYuJsCLW_XJRw9DgGSVCy6hJk4tqWaQcdsDYxX6qfpU-Sw7Pub26UjFnUVVww9ISu2KaDDIRbqbb0cjrjKNYZE0Yzvsi2TnSz-xYMEitQoTDmgZ23Mb0DfI7tChCCE063bkNvG7-utaaYqlDz1BR0xXDqYqqbs4fCjjLpqEuQFr9B-cBAQ18s2jnurE3MxC1XV3ZA58RpbY4vABSuglLYVvKG0d3iYyCIt-X5r5a3I-emfvq02T_VZ6aEfbRFl0nEOMw7Y0mx7N03o-aD3ItBE3zvKVysE9ijplIkZK7HHR_BtUbRxaBIf14PWDl5LvUz5b7hZn-zoPrZugV4IxOhcwrAQNMeyA0bRcPA0Gu8wQyW-82p5o6MAJhBOVwWGPwg8RYO9y9HqjZMsUugN0qSb1nNkAPY1axO6qR0wJ1H8aE2pUqiIfeqWPC4fTYmBvWifA_O-uDr3WgeZShGDS1rEA_K01IF9joBw4dlluKi8flfvBo1xYEFeDqdc3VAfZ6XgPQvGuLQkOTVaqvb3VA3QOE6TAzee2-IYrl5yC37_pScKC1TyYkMWI5tHTVgUf2jP88EtOM1z-dufitLfKSqZ9b0BtjJ0DxcHZTSFfyo9knUtuNVq9A5ZNJDe5iqs5NZoALifAXmJXenEKqMlbSBB2Zu0d0rbgdb2JBd53uN5LoTG2r0rYuOj_a8PFWm93Rv84c4zEihW7rVxenxFSIO_D2lDof5PZw2m72JSvVYmDySskCFnnCV-uqAcwF1XzydcFKRFv8R73qtfNaXj9l3zE1idN0ZoaOOV0tofVhehlTqu6LSftfKbkP-CmpC3djuVcJ4xwLtxA6DHLHu0hJC4b1pI8GFgCj_GXGXxm1fYclMTHnOEl86SCvumgBU7eCKC2RnuuHfP3U3G3R7FZTUYIyYGfGYBAiYd1r2ASyfN0GuFFHbFs1bq20Kn2EDMchzN7H4736AcH-IfXkfqip7KZ_XS4ioMCkLbvPye-L3Ly_NhAFUAk68o4EP2t_fti6kYJKytj0NebMw==",
+    "summary": []
+   },
+   {
+    "id": "ws_0b1631992afd0c0f006afe625c948487d0a1ca1d5112323939",
+    "type": "web_search_call",
+    "status": "completed",
+    "action": {
+     "type": "search",
+     "queries": [
+      "OpenAI Whisper Hindi support languages list",
+      "Whisper Hindi transcription accuracy Hindi Whisper"
+     ],
+     "query": "OpenAI Whisper Hindi support languages list"
+    }
+   },
+   {
+    "id": "rs_0b1631992afd0c0f006afe625ec9c087d0b424d11e0c082c11",
+    "type": "reasoning",
+    "content": [],
+    "encrypted_content": "gAAAAABq_mJ47heud3XztdaKD7AQuV7pW_CKWoV8prpRvQFCn8Pq0AG47NpaUexPuWGX1LyUWwBO7h-1FsYuzpFhOYRGz4hbZ_kPTq6Y1y4KJYW4KqVxwVlez1f50eaSnEJg3hRAAK1GXEjo3x9gNfM1w7lt7wVM2lVgSOnZ2Q7ios0UeBpPtWoGPz0IcoL1TtbyEAuvqwzZIUMQJ7uZcy9EC8hdY5dFk2svYMASV8rmQ5EVbZpam1o0geTsUIYtxprXg20xn-O0bxiWdht-qq3wf37rvCwCgPR6-m_ZKDKvF4NKhwOA6Mg1nPfXNIEqvihrxjQdCx40KM6xC40Op7Gp1-xbFg96xvrygcz2yflvlinaL3Y9bJsv5YHofsSYajmjm5qIXSCupHjOeA2xX5d5lha9Nj8FwNqXPw0MGPmqECKgweMjuentpnAbWGAuTKPUVROIdjCpp9QIIdr8cCVa3iiUxcRcZU-z5DLQC6QXGaOPAWZcs-PyHo_KTGfP7KKGADN1GuW7Ui_5TmCSvpHBlJNYN3tM7ipFXbVKwn2dJtTWUMFNQCf40lKNLEdae24Nt9N0z7VfammJEyhMN8R8hL-aJoUIAu20nHWronxWXIALAVUSsLJQY0mgZ_rBE7ouh05SOEnDeKnJpsXBcCf99AXGLUK35RwwyInHACKger-5SIfFdc0UW_elnhyL4mqgmEjbjLUpy3shDNCCbTC-C0l95B1k-5HxyqFd9suPunc3JbT18GvXkAG3L7UsQWGijO9Ckm8wGXlTmkQKzAHE5eI4QQeSQ6X3MLIT_1Bls7UDX3hHTk2SRiK1Vgw_au3jqX2zfqkSiRcv6q7za4gPFq1K4zhdI_vMxewGsiYMifoUSoxi6QtcBU8v1ZfdDPACgb5cRHt60ufMmj0oFurCpJQHsdvAw4FYIQYac1s6WojZaOhgoj9EMcdBYUa9hzekwPEyRd0GMqYez3jdzDFOiagDpkpeIwJgR_J4CaaAK1ltcgVbnhjchF1zbhn3IB_2CpxqTIMko2rcAgut5wEM8pr0Mlihz3Wlr7SK7Sw5XUyprNckwrcHvrPFlTKvNr922eYoaMqXt5bNV3D_VlaxbLsJUSDPOV7T80lSVT49PB8ZKAqrgsXz8UYDbw-viHxVtOB-JTab_GGQusQ8CuE1b8XqAohikc2BOXOW_YQFdQxPb8YxsMZGQS12sMJTIsyyfGigbUCcO4Cxv903-K3zi-A1XIA5nxcWLu2MXAnYAmNaqwLOKST3eHRzRdNoRED8s4G33WnFEj4OTmcGrqYXX-JxB-sZr-HdmJq8AJmTyh5fQiDcepgFgC5u9Ks7SkkOfq-u1IalklFISJGZQz0RXlWzfzgcuf4LKt0Un6DUgbLPOLpUtQ2QU09RGLqAij-BbJ7YtMn_ZBMSieY4q1YRYGwJyOUUhM4ZeZNlpYAYCSykZYNZWY7KqxwLVrrac74nMghdUFVquIKvOoZw_-nLHg8aYDAxE_fVoQ5daUaJUEl25qdXRdoZXz4vgUdslomLnVpnVHgRzl01COkjpjzxS2Eehu1ZJ3wZ8hM9ph_Lf9gIdO1MG48hf2jONNNNi8uRZ0eh-Uv_czHZE_IkhJt72fsMawda2j5iWbE1tYgI58gpaSlqRwj8eqFXj3zy8WRzqKUW7DvlPdQ5WajSWoNlfyDW_AS9vflEa_pWlSVsuYGy5swdt9PrzF6sG4yYAZ72WoeGYVhf3jULkGonjlTcrzTpRUveaHNomh0Le5NK00TLOjhhZYkh9Y1WY3DEWduy-yMmwz4NBuIKSdNFCXPs7cR9Yu48zwQt4XN5j3yKXH4UP-wHengN-DJVy7O0nBzCGmihW2n6A1n90BeHmIvUija6hANOLRtlZgIzGIz7Qk-9ofyCX1VaxN76Jnf_mHWDGuRkWJN0pl_myrqxQOI-6HYKKgUiP5HqsOUWSPSTva4gOy8uZ-Dsdu0mLkaq73zQ_WEA_kW1W5R0JaGWbG7vKTX0KsPirZBIxv7oTGHhqaCU0NWDLY0U9HMpd67Y8fIApqzczHUmnpQv7zrkuKJQ-nfbVsBnvOTPiFcBjbcsqUI03Ce2DLnnZEDd_QrepQKN1aqSv1FXew4s-pohH1wz-jv9MdeGAllO-eaW2bakbj_Y0RNXherTjThnuH_JKmyLS8keJDvDN1p7zS3oNSSRQ9VfVOO6T6ShWPgjqBYtpZNzC4dHp9ifFRBIrh4yJtJ9hhYnZdLGo8x4cWhz6K6SzFxKjFBKhzFkqOvI8DEYnu67IpVQzYAgN9bPr1TuCHaJPN9FZNkC7oirwsnSaE_pcZR0pz30RH9j3kjIWNA2Gur2tO1dl7BzfNBzB_vjB1Aq4GXDTOXdDQ_SxWNi-oZHPvhLaBkCI8dG0WyKOYVm-1-NJgktrHZR3wDY1TN2rt84clbTwZOpqv_7GTGiAKY71Ctd6B3idKRW8Miqi-biNePxeJWZdVAqwIm5ul9C-_6GuC8EDvn_35-WSEx_T09HeyNzInqrCb8_OxzVY0-YOyqOmkPsehXee66JH-TzrL_9QpjRfFqz_YqLKRdB97Y8q6EG4VsxtfJaBsmsJ7W9PJi92VROBu0M3HbHmKe5vp2XPL9eG8ge4Pz1ttu4Z_OVAsvbmPe46PzpZJOSCtgHdryzqdyYY2m8laIOPRQYTZRSv1P3hstBOBObyj-hJvSzfeehoMr5fEg1B0-x5N_XkDlpg4l_TfkhSvNYIKqCdVuYhaNCAakJyvIuMpmAzesQfEWlTigz3QwSGvGrW5VcseejA57zcC_6sVtGczBXccD2iEmGOBfL_Nex8T3TebDt8LgXwVkIWalLPUwQzeRGz-wJLBK1_4vfRgxT-dLhKJZ7pni4r-3NcJ5Y3kd9Ej7nbScn2oPoo0mIwnUeMfmepEbCGosP7yKWEEQFgDsF7KiiEwovWWxUCLkBnW4Vg3lZItma5rEYymywz_qhHuaZSD9f4MdBY2JUDO3j3FncLgiUXqEyXEsCZLTZ5ZDB7llMmpovHngNFXgt5N9erm3JRosp6zADMxpZ_z5huiMPg6bmYV-NkfCqcLZbxOwIPMTbxwUSQ4v-mBm72HS5f2wQBqoCY6-Qxj_0y2EVXw1muUeDGdm7YQ5QtLOhTYnh64m3DeFahOYT6Jj_qT83h5aB-gl8AKOlwq6tElJJvK2trmh9AWCXkTl_17equuaGAmJTUgae4sV0cD2oT9gXf6j4dU_jGWhfUQ5mgEjOnNQ-8wwVjJFSIOhE4g4E9qufDN228deVvk_pqBUa9pP7YpSR1bwEZCDZ4-D-vgh2CUxRaF43J2hDA4-pgMi6WX64MYjniBv2rg9d7K9l8V2Yh2iigfIJ87dCIGvRKJhtJDntGkdZnFnfthwt-x8PgiZ3NUkc7yXSzlLFaTcBrE1pFlr6lDEWWE9DyYH75dundKlKsbl3rB2-8i3W2mjoaLsmMiFLNJxuGZlQEFzvv-8le94wagqI4sB6PjKKxnc1uzGb-19xKL_OwPqBTDk2oWw8UxEM4S90pGxlHKYQQjcVBNWxyCh8Rax7tiOzU6vXJV-rPnwYyxh3TEyyP1ANaji41L_pKpaYh3GQqNn5rAAwD4HtxYYh-DF65zGD6O3MCc4_E8BQRhS5soK1jaoPq9SXcZ3QxTypG7eTpg1BHpmnrl7hEAhsOOvhisyQIjfOjal7V9XYpXsFoWxoOkChVkorGEYeCuIvO3h7QhfzMl1UZW2K_XpeSzD2pP7u4N_OwvCOeyQvmGg5Hkel2R6b3ebbslY5TKdPoP5EUSw-r0kpG2awEetX3EkszHD0gFydNsMsfKpl2pPuGDW__ffjLP3yWN99cWgpvqT4Qses1B_2GYQdm9ktlUjDNNM55IIDoEhunXFtJ3cPtwPf14aO2yL4tIQFoscMEnJY0G5-J89-NNi5_rEqVV2AQkFaKpyX0MIngnGbpJcfkOOO6ipibkzL9VuM1otBHpbBP3aD86dMjmmMfeYQgDT3is3QrBMRO1vABwDZVGiTDBJEl0c10TLoVHKgm-K0w6kOYYwQHsSzyboMJlOHTN4rukjt5a90pOlneB_gQ8yNrqhCSwNsAy-NRF1KNbiXKEnbpRSpPuji3b26T92RY8_cm-7y1Inyy83mxe_JcPhOJC1y3uwAz2K33j0mhPkdk1ZlHkW7HhgzkzU2HUG5Uv1O8zDkKziXMh08dBvtWFmYrk3jvRx6fkR1N4muzJkz0_aBKUYxCnJJVMvVva_PUZhd1Z4SDkc4-h6iuz__MGQDpKWnPrj3NXDDVTcUPsp4FnYM71EfnttPa9cZw1OUpEG218Lq53KtpTwcyYMclJMMhU2ed26N1_VXHOj4Wd3H2YBDKi_oLAyy1JO6hfyXab4my1vOvawdtmcCZOwsYdb9zgG4EntcEg9N7rF_PHML_5PBUZLAWm0t30RMGMETWnHAgb2_Njg-jh_lfiudVaGsJbrHFW3DfboJtOX2096qZR1DXmzYCW1QFT-4p-35IYvTUKNNy5Oon-oIjEiTyESZGWgqES_2E-Am1biwEwzsLDUSu1LhphiBKlfBMrHrHV28YoDaS_yFIG4yhgW3mcjrTTiOnqnMxU9Ss4LZdllWS8U7Ni5mERtvntVPhWEFWhrzufAq3QBEosWONbVFAIhTAMTuUxn11T2jkEwIAfdPrcXHXC5yc_IrrcsFtW9O_UyazVRhTrZtDD-qv1ikgTgZEzUF8NNYA9n9el5K5dPFvmAzWOIVLFPkMGDXQf44uxhm_-onkgjn9D2fvHiZHAk7Znpf98Wlg_Qh0SE4v2I-VfI7QPAkhixkwgqR1TX1Zp4cBA_i0DeU9XlJh9Dk4ANUQJmwtxPmGJLwJetUBjSX_L3Jz6nWlkylkOZkzfJcek661qFBT4G49SxzAnO-QvQHyM_gtQq0kj58ZL9A9l1Aq6ty3J4XLPknpCqNoLcKuLRnF4X8WfeTZirMFs-Wp9vKMK-gO2oqPx3BH7SILZiThVlLd538nY0uHDHT1Eg3-B3VckSGmzPh2LFXEhPfvhDpdnvY7O8asS4fWJ-su-_4wSmoamxh3VpPw8YXcs6Rcio2Pdc5Y3AvYjcHzU8-9u5l9UnbcANzsszjeBA1zsU-xsAOPrIQ49C-CJbafPzAlVPdye52TdYYOatmt9Z8Devvta9vK8Y8BOcerz1HvUriwWc1wgU12eAImeqM5CZHQ5Zc-jI1nlDDT5vZBqr3btPur84NSqQvYwCtLRqzgND5K86A4zG6zgMYLUyPfqutHiIRKfQrK8sbfXdeZyloBJwMdDC1ksweiCzeAL7KWZUq5D5SnpV6McqW-v1yzjQAz4s0qGK-HJe7ZeGldA6zIGx0ayyYoyvY7hpLe-jWwsuwd0mDyP4qjs_DW6ssX12o1ronTLLX_rqazj1hmqPooIJaqeK3LYcmQB3Xe4ZaLG6FrRrVbWE3L69AzT9fN9mQcmfoGGYgpeKYHzL_HzhMtbpWqrQBJxY8z1ss0A4torVppoXilmf7NpkefuSggS35Re1k7O0WpsiI-HQmG7DIPAYVa6uBYtAtRm3dR5ez1BoBJUve7cMUqHc9a0QlCiGd92Xnuy8TGlXCklZ6Q9rpumgHJbA45jCiQYMwpSR7QOTYTseDLEnV8qNVNPdxOnIRXXva51HTALKOBRpG2ncwbQjT63jzeMZC4FWx2dLgjHD59mg6fLUHvriDLY07N-7Q5r633IWtBQb9GVs0zwWT20m72xosk9ZkmLAJ_WNyZ36OhzspL3JeILXNtBwxMI_RlE5uM6Absnbro-cNbj4yuhb1gJKm3bEUHngs9UUJqdX5FwBIW9uPvITdUtvCg2SVXqh69AiXMoaH8SprN8FbZOWcu_gvkwpUvK2yq6umFzUdrpm6vDyMLIMyYF8Oes_YrfcPAiA7NW9df2lk93xTK0FGsuGTXE-zvYqLYW1m6LDdvqkJFSOcr5wlgPdsUU-jjEhbcKVb6-qVv9RDTlWmQWvxEZHF595O6l2sB7omSokPWvbL30eHMlUilWkT7OYK65sBK1s1AyhstdvNSXrepPDFWwrDYBKU05-kj0yU4v0aOqCB4QPBXwRsOstoNJGYv5Fp1MlqoithKPalBnaPIqtlDlshdmq9Cqi43i67ev0F9EopLwHCOd_q1oLPHA8Tkvi-LbBughaOsI_PVkJokGCIPYvhf-os4oOoRKnu0WquuyckO4SADDW_DlLtTF9dilf1_1FP5Poc2PqUIjZw3SLZZsi8_l2zQDTuNmLlICXfJFJQq_T7t4zx7Q7RyjK0-YyNDS0wQzGayraUrU1xVmiqORCncx1VR2aNvBfc0rUu7ZCpVWvZwQ5NBxg2zeZWBWNeD7D5VqiXnSs2mzDjQibjRGbhE4wII6vP7wqVkEhTt0QllhoUpO5T9CyHoCLd-UyIucsx_NZBwL7DtINteR6LvzYpj3h_aufsc6VboJdUJMQqEfX8Uif0SqL-SSQLwBgKtfgoZSYGbIkoJw8G10EOGqvMf3nS9wtv9DVIPP0yHDV2PpPzRFb-qjwbpIL9TjcnlL8IT_VyQtxiAQtKCdf775MMunqSilI7EcbNuZybZmWbME_uwdiVj2lKd6ZLfaWrPJH9YmaV5ru9mG3ZrVHkRqmlxw9K0sBFQkmDvI_CyuC5C-2dXiPv82lydYgJGpb2LwIjHoXtJMZLHQafbyKRJz1gHLp6dUK_ejZ9bM0gY32N565M6pU1jfLuZm_kIvwJF2LWpHsrawrruBvVx2mAdE3nChNtGVmWK4sJPJiK7lyZHq7Vp4nKCbLWrbUgecKaV4-F0Vmw0VTkYpOvosN598TW_r7sYHpsirC4hjp_-t0prTzG-QXRf2gr32mAXujtQR2l-qk3JN0fkf233fvFISfs_aFWm3k56UYqwD58tpmoFFW2GB9RiohLRY7GBAHdmxBK5ZGMhOMwBkzchdMY87ep8i1yv9Kgya6FI_6FLi0n_It3pKJxGm3Q2X_NCYjMeqUBtttzMzprI3Q45QhXB7HHU_o4CQb3ifbdZSXAII_85ncNgnf0BVaRJll09wgrjisJvwITUlZ3NbzM7KAEYyWT0n5yG73_RuHAH1-o7eX9i6qbffdSNSeElLnBGKjO--LqwUYgR_6T_0mVkqU0NefP0-R1m79NEYRqE9rAUHyfkeiHdkeyK7z_HOgFsUnvHeeDXcSXzMHplV1v1a_BZGwCKm4r76kA6ivT9VCKNMaExUjlwts0yo31-GV7ByPx-KK_7sF2dITEYuUKmSCF0qyEUnVe4auvc87qBmK6SntrkHEFQulNvHOPAsfIF1RnRIgUJctr6g_v4eh21GHiYqZjccoLHiGtXA5forD0JXk-2matZ4KsfGs5sRmEzpdkw_r1WY5hyNRQ0WOkfslOQ_94UPBE6mnNg2dwbQUjaiHj24zHMrY0pdboP8lBTCSWdZThc_MXyOimT6qdktJSbAM2TWvrVp616S6sHFo66enkc3tblsPw5qyMpn8jt8CIWD0qIFxwuxywLMoHSh8rMiAZKoIP2kjaT1chZ7uG6rcHUhW8Q-yTQv3U4Bcqo62nhQ4j4nd-ym4jDcOeP_87NrT7URjGprhhdARG80Yo_WiIAkjWX2uCevsuY1Xp3ipxT1Wkghh-kfx_TGI20d032mqgJBIC01kv3Jr7rtFaX7pxc4-CnbaM7vDfrYzqKGTgitPp9r5cqLn7aw0_8lL8Hp6Y9M03vJ5g3VSQaO8zSXFZiHvkcATFfJ-EBvHXNBTGJv2nOI71cCvUcTAkMZTiimhGbOOB1DOWDo0Iel894KyPPWDxyerfsBaMFhvB687gbTinTQrJcg7boIrhPJ_SkDSQtD2JwJ_lkNhP849okHtumYjUXGSpzlUpU1YcaCDQRL6F42JIYFa_dheZCHFrMZrQiDSlL8FeBOtV0fOX8nM5aw==",
+    "summary": []
+   },
+   {
+    "id": "msg_0b1631992afd0c0f006afe6265e42087d0af26b5f05803c5e7",
+    "type": "message",
+    "status": "completed",
+    "content": [
+     {
+      "type": "output_text",
+      "annotations": [
+       {
+        "type": "url_citation",
+        "end_index": 572,
+        "start_index": 463,
+        "title": "What languages are supported? | Vizard | Help Center",
+        "url": "https://help.vizard.ai/en/articles/8767561-what-languages-are-supported?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 906,
+        "start_index": 763,
+        "title": "Languages we support for subtitle generation and translation | VEED Help Center",
+        "url": "https://support.veed.io/en/articles/6971225-languages-we-support-for-subtitle-generation-and-translation?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 1145,
+        "start_index": 1065,
+        "title": "Generate Hindi Video Subtitles — Online",
+        "url": "https://www.kapwing.com/subtitles/video/hindi?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 1432,
+        "start_index": 1305,
+        "title": "How to transcribe and caption non-English videos? | Pictory Help Center",
+        "url": "https://kb.pictory.ai/en/articles/8468861-how-to-transcribe-and-caption-non-english-videos?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 1760,
+        "start_index": 1643,
+        "title": "Wisecut Help Center | Error When Creating a Project on Wisecut (Project failed)",
+        "url": "https://help.wisecut.video/article/error-when-creating-a-project-on-wisecut?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 2030,
+        "start_index": 1935,
+        "title": "Version 34 Release | Descript Changelog",
+        "url": "https://descript.canny.io/changelog/version-34-release?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 2579,
+        "start_index": 2474,
+        "title": "Text to speech | OpenAI API",
+        "url": "https://developers.openai.com/api/docs/guides/text-to-speech?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 2937,
+        "start_index": 2828,
+        "title": "What languages are supported? | Vizard | Help Center",
+        "url": "https://help.vizard.ai/en/articles/8767561-what-languages-are-supported?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 3223,
+        "start_index": 3122,
+        "title": "zindagi-technologies/whisper-small-hindi · Hugging Face",
+        "url": "https://huggingface.co/zindagi-technologies/whisper-small-hindi?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 3462,
+        "start_index": 3367,
+        "title": "Version 34 Release | Descript Changelog",
+        "url": "https://descript.canny.io/changelog/version-34-release?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 3804,
+        "start_index": 3716,
+        "title": "Hindi Speech-to-Text Accuracy Benchmark (2026) | AIVidGen",
+        "url": "https://aividgen.app/hindi-speech-to-text-benchmark/?utm_source=openai"
+       }
+      ],
+      "logprobs": [],
+      "text": "I ran a quick check and here are practical Opus Clip–style alternatives that explicitly support Hindi (transcription/subtitles and/or clipping/dubbing). Pick by which feature you need most (auto‑clip/highlight, accurate Hindi ASR, easy caption styling, or dubbing).\n\nTop picks — short summaries and what they support\n- Vizard — AI clipping + auto transcription that lists Hindi in its supported languages (closest to Opus Clip for automated short‑form creation). ([help.vizard.ai](https://help.vizard.ai/en/articles/8767561-what-languages-are-supported?utm_source=openai))  \n- VEED — browser editor with one‑click auto‑subtitles, subtitle translation and styling; VEED lists Hindi as a supported language for subtitle generation. Good for captions + quick edits. ([support.veed.io](https://support.veed.io/en/articles/6971225-languages-we-support-for-subtitle-generation-and-translation?utm_source=openai))  \n- Kapwing — browser editor with auto‑subtitles, support for Hindi (and Hinglish/Romanized Hindi options), plus simple clip/trim tools and subtitle exports. ([kapwing.com](https://www.kapwing.com/subtitles/video/hindi?utm_source=openai))  \n- Pictory — automatic transcription, subtitle generation and AI dubbing that includes Hindi; useful if you want quick scene extraction + voiceover in Hindi. ([kb.pictory.ai](https://kb.pictory.ai/en/articles/8468861-how-to-transcribe-and-caption-non-english-videos?utm_source=openai))  \n- Wisecut — focused on auto‑cuts (removing silences, making shorter clips) and subtitle generation; documentation/community posts indicate Hindi support. Good if your priority is automated pacing + captions. ([help.wisecut.video](https://help.wisecut.video/article/error-when-creating-a-project-on-wisecut?utm_source=openai))  \n- Descript — full text‑based editing (edit the transcript to edit the audio/video); Descript lists Hindi transcription support in beta (so test for your accent/recording). ([descript.canny.io](https://descript.canny.io/changelog/version-34-release?utm_source=openai))\n\nIf you need the most accurate Hindi transcripts (for better automatic clipping/captioning)\n- Consider doing transcription with a dedicated ASR model (OpenAI Whisper or a Hindi‑fine‑tuned Whisper variant / other ASR providers), then import the transcript into an editor to auto‑clip or style captions. Whisper supports Hindi but accuracy can vary, and fine‑tuned Hindi models exist that improve WER — so always test on a sample of your audio. ([developers.openai.com](https://developers.openai.com/api/docs/guides/text-to-speech?utm_source=openai))\n\nPractical recommendations / workflow\n- If you want Opus Clip–style “upload long video → automatic short clips” in Hindi: try Vizard first, then VEED or Wisecut. (Test 1–2 representative videos to check highlight selection and transcript quality.) ([help.vizard.ai](https://help.vizard.ai/en/articles/8767561-what-languages-are-supported?utm_source=openai))  \n- If captions accuracy is most important: generate a transcript with a high‑quality ASR (or a Hindi‑fine‑tuned Whisper) and then use Kapwing/VEED/Pictory to burn or style subtitles. ([huggingface.co](https://huggingface.co/zindagi-technologies/whisper-small-hindi?utm_source=openai))  \n- If you need text‑based video editing (delete filler words by editing text): test Descript’s Hindi beta on short samples before committing. ([descript.canny.io](https://descript.canny.io/changelog/version-34-release?utm_source=openai))\n\nNotes / caveats\n- “Hindi support” and real accuracy differ by accent, background noise, and whether you want Devanagari vs Roman (Hinglish) output — always run a short test. ASR accuracy for Hindi is improving but variable; fine‑tuned models can help. ([aividgen.app](https://aividgen.app/hindi-speech-to-text-benchmark/?utm_source=openai))\n\nIf you want, I can:\n- Suggest the single best choice for your exact use case (YouTube shorts, podcasts, lectures, social Reels, etc.) — tell me what you publish and which features you prioritize (auto‑clipping, highest subtitle accuracy, Hinglish/Roman script, dubbing).  \n- Run a side‑by‑side quick feature/price comparison for 2–3 tools you care about.\n\nWhich features matter most for your Hindi videos?"
+     }
+    ],
+    "role": "assistant"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "in_memory",
+  "reasoning": {
+   "context": "current_turn",
+   "effort": "medium",
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "store": true,
+  "temperature": 1.0,
+  "text": {
+   "format": {
+    "type": "text"
+   },
+   "verbosity": "medium"
+  },
+  "tool_choice": "required",
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "total_tokens": 0
+   },
+   "web_search": {
+    "num_requests": 4
+   }
+  },
+  "tools": [
+   {
+    "type": "web_search",
+    "return_token_budget": "default",
+    "search_content_types": [
+     "text"
+    ],
+    "search_context_size": "medium",
+    "user_location": {
+     "type": "approximate",
+     "city": null,
+     "country": "US",
+     "region": null,
+     "timezone": null
+    }
+   }
+  ],
+  "top_logprobs": 0,
+  "top_p": 1.0,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 22517,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    },
+    "cached_tokens": 3456
+   },
+   "output_tokens": 2576,
+   "output_tokens_details": {
+    "reasoning_tokens": 1472
+   },
+   "total_tokens": 25093
+  },
+  "user": null,
+  "metadata": {}
+ }
+}

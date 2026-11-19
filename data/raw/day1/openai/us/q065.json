@@ -1,0 +1,348 @@
+{
+ "meta": {
+  "run_id": "day1",
+  "question_id": "q065",
+  "engine": "openai",
+  "market": "us",
+  "question": "How can I turn a podcast into a video?",
+  "checked_at": "2026-11-18T08:51:29+00:00",
+  "prompt": "How can I turn a podcast into a video?",
+  "location_setting": "user_location.country=US, tool_choice=required",
+  "model": "gpt-5-mini-2025-08-07"
+ },
+ "normalised": {
+  "location_setting": "user_location.country=US, tool_choice=required",
+  "model": "gpt-5-mini-2025-08-07",
+  "answer_text": "Yes — there are a few common, practical ways to turn a podcast into a video. Below is a short guide with quick workflows (from fastest to highest-quality), recommended export settings, tool suggestions, and a checklist you can follow.\n\nQuick options (pick one)\n- Audiogram / waveform clip: your audio + cover art + animated waveform + captions. Fast and works well for social clips. ([learn.headliner.app](https://learn.headliner.app/hc/en-us/articles/34875138913559-How-to-turn-full-length-podcast-into-shareable-clips?utm_source=openai))  \n- Captioned vertical clips with b-roll / stock footage: transcribe, pick a strong 15–60s moment, show captions and relevant b-roll or images. Good for TikTok / Reels / Shorts. ([tryslicemedia.com](https://tryslicemedia.com/shorts/guides/audio-podcast-to-video?utm_source=openai))  \n- Full episode video: either record hosts with cameras (or record webcams/guest streams) and edit as a normal video podcast, or turn the full audio into a 16:9 video with visuals (slides, photos, waveform) for YouTube. ([ampifire.com](https://ampifire.com/blog/how-to-turn-a-podcast-into-a-youtube-video-3-methods-tools/?utm_source=openai))\n\nMinimal (fast) workflow — get a single shareable video in ~10–30 minutes\n1. Export your finished audio (MP3/WAV).  \n2. Choose aspect ratio: 9:16 for Shorts/Reels/TikTok, 16:9 for YouTube.  \n3. Use an audiogram tool (Headliner, Wavve, etc.) or a simple editor (Canva, CapCut) to combine one still image or a looping background with an animated waveform. Auto-generate captions if available. Export MP4. ([headliner.app](https://www.headliner.app/make-by-headliner/?utm_source=openai))  \n4. Upload with a strong thumbnail, title, and short description linking to the full episode.\n\nHigher-quality workflow — full-video feel\n1. Get a transcript (automatic transcription in Descript or similar). ([descript.com](https://www.descript.com/blog/article/new-learning-center-useful-videos-that-show-you-how-to-use-descript?utm_source=openai))  \n2. Clean and edit audio (remove ums, tighten pacing).  \n3. Assemble visuals: webcam recordings of hosts, picture-in-picture guest videos, b-roll, slides, chapter cards, or animated waveform. Use a multitrack editor (Descript, Premiere, Final Cut, CapCut). ([descript.com](https://www.descript.com/blog/article/new-learning-center-useful-videos-that-show-you-how-to-use-descript?utm_source=openai))  \n4. Add burned-in captions (very important because many viewers watch with sound off). Pick short highlight clips for vertical formats, and a full-length version for YouTube. ([app.podhood.com](https://app.podhood.com/blog/turn-podcast-episodes-into-video-clips?utm_source=openai))\n\nRecommended export settings (good baseline)\n- Container/codec: MP4 with H.264 video and AAC audio.  \n- Resolution: 1920×1080 (16:9) for YouTube; 1080×1920 (9:16) for Shorts/Reels/TikTok.  \n- Frame rate: 24/25/30 fps (match your source).  \n- Audio: 48 kHz, AAC 128–192 kbps.  \n- Bitrate: target ~8–12 Mbps for 1080p.  \n(These match YouTube’s recommended upload settings.) ([support.google.com](https://support.google.com/youtube/answer/1722171?hl=en&utm_source=openai))\n\nTools and what they’re good for\n- Headliner: fast audiograms, full-episode video conversion, and social clips. Good for automating captions and platform-sized exports. ([headliner.app](https://www.headliner.app/make-by-headliner/?utm_source=openai))  \n- Descript: excellent for editing audio and creating video (transcript-based editing, remove filler, overdub, multitrack). Ideal if you want to polish audio and produce synced captions and video. ([descript.com](https://www.descript.com/blog/article/new-learning-center-useful-videos-that-show-you-how-to-use-descript?utm_source=openai))  \n- Canva / CapCut: quick templates, easy vertical/portrait exports for social. ([ampifire.com](https://ampifire.com/blog/how-to-turn-a-podcast-into-a-youtube-video-3-methods-tools/?utm_source=openai))  \n- Recording platforms (Riverside, SquadCast, Zoom, OBS): if you plan to record video versions or remote guests. ([ampifire.com](https://ampifire.com/blog/how-to-turn-a-podcast-into-a-youtube-video-3-methods-tools/?utm_source=openai))\n\nDistribution tips\n- Make short, captioned clips (15–60s) optimized per platform and link to the full episode. Repurpose one episode into multiple short clips to increase discoverability. ([assets.zyrosite.com](https://assets.zyrosite.com/AQEx4VXMgyfxK4DV/podcast-repurposing-blueprint_-how-to-turn-1-episode-into-10-pieces-of-content-YD0lelqz8NFBwvaJ.pdf?utm_source=openai))  \n- Create a dedicated YouTube version (full episode) plus a “shorts” clip or two. Use a strong thumbnail and timestamped chapters for longer episodes. ([support.google.com](https://support.google.com/youtube/answer/1722171?hl=en&utm_source=openai))\n\nQuick checklist before export\n- Final audio export (cleaned, leveled).  \n- Transcript / captions generated and checked.  \n- Visual assets (cover art, logo, b-roll) ready.  \n- Correct aspect ratio and resolution chosen.  \n- Exported MP4 H.264 + AAC with the settings above.  \n- Write platform-specific title, description, and thumbnail.\n\nIf you want, I can:\n- Give a one-click step plan (exact tool + settings) for either a vertical social clip or a full YouTube episode; or  \n- Walk you through converting one episode if you tell me: 1) the file type you have (MP3/WAV), 2) target platform (YouTube, TikTok, Instagram), and 3) whether you want a simple audiogram or a full video.  \n\nWhich format do you want to produce first — a short social clip or a full YouTube episode?",
+  "citations": [
+   {
+    "url": "https://learn.headliner.app/hc/en-us/articles/34875138913559-How-to-turn-full-length-podcast-into-shareable-clips?utm_source=openai",
+    "title": "How to turn full-length podcast into shareable clips – Headliner by SpareMin",
+    "domain": "learn.headliner.app"
+   },
+   {
+    "url": "https://tryslicemedia.com/shorts/guides/audio-podcast-to-video?utm_source=openai",
+    "title": "Audio podcast to video: turn an audio-only podcast into clips · Shorts by Slice",
+    "domain": "tryslicemedia.com"
+   },
+   {
+    "url": "https://ampifire.com/blog/how-to-turn-a-podcast-into-a-youtube-video-3-methods-tools/?utm_source=openai",
+    "title": "How to Turn a Podcast into a YouTube Video: 3 Methods & Tools",
+    "domain": "ampifire.com"
+   },
+   {
+    "url": "https://www.headliner.app/make-by-headliner/?utm_source=openai",
+    "title": "Make by Headliner - Headliner",
+    "domain": "headliner.app"
+   },
+   {
+    "url": "https://www.descript.com/blog/article/new-learning-center-useful-videos-that-show-you-how-to-use-descript?utm_source=openai",
+    "title": "Descript Tutorials: The In-App Learning Center",
+    "domain": "descript.com"
+   },
+   {
+    "url": "https://app.podhood.com/blog/turn-podcast-episodes-into-video-clips?utm_source=openai",
+    "title": "How to turn podcast episodes into video clips (no camera required) · PodHood",
+    "domain": "app.podhood.com"
+   },
+   {
+    "url": "https://support.google.com/youtube/answer/1722171?hl=en&utm_source=openai",
+    "title": "YouTube recommended upload encoding settings - YouTube Help",
+    "domain": "support.google.com"
+   },
+   {
+    "url": "https://assets.zyrosite.com/AQEx4VXMgyfxK4DV/podcast-repurposing-blueprint_-how-to-turn-1-episode-into-10-pieces-of-content-YD0lelqz8NFBwvaJ.pdf?utm_source=openai",
+    "title": "4/22/25, 8:33 PM",
+    "domain": "assets.zyrosite.com"
+   }
+  ],
+  "web_search_used": true
+ },
+ "score": {
+  "mentioned": false,
+  "cited": false,
+  "google_position": null,
+  "first_mention_rank": null,
+  "competitors": [
+   "Adobe Premiere",
+   "Canva",
+   "CapCut",
+   "Descript",
+   "Headliner",
+   "Riverside"
+  ],
+  "competitors_in_order": [
+   "Headliner",
+   "Canva",
+   "CapCut",
+   "Descript",
+   "Adobe Premiere",
+   "Riverside"
+  ],
+  "competitor_domains": [
+   "Descript",
+   "Headliner"
+  ],
+  "cited_domains": [
+   "ampifire.com",
+   "app.podhood.com",
+   "assets.zyrosite.com",
+   "descript.com",
+   "headliner.app",
+   "learn.headliner.app",
+   "support.google.com",
+   "tryslicemedia.com"
+  ],
+  "answer_box_present": false,
+  "answer_box_domain": null,
+  "aio_present": false,
+  "aio_source_domains": [],
+  "score": 0
+ },
+ "response": {
+  "id": "resp_09f8c0666bf46502006afd6712c7c887d0932a977e6e0d0ba1",
+  "object": "response",
+  "created_at": 1794991890,
+  "status": "completed",
+  "access_programs": null,
+  "background": false,
+  "billing": {
+   "payer": "developer"
+  },
+  "completed_at": 1794991922,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "image": {
+   "context_compression": "disabled"
+  },
+  "incomplete_details": null,
+  "input_transformations": [],
+  "instructions": null,
+  "max_output_tokens": null,
+  "max_tool_calls": null,
+  "model": "gpt-5-mini-2025-08-07",
+  "moderation": null,
+  "output": [
+   {
+    "id": "rs_09f8c0666bf46502006afd6713648087d0910e532dc6f6f48f",
+    "type": "reasoning",
+    "content": [],
+    "encrypted_content": "gAAAAABq_WczyWQKmijaHaiakZSYsFYQ53FbNAAPwk_DKb77fqBREaLRpMDQhq5ztcDxSyafMW-p9_5S37oavYBp1j3VyPYqNANWcN_nir4RSk1W3zyteaJLHVxxcMvJyBR8Zs5aJlBRqU8PXJvpvFdhZkbgWj4qsy10NkiwD7z0XZkQclsvbHaWp_Wweugy90T-O53mFkeDvskOz3EEianXMdjaae79XMwbTgyyO3bSFBerr-_mFd65sxGDN7mcnOZVXLO5W__i7RkNAM_OzBimjc-2mVhzDeq6Hd7Y9XdkQhxRTns2GmwYrZH1diPodZPNGCnThej-8Jy9xwsFBAQztqUjA_MXQi8A9XYutMyvRrzDQpnIlcdB58oJqxyIfJV9oKsGxW9rDTz-zUUf7ZFcnler2iyPQKo7PJBMfVDAg0pS2Uqjp74VZKgwufVrH0g_gYJyBtHeFWK7AB4Li3M1ni-elYYmILAtpBdnke55H1_8xPpf6v_f2g4QVUsTVxL8uyxMTFgfRQHR8mEleU42rhqZb0uVkZ4ddv5mjPvjLYe9cyPjNsM52eCV8A-U7NNFEEZwggd9X6WXUZNPIuB8QxFtJzT5oa9WjlzORu-9VCLc5jwfj5oZztwxUTX4SSEt2siMwspxu_znz5WS9qkwaNxT5ju1O3k_ZHl0szHgAL9ZAqfre_RSFyem6LE4BxCnlajqxmuHNwJ0NbvA-5Xw3M9NuVcu9iZM07qKNkw1yHT2T9t68qDXT--mMedyjMe6KS9aM2m0w9KmUUS6Pwd8CnPN2DwW8bDgWyY43CpPDB0Y1wMdDboWBoJbvzdMT3E7i7Z4YIwsPIhxjbPCPR-EBTQBm3Et8Mg4tTa2bztPzIupBKrhwXCqLGbAHEbZxDGjKlswTjrL-X12q-4Yl30-NcrUnvfxecxERVbo8ALuLxzjjU4oOlAvxQUbQ5uoPmXMDNiiyuUHjga4WDkSDML14xAJZZryF72IyOg_vRS2ZrGPV8pYdezVPZIDmlEpLr5BJvFG_SbzpPmc2Ui1bzYT9oFBKKkYEqxabVgTNwJl1JHsMATQ2Vb0h9GmNYbN4nt9k-hx_kM_rcY3wUJKVUgIyPFXnHeoHJ4E5FXlh2UlmY2YVnBlsggSM_p1DnZgFfUd_6NzqQPgrENW8FKHFewOJvcp3gLOkZrxw5gi9Q24rZ5EWEFpuAk5TbqUU-hl0DBGA8cPZnWnAe9TN-lAe7mtv6U_y-odrDXqv7IrpE7xaU60CKHoj-9U-PtTwNQqKuQTgcM1ZaNfEQLkxjUZ5bo5CyZBHvDs2Mt0C60-dEYhrJzefSkjWpwuuweh8zqiMaYUFrK1JT0dNLtpiaoScF63BFH08ywoZos2fLLkoX9dgyGxfsG3OPbW-NjcvDj8pfkCqv02h80LJWQeez7uVo5kjf2_M-XO_9nCAk1IhhR59NxjHrt21qqjMUqgy9G3pFZ-Zw1dqMLqj9H2MZlRM_voMzyPsdFr6gfXA3d8SL5Nrv6MtCq85OZmNQHUq49dY5FPnTYVqrn4xn8ndQSDeEEvi-eoE2t4XSrdcObDJkIHCKYobZsXXTboM8TShwBKtRsjVrWo0WDSYjmfuwrI416RvDUDPPpSWdFOH4mdq7fL4D-rpZLOyIsFV5YHov76fuOKWotWTlV1wKhFlQ_SDqefwQiTKK9HbE5nEyMPY6ZJm7FPOrUT1T9-5Oh3kApEDfBCWu_j6fXCdnnGgVO9HBDeDsHbaDUlgHS4HeKnhusKTZ6AIqgORYjpkoNPYo-R09F9IJlcBUwYcpF-OvMEcbZ_xsT4Tyb3guK78UNz4ak7NIQndbMbUaO_sxgg-JYDNn3aS5H6sVBvM9PfUg5SmOjmfVmjhFJJMPDh3SCpRabqszoGV64IwzcCb73MAoA9o5oQdXrlb324QMwwsp4WMskiZ4X_7Kpb-LsaDb8pVBUUEXwtcP-T0vx4dxs3oA05KZThHGc35rUbzUTZGCUnxa7gXAUy__AFMvtf9jYLwTAOrjgiFaXrp7p1l1r--s1YH6BymLhZVZ06IGCZZmnuAoqsqfNQVJdVL4EOX9zER0uJ5Rk4NYxGkLWYtPf1oksvf4R6cyphZhET4YyTEKl0-1JfZ6qTYWq7GW9X2EJhwsUDKO7LlJcqXI4JvOWpq1V9AL4r4yULSxKQmv2WBhDrGujHh7pA172bDdW2IgBS97SoriG5kDi9zHJTdAVw4OPdKJUNlo_ABF_8nd986rFwJby7l8n32BcKYqU6ksHF3XK30g0tCp-aZ9TZtOJyokGyTHhnYUsPXcUqlAeHwtCI8tYUh5IrzvwKfMkWsarsj3EwNhOVBBDNWQh-7chg5Qgo7BcPSVin-ox69_vikvqsfReQ6hCnHUlEl9e3FwtmvcclP37w95iFikY8SiG7upFQvGY8WHxATTS8_0SLSytJ37StD6K77VuqTngHa44MBTP8OJ_zj4tij1cyxkLK_IifQf6tAtiAWnyyzdjBOs-DJbOKINUKrW7rskbw7AYRVrDRs4-F5_A06zipmNlXiGWRMSKPpOUxZYYSzxXDpoAF07lyWo3yfsPlj8CKhQUcWvj-WFr0Aiih0KvfpK23z34P28Gyhzv4LF93aRgsclZYtBM66N5UDtWX-C6J2fcZQx_EBa3qnKmp7L0Tyxu2rEDfQdwA5WWIkObguJJx3Jl8f9ZVt44lQ6GybK_eAsAhI78tsBGmmtP6DkJ--lbdE_afQr3PHVjcXKvYJRMt-5ekpq9Yw-DkHTZRpRF9Drb_osxzJu5KYHE-ybZJeTKOJJ-oGTTTFqWrY8QAiWC3haZGUuymwJFXbR4O_oUhrEmviOLdcx4LcnjCvNa7rYJWxKpyH-Cs96MQf1Y6MZjOJjG-BLaozhqZAbAeABwe2CJgZGYyFpdtk1mFGuiJgMcRpmndTvgdQ5h8qqZD1-m9N5AwClQseDkQt_W8s1gPMCqzfn5MF7VneDPVhUtp_CPuGPpCQCfMWhoezD_F764-kLfItDaQ-eooHpHzgDcCo2Wm9BbdDBIWV0U4iHSerhHtWAyrV9fGzN71cgJGp0dT7bJf_wW6vfXqSgX2h4Y7nK_t37xqDQt7YGQwbqXUNBCCeWD8dkdDRlrWR6wMnljCYYvpHBY8IU8MhchJsqjvloAntN5JIJmHTBVlgO2QddyWR-avSfY-VfrJsCXeYWv8qY57e_axBnrKwIzpntsUHXbFHKCt8L6ZMNZma1mUWoNjBcanvuSdsLxpPBD7Hc2VcPR9DyZ4p8mjuEpGyTQ-LFiMBvOSWvlWOOl1lL8kVD07LqXHhRppd9YmWEMGjrBLtafAa6zSxMcRQ-LoRPqEk7bVZdWWWfs5ouIHrStp9-lpgFHxnB5uApUmkv8k-7IRHUvdQPs4ZC_Zn4WoNpmTcG1sUX1d9LmHYmMV5qRdlT7C4hfqdAx7O1-MI6SL2qIMjUkNEVfEtMs2bsMHHtDChtbMR83jF2ZY20Y3wQss4k5wGQ6c_lzHaA-Qgy15rhUeqr2HfOeTG9quAh-lf4F7ATp8mTyBCfh2NEWoZH3FVxLImewBxc43h57d-HZyFb1ZPbmlbQOFaxvNtjEavIKXZ-EbNDVss9QRazqowLF3CpmsOlRAMHHybVr2Byts0NiX5KEVQQ__nnERO6U3MwXv9DQ8nTOD9OiMtj8U_afcyr-_BnbMzq-hiFxNF4ywdxzJCMfynEGdIAoIlrF08381kqjQkyAWr6WY_BV-CgPZhaE-XuG20SOdbvWFAPK66qZgM03gKhhAn3Ok1WSQWs2yXX-U2VYAXHsShfkkmaBJvBjJJUsgYCSYvDdk9eEdCNVcBCwMdmqO_F6SBFqMiE4hFBKOJQOejePx2hOrs1MdMIZHXpq6Ti3uFsnHK0wWx6VPHNFg_-lIp487rpaJ32Xgg18Kj4qqTm_Pai-qLwBnhKzWTCv9PJPxW8lkPtHJzy0J1ABZUTVOLl_hspMv5KvRKXTNxtp3EeuE7_nJlZolWjTtiS3bv_YBkSajiViT9bcmzZrEpcwM1Rx8Jbsvvq_pE8Nhse5QZIDtOk1SrK9rCbN2-V7-Olv-hhV-9gKkBdZ7lN9bd1ni-YPY7-JaNfbIcmdyVxfLGYIHAZFL_9gKKt1rjI2sXW4kbAfWMESOz9aElzD1dBWcJzrxy_uyhFZd77MewtMGuGz81ALc7YQ4lyptgxNhsc2IeDSmKsksuDQp4g2GJsHqGeqiyU2au7fvI0ZvwTi_0plHqgvmKGqF4Eu02kiIMZQ_p6KoYtlFdu2TjFvIhZSfMBPLr99Glp7hkrC2wfWau0ee5v60J-2QVWQAvWibKK8XWli-JQT3Dh7QT7jiQnnCK4inbPcfw61KUv7unPV0sjgdPcFtr1bYv_eLe0qAirdsvDx47Ge15RRHqiScVC3bpNG0JMk_Twvn70Su_w1XXpGOg0Utb-h-QFBIpvQZfOZBrf6naxy6ea8h2OlTflsz8qEn7EyS0gWo4q6q8bLt6K6YRQYJcq41pcnWPPUzrReGjI98JjIM-czZAm-KVraCVuo3TG5jxi67-Oj05i5MgSv9LXXNl6nFTpcrb5gJqpWmGAHmeESvWHdEbLGnmgrKYW2mhBg3nsSOENNGzPhZ7ntjPijtW9iw2W2H91BzUGR8mFTc5wZN8M6aGFzLcB-w1jGc59yrxoDFE2IqmMx0zZFYcRrXATviTsCVn1320a53sxtLFHpjSSNNDB5ETQeIcMQo-6Vnt0-m3IERAxNT53Whq2-NywFfAdFwo6kZzudE1Hn88i86T_vIiJkh9bItHagrYEmDx1TicslTRt7sFJXugrlhPzu63TGm4y4PeiITR7LuUuPINW0f_ZnlS-6l42-sRdFKjMV7RDRjegr2-byr1_OcB4A1jFkUMxQL5Eg3Y-96k8gZGrCF145KGldyXwDlM-_mLwYVPKt7YEI0Xu9YrXrYG2MLaahbJuZ-vQt9Ed98QxDrZ-rnp57LdZJzyF494ijybtOgmyahIVIyVa4TX3kAfENqoh_lf0S4XhvRAeVsp9bobOLuHOl1GdbrwG0FyI1Gv-WuuVtcHZu1tYJsa-25W7wQUSw9G_vN3NOmX4FpLXiYiAYIoJHP-YXXPL8Tqge5Csw8peJaeBqqVG-tBt1rCVYYzsnmQV6L_hV1exbI3l25tf_Q9oPOKObaMM2ujGn_GZ8NkG9jXQSkcyqM-ZSUMY1iG6Apze9OWjInvg_k5qPTTFV6Za37ZSUABlYOxmkyAjorvyxvwAeQxukNt9L-oAs4zLVDW7d_1xySpR3tssUraV5PzstJ14WFt1XzBda3TTMqnQOEKNigFTcFCufS57XuEGD5UKIGaEAaeIOTv5lRmkKkEtSdbgp2Il0yjx_0kB2elPEXSqlj3axIyPrcfJrWVfJaqTPaaL3dtrEEUWzJefncv4dBdg3EPHuIcawxrlL2YQtd31rE_MRTrvh7LGWjyVWAy9FfsrawfnOF14HsiPPYA9bkuZLJPp7LBrPBc9rhsUD8I2LNTx8d-QQFvTFZio_IL5TAgpjPMwDoVLgxFPQU5gFcXoD9Hwp9sAKvfaDtRKSqX5XsYFKVoq1ax76521tp9LPfup8r5hpve4HZiBw-fy-zuBa8iQVtwLnmObuK_CVEPHBTFyi-I1LDcq3N_6BwUgSMTPUHd4kVzlzTZlI8-I7V0qJpg4gJcH8G2fEZe_M2EZdPR9aB6flpKZdnPaz66KF-sVmluJfETSzYlXDwglmT1w4Zq2DRJ0_b6n_zFG66oOT7QsGe8ijG_jTv-l2rW4zphA1ozyLnr8ph0VkJ7Y_il_GZXbPnogx0sWdtX8MXEMWqYIy56w3nJWQKMc9K7yBx12iHjg3qI-uQTF3zDy0SjRHU7_tFiEG7h0oIjeAeWL3xP-vgAqfCjcaT7Jf_-Hh1N05XsZic83F3vmYVc0L0CuJz-hYoesIAKvcRi6rhv996s0EfwYdWWktjvNBrrF2uZqeyjQP_aBpbVozw7aMBa2jJx-GLcMXNWiBoBOAJHTgBvizRM9iBwTcko8Hv4J-q4IZQTuG0zLPUwbG9V44o-eqohOUXx8sUxskT2qIZQd2xHL1fiauCN1rXnO1erBPGvtw8mOZmw-sz9JbOx8x4o7Yqqfyf3b-YEQ2U_kVrzMVPHGGgPmho1lverayvaNKHwuT-0bL4kq0I5TQXn1rdcaBI0lHFsPtoU1ptkWZeeMSbmfA8P0eLNlHu92OhQii5IjbInCGp7ecbKh3gck1kV1V4QLTRrX72Cn5gw-Jy3Rl7-rK8zSP4iOW7Or-M-b8A_b9L_a3PrYrwW1CJG4nIro4qZRbHYCbYlEt2sRM66dKLwdQ1J4Ws_vO_7yj3P6nD9ZmsZfHSWlorbJJVGkz_Z-LE4AsM2h4wjZa8Ag4-6y0-xCMiBkTdDKnO1GSaZYMgZskHrr_HHqU42mXEV6g3oswcliAteMfv6IOWs3iG7FQIA1wGVvLz3f0knYimpthOh503iagiexy18G4_6EFWkXufORXfGSE7S7ZbaTM-oP_Vn8PQySezbveDfjJZs6f1mqtIJ_kKrtA8atRWULgYI8Mjpw9lZKf9mQVnCQeEF--eFOypdqH9wH_scXoLoZI_LReLTma40PBbATBu8QcOoBQz8QWDSYLrtcK0K891QsnCVusXz9Xbv9C2d5jPRSj1hYdq5ODfjmwsh09OBQ7YQGr5GM2drkLyBNpLYr79Yj88L1MvH9lnEuYvrLAVRu8_ons1b6bld2eDgNGNK6aA5jkQEsMlsaZNcl_AvPieAPu2uaNFaefUC7yPilKhccIu0u7RUHS7ahzQsB0b-OiDgrllCCmMS2ZXkQyDL65XrW1p4EbxEDMvWpNpNo5J_4XBLDgeJm5ETX8EjSELwcN8taxu7QpchFgVuuw74fXBESExCeZUz_CwmskOc9tT5djLFNbc-OcLp5TYNDeVQ2CePN6spgR9Gmf68h2huIhFt5kD1lwFFnaBVG53LjjpZJFtgENkKw1EGw6vEP_7mlZYNZbY2AD5naJno69pnoPZ2qHyLPw-ceJ4thqFEQL3D_1vnGkALYH1rBcaVoKh43oJjW2UXVrEuA5m35yY_jl6Grz7_f3LNfM4ynGmUK3N9VJN9KYZmf67wAzJUi3c-CiNcZBAnm4W0eBAbgvMyfQA9nub0LxNKG8jmfDhSqLqpbVHonBqf35V2desEWwbwhQpTL1vvdP-TxGJCR9VwW0xurEzyOgmdQk6qPbvoDSAwJpB0UziRaJ8_ENJ4Uszazwesp68qp6rx5m6Ae-SNc4fY3tfD3E82R8Vj9v6S6FYcCi9NFXBNfiIPtjoQn5alKYwKGA0j6Rmt3aE10WdavVmXVZ66jzzbYFhm_fZTVXdeRoRvqs9q7AEK2iC6g9YJZl9tpR479vet2PMufjXcvdwh0AK7LbgcKh-4IeReEIq-xzATuT_T6ZFV-cJFfYgtyX2F763gpqNO7-uzGU0ozdsKPpsN7eAWRqFdcJleNwxEJsjgr-l6-P4fqt-OMKS7RNvejEOt62zHHdpDgy42JTnOClttIaoKm91pNCqVVOuDMBc6mD8FesRD5YXpJU4ySJO_EJqDSVxtszGNgkpG0ti2dJeEbwwpTfvVWQ1o5jEqHTLCLZ_W9ZphfazdwnvdzPLMoxoA78I7xm8O8UgLWUSA6rJzQ0uz3H-bzQGV42IGxWEQbEhOcrWtJ9oMp5pEkjlgp90pYWSHd9BH_ZOg1QZz6eNskpGTmf1R1oVYqmt2dcWDayodWGfJg0prYDCXFxQfikqlZTQstdMD3cDGigpXeVqjMIjf2oH7aWReYa-p6jCwWcCSIhDJ2forvvtcc2nFJ2ZNvwT_lA-ekB8ZjuNc7lq3TtMRpt5ABS_M9h2wuXrNajildIq-wYb3GRA7ytSaAo8LVZJCyYORHbjDHWcL19bNkvU89icn5pSfHi8Ke4Wh4qxxkQhmSHr83DAd56vFmVeaK_geVWiZMkGHby4WTOrZf4-MfCA0hcDMyZWoYLqWpgOZYnguvf8gOZQSa3C_K8WH7b2OfNtj47fnN_U7TQO2D_JytMJ7CT7XSVNpv4BBLJjokIfiaJttSojr7XcvL2eGLy9bQ1YN9Ph42_xBI8-msIjx_co1olsEkG9yhfX3EpJ5tOUgliwQLVjvkxtMjeqynxCaKyl5dxe0jFRQ8OEyw3U0XyQ9r12i-pRuSrsH3TGzN7AKlgTRS4Hwx5oRQhMlQ76_ILWCZ2lFR83qv3QFIci6clZYL9-3-5vTenXHtFiyC2mqs-4t0dsQEqEyltVYCGFZHk8h6gZpxw-zkgk4La2gWQ9UaCHLndLtiALkzaDsEa6MIpNuYoZ9HRYtKXAwm4E8lv94nxV-d3gRSoLnMSz3DxvpPIqixcrX9kgqotcfvLv9ANZIhMFeQ6ouyHerJLZRaszvIOSevgircn-1M_PdVj5r815TK6XAopmJULB-D6j-nWTp13yTcdEDCpYq1XHYFxlZEAXsrikuXQk6A2_mXHC_Biz4KnPVWtvSn1KR6KlkGxuLr8OqG2Ko34rsmtVMi8Wg4AwiQ70Vvh3T54gqSZl0Ex_MpGEOejTYsBZLRKFRpLzhTx2P_L8Urn-PSMwvF0Kw1efd3b7S0R78NeeWy1feevlO-UjgldIBOl5D9R17WyhLMZxYhZXPVkNr2FR1Oq87btawyTjmOsGAUlP7Saq-E79uwTwgoisv7RLtctafFtzfGQH-R4vCp_CT8stCPzbntJQilLOUKvdKqVglHfo4568PJlNVAH4BnNdUnhGVKQ3uh7ZPB_j_IPsUM_FeJ03RmJBngw5QPJM9Z97_won0lswlAYpPLUmxCQnwFyf_r6IX4Q0OynCFIoOxyNr3Dp0pNeoPLE71PRLcCL0JNcyh8xSoQm2ug58ZuT0COGD9i4DREZ81bvRNjkxWuGLHAcBUHl7-oWSA4HFwxlusOvRdhnlFJNG0uxW4gubSIH8CJIqgDgZNK124dYLnZvIaK2A6MSLHtzdfdWrGtYWezWMGaaPZFxA09UWOcESObyTcIPiPmNWdXnIWo2ZgpO-2-LqYNX28KUFtj44i72qf-wIOVZwuSnQOTZB8PFeuHH36KbW07GUQ7k0d_cJqdEEt8jT5nx-vVPJQ5XrRdoa2d5IpJ5RlqywijoFvV6HZaPgLhnPPX_nmns9e3_kIIwAWuGKiOTnWVH0XjqmKligIv_IUiL6LyRlrnB5wsaIivrbe67lrNbf3sn3WVQ5o_e_6XbCQW5HotqWQkNjYaYv8fQskPWfvfFblpYOJCKHpZRzHJLzvI4WyT7-XLbyI9gBh-jOEvUFs7doHjFWVd3ORj2P51QqvXZadldsJ5spp_MvI6ws_sZP1S-B4FITiHVT08KFM3q6SaPDT4W2R1nOVyIx2ZWIzmrg0CFjVi3q6wwJc41VOhPfdd6efFz-Q4Ltdzq8St1oQgAgpq-LsMrvHcnJ--gJDeXJLawFk_cnzRnpQ8XnnBr4PMcVy4Nv6SR2KiH9DuSvPXTJSFeRDhOupy1ug8z-IdShIP_l-wcR8hwIRDLKkLHMC7O5FcBnX7rzgTJmgnmxiBcuoSaB8kllzaCaNTWBKpNqJrUS6BKvNpldyvW2WuJhj3KEFgEO7rr2d6fQFKRSurcHm_hDPUTgIj8Uw6Riq-6ZytpWhMqmftIyosWPbu0P42VWhMYiTt4cBCunITC4ObZM8kdEBzCNBAiL8UViHFunBHvA2kF6sASspxfGmqTJsnvOVqO1BRYKJ3NZ9PoydSpS8hyR8-peBx5p1JCCjNk4FfRlRliswDVVBVMQWTKQvAZZXuKUrY3kgmjIydwelFPkiuXfQcvQrROy05YNuFSDXtCOpHwHaSIUyQftxJf5ErAA-DCCLYwhbi3iFHmCK-_W2_zjudEtEJzCdxFLzrBUAo-VG5G60DIpXywV4gUUujITAsqFpzmvdERkRuVlhzI86rUZR1iFzUtnrK4eSR4yuEvsDj7f4Bejo7OjowpOFohMnjTrlLtBpREMZ9OYx5qj726mV9x6z0fUuWvv9m5de-YvjXt1-5NGrKxySOt03TmZcgIbtDRs-HRkhQAKk8_-h3OFZi316eannDZlRSf7ge0qv-UWWP1Db_AS3o3Oan9DYWI03CoWGfJs3mx2t9KEQX50CGH_R6nqLq7TvICPhML5OYuLXh96R1zXOq7vB9Y-GunCexnqQ5YLlPM9nBMpyGqrWxs4hAc6bE2z8UYxXmMnNcAAwiXY2XM4p2rmu0noMxGCxQjhdb_vEoR08jPnwgwXqM4Ri1D99ip2BH8195K-6n7Q8KzAdDrRx7Vejk3CAvGS6t2_Ak9OQ2rpYR7QudZT1dWg4F2a53H_IO27WMt9p7_RLnbTcE2GzE9SdJbkJJIx4H6P1biL-ZXwmCddgdYUOwaYWELc7iAC4VFiLMyMb8lVX8pO0KEc6wFLEvereCujoQ25Z-vPhHY_utnH5mDqaY-9dulY-rouxoVPl6tnYCxWaMPgJ4LCE_QwOhfevy4DZ7Ds84vJ5vvO8vE4NG8Q5iVxn1VUd_3gJlbP-aVHxUbUbOi7fhzzGk27u3NyvRJiGRqtvmt-oosrA6wlj3YaBa5TViZf7RYD3cmzxw86vqvO1l_LAnADwFD5dEyudjIqhF_cm3XaFGTd2IsmdN67gfVZm3lUrct7m-XY0qdkhDhQ_wP7PA97_ukFN8bIx3Vk3EfhK5T1Y6sGIhzvSSV8c2hJfWfUD1ggzrLYTK8PpE5ZPOr6hhYbZxLFEx0K9c59cYJnixehOKPQCyiuWr4ofh7VtdtRzBkaU8aB1vd8fjQWu4sEHC9dsEgMqzppY0pHcTDO4uum0kHVh6Nf4qpCTxtFqIof3WLG9JHuMSr-qZ68qoUwqyQdgbZPQDlwmaaAkham10dGupUVdIT3yHjMI_910Q50sIjdOvo11TB6YzA2qnGeT0kTBOiJNhxm3hySXcmJpyqFhQbXdprEYwPt0Tn7WWLFvVo1HiYGq3WyGCsdFER_n8cCwWjMkXinQ-16ScCl88FBW5t6tfyO-zmd6LwkdCLxn7I0L1a4cNCs4J5K8xN0Ywig",
+    "summary": []
+   },
+   {
+    "id": "ws_09f8c0666bf46502006afd671c358887d089d112b366106cf5",
+    "type": "web_search_call",
+    "status": "completed",
+    "action": {
+     "type": "search",
+     "queries": [
+      "How to turn a podcast into a video Headliner",
+      "Descript podcast video tutorial",
+      "YouTube recommended upload encoding settings",
+      "audiogram Wavve Headliner audiogram how to create"
+     ],
+     "query": "How to turn a podcast into a video Headliner"
+    }
+   },
+   {
+    "id": "rs_09f8c0666bf46502006afd671eb18887d080e17e9d330707d9",
+    "type": "reasoning",
+    "content": [],
+    "encrypted_content": "gAAAAABq_Wcz8dG8uVbNMmdcIx-6NxsGkltE9zB97UzPi17VPkfWd2br_OR9J7b5FmLquAFm8aKxJ1_qlMBlDQsAI-ijF17N1bM929fMEVNdl7yAYpLbBXHbxf4G3VX98srxBi-pSq3cmuybx3MgqHWkCqpzhqi1hdhs6ss24VpXQtJn6huxkCuWdCxmkCajnR_gnueuhfdz7ugYG4uIKNuCrvdZlYqSb2bXNcBYtcgopz_VG9P_gYieMmyFf8a7XHZW8WO83NxHVPnjxAFIfsU4439ak2B0p377znckAHdh6EQ_sAEfm2s5yqARQroTjseU7Z5qV2sPkqTFl0yO5H-DkaSsKnId-PnZUUnMejrGD_6TdWy_nRVNWSsPUuO1pa7mLApJp5OqlVJTldEaFhBX70dYB0Jrskd7h6Q5mGqGTAfgOELOUP6v7lLcI8u36VXHaK9Wt-21zDiYqr99cjLNfhZo7b9FgDxqy5QXYv0FyDmg4KgaNJXoJapDcBwsuIgXsJEYfqR3SnBOfw8joH1WsZzvJ0h9v8i4jDzwBS2-EcZ3L2SMznBosXY-HoegmIPszUAs9aBDTeQNs_H5AwEseyK09rlUF13FsFOINn8vjC532ndzQbSBa2MxaDNomVcz8TSyIYu2BtPXIXZSewinpNPgwwJXn8EXwRQ51Skmykx-j4g02cAS3EMQFF0OCu7dNwaBtK_MvPGSckAPuxAdNZ0EOjaON2IH1kEjpDzPa733IlsHJVAN-74Z6OwA23t-L5FMiS2MLBAS2gtyHLGnYpZaYJsS9Pr-I15eiIqkSXgkv3w_VYf2CtcLq89jqAhGntbvkQh__rtkxIuK_ug5OWuV3BR2Sig_wza5kEjduIznstTIJwPPkhdK7mX76KF8UoK_AncsB4WUeFIC0a9yfN6Mt31BRCxtipzJDYN37xieHKSCn8-GipkAJF1ZEpqsFQzIL776ztDRIr0JXgRCswaNrLm-yWQ2hSeeXeo_tgvoBnE-spF2hUo78ST8XqeWHPqlasFrJdS0YXDt14B9Hp2hWpXAzwNCvE39s7I1P8m26m9EoGSteOtWihVUt32WivrSZAhKpteoVLBIs0f--_YWY4JXw41VCQVf96xIcq5xE_eOj06H5UQ6w9Ex80C8mvjsi3_cbyV2tcJ6d-UCLXEPKgk0xN3iFcREFBegfOJOTvNTHV9A9vDYX3c9Vq6mGoxPAVBjwZ0aRcOosiJhqE8VVzPQP53j4G_oFH4-EVyZHi-2a4XJ0bi9ox4igCJHfaDH4k6soJH-LM2LE6NCLXXvP99ffIMe87lATH5pTzSqPLD92cXoXalY0alfWsLxjwwarXkG26xyZlkkO7Fs2civo4tZRR1e8HYOYxKN3ChGuvPrdK7JSYOchzIWJ5zOr7U17MiFTI-L_l3T_1MkKBLy-fDlO2ZrBhPFTgtEdG5z2OGuePxMapzv8PXb6tVm9TIg4bmCreGRZ-JU5qeHz07Ji4KP8DBEhq6acVUuKQ10LA6MBuSLWnPc56uirkENZsqB7TspJYxq84ZVxDThPkWcAeaCzihQlrSzG9KUVBUCx_jPLU6iWTAiht8bYeHrfYX_ip--1c6uwIGGPTFGUqff_5pXAl-2VToV83R9x1nZ57QiJjlzwFgYTPFFIKc4qigYc7CNrdvV33J-W2axbWLsujNOs4Lfr41QDjhCCo0pKPAXFS-c5XsScYI7qUJs_MQ-zlXYuT2GpBezE0Oy1Z_apxbPBEJNSFROttxxHqZsRKnLbP1FUw9a8E0sY2nhfKnWZt3AoR6WZkJPzrWjptlOzud1z3jEZTxB2_hIebpt9f9ZPrKa3bUJ9UraqdDP9C87yKPpZ60pRmj9LwjqEFOVWvkIMKwi4ceoYNDeln-IYBiaytRBTSC-SbTwF3MRcln-VH7y9pkyIAjehamTLoENixVoCctCPYSNS0TKjsO-dwBwC7hBx14VSW8EMix-ie0NZOePVMkvjBqZEGSpoNz4I_jcOo5ZK7BSvPTNQUeT7kD7Ds5c4TxiEIUabGN9S2-Mw93LdnfAoA7FiwOMN3jm2noc3UAbQfFm8riwpgLWpZH61z61CODYO67qT05QK_17k56vPg_iL6YbLjlupBHwOe9sN2ckPNr0ruOplir7MRVRnR_-Rts56xGDdksw4364HN5mb9Ms5gKO0f484-1MvNMdNuJCvr_06wqY2v1Ws5Mj1j6lbUOJ2X91bf7_Hs5zdVMo4tdeZKLHI4Te7prsb4xF6LgU5njdMqt9EciTkh_822czQD1l8YvZ2mONYci0mZo7-qFJtBdujo9inc0Ma9nyINsWj3mLTbwaFgAN9KlWjNAwWr-4gWR1ErVpvjsKu6WbW_Y2oyyfpOk8Rl5tmCAGVvuj9YNWLjst3LvbC2IqIiOT3FaTJ46CZGBoSSKSdrAT-JbNrM08Sm2d4OKNNYifkubHoTZ6dk8IrYgkqEDtYMYHwMncyhRs9Eul_CvkMZI2XY58hFNvppnFC6gua592e30oD37NFIT23m2EdaOaDnTaZAfIPlRxv_KM1bnXle0R-4SCJ1cSNAu0hY6dxVg1QvQUOpg0nsNct-G5tyixSScY0BUhNF36oUhoNGbPUxKQWOm3-WsfQxsl3o8iDqldOegjeV-dgJ75h8ENynikatiZI9tOketlmgPONHi0CD1vQOjrATPVUNtSjV-k-RZxbrs_n3V6msEHjKf56R7i19yddb-LfCQj5GDWG6bZmR6vmQTlQXKo7mQnXtE8w-l4KjV4dC87G1_GkfvK_5nI9Jbr8MBy-4gR0GEDs1b5o0PC2jHM9c_NLi6eIHJqNpKaqWbFvAUguMPeFc0uBqbWtdz1qHSV8xUht-cneJjgXp241ke0gfl-w_kYbnao-b7A7k5FZxYX9H5ugJ2tjdViXEDkbxyg0xEGeuG06LXDywmwio63aqk1fpts0XpiAqsFU_TIjsc__rJWTsR9oTkHAD1DRqEohBKpSMqK53jVSnLYtblTw9BWgpMtKKCA3Uafxx3z_bWXszLSMvlUwXIBWc5dnx8KsXeZg2lF5wGwaDctTByvjp5g1AE2jprluarIwe2W_yrGz4uEgmusfKdP_2PPPs9wwBDlme_lZjYwVo8zqqIQItW4Is7N3i_5_RFQ2JXuRMTWpzqMcHeN6NesEmNv4iN6rS6ptZPGfSJLNstcBe3IKuQLFjUZJmxKBxlh1gs79qZxYGoMk_s6CLPIVPymZtBlHPvF_nvIv6zfpMUWbSrDvrKecGtjtOrWj3VNHDrSoaxHA6SL0MnzP27TUE3OO12VtkCpsvTfVQJH4_1Z8o8b_SvOgLlo3SiJB7kaJiYH_6-FxTlrWa5vGanQTTnl9_MbBJ3UMDYo8FTe-U2UL_0XEBOmTcnPrU4ThaZIM8tRGyzWCL-YkN57pMxlyy4nF7QyyWk71PQKScqlyWv9HUhU4Ztn9UCG4m1F4aZBcyZ9iZoJGMGzGfYtd_2hVUhK4WBxA8qNMd_29oSDEexFeG499UB83nIAuRCr-W0_XAw9T19BGA_rJmGI093_0uYr3Uk3zhTp5U2SdAno95Q1nzLrxyzf326Uvvhpvepg-rPcmZElND9lilZtRUqfAFN9FiohHcdqT940eSN5oRTOYNxqPLOuWAVBY_2mhqgi7JOovCTjEwyA6pFE-dYrsgwLvka-tlZj7mObdXy5BXzdxHxD2ihxwWhmcgqEd0ZbZNobFENL4tvoP33PF9U9PLPuRdx7bXTn4X9Y27ZewmU_Ms10FTaBmGijH5yZg6JLmRbL1Zu8346CQEHibJ5i69ApTvNWwzwcVyemCTWmpAhZJqGCvWt3epzbaw1R09El8VlrW0rqs5KwDg_ZPbFm6n5Orvu1jltQziXm1BGsZHgk9b9LCeW6wP-9CIJ3vi49MiDr_AkmTDTDHf2NFmaupIvwFIXe6JqLVtyhTkrUOjIMZ7MXLEpYjDorJcZC-C3uAr75s_420Xg3SNx_PSLjlj7i22zb6BqH_n7mBZKSL3I6g3K9kw4gRIwoRZE0Zi-EnIFp35x2CiTgL2kaStao1N6t9Ye3ApSd0AIqdX0P5VhP2RJiElO3Un3sjJi1qgwKZYzdwU6S7Xn1P3TnMpNOCeFdKrXZ4elTJCHVrRNo4WC6qSQRvSCgpIE4Sw1dOf-QLUnxRcqMAjZPWvKambHybUUsB6v070pK_Nx8RpHkc4Fd919ORgxGP6v8VuYFi5Jl7dLBB5Upt81Ool6deyIW1gbPPAKolgNWPQJMTFUU5wo7sAMPYR_YsPiiMj3S9kHZhTyv3b47UGfhlCRftZ4e-vZGcDoWYJ8UBt3dBLsoFD8kL9hsmvtwPPxK4Fks2HLWMda4j6vzNC5UqoqBXYbOMNDEyt1JZYklrmgtZnQxtYV5GAV3C4rOMFdkDJccT3PGDgYHFKqZGsb3zE_4ZK71FcmijO93qCLIlbDihk1f9mKbtBwrYv_jzNHNb2GbHvRBsYyLDbo2DHQ1UXqpX1z15-xNIHdYSddsZ09zrm8b87bLs87OMmcXy-FzQmcz7f9QIlhq-wp4cmUYWB3LG2Rl1UoMm1FIgz2ZzwOLgQjfML1wFZIY8PcKLfXS5-6th2Tjn2yeyB685MfjPJJYD-beDtWP7Czjsh6OvZ-VyaSyDr4qi5YEuI6dYOngH-q9xDG65vu3wFYEhYmtukCApV7ZOXBf2WVdcHqjKNefuRiIwLNQu2_LhkOfVw9bk3AZjkQe8N-uYruLSZoW-gt0w-iL1Y6hPPROsXIVGODaFNffwQdTSl4jqHP_0DGhN-iZaMlfb_lJVh_aIxtqH8Wk_WWE93zAbSeNPzEOB7n1NlQZS3jvg9fSBaX4X-0gtF6t5RwR77Z3M6MDyHSwjMuaAUmYq6YpsSuHbZs-eEM2OvWg__scIu-8W8KIU3FHFx8noexTxsQZ3nyevaU44z6qK7hFs282_Ve4IwoTDVF2FeJJK1b4aeuSFAwNiU7QXKbqg-fCfFJgr4j3P_jSAAdoI2GESwL4PX1rSkgGYVKLC4wX02AdW3LiVvnFVkVkZqAEpZ7-Bbxlfu44IXvScCbhxV2WdY8D5Y1hpiH8So6flAP55Daux-jdh1bbOrpnO4lk_ZA0YusGEtdgH0L3eh4iBqqIye84L4yhoMIg4p0KAT_Xz1VaBEODVdFQ_REg2lIQZcXliktUPU3kcRnXQ_QaBN8uTABaW_l7mkiwsmR0LqQ7E8vVGoYmNB21Hh9E3EV2BXuHwAFjMt8MsXJd7LlvzTSRYm3zh5x1qjdzMvmWf65ROnHNwptGIziL5cCtlKm86VJuPpSl85k_llXH8f3c9W706pbqDtpCKrfAfFFFNe80m7sp432supR0tlJD3OLI5EwKlG_DC_HoJ16txeNnA8WVRlgIk4GgaqW1dcL0_U5bCYhC6Ue3mM2HxKRMf3xzaFNQM_QSgO7q_3N47osQqOgGIbQx-FoTDQp3R9XVce1dLjdzr7--Torc8akowORsZZAY-qVPZtb49DQmRv19l1aj9L8aC4Bikmv-qzOazkYlJEq0Ien1eHFJDDzjZCXGRxnWzGWXAnOg0qGryf4eFgUu60UsBsE5zJzOVTqtR7XVyLQ5CZ02Dbf2gpEmk8ikN8t-XRjOTQUImiQmY5sVvzIrSFYvrZmY4gknt76ONMtJoQdtbsPLHtWpj6rDXSW40VYk1HNP1KkOI13muVNgr3OvJZx9JgipMuOGbNuU0xBGwTJOD6Hkx03crF8OwCyOIng9CPuxu9W1nrLF7C05QlOj24nViILQlnXKCjXmb3KH2NXlPzUbdN2BCW2cpqRveof9a8z67PyroHRILLQ93M7s-q61pxyLX3q6CjML7JmcKq2rHsADZy2mwF_p2MS6BdJ-skEkKskdJXNeMmh2DQre2abTXjfjBKtaReZkY72h1SYBmd3bb7DBe-6Ft-sA3sSX4Rw2k7lNHDff0w7qttANsdzkVHsdealizFbCYamMYMyZTMdcmvd1poRbRt7HEd_nP0wbXFw2kSgluUhQpoQQZ6bDJ1Ojrh9gyqE5taSUk2MhxKC8s7abTQSUDlhoZXT7OeW-1AcygSzV1e2oH7tPLh9WSDDFs0tFmhd8A9fk_kIk4tXGW5VdSWKZen9vnBcsEA-TlzbL9zNi4-o-zzJdgarep1skkEx655Hvocc2d7b63eFjD6hzeans9PAEVf3WaLAbX19nQfe8vmgN8A3Tg3vSYDZQCLCvThHPBPqS81js1QXy37nLRUkXIysTKxyuYJVsa4TBH88Pos_wT8iQlKxVbmbXO_pvKOVpAs0VTuFjjBNUzbwFJiU7A233mBfZ42Fywhy3D3ezmXQPEiSoyvVI78I1TC19g3-D7ubr2RlyU5wywtJfDwogIjO0OyyPLpU1t-YlGDX-z1EPs8H3-0HsXUqQCBRyETuQLMtBvRfJpt-fxeMznomjsg3MJTp4NWO050pQu-yXbQgX856zfKqnkQbU1X7C1YOgKYoPHKNdoil8Z2d1HAfQSfQjiuXttfwTjUwiITSE0AX1jA97TUJy78nFJfMsmRwpE7h2rqVsXxZd0l3SB2-jVpMkX6Ov75w6CHkSlOgEVGAmLM9XKxuW56DdR0_T_4tOsDa6DereIY0F1yeT01MRZDlwnixVda6yhIdyBK1cBDofqAWZqYl8bJ7zqRxt69xARITQ3yFCoh-4E_FhsRNNqb3Tk4elEVQ_RFDhfEqi1_WZ38V_T6Sd6ifSbT2HsGPpEMwHQA5jE86PlxpUL78edMN7AhSfPs1i7zr4mElPbhqTg1Vpv45ODIY5klU8QwFnKYMAjJ6rN1bJU4PO7CWLM0ldXrPceJ1jelHQSpXrhZWiQGv02hHmfYfVfAY-KQLzXe4SNM2JdM9hLJ7iqu4wBHbwONrN6R6vAHMemGKq9dQ5KLg_coJAmMAgFPNkFt0vYfJUSTY0uKHCKRJUFGSCb0HLXn98DKAtWF3wUT-CxDv7tdLObjPaLtZBrF22HU44ANEYJuOU3uo8BTvLdO6kUkQDUfYqLBQerGfrowNCfyThnW448gFdIM4iXtBLIFvD71Hv8a5HEp4zIBd5tkcdbm-QRGH6DUgatBxPoq3MnJjXkar3XhdP1ss7AkNszVFLsbppp11D42aEnUg4MOqjtLmB6xVLaCpVJPu41ubSl1y4FJGhuHNW4XUFcgr1CFNyADhsOCnXc17PyJS9jBRnBc7nEZWDdyyGzpBgoq8ApJVcuy7EpPtSje_M2aLBg2xx99UdjGLcVgyzItFWsy2GYe2WU3WzMBdoV-VsHDW-xA2Dwaa1AQqufOa5fcHWaS6n-8JeL68HKW70LNvWkaFt1f7Wbl88k2rbB2r6Gt4ab93FGH9Br01aKDCRPbnWMahBt2qKlaELMeBs52E7ce8cBcT2AgIJB7XKqIhOuoV2plbUwdB-0r6XknjCHQqmVi7bIATLmGSOZ_BLb2K9zvvnSyxM3UEnGh64x104zpqZatFGfFMd2GKnw4XmVh05vAktdVe_RM1Y1_0KycnmcfEI3t2HcQuXFc7XT_FOixqKu1N37aO1PhTswD-G6xCDfXRIh9mrlXYxqmDFvw9e7iIwKbaGfecikVyCRcqDqVHpr9GFcVyz3pIpDe_uMe5lEIetpekvy_yYAOsXNvuF5Besupm_KA-EdDyoXCCqiZu0NMR2QTZAWdHH72j5LY1ZF8hzrTN_gqvjAI3FxZRKQzWlZRYvmtH-lC-s2vnDG2U_GoLyN5eB3ktrFVUYItiUJfd7FN4BN0nkvjEyQgR4MgX5E9Wajn0FVgxVz-CsHbP5fH1OfpTLseCOOzP091UhHy6TLNiNBSmOa3gy5LTU_kM786QqZ-gj8ryDPQlcTSRmJ6T0VaPLzze75nFd7HzEZdo4NDXN-8jGiZceb0YofUcPASnn8-YM93hfc5M3g6zgmxkxrUhnXqemZDhhw30XpvJM5macUuiqIs8cvctML2u9stytRNGWTf93_qxPBZ5NuTixBbZfsNaHTDSb83TXt_9WobrNmdSJBO2pqVk7fsRUoQu9Rvwbq7byyV3cFboCn1DADWwLRa9YdNrlrF9pd-qYc6jSDMM5VUjnXuhgRKWIkoRM4Xd4ufQCOqjmP8kCJGvQVe6MDzpqs1innD6zGQYenn93b6gXaOL9DD2tpoI5QEa2dtC9YtU5yYvAvlSyFg3Twd6JyTnLBtdtDceFcCkjlkNKCBW1V3ixBsFKEbT0DDU9bPOBJ1Jw5OdwYP_sOawuMsI_7IIhLaWnCsN7LGCvEaBGJjI7fSgV8GDZS09IXwyWMfrc9i89tXtAfU3RYXIMJ1q68MbiHPV9cnPKuMxYZTqDm7N5sPZCAHJcLsBRuUO3Nrk7Upljzta7IzfpMHi28C5Bct9rGkgIyarfVSOPyQcByd_ICoYWbad5BBR7vWWTKFcPDMBZuxSG6uZm8nu8XeEfapTyRTWvlEh8SqfNaZByoIwbgZpWXrguioo6_GWhiNlYI7O_8UFecnEwCQQsrwLYNx88OmIQly6tiz0C3VxRNDzHuI0CzTquPW3V5_Bh2hkOiOr_HTmcSbR3Ob1v5MGIWekgaue5rNLGmNeCBZoabbwxfZXXgu3v-s7HQuzausl9aa6mK5qFoXOuck3CmKv1Sg9Rjxv75dSKfXh8ZpFyqcYL2wPNUURuMsi2NwuIi11YA3Wu80VVpUjpEVe2oJzzQ4a9Vf0cfjpyFpO_mYaw24jAcWXm0C3RdUUqiYl-yppaGyOEziyVmHTAe4PPWJI0XpmPurx6jG9Nnq4_KJ7hr65W0iRSjFuPYUsGQ_4aLlzrjoKrsmAlkVfreaU-ccG0IP5omVGo5EkZNlKYz7tmYt289RQQTP9-gCMcXk89uYma-8Vn4O2IzR6ojUgYnIELSpbWe0KEvEaWadBnJGnol5POOg6b9ia-JbVVTiJCqGMM6O5kZWnXNnxx2VISNMWW6PXtgcVXggb3dHTCg0603dfWTIfG1iMv0YvqFYnFXz_rMw2ixsJLu2234kmosXsduOAEBZ7uJOgTtUMiHQQqc2d-HCyCYlO_7jjBdObLHVLTCIWVRnUK9IcjdLO06EL3cQZbIZ4R2Z5L9qyGy6IeIspowxcTSTRzM5dARhwSov7dHxg1MSXE8csdlu1IK8qLX_3aqUmN90S_J9HA-qHLOD9cImoU7BJbFUPhvzRXfoCqNykttYJdDpBOrXWsAhLOK2hxuuil6JBr9Gv1N6o7HVd17gqYSNC7K0N36Wtlop5Z9eNhzBCymOlo-dCRyqksz_8JnugZVm1S4iw11OALofb6AAiqPhL_LOITX0QRhmmgDC915ZDQXZhf3YsCaC1gWSJagfs8ZpY6oXpCRWv4F5o3i3BEPt_0_fc5A07MVKdMjQA42fMpvZPRs-Lv978c1tbLHFBVvinxrVdquFGO_cGfD_Z3xX8NmCYvvdD79PI1lhKQ3thdkGUiMMz3T_J9skyyFfCAVJaBYCkYRcuIdGl_f_1YNuhAibYo7U274TlW_eWs8GqYKWIU3q7YUzjDK7IyhJJhXGQttUx29XzVYDP2RG7s7hHKegM6Bnp6C6jpgyFG-AjOj-E5XwePnyzebsVV1dV25jxPuc4sWgt4nTT7N0qBjRlO_j20OvKweDp79rVMR5DPhPn8eIx188OMGB5RE7sa_1hFe1qX1fdEtypmkf3O09GoxUprKMZ8Qovlf1UrJVOEhEpA1IZ7uMWo93sYAFvxmlAFjnAkZAUV4jlufGNIBi1k9o-3fb8pzm7PopntYX7wflVNKTgfI7IjnidoHLnc3vfjS4wfi28LpvEFlZEFohg4GPsu3MM2LHcjYLoMoZ-I2vdRrSA5qpEcrlm82TB93YrgxqPX8IiU56m9tT_8q0WcK4IiU4AYjIusUpCMwVXCaZ5glIk3z7Fa36_GJCQp137x2nKVxi70yoVeWwl1tR0zPgPiJ4Jr1QcQ60hNgTiRylutmJyOQnoMlE2S0TirtZ85PKizBJxkQjcnJpnSqU4RerMJLcGUasc9M4yboQtxSRgi3-DrpleSvEtagnkvykMFJUWXkm7Vw7xyI4MjpxDhChdYJyam-LmLmeJ6edn5dsg_Q3XXWzkF8ao4Tz8N-HI9Eb-WGRkAcxY4RrFtjwBEpueq0PWkK1m5JwI2PJiaMgN4xLHm_QyHOQ1X7LbK8y0OzXfmFJPrV9taR_cEDPZyzuIAK0gK_APXdGBPj7peF6S1mT9osVdmlZgbDT-ndYLZQI0rH0uFjRElpGX9DoHqTyzrCShqOb83aRBjyTRFnINU6ZJ6R-Vps_BTGNVyGmaWN6nBuC0uT2SCaCH-HE3Au60Dzg43jPL15OeOsE8m4UhRDU_8wcNJPmNyYJ6e-rUW4vllL4xZKry-v3zazoG7vrgiE__2dvtKGpwa4w0nRl4Q9BF-KwjSmzSUFaYPgaVzYypU8PMNRG2hMHlRy_WGMKN3TPhU9AhEgu4x8Ek8mB4_kSZO56hmv9XDycFVZuDNUdr10BvjvwNWhnjBDmeqcmg1tFZ2t9R1FwxQ4GWWl6G50F3sSjNqV_7HdYr4ZlK2jCUUNF_F-rEdvwbbYE-NRWD1ydYc5F0-5ktHuunOdFqzSlZd6gpwGb_bRAPB98nPhmHvQegkiHQAM37RnTOd7nQPoiJsrgIis1wTuVT-OHHI4GFqhjSYFpGCqoKHJbOnVujOQyaTbfIh546NLtzkEwjR0L-foxWcwhKK2SMlSMYiwwDezM5g8N1M1rsim5TkRrW8mLI7Jo-1mQ4xLK9PwdMWL5zAl8rO92N_qIhpdtGnDsiTnIf6Nt2JzeUTW89S4bFukW6wNQYv3ZeuwFsLa518ZhCCWq58wK14WjVHGipFRrqIWCinptNLQ-0hWVh5bQVXVoCv6_GMDUWIsA9qXptzxTzXT2DHKq5ypaTeojtEknoFCnpEW4Iyk7geTe7yFixKDcDK1HhR-5FU6GETu1_YcrzXcZkw2FnGFT98cjNtvXjHwR3nDls2vHnBcN07jD0sDXxDQ5WLKGFqKGv5HA30VwE5CtVOy2NkYpDmPZLecyw4k04sqMdwMN9S-C8qD2bbH9Fi-BD5jN55tf89sWaAYq4scLB-jfLSjp7ZxxOtVoo17hjkRSZuWYQhUEokcs6gnyBUoZ4s-RUE-lCYis3JcssAphWMzOZz_s8oF9RWdpptDV4qtRlIP_aTDwnnRTsxZTK4-Vi0WE2v4pFPdvaawlR2ID232oVsAmh-ofTiLIrjK0L-4lRmzEOq97JcrNHTB70uWHWfofFVFSXLDsfj_3_kmRk8J98Q6TVNYwFIkG0ufXqRhMcp6OZvqJoS7eegzZHelnzdFLJRrXgOnvgsPe9mZeFIvVUBTU1mzayOsotijTV9uBk-gL1Kelj0lcauWsmyNJu9W7Hk80pFAo6fPgS1LRATiwCKZ3KjPLYOKmUBrLlPC6zvalcwKZKlPWaLW0S1jXDhofZg9T1KwE_say5SWQyYg6Z_6_cCG3QuTjoKImmaZ6gUwjvXTRCjE-CxlEE5WzUFsx8YHWGsDaZUznwLk4Bfr4YNZR9X8rVqq8pEQ_YvJKYWxqjBjEI0hm0Fwip1Nub8dHnC4LBs2hw7wMQcVDW45UbAFgewJ9hSpdnxY0m7Fw1HaqVoQ6qUPYEC7yoTwcyt6gYZB_bkaN-esuFIq2u4QJL8W82dqj4jOXDIbe4X-9KJbqT1mLxFHqjlBp0jlMdSGqYC9NSM8YMcCQ7-GSc3WpzNDlyMS-Z3nsIi26aKZihcleeF-h6lC4DOb-yzDU_gRW2qoChobXml4t8N4277rMmY44tWB0TwFCLUx1Rpt76_7_zir5pzARrrpSYuiBDKgkQoFoqPGmfS8pJ3YQJeCzsG4WeA8ftyH3N7iM7C2q10Lt_963qfIe_Q2OPmpXNpCZQtEK4AKoOCXTfgA0h0j_RcqoWbRT3nx4q8nWXIdw2JFvmgS4-L57bb52DYIQMsDtGJWZxIxygA_wVYh9pP4SklzeuAwl8JnGXHjcnM15YNrdtkQuLbrCoYPRqySj-sZssaY3584N6bUyNoCk_YgCiYZDAktXFmpwmwSZRcZV72RBB3eHgzSlW4rEfXR1HG-hbpQMGrKH2q24IIgEcNJ70Z1Lu9oGDWaYGl6H8OHZsn5mQZjfwMdakmhSomnJMnbNsV3UPn1cDvz7q2jGz9PXTFCvMs4MQMOnQml7GCVBq57YyU7KS8jlMDf-0fC_M_BLomMbaqgxk-TCNoCp8QM1UOQM57AIYgqYEf4suwtgk=",
+    "summary": []
+   },
+   {
+    "id": "msg_09f8c0666bf46502006afd6726ffe487d0bd0180abf98ef75b",
+    "type": "message",
+    "status": "completed",
+    "content": [
+     {
+      "type": "output_text",
+      "annotations": [
+       {
+        "type": "url_citation",
+        "end_index": 539,
+        "start_index": 383,
+        "title": "How to turn full-length podcast into shareable clips – Headliner by SpareMin",
+        "url": "https://learn.headliner.app/hc/en-us/articles/34875138913559-How-to-turn-full-length-podcast-into-shareable-clips?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 821,
+        "start_index": 718,
+        "title": "Audio podcast to video: turn an audio-only podcast into clips · Shorts by Slice",
+        "url": "https://tryslicemedia.com/shorts/guides/audio-podcast-to-video?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 1164,
+        "start_index": 1043,
+        "title": "How to Turn a Podcast into a YouTube Video: 3 Methods & Tools",
+        "url": "https://ampifire.com/blog/how-to-turn-a-podcast-into-a-youtube-video-3-methods-tools/?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 1649,
+        "start_index": 1568,
+        "title": "Make by Headliner - Headliner",
+        "url": "https://www.headliner.app/make-by-headliner/?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 1999,
+        "start_index": 1858,
+        "title": "Descript Tutorials: The In-App Learning Center",
+        "url": "https://www.descript.com/blog/article/new-learning-center-useful-videos-that-show-you-how-to-use-descript?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 2399,
+        "start_index": 2258,
+        "title": "Descript Tutorials: The In-App Learning Center",
+        "url": "https://www.descript.com/blog/article/new-learning-center-useful-videos-that-show-you-how-to-use-descript?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 2682,
+        "start_index": 2576,
+        "title": "How to turn podcast episodes into video clips (no camera required) · PodHood",
+        "url": "https://app.podhood.com/blog/turn-podcast-episodes-into-video-clips?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 3152,
+        "start_index": 3055,
+        "title": "YouTube recommended upload encoding settings - YouTube Help",
+        "url": "https://support.google.com/youtube/answer/1722171?hl=en&utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 3403,
+        "start_index": 3322,
+        "title": "Make by Headliner - Headliner",
+        "url": "https://www.headliner.app/make-by-headliner/?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 3743,
+        "start_index": 3602,
+        "title": "Descript Tutorials: The In-App Learning Center",
+        "url": "https://www.descript.com/blog/article/new-learning-center-useful-videos-that-show-you-how-to-use-descript?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 3945,
+        "start_index": 3824,
+        "title": "How to Turn a Podcast into a YouTube Video: 3 Methods & Tools",
+        "url": "https://ampifire.com/blog/how-to-turn-a-podcast-into-a-youtube-video-3-methods-tools/?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 4181,
+        "start_index": 4060,
+        "title": "How to Turn a Podcast into a YouTube Video: 3 Methods & Tools",
+        "url": "https://ampifire.com/blog/how-to-turn-a-podcast-into-a-youtube-video-3-methods-tools/?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 4557,
+        "start_index": 4370,
+        "title": "4/22/25, 8:33 PM",
+        "url": "https://assets.zyrosite.com/AQEx4VXMgyfxK4DV/podcast-repurposing-blueprint_-how-to-turn-1-episode-into-10-pieces-of-content-YD0lelqz8NFBwvaJ.pdf?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 4807,
+        "start_index": 4710,
+        "title": "YouTube recommended upload encoding settings - YouTube Help",
+        "url": "https://support.google.com/youtube/answer/1722171?hl=en&utm_source=openai"
+       }
+      ],
+      "logprobs": [],
+      "text": "Yes — there are a few common, practical ways to turn a podcast into a video. Below is a short guide with quick workflows (from fastest to highest-quality), recommended export settings, tool suggestions, and a checklist you can follow.\n\nQuick options (pick one)\n- Audiogram / waveform clip: your audio + cover art + animated waveform + captions. Fast and works well for social clips. ([learn.headliner.app](https://learn.headliner.app/hc/en-us/articles/34875138913559-How-to-turn-full-length-podcast-into-shareable-clips?utm_source=openai))  \n- Captioned vertical clips with b-roll / stock footage: transcribe, pick a strong 15–60s moment, show captions and relevant b-roll or images. Good for TikTok / Reels / Shorts. ([tryslicemedia.com](https://tryslicemedia.com/shorts/guides/audio-podcast-to-video?utm_source=openai))  \n- Full episode video: either record hosts with cameras (or record webcams/guest streams) and edit as a normal video podcast, or turn the full audio into a 16:9 video with visuals (slides, photos, waveform) for YouTube. ([ampifire.com](https://ampifire.com/blog/how-to-turn-a-podcast-into-a-youtube-video-3-methods-tools/?utm_source=openai))\n\nMinimal (fast) workflow — get a single shareable video in ~10–30 minutes\n1. Export your finished audio (MP3/WAV).  \n2. Choose aspect ratio: 9:16 for Shorts/Reels/TikTok, 16:9 for YouTube.  \n3. Use an audiogram tool (Headliner, Wavve, etc.) or a simple editor (Canva, CapCut) to combine one still image or a looping background with an animated waveform. Auto-generate captions if available. Export MP4. ([headliner.app](https://www.headliner.app/make-by-headliner/?utm_source=openai))  \n4. Upload with a strong thumbnail, title, and short description linking to the full episode.\n\nHigher-quality workflow — full-video feel\n1. Get a transcript (automatic transcription in Descript or similar). ([descript.com](https://www.descript.com/blog/article/new-learning-center-useful-videos-that-show-you-how-to-use-descript?utm_source=openai))  \n2. Clean and edit audio (remove ums, tighten pacing).  \n3. Assemble visuals: webcam recordings of hosts, picture-in-picture guest videos, b-roll, slides, chapter cards, or animated waveform. Use a multitrack editor (Descript, Premiere, Final Cut, CapCut). ([descript.com](https://www.descript.com/blog/article/new-learning-center-useful-videos-that-show-you-how-to-use-descript?utm_source=openai))  \n4. Add burned-in captions (very important because many viewers watch with sound off). Pick short highlight clips for vertical formats, and a full-length version for YouTube. ([app.podhood.com](https://app.podhood.com/blog/turn-podcast-episodes-into-video-clips?utm_source=openai))\n\nRecommended export settings (good baseline)\n- Container/codec: MP4 with H.264 video and AAC audio.  \n- Resolution: 1920×1080 (16:9) for YouTube; 1080×1920 (9:16) for Shorts/Reels/TikTok.  \n- Frame rate: 24/25/30 fps (match your source).  \n- Audio: 48 kHz, AAC 128–192 kbps.  \n- Bitrate: target ~8–12 Mbps for 1080p.  \n(These match YouTube’s recommended upload settings.) ([support.google.com](https://support.google.com/youtube/answer/1722171?hl=en&utm_source=openai))\n\nTools and what they’re good for\n- Headliner: fast audiograms, full-episode video conversion, and social clips. Good for automating captions and platform-sized exports. ([headliner.app](https://www.headliner.app/make-by-headliner/?utm_source=openai))  \n- Descript: excellent for editing audio and creating video (transcript-based editing, remove filler, overdub, multitrack). Ideal if you want to polish audio and produce synced captions and video. ([descript.com](https://www.descript.com/blog/article/new-learning-center-useful-videos-that-show-you-how-to-use-descript?utm_source=openai))  \n- Canva / CapCut: quick templates, easy vertical/portrait exports for social. ([ampifire.com](https://ampifire.com/blog/how-to-turn-a-podcast-into-a-youtube-video-3-methods-tools/?utm_source=openai))  \n- Recording platforms (Riverside, SquadCast, Zoom, OBS): if you plan to record video versions or remote guests. ([ampifire.com](https://ampifire.com/blog/how-to-turn-a-podcast-into-a-youtube-video-3-methods-tools/?utm_source=openai))\n\nDistribution tips\n- Make short, captioned clips (15–60s) optimized per platform and link to the full episode. Repurpose one episode into multiple short clips to increase discoverability. ([assets.zyrosite.com](https://assets.zyrosite.com/AQEx4VXMgyfxK4DV/podcast-repurposing-blueprint_-how-to-turn-1-episode-into-10-pieces-of-content-YD0lelqz8NFBwvaJ.pdf?utm_source=openai))  \n- Create a dedicated YouTube version (full episode) plus a “shorts” clip or two. Use a strong thumbnail and timestamped chapters for longer episodes. ([support.google.com](https://support.google.com/youtube/answer/1722171?hl=en&utm_source=openai))\n\nQuick checklist before export\n- Final audio export (cleaned, leveled).  \n- Transcript / captions generated and checked.  \n- Visual assets (cover art, logo, b-roll) ready.  \n- Correct aspect ratio and resolution chosen.  \n- Exported MP4 H.264 + AAC with the settings above.  \n- Write platform-specific title, description, and thumbnail.\n\nIf you want, I can:\n- Give a one-click step plan (exact tool + settings) for either a vertical social clip or a full YouTube episode; or  \n- Walk you through converting one episode if you tell me: 1) the file type you have (MP3/WAV), 2) target platform (YouTube, TikTok, Instagram), and 3) whether you want a simple audiogram or a full video.  \n\nWhich format do you want to produce first — a short social clip or a full YouTube episode?"
+     }
+    ],
+    "role": "assistant"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "in_memory",
+  "reasoning": {
+   "context": "current_turn",
+   "effort": "medium",
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "store": true,
+  "temperature": 1.0,
+  "text": {
+   "format": {
+    "type": "text"
+   },
+   "verbosity": "medium"
+  },
+  "tool_choice": "required",
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "total_tokens": 0
+   },
+   "web_search": {
+    "num_requests": 1
+   }
+  },
+  "tools": [
+   {
+    "type": "web_search",
+    "return_token_budget": "default",
+    "search_content_types": [
+     "text"
+    ],
+    "search_context_size": "medium",
+    "user_location": {
+     "type": "approximate",
+     "city": null,
+     "country": "US",
+     "region": null,
+     "timezone": null
+    }
+   }
+  ],
+  "top_logprobs": 0,
+  "top_p": 1.0,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 9406,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    },
+    "cached_tokens": 3456
+   },
+   "output_tokens": 2869,
+   "output_tokens_details": {
+    "reasoning_tokens": 1600
+   },
+   "total_tokens": 12275
+  },
+  "user": null,
+  "metadata": {}
+ }
+}

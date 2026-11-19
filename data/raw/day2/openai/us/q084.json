@@ -1,0 +1,255 @@
+{
+ "meta": {
+  "run_id": "day2",
+  "question_id": "q084",
+  "engine": "openai",
+  "market": "us",
+  "question": "how to get an ai to write a script",
+  "checked_at": "2026-11-19T02:43:14+00:00",
+  "prompt": "how to get an ai to write a script",
+  "location_setting": "user_location.country=US, tool_choice=required",
+  "model": "gpt-5-mini-2025-08-07"
+ },
+ "normalised": {
+  "location_setting": "user_location.country=US, tool_choice=required",
+  "model": "gpt-5-mini-2025-08-07",
+  "answer_text": "Quick question before I give a focused walkthrough: do you mean a film/TV screenplay, a short video script (YouTube/ads), a stage play, or a code/script (like Python)? If you tell me the type and desired length, I can create a ready-to-run prompt and a step-by-step plan.\n\nIf you want a general, practical method for getting an AI to write a (film/TV) script, follow this:\n\n1) Decide scope and format\n- Pick type (feature, short, TV pilot, web short) and approximate length (pages/minutes). Industry formatting matters — one page ≈ one minute; use standard elements: sluglines, action, character names, dialogue. ([finaldraft.com](https://www.finaldraft.com/learn/how-to-format-a-screenplay/?utm_source=openai))\n\n2) Prepare your story seed\n- Write a 1–2 sentence logline and a short 1-paragraph synopsis (beginning, middle, end). This keeps the AI focused.\n\n3) Build character bibles and a beat sheet\n- Give the AI short bios for main characters (goal, obstacle, flaw). Ask it to produce a beat sheet (act structure / key moments) before writing scenes. Outlining first makes the final script much stronger. ([finaldraft.com](https://www.finaldraft.com/learn/going-from-outline-to-script/?utm_source=openai))\n\n4) Use stepwise / chunked prompts\n- Don’t ask for a whole feature in one prompt. Request: (a) a beat sheet, (b) the first scene, (c) the next scene, etc., keeping the same chat so the model retains context. This avoids shallow arcs and helps maintain character consistency. ([screenweaver.ai](https://www.screenweaver.ai/blog/prompt-engineering-screenwriters-better-results?utm_source=openai))\n\n5) Prompt template(s) you can copy\n- Beat sheet prompt:\n  “You are an experienced screenwriter. Here is my logline: [LOGLINE]. Create a 10–12 beat sheet (Act 1, midpoint, Act 2 turning point, Act 3 climax) with one-sentence beats and suggested page ranges.”\n- Scene prompt:\n  “Write Scene 3 (INT/EXT, location, time) from the beat sheet. Characters present: [NAMES]. Tone: [e.g., tense, comic]. Show, don’t tell. Use screenplay format: SLUGLINE, ACTION lines, CHARACTER, DIALOGUE, PARENTHETICALS only when necessary. Keep scene to ~2 pages.”\n- Revision prompt:\n  “Rewrite Scene 3 to increase subtext and conflict; make the protagonist’s motivation clearer. Keep formatting. Suggest 3 alternate lines of dialogue for character X.”  \n(You can include short examples of the desired tone or snippets to imitate.) ([static1.squarespace.com](https://static1.squarespace.com/static/63af21ac7c892c43284763e9/t/641a74b0b0e56d25ddac8469/1732211335357/AI%2BQuick%2BStart%2BGuide%2Bfor%2BScreenwriters.pdf?utm_source=openai))\n\n6) Ask the AI to output in proper format or export-ready structure\n- Request plain industry screenplay formatting or ask for Final Draft/FDX-compatible output, or for Markdown/Slugline-friendly structure you can paste into script software. Use script apps (Final Draft, Celtx, WriterDuet, Fade In) to correct/validate format. ([finaldraft.com](https://www.finaldraft.com/learn/how-to-format-a-screenplay/?utm_source=openai))\n\n7) Iterate and supervise\n- Read each scene and correct continuity, pacing, and character voice. Use targeted prompts for polishing (tone, subtext, beats, trimming). Never assume the AI’s first pass is production-ready — treat it like a drafting partner.\n\n8) Watch for common AI weaknesses\n- AIs can write good local prose but sometimes fail on long-range structure, character consistency, and original emotional beats. Frequent human-guided iterations and a clear outline reduce these problems. ([shortgenius.com](https://shortgenius.com/blog/how-to-get-an-ai-to-write-a-script?utm_source=openai))\n\nQuick practical tips\n- Give examples of tone and short reference snippets (not full copyrighted scripts).  \n- Use numbered scene outputs so you can easily assemble and check order.  \n- Save each accepted scene to a master document as you go.  \n- If you want help testing a prompt, tell me the type, logline, and tone and I’ll draft a plug-and-play prompt (and optionally a short example scene).\n\nWould you like: (A) a ready-to-run prompt for a specific script type, or (B) I should write the first scene from a logline you give now?",
+  "citations": [
+   {
+    "url": "https://www.finaldraft.com/learn/how-to-format-a-screenplay/?utm_source=openai",
+    "title": "How to Format a Screenplay | Final Draft®",
+    "domain": "finaldraft.com"
+   },
+   {
+    "url": "https://www.finaldraft.com/learn/going-from-outline-to-script/?utm_source=openai",
+    "title": "How to Outline a Screenplay | Final Draft®",
+    "domain": "finaldraft.com"
+   },
+   {
+    "url": "https://www.screenweaver.ai/blog/prompt-engineering-screenwriters-better-results?utm_source=openai",
+    "title": "Prompt Engineering for Screenwriters: Getting Better Results | ScreenWeaver Blog",
+    "domain": "screenweaver.ai"
+   },
+   {
+    "url": "https://static1.squarespace.com/static/63af21ac7c892c43284763e9/t/641a74b0b0e56d25ddac8469/1732211335357/AI%2BQuick%2BStart%2BGuide%2Bfor%2BScreenwriters.pdf?utm_source=openai",
+    "title": "Document1",
+    "domain": "static1.squarespace.com"
+   },
+   {
+    "url": "https://shortgenius.com/blog/how-to-get-an-ai-to-write-a-script?utm_source=openai",
+    "title": "How to Get an AI to Write a Script That Works",
+    "domain": "shortgenius.com"
+   }
+  ],
+  "web_search_used": true
+ },
+ "score": {
+  "mentioned": false,
+  "cited": false,
+  "google_position": null,
+  "first_mention_rank": null,
+  "competitors": [],
+  "competitors_in_order": [],
+  "competitor_domains": [],
+  "cited_domains": [
+   "finaldraft.com",
+   "screenweaver.ai",
+   "shortgenius.com",
+   "static1.squarespace.com"
+  ],
+  "answer_box_present": false,
+  "answer_box_domain": null,
+  "aio_present": false,
+  "aio_source_domains": [],
+  "score": 0
+ },
+ "response": {
+  "id": "resp_06b5c13dabff0cf4006afe6243a07887d08a1f05c742fa1510",
+  "object": "response",
+  "created_at": 1795056195,
+  "status": "completed",
+  "access_programs": null,
+  "background": false,
+  "billing": {
+   "payer": "developer"
+  },
+  "completed_at": 1795056230,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "image": {
+   "context_compression": "disabled"
+  },
+  "incomplete_details": null,
+  "input_transformations": [],
+  "instructions": null,
+  "max_output_tokens": null,
+  "max_tool_calls": null,
+  "model": "gpt-5-mini-2025-08-07",
+  "moderation": null,
+  "output": [
+   {
+    "id": "rs_06b5c13dabff0cf4006afe62440e8087d0ac910c522082835f",
+    "type": "reasoning",
+    "content": [],
+    "encrypted_content": "gAAAAABq_mJn3MblGIIqIOVuNJNjhyNNoIq6qNvyQ8eBFXkJrpyXhs9X_BPb3M6OmjuuwLfgc9R9SdE_P12-tEXCxOmVk3c5gqUhMpfHuuMq7IOQQHGRQPMD48s01Sn5fVzVGIPOZwflWUk8MZ0rKXwwqXEhTHk9F9DXOx5F1Lbonb7l9-ymcXPVfLzaRhdXhbqo7gteRiSlkNIq37Tm8bKHWD4huMaLzapkcKjDz6fRCy2daZreIZmcJ-Bn7hrLIy96q5ymYuhYiwd0gD5u7RSiGkqAgn0R3Y5_3mq4521Ur0W9otbkSyL1Ml3rKQBayiygRRFtILtBBFXVqoOCC_IGLxR5t-rLEoIUL1vW7W87Pm1LJqmCyaALLJn7F0NTXZyHXOHKdp5LlFgt6OX2h8MIzxXe5m3zWYt8Xjvumnv3P34Ux7Sup_XfZhJ6x2iMTZOVkgM2PKpfTPcEeavpKhzr5FhZlg9EhUx3cQ2B4rWvng176bJI9hSw6_JnQcowYrmKb9zh-eGQqVaxYfJ_C4reVVZrBzM9qDjZyIA2EAbtDJ247iNTPYyFmp4p95sQUnK67TIwWgu13qntE1ndR9Jin4CajD0k3WPHhjY9z43WbO2Vf-RKHazQIbyls1Zp2J4wybwBr7EEIyYSaCqA1Dv_qYk87-XTk0FGGk0edMyKrC5HcSIJFeGq7bnlz3sUuEF2fqB5aXF6uwNFeACbd9NDcqGFJ85dQ6tBNgikhqqTNdwml3PF9oUXPVAjtgl89uBcidJ48xX7EQHEfR2TBrVaccdTYGHqJiBLDw1TWcV6R6Gudfgil6KT_IuocB9nt9Kbsc_Q5745zioU1kTeE3YFnhIx0AzQmmXKyLGSzIz2ym-tJWAq2r7ekcMkDTy9MTS9vOlJc-9yH-pWv1rAsYiK_b4oEN6DpAq-dh9uoy3VSAXVlqOcSDSSlbykMPHssGgr35KpxXQPFS3IsmufGU4YHdOVpAo6muxp2Ukn6Z5Hg0GQvAKLziSmmpPxek89Rn4twXfrOqVJpbaUuLmPK-wk1_BMCULOp1XPFK-Msr4kOiH_Qgcx9KQhUrb976tEG_FeTjtRk2WwKr8Nq6WTvjjtGq2BYvbpJf5P3MC2YFYefug01oT5dagFYIY6U1R7ULrfHGxhwpmjI46ei7hkm5ERwkV5aRVTcKXREvdA7vQwFj3Q6Ubj643OqSN7_3JwVJjd8_MX3QVMC8H28yprtUXcQWdku8r_EUtVWtDQqSdyUAYmsOw65eaHmimfsWd21fVAiL9nZJeAkNdQnsNBC8cQf_FX72FFbTTaoEkIZbZaALM2v6E08DV79NVXXArTaM-9tEmjWTJBQAikn_CDR_24xQ8uQoflkx3O6BdvAiBSUVzVXbh16nbBggInA_XLHRu26ixDQ6-nQ9Ma9MGKCY3S0tKe2WQcQ1srO9JcmowtUMplHYP0rb5nIuSB-1oA5UEh33ynA6VhRcdOgxAyEQsdLANK5dou971DvTtqxielXc4yjpau8rCj6quGPjkHV3eOu0AS5lduGIZRB2-TmdqEFImxfCiRh917jXY-qSAhu0LNZL0-cpXiiDrOsU0umhDsdEeqneBhqLXaB4ErT5piteUOmCiJYDrGwCCAY8k9NClNa1q9GLM0G1kuCovEeD0enL0jSnPAlXHK8OndgvseiNgYCboL-ZKXbBWAdTVvlNnHPtWThc4ODAqPDwXGkej-1KcswO-rcnww6wxK9j74Mr7iycmNSvi7GhNaHHbwUXHT7zInWEuMHDerS0jDc2M1Fy4r9FJQgbpf440gxD4-PjsPhMLVlnc51eFFVX3IsrtkCQhGl02NgpWIqf02BMmQSrsCEEuiegOLuv4INIr9AnRQ7in5RMxxFOR0WisO6E7sRsUPMSnQoCpLBmA6ivKiLSjM0JsB2lEQUnAadEaszg2gH_MaX2YRIx4QFYQ4vTkErUORzswqGaRHBl4udo5c7Z31juXdqtc928fDXo-fNu2RazYRGXaaZG8Xjmb4wWxPFggboq0reUeOKYl6ECngCgC6itR5wZ9LlnYB-MvZg1e4c9siu6cD4tcFGXnwSd73pUbEjSGXNj7-cYpKe1KPqF_AI5Se6Okmk2pb-taVUeeTwP0Cp3fxDVnpyqIcmMReoNUw-9uAbE724YkOn2O1taSBKKs_30Dmv3Pqrj9dgA5bR96cZ1OdHMafLQuXpcg_TnJBEqERrbzfGa5SnnMr0KObb4UCYi_dS6H8RGHT9lC3JsRUlepOw3qhuD0olrKUDAO3abS_fFBLj-KfC3KIPsYIfWRyWcB8akEEommr-tKiMrlbzIp2I2d0qeFoBYKYcaUa-MO9z4cDv-3rV-cbuPmBBBRDUsBiEjO3wWaJSvpuieUbdmfdqv6mcvv00zCalkqnFaJuMErpI0a0BG1W9ZcfHHyY9w_WPJIMyCAEYHTqZ_bys5dLuyaSaBXkR0DJP1U34o7KUgHYuMHqboG90_687K1xQr-AHD4wO0oG0VHfNy-YIi6O8_eRi6P3fB3o1_D8jeCE5QSIiEHwdxLAEooK-JsYLFKiqnwlcnm634AToWLnUM4gwkRgb2FLwPBUyK60QnylJ-KRgZzbCx5LY7OVFOlgej7u_DH5HNpnKLQCqx4jqmf6Q0cm2bu9Tz5-Ky9tOeF85e5kU6Q-oGOMBi1JwMdxhRrGC7uDo8UJUk5_5FAGynQFpVp2K6p2wDae-fu5A6eJISR0F1kFmj7ZzSsvrZZnsHkUEw7BdjxMPTspxGN8u3RGlW3VG8LBHV_prO9XulXVdtfxaRoiQNOX6aV5_LseH_CJ-T91uh7u5ssQgG0Ep9O_oNpv0djh-qss1X_R-H_a3NBoWwRnpvQ0n-ykdYzTGb97l7h9uM5zfkeG4f-UyZov9e9GwfzlBSV3zqb7wl3NEdm5c45DHbbdpOEtCXfltqqw0-pD6J-4mFWGMr74n9XQWlpg_QEXFrDN-gxMqDlpUa3V08aGumbPgH4af_0IiQgs-a5zpOGuLzcdjcodUUsHZTkzJX_vJDrTzyv2yTqF1wwzVsyO2d1V1Ykmk3vskg2cjS9Xj9NqHF1sYXtasinpj1pEplB7A5gfqdBEp7LxG23MGzYQKjaDU5JsiSLK5YH2GHWkAB4YZCaqFf6SuvaK07o0ZfjNLis_fJ6jEL_mR0BAsHi_aoPQMh8FqWRbH_e-_gniQaKZ-0-CMf8WSFdz0vgNU20ip8XiP-mg1f2fV-1rpm4YyBXHsyNJexgvf0bMgren74t6l58AEPgsRNvEEMYN5MPD1h28ZuLuY-sRbgtfBk678HRwBMrNE8m7dXw9uAiJ1p1TnG5__LVPgAurJNAmHDaZS0Ish7IGzVx2yUm_IotUtcSsp2BrbNZMmgBkZG8r_CWBPFnU9N8jLlai3LGjygV7KtvLNEEdQ59EiPNdysva-yQvDgqgOEjiJYXXdAUriYSUg-ASLVxtf-Ti3hMx47i7KCObFeb3Q31xSBNvGZ-gcNUbGN8ThR5P1H96jlYI3QsVxxWeBhKaVpUVWsiHi9VqyCgDNxqVRomyw0GNev7BbRN8aTInQehJuxfPS_QiWIvAKpSKuBJeiY9lLW3Toh3qQq9Qlii21n4UGPOqldaf2mkMno3LYOwclmYzDAN1dGYM4iG2TFyu8xvhe_eFOJrjxXF_kzzc5mS3tOpSxNkjeMHPE449FEJKkJ7v-lbdp76abANQjEobk2uhlk_Uo999gLvM46bHQREjCrWCwxp9qYjGVrXbcQDH6M_qSdKKWTM_iMlmjqsV9G2poe6R_5VNiC01CYwqtYBMSzmqB6ch3LeJhVE-qlSb3MK-9N8ViS2nidwWZUcLUXhnQaZakr1SGwei--jBm0KSDX_m90fLcbA9HHjrcgo7OpUGeDtfRmJQ2hw2kwSyrq0L7krN8AgZQNrXB4E1KSvw1DksO8TsGsdUEfo8XfNAAPnRj9KPteOMeo_ygJYjPKaEsQkiwlW1yRXnFuMX0hmj5Jk4Kjw3vkEVPMDCbGtMob5sLaU6DavR16kKVCdYEwLapL5L-Jm-EE5BuZ3oIsyGRqkJKDUZOcaH5VkVLYCvshVXfZsZhFg4aK3P6KxwnH_yO4OhhgxCvfV2LAqK6-XOceZtI_R-Ce2b3x5tHMH4oRMI7AecniXQJ1NtkufhtmJj4gsMp4zP3WLLo3kcwkrDg9ggoYff1dHQbmA83CmKLkavSgq9FBjEBV94NWIl4E0aSvSPXw1EoLQdHPaM_BjrFAGHwDwvK6Z2fMiUCNE5Hyz0axYcguWG7SEkW-i98jrrcuy5rOSVU6oO6TWBvlh4-uMaQJDKsKPH6ohD9sOn5XaPFhEKdLD5DKJObLPvtXnGCNjBoKYhq0HujJ_4SC3E6R-FbbAm5dVJkThPWE1yIv-JtikTAPfjemfBxWe8kazMJUhlI9EJBRceRCteamAgqtPhtmNWGKjxOnrGw5R6WT1MOmCOpA3z0ksX8CyBOwGA9j5xGIS6--n-QtKMUnWCVSUIIgFXkU2ozg9pbkRnVl0Jn7HbNFN5YeLlOl-FiDRr_H7SVFOXwV398T3fPsTnyEto_GUhLKeX-IWhmWfcFGblVvGzVIflk9luoG8Um8KeqNDMTadrW3so2YGpaZowyNT5E2jW0GZXfLAz95ESm5wPu5kaYx44I-jUzWFoA4DnbU_tqbCXifST6gKgnk_j_pCKNhiKBdfFmVm67x2ezEbGT90RGPVO5PC7KqqMv1SIEqojoF2kRFVbVfZwBoegsKjiWw1i4SCJhX_lmh3hnoY5B4enEytpXMpp87szX-cOwD2oDR2zj3PO5AjUSsUdojPQmwFGCT0bObVZnq4LQI3Cu557X2te4-1Yy7PJsUZEYa9Sb8ApRuRHUbu6qoGZI-leA39x23pzacLaT9eMlloE9VVdtWeyyrBm_2Er2WGOpgPv3utbntbQwFnoI2z9eGtaAH-q0fLS_U97lsU5KQYMRjh-iA9vVyqZAzaFbUFh2pKpW3ptJOnsxMvreybxcXXUWLv9ovMz0Ciut5FyvVx5UkXuCFNJAGPYlehTEggdQbNWdieugU7Cx1tfN0A2M3GTL0zTS33unrUFZpMemf_YXSViQxqwnlNRn_PaAddit-JV13iRJFAHo6qI45XXyzS7iTRarQpAejdAaK2LwMz1vEzcYcxK4ycxfBkOMfLIBz5TkzEQoyOSc0syHYgj-Q6ADf7iIpIAFPeyVgn9eykOeSCUGRGtaQ5HuXUHazphk6oCFfkFQIPl11KesaSvhPdOVmV6WNIVaMCAknqr_66IS9CGnwkxXHHtcVOlWezdEWTeOQsHzwOrzzF5b9R-ZVo2K5UVtCcec6o0OxohIMd4SLi7d__InOvkAFCIpXQYrq8M6RVn8p_rZpMxZmeVivW--9S3RJpIazDTOnNkCjvnZjtrZvdxU9CrNMeHdkY4sm5A4WL5ptNtbha-NRXOY7gQs-DVn0cs-1E7hKFgYpV90XWQjyEt44CjE-4-iivh_yqBiXSAiM5eouSUyGju2Sjok3YXC07-_DDwE_lwZhymT9-yiBrbWcWRqlnXVCogCiooqraBlVVkeLYBeX0gLA2g3Q0AQ_FK4gXsnuefjnBzSVb6Yic5GEA1ww8FVikwfbrb1T-TzOaFbsQYtkaxrDsyYAdMwnC7dF7DU9sMpDNrWeWP_4aMv_R6mHA6lZvW6_7obQbGxNeJyUFZMd07UZ9RMim88gvd28petPwe7FI_f0OBoMaGBuFlE3ffz_781Jgldgza3ldDeHGJP_KPiz6JG882NrhtPgE4XfPGCRF_YGBAGT-m4sccO6WFOUWYpVrc_ENZQUiApuyNgZtMxwF4AR7I6TUymkOr321LAaQoqmtlddpsDlSu2cJq3zzLfBoHYTaNogQ3c1TkDH1zvjSrXrQnHk6WTp0jUw3x_aBC4Z1DzhAI5UqAOY_nWyfNn4GJjz2RmZvuBcEg_y-4p5QUunL313ndSO9_JAX0P7K-5WlR3dfdRYnQtYtEzYeI4-IS2MMc4k2jnt-Cm8Ia1-cSOgwo6G-SR_A5a_b2OtaxgMjvealmMG8Va6fOuISqVrBB32w7MF464XjnGx20lTYu6ozSq6zLOOmNoCZn_KCUWf2anyK-aYZgy7iol_H2MsTwYhMHSYebB3Ntjkb0OBeTjqH8jgDe_3NmdSeiuAlWkcT-EqdlZ4ZTzXQJzFsdPNDeH8vP6I0pYXsVHW-luaLTQYXOCqEOOovRvbt9Mhnp-lCQDSZ8YvktEUbcTRIJYP_eS_5jykXcSQ2Aeam5WJdh9yvpBtLmJzPY7ApW4GOum3xH0Vo9yW5UtJAXofx0w4xgRUuvUZdRPcz0dvAnvhS2Cge3zyv64tbZ7I7HdRquEuu7wd-y7fJmyaAa_npcBhnwU5JxyZAwP6n81udOtLzr7voJ36NGrPEF2U7_43pdME5TXGU8SaxsSd2Jl7_zK6HXHEn4mw3bP_ZkqZk0JPQ94QNcswJfyH_H-EBl4p069A_3r8GlsQA8ruUJ27TQjM02VGAb5okNTINbWfSID_4xRB24qd9dfaB7pW-_zlIUelzU2fjH__7ha9gT0qBAqqD2kQV9K-c1CbAPr4EvQ_E8PtGWremmh0Xlel8GkkyTnNSxXnl_tPdtcQt2AonDHqfMy32lP0BW6gS2JUnkQbIQP3Y0AXGE1OmEPys6de8VeNB9ZvP0NEegCKbtoa8FCa-TsgWHxv86wFAbTV332hhNPznn2xE1eYWcJpHGaQ0yVPlnvGKEQ-CfsoH7OebdUGT2FgXbtd-z1jb8DJX2wpGGFXAYcWuebSGmd0noM6wyhvbwyirKy9r_T2bQm7ug39xOudQSrOZ69K-Qdo6Ch_x3Lf4-_VEl6DgE6DqhmAUHUTchY6tviccjVzuPik7aFqGzRgw43FccfbHFDH2ktgNh3QgTfm-3YlhlEK_lRh_zEKkyIK_SWUON7jwRACLzB5LbJCuptP4shTJY4910Aicz498zK_XrjtlOAj8glzmehAwFjc5GWOrfwQv96TJkUu_tBcvUO9yPr-rBV3ydJZs1SH_4vfUyqjgamozW44IYu5GevwWkvelpc557Db-J_sPC9QRREPrfy--zUjew68IfCc7lAb-bSjGY6e7KxUq_eFiPjTBhDCNCxAAnQNNgJkswH8OtQW4gaRp9Yp5pzgSvTinHhjPcyW-1CNP1vsjgTydpFbmCom6E_34PE4EMAjLkaOHlTjnu4Wah8puhYO9uOsAlCJvCD11JhsCff39NfYcT9WUQEndYSjbmwcrHfzl81JP5vnKHJnfjmopIOAqLVysw80W3-9kLkN2eik5OypBgd_pTKcaaokk_Dl8pbLM3YvT75p37XlMrLHeaVCrcfLyD5AR84uWWUwiwHIvnYWiwuw5hBYvF9Yype6SBOAGKmZnO-g9zegk-NueIDa3VB3N839gCzOhv0R4x_5Z0pYjTPaAW6lVo39hvtM_0WatBcV2trVtPk8rd6n1yZo9eceZGsnxptOYK5UU8",
+    "summary": []
+   },
+   {
+    "id": "ws_06b5c13dabff0cf4006afe624a23ac87d0b1b7308b8a3745ad",
+    "type": "web_search_call",
+    "status": "completed",
+    "action": {
+     "type": "search",
+     "queries": [
+      "screenplay format slugline action dialogue BBC Writersroom guide",
+      "prompt to get AI to write a screenplay examples",
+      "Final Draft screenplay formatting guide"
+     ],
+     "query": "screenplay format slugline action dialogue BBC Writersroom guide"
+    }
+   },
+   {
+    "id": "rs_06b5c13dabff0cf4006afe624c3d2c87d0a4fa902eb42be48d",
+    "type": "reasoning",
+    "content": [],
+    "encrypted_content": "gAAAAABq_mJnqh3SHuLxeNjDi9Fx5eSx4QBJizih6y1RRq-t5A3eamnyNbLe0CEVQ6Hl8w5gdhjI3_M8EQ4zxGgjGMjZDBVd4ZWmOaYFMaSttm_PeOp8I3d0YCC6Bdnnv0nBj5M7_SBjfdBBKNUla8b1urm2yqW2yYKDEGKAvcMEHKd7T0XuOddoOie9tHk_jlehPx1v5eOVdgh8h1VrGscKhbXlraKMDrDEK1fLkdI767LoqpXkhWIDPVkzxXBddghCvTKBiis4uRKnXMTxwDTIF268F8tUBkmNRp2N7xmmtHTKxxjTQ21v6MFFbIvWQkLoflyovRRqPAeMvEMtjBNdpTEqCcBTmrDwB5H3yPZ-CVcro8WEfG2BPq_0SvIJmUA18h8-2snHDxp4txhPnnJqRu6bQLpmg53tdoxL7HZ9-0xMxZ9bRTxq3pEXS_JlnqwSERO4vqJ-_4n4X2Yht21Xx6D50cqX6et0q0qFTivSmN6i_8sxUSemZcB2OyisrS7XAkfWVORtZJnhNIg7M0HXyLBPIT99dZNnGMOU8LsK8cZWBuv_FIK15HZuX4q4yTOZ2pyziaM8vXp1tOS_U1wp3G_gUwiTgfNTOGX1l8amlNh5zTuXsnsHezmRIPoz0WVbdeK3VycpY1mut4ewsb94gAk1xO7KVhNn8WlB6sk7makg0VBhWV7KMnIWBdl328R1COW8itIVqY1MeX84u2Sngmuo01L7DhLW6rPQ3hwJZm7Zd1BXFToKZD3DkT8GmkJWXh0kLXIT-gdZsYTDtZJ7S-wyw99eq-hjm8PxfR8qcQmEeaRQSgkuI3dt6chadtkcwxmRL38bgYOG87sb3vlx5iRGL_FGCICb7rNCJbMkSIATnF6yX6n_znmgBaCnqsJeCyeLvDdLw7ANTNO8YW4_etsF7fWt_1D4wDMnBLDJOtSPw-hLJtG0-FFC7IpVkFlX-wzRTw5YZu0yz6n6o9fxzoDF7mx7uf6l6aFIm_7l4aGHF3bIq1EHbDEqNX2p1gIe1qA45qJWT1TjhJE6j8S6M0hmu9H4fsdbtLeYFHc_IlYaFLTsdiGh9ZogSLUN7sZr2TdMuCulvABSkuT3D-b1KF0CL94ISPH0Jp_teC6Tf5dN-NRr7EwdOIOiUK5CDQ-AvMe4jFr4LJjwg1PiaDzLVqBdL-2B51qm6TYxRP7DNdehnDMSZ3mwZu7Sm31e57agkcMJ_aMEROsmqZVbCwx7A7yCsY_WZ1SE0vZPJFRXLtc0tTokVRQMKw1d97aReg8KB5l1XJ921y5vm-tzmM1RE6zfwf3eX3EipFvZMLMLzaHdtZlFC-LD8wseCseBZnOi-I7m68WL9w2ty211eVIPK0r6AhkPP3ZN6nHuLvQAP71uXZJMoCs9p1ichWqYZSr9rcOu6az6mBSqmnvO4upuOit_IDGOajMUnklkuikx4NdTiNXz8GCrdDKhscTlEYl5Q_XP1q3fjSYGMdKLuYk2-hAJ8TG-sLwgMS-WmYjI86azmC7k2YyHV_3apa1Ju-NvktB0IO8RHh-3HQvvXHCegNj-OuuOfHv93ffVmyyMDfNBnmyqT_fFkzAYUtnRnsnfLI_p3zW8Vmwrjsz0DPUUuMsM1oMp9w4qa9NT2S6gGET0auOfGsALSgpJE1CRwahgGsq_5QC0EJm91tgjy8MoZGmCC9EW_-UYUFx3BsPLQ-DC6QMg55LhmpsOiGSHmoj2SCzBU8Xs3Wdz163-AmgOar07xbCDamM6pq668WhQYu8m5EjpNIYGSJ8XVYjLNit4fb-fZsvL7s9l_frj7trqkSKyn9kF_2nXgA_6hCXaXnB8Gie5hxdPK4AKgH9wx4FxUhgHZ9baSIyJc5jBWfwMU1ICzdzEjmoElSrP-BtDf8bVL31cUTXXPgwRn45UZ40q_0j1GC5H25ejKemvEJQds5KNWdhoRWFHKry5YtVEkBM9sWOjr5fAM8JcqGrmsj_3h-XQsyuFzLQKqgmmNzF7CPPYk7Zkq15yH60V6GLCKrssRFx1tCUKKtxWw7NNBZeKNIeyb-Y7MUu3su98XU2L-CYZBAsKf_kaYAZBPYqGFVmn7rMou2c7g5biYOJsgjePe9bFF7ez7dM2T5G0mhZuOQxeNOq9H425uLNGAYnYhkDgn5CMux9mqnCtoN2qnwI2Q59gQdr1H5rdHKpRwH6FtaA_5di3M_UUXd1jaE8EO10UsVr2GQah8iIXqXQbNcHYmEmNEhnGL2hPvFg50boPoLROv5I6DI2ecMiC6kmmmlii929Irh8qvAOYfUIW05A_SDgjtuGH7I99gYGFUw7W_v7Hg1xTD5cKaG6DfrLiTyy5kuYSM05b0CN0_Efd4Tfr-8QYTvyZuDeQm3CWVfiofngOBQs5h8RFzTt1wzmXveQXlIQ7TOsB5ZgG_Om4zeLF0o1Z28jav8kpT1C2ui0jWBzOpV9gAsfUvMage9VTiB0MmWHhuy6c89S-peK8e-19T2egtsJtYA5VfTI-GeMX0VqC31VgTA43-4Y70MCdab9fF4k-ZXZiVC3OneMud09cuAk-ZZwhcE_zXl8Jw6Ra6Ninj8euBz5w4J-uQCfK3quXiSNW6Mxgr_2xpaJHxxejBoa3wN7C635N3RGmBC1vJ9hA0cGNIiA8N3vBOOJQaqwDoa8FIaB_F235PRiGAbHLYSdo4WnXVj2Gh-2r8vmaAwRGyrs-vO0Y4fPHA8v65fUQ5Kgv-Adv0Ba2e2eVkNXFK9MxfINokCHATnfT-IuHw6LDFSo1tBR2kXJOcaNNJf42yb_OWcVqRdPZSADp7mAldbg2kP5MpJNor2dUVzsTe2HIErv14ICiZk4zX89T3rfD8rOViC38TVT0uI3OxSP90hLl5nyN_mjg2ZCQlu3VWRqggS-EtQb4-497QWdLoxL-nK78SvVqDQFGf92ym9OmvdV9j2BHF0jRzieH8JU1M3xwb0IO7UrbcKbFdG55MhryUftr33hv9STNC0KgitHlmyBqp4pUTQGVHkCroD_gHOslUhYkaehfa1jETa9vNpRTN1uS_HzWaZ7aDsypTkPRJfpuiyYKGhhwgl-gI6eVg7i2yvC8xqN54ohE6HVLmsthCkTvZVSUu1glMdW5Aojm2qh_uCpKb0_KmoF6kBTsisPhnj8rv_Emn_8mtRo0ahemjDWO0-LzVvVsFvotmv1xSq1OCG9Cvj8oSpo_1QLEaWKJItrLziDJ9CQx0kc-YIKZcr39cdHVOkGykYhVbAluYpfz8o5frfn9E9pOoHknVqBn45PFwd5xrhT2lMD7qGF0hbW_N6eUg5GmbM2BrEqBcyL-LSX8F-2YMSo4J6_RgEPZNPcSaeTc0NeiYW2-3Job8q9HFJHPxJxKVfQblp2GmJpGe-YEIrbK7gzn0-FO01DKGmVSsIkI9PrCAZcS68ZmvWL81k8vdh5E492FxE9jwYm6fTbA-vGZrJpZxr39nToOtrRj4_lHKvrAhqFZp8UNh3SliNx0ZGAh2ekjbKdKe0PFv5hqjgaPkc2dzalr40fbhNkt0gTfOkZE3UdcOfKWyjh3ZT3M6IS05sahuOYSs2L9Kxp75zDjpu3-sXkFgvK-zQ8vblWyTCtspKsqLWalx9KjW6n1V1xQOFhwd1hb-C5EPwor5SjtmKq_rPxEHNnuKfVsPa6ev9muHO_0GXvWW_hKnyDCP_hZhshHEvDOFrnjvz2yGCVi0G6-KoEbrM8Qn6WUXQQ2rZHcV7PcfLzy4MtML12kxRB8vDpuXGYV_7ieT1Bw6gdULG-MzMC1BwpXICQebo-cOI9dhEUT3eFkok2brbCUB2J0GQyGYb9R4WwyBjwi1FV48Quz4DvyL2iUWYNIGFBe5JddAS7DuiOicaUWIt0EodmvXhKxEBih9Dh0OE1kVB1hs429y5Bk5MTy0TOkCXFVSAWe1uSGZnFGq-VOJncekoBrPAJFvMhCKXom-ljnOYvFGz5DaFaMxDpwOqsl_bTWJpinAGHgvZcLinMdo1rxhhyJaAG3nYxMOhe59ExzewQzxBF3AZo_Ov9jjySGz3GFOcKwW5iYKUCqh4hKu3kuh2wt29sPmCI_mHtcyF3cregm29wGQFL-snPbsg-pwMxHS8X6_Yd60DGa9QwMAqB_v4JxCT8jSIaDln-6-6DdxQmjHzXjPHnNkeCMrkJ1k9QhSd312s8_xge4yniGm_ijhoZERtwish3QHzFVZyrfzuAd0At6dJg9ztGJUyC1UdgD9gUk6f-KCqj9k9vlljY9nB4zqrV-3QiEY3PQ-LiPzXaeRMIxYVKgSfpKRVOhRjeMQkfN0paPBi-FFonweq1gmfuvnm1mcy8WejIjlpbwuFXSX8wASrTbLVLyax30FE3Xfm4wN0rvZr6FDethvxMVzfYqyZaYZVZ5XHJrTZLIuihWlvCAeGalVUpqtYNKvnBh1vCr12KAN6Myd3QGQngA0-ViDUal8Jodj_IMb_VBDfKeG4_F0LhwRFt8jlMUxqyUVfaDVvqvDf7bUQs50vCxK1KNP_7EqcmuxhdflPBwg2rpjr3H_sGvSUbIATCUWiqX5P9LMW0VXcS99XuQpV1R-omcvflLqLOWW-LUG6Jup33YTcL7CwJlp54YaS5lkrnpKgBBrTLLVGIBM4N1m590-4kNgV9EBkoGddPiV0KSwNb8DHHs7o0oJyEwTGZnZdJRH38Ic5VnRkXmJb6W1sWp0WA7dWuzDyYP3yGfo0ORKrX-vhelMleX5xV2i8WkonD_gZ7WqtF5ZXhMmnYwV4dnVil47aJSf1GOHUt_5AAPgVfCsE3J_cAEQ2sfsx6Wh-R6OfCFAOlmurqH8URM2LEOv3gIkEmasYe-3AaF9ijOulV72gjVghiT9s_g3LHyZqSR-w6UVgf78hQXIOr8LuJ8qOXNYiEOhjNikwwsN5pxR311ItXr4qmYfRJ_0WxPdFEZBoNz-YcE94UH6IDuHfFhEFQxfZftwDdQFSNKwYdcvGL2b3DTr9m81DvAma7Bx_ih8wZ64R-l0Me2qTbkwGo1jej0AkbKT3I9Ny_TuJZoMFuIBPYG0xf3l720zYJhW2NUlDvFEFnOMzoeEgJFDBTVPLV4C7QWk86z1pXOGHLfYZEExQ3TdnIQxBQ11oSKfbmLI8z05DZCFSk1GAMpcTgv10RMGrBVUGlQeZO1ZcwkwZE8ebppS7NnoqA3WeKqXR8ol_Dnydiba8Y4HVebsk3uw1sFnxYB3nKzW1hBOTw3RqilfgtoJPItCND3DJQh4GXpKpkB_xBjCLL4O6x-IBkTOcsmayAxqnShA7CsRGXnj-v0bEKrdoOLkWaftP0cX097thQ-QmwNZzIuiD-_4rQA2_Mb3dY40WkZcVe3VQlbPkpVa5rsF6dNDD4a-ZQR8sqbHY96bHJkbYn9Wac8hxhpv6f1GZnY_ive_0a0Kobyz9StLiOHUBjcNhdPeTCESobf7ixrWkxTgcDoJ8WcMkwZuhj3MWYBF33ebE7tmg2eicoW6PPRpPpSjjdjLQ-2rQvu9Yd5kLnRah_wT1S5OKvQ7yuQLp9KJy_fCAQlbQ5uk5m2xh38csBM5uOuGsJay2FuG8XGj-gBg03WR4iaN943Ne7g53s53WeI2jZbvxy6RF0HVyNB-XNno-Rs_KiLIlQ9rhPOtR8p8DzoKd69-c0ht4IwHWlCll99kZCxyqFxJJfVT0NK8_k0KAlix01vOa-NRkgurvcM_7s5MpJxpX37D7u7UxplTqPbihlhfg2ERgUtcZtP6LN5ZVT_dOWVseaELaJbDX0LJ_PFZvaCY5ErQI4_4Tclc1-bvdSnxarcucieADCJ1_hWUG62HsIHbOQ6Rr6FTVsD2BFdhWbu6v8iGGTubPDmDmJjDbx1tNFNQMty4HsXZDywLaioVnyiMVVU1NJl-qCJYvR1qmZB6kHr5LzgzZQW7E1ROzML7TLdivmeHqjk4HtzotRPykmUA2KMOf9rFcw87YsM_qqKg_H94pJ_kwDh0Rd0YbAuE24PPnJ7mcO48kZaLyGYd55bfPAMPXJkoeuT5G-vODoOVQnUXIUv0_sTfWR1Lr_gp3Z1JBId6_alVDg1gD7Gz1GjWsTc5Ivw_gu11xRsJla5egh7b9VLz46Tki5EOUUTjah1Bl0o6gMozm3HdrYFQ0Scd3nkOUGUz5mpCr7-4rxmAmU072GlSUVg_xcRfw5LtZx9ocIEvV2641Wf_Qa1g0dyTqH-fnBJpsa-sRvJzrSokpfsibfebNw6GroKgQEWaYcR-UiYlSD7B-tf5XDVbT1X8MF68-2ZZfx8ym6ELcJoo5kZjT8-AZFUacMp9r_FQ_drGIiiGMkIda66ZJQG1ou9d9gnp-YDrLSMz37yfMVSY4rI6xrSY2OYAP_dNFww4qPqZUqBewOgUhIwe0lNYws0x1CSGg9rcwsVIQ7vtXr1E9aIWNlfpp9X96Y5EAjsfVsdTSPDwE9avXiCi90WetqTnioSGlB9XE6n-OJDUVh_VqnH_W8kat2KO8sWLu8iNvaXkd_pZ1tGOqUOfHoD0JaBSpLOOxl1rWsboBvcbygFEesVxJn-9tMnPYvZqplTw2RMQZYoF9hvnO1tNNhYaQmo66ZA3dHLrd4M1hgmPitFzvs75dYkVEDiTMgE-wkt4mIu07ntXLVd_BxsP4RDCLP2xGKwEl9d8IItyN0SDvbcPK__ElPxNKDb-8V1xeUzaBLed4G25SLbKoKvqdi3egrm-mZYHqQets7HdYjGyKXb7fv5mP5b5OPyW2yzHmjZF9RRmMKN7aXcL1oYWjFRsnIaJt9sOQFS8nTlof1ie2S4VA_pXlUGCJf-jS644wzOGYUHKFC0L-dM0jHE92drs6M6-LteCj6MQo5kmYtvvVjUr66_McO4d0BjfSrTMR0cnyuU9SQINrCCNsx1UFnI-XmwmPmFk1phhoDSrBDNSrLPJgxZMjy50rWJ2ffQBmgmqWW0EQDxfB39o9KUP0vkAeh99nycGVvq4eeFuGNqtI3fE_zUmyzmoQ0hL_VVWZM2z-yiONJmzcaA4WuGeJcTjzhtDa4fZ_dR65f8cvUUUr8AeU6UzSw86BQhEpG1MrFVkjeRzOOIlrJqaYOpszAaBV4YBYlGkyMyRBsMSsJw9pYdtSJDjpiB1Mx5LU-qUVWDFeAOBBCyWqntrLJxJLIy5KRSHjomj93j7940vQMljXqIQg1H54wiWi5cI4XjD-fjIRYUdienUvDwDOxrF14ajO1XmZ8dIn8tXC3oEeOO_dBqfsVx_iXhIsRHXCYTfC1VCv396WpTYlGPGupP2nnzHJUQLAgr6r8aW6YxnqQ_OVZrSdSSiBXfeISbdTdmF33HQ9sCPl1ocs97Y4lo0TEpWHzgePoeuz5WZopJPXobc74gXs0igpJycAnaTDrkV0PJLN8FRBV0nu9nIwqRSkABS6UlkxA79Y1VyHZdnji64ZI9KqcUW2mgd096qhu5sMdgKSujb8ep4uQvGYeNVyIo70xtbsx0A7ex-ZveGN7w0aejDh9KG-9L8K01mY5for4wi17x3qJqbps8Dql3Km5RY_gyiWflzxY9Enls5_k60y_J_cm_A8th9mtOls40M-ES2HK2zOupc7u2o_MrT3AOk6hugkXyxEqPDKd1t9gVQgov-O5g27EUreagtFK1ANVcBTxm1Egh7cZcbsGBLCrrZk7gFVktZxwadk4u_q23Ha9CWQFnGn3bsofjTOrwSBTUlaEKTdRyRjwGBzHnUWj8XEGoh0KyFZQcHAkPiMV3_xvcWUSOMamyXJfybLpqgVw_DyU4WVEy-RVMHKk8zOdBQa-AzszXhZFVIAStsX1QCEKWwIUxaQqXNwAUmhRbm30-bCaZcCp_Q9pgchf7CKrUXuTB31p41djhe-fc0Yn4S22KOwbXbGqTcZuL0-cOzEFwcjdBi2JNX3xuOfudGXREQ2dGlgfdUqpM0srl6IPRI6_QncbSdvMSdrTQl1rvsD74VREamio1R6eTk90HjsSLBlQZjGfUaUKb5ZAyKto6nAU_OrKd0H_xgYudsjmPnELGodd51gz-QA9ZjzHqYeMkO0EXsVzqHaDma0_CuORZl3cjtti3tQhNakFyIUQ-MRC-leONWQDxCJh0cH7KSOfrnB7BoKOJwSwnwUVhjKGcK9nE4o2sDR5fuCP_Rd2CLx2aTHZDc3lEzEbcqNmcCpdjhAlT5LX4cbTmQt4cMwus1m2HvghuvamP-FIQRj06nwqzbMwwj1o48AJJ0p3lKGsKPwtJDU-wlLxhSyf8_Hl0WisSmKKUGnUazWY9k-ngrfHf0YvsPkYEtMd9dh9DeqlkMcs1LfKSRbZFp3RAiUQOnQg0PgQfLiUvSzROIZeV4iwopZDhTjYVldRI8PQ95MG-bXo1HCTwKZbkxnXjuZmMWsFqcI9kB9rk4LQko5meZH595-ZciFq3uklIQ51LvAwcwzr5lFGNZ-1e97w496xLvr1r_95nTI0BYyxPHKM7S0FB3o0UGFZiIWrVSOTn70rcPGgf0tEcT0CxIasjSttyvS8KwtM_RucE1TbXYyWqSy6y6HEuZepbKGnVp8I9Sk8SWYuHY23Ob4n3x1uGGNNmzAZB8g7rYgD79K5Zm0AVVjdz45dqptN_-vnaq2yha82qsf4SxZYTMnpB0fqGDNwfBVYlHoYIAHmXNcKjJOqZGseVR0JqQzFs4WewYYaeRpXHlhOru21HEUbS_5weQR3wAYDFbtjx-uF1m0UYHXbuuk0M7b6L8DicdqYSyVFMxqlbqTOiRQ03sQVcz9b1gEcdtFjguxSkXqeGv81Muh-hh7EBe70gIKqQHKuBaNKmRBxyRLnfQR9lkvGGDTMIlm5ewCJoo57YWSUn0Y-0fnQsas802eHqCcMEU4PezYDkfsyF6wZPh2esuLxZRC0aXypRMZSavWuWC915hUE0nCBvMCMc_FN46R4Tmx5k89RydvJvXi6D1l8ntsvrEH5H7nWsrwl9oajjPdXdE8FXRBuJNUshkxPelU91CUdAT7T5IdXTV0wSeQedp2wn2SAnHySx8o83jMMOfuZvInKkktwkL7pG12g4G2JjkW2bJXcDLSwPeu6FgS2a2_XqcijLsitCVxqMckiQQB4iAt3fMdu7KKJM3PK3JntF44RPlsWuM7uKWEfPt1vAWTR1pUbY4eiXYNly7ghkFea5EJbyicc6Xkr7c3AUt-vprpqHsr1cJIqLO8n3eDVus6Gay75F3c3RgzjWAdavO1oNkv-29HX5GYWeUYV9DI5B3AUWwZpbCWVnkX7VNPw2s7ZxEHgBOUaM_m_pZg-86_NXpwXYZsIekxzKGPmuNVJwPjQ9f2JR_UF7K1D1tVEnVEsVLEUa_1uAEI-zlgeR0nvUJccYV9xn_okzuj1eN9geXa80-ksLQJe7MJhPw7dqPHQ4PntU2qWnNpZ9DhBJQsaQ5KzcYjn42WSKUtL8WZgeSimrSmCMOPr4uh8C_6MnQUfUAiGSFe48rLd0R8_KrYdqBZjRl7HalsfDCAUR6DrbMPdNPL3hVa9zsFgejA4T1YxWpnz7cQweASQjNDQsKneMygryn5Ga_XccVX5ODEjle4ICr0a6t8iT6CnHY2OvccMM2-N6RbaL9E-GpNkb2cE8mYBRMBpP-6C75t8bTUlaEfFB43gUl3Pt33wK_L9vR1eFK5uru42jFy1cN-VSmzhKNiHomrSvW30MxvhR74eY690JdpbUom6onfV0YXIpWZAKGRrRrMvK33kgEgn5aU_AVwnWMSJ7Ofp13efI1BTIRvVzXM9-cGh30nnpjelqjxjCMzWRD5ShJVsBJp64IiR0qeNyQgT352AgD-7BXqS952QkDunDWNSSA3XabP4BGRYRgmglFx9OmeaS3u8l2fL6LKbtA611k-IKJtbRD3dRVB6tw3rzoYIBdU5QRtXWrIfo8jl6qvEpacBAp8qRq6ENw8NCJXalVenkwCC--j8bguVIB8Wl0Yb6CE5X_Oc60rIldsg4jqlOmA5RXLb0PmwpmVlWEPkJQSWOnI1M5nmq-nJ3cWvTQAUx3ASqLaRAD1VtWWNg7rEeFq5LBfUvea5TYmruYF6ox8JYlZKaiaR-xpvWD3sT_2URQJEJYjXIDVCt58Id_VMXN7bFOnGxKBoaCvJUBI1LAN-NBTu3RjjIZucQNjxiLA_zefY4RvOJJ3pJjmGahhmqm_2VwoYtgFysWQ-wfExE4rPbcdfuQOcPA2xLw3M3k_vStGoazZhO_PGkhJHSeRRGA6YrGBeft4FF5NjZ7QZopbddtJrr4RJMEUEjZb0AQgprSK4U-hQONbPneiNdijrIDw2Aknc2Y7-GV2N6gLWeo4fzTBA6sg4FiwK2xGldHqy5slchZrbrkG0TL0T4M3f46kBlfXjX1noZEhcXANM1ytO28acF8hQlub4xmmraGDOv7xOG78pCWWj29r-MrgD8ipef7F4VD22fbbLwm299W0FMTBZiLBGjHqenVRFClskFDbI9u1at7KuRQz4KDspO9DgKVPWxS7NyE988l7LuLqFt0rT65Da8-sZL34pImJWaQhYMec0kuBevs2-qcUaN9NtV0LulB80xUXUSIB4952wb8HRkNK0pMSAgleBaAtTPbj-BG5CntE7txfrgg9P7kcXSzTayaCV02HSPiBumyqK7Fxvj4zUTaH1r7ha1EDcmcYt_ZAMo495IHELX82LJB1hpWOfBS0mj8l4mV-pv-MRk088N18mb75T52NcDvIK6Nj4391kx7WfLnAojYrrbGxecuk-hDnsnEaLKnPX6J5zYQLhmBjrglBdbDrnW97Bx4zQWYzVgsCJKdcjabFz3S2LRZyQcDASubMdHq3PNfy-_7Ia_FRFW8_q0fCpFh6eNoq60bhx3Fl9BmdagxXVVdVV5BuVWzz4NTUptzHvzTc5nCFGIIOKOjmld9MpfbNI-tdadf1CnPxJGlSHxP1cy5x9fZ03_X_hpm0g_W9J4TKHsUnz4L3GNs-yi9Xk0zo6c34AYjs5Dfhvv7Imej2axdJn1J6joXYWWnbdyw6CcSLpEqnXYhRv9yROBXamSOTRN4kBuC66yXHKNf_C2anuVi_u-CKfYm_-QO-Hc48o0OHjKm5LuvAMON29KxuDicDb31CMtP22GOBOSUxDYzPx0bVa2-ZbolUE0yp7kBO9X9EawGZ9C72UOQ0SmNUA2niaA6aakJeofUCTzfHDvMHu-04H5XUhGGLvJeBaVqq-SHd0gRL5FVe2fcq-eQ8SMRPF56rIG6g38gakIBOLSdi6ZckS_YALIVCAsaztrp0rr_gHgtFbeODmFe4HoQ05-PwwTBCr0Y-0KEhaCSCjy1qWhzlM9o8wFWVNb6TGZxm1wnvx66f_Z0DcLl3FAfP3hFEYbVobX4xs7z0ATOJq15DaBRxHHQjd97i6ppXCWLzZQl-_7ZwyqQ717-STebejjxc_HwxWfLsBHuYpERwBuDntxEfHiXD1jEHu1JnR-NA-gbTvdJ7brhmHM6OXj9NrNqSy2WtQbyQ==",
+    "summary": []
+   },
+   {
+    "id": "msg_06b5c13dabff0cf4006afe6258371c87d08e3abd9a46f585b4",
+    "type": "message",
+    "status": "completed",
+    "content": [
+     {
+      "type": "output_text",
+      "annotations": [
+       {
+        "type": "url_citation",
+        "end_index": 711,
+        "start_index": 613,
+        "title": "How to Format a Screenplay | Final Draft®",
+        "url": "https://www.finaldraft.com/learn/how-to-format-a-screenplay/?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 1208,
+        "start_index": 1108,
+        "title": "How to Outline a Screenplay | Final Draft®",
+        "url": "https://www.finaldraft.com/learn/going-from-outline-to-script/?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 1603,
+        "start_index": 1484,
+        "title": "Prompt Engineering for Screenwriters: Getting Better Results | ScreenWeaver Blog",
+        "url": "https://www.screenweaver.ai/blog/prompt-engineering-screenwriters-better-results?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 2618,
+        "start_index": 2414,
+        "title": "Document1",
+        "url": "https://static1.squarespace.com/static/63af21ac7c892c43284763e9/t/641a74b0b0e56d25ddac8469/1732211335357/AI%2BQuick%2BStart%2BGuide%2Bfor%2BScreenwriters.pdf?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 3044,
+        "start_index": 2946,
+        "title": "How to Format a Screenplay | Final Draft®",
+        "url": "https://www.finaldraft.com/learn/how-to-format-a-screenplay/?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 3643,
+        "start_index": 3541,
+        "title": "How to Get an AI to Write a Script That Works",
+        "url": "https://shortgenius.com/blog/how-to-get-an-ai-to-write-a-script?utm_source=openai"
+       }
+      ],
+      "logprobs": [],
+      "text": "Quick question before I give a focused walkthrough: do you mean a film/TV screenplay, a short video script (YouTube/ads), a stage play, or a code/script (like Python)? If you tell me the type and desired length, I can create a ready-to-run prompt and a step-by-step plan.\n\nIf you want a general, practical method for getting an AI to write a (film/TV) script, follow this:\n\n1) Decide scope and format\n- Pick type (feature, short, TV pilot, web short) and approximate length (pages/minutes). Industry formatting matters — one page ≈ one minute; use standard elements: sluglines, action, character names, dialogue. ([finaldraft.com](https://www.finaldraft.com/learn/how-to-format-a-screenplay/?utm_source=openai))\n\n2) Prepare your story seed\n- Write a 1–2 sentence logline and a short 1-paragraph synopsis (beginning, middle, end). This keeps the AI focused.\n\n3) Build character bibles and a beat sheet\n- Give the AI short bios for main characters (goal, obstacle, flaw). Ask it to produce a beat sheet (act structure / key moments) before writing scenes. Outlining first makes the final script much stronger. ([finaldraft.com](https://www.finaldraft.com/learn/going-from-outline-to-script/?utm_source=openai))\n\n4) Use stepwise / chunked prompts\n- Don’t ask for a whole feature in one prompt. Request: (a) a beat sheet, (b) the first scene, (c) the next scene, etc., keeping the same chat so the model retains context. This avoids shallow arcs and helps maintain character consistency. ([screenweaver.ai](https://www.screenweaver.ai/blog/prompt-engineering-screenwriters-better-results?utm_source=openai))\n\n5) Prompt template(s) you can copy\n- Beat sheet prompt:\n  “You are an experienced screenwriter. Here is my logline: [LOGLINE]. Create a 10–12 beat sheet (Act 1, midpoint, Act 2 turning point, Act 3 climax) with one-sentence beats and suggested page ranges.”\n- Scene prompt:\n  “Write Scene 3 (INT/EXT, location, time) from the beat sheet. Characters present: [NAMES]. Tone: [e.g., tense, comic]. Show, don’t tell. Use screenplay format: SLUGLINE, ACTION lines, CHARACTER, DIALOGUE, PARENTHETICALS only when necessary. Keep scene to ~2 pages.”\n- Revision prompt:\n  “Rewrite Scene 3 to increase subtext and conflict; make the protagonist’s motivation clearer. Keep formatting. Suggest 3 alternate lines of dialogue for character X.”  \n(You can include short examples of the desired tone or snippets to imitate.) ([static1.squarespace.com](https://static1.squarespace.com/static/63af21ac7c892c43284763e9/t/641a74b0b0e56d25ddac8469/1732211335357/AI%2BQuick%2BStart%2BGuide%2Bfor%2BScreenwriters.pdf?utm_source=openai))\n\n6) Ask the AI to output in proper format or export-ready structure\n- Request plain industry screenplay formatting or ask for Final Draft/FDX-compatible output, or for Markdown/Slugline-friendly structure you can paste into script software. Use script apps (Final Draft, Celtx, WriterDuet, Fade In) to correct/validate format. ([finaldraft.com](https://www.finaldraft.com/learn/how-to-format-a-screenplay/?utm_source=openai))\n\n7) Iterate and supervise\n- Read each scene and correct continuity, pacing, and character voice. Use targeted prompts for polishing (tone, subtext, beats, trimming). Never assume the AI’s first pass is production-ready — treat it like a drafting partner.\n\n8) Watch for common AI weaknesses\n- AIs can write good local prose but sometimes fail on long-range structure, character consistency, and original emotional beats. Frequent human-guided iterations and a clear outline reduce these problems. ([shortgenius.com](https://shortgenius.com/blog/how-to-get-an-ai-to-write-a-script?utm_source=openai))\n\nQuick practical tips\n- Give examples of tone and short reference snippets (not full copyrighted scripts).  \n- Use numbered scene outputs so you can easily assemble and check order.  \n- Save each accepted scene to a master document as you go.  \n- If you want help testing a prompt, tell me the type, logline, and tone and I’ll draft a plug-and-play prompt (and optionally a short example scene).\n\nWould you like: (A) a ready-to-run prompt for a specific script type, or (B) I should write the first scene from a logline you give now?"
+     }
+    ],
+    "role": "assistant"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "in_memory",
+  "reasoning": {
+   "context": "current_turn",
+   "effort": "medium",
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "store": true,
+  "temperature": 1.0,
+  "text": {
+   "format": {
+    "type": "text"
+   },
+   "verbosity": "medium"
+  },
+  "tool_choice": "required",
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "total_tokens": 0
+   },
+   "web_search": {
+    "num_requests": 1
+   }
+  },
+  "tools": [
+   {
+    "type": "web_search",
+    "return_token_budget": "default",
+    "search_content_types": [
+     "text"
+    ],
+    "search_context_size": "medium",
+    "user_location": {
+     "type": "approximate",
+     "city": null,
+     "country": "US",
+     "region": null,
+     "timezone": null
+    }
+   }
+  ],
+  "top_logprobs": 0,
+  "top_p": 1.0,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 9124,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    },
+    "cached_tokens": 3456
+   },
+   "output_tokens": 2161,
+   "output_tokens_details": {
+    "reasoning_tokens": 1216
+   },
+   "total_tokens": 11285
+  },
+  "user": null,
+  "metadata": {}
+ }
+}

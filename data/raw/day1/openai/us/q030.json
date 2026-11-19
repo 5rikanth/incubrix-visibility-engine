@@ -1,0 +1,257 @@
+{
+ "meta": {
+  "run_id": "day1",
+  "question_id": "q030",
+  "engine": "openai",
+  "market": "us",
+  "question": "how to track social media analytics free",
+  "checked_at": "2026-11-18T08:50:45+00:00",
+  "prompt": "how to track social media analytics free",
+  "location_setting": "user_location.country=US, tool_choice=required",
+  "model": "gpt-5-mini-2025-08-07"
+ },
+ "normalised": {
+  "location_setting": "user_location.country=US, tool_choice=required",
+  "model": "gpt-5-mini-2025-08-07",
+  "answer_text": "Calling a quick web lookup to pull current free-tool options and recommendations. (I'll use those sources in the steps below.) ([deliveredsocial.com](https://deliveredsocial.com/social-media-analytics-tools/?utm_source=openai))\n\nHow to track social media analytics for free — simple, practical plan\n\n1) Start with native platform analytics\n- Switch accounts to Business/Creator where required and use the built-in dashboards (Facebook/Meta Business Suite & Instagram Insights, TikTok Analytics/Creator Tools, YouTube Studio, LinkedIn Page analytics, X/Twitter Analytics). These give impressions, reach, engagement and audience data for free and are the best place to begin. ([deliveredsocial.com](https://deliveredsocial.com/social-media-analytics-tools/?utm_source=openai))\n\n2) Track website traffic from social: GA4 + UTM tags\n- Set up Google Analytics 4 for your website (free). Use UTM parameters on links you post so GA4 can tell you which platform, campaign, or post drove visits, clicks, and conversions. This connects social activity to actual website outcomes. ([profiletree.com](https://profiletree.com/the-5-best-free-social-media-analytics-tools/?utm_source=openai))\n\n3) Use free third‑party tools where they help\n- There are free plans and free tools that fill gaps (simple cross‑platform overviews, competitor growth, post-level export): examples commonly recommended are Buffer (free tier), Metricool (free tier), Social Blade, and other freemium options — they vary in limits and features. Use them for scheduling, basic reporting, or public-account benchmarking. ([buffer.com](https://buffer.com/resources/best-social-media-analytics-tools/?utm_source=openai))\n\n4) Combine/export data into one dashboard (free)\n- If you need a cross‑platform dashboard, export CSVs from each native analytics panel (or use free plan exports from the tools above) and combine them in Google Sheets + Looker Studio (Data Studio) to build a single report — no paid subscription required for basic dashboards. ([socialinsider.io](https://www.socialinsider.io/blog/social-media-analytics-tools/?utm_source=openai))\n\n5) Focus on a small set of KPIs (what to track)\n- Impressions/reach\n- Engagements (likes, comments, shares, saves)\n- Engagement rate (engagements ÷ impressions or followers)\n- Follower growth (net change)\n- Clicks to site / CTR\n- Conversions (signups, purchases) from social (via GA4 + UTM)\nTrack weekly for tactical decisions and do a monthly deep dive for trends and content performance.\n\n6) Quick setup checklist you can follow today\n- Convert profiles to Business/Creator and open each platform’s Insights.\n- Install GA4 on your site and create a UTM naming scheme (source=instagram, medium=social, campaign=name).\n- Use a link shortener (bit.ly or similar) when you need short, trackable links.\n- Pick one free cross‑platform tool (e.g., Buffer or Metricool) to try with your accounts.\n- Export one month of data and create a simple Looker Studio dashboard fed by Sheets.\n\n7) Important limits & next steps\n- Free tools often limit history, number of accounts, or depth of competitor/mention monitoring; for advanced cross‑platform historical analysis, sentiment, or listening you’ll likely need a paid plan later. Start small, document your KPIs and reporting cadence, then upgrade only if the ROI is clear. ([deliveredsocial.com](https://deliveredsocial.com/social-media-analytics-tools/?utm_source=openai))\n\nIf you want, I can:\n- Recommend 2–3 free tool combinations tailored to the specific platforms you use (e.g., Instagram + TikTok + website), or\n- Walk you step‑by‑step through making a GA4 + UTM + Looker Studio dashboard using your accounts (I’ll need which platforms and whether you have GA4 installed). Which would you like?",
+  "citations": [
+   {
+    "url": "https://deliveredsocial.com/social-media-analytics-tools/?utm_source=openai",
+    "title": "Free Social Media Analytics Tools | Delivered Social",
+    "domain": "deliveredsocial.com"
+   },
+   {
+    "url": "https://profiletree.com/the-5-best-free-social-media-analytics-tools/?utm_source=openai",
+    "title": "6 reliable free social media analytics tools | ProfileTree",
+    "domain": "profiletree.com"
+   },
+   {
+    "url": "https://buffer.com/resources/best-social-media-analytics-tools/?utm_source=openai",
+    "title": "The 11 Best Social Media Analytics + Reporting Tools in 2026",
+    "domain": "buffer.com"
+   },
+   {
+    "url": "https://www.socialinsider.io/blog/social-media-analytics-tools/?utm_source=openai",
+    "title": "14 Best Social Media Analytics Tools in 2026",
+    "domain": "socialinsider.io"
+   }
+  ],
+  "web_search_used": true
+ },
+ "score": {
+  "mentioned": false,
+  "cited": false,
+  "google_position": null,
+  "first_mention_rank": null,
+  "competitors": [
+   "Buffer",
+   "Metricool"
+  ],
+  "competitors_in_order": [
+   "Buffer",
+   "Metricool"
+  ],
+  "competitor_domains": [
+   "Buffer"
+  ],
+  "cited_domains": [
+   "buffer.com",
+   "deliveredsocial.com",
+   "profiletree.com",
+   "socialinsider.io"
+  ],
+  "answer_box_present": false,
+  "answer_box_domain": null,
+  "aio_present": false,
+  "aio_source_domains": [],
+  "score": 0
+ },
+ "response": {
+  "id": "resp_0a56105fc776bdca006afd66e6b7cc87d0b541860c6741d6ca",
+  "object": "response",
+  "created_at": 1794991846,
+  "status": "completed",
+  "access_programs": null,
+  "background": false,
+  "billing": {
+   "payer": "developer"
+  },
+  "completed_at": 1794991868,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "image": {
+   "context_compression": "disabled"
+  },
+  "incomplete_details": null,
+  "input_transformations": [],
+  "instructions": null,
+  "max_output_tokens": null,
+  "max_tool_calls": null,
+  "model": "gpt-5-mini-2025-08-07",
+  "moderation": null,
+  "output": [
+   {
+    "id": "rs_0a56105fc776bdca006afd66e7f94087d0b23aac7f8b145668",
+    "type": "reasoning",
+    "content": [],
+    "encrypted_content": "gAAAAABq_Wb9xgW7v8mvwZxbld2CUMFnbBra5P7I3LyjMkCuIs66TADcZ_EuLuouMCRRGxHc58kVmlYW2J7Cysn4GchLcD4-yf8EfKcBG3Gz4B5nG9UZNPmny0Eig-O5L7wDOctn7ouQHjd1Cu0ydQUEY_x-5qXsbRDfSf-LX3JqRbr63xA9QE24Ir3HJjq7ww29PCd69Cf0TWzjrMjnQ1K4vH3n4ZoSfUqLoyXnpYQwwKojROaHgVtiYdMHt6p35ZW6sx-_UqRCyNih_OIbCbY2hi4FVxAsV-Bk2q-OPvs7tUd6pYnPJisyJBRb94wKfb3DQEs1NVyeBfbfIt2sCLLEthR4CVafNx9dPF84dY4m0WoGaa4PG3rT_cpWWu-Y0-vndRlsnufOkmsXQhwlTbT5CVI8Cp0fOUKo34m5RjMS49PAdv0wQkTdeiuZbtalCPlfm395XO70ZqdA15IQIfiZXynWJcgh8_RVty0PlgYsjysP63QLeLbAY6Wi0JtGAapWqWlVqKtz9XFXkVLtIOb-1ITK79jMPDUkelOoz_FyLMEmQdW522jQEyQ73aUWmxOYKDEceEDsSwVzxfEeAc4etzYsqz16kVoWsOpqYeOhqJOasyInNsnbDHQJkWiKFz-i1M8uxMg-bnOcBuhxx9IsxCRuCMLZ3F2VztMxT380xYc0vDZlkk-FXqNNov9PDH7vZjrbywsR0Y1cYxaXUPjAetrxOYncj5ksq3VnDPKRbbCuGwxCpBJQKHxA6y-TJG4hLD4wtdQs7ZUZYukrSAbBIxdsOhX47lcdkQ3fgHcnFOPwEhc-CCCBMSn_qvvQQnulY5C_5bpNgx7BpyTABggRQ_xDq3jlwacBHHEl731tCFITye4o_39io2fRQFG1bceWT6duyJpn0UXGN2KoJMdhYRUktWPjovVfESDCPyRmPS0LwmoPRtQgm1f_FxOmF8NHQLt2d681Q6lyhU0ZZV_tbW6SPYyjw3W1LQHcwJplV6VVTzkYp3XIjRN85sgCCNXlk8YD3luG9jcy444SrtugL9S3a2Q8DQY5R35zKZHPL21H-bzXV7jYKY9YGyA5O4xxXnzGJH040Zc6F636_DdL-O4zFDrDCLcmZryPkPUAMXqi3TSqOJ8BTBMTIdLvTWuUTBuA00OBO7x05J5l0_ZY-eJec4HWHaJqjnzRZEd9Cn1mm90eno73qCtW2INdW0Pk-aoIu9UPQBPDudxQMqXBuZVnbqk7s5vRDEyi1tAhqQZ37LHicopNaEtW-NpwWp5Oqbp_4mDyQ7eHqlmabI-_RBgWlY4Pu4CZrjnnsYN9nTObCaaQsXKV1x9GprgnqZxy8FwuLiu_H_omendYPWW1T7_eSQWs6Q1igFC9bJI-D-CpEZXL5MUle2jW8RdZSLPxla7vXs8pLRFNq99h-C6hNez8SKP99x58vRi3D-tGBCXeCN1n7kOgswsQvceJJiRN5bM61YE8e9BrOELdoS6cBQ8gVIjuPzPxcjdwe7M_mOCBBQkmbHeajDXKrjC51r-heOR1xyTQe3aV-gti6dJ4rZuoCMXE7oLkox7KcxR9InNtfzOMz0UpSiBww467OVHBcq0NXai1Eju_sWSMU5hRjgF54v5l97dNSCpnxIcYiabVfBh_K5flMGFrnzW4E3DqTWjbmg8wit4msyd79yQVXbCkICZysVgJJT_k_QWTaJIpzqWPoEwunkU40fOXR62KKkvAZRTBZsZCXANYvBMqVlS8XlP3biJMPcD770b6rcZyRkcDn72vwJnc9o0LiS1x34fRp5HVyH7nFsTrl92HTVXvlFlLfSSx6WDPdO-kKYmFh7KzzuUESR1JL9dGMzNB2sX_pLlNOJBve2Arn1FtU9SIBskDA0jjkNleq-QO7Q98REjrwt4NImcAr1xDYCQjiprbjM3Yw140KQpTPfAuEax7b7ngT_bN8ojqYE5T2_PhuCY3ki0DYb9nIuXf-hz7x8zkKH5pnXL13sckfETfZnDpoLOerOOOmcWY_NWrMCPvNRDsOVkowAIFeR6AVcPpPB4CSe-TUbX9qB4tnVHi56Y-zUntV-A-nL-VjYcZExi4wZfAwhXskVG6Heau8ElWz4TXow0C-tMJHqmkjTtkBmgsxNUHIz_-gLO3Y9PQ50YTWta2YCh635kIaq4yXrRDEvx9VVyvhTI_gP-NyEs32jCvN_zU_cB9xMnTd7fTU7ljkzj8OLQ5TsyGSHfKeTHNwEDzNZrxWsD0WIJQy3blncFUOHKlk32VwqRg9n5vb06WlWoHN1S0zUSgf5dNLpssjWWcZKkZPzHHhEyFAg93KVFraxdqbh-FwZd_S9MVCKAgYkcW388s3B6UhZNXER0oXUBAKpYrT1anZRkcGXquXHYRFY3QOjKWb3ONg9VyndJdnKq_TRcs3dAGHm4UHp0z0Stg8k34coGZSY4nObx1JnUycOtamMgSbMI_fNg84-WnbpWfRw-1SyCVkRc2zgUH7xSBIbt8IfBq9NAm8QXevE57XvxoQgO6I1jpkkmm7HNZkXNFtMoLuMxLJA6M2Z25CooCiBl52B9jh00KH1kqYV_AnjYT2rENw2SAcyN3PcbwbfJf9fudrarDJ-ff19L3iKceys27aEJyEXTuc-2TqXkZrTLHYobqmuEDUsdmFKuZPEVE6JPiVUKA3WyuzcpNlkkJ0ulbL-mK5vMIAWRIubSlmL0rH4GUd3jlvjuXxZVpQTTmJ_AVqrigcq4C9VvKN97eqf_yxadpQoCxRmr7oTWQmmnsVUzsWR8EL843B7l-P55yaGgiIeLhxEmkuiMVo2H5cHTscTy0idYdRNqU3rWU4SzJNvadRi329ZqdhGvK9033LC1waxtf4NvRpuoIF_MLschqR9BJMahbNvuNyIbBo0EtzAgX4weHx-NlaL_IYxFboBfIkcYtem-SuBNzAFRUjzqsCQNMyrgRShZEporzEl_icLhaq3ce_3tn0fPh3-L1dhrOX_n0GHj0-t2Vve89taF-uct2aQEt2oYTelVCypWzprxWqqHgNteMcrdvHYtytltCHGb10VKnC2AGA0RiTHt1kXcY_ff88d1bVPHiVQOFji63Iiz_vpgq2BbMEeIrXE4pmPJaTaU126mDwlVRPQkz_0JkGBrRHC7L6w0ck0QSm1SEl98TTqMXtKaVj266XtSjOhSPxDIcXoHhupc6-2XqD3iDzdZpVeFjAmrSstSCU-wXpd3UBb3x0qNdpKm2jfLyOXq0zi5oo_tJnMG_tO1GaFDfqB9CthvALZ4_ZEqZNXjMpIEk5fhTGHkMI2IMQAKn4tPZ4CEKHMg-TV9A8FexwBPNZT3qXeHhG3RDmZJwJiKdcDaaLpMv--AZ0hacpwUm1epdGXDSNIfpy2Fb2LP1GLiT67Yb4Ze2T6D2mpDdAnKFA8mjzhLPhBcKCuELcolEKPiw8V5yeglE0Cg18ye6-RvuG4aKsjUZesWQnp1fJg_j-NCiT95GMK4ExxGNogD_OBPaf4QQP5I2t_8WV1EPHX5MA2FlGq1YHiPTk4ZtstaDiOjXMv67AFLbHvxgoqTnLCgj5B3i1jDrWvPOzf0j2b3hszs4VHAXZ0yU9gK2mcXtoDk1Oda0snrG40SzDR0ijaUv-ynjpxQOC9guZC0EJYdYCI4oLvo4sCn4BXhMcyFXjHZJ95RTBv3G0gn7wt7ObF-_xFzmP-Y-zRC0i7xiqvY3cG8LHE43h__0tsX5-NdBRyD825bEIV-nzPi85keAdk1MeMQuvWkqO-XOq3BkGGhJpb3R0o0rBulOIx6ZFjukWG6fJFWh7oxkmDmI0rJDUWElVEqS7ik60uvtjiaiTBWaeednNsR6UJlvgUwCGs-NtxaBMvIvpwyBs7BbMQxzzRcVLw3kgQ_YYU4bMHVr",
+    "summary": []
+   },
+   {
+    "id": "ws_0a56105fc776bdca006afd66e997b087d091189f1478ceb8fb",
+    "type": "web_search_call",
+    "status": "completed",
+    "action": {
+     "type": "search",
+     "queries": [
+      "best free social media analytics tools 2026",
+      "how to track social media analytics for free guide"
+     ],
+     "query": "best free social media analytics tools 2026"
+    }
+   },
+   {
+    "id": "rs_0a56105fc776bdca006afd66ebf2f087d09c23a4be45aefdea",
+    "type": "reasoning",
+    "content": [],
+    "encrypted_content": "gAAAAABq_Wb9-Oy3WTURA6RqGhQ8NmZbDCga4lhlB9-8nakDWoo8FCloIW9IF2N1KLd1sj4ZJ5dmXpCluzRwdYx2cq-IhkNY8_9pVFdvmWbBfuXBeaZFOB0sJ5Ba18C3o0YsYzxBTOgHywBPcaK0ErXRTj3x8DJTMtt_SueP8M37FY5T0yvMaKDfGwACz27QzW_2p8YouknMpasWUfH4y8QANARfFYAX1Kw2xzi1N381YXeD6TqEQhIDEzmQGM6Wmwi59gfm0t_dxLvcb4B1Kp-sBvpw_lUTQo_sZzo0hh7KtelOKzIJwPFLofDKdwZkXCVHaqdOlHlKmUVIXo_ld0f-fNqVqsmNVJURhXF7817YxfccVIlynS8U6WiTM2V1o8nrwQfOHTGdi02nbxwOi7I6MrmN2Sg4XmMHGM1xG-TE48OdR0euXXymUdT-8LZXCRz88cWqdB8jIRmEDO6Sn9Tooc7Ovzjz-RuGDRfWqzt1gq78_9Xl3KNFSRlo04AMqDVvrBJ0FBvPkcMl15hiFIypTIfJuroN6k0eePj7aWSVqNSC_6ZQ0WdUDrLZhDXKGoflb4gbU9khwFBgMaeU8T2BA-eedL1wd7rFKBSBcc33EvGEydwOywtBI9R0wGjsYiNk6Pw8EdsUdlvH4utepcck5ciAnKGkEb4d926Tg4oM4nnpOwdaa8P_iZkDvizsNBZA3NQ6fLr8fQvSlZWvNYZ6KjvwOghqkgi0ETrmDm2V_i9d2-5T2hu2DjTHyE5xTq-dmmSiy6q1pWvBJkJd-aZI_Zwcv25ejqTPDj6af-ope-wlsBsn-DgnU_RY8TVZrrR9aMQI_SkbmvGDBjPhY1sq-IwqGogY48IEhdE-p-Z77Uz_TiVXYw8hrQJwPgtWoLyVrlA02DWaQlr5MFu-hWNMK_YFyEO6TrHNyKlpZb0OVPGWGeFdZdYMqn94U5xxKH1SoQHasYRC8TeqBtexbtxFGmdptTaG2Mc6DgEtcEb17mQr1p2CxNkax9SGVa-E_N1b-476PCd2wAgOmPXyeamYgPEJIDnEZ5qVZWiRCyl8_WsUlbnC6pQDdJzztZ5SPoiUhphBB3cmnFWYekL3plC2GTtxmFefQFkJ6pjw-N6LpTJau_0xojqgumw3GL8zD8MbNYvndz0k4FLbTVDqG5krgH7QvPtJMyahHmh9N6SakkFI7lzUQCVUdyVNBHWpla3KQG4d4qkJo_5juAun23mZtp8bM_Uv_7vuzhDe-hwnOtCWUkK9CI2Cq33VGvDA3rPA_edc-tzOMo9eSySCxkPtzuSKxdaW3qfAg8ae_h1VKzSL-ant4NygJSj-e9wbQixbBoU67gDjhEm3P2IQZQZdFNB6Lvcg0FyHX3uVD-d1FtOkdsP9EcWis3uuYzNJSTweopdIh-ZJBbnziz9umk_oYBg-6Ub_Nt1GqREYnsBL7_Qs_e8vuLThpWEHTQGHdMjY0V0UpYf0LWxcVebcm43OGdpj7yTTAEjaL48Q1VXDRkIQmnrWiRd2LsbhGrOG6rPpUXQhd_RTJXGTrLYajyqFC2EJD1sXxNZhiOppRihclfbqJGkkUWajUQnmFwuNjeNuIbfyPq4NkXFlGbYJpsklIg7oObMeqHhbTE51R1k6wnQRKSjOpAruEK2EkpMUV3Ne1azSJx7x23-4DUmxR40Cbp1Bj2nEoW_KDOYhUQtmMeviWdj9Oplh6ZTIkVzOPWULxv1Bix2WqKqYuty3jL2wLbnnMbmYM3BiBUhtUvN149ISPTmFIgRvjhaTnHKXapyvVf58UlQdd_3tUDC0rBoJNXIuWA7ogPjvyRhlJKDjzuFtDJcV-RamVAowv5UuZ3ko1JJEcIXvHr-j4rHYDpFZ6aElbbu2MLCWTORW1FRUxyYAtwOFy6byMygDIMoRqVsUpDSuueJgA9m6tZglcfUL4KPlivrreD6anFJTrrxiD2q-Z7fXkGIhjfMa2rA9NubGTpN6V_VbQupa61mzyorYpkbxwwbN3Q2MNNBn_4mrBD_EcD1f4XeICY74jYvfdd0PV2IqnMHd6hr_y9bJZgVq_BO6MrqlY_I0KoVvBp-9lbWB1wKAuGAHD-R3r2ZkNKVVkIXqZXJVWFCtWM29yseLnD_FakFoNUD_kDwWsYVqYI7pveCjMqv4yK55PVXTz21hJFsos1m5_FamL_I6u7p8wSgD_VhKO48O1GBUY_AMc4TkLAKqJl26EnzGJnnWcDkDr8NoKxhAPBvz4cE6Pv9Hq2q9RVUISD5y3gXXRDRIUZ6j-_WZ6Dg307CBvunCaaA3dFwBNs6-XXPhEOyKnf3j99obDIM5ocEHQs-mh1VELlkPrlKXbSABHs7zae0GBeeil-w3aeNgqm3UOQVVDtmON77-2EgFYVIlpDPiWvogs4J2z_62yt_27oQ5iTcBKW8Uv3mxcv8VryFT4Ppe809CKq5t5jQJ0YU6_X7m5GisoVC_4ifZGgcNG6qVOocFpA7dTMP5Xf4yvpMOkgaP0GKkIneMueKFVKh2MBigNVvudbZhqlSeGi2ezcqBQQEimA8eGDYC4jYCqjapqXTSQzVuQ86VkJj0r6ATBuA3TJPYIbhYssu5eL9p-hsYOYXcLJaOaH4jsr493gFYAbVRtt1uXBmJ9I8UwGAyR0ZQCfCZhq8ESWkAhK-0LjY4zc8pta0BCIgb8KeX6hKR_cmPyD001Dy-VRd9Lix5GF5e4MmYryFNsVUsV2LjPjTJkbI1V8KxBCu60ly2BDOVgT1zJSwPkuZyQ46sa6XyhrUmHrB27nO6_Bs6mZWu-_mmFUKFCRYIKyanIdarFinMMSoQaVwWnOe_vfmCy5u6-pvuiASx2yx9Lz_eaTiRA0LZfVnJI2k5QIk8xc4mGRTHWnAenYLBpE0xrCRygxNQAr8cGwESnBU32YR6rIILiq8D1iXU863h2l5rH3Omb_CtLRdZZDsu3769roTcUowIVSsNztaGH9T09WQl2JHG1R36iIxcdjIWIoQqtrKKd4fHBpU8JaduW3gBhL8tKINZLmxAGaRCr8iiegLsunrxtf0wAolOxjrOsRz57lMWQ9i5C8Ju3Sn2_XaMFAZGHA6EaD5iN950z7Vm7zyfod65I6zzQL0SkeETRPyTlFQNt8Buz4egClX6yQ8anM68dqM0O1bAqHDUNZ9YsCdzA6PqaHdjEBBYx61Wuqc1xamUmQst6vtVhLA8VrDoBRRa7-TuaYz6Dw7bWBoVYMBH5AJdqN1ciTqNyU1i0by8yNtlBZOXyVKl87pENn384dIJxh6FvbNlXDetYOhqykuLDHxTPBMycyln-WikGRTDLOM7dzZFUeVHXltFwHcjznGTK9BHXw55ierIdaeCvPyRRNOS4h8R15OPylA0OmiysWWz2tQrJwXdw7aLG_RlhWZfQd-yYBnTmnCW7OedakTq8dAiwt3UXE0S8UE8S2W_9PtSQXnnZIEiYMnFS04h_Zr4IGC3c9Z2swjVeVM70bWYlTw_YqHS97Mt3W_ppATXshk5IZqgMOEUT4Hv4Lludo-uNW6q-vYJY6WPTX_7tSR6JAnK77589GnxHR0pV_hrQNkebKRwyDdiuIKidzCRmHMpfh_rjwNihWi5IBvnVFXAY5dvlAplXRmqsStZEvGiMBHmskIkNrlsBtgtxRkxK1Xbev2BtSKzbfCPRpaK5Kepizyb1yV1gfhmEpqgMDZ4h81cKg3Qu2CoPrZVuBjJi9abfvjWNiX9wlGFh6eP4ZNjidN_iueL-XJ6cGe49XOHkfMuiEMlScVXNjVarht5bdi7Dl9dKc-Q8ePl8l2m0Py-5fdPAkWHNPRIUeGfnaOXy-b0MC0VzsT1jsujSutyD1_ejJXIjk_vF9EHktP4POmZzmCaBCZu6cq6xXrO-dhfHTDE3xxYK3_i-rh0Lxrwo64dAAxJO4RjGckCPl0SYj0n-K9n9Y2rf06Ps2JcTw5oUrufbd7Phn3VSYJ0vUxk8xKQ2B9hJzN_kV3tHfS8FEBepRtJ2iQhqa_Sk_sB-Ix1MpJpCPKA6pqUKdgEAnLROoAjtRtaONeqdDlfMkpwzYi4YzI3uTVHW9MxAAUG-FkoeDCuPumEZkALZfgg_2zJH9uZngWP4HjsNPhGSqvZ-GVdkgxPQ4qBO-rurNBGO4x7QRUBnxacvTP_krJacmQlVySI5KMH43Qt9kUATr2KgQizep7umuPx-PYFOGjmhurWwqhB7PBmq51AFK43eFMtIJNakKWBRuZVYYoDjU-iq-soVLHCbWCCXkJwhMqT7pSq9JRwCVnPc68VdyC3pXjeuz_0M23TK6Yd6fBjEJe906CD6jxHrUT6dJa2KghFwDfmA9srwXBFBDycHO3Ol861cGyIzcifBfKnihb4pxNtZPjKxC1WtB3yhT12MS4aKnI-tr6B0DGD7xBDwPqr8a79b_TIPpy1wjaMqTX-KH2fncKmQ_ENUO75_Ztaay2Nrah2yVse7945UXUDH9_M652n49WUM08TcfOIMvFge_MrLXZuT5gnxhSfShjw1tmv9lza6hqEv9g8dT7AkslBbKRbwB0Muipzc-JQrIXqdSTusKLOx-wZhAKluiH69fz7Hu1eNKfxcptneyiBq2kM9w4pkAtzql-arsAi5S_d0qYNuDG8CaV9n42guoKcqRmtCEa4DY4fecqyzh0hqvDTfEjaOmlxVLt25blnhSkJXyb3usyehiL1NdCZXkzNzvR1q9FrurjUOufBXy1PvVLN3zDiCqhNYhPz38RoBNEu2XeN7cic0vK5FRvWAcSaGIzni9hgiit-36dpexxcCihYQ0EB5oJPTuPu0g0Iy6-Z4zarOtNIPDyRmVHsC0Wv0x6StFE6dWP1BSZlw1XtkmyD1swKLEHnvg9TzwPDGjJDJi7O2UxHQnq7nUm_pM7EJw6MBCtM3YgJ31HNdLnVNnGWFuvCcdb9KBhN3q1tAgH95VNLRKwHGUljdfb1rBIr4sS25ihPv6_vQw3oy5D9mfuSWmbEQQ6JWHMVfP8U7Zf0Mu-mMjUYlVUrFwhOx7KD2X1emmt6Y4Uciz3Quc1MJQ6o_leCLPkZrTSLUd-LkwStoccs6tZ0z9C1soGgDcZroETsm3kPBJ5EbKdBxBPhk1L-BR8s7dOqD6kvKnkHcFnbRiw0i3zFm6mqdGnOrdHxEZ1nt8uunvNgjlgCOqYmpquY9Of78SroUO7YAQTsEHOoohGue_-EE7BTe46SBiiNlt6n8Tb0Gx7Xpmgot1-dZBffFUoxrroUHpXe_PnotesgwggR3IWVBkefVqTB6Od19p1WiLmVeO9LVPq3mvDsh6ybFUjtAmNFDmIkod96n6tHfOk5UtOSLrfpiasKqD-GHBZf7zqd8NR_OvY4LaAIDrrIq5eY5w_oRLSQscRosJON8zcyJSkIRMp1TthJx-YN_J06tb8D169XSOmKSrJEz6khkyR_IddyARzQe1lyxmm7xg6_vg6CmDTWXTJjn_YILytwLiWHH0UBIy52q8MlrwGbakohsk0PURZaSWE3dBbOE4yleiGnWWkCKlsT6soDTNwSJgyrBcgEpeK90QmX9XktNcGhClDFH75Kj_5BVj53sX-u9wQeCeXgh6bm9-VA5r4XAerQnRMpDH6YDsUxeqTmN2peQI9HlluparcKzvyv_OiDbXtl1XQlDPFFxXMClHWYi_bEj00ITshyH_YJ_Ov7x4xVhYpMbOo4F5BCIpqQWB-J06BHbfphg9qyAkTiKgWP2Ev7CLZHP9KS2GCgp3aT-QhFAy7TQ8wMFuj2ADg-KTcfNLiDI0m3dXNylu6hlqQhQNyXoU2m5hGIjLf4ChDT6Fb1zLxAur-54zHqdq_BOvB3WAA_yh6fvuXaW9E2gsdYAKnLPSezzZOBaHTlw-pg4lljmzkGzQ96BnWVvJw3NpSIQthzfSZda71wjDNNgbafkMtWMDewIjNvFOQm_QxcD0PqVwDLAuO1zxoqIAhM26RBsbOroHMZ6G6ujgCuqPBswa2Y3EuFspoXRcMocrRZKSb6rzbYpjN38gGaznMP_fk9V1ljjWtKZSmlQDEOL0ZWwJEiDvWFLhewF5biW8w3kl_PIjcvHl6FOSOlKTPATQFa-dZj7Bx9hDPILh_erIZxScIpCo82TzFVgW_deh8hZiJQWM8jo9VU6LTbX1CivTzkytY19rHRL1roDGfsip5PhCeoKJEFTdDx-wdm2Hefkt8mXGPKQnCcuB1e4Evbs-LEKDkPf7B8IOVG56J1WQy2AX62A-Jqi7hHySDdIAPHpxOflTSVBCRB9qZCIBXshOLJ-QOG1vVG7f49cw3IulK_E_Q-iOZbE_dgZhwzeAjJjqXdVvtiXMvAT6F8JQharKi00N6XUyPgqM7BdWjmyinAVFqe8iZs6Xuc0B04y6nkTlFsao-87XGld1RMf3GtW21DmJqDxOjgkLV4q8k9YKbCjSiawnQ17ekPh2L86k0QKAAE-HfOfDhOs3_eouempZ4zgUIuzjgVsQcXa6zsPrZ9tT7p8U8vCphKFl9VSYjizj41KXT6OiYQgZ7ctFpA_sHMdKaHcR09qqQKSDeXTnxaf7reH5kKO_hcRIeuzZxMaB4QMRKlrBWZLibKtonf27YEEDvfhcdJL5Dyxm7yighvHEQsNgBGD7_iKSe8fkyEowHmquDTO0i3q54lY6FUnXo4E0MPl9KTwB3SwGPhZ7E5okSXRHw0F1ny37lorPdL5Pb29S_HD3RoVz9aGxVCNYqgoHyaQ6KVJsaOiGEdllVEcJGIcpe22ImJBMXskpfVywQqYGbzOw_XyxwSgh44n-RA_tolxSBJzke35LcP0GGP6xHn3M-n5zNU4_-rig3Sgmx5gZhwghAYmnhe-JiB44_tNZjbt6pl6faNgAu1nyiU6jOeQbNyAlw6bDivLojQ-xWwr41BpUB0gdgawkA2gJr_bqxClzHyX36CbA5d9-GkY39W8OjfNDJWKwVnVMgG3Tr6ghzx4sl7SHRYDNprOtRwYkRUneaTjneFjNUDnkYDO6bNR26G_3gQR9pTuX4oovzB570WQrzIv_sUAcxidmQwp_2cJo3PVgL0GkN6gwSOUO5NUuK3FA1kon-KdfdmBUuZMSqjfpFcouVcxuTE6ONS6EJISX-GJ4IXZ427FuRF3iM-Hc7vgVAUBslke6JymNtGQaPq88pTe_QJTIvyzJeN-6xCU5z1i4146dFHlEsjXy8juv08aJkz_LP-ey8_vIKHovj9fYWc4qbMiLLH1CgAXlFFjdtow51LoUbNo5QlDxfrGufDK70bq9ZMbc6ukjdC3SzMGZKsrBTFCNL_Z0ZHixRw9ccjqljKzjBmOMEblnBUc8HHNjSpjqEOQexUboKrq5-fw7eGk3cMMltpkmI8GGSLcjQ3jNevKg7DRqP73q-sbxjhkyTse4Zr1CU8hzqWYetnM-6vwvyuI68X7-E16oU2Uylbv3Cw2rhz78Or0ieJMcVbRT76uXI6vKuOm00weYAsvOntGEhl0msCAIXlUEKneIrM7XaYUQU-mM0QkJ9DWeWZhPERwLPQwZxbaWTltzLsmXEnJfl5a0RsnS35rk_zUMPp3WaNmrJ37UGmSu2B78OH3TlgghywLIpbpmWAmsgMzARC80dHAtJStsdzlh7NliepsL6gsHSzUICHgVFz1Wmb_A80n8m6PIsnVr40YdCU0GvYohqIB4PzL-srpBZTtYHu9CM055sBzNXr5kTVk23yXCxySHuYc-C7rVIDoVvrfIizHJ5gDNKHB4lDvdntErus4A9cT-tX0guOBcpaU3YAVXnMvNyxdJyKFvV2mSbv7PTa6dx3Io25ShhhA0qIbk47FZ4jIazI2Ym8uU43mshhD8MhGVkIudrjbJ4H_jlggvV1U__-tjx9B02mkw0LZLEVdxuSznUE62vVEVAnNtTVLkHjxw5rn4aACDiHH0JeSFx6cMk351470Re5UMhmofNb3fTl9dPSsweZcXx8rfzwkuTD56RMuArbkM8vDu2fMRDOqY1-_35nEEZ03ow8-FeT-sks_nJjIaXaegwiYMndmcnBPuZt8gJ9eFf-HnOnAMdPbk1esToFZoCNKjmnUSPoOUOxjAMzxt7dd6R_y8d7pIawF8L9kQ0TlmcNLGjgOix2pP5AdW_xxPFFa50TRVnj5iBNfX-3fp7FvLPzTfpEOoOzwLL5yxN_hr_Vs5UevEiuEthyJk2AM76ufuqmKMk7YJZC9GmsFKLyEgjE6RHfos4_6U8beGhFQxg4lKV6XjKJPvTz57arB35EDQTX3T32Sdhqz7LAA5LSxLvCqNVVP-4RHn6vfDxAa_HGQ3E7yGvbAHldU9bAZ-_bD8lX4WOHmGp6a2tG1_RWkImoGtD8D8zICkTBp6L_3viGtRYe2xDU8bq-DWErqy-B0aWO9zm7PCCeu3W2_kdX8XSi2nLf_XUecwJcnGHru_KRplo3WrseNs9wPap_Ov1yF2F6okvx8Tnhwd5wf-JEgocLX8JYcNgeWvmthhmi3B23LdXfhcGldRCoX6GKWbhss4et3IEWWc8Rd5bNEYEdgT1fjl72kECA55QR65vJMY16OPIEvF7iSWaVaTiu72-OOW2Mx8qoyisnh86FtDmYx_2uWGiftiNr4f0KrfHXpOylYoKXeCVhRk1bP5VtWualsglIk8mVj6A6UtEhJ1GUp3XKhB4mA9aSOnjfvYJwqGE3OOTGLBh8Uy3zAlHN3YsHrXmzRrYwJf75o3TP5VbuzHyzXTCQkHDhSvS6NEPfYS7LWq7nuewpBXvouu6xfVugh-xmL-Wg150UMpWMzZL__vMlXuk9PXBhbVEFxxKVqGanwqHMu1MhGLo8yoEJm1ONPJbT2iHaygCsP5BvFS3HuXvJAz3Yd8gHZGMAvs0BzuKI603GeOmox_Ro9Nqj4YmtfB4ZTnUFNMU5vS43EM9Qp-uG3Hrao0flVkRKviIvUR8SsNNdXwtWue9HPh39ilzsZRsnBPNk55nCj12TucciJ5ZhWFqVjlo8Y328oeNVP-DrMtC6jwlEgNjgqUcTAe26ErOEkKIKuBx4lL-4NOagZK_YrPlH3-6DP-K5CLmWLDIGDkSCR8oxgA9MP-chw-Sp7NlP2YqsTbI-w7X1xTBLeY_1mzMjyVyac1lME10_X5KUNBYbYszgEd1OZk318fGyPJLpGtsAXWglgVqrKS2o8MLw5StFUHBIdMfPojS36HpKXh_r2uG_vLnfi07ckRdCFVqKkBXfM1FRmkPQtDmRv8rsj-S9RVRLZjmhfUHAtySR_IUL5fIp-4ZMhH7UEpll1k7pkVX2cf0d1WHZo3PFYxtwMKM5y53ocp64snZsyS28pdwn6dmJj-tw1UU9e6QQbgYClsKX0E-p7hQk1L53HcUy5gNy_KY1VcSirpXWeamdnMk7E9qpgHxAAI1aLAcThY6vEDhVYZBtA3Y7w7sQ7e63b9fzNpAQ5-ftLX9XjV9AwfEpGyUVxImXce7EdI4BjjIdpqphY7JvVFn5QS7z1GxAkMKeI_wgvvUeUqmoOAiwKR_ClNuuBr8fxTF_yCpOG2aw2Yh42p0Zp6Aujie_sX1TI4yvwczpyfnqKotXifDJOYGCSWkf45hWWUosFu2qSq-hWyp_EbFLmH6iCrneRIImeP-7n0lzmFiJAKRjjma1z-0RRllpMtX0pxqHmlont_nMHBlGfy_WZUF1ME7g4onPzfzIglfYw21np74aZST0RtXQmAJyTg29EykpOC3DpfoNvsRajiEl5pHAdli7wrQr0yqO3F52sTWnIQFsCstNmw2Cj_umelBC5OYJXaafYc-BOI8reVIeCTXy9rr88u-pH3b4oeXVt2WKA8imtGUESeFJfOI4giwjcPZHhDogvF4Nfcl_V3QglRbpq-yuoLar8TEbUpX0M4Pa7zGYjbpBfQSkyiPKBac-lY79FcaefL1w9dNvzlcdkGB2zKsGFKHZZ5XwKcN00cEES2xUrsFcFKiNvPzkhqfRmV8qjLuYkbV3O0VOWWPm3gdq4IdAB-iA1iphUwtu64UPlczI41_A8_51-G8Lg5YwZ1nI8J5zu8TA4sH7oSGzShLfOWMRcByVSqcDmjWuapoPe6KgwWjwV7geLP_ORXbL57hjY9Dc7GkJOexf5Y-GBVxuTm2SMB6Joe6iH4f6ncijgTxJGHw0G4_OjkYEIrcEeIjxMKblDolHeNmK2tcXeM3XSam4YHR26ND5OnUfch_TWQyZ7KuxtA7y8ArgtMalhsBMwQw1Ep3uq-ZygE3Q1E5IrhhFCIMbGAVoTrr-nbbW_h24ONNKXGe_iKYiYoui8c2GuZQNJZq7XRhxFum0jZIxTQfG4tT96pQujM8v2GAOwSvJq48SDiyLzyveBxuB10WD8QPwKmfJlNSXBRsnyZFBd5MW0DZF0fb5Qprm-Zem44G_dEvjNxdl7QWnwLyfys8kBlrokfTiwtAnJZBoH02cw7K5NPuNhsnrI2I6hHz82MY6-mI9aPFTVUnAnG0_eyZ7pbfyaSD0oRTtBF39OoOgQ2ehtmCRDtrAZwPqkdRgH4oviY2Z8t0nXZJm9Mxck1e4AI_hGkfnEwRrzNTK4aj2OovQCuGjFQ6-ChTvdFQ08vEeC_nEnz-D5a0Aw6Km4tKiZouKJri0Z_97I9UD1MX7pB0yM3jya7tAqaOSeMeyD5G98Y5F2Gi-w__qBos9pjRRUlGvJ_p5gqCEPTGDF4P3n3mA5I_uiiI3RiCnb3DIuz24xFvj6b_Q3jeoGnL2soQEpbqjDM1qas50GJS8Bde81Cux0z4fnfHq6_VH8TGttQ0XYU-_Fk7OaxPIsNkR2YRL_xkTZRj8c2z-JVRCAjR5Xm0IcUyOLBHR1-dCPUWk2mUIMyDWG4UHoi20hCCteJ3uvha1GHkAf3fPgY6tYUgHCUiTPNMvC3vW2QZzKoYyYVlghpnMYB_yYD-YeU8BvypIiIgBW0ip_a5b3l9fvi9jCesWwJJzG2-CJrjKNspCD_tqQHAG_jp5YfcqpOerits4rVlI8I-fNeE1MCwYar49CRSHjeKTCAe9B373dlsMIPe0_SjZmwfIiECBP2u5cdTPNHEj4zfjfSA3kTURFhwsBQy8n6k8E-UFzmmokfpuBroxjQGEXHFHVKwiO8bdUI57e4Y97xhWIhk11YrYE84VsK9DWca59g2cR0ocylhNMtABtVp5nljYNuAGhlbk7hwZpv8NPnfLRX1oS9cbBezDx5K3elx7u2En7fhYF90MbtwmHuCAm5_OetmTGsz_nFMAMAjFxSiYlAMbSWtUORIQXzGXI61PkOTqzD7DYV3JRV72Dmjx9V69hNqfSIrXwalgMGVf7FIV0Zemzzm0A1QROtE4_pspg6WFragOlcLUhPNXBPpiOb49yliNe3fsxDgSXNni70vEkjg3oCY3x5lKUJWV9XKccfvkXbu9xiXOiidZyymXe_f3E7m_KJCgfHsEvAT3O09tcbHWLV5n9-ABhR4T9zp1WBFVEIqO_6nUvL0xMHT7oraT-bBIoc8TljJ016BooMq9UpjybhAPB_RvKVRIKzdwm7p9F93AInY2aN1KjBYbpLhlPSavGS005JqwaZBohPOtjWaXiwfsNG-_YrtHQrIe-yA9Kr38pp-3z55_QwqZWq1OOKHk4JWwVjgi4JlyWWUV9kZpz9Aa_fY1OY3qP666K9opdDex6XW93Kl1fI41L0qOKinesXMweMww1Fe7o3XSxsroZqFeQVyWewHAzJXDc9H8yZB06PBxFYSub6ui1rwMEC8NWUEp1aMUXJhcCR9z-W8ZP0_au4tBmcGKHbqVKzNKve92l-sNPqqUPiPwpg5rhOOODHZNiA5BfoiEVSkT10bWZT-LGFi4DARNGdAuy2e18SXZYAt3h26qiC71fZY0qVAvo7qzaG68xrzAn5U_0t1lrAWjcsQ2L3oZ3iIkJEqtlOkNcyVDrjKatdjyr6ZmSEUoNVsdKte9ybJkJZ3jIyHTLdO0t9cLxsAeyphuDrVYlPJR0ZXAE6f7NNonnKKg2gXFWImPk1BMR3Ib2AkKJo9TZ37_p0OxAiRA5Cp8YzE_bYTltxoWzc842cJ1N5mxSKtT-MUiridAg8suZtJAnBUR_PKyaqiqLPGan7yPUdGnJkEOvqj7B7LBDxeurTyIIBUoscf9P9HzGZxCa_2_sPsWou58MtY7-LqKWCXkZbL8mcroWDXgOT7ifCUcRCW4h9TeuhR-Ll_YTWs9w5jgSMIeuBQ67-rFuX_OB-jFJNL25-YaiK5mOP6g0INx_Dbx7i3a-g76nZkj0LbWE8yq6jx-pW5d3JM4gCds-MGnofkr6NyTQZeAJIKrSYbaHFmyOR4Aqzf8ggpB-glAFBG9DwPwmru-Ng_l1vp2nZS5xdYYayDCD15qf-T2v1Ht8MoUSmYYhR1my8D_K6BcBYDLjS7ME9FweTrIFZxIeGidGDT3hgnD5ynCs44R_kxhRr5FUd6ntBtjmI6-raNSzCshoOW877Wal_CGQQ0ywpjow30kFMsiQkt4TzGitP9sfckeJWFbpQmzcygehz94WT3TPtB2Oc2jt0UwZ8d1LF7ozwp75g9uYLe9_aWa9rL91KlX7gS-hSG-Fo_ABy-O26svzu_cudvoSs0XFPPft6SlYTacAt3hUSS4aOG0uhB_UNWFeHfEhpEPcIFv--290GPZ3m9ZeUyyKkA1WdoT7TN1EG8clp6jYOUUlcEdlE86Dm9thk_RKHI66qDIyrKuhXUUEdbbSc0id5HBPg-FB-0yMLFdUYqQkZREic4vO7MQSHC12ETOEGvXQgXWz6ULEzBbDRXWM6mA2Jlu5esePqGz8RHGkrBzyB4kWlDQ3aZK-z4-Q01ioWEhXyxb9DB4wRvIiicI9jmeJRFKRwhYP4Mx1nyaPz5EKL5j4yO4y_1pVsbn8PEyii_g3vPgut351doJbzlShGbgmx7frFFiYx-X4v1mtYSedSeSL1brpWUEa_0kKSSIcaxIDPmRvh3z-BfaoM9d-vMs35pDuWdwsMS0U_VvYT1OqCJyDlme8kRYCsGsQsDW9mDQmFoaaWGySCk1rbB8_0rZQOMdpkemdO_meJuXF-dRfkQmnJVwOQmqRXrh8k70iVV7xs0OJ358xrW5bjsxOvRjM81sf5swJMlUZf98aQ96sVVeT55a9-F-uB_Fvu2CssxYi2xfD8yIL5Zgh8lFaKPEcnz7v2xius8aKBzK_aDGsofi3uGuQbU3nnqu88h-LFGWGVqKeMG5u4mJumVuI6Zn8MmfSpwgapRn9NVsTiE7ymC_qgifX6W6205zrKKfjy_dMJoo0IZ4nOOmsAudWJ4TvCcquZhkT_R3g3685KDJ7tTWGpwIKBlMfut93r03qL-QeYWKHblludZJL1C8AfQZnvjjoSAk6e4_q3RdvuT_JA10eL-Y4gqL6-ylTCdRUsaMVTIrd13YkmyyxxYnreY0O8BPmtpVzslXsNtpqiEQUOg2Lb-8H26qXKqsbao1JeSj1uSMh7zrvrfLYPWwpityK6SC8T6E6rqKUQoOHwpUOxFKAN9bpjcpz1Qsj2YWkSqgNSZW0ktgBjfJo9odidKYdt2HjcXo8t4rJNDEn7MAZBJO_-dqm7_LQNwNQPbIUuhGsFZF4Eld--_ywKCGUal-VhdbzP1VkU4TywDaXd2NPJXgThI41VN41XpGbSeyRcIeNPOO1i_wSc064QDxkxbRXQWv_yQOvcqCjSitdaflNV7n2H1ZOWMlEHajBn1rOFQFY2ICGNsf2v2epu5wJdhLl6bBkfc-X7rcX5ZXQC1bQGna0p0MWBoOkJqQX5AIXs0n9fqFd-phxAP4x_DUli3sJAspKcp7fpa--e50dxPPNQqA27LfWN5oIep99dWRY6Cr5Va5O-YVfys4AyX48NaqsV44Tha8D5RYI6bIzDJq8g8a05cIJfQob92xKbemlQwjCXZwuL64IWiw4kvX4Q09kvjCQjGGtnqtr_Y0z3ARJVypizFtHT4JIYByIR4Dy7EQ0233-AFo2IMF_XN61lZrJqZjvEyUHbQSsGjWuYGdAXBsEmPoJo9cDYsXp-kHbi8FBuC1J3xMr7qB0KyfpDmTyvQfZCRPh4CUjXYUGO_dn7OXKA7dQWCs8pzXxtLUXKBGOkLaw_Pqbw0Wz5bq2vUSmy39GzkxSJztMy-a0ZCBqjSRZKoTWUBpCQptDYxRxDSY8_KdSd08B1TB5vGoJq1b6KjSvvDwg08oDIZslylkzaFbMUKhG9gLqkU-RdfK7egqCImW8S1DLStj7MSGgnrh_Rh2-5z97dlirBtAaus8PkQk-IV86Gum8ENwtmLoU6T9es3aLCIL8eZqP_l4UC2qlIHh2XPl-JXUBX6dkCKlfhZiLYDlK7d3B-R5h6vwlDyL_t1b1MLrxabzsbxeQe_9JLOQ24qmSxryLNNoGnTutaVa8WQTLYsrpRGoIq_imeIYHBbRPTibTxc8sOMi6rK2O2MKeCbNW-XpdNKkcrywn6eA0EbVP54wCg4D_xmnNuk1HnUTKL8GDkE-rvlN5QCptu39Yc87K7Iq9-8usrLZgzrJyfHjUKga0UoTNUtyu7sc6WkMWFybPEpm_O9FEEhWX0p_pJjxoIrJhC-6ut6TA1xRI_M0QIAjXB23aFFhCy1CJgniY2z8fk3vgYUtUQTmzfQPOJuBPo94cvRxbR6FASbOJvdmDuJIZKDMaNXBl2Lxf6othPR63uNTKbtLS3lT3K4Wd-PnG3sRuiEyQWk0IYphw1pji1v7VTmAQLLNPXabIGgfbqYFFEgwTYp1nw5mD3XDFCMZis6O6aYT229IT6ovbxHSu68hHO3RNc3QLERq5kIG4LE4sNLXuhz94vxViyMvzLoWHVxJGajKQksnVAC5XCy9ETTp_BTAgGr_NOHZ-WtAbEJ6D4Jf2R39xW8r1SgZBYasxvdNtOh3jx8c9FsAOvF-hj2Qa4E5GGyMpNIg0uAHlnfPJT0C1amLZBxgSK4QDlN6ripungPufomwF9i4oWC4qcCec43s1DSWFownv6HoEQQhNALA7h3XghIAUilaLushfhXaPqyXKixWSkD9GKTOj1uUjUsP3tyDm_j3ASPnwYRLSkhTNEe-QCep7RsTu84Vtv_NLuLfRnUw77-U34F__dJb5klNpuqp7NfhVxdde7uzFu3aXuv6Jefyv8vROHHPwSNRR7pBHO1nDYTv6KVrO_tqBWh94Jpt-L2mBogAPkejxRcWQ5CqTUKqLzvDnwpuoWZe2zrToydka_2Xkp4kCKv87MbXTjf_eUzTYNKUvO2ctVP7wUguJq3fDEdA11bGZdct2pmZyVYySJu3Nx0t1xaQRGuDotvn6rPEVoONMoHRX01SQPM4m3FmVmvtc1J8HPArKJDgy--HKiuK7XL8GZtpMaOInxQoFlSHbwSBCqYEm-Tf1mTX9zeccNvzU5WxqGyl8J7YP2ZhEDaAdlhw2kzHzOiQfVBeB-dEKkQ_sb_glG1bWm2U8NvTHtgixfOtxAYQ4Cyod-4kG9_PRKJk4IYIhGN_E2DOjgEXiFdSbFS3UUj9iG_6NPeVCCwrls-c0aQfJTW4nd8JbAx7jhnR2RhuwAngrAQxtMTbAs40ns9yM45_6QC4s61TbKNqrGjaf-T5GantlipZG1oWVir7lfVYaqonz__ctL22PBWT_GEFKUadeK9_PGLbKWg_lsHxzZ2iO4AuzL9IN7yqpk-7H1op458BQySyuHtAd2jH4QZcBFm_fjqfMlNMoL-WQ66Dp-_EAw9-iXtAnlp8MKiSBfZWHHMa6Xg9AhiXjEJLkE699q78BF6HutigA1PVmoZpfXcEQDVND6zmmC2tZOo9bnleqANLgv04SXoCFtavfdID11yAJbHcxJ1PYsGYLlhSxIk72wwTzSGM84P3ujIommElzG_e7MbKmKVUllDPDADk1tC0w2MSnINV2laPOQIQF7kkNavCEZN4vcEvCdB66OwgVYmr_NDc9jbf9RjJ--kQehe54041R5d7zGAMlQUbxVCIzq60DzYYsaslnSzVtXTCWdBd6wYEL3l3PQ-9jXISKgXkGzinFjXUFBPnm9l8Ck2pe9blLQr4BZ9AvaFY-lR5tlPx9WTvPT2lswFdU-keo5mWwwfWg0fU6nxUKxCXGrehnIqz_9MAtR2DIxSaQW4CseXjC0W96XPYMdsFHlikLyoE0PcjP-ikO63bmVLCOoiV8pV0CG4__naqjg6MO02Ihad_VmvqDnbwSWnGDSjKP1XNf-zBVOEt013ysAxL11OsqeqFjoXG82Hb8CsttReUQUJzDWMjFHJMQApoB7B3YNjcBLzROD6r1-SJ2Imetu_wDmEBXVQJ7_xNJURRPY5tgFrYnxfMRToM_N125xoIsCi4ujkgVuKUU86O_4gc5N0XY-KRtiYxqgM8pju9oPGWRNz_jICVMimfRzXxgBkzAGw_793eheS6JJCH1iCD9gQwk0dh8sRTDWNMN9W7Zev1jf87Sv75TZFvtZTimuYMf9fLlZO2hb0wTbDJy_LTFqPdMVidZ8Kbneofrri7qcAuCKKKrA==",
+    "summary": []
+   },
+   {
+    "id": "msg_0a56105fc776bdca006afd66f58e0087d0aa1e2e9d567143a0",
+    "type": "message",
+    "status": "completed",
+    "content": [
+     {
+      "type": "output_text",
+      "annotations": [
+       {
+        "type": "url_citation",
+        "end_index": 227,
+        "start_index": 127,
+        "title": "Free Social Media Analytics Tools | Delivered Social",
+        "url": "https://deliveredsocial.com/social-media-analytics-tools/?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 774,
+        "start_index": 674,
+        "title": "Free Social Media Analytics Tools | Delivered Social",
+        "url": "https://deliveredsocial.com/social-media-analytics-tools/?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 1178,
+        "start_index": 1070,
+        "title": "6 reliable free social media analytics tools | ProfileTree",
+        "url": "https://profiletree.com/the-5-best-free-social-media-analytics-tools/?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 1677,
+        "start_index": 1580,
+        "title": "The 11 Best Social Media Analytics + Reporting Tools in 2026",
+        "url": "https://buffer.com/resources/best-social-media-analytics-tools/?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 2109,
+        "start_index": 2006,
+        "title": "14 Best Social Media Analytics Tools in 2026",
+        "url": "https://www.socialinsider.io/blog/social-media-analytics-tools/?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 3424,
+        "start_index": 3324,
+        "title": "Free Social Media Analytics Tools | Delivered Social",
+        "url": "https://deliveredsocial.com/social-media-analytics-tools/?utm_source=openai"
+       }
+      ],
+      "logprobs": [],
+      "text": "Calling a quick web lookup to pull current free-tool options and recommendations. (I'll use those sources in the steps below.) ([deliveredsocial.com](https://deliveredsocial.com/social-media-analytics-tools/?utm_source=openai))\n\nHow to track social media analytics for free — simple, practical plan\n\n1) Start with native platform analytics\n- Switch accounts to Business/Creator where required and use the built-in dashboards (Facebook/Meta Business Suite & Instagram Insights, TikTok Analytics/Creator Tools, YouTube Studio, LinkedIn Page analytics, X/Twitter Analytics). These give impressions, reach, engagement and audience data for free and are the best place to begin. ([deliveredsocial.com](https://deliveredsocial.com/social-media-analytics-tools/?utm_source=openai))\n\n2) Track website traffic from social: GA4 + UTM tags\n- Set up Google Analytics 4 for your website (free). Use UTM parameters on links you post so GA4 can tell you which platform, campaign, or post drove visits, clicks, and conversions. This connects social activity to actual website outcomes. ([profiletree.com](https://profiletree.com/the-5-best-free-social-media-analytics-tools/?utm_source=openai))\n\n3) Use free third‑party tools where they help\n- There are free plans and free tools that fill gaps (simple cross‑platform overviews, competitor growth, post-level export): examples commonly recommended are Buffer (free tier), Metricool (free tier), Social Blade, and other freemium options — they vary in limits and features. Use them for scheduling, basic reporting, or public-account benchmarking. ([buffer.com](https://buffer.com/resources/best-social-media-analytics-tools/?utm_source=openai))\n\n4) Combine/export data into one dashboard (free)\n- If you need a cross‑platform dashboard, export CSVs from each native analytics panel (or use free plan exports from the tools above) and combine them in Google Sheets + Looker Studio (Data Studio) to build a single report — no paid subscription required for basic dashboards. ([socialinsider.io](https://www.socialinsider.io/blog/social-media-analytics-tools/?utm_source=openai))\n\n5) Focus on a small set of KPIs (what to track)\n- Impressions/reach\n- Engagements (likes, comments, shares, saves)\n- Engagement rate (engagements ÷ impressions or followers)\n- Follower growth (net change)\n- Clicks to site / CTR\n- Conversions (signups, purchases) from social (via GA4 + UTM)\nTrack weekly for tactical decisions and do a monthly deep dive for trends and content performance.\n\n6) Quick setup checklist you can follow today\n- Convert profiles to Business/Creator and open each platform’s Insights.\n- Install GA4 on your site and create a UTM naming scheme (source=instagram, medium=social, campaign=name).\n- Use a link shortener (bit.ly or similar) when you need short, trackable links.\n- Pick one free cross‑platform tool (e.g., Buffer or Metricool) to try with your accounts.\n- Export one month of data and create a simple Looker Studio dashboard fed by Sheets.\n\n7) Important limits & next steps\n- Free tools often limit history, number of accounts, or depth of competitor/mention monitoring; for advanced cross‑platform historical analysis, sentiment, or listening you’ll likely need a paid plan later. Start small, document your KPIs and reporting cadence, then upgrade only if the ROI is clear. ([deliveredsocial.com](https://deliveredsocial.com/social-media-analytics-tools/?utm_source=openai))\n\nIf you want, I can:\n- Recommend 2–3 free tool combinations tailored to the specific platforms you use (e.g., Instagram + TikTok + website), or\n- Walk you step‑by‑step through making a GA4 + UTM + Looker Studio dashboard using your accounts (I’ll need which platforms and whether you have GA4 installed). Which would you like?"
+     }
+    ],
+    "role": "assistant"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "in_memory",
+  "reasoning": {
+   "context": "current_turn",
+   "effort": "medium",
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "store": true,
+  "temperature": 1.0,
+  "text": {
+   "format": {
+    "type": "text"
+   },
+   "verbosity": "medium"
+  },
+  "tool_choice": "required",
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "total_tokens": 0
+   },
+   "web_search": {
+    "num_requests": 1
+   }
+  },
+  "tools": [
+   {
+    "type": "web_search",
+    "return_token_budget": "default",
+    "search_content_types": [
+     "text"
+    ],
+    "search_context_size": "medium",
+    "user_location": {
+     "type": "approximate",
+     "city": null,
+     "country": "US",
+     "region": null,
+     "timezone": null
+    }
+   }
+  ],
+  "top_logprobs": 0,
+  "top_p": 1.0,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 8854,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    },
+    "cached_tokens": 3456
+   },
+   "output_tokens": 2202,
+   "output_tokens_details": {
+    "reasoning_tokens": 1280
+   },
+   "total_tokens": 11056
+  },
+  "user": null,
+  "metadata": {}
+ }
+}

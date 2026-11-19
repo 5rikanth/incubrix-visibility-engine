@@ -1,0 +1,79 @@
+{
+ "meta": {
+  "run_id": "day1",
+  "question_id": "q079",
+  "engine": "groq",
+  "market": "us",
+  "question": "ai voiceover for youtube shorts",
+  "checked_at": "2026-11-18T10:11:59+00:00",
+  "prompt": "ai voiceover for youtube shorts",
+  "location_setting": "none (no web access; model knowledge only; max_tokens=800)",
+  "model": "qwen/qwen3.8-27b"
+ },
+ "normalised": {
+  "location_setting": "none (no web access; model knowledge only; max_tokens=800)",
+  "model": "qwen/qwen3.8-27b",
+  "answer_text": "Here’s a guide to choosing free vs. paid AI voiceover tools for YouTube Shorts, along with tips for implementation.\n\n## Top AI Voiceover Tools\n\n### **Free / Freemium**\n1. **ElevenLabs (Free Tier)**  \n   - **Pros**: Most natural-sounding, 30+ minutes/month free, good emotion control.  \n   - **Cons**: Watermark on free exports, limited voices.  \n   - **Best for**: High-quality voiceovers where realism matters.\n\n2. **CapCut (Free)**  \n   - **Pros**: Built-in text-to-speech, no separate export step, integrated with video editing.  \n   - **Cons**: Fewer voice options, less customization.  \n   - **Best for**: Quick, seamless Shorts production.\n\n3. **Microsoft Edge TTS (Free via browser)**  \n   - **Pros**: High-quality neural voices, completely free, multiple languages.  \n   - **Cons**: No dedicated UI, requires using Edge browser or third-party sites (e.g., ttv.make).  \n   - **Best for**: Clean, professional-sounding audio without cost.\n\n4. **Google Cloud TTS (Free Tier)**  \n   - **Pros**: Natural neural voices, global language support.  \n   - **Cons**: Credit-based (4.6M chars/month free), setup complexity.  \n   - **Best for**: Developers or those comfortable with Google Cloud.\n\n### **Paid (Premium Quality)**\n1. **ElevenLabs (Paid)**  \n   - **Pros**: Clone your voice, ultra-natural, API access, no watermark.  \n   - **Pricing**: ~$5–25/month depending on usage.  \n   - **Best for**: Creators who want brand consistency and top quality.\n\n2. **Murf.ai**  \n   - **Pros**: 100+ voices, pitch/speed control, video sync.  \n   - **Pricing**: ~$19–99/month.  \n   - **Best for**: Marketing videos and multi-character narration.\n\n3. **Play.ht**  \n   - **Pros**: 800+ voices, AI cloning, high fidelity.  \n   - **Pricing**: ~$31–179/month.  \n   - **Best for**: Professional-grade content at scale.\n\n---\n\n## Quick Comparison\n\n| Tool | Free Tier | Voice Quality | Customization | Easiest for Shorts |\n|------|-----------|---------------|---------------|---------------------|\n| **ElevenLabs** | ✅ (30 min/mo) | ★★★★★ | ★★★★☆ | Medium |\n| **CapCut** | ✅ (Unlimited) | ★★★☆☆ | ★★☆☆☆ | ★★★★★ |\n| **Edge TTS** | ✅ (Unlimited) | ★★★★☆ | ★★☆☆☆ | Medium |\n| **Murf** | ❌ (Trial) | ★★★★☆ | ★★★★☆ | Medium |\n| **Play.ht** | ❌ (Trial) | ★★★★★ | ★★★★★ | Low |\n\n---\n\n## Workflow Tips for YouTube Shorts\n\n1. **Script First**: Write a tight, 30–60 second script. Shorts are fast-paced—keep it concise.\n2. **Generate Audio**: Use your chosen tool. For **ElevenLabs**, adjust stability/clarity for a more human feel. For **CapCut**, paste text directly over your video.\n3. **Edit Timing**: In CapCut, Premiere, or DaVinci Resolve, align voiceover with visuals. Use speed-ramping for punchy delivery.\n4. **Add Sound Effects & Music**: Layer whooshes, clicks, and trending audio underneath. Keep music volume at **10–20%** relative to voice.\n5. **Export**: Use **AAC or MP",
+  "citations": [],
+  "web_search_used": false,
+  "truncated": true
+ },
+ "score": {
+  "mentioned": false,
+  "cited": false,
+  "google_position": null,
+  "first_mention_rank": null,
+  "competitors": [
+   "Adobe Premiere",
+   "CapCut",
+   "DaVinci Resolve",
+   "ElevenLabs"
+  ],
+  "competitors_in_order": [
+   "ElevenLabs",
+   "CapCut",
+   "Adobe Premiere",
+   "DaVinci Resolve"
+  ],
+  "competitor_domains": [],
+  "cited_domains": [],
+  "answer_box_present": false,
+  "answer_box_domain": null,
+  "aio_present": false,
+  "aio_source_domains": [],
+  "score": 0
+ },
+ "response": {
+  "id": "chatcmpl-ce1e6410-92d3-4ba6-b4da-2632295a3854",
+  "object": "chat.completion",
+  "created": 1794996722,
+  "model": "qwen/qwen3.8-27b",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "Here’s a guide to choosing free vs. paid AI voiceover tools for YouTube Shorts, along with tips for implementation.\n\n## Top AI Voiceover Tools\n\n### **Free / Freemium**\n1. **ElevenLabs (Free Tier)**  \n   - **Pros**: Most natural-sounding, 30+ minutes/month free, good emotion control.  \n   - **Cons**: Watermark on free exports, limited voices.  \n   - **Best for**: High-quality voiceovers where realism matters.\n\n2. **CapCut (Free)**  \n   - **Pros**: Built-in text-to-speech, no separate export step, integrated with video editing.  \n   - **Cons**: Fewer voice options, less customization.  \n   - **Best for**: Quick, seamless Shorts production.\n\n3. **Microsoft Edge TTS (Free via browser)**  \n   - **Pros**: High-quality neural voices, completely free, multiple languages.  \n   - **Cons**: No dedicated UI, requires using Edge browser or third-party sites (e.g., ttv.make).  \n   - **Best for**: Clean, professional-sounding audio without cost.\n\n4. **Google Cloud TTS (Free Tier)**  \n   - **Pros**: Natural neural voices, global language support.  \n   - **Cons**: Credit-based (4.6M chars/month free), setup complexity.  \n   - **Best for**: Developers or those comfortable with Google Cloud.\n\n### **Paid (Premium Quality)**\n1. **ElevenLabs (Paid)**  \n   - **Pros**: Clone your voice, ultra-natural, API access, no watermark.  \n   - **Pricing**: ~$5–25/month depending on usage.  \n   - **Best for**: Creators who want brand consistency and top quality.\n\n2. **Murf.ai**  \n   - **Pros**: 100+ voices, pitch/speed control, video sync.  \n   - **Pricing**: ~$19–99/month.  \n   - **Best for**: Marketing videos and multi-character narration.\n\n3. **Play.ht**  \n   - **Pros**: 800+ voices, AI cloning, high fidelity.  \n   - **Pricing**: ~$31–179/month.  \n   - **Best for**: Professional-grade content at scale.\n\n---\n\n## Quick Comparison\n\n| Tool | Free Tier | Voice Quality | Customization | Easiest for Shorts |\n|------|-----------|---------------|---------------|---------------------|\n| **ElevenLabs** | ✅ (30 min/mo) | ★★★★★ | ★★★★☆ | Medium |\n| **CapCut** | ✅ (Unlimited) | ★★★☆☆ | ★★☆☆☆ | ★★★★★ |\n| **Edge TTS** | ✅ (Unlimited) | ★★★★☆ | ★★☆☆☆ | Medium |\n| **Murf** | ❌ (Trial) | ★★★★☆ | ★★★★☆ | Medium |\n| **Play.ht** | ❌ (Trial) | ★★★★★ | ★★★★★ | Low |\n\n---\n\n## Workflow Tips for YouTube Shorts\n\n1. **Script First**: Write a tight, 30–60 second script. Shorts are fast-paced—keep it concise.\n2. **Generate Audio**: Use your chosen tool. For **ElevenLabs**, adjust stability/clarity for a more human feel. For **CapCut**, paste text directly over your video.\n3. **Edit Timing**: In CapCut, Premiere, or DaVinci Resolve, align voiceover with visuals. Use speed-ramping for punchy delivery.\n4. **Add Sound Effects & Music**: Layer whooshes, clicks, and trending audio underneath. Keep music volume at **10–20%** relative to voice.\n5. **Export**: Use **AAC or MP"
+    },
+    "logprobs": null,
+    "finish_reason": "length"
+   }
+  ],
+  "usage": {
+   "queue_time": 0.048941754,
+   "prompt_tokens": 18,
+   "prompt_time": 0.001007726,
+   "completion_tokens": 800,
+   "completion_time": 1.669362452,
+   "total_tokens": 818,
+   "total_time": 1.670370178
+  },
+  "usage_breakdown": null,
+  "system_fingerprint": "fp_21e59ac2de",
+  "x_groq": {
+   "id": "req_01m7q28n06e6rs17vrhhx0720y",
+   "seed": 1541775833
+  },
+  "service_tier": "on_demand"
+ }
+}

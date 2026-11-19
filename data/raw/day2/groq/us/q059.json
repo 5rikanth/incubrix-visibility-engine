@@ -1,0 +1,79 @@
+{
+ "meta": {
+  "run_id": "day2",
+  "question_id": "q059",
+  "engine": "groq",
+  "market": "us",
+  "question": "Is there an app that automatically generates subtitles?",
+  "checked_at": "2026-11-19T03:43:26+00:00",
+  "prompt": "Is there an app that automatically generates subtitles?",
+  "location_setting": "none (no web access; model knowledge only; max_tokens=800)",
+  "model": "qwen/qwen3.8-27b"
+ },
+ "normalised": {
+  "location_setting": "none (no web access; model knowledge only; max_tokens=800)",
+  "model": "qwen/qwen3.8-27b",
+  "answer_text": "Yes, there are many apps and tools that automatically generate subtitles, using AI and speech recognition (ASR) technology. The best option depends on your specific needs (e.g., creating videos, captioning social media content, or accessibility).\n\nHere are some of the most popular and effective options:\n\n### 🎬 For Video Creators & Editors\n1. **Adobe Premiere Pro**  \n   - Built-in \"Speech to Text\" transcription feature.  \n   - Highly accurate, especially with recent AI updates.  \n   - Allows easy editing of subtitles directly on the timeline.\n\n2. **Final Cut Pro (macOS)**  \n   - Uses Apple’s speech recognition to auto-generate subtitles.  \n   - Integrates seamlessly into Apple’s ecosystem.\n\n3. **CapCut** (Free, Mobile & Desktop)  \n   - Extremely popular for TikTok/Instagram/YouTube Shorts.  \n   - One-click auto-captions with stylish templates.  \n   - Works well in multiple languages (including English, Chinese, Spanish, etc.).\n\n4. **Descript**  \n   - Treats video editing like text editing.  \n   - Transcribes speech into text; edit the text to edit the video.  \n   - Includes auto-captioning and can export SRT/VTT files.\n\n5. **Vidyard / Wistia**  \n   - Add auto-captions to hosted videos for web use.\n\n### 📱 For Social Media & Quick Use\n- **CapCut** (as above) — Best for short-form content.\n- **InShot** — Offers basic auto-captioning.\n- **VN Video Editor** — Free tool with timeline-based captioning and auto-transcription.\n\n### ♿ For Accessibility & Language Translation\n1. **YouTube**  \n   - Auto-generates subtitles for uploaded videos (experimental but improving).  \n   - Also provides real-time auto-captions for live streams.\n\n2. **Microsoft Word / Excel**  \n   - If you have audio files, Word can transcribe them into text (which you can format as subtitles).\n\n3. **Whisper (by OpenAI)**  \n   - An open-source AI model that can be run locally or via API.  \n   - Extremely accurate multilingual transcription.  \n   - Many third-party apps (like **MacWhisper**, **Buzz**, or **Subtitle Edit**) integrate Whisper for local, private processing.\n\n4. **Otter.ai**  \n   - Real-time transcription for meetings and calls.  \n   - Can export to subtitle formats (SRT/VTT).\n\n5. **Speech Texter / Subtitle Edit** (Desktop, Free)  \n   - Subtitle Edit is a powerful free tool that uses local or online ASR (including Whisper) to generate and refine subtitles.\n\n### 💡 Tips for Best Results\n- **Use high-quality audio**: Clear audio improves accuracy significantly.\n- **Edit the draft**: Auto-generated subtitles aren’t perfect. Always review for:\n  - Punctuation\n  - Speaker attribution\n  - Proper nouns and technical terms\n- **Export in standard formats**: Most platforms accept **.srt** or **.vtt** files.\n\n### ✅ Recommendation by Use Case\n| Use Case | Best App |\n|----------|----------|\n| Professional video editing | **Adobe Premiere Pro** or **DaVinci Resolve** |\n| Social media (TikTok/Reels) | **CapCut** |\n| Free & local/private processing | **Whisper** + **Subtitle Edit** or **MacWhisper** |\n| Quick transcription & editing | **Descript** |\n| Web video hosting | **YouTube** or **Vidyard** |\n\nLet me know your specific platform (e.g., YouTube, Instagram, local video file) and I can give a more tailored recommendation!",
+  "citations": [],
+  "web_search_used": false,
+  "truncated": false
+ },
+ "score": {
+  "mentioned": false,
+  "cited": false,
+  "google_position": null,
+  "first_mention_rank": null,
+  "competitors": [
+   "Adobe Premiere",
+   "CapCut",
+   "DaVinci Resolve",
+   "Descript"
+  ],
+  "competitors_in_order": [
+   "Adobe Premiere",
+   "CapCut",
+   "Descript",
+   "DaVinci Resolve"
+  ],
+  "competitor_domains": [],
+  "cited_domains": [],
+  "answer_box_present": false,
+  "answer_box_domain": null,
+  "aio_present": false,
+  "aio_source_domains": [],
+  "score": 0
+ },
+ "response": {
+  "id": "chatcmpl-82384077-4430-4254-85c3-7b7e8dd537db",
+  "object": "chat.completion",
+  "created": 1795059809,
+  "model": "qwen/qwen3.8-27b",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "Yes, there are many apps and tools that automatically generate subtitles, using AI and speech recognition (ASR) technology. The best option depends on your specific needs (e.g., creating videos, captioning social media content, or accessibility).\n\nHere are some of the most popular and effective options:\n\n### 🎬 For Video Creators & Editors\n1. **Adobe Premiere Pro**  \n   - Built-in \"Speech to Text\" transcription feature.  \n   - Highly accurate, especially with recent AI updates.  \n   - Allows easy editing of subtitles directly on the timeline.\n\n2. **Final Cut Pro (macOS)**  \n   - Uses Apple’s speech recognition to auto-generate subtitles.  \n   - Integrates seamlessly into Apple’s ecosystem.\n\n3. **CapCut** (Free, Mobile & Desktop)  \n   - Extremely popular for TikTok/Instagram/YouTube Shorts.  \n   - One-click auto-captions with stylish templates.  \n   - Works well in multiple languages (including English, Chinese, Spanish, etc.).\n\n4. **Descript**  \n   - Treats video editing like text editing.  \n   - Transcribes speech into text; edit the text to edit the video.  \n   - Includes auto-captioning and can export SRT/VTT files.\n\n5. **Vidyard / Wistia**  \n   - Add auto-captions to hosted videos for web use.\n\n### 📱 For Social Media & Quick Use\n- **CapCut** (as above) — Best for short-form content.\n- **InShot** — Offers basic auto-captioning.\n- **VN Video Editor** — Free tool with timeline-based captioning and auto-transcription.\n\n### ♿ For Accessibility & Language Translation\n1. **YouTube**  \n   - Auto-generates subtitles for uploaded videos (experimental but improving).  \n   - Also provides real-time auto-captions for live streams.\n\n2. **Microsoft Word / Excel**  \n   - If you have audio files, Word can transcribe them into text (which you can format as subtitles).\n\n3. **Whisper (by OpenAI)**  \n   - An open-source AI model that can be run locally or via API.  \n   - Extremely accurate multilingual transcription.  \n   - Many third-party apps (like **MacWhisper**, **Buzz**, or **Subtitle Edit**) integrate Whisper for local, private processing.\n\n4. **Otter.ai**  \n   - Real-time transcription for meetings and calls.  \n   - Can export to subtitle formats (SRT/VTT).\n\n5. **Speech Texter / Subtitle Edit** (Desktop, Free)  \n   - Subtitle Edit is a powerful free tool that uses local or online ASR (including Whisper) to generate and refine subtitles.\n\n### 💡 Tips for Best Results\n- **Use high-quality audio**: Clear audio improves accuracy significantly.\n- **Edit the draft**: Auto-generated subtitles aren’t perfect. Always review for:\n  - Punctuation\n  - Speaker attribution\n  - Proper nouns and technical terms\n- **Export in standard formats**: Most platforms accept **.srt** or **.vtt** files.\n\n### ✅ Recommendation by Use Case\n| Use Case | Best App |\n|----------|----------|\n| Professional video editing | **Adobe Premiere Pro** or **DaVinci Resolve** |\n| Social media (TikTok/Reels) | **CapCut** |\n| Free & local/private processing | **Whisper** + **Subtitle Edit** or **MacWhisper** |\n| Quick transcription & editing | **Descript** |\n| Web video hosting | **YouTube** or **Vidyard** |\n\nLet me know your specific platform (e.g., YouTube, Instagram, local video file) and I can give a more tailored recommendation!"
+    },
+    "logprobs": null,
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "queue_time": 0.047764231,
+   "prompt_tokens": 21,
+   "prompt_time": 0.001227389,
+   "completion_tokens": 793,
+   "completion_time": 1.5483318480000001,
+   "total_tokens": 814,
+   "total_time": 1.549559237
+  },
+  "usage_breakdown": null,
+  "system_fingerprint": "fp_424cb89518",
+  "x_groq": {
+   "id": "req_01m7rydxr2e13b9gf5byne53g6",
+   "seed": 120933271
+  },
+  "service_tier": "on_demand"
+ }
+}

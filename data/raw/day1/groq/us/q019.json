@@ -1,0 +1,79 @@
+{
+ "meta": {
+  "run_id": "day1",
+  "question_id": "q019",
+  "engine": "groq",
+  "market": "us",
+  "question": "How do YouTubers add captions to their videos?",
+  "checked_at": "2026-11-18T09:21:59+00:00",
+  "prompt": "How do YouTubers add captions to their videos?",
+  "location_setting": "none (no web access; model knowledge only; max_tokens=800)",
+  "model": "qwen/qwen3.8-27b"
+ },
+ "normalised": {
+  "location_setting": "none (no web access; model knowledge only; max_tokens=800)",
+  "model": "qwen/qwen3.8-27b",
+  "answer_text": "Adding captions to YouTube videos is a crucial part of maximizing reach, accessibility, and searchability. YouTubers typically use a mix of **automated tools** and **manual editing**, sometimes aided by third-party software. Here’s a comprehensive breakdown of how they do it:\n\n### 1. YouTube’s Built-in Auto-Captioning (The Starting Point)\nWhen you upload a video, YouTube automatically generates captions using its speech-to-engine AI. This is the most common **first step** for YouTubers because:\n- It’s free and instant.\n- It provides a surprisingly accurate baseline for clear audio.\n- YouTubers can then **edit** these auto-generated captions directly in the YouTube Studio.\n\n#### How to Edit Auto-Captions:\n1. Go to **YouTube Studio** → **Subtitles**.\n2. Select the language of the video.\n3. Click the **pencil icon** (or “Expand” button) to view the text.\n4. Manual corrections: Fix errors in names, jargon, or punctuation.\n5. Adjust timing if words appear too early or late.\n\n### 2. Third-Party Captioning Tools (For Pro Look or Bulk Editing)\nMany creators prefer professional-looking **burned-in captions** (where text is permanently part of the video file) or dynamic on-screen text for engagement. For this, they use specialized software that either:\n- Imports YouTube’s auto-captions and allows easy styling.\n- Generates captions from audio files with high accuracy.\n- Offers templates for viral-style, “Jimmy Kimmel” or “MrBeast”-style animated captions.\n\nPopular tools include:\n| Tool | Best For | Key Features |\n|------|----------|--------------|\n| **CapCut** | Free, mobile & desktop | Auto-captions with trendy templates, easy export. Very popular with virial creators. |\n| **Descript** | Podcasts & talking heads | Edit video by editing text. Transcription is highly accurate. Great for workflow efficiency. |\n| **Adobe Premiere Pro** | Professional editing | Manual subtitle creation with full control over design, animation, and timing. |\n| **Veed.io** | Web-based | Browser-based, good for quick fixes and multi-language support. |\n| **Subtitle Edit** | Free, advanced users | Open-source, powerful for SRT/ASS file creation and timing adjustments. |\n\n### 3. Burning In Captions vs. Metadata Captions\nYouTubers decide between two types based on their goals:\n\n#### A. Metadata Captions (Enabled/Disabled by Viewer)\n- **How it works:** Captions are uploaded as a separate file (SRT, SBV, VTT) and attached to the video in YouTube Studio.\n- **Pros:** \n  - Accessible (viewers can turn them on/off).\n  - Helps YouTube’s algorithm understand content better.\n  - Available in multiple languages easily.\n- **Cons:** \n  - Not always visible to casual viewers who don’t know how to enable them.\n  - Limited customization (YouTube’s default caption style).\n- **How to Upload:**\n  1. Create an `.srt` file using any captioning tool.\n  2. In YouTube Studio → Subtitles → **Upload file** → Select your `.srt` file.\n  3. Preview and publish.\n\n#### B. Burned-In Captions (Hardcoded)\n- **How it works:** Captions are rendered directly into the video pixels during video editing.\n- **Pros:** \n  - Visible at all times (great for mobile viewers watching without sound).\n  - Full creative control (fonts, colors, animations, pop-ups).\n  - Increases viewer retention significantly (proven by many creators",
+  "citations": [],
+  "web_search_used": false,
+  "truncated": true
+ },
+ "score": {
+  "mentioned": false,
+  "cited": false,
+  "google_position": null,
+  "first_mention_rank": null,
+  "competitors": [
+   "Adobe Premiere",
+   "CapCut",
+   "Descript",
+   "VEED"
+  ],
+  "competitors_in_order": [
+   "CapCut",
+   "Descript",
+   "Adobe Premiere",
+   "VEED"
+  ],
+  "competitor_domains": [],
+  "cited_domains": [],
+  "answer_box_present": false,
+  "answer_box_domain": null,
+  "aio_present": false,
+  "aio_source_domains": [],
+  "score": 0
+ },
+ "response": {
+  "id": "chatcmpl-b29d5f40-9125-4793-b7a5-08fa958803f5",
+  "object": "chat.completion",
+  "created": 1794993722,
+  "model": "qwen/qwen3.8-27b",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "Adding captions to YouTube videos is a crucial part of maximizing reach, accessibility, and searchability. YouTubers typically use a mix of **automated tools** and **manual editing**, sometimes aided by third-party software. Here’s a comprehensive breakdown of how they do it:\n\n### 1. YouTube’s Built-in Auto-Captioning (The Starting Point)\nWhen you upload a video, YouTube automatically generates captions using its speech-to-engine AI. This is the most common **first step** for YouTubers because:\n- It’s free and instant.\n- It provides a surprisingly accurate baseline for clear audio.\n- YouTubers can then **edit** these auto-generated captions directly in the YouTube Studio.\n\n#### How to Edit Auto-Captions:\n1. Go to **YouTube Studio** → **Subtitles**.\n2. Select the language of the video.\n3. Click the **pencil icon** (or “Expand” button) to view the text.\n4. Manual corrections: Fix errors in names, jargon, or punctuation.\n5. Adjust timing if words appear too early or late.\n\n### 2. Third-Party Captioning Tools (For Pro Look or Bulk Editing)\nMany creators prefer professional-looking **burned-in captions** (where text is permanently part of the video file) or dynamic on-screen text for engagement. For this, they use specialized software that either:\n- Imports YouTube’s auto-captions and allows easy styling.\n- Generates captions from audio files with high accuracy.\n- Offers templates for viral-style, “Jimmy Kimmel” or “MrBeast”-style animated captions.\n\nPopular tools include:\n| Tool | Best For | Key Features |\n|------|----------|--------------|\n| **CapCut** | Free, mobile & desktop | Auto-captions with trendy templates, easy export. Very popular with virial creators. |\n| **Descript** | Podcasts & talking heads | Edit video by editing text. Transcription is highly accurate. Great for workflow efficiency. |\n| **Adobe Premiere Pro** | Professional editing | Manual subtitle creation with full control over design, animation, and timing. |\n| **Veed.io** | Web-based | Browser-based, good for quick fixes and multi-language support. |\n| **Subtitle Edit** | Free, advanced users | Open-source, powerful for SRT/ASS file creation and timing adjustments. |\n\n### 3. Burning In Captions vs. Metadata Captions\nYouTubers decide between two types based on their goals:\n\n#### A. Metadata Captions (Enabled/Disabled by Viewer)\n- **How it works:** Captions are uploaded as a separate file (SRT, SBV, VTT) and attached to the video in YouTube Studio.\n- **Pros:** \n  - Accessible (viewers can turn them on/off).\n  - Helps YouTube’s algorithm understand content better.\n  - Available in multiple languages easily.\n- **Cons:** \n  - Not always visible to casual viewers who don’t know how to enable them.\n  - Limited customization (YouTube’s default caption style).\n- **How to Upload:**\n  1. Create an `.srt` file using any captioning tool.\n  2. In YouTube Studio → Subtitles → **Upload file** → Select your `.srt` file.\n  3. Preview and publish.\n\n#### B. Burned-In Captions (Hardcoded)\n- **How it works:** Captions are rendered directly into the video pixels during video editing.\n- **Pros:** \n  - Visible at all times (great for mobile viewers watching without sound).\n  - Full creative control (fonts, colors, animations, pop-ups).\n  - Increases viewer retention significantly (proven by many creators"
+    },
+    "logprobs": null,
+    "finish_reason": "length"
+   }
+  ],
+  "usage": {
+   "queue_time": 0.306018477,
+   "prompt_tokens": 24,
+   "prompt_time": 0.001811102,
+   "completion_tokens": 800,
+   "completion_time": 1.770245144,
+   "total_tokens": 824,
+   "total_time": 1.772056246
+  },
+  "usage_breakdown": null,
+  "system_fingerprint": "fp_a1293f40b5",
+  "x_groq": {
+   "id": "req_01m7pzd37kee78cn35r8yzxw33",
+   "seed": 287521014
+  },
+  "service_tier": "on_demand"
+ }
+}

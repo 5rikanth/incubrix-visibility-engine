@@ -1,0 +1,79 @@
+{
+ "meta": {
+  "run_id": "day1",
+  "question_id": "q029",
+  "engine": "groq",
+  "market": "us",
+  "question": "How do you add captions to a video?",
+  "checked_at": "2026-11-18T09:30:19+00:00",
+  "prompt": "How do you add captions to a video?",
+  "location_setting": "none (no web access; model knowledge only; max_tokens=800)",
+  "model": "qwen/qwen3.8-27b"
+ },
+ "normalised": {
+  "location_setting": "none (no web access; model knowledge only; max_tokens=800)",
+  "model": "qwen/qwen3.8-27b",
+  "answer_text": "Adding captions to a video is a great way to improve accessibility, engagement, and for viewers who watch with the sound off. The method you choose depends on your **editing software**, **platform**, and whether you want **manual** or **automatic** transcription.\n\nHere’s a comprehensive guide broken down by popular tools and methods:\n\n### 1. Using Video Editing Software (Most Control)\n\n#### 🎬 **Adobe Premiere Pro / After Effects**\n- **Auto Transcript**: In Premiere Pro, go to `Window > Text > Transcript`. It will auto-generate captions from the audio. You can edit them and then click \"Create Captions\" to burn them in or export as an SRT file.\n- **Manual**: Create a text layer, type your caption, and animate it manually.\n\n#### 🎬 **DaVinci Resolve (Free & Pro)**\n1. Go to the **Edit** page.\n2. Open the **Fairlight** page (audio) or use the **Text** tool.\n3. In newer versions, you can use **Auto Captions**:\n   - Right-click on a clip in the timeline > `Add > Auto Captions`.\n   - Choose a language. DaVinci will generate captions that you can edit in the **Subtitle** track.\n   - Style them in the **Inspector** panel.\n\n#### 🎬 **Final Cut Pro (Mac)**\n1. Go to `File > New > Captions`.\n2. Import your video.\n3. Use `Edit > Generate Captions` for auto-transcription.\n4. Edit the text in the **Audio > Captions** lane in the timeline.\n5. Customize style via the **Captions** settings in the inspector.\n\n#### 🎬 **CapCut (Desktop & Mobile – Great for Social Media)**\n1. Import your video.\n2. Go to **Text > Auto Captions**.\n3. Select the language and click **Generate**.\n4. Edit any misheard words.\n5. Customize font, color, background, and animation.\n6. Export the video.\n\n#### 🎬 **iMovie (Mac/iOS)**\n1. Go to `Window > Captions` (or use the caption button in the toolbar).\n2. Type captions manually as they appear.\n3. Adjust start/end times for each caption.\n\n---\n\n### 2. Using Power Tools (Quick & Fast)\n\n#### ⚡ **YouTube Studio (Auto-Generated)**\n1. Upload your video to YouTube.\n2. YouTube will **automatically generate** captions in many languages.\n3. Go to `Detail & Elements > Subtitles`.\n4. Click **Transcript** to review and **edit** any errors.\n5. You can change the full title, description, and caption style here.\n\n#### ⚡ **Vimeo**\n1. Upload your video.\n2. Go to the **Captions & Transcripts** tab.\n3. Allow auto-transcription or upload an SRT file.\n4. Edit the transcript before publishing.\n\n#### ⚡ **Facebook/Instagram/TikTok**\n- **Auto-Captions**: All platforms offer auto-captioning during upload.\n- **TikTok**: Go to `Text > Captions > Auto-captions` in the editor before posting.\n- **Instagram**: No built-in editor, but you can use a tool like CapCut or Captions.ai to add burned-in captions before uploading.\n\n---\n\n### 3. Dedicated Captioning Tools (Professional & Batch Processing)\n\n| Tool | Best For | Key Features |\n|------|----------|--------------|\n| **Captions.ai** | Fast, high-accuracy auto-captions | Desktop app; adds styled, animated captions; supports many",
+  "citations": [],
+  "web_search_used": false,
+  "truncated": true
+ },
+ "score": {
+  "mentioned": false,
+  "cited": false,
+  "google_position": null,
+  "first_mention_rank": null,
+  "competitors": [
+   "Adobe Premiere",
+   "CapCut",
+   "Captions",
+   "DaVinci Resolve"
+  ],
+  "competitors_in_order": [
+   "Adobe Premiere",
+   "DaVinci Resolve",
+   "CapCut",
+   "Captions"
+  ],
+  "competitor_domains": [],
+  "cited_domains": [],
+  "answer_box_present": false,
+  "answer_box_domain": null,
+  "aio_present": false,
+  "aio_source_domains": [],
+  "score": 0
+ },
+ "response": {
+  "id": "chatcmpl-2f3f3b81-29dc-44fa-a265-7f9dc7039826",
+  "object": "chat.completion",
+  "created": 1794994222,
+  "model": "qwen/qwen3.8-27b",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "Adding captions to a video is a great way to improve accessibility, engagement, and for viewers who watch with the sound off. The method you choose depends on your **editing software**, **platform**, and whether you want **manual** or **automatic** transcription.\n\nHere’s a comprehensive guide broken down by popular tools and methods:\n\n### 1. Using Video Editing Software (Most Control)\n\n#### 🎬 **Adobe Premiere Pro / After Effects**\n- **Auto Transcript**: In Premiere Pro, go to `Window > Text > Transcript`. It will auto-generate captions from the audio. You can edit them and then click \"Create Captions\" to burn them in or export as an SRT file.\n- **Manual**: Create a text layer, type your caption, and animate it manually.\n\n#### 🎬 **DaVinci Resolve (Free & Pro)**\n1. Go to the **Edit** page.\n2. Open the **Fairlight** page (audio) or use the **Text** tool.\n3. In newer versions, you can use **Auto Captions**:\n   - Right-click on a clip in the timeline > `Add > Auto Captions`.\n   - Choose a language. DaVinci will generate captions that you can edit in the **Subtitle** track.\n   - Style them in the **Inspector** panel.\n\n#### 🎬 **Final Cut Pro (Mac)**\n1. Go to `File > New > Captions`.\n2. Import your video.\n3. Use `Edit > Generate Captions` for auto-transcription.\n4. Edit the text in the **Audio > Captions** lane in the timeline.\n5. Customize style via the **Captions** settings in the inspector.\n\n#### 🎬 **CapCut (Desktop & Mobile – Great for Social Media)**\n1. Import your video.\n2. Go to **Text > Auto Captions**.\n3. Select the language and click **Generate**.\n4. Edit any misheard words.\n5. Customize font, color, background, and animation.\n6. Export the video.\n\n#### 🎬 **iMovie (Mac/iOS)**\n1. Go to `Window > Captions` (or use the caption button in the toolbar).\n2. Type captions manually as they appear.\n3. Adjust start/end times for each caption.\n\n---\n\n### 2. Using Power Tools (Quick & Fast)\n\n#### ⚡ **YouTube Studio (Auto-Generated)**\n1. Upload your video to YouTube.\n2. YouTube will **automatically generate** captions in many languages.\n3. Go to `Detail & Elements > Subtitles`.\n4. Click **Transcript** to review and **edit** any errors.\n5. You can change the full title, description, and caption style here.\n\n#### ⚡ **Vimeo**\n1. Upload your video.\n2. Go to the **Captions & Transcripts** tab.\n3. Allow auto-transcription or upload an SRT file.\n4. Edit the transcript before publishing.\n\n#### ⚡ **Facebook/Instagram/TikTok**\n- **Auto-Captions**: All platforms offer auto-captioning during upload.\n- **TikTok**: Go to `Text > Captions > Auto-captions` in the editor before posting.\n- **Instagram**: No built-in editor, but you can use a tool like CapCut or Captions.ai to add burned-in captions before uploading.\n\n---\n\n### 3. Dedicated Captioning Tools (Professional & Batch Processing)\n\n| Tool | Best For | Key Features |\n|------|----------|--------------|\n| **Captions.ai** | Fast, high-accuracy auto-captions | Desktop app; adds styled, animated captions; supports many"
+    },
+    "logprobs": null,
+    "finish_reason": "length"
+   }
+  ],
+  "usage": {
+   "queue_time": 0.350434448,
+   "prompt_tokens": 21,
+   "prompt_time": 0.001711431,
+   "completion_tokens": 800,
+   "completion_time": 1.665232466,
+   "total_tokens": 821,
+   "total_time": 1.666943897
+  },
+  "usage_breakdown": null,
+  "system_fingerprint": "fp_424cb89518",
+  "x_groq": {
+   "id": "req_01m7pzwbhhepevxy350x769wta",
+   "seed": 913753596
+  },
+  "service_tier": "on_demand"
+ }
+}

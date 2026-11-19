@@ -1,0 +1,241 @@
+{
+ "meta": {
+  "run_id": "day2",
+  "question_id": "q064",
+  "engine": "claude",
+  "market": "us",
+  "question": "Can ChatGPT convert text-to-video?",
+  "checked_at": "2026-11-19T02:45:36+00:00",
+  "prompt": "Can ChatGPT convert text-to-video?",
+  "location_setting": "user_location.country=US, tool_choice=any (search required)",
+  "model": "claude-haiku-5-5"
+ },
+ "normalised": {
+  "location_setting": "user_location.country=US, tool_choice=any (search required)",
+  "model": "claude-haiku-5-5",
+  "answer_text": "No, ChatGPT can't turn text into video on its own right now. It can help you prepare a video, but a separate tool has to render it.\n\nOpenAI's text-to-video model, Sora, was briefly open to ChatGPT subscribers in late 2025. Reports say OpenAI has since discontinued it: the app and website closed in April 2026, and the API ended in September 2026. One source says the planned Sora integration inside the main ChatGPT chat window was never released. A Terabox page describes Sora as a sidebar tool for Plus and Pro users, but that conflicts with the other sources, so I'd discount it.\n\nWhat ChatGPT can still do is write the script, captions, and prompts. You'd then feed those into a dedicated video generator or a video-editing tool. Some sources also point to third-party plugins that take a ChatGPT script and produce a video, but I didn't verify their current availability.",
+  "citations": [
+   {
+    "url": "https://opencanviz.com/blog/best-chatgpt-video-generators-and-what-they-actually-do",
+    "title": "Best ChatGPT Video Generators (and What They Actually Do)",
+    "domain": "opencanviz.com"
+   }
+  ],
+  "sources_consulted": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Sora_(text-to-video_model)",
+    "title": "Sora (text-to-video model)",
+    "domain": "en.wikipedia.org"
+   },
+   {
+    "url": "https://scrimba.com/articles/can-chatgpt-make-videos-2026/",
+    "title": "Can ChatGPT Make Videos Now That Sora Is Gone? [2026]",
+    "domain": "scrimba.com"
+   },
+   {
+    "url": "https://pictory.ai/blog/can-chatgpt-make-videos",
+    "title": "Can ChatGPT Make Videos in 2026? The Honest Answer",
+    "domain": "pictory.ai"
+   },
+   {
+    "url": "https://sora.chatgpt.com/sunset",
+    "title": "Sora - ChatGPT",
+    "domain": "sora.chatgpt.com"
+   },
+   {
+    "url": "https://insights.terabox.com/hub/how-to-access-and-use-sora-video-generation-inside-chatgpt",
+    "title": "Access Sora Video in ChatGPT (2026)",
+    "domain": "insights.terabox.com"
+   },
+   {
+    "url": "https://screenapp.io/blog/can-chatgpt-create-videos",
+    "title": "Can ChatGPT Create Videos? What Works Now That Sora Is Gone",
+    "domain": "screenapp.io"
+   },
+   {
+    "url": "https://sovra.video/blog/sora-chatgpt-integration",
+    "title": "Sora in ChatGPT — What Happened and Where to Go Now",
+    "domain": "sovra.video"
+   },
+   {
+    "url": "https://opencanviz.com/blog/best-chatgpt-video-generators-and-what-they-actually-do",
+    "title": "Best ChatGPT Video Generators (and What They Actually Do)",
+    "domain": "opencanviz.com"
+   },
+   {
+    "url": "https://alternativeto.net/news/2024/12/openai-has-officially-launched-sora-its-advanced-text-to-video-ai-model-for-chatgpt-users",
+    "title": "OpenAI has officially launched Sora, its advanced text-to-video AI model for ChatGPT users",
+    "domain": "alternativeto.net"
+   },
+   {
+    "url": "https://www.marketscreener.com/quote/stock/ALPHABET-INC-24203373/news/OpenAI-releases-text-to-video-model-Sora-for-ChatGPT-Plus-and-Pro-users-48554280/",
+    "title": "OpenAI releases text to video model Sora for ChatGPT Plus and Pro users 48554280",
+    "domain": "marketscreener.com"
+   }
+  ],
+  "web_search_used": true
+ },
+ "score": {
+  "mentioned": false,
+  "cited": false,
+  "google_position": null,
+  "first_mention_rank": null,
+  "competitors": [],
+  "competitors_in_order": [],
+  "competitor_domains": [],
+  "cited_domains": [
+   "opencanviz.com"
+  ],
+  "answer_box_present": false,
+  "answer_box_domain": null,
+  "aio_present": false,
+  "aio_source_domains": [],
+  "score": 0
+ },
+ "response": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011ChBX9c6wh4SgpafSSorGD",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "server_tool_use",
+    "id": "srvtoolu_01YGTMQqEPPh8CYN3o4ix6dm",
+    "name": "web_search",
+    "input": {
+     "query": "ChatGPT text-to-video Sora availability"
+    }
+   },
+   {
+    "type": "web_search_tool_result",
+    "tool_use_id": "srvtoolu_01YGTMQqEPPh8CYN3o4ix6dm",
+    "content": [
+     {
+      "type": "web_search_result",
+      "title": "Sora (text-to-video model)",
+      "url": "https://en.wikipedia.org/wiki/Sora_(text-to-video_model)",
+      "encrypted_content": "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",
+      "page_age": null
+     },
+     {
+      "type": "web_search_result",
+      "title": "Can ChatGPT Make Videos Now That Sora Is Gone? [2026]",
+      "url": "https://scrimba.com/articles/can-chatgpt-make-videos-2026/",
+      "encrypted_content": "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",
+      "page_age": "51 days ago"
+     },
+     {
+      "type": "web_search_result",
+      "title": "Can ChatGPT Make Videos in 2026? The Honest Answer",
+      "url": "https://pictory.ai/blog/can-chatgpt-make-videos",
+      "encrypted_content": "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",
+      "page_age": "50 days ago"
+     },
+     {
+      "type": "web_search_result",
+      "title": "Sora - ChatGPT",
+      "url": "https://sora.chatgpt.com/sunset",
+      "encrypted_content": "EtIDCioIFhgCIiRiMjZiZmU3NS1iZTU5LTQxZDctYTE0Yi1lNDNhMzAwNWM2MTkSDAAUpvg5BBhWyFEBrxoMhemUbXmeOMtJsDXYIjBG58RTjDF8GPMAe8OxFUGSw0GoQYrVrh9R7X6CYTBvgXadPxPmLWohIxNDHCzPQk0q1QIUMQ/+ONGioXN3ODIDECJLbrw2fXT4vdI0pJXUy3CNgqIqSU/z7bfOtbQERopIe2e9fmsKb3BzmU/31gOmv+QMd36/2T48oztMYdBMMdA5O37aAJpIn/PuMpvAuzbYB+NmUUsf3lyC4OXx+lBYQY2VxoPbrQNm/knhxDTtVWh9sr5Ys/ZNUjNXoq4idCINE5KgxKFTr72+FjXGe8nRZ/0YD560swjNp4rcuk40KeTpVA+67kdkb5lK6SwwSR5lrVaMfBcGCJMzeguVhnRmJyZ8/uScNJStwKGvBxu3iYq1IHb6lFB+P50lONwnbjl6EhlmBUXPhUBN5zdUcgttdzm8ps8uN2qYHHZkNx16p/HdNQVr4Dfl//CCLm72WatdsGSxLh54FGuYH+dE0kuOTt6UKKskvxgS+4aDEb6ccTQfpjf+kuz99hVChnDkcj2s2fzbwq509BgD",
+      "page_age": null
+     },
+     {
+      "type": "web_search_result",
+      "title": "Access Sora Video in ChatGPT (2026)",
+      "url": "https://insights.terabox.com/hub/how-to-access-and-use-sora-video-generation-inside-chatgpt",
+      "encrypted_content": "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",
+      "page_age": null
+     },
+     {
+      "type": "web_search_result",
+      "title": "Can ChatGPT Create Videos? What Works Now That Sora Is Gone",
+      "url": "https://screenapp.io/blog/can-chatgpt-create-videos",
+      "encrypted_content": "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",
+      "page_age": "63 days ago"
+     },
+     {
+      "type": "web_search_result",
+      "title": "Sora in ChatGPT — What Happened and Where to Go Now",
+      "url": "https://sovra.video/blog/sora-chatgpt-integration",
+      "encrypted_content": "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",
+      "page_age": "291 days ago"
+     },
+     {
+      "type": "web_search_result",
+      "title": "Best ChatGPT Video Generators (and What They Actually Do)",
+      "url": "https://opencanviz.com/blog/best-chatgpt-video-generators-and-what-they-actually-do",
+      "encrypted_content": "EtELCioIFhgCIiRiMjZiZmU3NS1iZTU5LTQxZDctYTE0Yi1lNDNhMzAwNWM2MTkSDI3eTRkkLX1sVdRxgRoMVQc7DGNMpKWbDjN+IjBUmLxKtq5e0V3tydRYLythe7D/2MVL0nQ+Zx13oUkugduVwXKOQbgTk5nGSt2zmVQq1Apc6sqsQyNqCHKWKsXCANnT9pb9x507UWZ2880Z/8iroKCb2X1Ji6wx04OeHtDeBDQM5DM+I0umtMbcYTioYWG/juZowr3D2zj8wnEepLbHK87B6BlPpDJ6GrOywZsB8+9tPfObC0CVTCACRtD11dOJ8H+ROSQQ92AdVaHJq2H9VhRQ1Q/ZZ893bU6ij/oxt/bM/m5L6M/Vtb0zHXKxS2NDC0ppiZkU8jt7i0aVEefZ0Sm1NIe9n8fHq4dSiwJsKoGThxD7jyNoRouGF/q/fp/Zu2+8DAbGO1rRBjykwVCjdr9zCJvRRsKRcBrzULZrizHP73SDzQjBcoIVIRfFYJH9lkP58YJ5LSk4tQ+OKEjeoAS/1IsE9HMAW9WEuIqVGEn4i4IIVrdTQ/+VmgUSfJp55xmXPQROuGfvrpCFvxQ2ppoCL9fV0JAvltb4VWpiint+RtNi6OsVsIJt87d5AMJkA//KXCFY18fFznK30JbSn6ktO3jMMioQjysEPdd2U3pxcJbKms3YwYNiVfNAKoHJSUjcSnvmIvjcPDG9u4iLhWAhQcC0ilbt0wmfLGt8b7IwJxHyhvltyaFmFSqglO5K7axrKs0TO5BCA6t/7x0ADrRtFSKGvukBZfsct54EryClhRR2AxBwWR3fZptsTlikycKZhw+gMt1HnhtdbIGkgehm2eHfEqU0/3+gfUtJLbr1Pn+Q4QmDWh5K7AdO8yJUbuuhf7QmEYesq6tr3UgOW6fIcsh2PAPSRLvhTH1BgdDH+Ye73Eb4SehQFH9feeIvbvgaXWyaZ7Sor8qdn3/OHxYXw4qbPPoIvQU2bssA5eVW99W/hr5YsKhT/zt7YobMPw94hvkv2fLAGb+Gnvd7DJx6SJZpbFvzY/wy9npGMQdKIAUIvcKiLLr84vlMFrHMH1USludPCAROEUQFg7O6YRWwYssdbgQTJRVk61Wla1y7eQeowFNQ5T8dHouZXSYoYYlExe0+8ZimpNDy5kE408GblIuSVY/+bC8+ROKteaHNd78OLAoz0avuP1c31+3GfNMOGyCovtihI84axxIqnCxYxnsmYgTsu2nwP8ralsbfw/CnRvDiS6Q72vXEXApUoaPPkSW0mEE4QnJmz0INjmHZx2GZssEOkFLFnusVs2N8mdtf0FcHiwoqSGaWsocSV2XN/bHlefLkMxzioOE4VQvGo8/IXyQZAYtSeU0lT9HFRU3ZKh/YXLB/k0oq2vlNaR029DFrjbrJKlJqe8sUBX+0QjDm3PtfTmmf6lEx6IW/cbf1BHqiwynYpeak136Skp4WoGTRKvH5RuJliuQg8aVvlv/CpW71ZOqL0ecf3EA0zrbYfjUQhgcIAz3IdPbMdGdvepyIcoU3IW+aJejQXA9eo3OTx1C8wPHy15tj6OVn9G/ukZJfn2g+qt/wCPDgNSAgCCyYnOSj1PZ5d+zRilWeSN+oSmGPY8S87dMK9BQ2/Wk9Y/Y5VTdKVi1u5AN9foBYp9LXhXKCGiJQyRzhU6Cmpz3GZP8QlkQqeIuBHkZhkYH7oSoy9Og/YLyv6b7OgkOfdK3+euQpIWkzpAdaiVFYb7Wob1frPhPnHhtrfWZe634JeLrq4xyDTEkdj7Fe1lae5SgVhchaZdWeyQbQGajp8wEbpF1CQRSD2FndKnQQ4xdh5RDbGKjzWKFdDwVcaEjOABF2xoQCzAVhjqmcsNe/GMg18OYeNu+3lo5Sdkg4vUqOld1dtjkzijXA9tfRAAMajEKEf5RmfxUmFOr/zwDQZgMpmCxo7JBQd5HYK4MPmBBXcreoHyfRNcj7vLD4oc9c6xgD",
+      "page_age": "6 days ago"
+     },
+     {
+      "type": "web_search_result",
+      "title": "OpenAI has officially launched Sora, its advanced text-to-video AI model for ChatGPT users",
+      "url": "https://alternativeto.net/news/2024/12/openai-has-officially-launched-sora-its-advanced-text-to-video-ai-model-for-chatgpt-users",
+      "encrypted_content": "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",
+      "page_age": null
+     },
+     {
+      "type": "web_search_result",
+      "title": "OpenAI releases text to video model Sora for ChatGPT Plus and Pro users 48554280",
+      "url": "https://www.marketscreener.com/quote/stock/ALPHABET-INC-24203373/news/OpenAI-releases-text-to-video-model-Sora-for-ChatGPT-Plus-and-Pro-users-48554280/",
+      "encrypted_content": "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",
+      "page_age": null
+     }
+    ],
+    "caller": {
+     "type": "direct"
+    }
+   },
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQSjwoKEAgUGAI4AUIIdGhpbmtpbmcSDD1DAkM9tlNxIqQEUxoMHZ8RxlJnUUrONpXEIjB7DbpFz0H4IxpeEvf12dlp0Dm6uZhj5QKS/JSBhOIFrxRmxJa98irUJrnSMz5cJy0qrAl04T5AUqE2GaxZN+Ke08rn5oV29frxPu2e4ZQo5poWyv0Vv2dIB0WgBrteLI0YOjwdlTkFRNFu+yW5aJu03zazgBywiNV7QpBEGp4uLFVj0yD420z2Dpff1npefHFtoLzqqIY3HHpRnD38/eAJP3WSFtY7+FKQyFie0jfcKDt5gDYN4ItTU9s88zHBd4sOboRPvLY8c3ux96M0lLzymEzse0q1YRHZyQTDItoy4rutRYDE7xQX1fDPpQBHRrWq2YLZQQNQm83bZS+Joswo7IiXcAtukI61gKEPm/WI3JQruHd5o8ITPflwFY+4OEX5MxnjyE6DDeNyTg6XN6N7Fw/IdrMz/RJzofMtFO15/9ns1rnXXG7FruFKIPj7x4a6hUFtTsvcvC95oEH+BTRegFLW9WietwsfGCW/MqnVdg0y5vZ4DOSsboRGej8RN1oQi8JWooLSGTsSA1lWn9EsIZ0HQ2mwJdidroMyXmDgaAReH0OPDyB9IhOBXnRCYMrPaWoCeKeE/1vd/ioINB4WoYtqmTnNd/+lprB7QFeUI691gYFaS+01vrTStRJstJ2CU96KuiqfWmW98JS4ac8yoHxm80+KTBMc6hnK+R7TA+GW4pjal7MQjfYSOl8774tMUiPzp6XafAqSRQxN3FibN3GzWjIbW7QBBWpIF9U8AyCRP3aKICE0UN69TdscNuQ+kI7BceTFeFzyqKN0REGm1OJTZv9YojaUBtOgLv/v23CpicLvQ+viZv6Wmjk7GXoouce+bHsSmc+yRQ6jyvN4jCmEdoF10irH/iphVljhUkRaFxoKRW/4HJFV6+3xQ4BrkE2Aa1e0ICdKLoCNXtbO+WFGH77uCgkcte4ljBlEACGt4slQHQYnZXU3OacdmfJF/5v8iMX3jXDLICpsPGSGTFqGQQwXP8p/c7HOl3uvjVnD4i6JquCh2q1gfJrHnyR4Yjhej7+47XOExuyFZZIrHxcdd7oU2PSnp/Xqd/HX4ulAk2kUpNpRFaZ/QAT4gn9ep97Pgh5WGH274314kgIK0hHKATaXQH44HtInWApI41b4tYbg9FL32N0XmtQlkLsZwADRcWmI1kNV2fBG4Llzp5FM5KlLaHW2zB5w0X9HEePxVFOnR1wE1jfT+epm68MugWuyphy4MtzeS2atoOoRqjHXi9flWIGq4z0GU7Y0iPHFtvKHZ5HLYr8ZBCJklZmrAShsi6mQbgzzidZxlW5eVt53g8n63zeGbhym73EbUiY/+Ze6v1/3O2hhzkclC1xzDzplVS8DY595C4mnJwRyHxZ9FBKSf2zv/diHK6Z95rZHppIE/hcH4fd4lbhVdly5PbRYNo6t50OY1624ojqiancOyvVNhQSM9qmsz0aMg7s5Tp5HTghmzIYN4bilTvV2ym8Px+gyhptv94ZF0G7IHK2jBcChQp0D9a01/XJaAW/n3B0MOCmTpXzQT1jUSjLCkL4a6aXgqjzHZy3JlgyP70mZQWkhOLoaGecAXr11R/3eqExJ//ZiC4M0MmM6kkACPtKN5N4vLkjXesavyGLDPQyWXBpbTGF7oYIRSnh9W+jT5S8QLMk4eH3CC9ui4xgB"
+   },
+   {
+    "type": "text",
+    "text": "No, ChatGPT can't turn text into video on its own right now. It can help you prepare a video, but a separate tool has to render it.\n\nOpenAI's text-to-video model, Sora, was briefly open to ChatGPT subscribers in late 2025. Reports say OpenAI has since discontinued it: the app and website closed in April 2026, and the API ended in September 2026. One source says the planned Sora integration inside the main ChatGPT chat window "
+   },
+   {
+    "citations": [
+     {
+      "type": "web_search_result_location",
+      "cited_text": "The integration into the ChatGPT chat window, announced in early 2025, was never released.\n\n",
+      "url": "https://opencanviz.com/blog/best-chatgpt-video-generators-and-what-they-actually-do",
+      "title": "Best ChatGPT Video Generators (and What They Actually Do)",
+      "encrypted_index": "EpABCioIFhgCIiRiMjZiZmU3NS1iZTU5LTQxZDctYTE0Yi1lNDNhMzAwNWM2MTkSDC0DlW9fUAZoGhlWshoMsfokk2OM86FxKq9PIjCFAniO0nO1vQiIBr1cC+K07dRyZMcJtzT6o0bGP3jCc/vkc0jKA8qyk2uM/KNODY0qFDV+VovV8fkLQDWBXiPfdgG3UiSeGAQ="
+     }
+    ],
+    "type": "text",
+    "text": "was never released."
+   },
+   {
+    "type": "text",
+    "text": " A Terabox page describes Sora as a sidebar tool for Plus and Pro users, but that conflicts with the other sources, so I'd discount it.\n\nWhat ChatGPT can still do is write the script, captions, and prompts. You'd then feed those into a dedicated video generator or a video-editing tool. Some sources also point to third-party plugins that take a ChatGPT script and produce a video, but I didn't verify their current availability."
+   }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 14741,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 620,
+   "output_tokens_details": {
+    "thinking_tokens": 258
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard",
+   "server_tool_use": {
+    "web_search_requests": 1,
+    "web_fetch_requests": 0
+   }
+  },
+  "diagnostics": null
+ }
+}

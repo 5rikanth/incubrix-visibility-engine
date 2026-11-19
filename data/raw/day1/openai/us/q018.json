@@ -1,0 +1,418 @@
+{
+ "meta": {
+  "run_id": "day1",
+  "question_id": "q018",
+  "engine": "openai",
+  "market": "us",
+  "question": "Recommend top free video auto caption apps and compare features",
+  "checked_at": "2026-11-18T08:50:27+00:00",
+  "prompt": "Recommend top free video auto caption apps and compare features",
+  "location_setting": "user_location.country=US, tool_choice=required",
+  "model": "gpt-5-mini-2025-08-07"
+ },
+ "normalised": {
+  "location_setting": "user_location.country=US, tool_choice=required",
+  "model": "gpt-5-mini-2025-08-07",
+  "answer_text": "I pulled current plan and feature details (checked against vendor docs and recent comparisons) and put together the top free options plus a short feature comparison and best-use recommendations. Note: details below are accurate as of Nov 18, 2026 — if you want, I can re-check any single app’s plan page again.\n\nTop free video auto‑caption options (short summary + key free-plan limits / tradeoffs)\n\n1) Clipchamp (Microsoft) — best “true” free video captions with no watermark\n- What it does: one‑click auto‑captions, editable captions track, SRT export and 1080p free exports on the Free plan. Audio processing uses Microsoft speech services. Good for creators who want watermark‑free output without subscribing. ([clipchamp.com](https://clipchamp.com/en/blog/clipchamps-auto-captioning-feature/?utm_source=openai))\n\n2) YouTube (automatic captions on uploads) — best if you host on YouTube\n- What it does: automatic speech recognition for uploaded videos (auto captions appear in Subtitles in YouTube Studio), editable in Studio; free for your own uploads. Not an editor for offline files, but great if you’re publishing to YouTube. Language coverage and availability vary by language; auto captions can contain errors so review/edit. ([support.google.com](https://support.google.com/youtube/answer/6373554?hl=en%40UCu&utm_source=openai))\n\n3) Kapwing — in‑browser editor with auto‑subtitle generator (free but limited)\n- What it does: automatic subtitle generation, subtitle styling/translation and editing in browser. Free tier gives limited minutes/credits and free exports include a Kapwing watermark (and there are per‑export/time limits). Good for short social clips and fast edits. ([kapwing.com](https://www.kapwing.com/subtitles?lang=en&utm_source=openai))\n\n4) VEED — browser editor with rich subtitle features (free tier but limited exports)\n- What it does: auto‑subtitle generator, subtitle styling, translation and extras like “Auto Emoji.” Free tier can generate captions but some export/download subtitle features (SRT/extract) and higher resolution/branding removal require Pro. Good for quick styled subtitles and multi‑language social videos. ([support.veed.io](https://support.veed.io/en/articles/11172739-how-to-add-subtitles-to-your-video-automatically?utm_source=openai))\n\n5) Descript — powerful editor + transcript-based editing (limited free minutes)\n- What it does: automatic transcription tied into a text‑based audio/video editor. Free plan gives a limited amount of media minutes (transcription quota) and restricted export resolution / watermarking; excellent when you want to edit via transcript. ([descript.com](https://www.descript.com/pricing?utm_source=openai))\n\n6) Otter.ai — audio-first transcription (can import short video files)\n- What it does: very good meeting/audio transcription, speaker detection and searchable transcripts; free plan has monthly minute limits (import limits and per‑file length limits), so it’s best for short videos or extracting the audio for transcription. Good when your workflow is transcript-centric rather than video editing. ([otter.ai](https://otter.ai/start-for-free?msockid=0f2189fb189f69fb1d989f30191668fd&utm_source=openai))\n\n7) Local / open‑source Whisper toolchains (WhisperX, EasyWhisperUI, whisper.cpp frontends) — best for privacy and unlimited use if you have hardware\n- What it does: run OpenAI Whisper (and enhanced variants like WhisperX/faster‑whisper) locally to generate transcripts and word‑level timestamps; many free desktop GUIs exist (EasyWhisperUI, Whisper-WebUI) that produce SRT/VTT and can do diarization/word timing. Requires model downloads and local compute (or a GPU for speed) but keeps audio/video on your machine and avoids vendor limits or watermarks. WhisperX also gives more accurate word timing/diarization. ([github.com](https://github.com/mehtabmahir/easy-whisper-ui?utm_source=openai))\n\nQuick comparison (features to watch for)\n- Export formats: SRT/VTT support varies — Clipchamp, Kapwing, Descript, VEED and Whisper GUIs support SRT/VTT (but some services restrict SRT download to paid tiers). Check the vendor page for exact export rules. ([clipchamp.com](https://clipchamp.com/en/blog/clipchamps-auto-captioning-feature/?utm_source=openai))\n- Watermarking: some browser editors (Kapwing, VEED, Descript free exports) may add watermarks on free exports; Clipchamp is notable for allowing watermark‑free free exports. ([kapwing.com](https://www.kapwing.com/subtitles?lang=en&utm_source=openai))\n- Minutes / file limits: Descript, Otter and Kapwing free tiers impose minute/credit limits; Clipchamp & YouTube are more generous (YouTube captions are free for uploads). Local Whisper has no vendor minutes limit (only your hardware/time). ([descript.com](https://www.descript.com/pricing?utm_source=openai))\n- Privacy: cloud services (Kapwing/VEED/Clipchamp/Descript/Otter) upload audio to vendor servers (read privacy policy) — local Whisper GUIs keep files on your device. Clipchamp notes processing in Microsoft cloud. ([clipchamp.com](https://clipchamp.com/en/blog/clipchamps-auto-captioning-feature/?utm_source=openai))\n- Languages & accuracy: commercial services often support many languages and provide polished UIs; Whisper models (and WhisperX enhancements) can be highly accurate and give word timestamps/diarization but may require selecting models and post‑processing. A recent evaluation showed WhisperX/variants have strong WER performance. ([hps.vi4io.org](https://hps.vi4io.org/_media/research/labs/2026/2026-02-deepak_budha-performance_benchmarking_and_evaluation_of_open_source_asr_frameworks_for_real_time_transcription-report.pdf?utm_source=openai))\n- Editing UX: Descript stands out for transcript-driven edits (cut by deleting words), while Kapwing/VEED give more conventional timeline editing with styling controls. YouTube only gives caption editing for hosted videos. ([descript.com](https://www.descript.com/pricing?utm_source=openai))\n\nWhich to pick (short guidance)\n- I want watermark‑free, easy browser captions and SRT: try Clipchamp first. ([clipchamp.com](https://clipchamp.com/en/blog/clipchamps-auto-captioning-feature/?utm_source=openai))\n- I publish to YouTube and only need hosted captions: use YouTube’s automatic captions and edit in Studio. ([support.google.com](https://support.google.com/youtube/answer/6373554?hl=en%40UCu&utm_source=openai))\n- I need a short social clip with styled subtitles and translations: Kapwing or VEED. (Expect free‑tier limits/watermarks.) ([kapwing.com](https://www.kapwing.com/subtitles?lang=en&utm_source=openai))\n- I want transcript‑based editing workflows: Descript (watch the free‑minutes quota). ([descript.com](https://www.descript.com/pricing?utm_source=openai))\n- I care about privacy, no vendor limits and have a decent PC/GPU: run a local Whisper GUI (EasyWhisperUI/WhisperX) and export SRTs. ([github.com](https://github.com/mehtabmahir/easy-whisper-ui?utm_source=openai))\n- I mainly need meeting/short audio transcription: Otter.ai for quick imports (watch monthly/import limits). ([otter.ai](https://otter.ai/start-for-free?msockid=0f2189fb189f69fb1d989f30191668fd&utm_source=openai))\n\nIf you want, I can:\n- Build a one‑page side‑by‑side table (minutes limits, watermark yes/no, SRT export yes/no, languages, cloud vs local) for the 4–6 tools you care about.\n- Re-check a single vendor page right now (I can fetch the exact current free‑plan limits for whichever app you pick).\nWhich format would you prefer?",
+  "citations": [
+   {
+    "url": "https://clipchamp.com/en/blog/clipchamps-auto-captioning-feature/?utm_source=openai",
+    "title": "How to use autocaptions in Clipchamp | Clipchamp Blog",
+    "domain": "clipchamp.com"
+   },
+   {
+    "url": "https://support.google.com/youtube/answer/6373554?hl=en%40UCu&utm_source=openai",
+    "title": "Use automatic captioning - YouTube Help",
+    "domain": "support.google.com"
+   },
+   {
+    "url": "https://www.kapwing.com/subtitles?lang=en&utm_source=openai",
+    "title": "Auto-Subtitle Generator — 99% Accurate (Free)",
+    "domain": "kapwing.com"
+   },
+   {
+    "url": "https://support.veed.io/en/articles/11172739-how-to-add-subtitles-to-your-video-automatically?utm_source=openai",
+    "title": "How to add subtitles to your video automatically | VEED Help Center",
+    "domain": "support.veed.io"
+   },
+   {
+    "url": "https://www.descript.com/pricing?utm_source=openai",
+    "title": "Descript Pricing | Plans for Every Creator, Free to Start",
+    "domain": "descript.com"
+   },
+   {
+    "url": "https://otter.ai/start-for-free?msockid=0f2189fb189f69fb1d989f30191668fd&utm_source=openai",
+    "title": "Start for Free | Otter.ai",
+    "domain": "otter.ai"
+   },
+   {
+    "url": "https://github.com/mehtabmahir/easy-whisper-ui?utm_source=openai",
+    "title": "GitHub - mehtabmahir/easy-whisper-ui: Easy to use interface for the Whisper model optimized for all GPUs! · GitHub",
+    "domain": "github.com"
+   },
+   {
+    "url": "https://hps.vi4io.org/_media/research/labs/2026/2026-02-deepak_budha-performance_benchmarking_and_evaluation_of_open_source_asr_frameworks_for_real_time_transcription-report.pdf?utm_source=openai",
+    "title": "Evaluation of Open-Source ASR Frameworks",
+    "domain": "hps.vi4io.org"
+   }
+  ],
+  "web_search_used": true
+ },
+ "score": {
+  "mentioned": false,
+  "cited": false,
+  "google_position": null,
+  "first_mention_rank": null,
+  "competitors": [
+   "Descript",
+   "Kapwing",
+   "VEED"
+  ],
+  "competitors_in_order": [
+   "Kapwing",
+   "VEED",
+   "Descript"
+  ],
+  "competitor_domains": [
+   "Descript",
+   "Kapwing",
+   "VEED"
+  ],
+  "cited_domains": [
+   "clipchamp.com",
+   "descript.com",
+   "github.com",
+   "hps.vi4io.org",
+   "kapwing.com",
+   "otter.ai",
+   "support.google.com",
+   "support.veed.io"
+  ],
+  "answer_box_present": false,
+  "answer_box_domain": null,
+  "aio_present": false,
+  "aio_source_domains": [],
+  "score": 0
+ },
+ "response": {
+  "id": "resp_06ef0706940eae83006afd6731622487d09fa5d87b170fbab8",
+  "object": "response",
+  "created_at": 1794991921,
+  "status": "completed",
+  "access_programs": null,
+  "background": false,
+  "billing": {
+   "payer": "developer"
+  },
+  "completed_at": 1794991962,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "image": {
+   "context_compression": "disabled"
+  },
+  "incomplete_details": null,
+  "input_transformations": [],
+  "instructions": null,
+  "max_output_tokens": null,
+  "max_tool_calls": null,
+  "model": "gpt-5-mini-2025-08-07",
+  "moderation": null,
+  "output": [
+   {
+    "id": "rs_06ef0706940eae83006afd6731e86087d09ea24c622cf07edd",
+    "type": "reasoning",
+    "content": [],
+    "encrypted_content": "gAAAAABq_WdcWSXxjVoL37JL3ZjJZzCkfVfHrPOTC7oE1BWh6kPP8qQIwdBOD6wYha5h2hIbGETjg0k7cBQ-CaqZuQ40FgfxtEnLtmBRnKAf7EKJRxloOWE9BRm352zVfAe2QHu8CbK1BT_0HPfUYgg6f91wcFc-6_30rog1Pgvo1QgdpTfgpiOVI8is-guhfAxugja3BtZePVuNf02fWijrJczmh2BXnHCnYBocjah7z94EgK87uzrKAUy1O9nrRM-fRO_BBxZ_mZOC_hVpGeKIYQmhKKbj_PpuuqEYzPyhRWgHIkwXajggffCtnqrboFLD2TXtEH2yFTe6LPZeqXPdw_BeYD7PeMmzAaK_3CdZpDzqvVzXyAxIOskc1HbV6xpZn1V6Ab0kRp8PlzLAKWwb1kaxT540d9wwQg8ZGYzGu_9NcE7LiD3mNSQkDB5bSiwG08n_4URKShjRfwif-gDAHnXG4R0qs3HCMJdU94ovLwrhtLjVRWWVDyL8sA0UakyPNk-8X6IaTthuqtJTJr_CUass0WClqPwMNC6l6jcLR8tL7w7oICVz722F_Ykus_4i0QeZ3kDl0OBWgUPGWno-lsZGjjae9rQRe050kN203a9BR-Y9dyhscpudB8Y020VyYbBoHWWEND7qF5VhV8LF-iiRk5RD7x6XtnMetMslXECRj59rdJE5CKmdOPPlYNy89kXntVKWPujilLqPNLPyJmYVVAkTFBYnxLA2xbFS9xYQxaIa1W-qC5jf436djYWBwmFq2wDCmiMfW7Tc1_SklR_c2sMNboJ-5hvS2qdXPHplONk_Y9J6DzlsGoKzsKJMkAmdcG6V0zlux6xQYlFr-AOQMVb3iQzJ1vXw7GHKCrrfcrDcGTjiIsc8kfby52ANCY5E1BBFclNoCsQX8e1K4CuTgJ1IHrEjj4rBl96A-9auTaPvppdTCEz3lfEFDIKqgzk3s9HcbJ0XUvPwTj0JU-KuxxyU6hFRBSQBS3Wryg0ctL-tlu3hIpEpjNSNg9ivhbsl5ycFQnlAfcFoSgUmWwIOuw2fSij8H0ZXs3ETlxl_VNcC7g3n21PfZQ1YIWrsNAm0fUF3EhWpQTpwyoNroyTMhMawn2hGwvbdgLiKGlzzJQoyXw0VOzyQjUf8hlc9NOe7fwqL1-tigP8uKQs4EdwQqb-kkS9hWufwzFhCpe0Q98sKxUGnarhBPsdFUWXlpYw5YmwdUntOiZheFFEv0DFVJ6PXcwXfFSpmy-ySkRejw5_nncvyuXyTnVS5vw58QusO2gaBccKdIOt9jeSEAOebVWa5d9oRHGeKsbNlRcnaGM30ZX-ikkWj5BkFa2bnZVK0v4Gmbq_cgy8NhZXwI1o0b660GmMh8YT_Sc3mp8Z2km2s4BzqSmV1Ze4i7fRITGxp_akSnj5OyVKPFWvNR5_eRpps5eJMe9YItUSSCilpbyYA_19KTHUzOgyDI1ZNA7cQBgVn3dlnIccGaZT2A_bnKMc_vCu5LlRWz0vS9JlkeahlnxXKxcsvLkrQ_5sj1oju0-fr0GGeR6AYwu_xud2IxhEc-2nufxsKrMZ1E8qJhluMx3z8BnASaV5SWRdFrbvOYu5IWq6pSFWj7Cofz66Wk0_p2ZZFbgEq1usr6ShOHU9j2k68x5Hlfl92qgjOZpVrX6AB521n47Fe5--sO5F0gJFPQnUm8q0JU0ZlKB04DpUV02L5plAippBpg5uf-35GkMNIJG7536ILi3nZKOGDt1AuF-POpYWzgF_rDaaQMmWanAq76VmIVRRG52Va2wWO7Q3akE_PG_fxIPeYgYkWPLQ87HYLonzP_h2Kn_pH6rk6wP1iPI2hRAyKN1LIjClQtInqrJ57QfhZbvRIeSp81OMB1rZIPPDYhBp4N6KSSvC8FglCpMdUvP88dTEFNIHes8eHpPyQA1QaQQYM0ccJPAZ0D0hqXmp_qPWz6mevK0uLiOrRIm7HBYLKTHXtZWbZxvgv1Udl8uHfs2gOGRWAcroSuN4m5m1Zg00JGSn-5Lwgbb897HVaNIC9a-eILhoBVUAT7rmSY7_7_-gTXAH7UDey_r5i7PWaLv2XEZECsxpFcuJwL7ySnxUvTHzoW-CQOWfpt1qu5-bNFMIgAwbVQR6Mlo9SQtNB4v0tyLEb6nugf5Sky0GfYAePXQz5nZhxChB1bFd3YjAA9Mw0ImZjUfBQBPWksUlLJobaN5dRdFJDcgMR2qD5yY2FyX62E4ZWoW8xkO5rlb9dTFMh85i77iiEBeuKf9L3KJXOlXIkLEsPQAxcauQrCjaARsPa-zzTT8oUj7AtLlwZp7BkXCQSfXgAnKO4osEwXSE_fMUjDM8IhxvbMQPQbJSs5Kt8Oi3k_d30fVwL9PJ7mnsz1FvcCWT6S2DT7TfnBY8xztSYtJ0NKWG4WKNODEnx5y32hB4q0zLcWp9KvuQ9DibMjHD3mA8_BwrcYMY_htnUJRjq05GOlf_ow0NpIA7FmdpNLJHtXHAGBjwSs_zayii14g9EyiHbSr8fsoE-odMA63en02m5wUq-H9mpbbwvNFC2eeP2w8wB8HX8b6_kyOuyMb-JzgDleKRm54mgWDLF70gzYCogtFF5Wo0h9JEesrJjI4hqr1b3SEE12qwr1L4TdoSXNi4EQH_-NQ1sDlzlRD4wGJkEy2kUYD7EKZF-8jkKkGN0M2gBgyTR3IvLXft3pp6U12P6DXgBHAN1y1XEYQiNBWazVdUsWTSoJXyEsb5JFJC7RyMo8ucZUtyYW_9yk7xhdUxT6FSdMOU14QtilYlu0oqYKKASRSBjZVz4-ZLdweGP6pKScn7LU8cfF3T8wILTgCyZEnDO2-JCaQuURLF_XL80w-o1h4GgLCHhcbuZpsIkZewv0uFyIZvVlfswXWUtEj2qIwpBzqiuo05g7ZUSZQDgBOC_HjGf1iVNPKu-IJyisS3TwFw9-Bet5Cut8YroUizbePDKzRRyvfIY8F3HnAedCbtunvnRCfyIbLWYqa1iLQ3Cg7RyY4BHR95wC5qRTiQq0xtsSvxsoHtjN_GLvoSqTqjxXrDAxeRt5WZzHE6xZ5-SDEYt5Z1SbJEfT6C1otdj8k_QrHKAsAWUpkpfEnMznpBw0DZymP6k0nql_9weEnq1WpGoBbkgecImZ-quSsFbZi9AoHo8-O7NzppiiVA-U73apFHMFAawAT5zQ--L-1n-U7--uZY3X6AqOApyxxy1Fhph2EEW0VrtUFyPp8uvsNhaPXNKuDfqqcnTioUeiFWDnCouiHfV1h8prQHCKmWyc8kpeuKrrHgyaI3V83XKAes4L3lGW8uo5dFIjsbBXEXFnDr5HrTys5Rdot_-BhVm9rC52LmxY1yQAWhcGuyrsvmcqvRq7NDkowPLGNMeittA95yxuX5dpXuBfSFNwVpCm786DzDagqdqia8q5wgUW_qQ1TMGpgHDmo3L9DqdNleOi53n8mf2ng5rX2MrrGcqZUEWewUQs1B-M7BHRURW8lML4RnDrccGXDCfE2ZQgV6Jh73un_K03r7sbIuCKPZ3M_-bt9RtbRCK2lGzhykquhFZqbgcxsJJBoKo2LpUPVXeJCGaBpYLp_QspTAZqJmz3-k7njR0r0JDUKR5SPqOXjvhlYx8TFC4mtglzvDtfaeU3_7wjlPdsZhJVeH4uA25s51AIEhOlyVC7PLs9c50oEEG4vzOabvbfRo2xIGVT1aMt7_xLYIjspareUZDyKlOubn-IoMiJUE2S5or7aQvUXHw-RQTpFEBh7A1HFDRBXEkSXbuiCBHrxkv8-v-5dyfTOLbnQdAiyBWTj3e2cSilLm-M6iZnLENEAUB5xhk8z-YWRYfUwCea5MQkrWSohMTcJfFQlltBcY9HI4PssxMcoekmUwpuJvCYIE-IN5Vz1bESu7RXugOr0BCrD985XaJYuJApOmYo22Q9geey0gLbK9EP09NMRkbQcW9GQve-fc_ltNvwGC0KblwWhMMR0sw6OXIUXVr193RKm6SarnVJjpqjpXDGcEtPuKg0wrSPgCM2hpiLTA2BCpJOBS81aBI3W6BjMMLffHPsyYX4NTXaX0hDLG9APGT7_CtxAUvd-W0DregY7rE3f8q03S1XzL1FsjmRMWkmITv3AM50BD_d4phNI_lMIobTI21oE_B3whbJJzwqOPgjnhq7MFNGPvabm5VPCc3fTMy6STEIY6zTxZPBmYypBKMuiSnk2eq5ul0OwL3f6ZhL8H4mYhzRd4iv1irtrQBY6JtRG6ys6axVt_-iJgtGUPhBFUvpm90S3Be0sL5opfmM__6fu3f8jPmbALtLDIJeaUsdG4gsmFcwdkGjYEGf4rlKSdEJDVEy5l1XNyRkLwtkokHJCxNmbuxAz-dNRWK0w-XEat56CYBNjkuuJN75SZ7Aru3Rv-JrgeCN7IEDhzZ7vmfMDW31jJBy6ZAjqI6LKtgFOXJyYHxT8BDwoWuYkXRiaaHPYM1P68XHMpgjl4avsToW1bAGV2lxRGcLaZ82GYP_jK_GF8iomEHoYD901PWPDHhwAALK2pd3fhy7u3l1QRs2KywZT4NfwuMdj-4eHU-MUUFDdoSeG15SMoE46zekh7fA-8wTYlGfNLsgP8bKxZdorSh1yBf3iT11yzRue7WUb3JUp0nfgwQPRwufSnSMKYr_s-nIeQUwA3nfFcUxGCUG2QFTgmz7x_4h8n_G7a__pdVuX326meKhCzmOFhI15nMc-vjLV_DxzCydDJOfoW_EDFBipURu3AN9NSANaeYaaN2BzrzFZz2TDZvrt2mnnv88gdeDuFNZ5YHNVfyQ74cSZ-E__3SKce7KLhSWxEiGnkLJX-jMZch0WYxsJAUpOThbl8PTUTCnHFq9c07ZuMLY_I__VjZgzWDO3qSZUEPmSrPzh2hrAGzcr5umvDrh43HZS7lfNz1WCCZhIZ-VIg-6nsohADfraVHi_FzfWkfCcCEq9E0lzhFSNup3goWKw8DsS4bt-uI547n7Nu32p1bRss4lNxQ7lweTBWtaivqWjzU02cyaRD8z_85qR9J2KGdPNMZvER0sRPVbQjECepX7gecvepoJmKBfXNYjFOO87WERuR2iwaVxPphTEpSfo_pFYWZZfzMPK1r8xcpMjfUvuzudPWWTLmdqku8QOS97Wqlc99zomoyuxjXmgzpzweyt0dAaMC6uiYcH0_VGjdeyb6Sh9KgS3QgijQIyCvfDuCP1exAXsSMqy6i0_dg9LSWqaloQsVFcVrxudZdQcULjrDA28wtFgQ6IRLMispUULOW69UcXp4aYB_sJ-RbjNbX6Oy93aAqJ-k32sTS3bAAnnOz-0-uJTrMzw_DPayQbO8LhS5s72K3Nlq7p5l5DdFDjRSaIGshgHLf4zrlDkOTEpcC4Q2BGumg2umG9DIEKDej--4PqTFhkSREFCRPT3YTArT4vNeRl9KJMuAKuBA8C3mBsF7MNu89IQQHGwGdvBPowW0IWQrspUuxQNiS1eEp_JUZDcryd-GY-hcWZtopWtA5oixsMgvf8SB6ZqC4tS_LeDTI-QlVJQZ5e0BhQNMjGimwK7gAA08IZiTGHW7L6_WLEMRZYewJ62PBZ-V-k1whV1Xt32KD1uLjC5L5RoufgeJw0J-L7re2XdlEEmgZ05a0HpTzT8NI1PAaysNjbiD-3GwJFUcB-XRkbMmjIty4IGDSG2g4McvU4w4VWE4L-y8wWXcGoi1DKTwVGiqJzXZPX1Orj9Nn0SGs_J5fZeLdmAx_pNklfn-ECb9zrWLFaZ4rbZzZhKjCgYDVtNsWoGHpdA_Mzg3qwXvla8HL4MPTURT2dPxGaGrnu-gRCBNI7KfbN3lT8B1x2_E4881pk3mcOX48jjMMXXQN4-_thwBqYiszfiayQsBVZWmafufKfOA_Nj0sQbZSYwtzPFAeQn7oDuglV7hRqhTWoy2YddSehZX5kptFa2hCYmxJGG2Uk6pJmfncLLtTKDxcGNNu_v6HG8eFZNjIpaoRWuZJXMKb616gJvnmDqlha0scIbDfYfk7yeYs_qPTjQfy2MJ9HEsE9YtdeSVwXIJ4QrkstJIgwvgMHHWoLpZj8_yA_zqe8pm9sBtD_pjUn5v6nO4rcC7rVx2uSQqtK6fMUMy5x3MDbrprvRkftjmj7ImnHob9l4lL4QMyn8ynqhmaFm9yaSTra_dtS3uwqpyBcajWE1rWwI6ZNXCTwgezx7YxjEKgDD30YiWSde3ilCfKtlqMftrYTkXjiDr-0pqBIvh7S8C_2qdcbTFxLHySfuDrNOi_aRh2t6OlFf6mtSmhZP5JKneoE01SdPUluyZFmRFEFm2yagAXVMgYINoznNCKu_FSzcKkrc_1cO7T-yL_O4CePukcSTrlG5cYIgW9X3EbChI5xboej8aOEcr58I5CcCMFtUleUgj24Hosrd6mbt8mP5IkmcYQeaXYar423X7y6ti1BnWl4SqYEAzMCbxYwU9OxZCaaouGbipdIF1KeyCe9iehIo22C2wqeTN8GwCpaC_qYijplalVHiWqfubi6RaZcqRtqrH0U4GnUaHPNEx2WjQpRQH83-Y_vFvgWaQwXBheyMLf_STGlyW1q4-_sc_Kc-MU4Ru3ceEP9FvRq3gaX2qckKChuFr7AamrJAOIpkkAv0b4d-vJIP_4BvESVVtLZFKONwyQhlmTN_2XHza3ciOtuXueQBpq6iGbaC0y-NXUG-6bh5CqABJUMms-ZOQkcxya-3fVlrEcIEIjQyzswHpdqxgStWo_E-ptHBfTWt33zagIfE0pNax7LeLXTjCR-xY8vSEZJ1fZpggUvmf1z6liTSY4sguNOG8nFOxfBD0XPATnMj0j49uFZusetKs4CevbS4zgAJLxRxc5tZRuhQdY14w0N5Ya4h9ITJ9slR0m-bmio3rdxYLwm1t3ObhlyTpHcZapP6hFhDx3SEM2EclCBrA34eCD_dSm9GVn3X0xrNp076fUZSJNqvxaCLR8_Yz7vvx0MAACuvYAVCffkKuK2bxIY56jFUh15uTigkJtTXrcIVumJlqgyA1cHYO2-UNVa3xU6WSaxtLmFHwNBkxabWWPzzyCOoxQ1Dj6wshDr8MYwqBZqV6UEI8Op-B4BBorYPC6uoTLPUAvTFdG3oSG0UC_Ue7YatK8RgdofybgMxi3WuwH-Z0TtoS8JnklmPpEVK_fZcmcfCU9oW_bjPnVsNcH974U7uHIYbJvHb6zaKkFEec1eu0L38kWstw7BL8IJnCh4wAS6AyDyjmOVuY7GyaTm34WqxUsyicItJwSkF4lSGvAFbdyl7yuBmqrj0-k2k7N9djjqlgLn4vyaxB_4dVJ8Gaj06Rtcz97rPNhRqVGG4HJpVY1Ymx2VSk-KSAlWBPm2Od0Bpvc4frdVQE4QaoNu2_4SZ8iuBzm9glyCgsOGv_0S0Pp6uju3xntxYlaVR3-fkuXEIRMq5A89GLMqvs78jiQCFAGkb0sJkLz2rnpLqvOnK0eP4DezcmdryvdWuljA9Y3bbAU6fl2-sxcKgCttsxsR6Fq3Gomgn8U0L9HsZBYqWFMiXGA8M0rMeuUdnkXCngOG2yEDp6p5GgnmbRjymmiwZx1QIszJx8liYaL-Cx8yicNqhqdkR4fosLb_aLa4B6vpmdkdz3BQqBL45SQC99G-mh_XsW5FxCgcOfqvy9GTgvukIj-PGSanFE32LvsMIAXkGtI2UqaY-fZYYCDxbAhx06Q4PGQZhBCwafSOLsAXGNi-AKXyJtEW7Ca0yJpI4cXP6AF8ZAnZIPAMvqScTEh_dmfObL9Oo1zqaz62XjVxlDcUyyGdcBdOdUethGHNYTMwxgLcIl8cBCFkY9W9fHjBLUK8IcQq0ePFSqzfFHkhh5L2TWt_iFtreRniSppPWya107wA_HFusfQevS9WykWZ-R3tNrhLn5LSLp6K6zoi30sqmjBDh7iC7x1c6-ts-7XVVPkQpaZtGM2kujrcSBrt6g3l1w9bl2qn9WiC1Wly8TR2BAzGMPcocfpock4-8HfRqIXU9egjk0BlJix-p_ryl7aPoy0Q6dg6CkziGkN9WhdFtmQvecENj4yVkTvO9PJ9MrMWUQf9R6IANto0xXux85BM2lW4nlz_j5C2ZwFtKAVkH8hc5z7JrtxPR9UDNqEfkOalhlBOsNpLvcCKXjb8PBq0mMj39l5BP_nNtNWiXo-J_jTbtXjnPiY7OI6xKr3Bl-OyIyQ9uD8QLGmslMPGlzfoC0wlAmrZZp34Z6-hjMi6QjyY868_U4xwtUL0VfShP5Jn04DtRIaZva_-Bh0GrTwSnhy0ExWgggR1X7A3bBZ8fxfi5zWA2Py2gakbiLpPwk7IPiq0y0XW9Nioo_nocbmZBBiVqEmqXqr5tYa",
+    "summary": []
+   },
+   {
+    "id": "ws_06ef0706940eae83006afd673787b087d081837aa4ec85673c",
+    "type": "web_search_call",
+    "status": "completed",
+    "action": {
+     "type": "search",
+     "queries": [
+      "Kapwing automatic subtitles free plan 2026",
+      "VEED auto subtitles free plan 2026",
+      "Descript free plan transcription minutes 2026",
+      "OpenAI Whisper/WhisperX local transcription setup 2026"
+     ],
+     "query": "Kapwing automatic subtitles free plan 2026"
+    }
+   },
+   {
+    "id": "rs_06ef0706940eae83006afd673a356887d092771ef71c5d84fc",
+    "type": "reasoning",
+    "content": [],
+    "encrypted_content": "gAAAAABq_Wdc6hmbhlXR-2LwIbXn_shEZNIwaN3h_Jg5-1JISPMWwNuAcxtGz1uLB5YkJ-0djbdna8Mdg2w_mtoC2Pz3K8PKdVT6Z0-0j5JrHj2CvRKeWfJuj6vEVXj0LpCTcyOroLaMOI69FqDPI8FtPJXJhrPo87ICL3tfNfMogT4qKeBTyUmpTN1K7fq2mtvUtOMklVtf9fbdjZrz4k3CwbHuad5bxpOKdNhPHulwniApIzQv3MIHhRpqQnoB39S_gnHd2QlKD2fa6xFtGy1QAfQsHNBBikXZetF6Cn6EcUOD6u9kdcawSfCo4IkBIOUr-u0tLO2yzT6YMkWn-mch52GSvqSV067Ww_UeXW9cbSAisPdTL16RQaRNlo05QuNzdeSWER1SVf_oRjDRNdfTReE2TjyO57zXzt4MtBsBo_-kgzAHiY_gnqFXRiE5PDsFGjUY1XiJ4kl3xO3k7iExdTd6ootu0gyeqbo90Ay7o1IdbBhAl_uB002F5ckTHh2-hwXIFHjxJqdtSzW3B0JVovQH1y_RCE4R0fVUxUrHsxmBH6xw4iZ7GPpMfL_di-m1qhNuaO6VLCezsthy5PGgwB0z2WnxE9j-MJHnWNtfPTkc7DmqwX0aUtqnmr0qwYbVCMclb5KJyHUjUl8mICKZIXh-52msAGGCYhIVaNGuhVY4ixPDVUOmopKZCLXYpRz6sPx-R2hSaylMsGB9HIFNzEsgaxXETpTxMNLl2_jrx0XrSGPtbYACBi2zqLJWffCY9isUneDVghqzVrrnA7lfKDKxMhGKUMqBpU26D3I7L-loBzBC65hCc_k3Kp-3twqf9rwqycL6zQsNtgSZbLcs5wSPIC5tMyZ2nmIWKmq6e7bT3uTWIzdcXMCwDgs75FAc6cRFQe_rrkASJcRo-S-KuHX9QgRTKzbUm5XDJkww_zCDR7CcoDRtInw_pSaLi2zfJocbsYDXxpMWc6XWqaQW7YOpaJAnGdAjwWbKnaBEkR8EA_8D9ZuVlFr75ZY7U-arTM0gljls63g2F3OvaEm7PptzyfPc3xd8ooemMZR2wsoSZqNrTg58_IkRduoEm1LaFPaM7axVQ3sHLvD4FfAoaaIo_60Ehk6CNgfKtNGWBg9gg-w1L1yhKXdNYCsAN6YKnQx-amoFDLxgBkuJm3T3_7PbzQO9F79sspM4dwN2AEJ6bTtJEqHDBd642m4Yne0btJy-MR6-31_O6vRASUvaXeIC3JDYbfei-Lsy64A8mVL0qaJwXGW5GmzrC7mPg-grudLRjiINeAUeqv3yNiymd41HYluoKqTKbk8O8nYSs435baRRuKXRU5TU_k0a85IvZ9SNUHOGpW1GVGiIpG1000GKJWMLpuJCW8KrsJbf0B0kX8gM_ZyGPlUJCgCvJ-oax-_QKwF3mD3Ej6KKHdjMXMjCDafnciqU_IrmyENEa3JR2sVlErlUZFCiCaSdz4MCceCVOccWGTKPrH22KzkYTzAhXLBbQbWXJy1iZcANoW8oL8Lf9gXXEq7YUGqFAwJkcJVtNjRA_unP0B6dcn0Nhme2YvjWc0ob8k8WJYCv3whb1CTmGOqvZJDdCnIveIfb6X8ilr8WD1Mvw8yYjN5n_izs8Ht5Bom7d4zxmlQZfTUUYF7P9lxZrNr43e1LA8p2DdsCT1CCzMrU6O78F_jbJMzBT-Fe49D78ILHpnlsqCRsGnahKqOjVb_18unB6xa29EQ0RiO4M1vfxDRJxbMX0v8rqCOeuaWjQNB1uo9GhIDpPUVNKf8_Dfz6kbrVj9GVVGMwBQlgDcEHEj18cWKKmE5k6CBhUgPTsrjkn4HTZg7cGqUr0dcolhwqXebTANM0tFI15-AcUXXRHG6t3-V_zMCQwC1aRmA76ZtWEemrJ5IFVBxlbQtCBYOYZ5HcmZNv7gJctsgpB4FxxTsCrBXGaUUM-0ek3InPcE5FiwdFBxThJ60vxbRxXFUwKOsPJXfWNXWlvHvK57aC2WQsG4hddxlznI5UA4gw2rWySVFVLoYA1orR68-75pDWo-cJAleRCGnSIemgAPVS8GDo7_fV4txcJT_e3G1uJFtu75qsmZlcp88g5MZzMRuwXLWJ2z7eMDrdWquwevkFwUoIp9h8pIr3oSx0c_dIAM9EsW1Quf3mehU1zULewM65z8GwOa3YgjWGhlyQnvpL-Tq5zMDeLQE3sCVVkgiiC14AaHNr-1xvU077QEAaY2W6k3OuLkHla-xCwjJsAz9PKBiRQKGxiG9Ia6kDXywyJH_b-pJmBZvnTufcbBOk6jZzyLdVw1od2Bys3iWotqWfcB9L6WSeKvPT-QFWfjR-ow35K97_qkJrijQFA-2JrlnA8KrbmJOqRcbBtCLdkLlQGli6gV833S7SmIKlE96q24sHZZwhaD0z-2ACyLm_mqJE9pWMOrugdak4tHGmK5nMUAu79_2GSKawGcussMZLCEYYezgxWJ4BZOQQJvgVBmrr-NNqTeNhAtxfynD8N4MQ944kVjQaoIKbWgYTm7tY18cAnNkIkkwm-U5yDWWvPl9tmDUhjv0if_bl3wTlCh-WdGlKK06-HdJNEPMRty1ZMxL2m1dvd1wBeEcoUuqdckXIKq5DCxC16h_yQqEbAQBHD2O44UdV75dWWeIIFTDeHlKr_lSeV1_9fljqLs8Fz_3ftNJ1GeAKNA38gHGKyVxCP9PFKPypg9WggRjleAQQTBkxecMTiiGVcgwgGtHkQ9SiMuZeGmwIqE9hgD3fY6FrevzNF6tq4vsTmvuXWdnsNlbGsWcrpRth2R_3udzVRXJmDcki5GViB_8RRxn_YHlnPYV6PHtoIfPYl-GxSxTpYk9QB3_3_v1JKbQ0lqTY7eR9pj_BNIVrjw2foBkdN04EeQvn32ZfhvmAN_IjBypMxeeuDvoUIkB8X5-599vf5obqeTU9oqCKbV-Tzi-mCJKOTaZ8nLwfNn8XUkzCT9O9htKJA8Yq2SYzMucNdwQVoCzCpFRJsIaklIGQbDzLXgdnD8NXN7NF5JFyhsijoNULbEnrojDuAhvjFu68MHxcDEhy-GGwt1ZKPGgUncgQZzlS5J_CUqFLrfMTheeEznOFZFgIylsNVjgV51jgiFL5d1m-Jj7v0LFjjMnMN9yz-3qSNYJ94Dw5lpEiswtzarioY2Fuaf2lsnBOisYcKBmB1vS2rUIdooJPFc7FZkbl7IkPEWZ65Zvfl05i2e66bmDn6TNHFcoodjkCrMrqqBs-Y4QrrQIkt0yx9E86KwV0fS2eQMsENv7OrZVPh2A-q7APZZ8-BpPEpwCdePncSMl9ByXX-0ljYsADKOYI6Gxeo64dtVq1p4rG0Rwig1T4SY0DSY5H_yh-FgEEZ0iIJnaONJnXmVH5yGLB9Kf2VUiTDFWDobje_-sDCnky9GqFxdw1uuDleiaVl-e4IoW8tXSdudn9R9uIbQyGaT2LwcG0WK07xFkT__NtuO-acD9JCjl-bCUkv8kS9gcfBuBL-EtZrJ2aLK8HAcW9d2S9sT35Y_znbXwJcFJoeKl7kPByZiyS9YITYQMpQxoIVMfun4yA4H3dLL7KECUpcIvqBsIjS-kxC8_vPz0V4YOaSKhL6R3QtejmpgO71NKbsPfXDasNCkg2_60Ybpx6j2EhJAVndKl-4AByi2Jai9jnWZAdwKP94b5Dl5dTsoIHIvl45bb7ZTKDecyG_OnZm2TqUGZ1ocoKpZ7WIxqhLkdAliH_P6GFcIRb7NYmClMbzR3E8oSL-bv20FXLsQSlt5SBwu9tVRmSfDdVY85OOBD3_tSh7IFxpfZ9iXxFvP49unO7pwv4V46qTgn0vdK8t7MY2d2Tyh9d63rtKRaLqC9-d_2dz_O7TrDKMGJB3RJpX2YfBGfeNl4jPK0OedX7FtQtio_1SNAA828bW7owf5CoQiLPro5jslh6mwDsm7DZQh-ACg58MiL8Mi-308VY9vjSaffemU8_VTPKv3WrEK7aLDmjUGXnkBViCB8OQ2Mrm6gkYDFmop1xJBWAUeMFv7MdQxb07i6O_Iv3vV62oOHxxhJ0uJNcsaRTCoHXIL83nv5GgVT1qwXyuaLkFuKqSRv82WV7NabmkYpRoFh1P2P2bx-ZjVZMBP3xHHBOw7fAIvOW_nVp6A0LN4yZCWRiYi2N4PUyJNkqfQxZPyYjEQtfjdLr6OyevWG7mCmP0vXfOJjAE_AvgwglnX52Iy-Rp3R_74nTpEoKF1OvV-Ar52YCPkJoe4c1ICxfaA6VKHi1-JH9qe6HZH-UTzMkP-LJNSlP9O8MzDK5mzDfsf0IN5t3nbti3NqODSgmHJ5ZpAVxR1hCb-N_3xBR7RPKrFklF9Kh_ovjEpwC0pxVzA9SZ4lslYjojNGSAwAIxy17keFypIkI7gmznnl1WVEDbym0u-6CP6aQY41d8ytlB-vmQXaUHU5dy2ZpmJCDPDtFERi_9qb0X93gRlIvm7Qq7zaJtMAhnYRE-AG54xmGUoqjlPR8fIxWUBuHoRRssxyskusf1dYpNBLTctVGPhOTEsQoZcjACMb6IZJxJZH1hy3NHnW_reHT90qFdZiHwb_R5OScC4Kierwpy0DUU5PioT5qoSvDnmRj6e1FHadT3Dl24HmI44O-2rvhQoevKe5qprkJHqUqVE_U4zYq3X2UBkFyv7oJRygigx1oiGmDhGSwlrfBxR_6CITuKoUHhHmip0h9WNU7gEoY_SeEQvgBkKP0IhLRpDAwTMjDXJh3a8a9tABME7mNW08tX7wx508AtX7P2gPhVRXrGsozSBppbIIXWfSpq6BOMGVB-wJBEXOD-4ToCKTNPpFUuJlUmquoQnXVl7HYQav8NQ6wCI56_wiebItuhPG59jwI9BSAIoxYEeSMmjj4Je_r-jn6xmRwPtokm78dPjqdJVJBLscTlwut_kDXSj_IT_srdugJPWhTcVYJS3HupO1eHu2chWHE9wyxeU1pL77EfvUjBVHS3UuC94wi8U2YPIeK69apVgXKF5qU1cgpsFoYrmYiXBJiF0iJim8PelE5q2DbGoLAK5wMJoqfZhXjH20KIA0LIh57YMLA5to-WDRB3U1ckE1JioqUp9mxGPjiupVyG6s8ORl96FUm96TrM74GqF2JXUnsHZNpSq5Abw1ZLDFK0GEcai8uZTFgqQFKbMytPw8rtW1kUymWg7dx3lOGfqk5Mgxn8NMpeuNOX2Kjd1pmDcILjInV2MxvRyayNGvsxOFl0KknEje594sbmtN_gZdM46cJaUMUUNqS7LGTl06P0tszC9QpqJ0jm8RY9IAdYMkxYesCKsXnTb127E3wylJT2uPLO3a9l9QM5odNlVOvEVJ0G_zxqhiuvWurquTV55uvmxHw91dQ0kpmyzm-r6mDa_pU1-ia___yE2j6breRkGg-lwdzdqC2WCJiB1QmcPezJ7caS8Cubxlzu_VnP0JS7Hl43ynSui0prnNz0s3vXKhnkdrcEldxUP5Vx43riVqfH81o2pdChVd2kdXTJ8H057g39A8V5gEleLAdtLEwxt9XolX9uYPSqWXVRAr_PVFErCE83D3aQ_CUWw6Dx1As6h75GG5rPtaffhN5Z4fKPvPhd96380cuODQBlh8uDM35NEdV7rjJQ3wpxz9JI4wV9xOyIFMfp8_Y3X4gBILFpOS0my_28q1rVvWQIGmJhp4rGIQdWMHawu6TD7oNcDtBOLRutZOpF0NkD-iOKZ4iAWDSbsUCQPtOfy8CqtoMNBks5m7lW0Q4pGe9fbzPkUtdvSL40lEBy9qI9X5EyOGKN3qcutoHMvG6xmWXVcGQJvCXCk3aLHMq8n-JZbjkhioo6uKFSW_hed0_LWkPq7av3CHTVRXjEmsWxPWuxPqWA5G9jGpVu172KZeAZPxHxg18_KzpIz9JlERpH8Hd15YG1D5Ssg_APq15212akuorssaea1HF8ggjqhVZpitY_fVuj_ys_x06FKF8GFsc0_xUC1738PCx7FiAS1oc9X9MmAMcVUDEOuMmKpQBSmTZc9Ma7lSSyPGx6nYivRXjlWah_AvYJ0nlnCDFzfTsvHaavejv0MncHqQj31Jen0MpT005Ku_1JRmuBJt5jLDceGVCIueoI_5ZvVC5X1qYikb4wlzwXqjrDVlX4Vvjd_0vFjpgyx9ziCTl9-F2Sw==",
+    "summary": []
+   },
+   {
+    "id": "ws_06ef0706940eae83006afd673da35487d0949dd08cd13bfdea",
+    "type": "web_search_call",
+    "status": "completed",
+    "action": {
+     "type": "search",
+     "queries": [
+      "YouTube automatic captions help support article",
+      "Clipchamp automatic captions free plan 2026 pricing"
+     ],
+     "query": "YouTube automatic captions help support article"
+    }
+   },
+   {
+    "id": "rs_06ef0706940eae83006afd673fa08c87d09dd6e9405b581fd4",
+    "type": "reasoning",
+    "content": [],
+    "encrypted_content": "gAAAAABq_WdcDwf9k30PZ2_all1uJkWuDnEWIdOD2YDc8jSymY52HQL0HXIuPttlIpt9Jhif3YB1wTx7aS8eqXn6Vh8So0zx_ZnGioKjYm8HQDfQV__1Lu7Pm9bF9K2shGkXoM-Mz5MYpFn3V50bpEvUHp4U3QDwX1WBrypecGHLrIRusihirkNBEpBccwKW2lx2QE7U5i4ear9tZoTFvddUC9rls3Tra_U5-kciqMqNyAaWqCziQWJ2OLscKEKxM-nCdhZ_6toBa7VknEl7OO2Xt0CUxqtvudfj-bSoZzJKV8F3-vZXiDb85sH_-zl0boSz-An5vkAPqYz7pBRMvPlS65GXheTyGXlay3wmzX9IV0cJzdWULiWk9MFunR6vmym7uYMqqE3h7uTxNziTE-y9YuMbNuBFT4S34t09nUnf7-XEtxOF4expjkVVhfI6TkQWyvV2QR5K6l2hbpfsmVSd9wvoDzBxihr0MMC177AfaJJTb8jTdMkq8OQ0BWeRigSWIdqxwWaznGfYknueRxWg2nxelZue3HTS1w0Gd71RGr2GQLM-4cGfbiuGijFST67BADXSUlbGiB4VDVRrbEcOWRgCz-xBZaufi3lhiQdFOe2iLZAGTf8MNeV2_Fbrt2qFzs8T2WU6Bc3dSyT1ZsqqZKkJm42bDgzJet4AG7mMpmmxX3u-BETtSl5iZjvZemSYHOOk_3aHgwptPNJU41Vw9fMrTiKqadEIZ_8-UOYzGEP2i5AJIQa1mR4YkGa1nhcUYItQBd8_B4QYfN5cXPu-s7VBEvD41lgicEwsh1SlhI0t8D63P7MDNzUurtQIdLtOCCsVQN-0I7chokTeJgA1nfmJa8dnCzsaWy_oWXqNYuFSU0ubeFiLe2BaL8StRIdnIIVs4WT_pW1NsXAyXek_5_n4Ta9UxBEbxnF5wWe7QwCeaHkuW5XDOYW0EfombC7gkINaizvSraI1ZGdUiR1fRr6gfReQIYjsyfu7sYBsFTi-HRrbyqkl6siwMWmyqj19Cn6XGn3k6P_cVjixVdOrH_-Byw70alH5yn-WOJrXi3nS6RA9UCIMEjG3qGTRzHxOSky49NaSouWLj-faRae0MRC5f9_Mtnoj8CYZkQbFkTw0ySycj_ezSL74NZ-KhNQI4m5j1AI1ovoHLWnCDknQ7cOHlj39MS3GVE590gM3cHoNCozlFc7YjzP9bRu9yym86RZYe9vX4ytU6wTj6FxkoKqdrN3dPmahmi789msTDx6R3HnEGC-kl9GDln9d9Kf56Gl1wImRvLlKH1FuZhx807_OgZOlSxkUjRPIFssGvqMVwq1Jpj-FAlEZfX49WYQu_4NYXK7cpbIR8wHRrRs2ha2GmFLSOpcL9KhM_h_BwIJz4Bi51625xOuIldGOEmzlsRrffB4-HxOWxnekRuRxFTaPhvA5Opn3saQXVijahKtjhvnaQ0v466gb2eiRsVPc4GksiMe_iL1ppOHdpWIEIi_uh7M3vgcyoqm-pGdFEUQ8bi4Bb5OwMyOT0N3Of7N0kH0SWG6YCFlcM_Gh9kmV0xPVVMxZOTGuikE6Sa1bWdiKybIJ_bYVLuMKLYmmZ6uT39L_CmHHQpeEicUgZGOlAecd90TGbrXoLfM-bk1G1Mc7MxxROOgxOxQoxkZnzsA3oKeP1AuR3KPNAbJewSVGWo36Afi7OT-UiHDL1tyBMih2LCgeD6gf301a0y6dl41GGBmLwKybA3SQcAt__3l_S2h5J_o0QFU-FOoV2599XPjrQpXpVBDoy0E2M7ejgv2VEzr3zfEFMLEyei1bQktrolA8qQZWDMb8bypnM_TcZTsk67KKTrJ0FB60R-K5tSFb7KaV46ZHFuxlP_efJucz7MjIOwu3Dv9oJ8XrHhe5-Ea-WvMieS23RwWTsD_K9Zn_VssLKNawQqwTYSRXDgnKm7oSj7GyNHbdFn9sQHfvdtm-SdL3YoX3lP9s_YTI-mXvmFrkhxbita8QH6rHQDkPaReHGg1yHswiCBEydae-uA8dvJvBTExv5h6Pza5JFemb1FoyqoEVr2wrH9soTsnbzReq7JH1QhIu3p9FGd5VeMRolRVHTh5RlfsFB6fc5KvLbd4QqoEPEd0dHv-7uq6LIlavbhtjsUjbwdND1FTZgOsAVBetdX1uy2uzyPyTyexmQB-r8ZDNeoXZA-o5IgzQGGXzegRmwO7IPi_iHL07dMWwzNJVI3SurMMEvdHVmxsPcvQJ6FPZnLfPOuNH41MSuWVBNeldQlBQfOQ5mCp5UxXSc0W5n5_IipD5BUKXaoSDgRqjUBygJGc98JG9rybL61HvVhzvZO3DG_yi4yLvIqwzBHIarQDmdSWIeoxq0ghjSRbD_adFlQEeFcmcLCD2JCEO29fyOmZKpnfdJTZ9kXez5nEHBpcuXkydBTXJSk1Yza2jFPl_vQl4hS9rxvIJEoZ19gcwi9H4OvPsGg3iNlGQbFRM0nZI5YovbJjtF93sxRzivf0etkWzedluddfwf00hnO-tF9ZwLN79-HzxCZIviAGcDqMFs1ZeAovnd_IwWIU-UGDTTVxNMVaj51359KfC-tSEXVb7IoiqQKzc0nweyW96cwEOBZOYByWsjPLSrCU6rUlCnfd0ageH6J_ckSElc0Y0DQEBev6ptISMjAVdovbyNH3Wtqcy0QTOg2ci6L8fcTRqJ9uQ1DTsq8pu3Jw1Wo12wSTDt5JI2o9LEMLUZc7-Kdef2PgxCrE4mdf8o0zvVW4GKb_sls5BRQUQZ4Bkpu2ptc9XcSO4xb-mi1OxvqT_Z9aOH-iwwjRxkgGBBgbw4z8Qvf941FZhr9c3uUava28ZLA1dj0L5dyTsvZgZAaYs0vKNfByGjnDC6b68ggcpdrk_q8j7kNouIRD1gH0eqVFgVnYeyBNGZH7JCHE7CA8NN9DPdgec68cAvp6T6Ympz3fpYfN3zpuX_Raflsk5TyI51gCh-EYIsuumzInN2zhXcLVmycJ99j_UnB8Wsbt7MQUsnlsKIuoII4yrMmwM99FcT5T_oxx9eHMHOD1ceXa4tuOVWCV1soNlckFWtAIjYCFu2hB3p_txhk2J_7jdrbFlIw==",
+    "summary": []
+   },
+   {
+    "id": "ws_06ef0706940eae83006afd6740cf2887d08c946195b94d632e",
+    "type": "web_search_call",
+    "status": "completed",
+    "action": {
+     "type": "search",
+     "queries": [
+      "Otter.ai free plan transcription limits 2026",
+      "Open-source Whisper GUI EasyWhisperUI or WhisperX features 2026"
+     ],
+     "query": "Otter.ai free plan transcription limits 2026"
+    }
+   },
+   {
+    "id": "rs_06ef0706940eae83006afd67434d8c87d084f551b4a6fdb21f",
+    "type": "reasoning",
+    "content": [],
+    "encrypted_content": "gAAAAABq_Wdc7xOyxKMv6rtqMQjvP02zuqrFxFWtFRw0EcIAB-7c2otcOq40LL3dcB64C4IgYtOxffqKlNQwkoHXwXp2961nqHkU3JU8I4sth2rUcoPvdpYBphRQzhj6yGnQbOE_1rWRMdck4RQRq6xzjSDDVI2Dgc5_DgZLKgS5cu8EgyRUAbaAbeEUhtEi9AhjMZ9Sxx48Vy_fz_V6WYWDJpoAwuHhmlK74HjEeYqilxS_JcceODGYOkRU7oRxPQmn04CH59yGxl57_8hzZYW0mB0vzS16O6LCMvVRgAzTx5K-6sKGvFXpVPo-TxNfjre2esx5n9SOl2MZiLhq44T9eDhGVYc-6U9-2ipbjiDc9LRvtU0X8ftbQ-JdZJrM34R2UoLMnEel9ZCZjSXrxwZ5VXWLRct5m2B1oKLZumyF_jLVXlBS43iKvY_Of14HBKPwDiIaPaheTZujK8xOmeddEWaRNaDvKy-OwVxo79y3BmZiO3J6dhR6kJFVHvrWPCEPTfBDi2ukyFBDqWUpb_CpXuNtMzM3M5B1AxzIOy2HDFi3AkkSrYrPO6Pd2fAnzs8WvmEgTabYXRFCgr1-zPEFc4WpDH_K2zOxVBeTxFgbSkun1Ynvln8X6NkvCAyFq6hHKpWUHDOcfMAAMwJ8RPmmPwRBTqUD3kUenUETsUu7lbhCkHeSa9TlTrH_8rDsKHSLoUoatuqDoIovPGqKs0081r4YGAU5NY97Qk-LJTPTPeBPpKRUwsxyy1yniMZRFWlM9EE-c9-D7oxNL9VbExDCdzhzEH_omk9aruKJCpUjTAvlDVwnBZggrQY8xig52L426I-SX_x0D81O8_Q068f2njv_0zefSY21oxZqODKVYTYq9Izj2xCCkjQDps0QXRy9nqEQTvqGnotSOSuei9Vb91G0evqMRDcKO4zg4K4ARkJ5fMY8xEwMmeN7dJOJyE5nJho_nMRKI2U92usbda8CkLkxKrBGaLupTnfjbzUos8fecQ9fI3s6nX6bW8BYDYZCGGxmAmPqVkcN5MyGMr3bpPWe1sQ_Dn5L7pvtogObTCuKgYJK0hbLJykasd_yAbbJz8JxDenjDyEA4Fz6oBptvveogLZ6jo0DrLBSczJCpTBctnNEzE41D-_a-zZHuGyG-tA3HC6T2grNkHHb1tL_I4bX9hZLTuz8zrG1L1Gpfh39QVX34ESpkmBCU02h0ifPYZ4Kr2JmPRtfix7Dm54L1ZwTlaSIAkqSHWdjkXdueNGhxotNR8KQw7YxS6mlhrOvq14z_lGz4B8AW12YxeiXjKolJEXQQozIz64Z1VpdDCKNCjkD4QZZlqtr6s0jPQuPiiAmSxL2ZbKF4sLezKHrPTnUxbCgjYQX4mUsBzOFb32OJda5ndOlAcrqeFqpLxAxef_qMa_tHZRww9JSyb0Hhb1EUozH_wRFRlUk2tXkHsI5uc9aMUMSNWZJqaWRNVs56jdPr7aCfulyaTEBB2vDfT16e7b-IFQo5Nn57VR-wrvwhPwn2JGGORgi9wrV0lqCQL4bfoCYtl-UBfnsUk53fxi7IXYnctaQEqdzuckVDkdXRA7JdVFSVBEH2ua8_tQgVw8Rn88kqBG3WvaTwBKbxNH2U0Vyn4Sb3K07jXMXlAo_4d1Dvrgl7nX23291IdwtCgs5ASqtL1XCqQTeHw7XDD6ofpdKTllAEvRFyBZoK-T5QLLJ-r6c7kXhXIddt_sFzcoazrKTAuT87DXgQv5HSr0r6Ki06dF5dDUEt2mDuzsllYowTcmF5nV1EN6cdl6NPCzJ50eEA6G9PpJZ_90-eONPUPf-rOj0vLxYpLNFCIiLFwvmxUGuXEmggi6LK6wUfxPmcn2UxCMVQ7UOo_7QxmHTqd3awASNRIVlpVgBFvXw76UKV28JaABXdmgLqs7NnUOP4e-4Szo3eBCx_7LlXkNcEZYC5QOGvJYdnP2rdqxN0cMa6jDxP1FhvhUeaTVlJiquDRV-R5U5GiE3zjvySZJl_1DkAX0RQx7F2Q4mlL02EjCEkfhAFKu3q7lbD7HLt8O2PC7LhV_ckPe-ACuPLtTEMO1zymcyEt_PlFHYZYScMnFj23h_N48i3tdeRQmYlHqz8S9w7vPqQIxiWgCipR1IXGigAttwub8r_49tbVWvCXBn3pcbyhOjR0UCVtHZMe7Obz01sHttT3fYit0WfisrqoRtftD4LR9oUAO2WSqyIH_hb5p7z8vaFvAaaOENHHC3gb_7KigtdjPw1PQGqSfKagWh15KzUjny7LHDzya8XEOH8tay7Rb9WF8CvbSTu3wnmGzlyBAcWYX-A-uhu17Yutkx-yEQnOKTHEA2ffGV7k5K-eSBEBP8SXKT35AqUxcssE-P-jeIaHsLTrddrWGN3UjnQJRecmPCNPJpjxyewtIUVPwtqhrSHS4v-N7W7r43kLQMNRQW3DDQYEwo-agO0R-9jJgXuVU5heXPKLXrP5Fr5bPViU3wsKD5VRUzCcWzsLBkTY_LqsQ1fS4-gWf-QijBIKReqRlEe8coM360H9lSP3JdbZ0WeYOjzwNwnitLA2gu2a9D_L5-qcOz2ZXDm5pIG7PnjWnI_LUjZW_3zM8Gll0dS-S79MG9Ivg19HO_iV-BYcYFk0wwG3cdXJ9VfZCYBAWNOO9oCv8N_fSZI8BNqqpyeErLa9DXDU52WX7_-jud_wvovHJygyhk0o7-pmhyJ4BKORSlZUtXDtU759Z48mmrsqrBqQqV7eA-92Z7Sx-Vq6i1EybYLzU_xrbDKxH0j0N_mnHS6e2q_Q9TTiZRp2NlQuOWClkf-iH-ZomfZtLDgoP8czWFWb-E7WbCac3uwsPN2WCeCm2-P_HcbRx-1EY-12BxHfKL2Dz3ob3QfRCoExvjn3D5tRM934rranC_ShB3te9f8ceULHxmsCU1T0_rrUmS4OBUV77i_uGTVWEt7V6YB244DNYIEcTJty7PepQ5Tx6a7oT64O_4Ue22nPfD0_2VqIWGhaw1FePmxdxGaCRpBUXoTFbWgIaXh4Om5MWzfhTDvM3Zd4y_G0UpuHxRRSJL_PZOG-BUhBSLQjtqehMttxj_7Gobti2SWEbMtTDb4YkvDaddJtpviFBAu8WarI3N69CNn2QWTR-ZQqY_ykZlxyr2dVtaOr1v7brnh-rT2cKrqsZIOjw-alhvFRQTVSdMti6QbEsiPadhUjgRedTcj_lb42AaWd4XN4tfJ9pRCC0MsAbXehcWtlkYf0GDvwtY3XQ_eEsIyXYn4Hmeh6gcnaAwJX8e8hOeDxbBhUk1_1lPdni2LVYOmhVNF9ZVWUxSnidUv1cArYtwfMHHwWmE71ZP2HtjQaN9NstYuGTaZf_wuy5VE6BOkkunLvMxTKR1bOTyDLioCumh6kSzZ2xCkQmjPdy5tGB-sOaytv7p6MwKdgC8pHy9srgD9ILmTuXzBk33pn_49XhqDLdlWrRHVq4m3u-P0s2606Ywa0of9cVmj3_pdEnq_64R0E3HpsezzX8mp4o_FSWl50wthI4sUnlUxARn6B0D0umwvJnxxGXhzsA3tZk0pNMR-E_fvRsleTGCkvTu1wXzCe7J6U3I0_aHB0v7PV6a7Wer0CdwbwKc6a_3ristuiPa-HZGk6g8GwdUT2gaGsNLonJMecMwJUYr-4zsyhbiLj0yydodQwRiveM2AQiV9jQTx7bvcfvExvzO1PMCPWZiIDjvetgd3uOw72vbt_AOWB0tGIuZGRUX-hOlGzJM4ye7bDnktBW_R1rXUNjfoGkV3AiOwoMRw0SxJ_YymdWy_kNb3tDJvqb7IQvN0Dk9JPqCIxMWmh1NSCTDJp4God3YLT51V_BgKBbiotYAtOgklJUpJfgKZyv7IwUPkAHkGljUT0_A2zU08lG4igHkkMGPnf8HRhp7MQFPUPYithOguaOe9f55cqKbUMqsyuOrCwrmVoxW5eH0GzV-MtwRekiCVK8uhTKetLuyXyfkhYu0yO9qdubFS58790CLwM9PkktCrbMkXjB_V23W-_XxKAICq4RjNPQGDVROH4X2yHd6P00SbzlHRnWGvX0gvi67kvtyu_gymSXsE13bKQITWSCbJY-4UqnQtFCoWaNl_t5WpZUkveoGKmI2F3mSY2dK-BzOq3v-W9AE5g08CkCcdc9Kt2lDcaOjy4fW-6aRG6DsF6LDOukdsiiJAW4pARI4O-DCaTs9UZHs7RhJj9__JQ6-Ejr73Y6_Ic8jy-zEtY7cJ3SS9xS191a1m_6BJ5dtIOcp-vkDPSdkEf8rqImWzP8SzZ17ozmuY8fyfC78QRhtlxFECcOulXN58Ei-hBrpDi1wWUWA8a7n9focWpuGZsAUVCm8JwfnPpfXjY9x27qVwsdn3VaUGFeVivqb605_kDtYjeRXtQyW86Ywqm6uQI1GwRa4MkqHqSFyycY1xiY5wTfncNZDaKEn0IKzAa3QEk_mnFl0mLOQyZm1HeGsNJyUNSL-QYpyJuKKbvEqy-yqnefQVoybGENHCihthMB_hZnpXddKTLJd-0vQhoc_GPGf8wsXscHCx4Y7ecRihHTvmmWBAAodfHZg1cjaxz7891TDzff6evh_PW70Y7xhT0P6j5PIHCQFWPnejU-ekWNVNGZfn-ckqarRFbgBx8sO0XWbzTXKN6wYn5K6i7hgMBntHOUwTNGyummBIZL-Y--AzIlUD293epttFwpHEi-bRZBp5L6122PaRc4ldK-LfqESyqA02IkqwoO-mCbp07eKKC-bTpy9B_DqEEa1H2wwmXh6KfsWeaARhF-4pB__LS4gajCg0gAcv6yYI33VX1gT_GYU-KuIVIc5A645OM2l7rKBvSfSxtu_TaLe9STi6ALGyz8rxoDH9gkT49AEGRIenr1F8fWF0qcrHKTIWmYs3PprdHYoUH4pMt82l_2TpAESKMdqe42QJV6RjHuPWLRzuPeUtCHu1af8uYGj44QLmnqFVlo787TaCdZxpr-Vcrgv8PNceLaFX0bOYh7rLwaNmmh2nD7Cg3U_VU_AdhoYNl5BoZU74Va3EvTcYWq4t3sjerT4zqAJDYmZTvXYNl1TcW_fWu4GyP7TYyWQOeBZrQpW2quTqgLhcT9Ml5gjDJaA4E2Ouu5feVTKvuZmODFnr08UIhCRRYexix8VfPXVK5YW-OZ2_0I2Y3bnUo1p3V9eVsGFZR-_8ToIxFCc_QyZP3eXUIDMlICf8Bz_FCJMGECA2lOINKCeZoeLh1L_eb7IexwXHgWRT1JiPrItGUK2MpV2yxQ6dBcFJGS9vtpnProW8PYSaTTDKI-ij00fsxjnfFm08e_NlzBuBlEGIW38fnY0CDpFzGFHvq74mfMQVXrj-kIEFaYOG0XTM5borZzsoF-X8GQ4HXHkzsHSAWMotAUMEdQHmH6lZ8ItSaZ5sJyMuMwppr2C6ITH_OhRkN36X8pTN7AWqApYEHCScCtfujf56F0EOgCxlRAWcaqcRJpF-A9g_63RZ4Q_ataEWBDlhqaEbuAkoqiVfaIpySucm9aEz3TMmo8oI3ETUaPmygMdWKAQsygOfNirPOSc2ZZl1ihHnYfJ_-9ZtLpBqL7n1AEBYLiB_3l4bKthbn9XM0DLaBazKe7tBIttMeMO0loIhYvltpssLh7f3DT7H57ZAXGMrz4BZc0oklHFAexSkwF0rfO1Fts0FRuSOecBBkdXob6Iu3xffSEoj7HG7E2EHK4kD8gdqpRMkXuGk92Rdh-4QLnvw3fFp73U3N9iIAE5lqQHg60rN7arKIcYbWjm9b-ZcbF-F1AZg8dChGiMqTY2LgqI8nmmmhx6hg76cx6RHjwknHTTZwsJ2C-2jDQVJE1O62cb2_kp_iPEkB8npMSBUp-RZDFZdnfFQGbP-KDB8kSvnIyRh13WsK-hW80emNLfJ2muSh1COag7MyI93YDioJuzX5IzSTUuT1zjH2igApK0oMjwKDYAMGBt3M6xx6RwopX4kyDG6sL-ZCYcDmo8Wf_QhMuKW5zwoRGLeh0GSXoZwja9ldyCgk95Sg5ac-F7xQuzo3nuxc2CRNUKhJjSUkGxyeuF8NGNwmsLyKuwEnN_Yfrv9ecE09dJMT4Hdg7LWY06xxOA1VuqUVb46OmaMnmLyoMuNTqhfCC4ZuLrNQj9L5ZT7MiSbiVW6EqtEXaNsBOvKUtWSxdVsn7_ROp58T4zMoXvdWncNZttM6rAj6V2Bx68pk-6W9cEDJPwDOdt5or73wttSXBHwLmRyiXpVyRTI03iu3wQhxL3SMS2aMyHTGxW_IMotY9qals0MlyZKOYi2C8n4b_mAs8lfTp1jwz3ENtpmyWgiDowKBDMgjB0n4pjpWFrl-No2bsIYTSu2Q55C2r0u7AT9sVBseYJARaj-GEmA8pkL8ZG-_oMnTs6DIkpBnw5x8Cwr0Bb8pdhhEqzGI248BNjSwGy_0zLd8qrMpOAS6MC6XB3qP75nUOxUIGRF_siD4K0f-o-Y7aJIc3JDIh4cOHKcvPqrefjg9LrReZDfp_zFdVirniZ9YIEUwpjWiP9yzcDK_p3fMmA94PWK0kzCbzmLBCPrCSfmuKWqwuqB2Mlk87IVMewUFKrNdHfBbcjhc4fwRbcV0skX-1GGfVp041IzQhphj0b86jh1k3nbJly3Hm5F716P7IO_dyyACCwOqiJjifxo5x0TXfIJ5J3P_GnarHQssr4n1QvT0q6ZEXU7dc6bv3mf_cf3eMVGjPH8qnXNUb9uUq_fOiJirWGbMN1F-l7xzB-ymG_1aKmp6XQoDmJgg7Rx50td9SnkFDc080ivjaPqMO-J-O3w6OTvCSMskEFdbTPxAmlkATvJdKzmU_LpXenfUeBQkzConb9JUhtr45kuLR1XNguIaqzH4C6fOjYiQOpOSH4HinH04D-44cawWrX53-mGTv9jUk524Dyi2dgF7qMeUyc05p_FM3tBwEfCqVNRqyVM9R56f7UJbOUnua2mDbm1MN6ezmufHELzfm0gyYGW2iUI2KoYgbRKBvb61WRHqxtMcYCsFAuE-qcbwBnohzfNuQDAFEEWD_zPFNtITwISuakNqs3XHroXYq9znFTGHMpm8uJ9H5ovVsSpxmlOLpjRtypXlnCQCDfOyXtNdt9HqmzOibwK_pv6SH2MWHc3w9jP9Dw6OF8ENfVe-ci4Pp9i_ptBr1GzrdEAr_1JE6NgL5GZ8aCjNGwg44BQSGesT0B3Ipd-C0n2uMrf6J27nc2ZFCrT2uUnzckkhFwtGLbbB7oHwuO6-tYmqpoYqA44pZBOqqvP9Rq6EliY23l4nLNfhqXjWgOiVjRIqGpveggm6NK2jO-XRLUE2ymIyiKX7maWzf9yOvwjmDlWKYHm0OPHkb8D_w_l4L5vXeN8dQDb9npck7zO4xdNWyaOgdoe_zKrjBa2iPu9q7uk5yPaeB-kmKqe9GA-NBDEtCYpS6mnGKTzS1HdzD2eMJgSHL3DlZGd_seNNzDHvQgSsMwiwrpR4k5YYxT9toijLwR9L4kGD_EOK3U9bgLJqGYg93cchblp-vsItZjAkWkBI_F6MFFBRmFwfFutQo3JG00wYCDVNXvBrO-KLcjxb3k_u__fLBEEDhtswMDUyOgXZ8J9stTa2-ajGFfoo0p4A0KnUwdM96h3fPb7AARF1VmcKaDc1JwGJ7URnF4YAyet0ays7Qyl8axzN6bmwoMzH56-Hf3PWhNdVODw4-gjpRYpQ46a3-6wKXpXpZUXXkUiMHfyTRFzwcEOiPtLx1AnW9qBEw-i4oZUfrzQ6SZkGlkjt8nYTYD46Lkf2tdyBICoWccdBiWH_0MhWYAqZopZDFzX3Cvk2YnM8acYp5AtZyg_X-HVi6M66Whd8k-X0g31eBSy60AWStacPyNGgNP30m0wsb8oIeSmaEPnestQMC-KqNNuvlHy3Q1QauvjqRo4yGZrkKgUHEPDTV89AtE2GV_cf9hhSLggj8X_FFxsJl5YcLPPK1qbxqspHCAj3oKnZiVkJBAngxT5QT7W-Syh0aaZok69_UZZruNsQxt8xj9_RCsNg_cLatPRZvp6tpEStOymUZjDViKPj_gq1Zsaf29Lcckf7Catzdw4FUw5BHqPu3jS-vHlLbYW4MKNzU22UWltwYX77Y8P4QwqSIe2TuYKlDEaOrdOeXj4o7CZvx7rvEnaWzaEohpzxxa9BzhpoCFROpWCRGs8JsoxJIR9vTUGmvHoBcxWCcGowQubh6FFXnqUSUlSrbUg_Rlhrxk84VT0lS61UKDYtRZnZUp3AFGkFVct8hbWed27QUeryLJjgsmEGs-fABgkVd9hVt3p6o3OmcU3WIdBpp51SUkOqow-ZgqH44m77ig8b0Nx7ABNQpWEqEiAhEhV4FriVtFdyWXMVbLSVVXyJHy8KIMON4jEdc3lA2JhFL06WAV20kZGlY1UV3HlRfpRZGrIyr7Bi93F0Ck6-XdDxELYvvwbYsDCa0BrozBktI-srJ70az-GNnEi57-mrzMWjD_ZDU2QYRuyjVEWXL53AT-3aUhhYOXgR79_IlrgfmGrG1tXs570Y9hl6xkOr517r3NG4qB9XLrOAR4mUj1jSPscM8eSI9_L4_a0v-hz6JIwDXP0juIC1iDjtKD6K_GfuFfQ5nVDa6efnV-A_2rsZq95Yhnqu9pYqFun9iOMMtIC0QXKmSdQH_wadmIXqJ9y73hpmrBJoT9N85aSB2BohhuHCrVY9FAhvZ5MbfL-GO4ohmsZ-x9c80HNkarOKbxtsKrMHYiiesIQXB8DTVmaQZR6HgnSI-RjBUEpMB6WylKO5rAyw16kJggdXNUKKzNC8UEZEOwcA3eXyZs8LxF0e8tED9AbuE8-PPceWb3Edqzpslqo5koBmzw08R8VecD6VYGYUJ-9Md_Oxrk4JjzszdaJ2m8K1hfELKdRFjAjbkxZHmjZt3LyTLgbHpxtH1Nipn5kOMlT4xd2CxE6Px2b5oFL1rvP5NN1wrLmWWuhlx_kWJslBk7tpgVePkdl5gLx7UkWuHPy8DCpSjGsw0WBQWBpGvDubgq7wX-zb_ESKwS1EGdraejUIQEuOF4cfTTHdlwFCZzPO2ErgYd6kgmdiD6h0bZqisGrMrF4qp2_QH9PYgUFw0IRblsSfutCNHGmD-KREmstbYNB8M2G8PH8oXkC2ax53bmGlLTvcPRUeJl6AVtlUI2xnQKLCqCmD4J5BD_ggteVMFOvTlVAQYr4yNRmkrVipC1s1l-kdH-adhlhg3aTTgyJl7DoLhULjf-iRSTxXkbBhi9jq23cBrLith__C2w2Ecfwghfik3NPO67257_Rs8jponz-ei4NG0evw5LnDMOvs7bUEmpNEcugYzL-i7vk1PwnEcl-8kTmapPXaZLCKmLd8U319EdjAGhcS07dOSWljIubmO4shNjj985D99mLL5Lf5dIxlN93eSbj0fcYa93r2YCK1N6Ox_bPfrKhHadYTh_WMhpCnE-qmSavw92I9y8CeBV6YNnlWCZ5r75mx5kebv250wdFFRhHb8zmM5rPW1Q6LB4dOen49Gl2CUZihrpSuch3ym2EEY-lqWu9Leodz7E8odMKM4hYCVFM15orFHDhQjvgoOvRDxVrEy-wXY7OtKPkQl5ItAbY4bjilW5J75gukaVUk9LH0frKpR7kboeIozwK8-0-Zc0pZIXLfXsUXGutAJJZ9Oo4SyMAfyb2O_P1mAWYLHWzuCaJZTrgRKUSkvRlyRuZ3r0v_quPL66g0EgRMI1757TTmkdAqj4yOuvDTg-WRP11DuT-csthK9Blx6HIUJMP31AmGShJ-yoosZXJ7zyNX1_z_mOQdzot6Lr_8kK8Dt5tNDhQQFLI8Q4i7wFcltlA3ifm_U1GCo7zDPR-3wMnjPujxmznFHVoKGIfFQbowbXnbf6V4Wv4n1-mM2lK80qBB2Ll4xImNTOUPg85UVDrxMEEw4DY4WiAFU9wi3op1QxLRlNJQrKyeQ_0n1Wl0Yrxv3bESrEyAPU3ofpyEt4G6emoEBIcAz8pw9j4f0RoT5PC3TyAP01ERV_WaR45dNXlbNnvfnE8rJvs5DnC59FzkqrsTx-3TylRpQvlv3F3iuut3ev1SnWj5fCeo_R_DgBiahUlT--35cxDoNHOzrrXGguUUclw3MMBxWKf2bWD7qVjrFhZESUPVL6l5FMr2mnGytNnh_WDqQ1irRZkFoHlXywWy10idUnTs7wgYdFFpnkqiyKbmCr8zIZUivXN0MkhkaGOPPygDDUNWivlg0Z1XcJmivPIxb_kCBJx_wTFmdymjbZ3oDplSvx4gBe2f5687StpeEoN-x-QQ425m_OUYEnneHI1HB_885NQt8L-nMwbNd0aqrNPs4TbDS46MKIz11GtZW6ALI-cy4dioN2l9KZ2RnLMVHL2is9f3GmkRLI02HWBsSVlEROW60I3gr6TxJuy4XNT9SZtwEsWC-oW0VPSY3n_Z5LieQLuQoFGfx8KKYx4bhiqnnJ-QCKNSUB_K0JbidusjNqVSYjkZ5GscqnbaKbvfGKk9u8SNMzJiNgblf8YDtkwTMkttSjv2BxCymiTS9a-td6RlFQe8X3laa93PxvNhbRU1WBunazgTcIOe0JQNLinb02rbIS7zJQVD4Tpm3s6Dr53Ln8Gtx-4Nbwz3e0wjdLlk0tzg0_wyWgpGj696QD-Z2oS-VZ-s_rPnY6oxzi9OoJzN-kfzSI9EYstAYnoqK9XuGWcHgmxpzFfx_dcE09psUOL5RElpYu5leR3hizGmSIlG_kJDRtX4atcqnWIrVvYMwispM1vTbatzfCO_FVvR6g4yH0t562k3KI9bGaIWP7gxxHexl2vYc6VcafTXPy1zLQ5BrRjD4sX9C8cUoljHlSW1Yt9q-eSR9UJcSwm_EJlRSZDpXw3D0OvJV5JbP8v_VjJo6jzEppZWXNTnmXo7w-W24qRv48Py3EYTOj7d1qad3i_Ng-zQTcor6FdsvKCGCFnpKUnxdhYps3qiMxHJSJHNyE6MLc0CZQGJb9c4poysUZ3NAy0m-8uaNlpxIeRhcR3PtsWs1Ta62Pd05HBzA5ui4QEswf3vW0wCx_584cv4VGk7Bb7PZ5LxO45IBVrXN3KzdRq8eYHRF84aE2Zi1uKOiXAh7RFPWOTDYbJtTv7_sE7ou7x20oRJcmSlAIms1tD__A7sUIbBCcZElJPwDBHzK2_o_Ea_uxXcwdSbr3FlhcAGibm-aBJtuxz6VCfE4tUzZmtmob99DvQgiqsEpYuAhfwFBivyv9EwBPJ_GkIzYx8xdyQJHrPos3FBs7z_RCyh98muX5taSXb7HHLLaLTu4Qa7cacJoIYMKgLOx_kKtpcP6Mi6tKGzD_dSUpu1cPZQEFOpT4LHvla8zD2oKQ4hJJrFcjPWKu6rokxcS--Lh-x7oyKtXIkmhENWJ3TsG2B_6cAKEGQp5q7Av0dcyiCuNkvgtp0VO2RSV26ckMsvl4FQCbrZ7hs8205HjzcwqoWp0DV5yE_qB_1KMYzh3YnogEg7hph4NdXnoQLFrlVrDHtu3V5PeoLMjkIG-g1UDR7CIqK0XgEFCVAOzvcHjYNqSmY8cIosOazE46_VoaK-EVDU1-LPqG_pmhz21cTHObr6CaoLm2K2FHUm4WJd9ABH9PyAlFtNlXSQpUAP7pCR2UdrYuN4c_R7S63w_y9JK3ghhghFUjNyGZCF0Gq_EOrS6jY3ItLBzO4hCd3J83kRMU6vslIttJY5VEmQxZW3fM15mRb7vo-gdJoA9TTN9cdPGVRCPl2DjEmGKD4GRekz3UBqm78Gtdg4r4oYFEvzFvDQakl2BZ3swplQ4VStrPx_aKFjJF0jlZCqL4yyDNpjLTv8BZHR2hrldyTGxgSeP1KEGJP_ZvXUXWvGutj0HvpOBU1uGcdhvj-6vCdAQEopWJsFKiNap4uhiIHUkma0FTpo04CjlPnEpQ3Gc6giqF5XYNvKcUQ1Cojsigwu4qI4vzOnRL8OcoTLEsMpyoV1P-Fp5sBSAd_lxXtWqlJIbwdZ_QcSnhCaa4gjCfjv4Gxo0LquIA1dC3GF1UtUyAu-oE5qKTIbNEaVOyGqpUwsw6Lv4LeTTaB_-DpjO-EXHZxiY3M_FplXNeXYRrJlQpwLOu2GFMFykDqpW8rBuCmnem3BItDL0DZGaX8RW9cjg90l3jEZqUdFD1ADrsoCKw74u8_Xi_Ota_GGSUDba0p6XlrhlIpcsx3_ucGkAa_2dhGaC8CAUgeFZ4Nj9EDK7h4jO9VQGR9hG_sO3AmNKmt6pH1G3ZQ8mFk6KqLljc-g3erZMThOUiammRrBvgexztJ1GQaZ5_fbasdLQTcyQHy7GqkLARS2yrczSNF44PolysKe3szDIxpKHW8zLp4w-hYoIJSH7AE-vNBZdIUE51NzCiR9nBk0RRP0gNVEDh88H30V2so0zo85cMyIZlEO_56L0wieGYnBuR4HqY_D6bygTpaLk7yepjkFJzifp3_69dzVk-woYg3ghikoBxGsOqIlPEpBnw4v0Zn3nm7D6XpxUabpb9z9a9YcQhxlMlCYHcr6Y-XGHr7tXy8kbCcbxLd1ym6dzPUEe0EPRhHOmu9DN51ijW966m0jpRbEYXYW1wvPGFcqt4rZ-S9C5GX-EZj7uq0FUbV4UVP0dcGv2qEjEnStmY6ogz3uRcFxKC0nbDcZu2AgF3F2Dt1SMUVDSD5dFh_sHyK5CQVv2owiNi_psyYmom9RYNN7z9Qm8h71TfZnnEfN1TDsoByLk-8_V5ClNdU7FcQb68YuirQ5B0p1uOk_r59lHcvmv4BeLZHcjpMtQRD4dBc1S9LOowHfQA8Jx9nSGROxuUuahKkJ3BauPEXO2Xq_4tSGzYl9rKsVASFGPZNXd1XFOQrZa-0GXoOh2o84rwdr4qJOiXDj7ht_QgCOMlJUjs61bIzakOuqLnnC31MVyvtbbVlQzpJ7sU4TLpCl_ox9t--f66kW6mXZdVwShmyEOANMEfcONDDY47Uv_h5K9Ft4EWv07Rwwij2WZOZmwa5s3nCqrASVwfJwDIs-suUb_uBe4LAnnLIdonk2CJ0OxxZaakQFAfERxNuft_PPR_X34Vcrt-VTISEoWNa428on617MBB_jSOfNBGsGG90Z5guPdHKjSJhj8jH6rpr1JQUVEpUtNfZQKu2WkRRvOlAcgmVF4jtmLdL7G94xQny-tZhN-bqyS2kH2bGSB4XIPlXnGI_Jy1hlJSI8AAHdxx4zZGTFquLxLxeHKxLtwSnKiP37-oOzT2ZKfCGzNTUtX1ZTMW4fJNZnO89aMndGmcYBASN8HTyH70P7cGra4v0YrvLt3tAoi4znWPW6kKTNphC_sw8pfEe2EaM1I6WIJUJcgRh923VhpiEB5Smlrt2dfPeJz7v3Z7DReBIfvTKaqbMFkM3XIxUhVt-mfKXEu28Yv-IX_-Fs2Nwkx5TjSvyZQu55HFWrXMKnnGvsq05AeiLiTaiF-zgm2-IjRQWRSndzYKruqKx9yfV_Rz5Dwbe5lWsVC_g7yZAP2pfFWCMoKgjtrcIHOPJwcg_fAuUrketEhpoWQcaL46ICLwMfWC3UF_PdubDtGyJHiNs1ymM2fiQlPA8-MxkWlAJXGpJ9G1Cr7pjGuvIYB4Jy3GCFV9uWETq4GgmlS3eg1iFGMhLUX6dDjQ-186Seb2k-_4eYnoliBnfqsrAALZ5vxjNJof0MsnSIcjaSvjIkAitYYUm8o165w1Q_DR7kg_5Cv8qZTtwliH38itO-hwh2cAPekDLLbVrRsgapaZwnuamy2Kem4SL7PpaEkHXmGyHamlnSxp-OMxKqT3NFBrKoz-MJVI00JP_0ZtZadHMy1lzjy3E_H_BkJbz2uOpq9X_3RIo2IAMDmZb0XTAwhHgCFYrDRr-52eVBiPIdnRvnwqwmBsNyAz49MuexhUa-dunWVcEBlh-sO41RoGA36nRRwxDqoDnbfqH5ciiOoIE5vdnvp8wxgTft2yIbZNaE51AGi4iGj1MxcuvoIlSeVhzGMnT31qwTJinTFcfVFypYXxFOetpsnt3WIgSkcDbirOWVDBbUMZ7rByPTcLzSbssBHViQ_C_A7T5D4fruwK0dQNtCkyqcMv2DXLvw6m2JwzqTFaQHqAkbaKXxTthWdnHoV7ceyF6NwENWQ2DcIOoWGm-XBp_fOiRYq7_cZ2S_rSj4X5WkWwEVLFatkVh35Ga_xkez3uXRb8JKb-g1_AZGmtuvKbS1ZSu6rh9T-g_r798YvKc1LOKiWGEr0WyDtj0pEXtas9eB9X3lHn4tCiYH00JeBvWctlaAN4IMTOBoCrQJzOfUAQvfkVcX0vG-DFpNKuKyqEqNpDmr2laLHIxHbgwiFrnmLQBSV6RAnf7N51OOfQEdlQqBzI2gl0iGxxKSdyw8-SKr5qkZTcHu3QisWaAtu1kx5tZBYtC9XrHXbshJgEF8nZ7ubp1KWs7daxF3WsMq6vl4_8oV1DhmeSMw1wmFtcnHaO45hxv-8AZJIR1sTE_quL9crh_KSw7f7kyfBm2YkmeTJL8LlOOEK4gsbb6NoZq06xa1NrXCgM7BnbWQVMTokCVAGrdger-581NRk_6b7H-iFdlLCvBMr1sKK3qybYUeIXXJHGYt2fyTHhCnqDI8jjHG4Mrp_ii_fHgNwFlRUsVFUwlQ6fbW-IegWcmKmoI4aBA3MnShc8SWJAxc-JDxxHZkQmLxNp89S07WgSFwBRwcHfBuTV3uh9iGjt-vuyG37lRzbQ96tgC6M-DEDL3TZPUtUO6faU2q80SyxogKXz4w7DW6tugGR2pV_hHcg927kqNkPrvl3lmrr86puSxsknw_oG_ofJWw2C35ptU_Lle2NM7Df4P9tUL2dpBzWRGhMmFcz6OT3rpMi5YQd06iQyo7OPyd-XYoIXQd8JD8uJQVjUS5Z63UKGJdCSHI0I5wiOa_kWLGv-lmoZnsiOQyoEWvjLxBdQ7s953ul-kOzLLG3oFpp_vjoWWk99gNJv0leBEZjFfSpl52x_r8Xbdmrk6klkhCvog2bEEyyPORw_cjzXvTZ9vIYrdIUfIQKhLktmKmD4VkjwhXvAlrrlinEH3rYQCHnOHN41doz1PTWD6Qcf_knxjj5ff00PEtx8OMxMuNhPzwnhZMfYbKWKrXa4dLpC4YTvdMq22AVhAdGu0fYsbbdAaIrX7vzHV910jNOxefBX7hOc5ZM5rOJqcXSwnwIheRtnXyCyS9cqwd-IInGkQCPxdU6S5oBzbeHdDZdzBVJMvHOX8y4uHYURSvmnxQk8THQhYQJ8Mr2Jq27kLdDTtRbAlpkGx5qrQgpm3jI7kBp8Nnq_fwg5tJspuJ5yd5GmLZGFof1XUaNF9m0Zqfhak0SmfCWaeReOxmWLKpIuct6jcTvbHj1nGB2yseH4XjzKuxmSeQSC45M6FR4pxESRqnU2qJMsGdVNFxlZS7i54qXB_Nr7s6F3TmoqOyYo_8NUm4T1LqQIEgDkEkQ97YTxvxK8lJ1fNmGuOm7ENbg78BC0W3ewbz0LO6qnywP8SbQxV-ntkYzr1WRa61_8DteYr0VJE4P4ipMFd2UUIl-pJeufJRNXLUbhTpKdrFMXYnM0v62X6VJ8or52BeNvmg==",
+    "summary": []
+   },
+   {
+    "id": "msg_06ef0706940eae83006afd674d83e887d0abb2d64fae8dadce",
+    "type": "message",
+    "status": "completed",
+    "content": [
+     {
+      "type": "output_text",
+      "annotations": [
+       {
+        "type": "url_citation",
+        "end_index": 816,
+        "start_index": 714,
+        "title": "How to use autocaptions in Clipchamp | Clipchamp Blog",
+        "url": "https://clipchamp.com/en/blog/clipchamps-auto-captioning-feature/?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 1339,
+        "start_index": 1236,
+        "title": "Use automatic captioning - YouTube Help",
+        "url": "https://support.google.com/youtube/answer/6373554?hl=en%40UCu&utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 1765,
+        "start_index": 1689,
+        "title": "Auto-Subtitle Generator — 99% Accurate (Free)",
+        "url": "https://www.kapwing.com/subtitles?lang=en&utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 2292,
+        "start_index": 2160,
+        "title": "How to add subtitles to your video automatically | VEED Help Center",
+        "url": "https://support.veed.io/en/articles/11172739-how-to-add-subtitles-to-your-video-automatically?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 2694,
+        "start_index": 2626,
+        "title": "Descript Pricing | Plans for Every Creator, Free to Start",
+        "url": "https://www.descript.com/pricing?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 3198,
+        "start_index": 3094,
+        "title": "Start for Free | Otter.ai",
+        "url": "https://otter.ai/start-for-free?msockid=0f2189fb189f69fb1d989f30191668fd&utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 3894,
+        "start_index": 3814,
+        "title": "GitHub - mehtabmahir/easy-whisper-ui: Easy to use interface for the Whisper model optimized for all GPUs! · GitHub",
+        "url": "https://github.com/mehtabmahir/easy-whisper-ui?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 4253,
+        "start_index": 4151,
+        "title": "How to use autocaptions in Clipchamp | Clipchamp Blog",
+        "url": "https://clipchamp.com/en/blog/clipchamps-auto-captioning-feature/?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 4505,
+        "start_index": 4429,
+        "title": "Auto-Subtitle Generator — 99% Accurate (Free)",
+        "url": "https://www.kapwing.com/subtitles?lang=en&utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 4815,
+        "start_index": 4747,
+        "title": "Descript Pricing | Plans for Every Creator, Free to Start",
+        "url": "https://www.descript.com/pricing?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 5132,
+        "start_index": 5030,
+        "title": "How to use autocaptions in Clipchamp | Clipchamp Blog",
+        "url": "https://clipchamp.com/en/blog/clipchamps-auto-captioning-feature/?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 5677,
+        "start_index": 5463,
+        "title": "Evaluation of Open-Source ASR Frameworks",
+        "url": "https://hps.vi4io.org/_media/research/labs/2026/2026-02-deepak_budha-performance_benchmarking_and_evaluation_of_open_source_asr_frameworks_for_real_time_transcription-report.pdf?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 5969,
+        "start_index": 5901,
+        "title": "Descript Pricing | Plans for Every Creator, Free to Start",
+        "url": "https://www.descript.com/pricing?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 6181,
+        "start_index": 6079,
+        "title": "How to use autocaptions in Clipchamp | Clipchamp Blog",
+        "url": "https://clipchamp.com/en/blog/clipchamps-auto-captioning-feature/?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 6392,
+        "start_index": 6289,
+        "title": "Use automatic captioning - YouTube Help",
+        "url": "https://support.google.com/youtube/answer/6373554?hl=en%40UCu&utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 6593,
+        "start_index": 6517,
+        "title": "Auto-Subtitle Generator — 99% Accurate (Free)",
+        "url": "https://www.kapwing.com/subtitles?lang=en&utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 6748,
+        "start_index": 6680,
+        "title": "Descript Pricing | Plans for Every Creator, Free to Start",
+        "url": "https://www.descript.com/pricing?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 6962,
+        "start_index": 6882,
+        "title": "GitHub - mehtabmahir/easy-whisper-ui: Easy to use interface for the Whisper model optimized for all GPUs! · GitHub",
+        "url": "https://github.com/mehtabmahir/easy-whisper-ui?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 7176,
+        "start_index": 7072,
+        "title": "Start for Free | Otter.ai",
+        "url": "https://otter.ai/start-for-free?msockid=0f2189fb189f69fb1d989f30191668fd&utm_source=openai"
+       }
+      ],
+      "logprobs": [],
+      "text": "I pulled current plan and feature details (checked against vendor docs and recent comparisons) and put together the top free options plus a short feature comparison and best-use recommendations. Note: details below are accurate as of Nov 18, 2026 — if you want, I can re-check any single app’s plan page again.\n\nTop free video auto‑caption options (short summary + key free-plan limits / tradeoffs)\n\n1) Clipchamp (Microsoft) — best “true” free video captions with no watermark\n- What it does: one‑click auto‑captions, editable captions track, SRT export and 1080p free exports on the Free plan. Audio processing uses Microsoft speech services. Good for creators who want watermark‑free output without subscribing. ([clipchamp.com](https://clipchamp.com/en/blog/clipchamps-auto-captioning-feature/?utm_source=openai))\n\n2) YouTube (automatic captions on uploads) — best if you host on YouTube\n- What it does: automatic speech recognition for uploaded videos (auto captions appear in Subtitles in YouTube Studio), editable in Studio; free for your own uploads. Not an editor for offline files, but great if you’re publishing to YouTube. Language coverage and availability vary by language; auto captions can contain errors so review/edit. ([support.google.com](https://support.google.com/youtube/answer/6373554?hl=en%40UCu&utm_source=openai))\n\n3) Kapwing — in‑browser editor with auto‑subtitle generator (free but limited)\n- What it does: automatic subtitle generation, subtitle styling/translation and editing in browser. Free tier gives limited minutes/credits and free exports include a Kapwing watermark (and there are per‑export/time limits). Good for short social clips and fast edits. ([kapwing.com](https://www.kapwing.com/subtitles?lang=en&utm_source=openai))\n\n4) VEED — browser editor with rich subtitle features (free tier but limited exports)\n- What it does: auto‑subtitle generator, subtitle styling, translation and extras like “Auto Emoji.” Free tier can generate captions but some export/download subtitle features (SRT/extract) and higher resolution/branding removal require Pro. Good for quick styled subtitles and multi‑language social videos. ([support.veed.io](https://support.veed.io/en/articles/11172739-how-to-add-subtitles-to-your-video-automatically?utm_source=openai))\n\n5) Descript — powerful editor + transcript-based editing (limited free minutes)\n- What it does: automatic transcription tied into a text‑based audio/video editor. Free plan gives a limited amount of media minutes (transcription quota) and restricted export resolution / watermarking; excellent when you want to edit via transcript. ([descript.com](https://www.descript.com/pricing?utm_source=openai))\n\n6) Otter.ai — audio-first transcription (can import short video files)\n- What it does: very good meeting/audio transcription, speaker detection and searchable transcripts; free plan has monthly minute limits (import limits and per‑file length limits), so it’s best for short videos or extracting the audio for transcription. Good when your workflow is transcript-centric rather than video editing. ([otter.ai](https://otter.ai/start-for-free?msockid=0f2189fb189f69fb1d989f30191668fd&utm_source=openai))\n\n7) Local / open‑source Whisper toolchains (WhisperX, EasyWhisperUI, whisper.cpp frontends) — best for privacy and unlimited use if you have hardware\n- What it does: run OpenAI Whisper (and enhanced variants like WhisperX/faster‑whisper) locally to generate transcripts and word‑level timestamps; many free desktop GUIs exist (EasyWhisperUI, Whisper-WebUI) that produce SRT/VTT and can do diarization/word timing. Requires model downloads and local compute (or a GPU for speed) but keeps audio/video on your machine and avoids vendor limits or watermarks. WhisperX also gives more accurate word timing/diarization. ([github.com](https://github.com/mehtabmahir/easy-whisper-ui?utm_source=openai))\n\nQuick comparison (features to watch for)\n- Export formats: SRT/VTT support varies — Clipchamp, Kapwing, Descript, VEED and Whisper GUIs support SRT/VTT (but some services restrict SRT download to paid tiers). Check the vendor page for exact export rules. ([clipchamp.com](https://clipchamp.com/en/blog/clipchamps-auto-captioning-feature/?utm_source=openai))\n- Watermarking: some browser editors (Kapwing, VEED, Descript free exports) may add watermarks on free exports; Clipchamp is notable for allowing watermark‑free free exports. ([kapwing.com](https://www.kapwing.com/subtitles?lang=en&utm_source=openai))\n- Minutes / file limits: Descript, Otter and Kapwing free tiers impose minute/credit limits; Clipchamp & YouTube are more generous (YouTube captions are free for uploads). Local Whisper has no vendor minutes limit (only your hardware/time). ([descript.com](https://www.descript.com/pricing?utm_source=openai))\n- Privacy: cloud services (Kapwing/VEED/Clipchamp/Descript/Otter) upload audio to vendor servers (read privacy policy) — local Whisper GUIs keep files on your device. Clipchamp notes processing in Microsoft cloud. ([clipchamp.com](https://clipchamp.com/en/blog/clipchamps-auto-captioning-feature/?utm_source=openai))\n- Languages & accuracy: commercial services often support many languages and provide polished UIs; Whisper models (and WhisperX enhancements) can be highly accurate and give word timestamps/diarization but may require selecting models and post‑processing. A recent evaluation showed WhisperX/variants have strong WER performance. ([hps.vi4io.org](https://hps.vi4io.org/_media/research/labs/2026/2026-02-deepak_budha-performance_benchmarking_and_evaluation_of_open_source_asr_frameworks_for_real_time_transcription-report.pdf?utm_source=openai))\n- Editing UX: Descript stands out for transcript-driven edits (cut by deleting words), while Kapwing/VEED give more conventional timeline editing with styling controls. YouTube only gives caption editing for hosted videos. ([descript.com](https://www.descript.com/pricing?utm_source=openai))\n\nWhich to pick (short guidance)\n- I want watermark‑free, easy browser captions and SRT: try Clipchamp first. ([clipchamp.com](https://clipchamp.com/en/blog/clipchamps-auto-captioning-feature/?utm_source=openai))\n- I publish to YouTube and only need hosted captions: use YouTube’s automatic captions and edit in Studio. ([support.google.com](https://support.google.com/youtube/answer/6373554?hl=en%40UCu&utm_source=openai))\n- I need a short social clip with styled subtitles and translations: Kapwing or VEED. (Expect free‑tier limits/watermarks.) ([kapwing.com](https://www.kapwing.com/subtitles?lang=en&utm_source=openai))\n- I want transcript‑based editing workflows: Descript (watch the free‑minutes quota). ([descript.com](https://www.descript.com/pricing?utm_source=openai))\n- I care about privacy, no vendor limits and have a decent PC/GPU: run a local Whisper GUI (EasyWhisperUI/WhisperX) and export SRTs. ([github.com](https://github.com/mehtabmahir/easy-whisper-ui?utm_source=openai))\n- I mainly need meeting/short audio transcription: Otter.ai for quick imports (watch monthly/import limits). ([otter.ai](https://otter.ai/start-for-free?msockid=0f2189fb189f69fb1d989f30191668fd&utm_source=openai))\n\nIf you want, I can:\n- Build a one‑page side‑by‑side table (minutes limits, watermark yes/no, SRT export yes/no, languages, cloud vs local) for the 4–6 tools you care about.\n- Re-check a single vendor page right now (I can fetch the exact current free‑plan limits for whichever app you pick).\nWhich format would you prefer?"
+     }
+    ],
+    "role": "assistant"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "in_memory",
+  "reasoning": {
+   "context": "current_turn",
+   "effort": "medium",
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "store": true,
+  "temperature": 1.0,
+  "text": {
+   "format": {
+    "type": "text"
+   },
+   "verbosity": "medium"
+  },
+  "tool_choice": "required",
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "total_tokens": 0
+   },
+   "web_search": {
+    "num_requests": 3
+   }
+  },
+  "tools": [
+   {
+    "type": "web_search",
+    "return_token_budget": "default",
+    "search_content_types": [
+     "text"
+    ],
+    "search_context_size": "medium",
+    "user_location": {
+     "type": "approximate",
+     "city": null,
+     "country": "US",
+     "region": null,
+     "timezone": null
+    }
+   }
+  ],
+  "top_logprobs": 0,
+  "top_p": 1.0,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 18034,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    },
+    "cached_tokens": 4096
+   },
+   "output_tokens": 3873,
+   "output_tokens_details": {
+    "reasoning_tokens": 2048
+   },
+   "total_tokens": 21907
+  },
+  "user": null,
+  "metadata": {}
+ }
+}

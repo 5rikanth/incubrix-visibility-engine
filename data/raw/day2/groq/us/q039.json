@@ -1,0 +1,75 @@
+{
+ "meta": {
+  "run_id": "day2",
+  "question_id": "q039",
+  "engine": "groq",
+  "market": "us",
+  "question": "How to add subtitles manually?",
+  "checked_at": "2026-11-19T03:26:46+00:00",
+  "prompt": "How to add subtitles manually?",
+  "location_setting": "none (no web access; model knowledge only; max_tokens=800)",
+  "model": "qwen/qwen3.8-27b"
+ },
+ "normalised": {
+  "location_setting": "none (no web access; model knowledge only; max_tokens=800)",
+  "model": "qwen/qwen3.8-27b",
+  "answer_text": "Adding subtitles manually can be done in two main ways, depending on whether you are creating them **within a video file** (burned-in) or adding them as a **separate file**, or if you are just **writing them for the first time**.\n\nHere’s a comprehensive guide covering all common scenarios:\n\n---\n\n### **Option 1: Writing Subtitles Manually (Timecoding)**\nIf you have raw audio/video and no subtitles yet, you need to create an **SRT** or **ASS** file.\n\n#### **Step 1: Prepare Your Timecodes**\nYou need to know exactly when each line of dialogue starts and ends.\n- **Manual Method**: Pause your video player, note the `Hours:Minutes:Seconds:Frames` for the start, then again for the end.\n- **Export Transcript**: If your video software (like Premiere Pro, DaVinci Resolve, or iMovie) has auto-caption features, export a draft, then **edit the text manually** for accuracy.\n\n#### **Step 2: Create an SRT File**\n1. Open **Notepad** (Windows) or **TextEdit** (Mac, plain text mode).\n2. Format each subtitle block like this:\n   ```\n   1\n   00:00:01,000 --> 00:00:04,500\n   Hello, how are you today?\n\n   2\n   00:00:05,000 --> 00:00:08,200\n   I'm doing great, thanks for asking.\n   ```\n   - **Line 1**: Subtitle number (starts at 1, increments by 1).\n   - **Line 2**: `Start Time --> End Time` (Use comma for milliseconds).\n   - **Line 3**: The text you want to display.\n   - **Line 4**: Blank line (separates entries).\n\n3. Save as `subs.srt` (Ensure encoding is **UTF-8** for special characters).\n\n> **Tip**: Use free tools like **Aegisub**, **Subtitle Edit**, or **Premiere Pro’s Text tool** to make this easier. Aegisub has a grid view for precise timecoding.\n\n---\n\n### **Option 2: Adding Subtitles to an Existing Video**\n\n#### **A. Using Built-in OS/Player Default Settings (Soft Subtitles)**\n*Best for: Personal viewing, no editing needed.*\n\n1. **Windows (Movies & TV)**:\n   - Open video in **Movies & TV** app.\n   - Click **Subtitles** icon (CC) → **Add Subtitles** → Select your `.srt` file.\n\n2. **macOS (QuickTime Player)**:\n   - Open video in QuickTime.\n   - Go to **Window** → **Show Subtitle Library**.\n   - Drag and drop your `.srt` file into the subtitle pane.\n\n3. **VLC Media Player (All OS)**:\n   - Open video in VLC.\n   - Go to **Subtitles** → **Add Subtitle File** → Select your `.srt`.\n   - *Or drag & drop the `.srt` file directly onto the playing video window.*\n\n4. **YouTube/Bilibili (Upload)**:\n   - When uploading a video, go to **Subtitles** → **Add** → **Upload file** (.srt).\n   - Then **Edit** manually to fix any auto-generated errors.\n\n---\n\n#### **B. Permanently Burning Subtitles into Video (Hard Subtitles)**\n*Best for: Sharing on devices that don’t support SRT, TV, or final distribution.*\n\n**",
+  "citations": [],
+  "web_search_used": false,
+  "truncated": true
+ },
+ "score": {
+  "mentioned": false,
+  "cited": false,
+  "google_position": null,
+  "first_mention_rank": null,
+  "competitors": [
+   "Adobe Premiere",
+   "DaVinci Resolve"
+  ],
+  "competitors_in_order": [
+   "Adobe Premiere",
+   "DaVinci Resolve"
+  ],
+  "competitor_domains": [],
+  "cited_domains": [],
+  "answer_box_present": false,
+  "answer_box_domain": null,
+  "aio_present": false,
+  "aio_source_domains": [],
+  "score": 0
+ },
+ "response": {
+  "id": "chatcmpl-9a12c949-2290-418a-a30c-baa5dfae1e83",
+  "object": "chat.completion",
+  "created": 1795058809,
+  "model": "qwen/qwen3.8-27b",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "Adding subtitles manually can be done in two main ways, depending on whether you are creating them **within a video file** (burned-in) or adding them as a **separate file**, or if you are just **writing them for the first time**.\n\nHere’s a comprehensive guide covering all common scenarios:\n\n---\n\n### **Option 1: Writing Subtitles Manually (Timecoding)**\nIf you have raw audio/video and no subtitles yet, you need to create an **SRT** or **ASS** file.\n\n#### **Step 1: Prepare Your Timecodes**\nYou need to know exactly when each line of dialogue starts and ends.\n- **Manual Method**: Pause your video player, note the `Hours:Minutes:Seconds:Frames` for the start, then again for the end.\n- **Export Transcript**: If your video software (like Premiere Pro, DaVinci Resolve, or iMovie) has auto-caption features, export a draft, then **edit the text manually** for accuracy.\n\n#### **Step 2: Create an SRT File**\n1. Open **Notepad** (Windows) or **TextEdit** (Mac, plain text mode).\n2. Format each subtitle block like this:\n   ```\n   1\n   00:00:01,000 --> 00:00:04,500\n   Hello, how are you today?\n\n   2\n   00:00:05,000 --> 00:00:08,200\n   I'm doing great, thanks for asking.\n   ```\n   - **Line 1**: Subtitle number (starts at 1, increments by 1).\n   - **Line 2**: `Start Time --> End Time` (Use comma for milliseconds).\n   - **Line 3**: The text you want to display.\n   - **Line 4**: Blank line (separates entries).\n\n3. Save as `subs.srt` (Ensure encoding is **UTF-8** for special characters).\n\n> **Tip**: Use free tools like **Aegisub**, **Subtitle Edit**, or **Premiere Pro’s Text tool** to make this easier. Aegisub has a grid view for precise timecoding.\n\n---\n\n### **Option 2: Adding Subtitles to an Existing Video**\n\n#### **A. Using Built-in OS/Player Default Settings (Soft Subtitles)**\n*Best for: Personal viewing, no editing needed.*\n\n1. **Windows (Movies & TV)**:\n   - Open video in **Movies & TV** app.\n   - Click **Subtitles** icon (CC) → **Add Subtitles** → Select your `.srt` file.\n\n2. **macOS (QuickTime Player)**:\n   - Open video in QuickTime.\n   - Go to **Window** → **Show Subtitle Library**.\n   - Drag and drop your `.srt` file into the subtitle pane.\n\n3. **VLC Media Player (All OS)**:\n   - Open video in VLC.\n   - Go to **Subtitles** → **Add Subtitle File** → Select your `.srt`.\n   - *Or drag & drop the `.srt` file directly onto the playing video window.*\n\n4. **YouTube/Bilibili (Upload)**:\n   - When uploading a video, go to **Subtitles** → **Add** → **Upload file** (.srt).\n   - Then **Edit** manually to fix any auto-generated errors.\n\n---\n\n#### **B. Permanently Burning Subtitles into Video (Hard Subtitles)**\n*Best for: Sharing on devices that don’t support SRT, TV, or final distribution.*\n\n**"
+    },
+    "logprobs": null,
+    "finish_reason": "length"
+   }
+  ],
+  "usage": {
+   "queue_time": 0.053464943,
+   "prompt_tokens": 18,
+   "prompt_time": 0.000947805,
+   "completion_tokens": 800,
+   "completion_time": 1.60375862,
+   "total_tokens": 818,
+   "total_time": 1.604706425
+  },
+  "usage_breakdown": null,
+  "system_fingerprint": "fp_a1293f40b5",
+  "x_groq": {
+   "id": "req_01m7rxfd79ehhv242fxteaxx1c",
+   "seed": 1804021695
+  },
+  "service_tier": "on_demand"
+ }
+}

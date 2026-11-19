@@ -1,0 +1,83 @@
+{
+ "meta": {
+  "run_id": "day2",
+  "question_id": "q080",
+  "engine": "groq",
+  "market": "us",
+  "question": "Which is the best auto caption app?",
+  "checked_at": "2026-11-19T04:00:56+00:00",
+  "prompt": "Which is the best auto caption app?",
+  "location_setting": "none (no web access; model knowledge only; max_tokens=800)",
+  "model": "qwen/qwen3.8-27b"
+ },
+ "normalised": {
+  "location_setting": "none (no web access; model knowledge only; max_tokens=800)",
+  "model": "qwen/qwen3.8-27b",
+  "answer_text": "There is no single \"best\" auto caption app because the right choice depends entirely on your specific needs: **platform** (desktop vs. mobile), **use case** (social media vs. professional video vs. live streams), and **budget**.\n\nHowever, here are the top contenders categorized by their strengths:\n\n### 🏆 Top Overall for Social Media & Virality\n**1. Captions (by Captions.ai)**\n- **Best for:** Creators, TikTok, Instagram Reels, YouTube Shorts.\n- **Pros:** Industry-leading accuracy, AI-powered \"eye contact\" correction, trend-based templates, auto-zoom and animation effects. Very popular on iOS and Android.\n- **Cons:** Can be expensive for heavy users; some features are locked behind a subscription.\n- **Platform:** iOS, Android, Web.\n\n**2. Premiere Pro (Adobe Firefly + Auto Transcribe)**\n- **Best for:** Professional video editors already in the Adobe ecosystem.\n- **Pros:** Highly accurate, integrates seamlessly with editing tools, easy to customize styling, supports multilingual.\n- **Cons:** Requires Adobe subscription; not mobile-friendly; steep learning curve for beginners.\n- **Platform:** Desktop (Windows/Mac).\n\n---\n\n### 📱 Best for Mobile-First Professionals\n**3. Descript**\n- **Best for:** Podcasters, interviewers, and content creators who edit by *text*.\n- **Pros:** Edit audio/video by editing the transcript. Great filler word removal (\"um,\" \"uh\"), voice cloning to remove mistakes, and highly accurate captions.\n- **Cons:** Can be resource-heavy; web-based (though has a desktop app); pricing can add up for teams.\n- **Platform:** Web, Desktop (Mac/Win).\n\n**4. Veed.io**\n- **Best for:** Quick, browser-based edits for marketers and small teams.\n- **Pros:** No download required, easy-to-use interface, stylish caption templates, good for team collaboration.\n- **Cons:** Lower-resolution free tier; export time can be slow during peaks.\n- **Platform:** Web.\n\n---\n\n### 🌐 Best Free or Low-Cost Options\n**5. YouTube Auto Captions**\n- **Best for:** YouTubers wanting quick, free captions.\n- **Pros:** Completely free, integrated into YouTube Studio, can be downloaded as SRT files.\n- **Cons:** Accuracy varies (especially with accents or jargon); styling options are limited; no mobile-native editor (must use YouTube Studio on desktop).\n\n**6. Canva (Magic Media)**\n- **Best for:** Beginners who want design + captions in one place.\n- **Pros:** User-friendly, great for visual branding, free tier available.\n- **Cons:** Caption accuracy is decent but not top-tier; better for simple videos than complex dialogue.\n\n**7. CapCut**\n- **Best for:** TikTok-native creators.\n- **Pros:** Free, highly accurate for short-form content, tons of trendy animations and templates, integrates directly with TikTok export.\n- **Cons:** Can feel cluttered; some advanced features require Pro.\n\n---\n\n### 🎙️ Best for Live Streaming & Real-Time\n**8. OBS Studio + WebRTC/Plugins**\n- **Best for:** Streamers who want live subtitles.\n- **Pros:** Fully free, open-source, customizable.\n- **Cons:** Requires technical setup; not as \"polished\" as dedicated apps.\n\n**9. StreamText.pro**\n- **Best for:** Live events, webinars, and accessibility.\n- **Pros:** Real-time transcription with multiple speakers, custom keywords, and styling options.\n- **Cons:** Subscription-based.\n\n---\n\n### 🔍 How to Choose?\n\n| If you need... | Choose...",
+  "citations": [],
+  "web_search_used": false,
+  "truncated": true
+ },
+ "score": {
+  "mentioned": false,
+  "cited": false,
+  "google_position": null,
+  "first_mention_rank": null,
+  "competitors": [
+   "Adobe Premiere",
+   "Canva",
+   "CapCut",
+   "Captions",
+   "Descript",
+   "VEED"
+  ],
+  "competitors_in_order": [
+   "Captions",
+   "Adobe Premiere",
+   "Descript",
+   "VEED",
+   "Canva",
+   "CapCut"
+  ],
+  "competitor_domains": [],
+  "cited_domains": [],
+  "answer_box_present": false,
+  "answer_box_domain": null,
+  "aio_present": false,
+  "aio_source_domains": [],
+  "score": 0
+ },
+ "response": {
+  "id": "chatcmpl-23db1622-edd4-4585-8608-6d47b86a8c81",
+  "object": "chat.completion",
+  "created": 1795060859,
+  "model": "qwen/qwen3.8-27b",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "There is no single \"best\" auto caption app because the right choice depends entirely on your specific needs: **platform** (desktop vs. mobile), **use case** (social media vs. professional video vs. live streams), and **budget**.\n\nHowever, here are the top contenders categorized by their strengths:\n\n### 🏆 Top Overall for Social Media & Virality\n**1. Captions (by Captions.ai)**\n- **Best for:** Creators, TikTok, Instagram Reels, YouTube Shorts.\n- **Pros:** Industry-leading accuracy, AI-powered \"eye contact\" correction, trend-based templates, auto-zoom and animation effects. Very popular on iOS and Android.\n- **Cons:** Can be expensive for heavy users; some features are locked behind a subscription.\n- **Platform:** iOS, Android, Web.\n\n**2. Premiere Pro (Adobe Firefly + Auto Transcribe)**\n- **Best for:** Professional video editors already in the Adobe ecosystem.\n- **Pros:** Highly accurate, integrates seamlessly with editing tools, easy to customize styling, supports multilingual.\n- **Cons:** Requires Adobe subscription; not mobile-friendly; steep learning curve for beginners.\n- **Platform:** Desktop (Windows/Mac).\n\n---\n\n### 📱 Best for Mobile-First Professionals\n**3. Descript**\n- **Best for:** Podcasters, interviewers, and content creators who edit by *text*.\n- **Pros:** Edit audio/video by editing the transcript. Great filler word removal (\"um,\" \"uh\"), voice cloning to remove mistakes, and highly accurate captions.\n- **Cons:** Can be resource-heavy; web-based (though has a desktop app); pricing can add up for teams.\n- **Platform:** Web, Desktop (Mac/Win).\n\n**4. Veed.io**\n- **Best for:** Quick, browser-based edits for marketers and small teams.\n- **Pros:** No download required, easy-to-use interface, stylish caption templates, good for team collaboration.\n- **Cons:** Lower-resolution free tier; export time can be slow during peaks.\n- **Platform:** Web.\n\n---\n\n### 🌐 Best Free or Low-Cost Options\n**5. YouTube Auto Captions**\n- **Best for:** YouTubers wanting quick, free captions.\n- **Pros:** Completely free, integrated into YouTube Studio, can be downloaded as SRT files.\n- **Cons:** Accuracy varies (especially with accents or jargon); styling options are limited; no mobile-native editor (must use YouTube Studio on desktop).\n\n**6. Canva (Magic Media)**\n- **Best for:** Beginners who want design + captions in one place.\n- **Pros:** User-friendly, great for visual branding, free tier available.\n- **Cons:** Caption accuracy is decent but not top-tier; better for simple videos than complex dialogue.\n\n**7. CapCut**\n- **Best for:** TikTok-native creators.\n- **Pros:** Free, highly accurate for short-form content, tons of trendy animations and templates, integrates directly with TikTok export.\n- **Cons:** Can feel cluttered; some advanced features require Pro.\n\n---\n\n### 🎙️ Best for Live Streaming & Real-Time\n**8. OBS Studio + WebRTC/Plugins**\n- **Best for:** Streamers who want live subtitles.\n- **Pros:** Fully free, open-source, customizable.\n- **Cons:** Requires technical setup; not as \"polished\" as dedicated apps.\n\n**9. StreamText.pro**\n- **Best for:** Live events, webinars, and accessibility.\n- **Pros:** Real-time transcription with multiple speakers, custom keywords, and styling options.\n- **Cons:** Subscription-based.\n\n---\n\n### 🔍 How to Choose?\n\n| If you need... | Choose..."
+    },
+    "logprobs": null,
+    "finish_reason": "length"
+   }
+  ],
+  "usage": {
+   "queue_time": 0.047741136,
+   "prompt_tokens": 20,
+   "prompt_time": 0.001087873,
+   "completion_tokens": 800,
+   "completion_time": 1.584048093,
+   "total_tokens": 820,
+   "total_time": 1.585135966
+  },
+  "usage_breakdown": null,
+  "system_fingerprint": "fp_a1293f40b5",
+  "x_groq": {
+   "id": "req_01m7rzdz0te8esbr7ahmtygz62",
+   "seed": 508709900
+  },
+  "service_tier": "on_demand"
+ }
+}

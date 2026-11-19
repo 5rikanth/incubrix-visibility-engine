@@ -1,0 +1,75 @@
+{
+ "meta": {
+  "run_id": "day1",
+  "question_id": "q020",
+  "engine": "groq",
+  "market": "us",
+  "question": "What's the best way to track social media analytics?",
+  "checked_at": "2026-11-18T09:22:49+00:00",
+  "prompt": "What's the best way to track social media analytics?",
+  "location_setting": "none (no web access; model knowledge only; max_tokens=800)",
+  "model": "qwen/qwen3.8-27b"
+ },
+ "normalised": {
+  "location_setting": "none (no web access; model knowledge only; max_tokens=800)",
+  "model": "qwen/qwen3.8-27b",
+  "answer_text": "There is no single \"best\" tool that works for every business, as the right choice depends heavily on your specific goals, budget, and which platforms you prioritize. However, the **best approach** usually involves a combination of native platform tools, a central aggregation dashboard, and consistent KPI tracking.\n\nHere’s a breakdown of the most effective strategies and tools for tracking social media analytics:\n\n### 1. Use Native Platform Tools First (Free & Essential)\nBefore paying for third-party tools, master the built-in analytics for each major platform. They provide the most raw, accurate data.\n- **Meta (Facebook/Instagram):** Meta Business Suite Insights\n- **LinkedIn:** LinkedIn Analytics\n- **X (Twitter):** X Analytics\n- **TikTok:** TikTok Business Suite\n- **YouTube:** YouTube Studio\n\n**Why:** Native tools give you deep insights into content performance (e.g., which 3-second mark of your video lost viewers, which hashtag drove traffic). Third-party tools sometimes struggle with real-time or granular data.\n\n### 2. Centralize Data with Aggregator Tools\nIf you manage multiple platforms, juggling separate dashboards is inefficient. Use an analytics aggregator to pull data from all sources into one place.\n\n#### **For Small Businesses & Individual Creators:**\n- **Sprout Social**: Excellent user interface, strong social listening, and unified reporting. Great for teams of 1–10.\n- **Hootsuite**: One of the oldest tools; good for scheduling + basic analytics dashboards.\n- **Buffer Analyze**: Simple, clean, and affordable. Best for those who want quick, easy-to-read reports without complexity.\n\n#### **For Medium-Large Enterprises & Marketing Teams:**\n- **Sprinklr**: Enterprise-grade AI-powered social management and analytics.\n- **Brandwatch**: Specializes in social listening and AI-driven sentiment analysis.\n- **Talkwalker**: Strong in influencer marketing analytics and competitor benchmarking.\n\n### 3. Track the Right KPIs (Key Performance Indicators)\nDon’t just track \"likes.\" Focus on metrics that align with your business goals:\n\n| Goal | Key Metrics to Track |\n|------|----------------------|\n| **Awareness** | Impressions, Reach, Follower Growth, Share of Voice |\n| **Engagement** | Engagement Rate (likes/comments/shares ÷ followers or impressions), Comments Quality, Tag Mentions |\n| **Traffic** | Click-through Rate (CTR), Referral Traffic (from UTM links) |\n| **Conversion** | Sign-ups, Sales, Lead Generation (track via UTMs, pixels, or platform-specific conversion tags) |\n| **Sentiment** | Positive/Negative comments, Brand Mentions Tone |\n\n> **Pro Tip:** Always use **UTM parameters** on every link you share on social media. This allows you to track exactly where website traffic and conversions are coming from in Google Analytics.\n\n### 4. Implement Social Listening\nAnalytics isn’t just about your own content. Use social listening tools to track:\n- Mentions of your brand (with or without hashtags)\n- Competitor activity\n- Industry trends\n- Customer complaints or support requests\n\nTools like **Brandwatch**, **Mention**, or **Sprout Social’s listening features** are ideal for this.\n\n### 5. Automate Reporting\nManual data entry is a waste of time. Set up **automated weekly or monthly reports** to be sent via email to stakeholders. Most tools (Sprout, Buffer, Hootsuite) allow this with drag-and-drop templates.\n\n### 6. Integrate with Google Analytics 4 (GA4)\nSocial data doesn’t exist in a vacuum. Connect your social profiles to GA4 to see:\n- How social traffic behaves on your site\n- Which platforms drive the highest-value visitors\n-",
+  "citations": [],
+  "web_search_used": false,
+  "truncated": true
+ },
+ "score": {
+  "mentioned": false,
+  "cited": false,
+  "google_position": null,
+  "first_mention_rank": null,
+  "competitors": [
+   "Buffer",
+   "Hootsuite"
+  ],
+  "competitors_in_order": [
+   "Hootsuite",
+   "Buffer"
+  ],
+  "competitor_domains": [],
+  "cited_domains": [],
+  "answer_box_present": false,
+  "answer_box_domain": null,
+  "aio_present": false,
+  "aio_source_domains": [],
+  "score": 0
+ },
+ "response": {
+  "id": "chatcmpl-992013ce-c7b1-4605-aca8-95a8f396172d",
+  "object": "chat.completion",
+  "created": 1794993772,
+  "model": "qwen/qwen3.8-27b",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "There is no single \"best\" tool that works for every business, as the right choice depends heavily on your specific goals, budget, and which platforms you prioritize. However, the **best approach** usually involves a combination of native platform tools, a central aggregation dashboard, and consistent KPI tracking.\n\nHere’s a breakdown of the most effective strategies and tools for tracking social media analytics:\n\n### 1. Use Native Platform Tools First (Free & Essential)\nBefore paying for third-party tools, master the built-in analytics for each major platform. They provide the most raw, accurate data.\n- **Meta (Facebook/Instagram):** Meta Business Suite Insights\n- **LinkedIn:** LinkedIn Analytics\n- **X (Twitter):** X Analytics\n- **TikTok:** TikTok Business Suite\n- **YouTube:** YouTube Studio\n\n**Why:** Native tools give you deep insights into content performance (e.g., which 3-second mark of your video lost viewers, which hashtag drove traffic). Third-party tools sometimes struggle with real-time or granular data.\n\n### 2. Centralize Data with Aggregator Tools\nIf you manage multiple platforms, juggling separate dashboards is inefficient. Use an analytics aggregator to pull data from all sources into one place.\n\n#### **For Small Businesses & Individual Creators:**\n- **Sprout Social**: Excellent user interface, strong social listening, and unified reporting. Great for teams of 1–10.\n- **Hootsuite**: One of the oldest tools; good for scheduling + basic analytics dashboards.\n- **Buffer Analyze**: Simple, clean, and affordable. Best for those who want quick, easy-to-read reports without complexity.\n\n#### **For Medium-Large Enterprises & Marketing Teams:**\n- **Sprinklr**: Enterprise-grade AI-powered social management and analytics.\n- **Brandwatch**: Specializes in social listening and AI-driven sentiment analysis.\n- **Talkwalker**: Strong in influencer marketing analytics and competitor benchmarking.\n\n### 3. Track the Right KPIs (Key Performance Indicators)\nDon’t just track \"likes.\" Focus on metrics that align with your business goals:\n\n| Goal | Key Metrics to Track |\n|------|----------------------|\n| **Awareness** | Impressions, Reach, Follower Growth, Share of Voice |\n| **Engagement** | Engagement Rate (likes/comments/shares ÷ followers or impressions), Comments Quality, Tag Mentions |\n| **Traffic** | Click-through Rate (CTR), Referral Traffic (from UTM links) |\n| **Conversion** | Sign-ups, Sales, Lead Generation (track via UTMs, pixels, or platform-specific conversion tags) |\n| **Sentiment** | Positive/Negative comments, Brand Mentions Tone |\n\n> **Pro Tip:** Always use **UTM parameters** on every link you share on social media. This allows you to track exactly where website traffic and conversions are coming from in Google Analytics.\n\n### 4. Implement Social Listening\nAnalytics isn’t just about your own content. Use social listening tools to track:\n- Mentions of your brand (with or without hashtags)\n- Competitor activity\n- Industry trends\n- Customer complaints or support requests\n\nTools like **Brandwatch**, **Mention**, or **Sprout Social’s listening features** are ideal for this.\n\n### 5. Automate Reporting\nManual data entry is a waste of time. Set up **automated weekly or monthly reports** to be sent via email to stakeholders. Most tools (Sprout, Buffer, Hootsuite) allow this with drag-and-drop templates.\n\n### 6. Integrate with Google Analytics 4 (GA4)\nSocial data doesn’t exist in a vacuum. Connect your social profiles to GA4 to see:\n- How social traffic behaves on your site\n- Which platforms drive the highest-value visitors\n-"
+    },
+    "logprobs": null,
+    "finish_reason": "length"
+   }
+  ],
+  "usage": {
+   "queue_time": 0.359413417,
+   "prompt_tokens": 23,
+   "prompt_time": 0.0019299,
+   "completion_tokens": 800,
+   "completion_time": 1.6913292260000001,
+   "total_tokens": 823,
+   "total_time": 1.693259126
+  },
+  "usage_breakdown": null,
+  "system_fingerprint": "fp_a1293f40b5",
+  "x_groq": {
+   "id": "req_01m7pzem3fepstfj9pzfw6zb1w",
+   "seed": 946335596
+  },
+  "service_tier": "on_demand"
+ }
+}

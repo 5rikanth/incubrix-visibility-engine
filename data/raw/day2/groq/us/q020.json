@@ -1,0 +1,75 @@
+{
+ "meta": {
+  "run_id": "day2",
+  "question_id": "q020",
+  "engine": "groq",
+  "market": "us",
+  "question": "What's the best way to track social media analytics?",
+  "checked_at": "2026-11-19T03:10:56+00:00",
+  "prompt": "What's the best way to track social media analytics?",
+  "location_setting": "none (no web access; model knowledge only; max_tokens=800)",
+  "model": "qwen/qwen3.8-27b"
+ },
+ "normalised": {
+  "location_setting": "none (no web access; model knowledge only; max_tokens=800)",
+  "model": "qwen/qwen3.8-27b",
+  "answer_text": "There is no single \"best\" way, as the optimal approach depends on your goals (brand awareness vs. direct sales), budget, and the platforms you use. However, the most effective strategy generally involves a **three-tiered approach**: native platform insights, a centralized dashboard, and goal-aligned KPIs.\n\nHere’s a step-by-step guide to building a robust social media analytics tracking system:\n\n### 1. Define Your Goals & KPIs First\nBefore tracking everything, decide what success looks like. Common KPIs include:\n- **Awareness**: Impressions, reach, follower growth.\n- **Engagement**: Likes, comments, shares, saves, click-through rate (CTR).\n- **Conversion**: Clicks to website, sign-ups, sales attributed to social.\n- **Sentiment**: Positive/negative brand mentions.\n\n*Tip: Align each platform’s KPIs with your overall business goals. For example, if you want app installs, track “link clicks” and “install completions,” not just likes.*\n\n### 2. Use Native Platform Insights (Start Here)\nEvery major platform has built-in analytics. Use these for day-to-day monitoring:\n- **Instagram/Facebook**: Meta Business Suite (free).\n- **Twitter (X)**: X Analytics.\n- **TikTok**: TikTok Professional Account Analytics.\n- **LinkedIn**: LinkedIn Page Analytics.\n- **YouTube**: YouTube Studio.\n\n**Pros:** Free, real-time, platform-specific context (e.g., best time to post).\n**Cons:** Data is siloed; no cross-platform comparison.\n\n### 3. Implement a Centralized Dashboard (For Cross-Platform View)\nTo see the big picture and generate reports, use a third-party tool. Popular options:\n- **Sprout Social**: Good for engagement and social listening.\n- **Hootsuite**: Great for scheduling + basic analytics.\n- **Later/Fanboy**: Strong for visual platforms (IG, TikTok) and visual content reporting.\n- **Metricool**: Affordable with decent cross-platform reporting.\n- **Omni**: Highly customizable, AI-driven recommendations.\n\n*Choose based on your team size and budget. Start with one if you’re small; expand as you grow.*\n\n### 4. Track Conversions with UTM Parameters\nUTMs (Url Tracking Modules) let you see which social posts drive traffic and sales on your website. Add UTM parameters to every link you share:\n```\nhttps://yourwebsite.com/page?utm_source=instagram&utm_medium=social&utm_campaign=fall_launch&utm_content=video_post\n```\nThen track these in:\n- **Google Analytics 4 (GA4)**: Monitor sessions, conversions, and engagement from social sources.\n- **Attribution Tools**: For complex funnels, consider tools like **Triple Whale**, **Impact.com**, or platform-specific attribution (e.g., Meta Attribution Framework).\n\n### 5. Monitor Brand Sentiment & Mentions\nAnalytics don’t capture how people *feel* about your brand. Use social listening tools:\n- **Brandwatch** or **Mention**: Track keywords, hashtags, and sentiment (positive/negative/neutral).\n- **Twitter/X Advanced Search** or **TikTok Search**: Free manual monitoring for small teams.\n\n### 6. Automate Reporting\nDon’t manually screenshot data weekly. Set up automated reports:\n- Most tools (Sprout, Hootsuite, Omnicore) allow weekly/monthly PDF exports.\n- Use **Looker Studio** (free with Google Analytics) to pull data from CSV exports and create custom dashboards that refresh automatically.\n\n### 7. Analyze and Act (The Most Important Step)\nTracking is useless without action. Ask these questions monthly:\n- Which content type per platform drives the most engagement?\n",
+  "citations": [],
+  "web_search_used": false,
+  "truncated": true
+ },
+ "score": {
+  "mentioned": false,
+  "cited": false,
+  "google_position": null,
+  "first_mention_rank": null,
+  "competitors": [
+   "Hootsuite",
+   "Metricool"
+  ],
+  "competitors_in_order": [
+   "Hootsuite",
+   "Metricool"
+  ],
+  "competitor_domains": [],
+  "cited_domains": [],
+  "answer_box_present": false,
+  "answer_box_domain": null,
+  "aio_present": false,
+  "aio_source_domains": [],
+  "score": 0
+ },
+ "response": {
+  "id": "chatcmpl-a071f813-a968-433a-88de-10c258443427",
+  "object": "chat.completion",
+  "created": 1795057859,
+  "model": "qwen/qwen3.8-27b",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "There is no single \"best\" way, as the optimal approach depends on your goals (brand awareness vs. direct sales), budget, and the platforms you use. However, the most effective strategy generally involves a **three-tiered approach**: native platform insights, a centralized dashboard, and goal-aligned KPIs.\n\nHere’s a step-by-step guide to building a robust social media analytics tracking system:\n\n### 1. Define Your Goals & KPIs First\nBefore tracking everything, decide what success looks like. Common KPIs include:\n- **Awareness**: Impressions, reach, follower growth.\n- **Engagement**: Likes, comments, shares, saves, click-through rate (CTR).\n- **Conversion**: Clicks to website, sign-ups, sales attributed to social.\n- **Sentiment**: Positive/negative brand mentions.\n\n*Tip: Align each platform’s KPIs with your overall business goals. For example, if you want app installs, track “link clicks” and “install completions,” not just likes.*\n\n### 2. Use Native Platform Insights (Start Here)\nEvery major platform has built-in analytics. Use these for day-to-day monitoring:\n- **Instagram/Facebook**: Meta Business Suite (free).\n- **Twitter (X)**: X Analytics.\n- **TikTok**: TikTok Professional Account Analytics.\n- **LinkedIn**: LinkedIn Page Analytics.\n- **YouTube**: YouTube Studio.\n\n**Pros:** Free, real-time, platform-specific context (e.g., best time to post).\n**Cons:** Data is siloed; no cross-platform comparison.\n\n### 3. Implement a Centralized Dashboard (For Cross-Platform View)\nTo see the big picture and generate reports, use a third-party tool. Popular options:\n- **Sprout Social**: Good for engagement and social listening.\n- **Hootsuite**: Great for scheduling + basic analytics.\n- **Later/Fanboy**: Strong for visual platforms (IG, TikTok) and visual content reporting.\n- **Metricool**: Affordable with decent cross-platform reporting.\n- **Omni**: Highly customizable, AI-driven recommendations.\n\n*Choose based on your team size and budget. Start with one if you’re small; expand as you grow.*\n\n### 4. Track Conversions with UTM Parameters\nUTMs (Url Tracking Modules) let you see which social posts drive traffic and sales on your website. Add UTM parameters to every link you share:\n```\nhttps://yourwebsite.com/page?utm_source=instagram&utm_medium=social&utm_campaign=fall_launch&utm_content=video_post\n```\nThen track these in:\n- **Google Analytics 4 (GA4)**: Monitor sessions, conversions, and engagement from social sources.\n- **Attribution Tools**: For complex funnels, consider tools like **Triple Whale**, **Impact.com**, or platform-specific attribution (e.g., Meta Attribution Framework).\n\n### 5. Monitor Brand Sentiment & Mentions\nAnalytics don’t capture how people *feel* about your brand. Use social listening tools:\n- **Brandwatch** or **Mention**: Track keywords, hashtags, and sentiment (positive/negative/neutral).\n- **Twitter/X Advanced Search** or **TikTok Search**: Free manual monitoring for small teams.\n\n### 6. Automate Reporting\nDon’t manually screenshot data weekly. Set up automated reports:\n- Most tools (Sprout, Hootsuite, Omnicore) allow weekly/monthly PDF exports.\n- Use **Looker Studio** (free with Google Analytics) to pull data from CSV exports and create custom dashboards that refresh automatically.\n\n### 7. Analyze and Act (The Most Important Step)\nTracking is useless without action. Ask these questions monthly:\n- Which content type per platform drives the most engagement?\n"
+    },
+    "logprobs": null,
+    "finish_reason": "length"
+   }
+  ],
+  "usage": {
+   "queue_time": 0.047709551,
+   "prompt_tokens": 23,
+   "prompt_time": 0.001299588,
+   "completion_tokens": 800,
+   "completion_time": 1.5628616800000001,
+   "total_tokens": 823,
+   "total_time": 1.5641612679999999
+  },
+  "usage_breakdown": null,
+  "system_fingerprint": "fp_424cb89518",
+  "x_groq": {
+   "id": "req_01m7rwjdjbev9akr9vhtshjfss",
+   "seed": 477776835
+  },
+  "service_tier": "on_demand"
+ }
+}

@@ -1,0 +1,695 @@
+{
+ "meta": {
+  "run_id": "day1",
+  "question_id": "q067",
+  "engine": "aio",
+  "market": "us",
+  "question": "ai narrator for youtube videos",
+  "checked_at": "2026-11-18T08:49:55+00:00",
+  "prompt": "ai narrator for youtube videos",
+  "location_setting": "serpapi gl=us hl=en location=United States",
+  "model": "google-ai-overview"
+ },
+ "normalised": {
+  "location_setting": "serpapi gl=us hl=en location=United States",
+  "model": "google-ai-overview",
+  "aio": {
+   "present": true,
+   "text": "Using an AI narrator for YouTube videos allows you to turn written scripts into lifelike voiceovers without needing a microphone or recording equipment.\nTop AI Voice Tools for YouTube\n-  ElevenLabs: Features a massive voice library with thousands of natural, high-retention text-to-speech options optimized for storytelling, tutorials, and long-form videos across 90+ languages.\n-  Canva: Lets you generate studio-quality narration directly inside your video designs and edit projects easily.\n-  Speechify: Offers over 1,000 lifelike voices, custom pronunciation tools, voice cloning, and AI dubbing.\n-  Clipchamp & Flixier: Built-in video editors that let you type or paste a script, pick a voice, adjust pitch and pace, and drop the audio straight onto your video timeline.\nBest Practices for AI Narration\n-  Write for the ear: Format your script with short sentences and use commas where you want the AI to pause and breathe.\n-  Check pronunciation: AI tools can sometimes mispronounce niche names, acronyms, or complex numbers, so always preview and use pronunciation-adjustment features if available.\n-  Vary the tone: Match the voice persona to your content style—such as a warm conversational tone for vlogs, a deep narrator for documentaries, or an upbeat voice for Shorts.\nHere is a step-by-step tutorial on how to generate and add an AI voiceover to your video:\nAre you looking for a free tool, a specific accent or language, or help with voice cloning? Let me know and I can narrow down the best choice for you.",
+   "sources": [
+    {
+     "url": "https://www.google.com/goto?url=CAESaAHEIkXXTb7zkKWAyJU-ssh7Lh_-HzBF9KpaexcWoCJIq7yX3onU-Ex67Nb5h7ngpxwoYM5wUx0BPnXKwqPPhdqFqw3cC0B6LraL7fglpv5h3MtGKRc-LMkroOpSf_mwq1TMGwXAGQlS",
+     "title": "YouTube",
+     "domain": "youtube.com",
+     "source_name": "YouTube"
+    },
+    {
+     "url": "https://www.google.com/goto?url=CAESbQHEIkXX-hc0GliRZshKVpAgzYNq1pCqpZ8XIU9AYqo7GJn-mGJaRUqfq3MNcRsmRQWJ7ZTS_kH-fuaB4JZ00SsC5DZnAkS1Qn0DDWve6FtQpWYXhLNpGjWe4XyMnbKlwiSnv6mW1ditat0ZwF0",
+     "title": "YouTube Voiceover Generator - AI Voice for YouTube Videos | AnySpeech",
+     "domain": "anyspeech.io",
+     "source_name": "AnySpeech"
+    },
+    {
+     "url": "https://www.google.com/goto?url=CAESaAHEIkXXrDiJM-idQN0T1T-cOZjzprX6sPcNbbnxwPZclr0Lwga8cxhvg0U9HTrRQJUEffRiVI0eZbx4mOPCbTqa_YTTeRV2jw1Ut4KmZG8SyBs_nB8ip9x6Uvr_Gq_Qs2itjHaGW5Y4",
+     "title": "Youtube AI Voices | ElevenLabs Voice Library",
+     "domain": "elevenlabs.io",
+     "source_name": "ElevenLabs"
+    },
+    {
+     "url": "https://www.google.com/goto?url=CAESbwHEIkXX_F51pxYR5ZKPyx_cndhR-L_HPiHAOYmsrHma7WQ4L371cv7I7U_zyBPrZ1Ug9RzT4qwjThF0Vhn2vd1Fqz_MN20Jj8BtbEnPzRNmowGVFLqgwbR_l2tyA9bGKmvgdiTe8fFsPjSC1p9-rQ",
+     "title": "AI Voice Generator: Text to Speech Online - Canva",
+     "domain": "canva.com",
+     "source_name": "Canva"
+    },
+    {
+     "url": "https://www.google.com/goto?url=CAESZgHEIkXXRgGMJTY-i3YuvfJhXXxvquEQrde7gSOgP7uy70n8XZgRBh-WmlKKicbGxMoFFpDyj1YlaotBjfp3Fa30HckhfU7f3EUx0BhCxgmtiYeI-02LRSnxMIe9HikrJzyAOg6iIg",
+     "title": "Free AI Voice Generator! AI voiceovers, no sign-up required.",
+     "domain": "speechify.com",
+     "source_name": "Speechify"
+    },
+    {
+     "url": "https://www.google.com/goto?url=CAESdwHEIkXXPNFEUoUXiGy-j3JG-8u2Lu-tsVNvuNEFQmijjh08gB5Sk0ONyLX5REDPUjwiwN_4adlp3hiJDtLDgcK_JvHreFnYPpp91pyg_nBuXQYF0M5VmAgDHIvByC2fNl2zfkC8bTTwN6k5J0nNgj7ezRWqWdz0",
+     "title": "AI voiceover generator | Text to speech for video",
+     "domain": "clipchamp.com",
+     "source_name": "Clipchamp"
+    },
+    {
+     "url": "https://www.google.com/goto?url=CAESnQEBxCJF11qA3dZ51uHs8DoqkqttgVv19EQ3kBMAqSgWZ3M1FNKbvU8DCDxn7vjLuMZ7pVlWAnLkaxg7GOO9oPSk4VZGWHL2Mi4yEdBmTh062VeNTT8ynabdXwKYUeTCaV8w8RbTjvyKCU25-Q1bm-bk4lcwzOfyfeZXiApohIaZByXAkGU01xTzAsvbtgtZIcoeUx4BKpA1A-sHtsK2",
+     "title": "Half of the voices I hear on YouTube are A.I. : r/Cyberpunk - Reddit",
+     "domain": "reddit.com",
+     "source_name": "Reddit"
+    },
+    {
+     "url": "https://www.google.com/goto?url=CAEShAEBxCJF1wpXQuYOFyfaghM29ptoIVZ9E2tk1E9t8CHYzZSLktv0KaQQYBMS5v47IMfLbqn1vQBn-82Af2zfgFlcwyIJedvBTceAC6RGGWGZcF0hzoId-CbUbDz0p1g7sLJBxyFK7-TE3CWxwan8usJfJwJzYpk4A7N55S64Ev4_wzZMJgg",
+     "title": "Free AI Voice Generator: Create realistic voices | Adobe Firefly",
+     "domain": "adobe.com",
+     "source_name": "Adobe"
+    }
+   ],
+   "followup_call": false
+  },
+  "answer_box": {
+   "present": false
+  },
+  "answer_text": "Using an AI narrator for YouTube videos allows you to turn written scripts into lifelike voiceovers without needing a microphone or recording equipment.\nTop AI Voice Tools for YouTube\n-  ElevenLabs: Features a massive voice library with thousands of natural, high-retention text-to-speech options optimized for storytelling, tutorials, and long-form videos across 90+ languages.\n-  Canva: Lets you generate studio-quality narration directly inside your video designs and edit projects easily.\n-  Speechify: Offers over 1,000 lifelike voices, custom pronunciation tools, voice cloning, and AI dubbing.\n-  Clipchamp & Flixier: Built-in video editors that let you type or paste a script, pick a voice, adjust pitch and pace, and drop the audio straight onto your video timeline.\nBest Practices for AI Narration\n-  Write for the ear: Format your script with short sentences and use commas where you want the AI to pause and breathe.\n-  Check pronunciation: AI tools can sometimes mispronounce niche names, acronyms, or complex numbers, so always preview and use pronunciation-adjustment features if available.\n-  Vary the tone: Match the voice persona to your content style—such as a warm conversational tone for vlogs, a deep narrator for documentaries, or an upbeat voice for Shorts.\nHere is a step-by-step tutorial on how to generate and add an AI voiceover to your video:\nAre you looking for a free tool, a specific accent or language, or help with voice cloning? Let me know and I can narrow down the best choice for you.",
+  "citations": [
+   {
+    "url": "https://www.google.com/goto?url=CAESaAHEIkXXTb7zkKWAyJU-ssh7Lh_-HzBF9KpaexcWoCJIq7yX3onU-Ex67Nb5h7ngpxwoYM5wUx0BPnXKwqPPhdqFqw3cC0B6LraL7fglpv5h3MtGKRc-LMkroOpSf_mwq1TMGwXAGQlS",
+    "title": "YouTube",
+    "domain": "youtube.com",
+    "source_name": "YouTube"
+   },
+   {
+    "url": "https://www.google.com/goto?url=CAESbQHEIkXX-hc0GliRZshKVpAgzYNq1pCqpZ8XIU9AYqo7GJn-mGJaRUqfq3MNcRsmRQWJ7ZTS_kH-fuaB4JZ00SsC5DZnAkS1Qn0DDWve6FtQpWYXhLNpGjWe4XyMnbKlwiSnv6mW1ditat0ZwF0",
+    "title": "YouTube Voiceover Generator - AI Voice for YouTube Videos | AnySpeech",
+    "domain": "anyspeech.io",
+    "source_name": "AnySpeech"
+   },
+   {
+    "url": "https://www.google.com/goto?url=CAESaAHEIkXXrDiJM-idQN0T1T-cOZjzprX6sPcNbbnxwPZclr0Lwga8cxhvg0U9HTrRQJUEffRiVI0eZbx4mOPCbTqa_YTTeRV2jw1Ut4KmZG8SyBs_nB8ip9x6Uvr_Gq_Qs2itjHaGW5Y4",
+    "title": "Youtube AI Voices | ElevenLabs Voice Library",
+    "domain": "elevenlabs.io",
+    "source_name": "ElevenLabs"
+   },
+   {
+    "url": "https://www.google.com/goto?url=CAESbwHEIkXX_F51pxYR5ZKPyx_cndhR-L_HPiHAOYmsrHma7WQ4L371cv7I7U_zyBPrZ1Ug9RzT4qwjThF0Vhn2vd1Fqz_MN20Jj8BtbEnPzRNmowGVFLqgwbR_l2tyA9bGKmvgdiTe8fFsPjSC1p9-rQ",
+    "title": "AI Voice Generator: Text to Speech Online - Canva",
+    "domain": "canva.com",
+    "source_name": "Canva"
+   },
+   {
+    "url": "https://www.google.com/goto?url=CAESZgHEIkXXRgGMJTY-i3YuvfJhXXxvquEQrde7gSOgP7uy70n8XZgRBh-WmlKKicbGxMoFFpDyj1YlaotBjfp3Fa30HckhfU7f3EUx0BhCxgmtiYeI-02LRSnxMIe9HikrJzyAOg6iIg",
+    "title": "Free AI Voice Generator! AI voiceovers, no sign-up required.",
+    "domain": "speechify.com",
+    "source_name": "Speechify"
+   },
+   {
+    "url": "https://www.google.com/goto?url=CAESdwHEIkXXPNFEUoUXiGy-j3JG-8u2Lu-tsVNvuNEFQmijjh08gB5Sk0ONyLX5REDPUjwiwN_4adlp3hiJDtLDgcK_JvHreFnYPpp91pyg_nBuXQYF0M5VmAgDHIvByC2fNl2zfkC8bTTwN6k5J0nNgj7ezRWqWdz0",
+    "title": "AI voiceover generator | Text to speech for video",
+    "domain": "clipchamp.com",
+    "source_name": "Clipchamp"
+   },
+   {
+    "url": "https://www.google.com/goto?url=CAESnQEBxCJF11qA3dZ51uHs8DoqkqttgVv19EQ3kBMAqSgWZ3M1FNKbvU8DCDxn7vjLuMZ7pVlWAnLkaxg7GOO9oPSk4VZGWHL2Mi4yEdBmTh062VeNTT8ynabdXwKYUeTCaV8w8RbTjvyKCU25-Q1bm-bk4lcwzOfyfeZXiApohIaZByXAkGU01xTzAsvbtgtZIcoeUx4BKpA1A-sHtsK2",
+    "title": "Half of the voices I hear on YouTube are A.I. : r/Cyberpunk - Reddit",
+    "domain": "reddit.com",
+    "source_name": "Reddit"
+   },
+   {
+    "url": "https://www.google.com/goto?url=CAEShAEBxCJF1wpXQuYOFyfaghM29ptoIVZ9E2tk1E9t8CHYzZSLktv0KaQQYBMS5v47IMfLbqn1vQBn-82Af2zfgFlcwyIJedvBTceAC6RGGWGZcF0hzoId-CbUbDz0p1g7sLJBxyFK7-TE3CWxwan8usJfJwJzYpk4A7N55S64Ev4_wzZMJgg",
+    "title": "Free AI Voice Generator: Create realistic voices | Adobe Firefly",
+    "domain": "adobe.com",
+    "source_name": "Adobe"
+   }
+  ],
+  "extra_calls": 0
+ },
+ "score": {
+  "mentioned": false,
+  "cited": false,
+  "google_position": null,
+  "first_mention_rank": null,
+  "competitors": [
+   "Canva",
+   "ElevenLabs"
+  ],
+  "competitors_in_order": [
+   "ElevenLabs",
+   "Canva"
+  ],
+  "competitor_domains": [
+   "Adobe Premiere",
+   "Canva",
+   "ElevenLabs"
+  ],
+  "cited_domains": [
+   "adobe.com",
+   "anyspeech.io",
+   "canva.com",
+   "clipchamp.com",
+   "elevenlabs.io",
+   "reddit.com",
+   "speechify.com",
+   "youtube.com"
+  ],
+  "answer_box_present": false,
+  "answer_box_domain": null,
+  "aio_present": true,
+  "aio_source_domains": [
+   "adobe.com",
+   "anyspeech.io",
+   "canva.com",
+   "clipchamp.com",
+   "elevenlabs.io",
+   "reddit.com",
+   "speechify.com",
+   "youtube.com"
+  ],
+  "score": 0
+ },
+ "response": {
+  "search_metadata": {
+   "id": "6afd66b4c8ef265cdb355f0b",
+   "status": "Success",
+   "json_endpoint": "https://serpapi.com/searches/WFCuPda5AhkWWVOd9JBvNfndXlmdat9gk4PdADNHiVk/6afd66b4c8ef265cdb355f0b.json",
+   "markdown_endpoint": "https://serpapi.com/searches/WFCuPda5AhkWWVOd9JBvNfndXlmdat9gk4PdADNHiVk/6afd66b4c8ef265cdb355f0b.md",
+   "pixel_position_endpoint": "https://serpapi.com/searches/WFCuPda5AhkWWVOd9JBvNfndXlmdat9gk4PdADNHiVk/6afd66b4c8ef265cdb355f0b.json_with_pixel_position",
+   "created_at": "2026-11-18 08:49:56 UTC",
+   "processed_at": "2026-11-18 08:49:56 UTC",
+   "google_url": "https://www.google.com/search?q=ai+narrator+for+youtube+videos&oq=ai+narrator+for+youtube+videos&hl=en&gl=us&sourceid=chrome&ie=UTF-8&uule=w+CAIQICINVW5pdGVkIFN0YXRlcw",
+   "raw_html_file": "https://serpapi.com/searches/WFCuPda5AhkWWVOd9JBvNfndXlmdat9gk4PdADNHiVk/6afd66b4c8ef265cdb355f0b.html",
+   "total_time_taken": 1.79
+  },
+  "search_parameters": {
+   "engine": "google",
+   "q": "ai narrator for youtube videos",
+   "location_requested": "United States",
+   "location_used": "United States",
+   "google_domain": "google.com",
+   "hl": "en",
+   "gl": "us",
+   "device": "desktop"
+  },
+  "search_information": {
+   "query_displayed": "ai narrator for youtube videos",
+   "total_results": 85,
+   "time_taken_displayed": 0.29,
+   "organic_results_state": "Results for exact spelling"
+  },
+  "inline_videos": [
+   {
+    "position": 1,
+    "title": "Make Realistic AI Voiceovers in Minutes (No Mic Needed)",
+    "link": "https://www.google.com/goto?url=CAESaAHEIkXXcccHVTboq5gyiWEnx__0tPgg0VayyfLzlfR3aOwppK769z5txCldB6ufuzrze24086kFdRVKDvl3npSbb-7JS1bU9ZSLoLISCOIJ415LRl8MmHSygc63mokyHaVK3VT23YOk&gsessionid=nhQBJgU4wC5K0HJ3baPfPIpruSSrpqFT2tmNBcSH2crNN_W50dj82g",
+    "thumbnail": "https://serpapi.com/searches/6afd66b4c8ef265cdb355f0b/images/lKAixr_jsRlVquw-TDjevNt5QYxd6ON_bIhmS61MGCQ.jpg",
+    "channel": "Smart AI Hub India",
+    "duration": "2:41",
+    "platform": "YouTube",
+    "date": "2 weeks ago",
+    "short_clip": "https://encrypted-vtbn0.gstatic.com/video?q=tbn:ANd9GcRiNpIqoQVQhDHoA0mZzgbBQPnegFgC5_0GBA"
+   },
+   {
+    "position": 2,
+    "title": "How to Generate AI Voice for Free",
+    "link": "https://www.google.com/goto?url=CAESaAHEIkXXhdCgTY5CbM9h65n0Fd8eddbz4cg2hB1n451IUoQwTC0qv-8yi5GZz8PVr6qWR-HYnPp27iGy5hysw8WMefIfOghZFTYZzUXOlqgp9E_0tpmQE9SbnXTSfpz81zRWIEOW6EqT&gsessionid=nhQBJgU4wC5K0HJ3baPfPIpruSSrpqFT2tmNBcSH2crNN_W50dj82g",
+    "thumbnail": "https://serpapi.com/searches/6afd66b4c8ef265cdb355f0b/images/O7BB_ZA-NR3oNPYEgNZePLeGcjEpNUsoCTTeVYI3AK4.jpg",
+    "channel": "Promptcast Studio",
+    "duration": "3:21",
+    "platform": "YouTube",
+    "date": "3 weeks ago",
+    "short_clip": "https://encrypted-vtbn0.gstatic.com/video?q=tbn:ANd9GcQWbACLQex6phJafDUU-1WtWJVha8MW2GN1PA"
+   },
+   {
+    "position": 3,
+    "title": "Free AI Voiceover That Sounds Human (No Subscription ...",
+    "link": "https://www.google.com/goto?url=CAESaAHEIkXXvaWCqvPUKa46ZccOUoZd9jizYKo64Pwecito_Hv0WaAf62IO-okNcHdm_EwquC2cUflU1OQQ4h00lHsq3q_-el68-vUTKw7sNEzA1SqjvyZMH1xdqPuUbNp0cfwvkF3eleIa&gsessionid=nhQBJgU4wC5K0HJ3baPfPIpruSSrpqFT2tmNBcSH2crNN_W50dj82g",
+    "thumbnail": "https://serpapi.com/searches/6afd66b4c8ef265cdb355f0b/images/cfiKkZ9iKkckr5amo_JIFuOf1NtVtKTJcTmZV3OluP8.jpg",
+    "channel": "Step Up With Favour",
+    "duration": "3:15",
+    "platform": "YouTube",
+    "date": "3 weeks ago",
+    "short_clip": "https://encrypted-vtbn0.gstatic.com/video?q=tbn:ANd9GcRawo1PGoZKL35P8pG0j36tNh5Fpe6hYxvWGw"
+   },
+   {
+    "position": 4,
+    "title": "Cinematic Black Friday marketing with an ai video editor & AI ...",
+    "link": "https://www.google.com/goto?url=CAESbgHEIkXXepjc7ZByCKLHzp46eVMHfozuKNJMYEHYw04-I-4mZ7uqCxtS7LCGY7QxzcT9qkvCpZ2uIRY4s3-Di3R3DtTm_yeNjFQH4AN3DnaFyp0rsnCFgSQPsWhw_1ARKV0vYwkgnDvkKEu0nGiQ&gsessionid=nhQBJgU4wC5K0HJ3baPfPIpruSSrpqFT2tmNBcSH2crNN_W50dj82g",
+    "thumbnail": "https://serpapi.com/searches/6afd66b4c8ef265cdb355f0b/images/JwfFcVsTc1mgceeOiZY9u8FiAmY1u0mef-9OgH_7fC4.jpg",
+    "channel": "AI Xplore",
+    "duration": "6:10",
+    "platform": "YouTube",
+    "date": "1 month ago",
+    "short_clip": "https://encrypted-vtbn0.gstatic.com/video?q=tbn:ANd9GcTlwCPNIixboGsBe3JBytsdYvhyZNUHAnRI1Q"
+   }
+  ],
+  "related_questions": [
+   {
+    "question": "Does YouTube have a text-to-speech feature?",
+    "type": "ai_overview",
+    "page_token": "1C0PInicHdBRbtowGABg7TJ9LIlT2gUJTUpwaChxsbEdkpcq2AnB-XFScEvhcWfZ0553jh2gd6k0ad8Rvp-_YG-7z2_vrXPDaTIanc_n213f76C-Vf1hVJ0uVo1UBbCtVDe5f7j3fzRqit_SKH5NIyoYLkBDIcKGCzerRfch_dBtkPZLpOF5w07cJwfmM1kDWVeboeQo8zOp0xL5mJt2ledhXJgkJlY4slnYXHwPMkyY9JhHLNsXgB25puOl7O5q28YKDek6kXGJx49kFj1RXuJtHs6XuU_IHNbKj4bMJEgaZms77NcJIwKTKAMYinyBCoguyuwuzLYrnbN56elD6ZE3DsNRI_1UzUiAW-1JlI6LPHzdetBlQAI9i-g2CTG3JJKs31PRPmdYBMyQBb_SO83TQINyNFAfQpYrMYdlYeiVeaGh9KZR79Pg5v_n9KU5uMlw7He_1bGuXK1fKvfXfDV__gHVxIjX",
+    "serpapi_ai_overview_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=1C0PInicHdBRbtowGABg7TJ9LIlT2gUJTUpwaChxsbEdkpcq2AnB-XFScEvhcWfZ0553jh2gd6k0ad8Rvp-_YG-7z2_vrXPDaTIanc_n213f76C-Vf1hVJ0uVo1UBbCtVDe5f7j3fzRqit_SKH5NIyoYLkBDIcKGCzerRfch_dBtkPZLpOF5w07cJwfmM1kDWVeboeQo8zOp0xL5mJt2ledhXJgkJlY4slnYXHwPMkyY9JhHLNsXgB25puOl7O5q28YKDek6kXGJx49kFj1RXuJtHs6XuU_IHNbKj4bMJEgaZms77NcJIwKTKAMYinyBCoguyuwuzLYrnbN56elD6ZE3DsNRI_1UzUiAW-1JlI6LPHzdetBlQAI9i-g2CTG3JJKs31PRPmdYBMyQBb_SO83TQINyNFAfQpYrMYdlYeiVeaGh9KZR79Pg5v_n9KU5uMlw7He_1bGuXK1fKvfXfDV__gHVxIjX",
+    "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWYWRFdG9RbFpRY0dkRGIxOVlNazl0ZWpCbGRGSlRiMjFwTTFScWVGUkNVa0ZPUm1wSVUzTlZibFE0Wm1NNGVVUmtUM2xzVFhGeGREUlhVVFUyTlhBeE1VOUpjakUwWlhSMVVVdHhUblIxZWtOMWFGOVljMlpEWjB3NFVSSVhkRmRpT1dGdmFtOUpaREpUZDNRd1VHeGZSRTV6UVZVYUlrRklUakJGTjBkMlozbEZZbUZoVG14WmVFUktOM1pMWVVKWGNETkxOWGt3Tm5jIiwiZmN2IjoiMyIsImVpIjoidFdiOWFvam9JZDJTd3QwUGxfRE5zQVUiLCJxYyI6IkNoNWhhU0J1WVhKeVlYUnZjaUJtYjNJZ2VXOTFkSFZpWlNCMmFXUmxiM01RQUgzT3pmNC0iLCJxdWVzdGlvbiI6IkRvZXMgWW91VHViZSBoYXZlIGEgdGV4dC10by1zcGVlY2ggZmVhdHVyZT8iLCJsayI6IkdpcGtiMlZ6SUhsdmRYUjFZbVVnYUdGMlpTQmhJSFJsZUhRZ2RHOGdjM0JsWldOb0lHWmxZWFIxY21VIiwiYnMiOiJjMlhPSVFfQ01CQUY0R0Nyc0pRRURuREF6QnhxSWNQTVl3aXFkTGUwZ3QzU1hodjQ5M1FCRXNiMGZmZmVFMWV4T3hGNnVGQTRoeHVDVVJGQkFlT0RNNmJNZDRqYVFJT0tnOE1pMzh0dDNmTW5CZjdqd0FSRExnNUNWaDVLMVpXQklaTFZDQlRSUWVNd1pjM2x6SHJRcXRQanF5akZjckRyVHExbGNuQ3NJTm9heVJjNXlNVmd5NWNvLXlHaUV1dlV6d1pkR3RuMnYyd1VwOG9XYW5wWHBweU5YTmtmbGQ3SGFqcDVBUSIsImlkIjoiZmNfdFdiOWFvam9JZDJTd3QwUGxfRE5zQVVfNyJ9",
+    "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWYWRFdG9RbFpRY0dkRGIxOVlNazl0ZWpCbGRGSlRiMjFwTTFScWVGUkNVa0ZPUm1wSVUzTlZibFE0Wm1NNGVVUmtUM2xzVFhGeGREUlhVVFUyTlhBeE1VOUpjakUwWlhSMVVVdHhUblIxZWtOMWFGOVljMlpEWjB3NFVSSVhkRmRpT1dGdmFtOUpaREpUZDNRd1VHeGZSRTV6UVZVYUlrRklUakJGTjBkMlozbEZZbUZoVG14WmVFUktOM1pMWVVKWGNETkxOWGt3Tm5jIiwiZmN2IjoiMyIsImVpIjoidFdiOWFvam9JZDJTd3QwUGxfRE5zQVUiLCJxYyI6IkNoNWhhU0J1WVhKeVlYUnZjaUJtYjNJZ2VXOTFkSFZpWlNCMmFXUmxiM01RQUgzT3pmNC0iLCJxdWVzdGlvbiI6IkRvZXMgWW91VHViZSBoYXZlIGEgdGV4dC10by1zcGVlY2ggZmVhdHVyZT8iLCJsayI6IkdpcGtiMlZ6SUhsdmRYUjFZbVVnYUdGMlpTQmhJSFJsZUhRZ2RHOGdjM0JsWldOb0lHWmxZWFIxY21VIiwiYnMiOiJjMlhPSVFfQ01CQUY0R0Nyc0pRRURuREF6QnhxSWNQTVl3aXFkTGUwZ3QzU1hodjQ5M1FCRXNiMGZmZmVFMWV4T3hGNnVGQTRoeHVDVVJGQkFlT0RNNmJNZDRqYVFJT0tnOE1pMzh0dDNmTW5CZjdqd0FSRExnNUNWaDVLMVpXQklaTFZDQlRSUWVNd1pjM2x6SHJRcXRQanF5akZjckRyVHExbGNuQ3NJTm9heVJjNXlNVmd5NWNvLXlHaUV1dlV6d1pkR3RuMnYyd1VwOG9XYW5wWHBweU5YTmtmbGQ3SGFqcDVBUSIsImlkIjoiZmNfdFdiOWFvam9JZDJTd3QwUGxfRE5zQVVfNyJ9"
+   },
+   {
+    "question": "Is CapCut voice over free?",
+    "type": "ai_overview",
+    "page_token": "ALRtbHicHdBRToMwAADQeJl9bmzMqUsWI4wyZyih0Bb4WaAFOihQRx3ZPj2LX357Dg_gXUxMfEd47x_y2DU_N7HQWg3r2Wwcx2nV95UspqxvZ9lw6diMZVLmGWvWq7vV_LFkG2cYLbsfrQAjJ5FcJhHWhSMCbso3D4NXn3C7qFNdEMtPMByjxR7EBjhBV3lFIwRxuU3i6ppR0CQtHBMKHCqtbdQ9XXMCbJ-qbUGRSoGAeAdPkStu_RhYSYd2Xicc3M4DWsuBtXORyT1MaqJYTASlg85NICJHSUael3yBXrC8N1MDSbIlF-I-IH6ce5DgEJgoTmop8oU6hzS4YJMbHrCG2EA-MwBxj3srdJYjijgIAYxDk4DISCOIVZY3WqWY2LQREpuoSd09mpTsvDEn_2ObQ9nqtTr11Sc7FZku-CHT3_Vv-fUHbUiBnA",
+    "serpapi_ai_overview_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=ALRtbHicHdBRToMwAADQeJl9bmzMqUsWI4wyZyih0Bb4WaAFOihQRx3ZPj2LX357Dg_gXUxMfEd47x_y2DU_N7HQWg3r2Wwcx2nV95UspqxvZ9lw6diMZVLmGWvWq7vV_LFkG2cYLbsfrQAjJ5FcJhHWhSMCbso3D4NXn3C7qFNdEMtPMByjxR7EBjhBV3lFIwRxuU3i6ppR0CQtHBMKHCqtbdQ9XXMCbJ-qbUGRSoGAeAdPkStu_RhYSYd2Xicc3M4DWsuBtXORyT1MaqJYTASlg85NICJHSUael3yBXrC8N1MDSbIlF-I-IH6ce5DgEJgoTmop8oU6hzS4YJMbHrCG2EA-MwBxj3srdJYjijgIAYxDk4DISCOIVZY3WqWY2LQREpuoSd09mpTsvDEn_2ObQ9nqtTr11Sc7FZku-CHT3_Vv-fUHbUiBnA",
+    "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWYWRFdG9RbFpRY0dkRGIxOVlNazl0ZWpCbGRGSlRiMjFwTTFScWVGUkNVa0ZPUm1wSVUzTlZibFE0Wm1NNGVVUmtUM2xzVFhGeGREUlhVVFUyTlhBeE1VOUpjakUwWlhSMVVVdHhUblIxZWtOMWFGOVljMlpEWjB3NFVSSVhkRmRpT1dGdmFtOUpaREpUZDNRd1VHeGZSRTV6UVZVYUlrRklUakJGTjBkMlozbEZZbUZoVG14WmVFUktOM1pMWVVKWGNETkxOWGt3Tm5jIiwiZmN2IjoiMyIsImVpIjoidFdiOWFvam9JZDJTd3QwUGxfRE5zQVUiLCJxYyI6IkNoNWhhU0J1WVhKeVlYUnZjaUJtYjNJZ2VXOTFkSFZpWlNCMmFXUmxiM01RQUgzT3pmNC0iLCJxdWVzdGlvbiI6IklzIENhcEN1dCB2b2ljZSBvdmVyIGZyZWU/IiwibGsiOiJHaGxwY3lCallYQmpkWFFnZG05cFkyVWdiM1psY2lCbWNtVmwiLCJicyI6ImMyWE9JUV9DTUJBRjRHQ3JzSlFFRG5EQXpCeHFJY1BNWXdpcWRMZTBndDNTWGh2NDkzUUJFc2IwZmZmZUUxZXhPeEY2dUZBNGh4dUNVUkZCQWVPRE02Yk1kNGphUUlPS2c4TWkzOHR0M2ZNbkJmN2p3QVJETGc1Q1ZoNUsxWldCSVpMVkNCVFJRZU13WmMzbHpIclFxdFBqcXlqRmNyRHJUcTFsY25Dc0lOb2F5UmM1eU1WZ3k1Y28teUdpRXV2VXp3WmRHdG4ydjJ3VXA4b1dhbnBYcHB5TlhOa2ZsZDdIYWpwNUFRIiwiaWQiOiJmY190V2I5YW9qb0lkMlN3dDBQbF9ETnNBVV83In0=",
+    "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWYWRFdG9RbFpRY0dkRGIxOVlNazl0ZWpCbGRGSlRiMjFwTTFScWVGUkNVa0ZPUm1wSVUzTlZibFE0Wm1NNGVVUmtUM2xzVFhGeGREUlhVVFUyTlhBeE1VOUpjakUwWlhSMVVVdHhUblIxZWtOMWFGOVljMlpEWjB3NFVSSVhkRmRpT1dGdmFtOUpaREpUZDNRd1VHeGZSRTV6UVZVYUlrRklUakJGTjBkMlozbEZZbUZoVG14WmVFUktOM1pMWVVKWGNETkxOWGt3Tm5jIiwiZmN2IjoiMyIsImVpIjoidFdiOWFvam9JZDJTd3QwUGxfRE5zQVUiLCJxYyI6IkNoNWhhU0J1WVhKeVlYUnZjaUJtYjNJZ2VXOTFkSFZpWlNCMmFXUmxiM01RQUgzT3pmNC0iLCJxdWVzdGlvbiI6IklzIENhcEN1dCB2b2ljZSBvdmVyIGZyZWU%2FIiwibGsiOiJHaGxwY3lCallYQmpkWFFnZG05cFkyVWdiM1psY2lCbWNtVmwiLCJicyI6ImMyWE9JUV9DTUJBRjRHQ3JzSlFFRG5EQXpCeHFJY1BNWXdpcWRMZTBndDNTWGh2NDkzUUJFc2IwZmZmZUUxZXhPeEY2dUZBNGh4dUNVUkZCQWVPRE02Yk1kNGphUUlPS2c4TWkzOHR0M2ZNbkJmN2p3QVJETGc1Q1ZoNUsxWldCSVpMVkNCVFJRZU13WmMzbHpIclFxdFBqcXlqRmNyRHJUcTFsY25Dc0lOb2F5UmM1eU1WZ3k1Y28teUdpRXV2VXp3WmRHdG4ydjJ3VXA4b1dhbnBYcHB5TlhOa2ZsZDdIYWpwNUFRIiwiaWQiOiJmY190V2I5YW9qb0lkMlN3dDBQbF9ETnNBVV83In0%3D"
+   },
+   {
+    "question": "Does YouTube monitor AI videos?",
+    "type": "ai_overview",
+    "page_token": "184cz3icHdBNjtowGABQ9TKzHOKYmWqQUKUkhiRTG9kQx8lm5NgOgXz5YUihsOxZuuq65-gBepdKVXuDp_ftOxz69veHSzNN43kxm12v18f9MOzBPZqhm-nzrTczowEqbdrF88dn9Kk2S_IlCcJTEvBMkAIsFEocCj9NN5H8vPWtEFgwpzJkfHRh91SxtlzvejovCUxSNmHpk2t-DJSM0tpF7EmvipteQZxFzatt7Sj6BjTYgWEblQAx61vsVPDKpZUbJdcVAuBK1ia2q-ouKO1tWfnTzuT2JDHkWu3nFPO7i9Ov9BgUFLPE5GnoOnSTftmxzu5sy852Ddh6kGTQbPldzDM1MqpGTBrrST95KvKXU-VBS-GfJODV6oXsehZIMRx41mwoybDwUl3FtqVIJo6gUEOBXA_hlowDzxB3inucP9TmssQP_z-Xb3U3Lcb3Yf_DvDs9Ofump1_HP_XPv3TNikE",
+    "serpapi_ai_overview_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=184cz3icHdBNjtowGABQ9TKzHOKYmWqQUKUkhiRTG9kQx8lm5NgOgXz5YUihsOxZuuq65-gBepdKVXuDp_ftOxz69veHSzNN43kxm12v18f9MOzBPZqhm-nzrTczowEqbdrF88dn9Kk2S_IlCcJTEvBMkAIsFEocCj9NN5H8vPWtEFgwpzJkfHRh91SxtlzvejovCUxSNmHpk2t-DJSM0tpF7EmvipteQZxFzatt7Sj6BjTYgWEblQAx61vsVPDKpZUbJdcVAuBK1ia2q-ouKO1tWfnTzuT2JDHkWu3nFPO7i9Ov9BgUFLPE5GnoOnSTftmxzu5sy852Ddh6kGTQbPldzDM1MqpGTBrrST95KvKXU-VBS-GfJODV6oXsehZIMRx41mwoybDwUl3FtqVIJo6gUEOBXA_hlowDzxB3inucP9TmssQP_z-Xb3U3Lcb3Yf_DvDs9Ofump1_HP_XPv3TNikE",
+    "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWYWRFdG9RbFpRY0dkRGIxOVlNazl0ZWpCbGRGSlRiMjFwTTFScWVGUkNVa0ZPUm1wSVUzTlZibFE0Wm1NNGVVUmtUM2xzVFhGeGREUlhVVFUyTlhBeE1VOUpjakUwWlhSMVVVdHhUblIxZWtOMWFGOVljMlpEWjB3NFVSSVhkRmRpT1dGdmFtOUpaREpUZDNRd1VHeGZSRTV6UVZVYUlrRklUakJGTjBkMlozbEZZbUZoVG14WmVFUktOM1pMWVVKWGNETkxOWGt3Tm5jIiwiZmN2IjoiMyIsImVpIjoidFdiOWFvam9JZDJTd3QwUGxfRE5zQVUiLCJxYyI6IkNoNWhhU0J1WVhKeVlYUnZjaUJtYjNJZ2VXOTFkSFZpWlNCMmFXUmxiM01RQUgzT3pmNC0iLCJxdWVzdGlvbiI6IkRvZXMgWW91VHViZSBtb25pdG9yIEFJIHZpZGVvcz8iLCJsayI6IkdoNWtiMlZ6SUhsdmRYUjFZbVVnYlc5dWFYUnZjaUJoYVNCMmFXUmxiM00iLCJicyI6ImMyWE9JUV9DTUJBRjRHQ3JzSlFFRG5EQXpCeHFJY1BNWXdpcWRMZTBndDNTWGh2NDkzUUJFc2IwZmZmZUUxZXhPeEY2dUZBNGh4dUNVUkZCQWVPRE02Yk1kNGphUUlPS2c4TWkzOHR0M2ZNbkJmN2p3QVJETGc1Q1ZoNUsxWldCSVpMVkNCVFJRZU13WmMzbHpIclFxdFBqcXlqRmNyRHJUcTFsY25Dc0lOb2F5UmM1eU1WZ3k1Y28teUdpRXV2VXp3WmRHdG4ydjJ3VXA4b1dhbnBYcHB5TlhOa2ZsZDdIYWpwNUFRIiwiaWQiOiJmY190V2I5YW9qb0lkMlN3dDBQbF9ETnNBVV83In0=",
+    "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWYWRFdG9RbFpRY0dkRGIxOVlNazl0ZWpCbGRGSlRiMjFwTTFScWVGUkNVa0ZPUm1wSVUzTlZibFE0Wm1NNGVVUmtUM2xzVFhGeGREUlhVVFUyTlhBeE1VOUpjakUwWlhSMVVVdHhUblIxZWtOMWFGOVljMlpEWjB3NFVSSVhkRmRpT1dGdmFtOUpaREpUZDNRd1VHeGZSRTV6UVZVYUlrRklUakJGTjBkMlozbEZZbUZoVG14WmVFUktOM1pMWVVKWGNETkxOWGt3Tm5jIiwiZmN2IjoiMyIsImVpIjoidFdiOWFvam9JZDJTd3QwUGxfRE5zQVUiLCJxYyI6IkNoNWhhU0J1WVhKeVlYUnZjaUJtYjNJZ2VXOTFkSFZpWlNCMmFXUmxiM01RQUgzT3pmNC0iLCJxdWVzdGlvbiI6IkRvZXMgWW91VHViZSBtb25pdG9yIEFJIHZpZGVvcz8iLCJsayI6IkdoNWtiMlZ6SUhsdmRYUjFZbVVnYlc5dWFYUnZjaUJoYVNCMmFXUmxiM00iLCJicyI6ImMyWE9JUV9DTUJBRjRHQ3JzSlFFRG5EQXpCeHFJY1BNWXdpcWRMZTBndDNTWGh2NDkzUUJFc2IwZmZmZUUxZXhPeEY2dUZBNGh4dUNVUkZCQWVPRE02Yk1kNGphUUlPS2c4TWkzOHR0M2ZNbkJmN2p3QVJETGc1Q1ZoNUsxWldCSVpMVkNCVFJRZU13WmMzbHpIclFxdFBqcXlqRmNyRHJUcTFsY25Dc0lOb2F5UmM1eU1WZ3k1Y28teUdpRXV2VXp3WmRHdG4ydjJ3VXA4b1dhbnBYcHB5TlhOa2ZsZDdIYWpwNUFRIiwiaWQiOiJmY190V2I5YW9qb0lkMlN3dDBQbF9ETnNBVV83In0%3D"
+   },
+   {
+    "question": "Is there an AI that can do voices?",
+    "type": "ai_overview",
+    "page_token": "RhJi8nicHdBLToNAGADgeJkuLQNabZPGSAsVKjTMMMNj0wwztDz-gVqxYJeexZVrz-EBvIuJxgt8i-_tHcqm_r44FV13eJ6Nx33fX-7bdg_5pWjVmD-_NmIsOEDGRT2b3EzQ3U7MrRfHXDw5ZkCxlYCECHBBqHSyOD16VFIJEvmKIcEownRQvsJAmHRT1a2wQmbEoM2X8hDUtyivYS2ou6ZNUfLKXbAm6HGMUxLLFUYJSq0WMb0jGbilpx0U-9Ok5cehwoZ_dj0eFwPRO1ei9Mir-0HEjvYYQ8ERfmQP9hprsgojv830IeGovvIXqMwb5uHIPidA-1Qb9FztNaIKljQwCc-2YRVSY7pznUTTp0yD2gPfkEszyOypFTa-yXBbBrTYeBY1iD09CTbd8FU9eIpFhLqK2KntRSwM9es6rbBDg9FOnObG6P9zvt2pbnY4tvsPccx5l8st776qn93nL8FYi2A",
+    "serpapi_ai_overview_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=RhJi8nicHdBLToNAGADgeJkuLQNabZPGSAsVKjTMMMNj0wwztDz-gVqxYJeexZVrz-EBvIuJxgt8i-_tHcqm_r44FV13eJ6Nx33fX-7bdg_5pWjVmD-_NmIsOEDGRT2b3EzQ3U7MrRfHXDw5ZkCxlYCECHBBqHSyOD16VFIJEvmKIcEownRQvsJAmHRT1a2wQmbEoM2X8hDUtyivYS2ou6ZNUfLKXbAm6HGMUxLLFUYJSq0WMb0jGbilpx0U-9Ok5cehwoZ_dj0eFwPRO1ei9Mir-0HEjvYYQ8ERfmQP9hprsgojv830IeGovvIXqMwb5uHIPidA-1Qb9FztNaIKljQwCc-2YRVSY7pznUTTp0yD2gPfkEszyOypFTa-yXBbBrTYeBY1iD09CTbd8FU9eIpFhLqK2KntRSwM9es6rbBDg9FOnObG6P9zvt2pbnY4tvsPccx5l8st776qn93nL8FYi2A",
+    "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWYWRFdG9RbFpRY0dkRGIxOVlNazl0ZWpCbGRGSlRiMjFwTTFScWVGUkNVa0ZPUm1wSVUzTlZibFE0Wm1NNGVVUmtUM2xzVFhGeGREUlhVVFUyTlhBeE1VOUpjakUwWlhSMVVVdHhUblIxZWtOMWFGOVljMlpEWjB3NFVSSVhkRmRpT1dGdmFtOUpaREpUZDNRd1VHeGZSRTV6UVZVYUlrRklUakJGTjBkMlozbEZZbUZoVG14WmVFUktOM1pMWVVKWGNETkxOWGt3Tm5jIiwiZmN2IjoiMyIsImVpIjoidFdiOWFvam9JZDJTd3QwUGxfRE5zQVUiLCJxYyI6IkNoNWhhU0J1WVhKeVlYUnZjaUJtYjNJZ2VXOTFkSFZpWlNCMmFXUmxiM01RQUgzT3pmNC0iLCJxdWVzdGlvbiI6IklzIHRoZXJlIGFuIEFJIHRoYXQgY2FuIGRvIHZvaWNlcz8iLCJsayI6ImM1TlN6Q3hXS01sSUxVcFZTTXhUU013RXNoTkxGSktCN0pSOGhiTDh6T1RVWWdBIiwiYnMiOiJjMlhPSVFfQ01CQUY0R0Nyc0pRRURuREF6QnhxSWNQTVl3aXFkTGUwZ3QzU1hodjQ5M1FCRXNiMGZmZmVFMWV4T3hGNnVGQTRoeHVDVVJGQkFlT0RNNmJNZDRqYVFJT0tnOE1pMzh0dDNmTW5CZjdqd0FSRExnNUNWaDVLMVpXQklaTFZDQlRSUWVNd1pjM2x6SHJRcXRQanF5akZjckRyVHExbGNuQ3NJTm9heVJjNXlNVmd5NWNvLXlHaUV1dlV6d1pkR3RuMnYyd1VwOG9XYW5wWHBweU5YTmtmbGQ3SGFqcDVBUSIsImlkIjoiZmNfdFdiOWFvam9JZDJTd3QwUGxfRE5zQVVfNyJ9",
+    "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWYWRFdG9RbFpRY0dkRGIxOVlNazl0ZWpCbGRGSlRiMjFwTTFScWVGUkNVa0ZPUm1wSVUzTlZibFE0Wm1NNGVVUmtUM2xzVFhGeGREUlhVVFUyTlhBeE1VOUpjakUwWlhSMVVVdHhUblIxZWtOMWFGOVljMlpEWjB3NFVSSVhkRmRpT1dGdmFtOUpaREpUZDNRd1VHeGZSRTV6UVZVYUlrRklUakJGTjBkMlozbEZZbUZoVG14WmVFUktOM1pMWVVKWGNETkxOWGt3Tm5jIiwiZmN2IjoiMyIsImVpIjoidFdiOWFvam9JZDJTd3QwUGxfRE5zQVUiLCJxYyI6IkNoNWhhU0J1WVhKeVlYUnZjaUJtYjNJZ2VXOTFkSFZpWlNCMmFXUmxiM01RQUgzT3pmNC0iLCJxdWVzdGlvbiI6IklzIHRoZXJlIGFuIEFJIHRoYXQgY2FuIGRvIHZvaWNlcz8iLCJsayI6ImM1TlN6Q3hXS01sSUxVcFZTTXhUU013RXNoTkxGSktCN0pSOGhiTDh6T1RVWWdBIiwiYnMiOiJjMlhPSVFfQ01CQUY0R0Nyc0pRRURuREF6QnhxSWNQTVl3aXFkTGUwZ3QzU1hodjQ5M1FCRXNiMGZmZmVFMWV4T3hGNnVGQTRoeHVDVVJGQkFlT0RNNmJNZDRqYVFJT0tnOE1pMzh0dDNmTW5CZjdqd0FSRExnNUNWaDVLMVpXQklaTFZDQlRSUWVNd1pjM2x6SHJRcXRQanF5akZjckRyVHExbGNuQ3NJTm9heVJjNXlNVmd5NWNvLXlHaUV1dlV6d1pkR3RuMnYyd1VwOG9XYW5wWHBweU5YTmtmbGQ3SGFqcDVBUSIsImlkIjoiZmNfdFdiOWFvam9JZDJTd3QwUGxfRE5zQVVfNyJ9"
+   }
+  ],
+  "ai_overview": {
+   "text_blocks": [
+    {
+     "type": "paragraph",
+     "snippet": "Using an AI narrator for YouTube videos allows you to turn written scripts into lifelike voiceovers without needing a microphone or recording equipment.",
+     "snippet_highlighted_words": [
+      "allows you to turn written scripts into lifelike voiceovers without needing a microphone or recording equipment"
+     ],
+     "reference_indexes": [
+      1
+     ]
+    },
+    {
+     "type": "heading",
+     "snippet": "Top AI Voice Tools for YouTube"
+    },
+    {
+     "type": "list",
+     "list": [
+      {
+       "snippet": "ElevenLabs: Features a massive voice library with thousands of natural, high-retention text-to-speech options optimized for storytelling, tutorials, and long-form videos across 90+ languages.",
+       "snippet_links": [
+        {
+         "text": "ElevenLabs",
+         "link": "https://elevenlabs.io/voice-library/youtube"
+        }
+       ],
+       "reference_indexes": [
+        2
+       ]
+      },
+      {
+       "snippet": "Canva: Lets you generate studio-quality narration directly inside your video designs and edit projects easily.",
+       "snippet_links": [
+        {
+         "text": "Canva",
+         "link": "https://www.canva.com/features/ai-voice-generator/"
+        }
+       ],
+       "reference_indexes": [
+        3
+       ]
+      },
+      {
+       "snippet": "Speechify: Offers over 1,000 lifelike voices, custom pronunciation tools, voice cloning, and AI dubbing.",
+       "reference_indexes": [
+        4
+       ]
+      },
+      {
+       "snippet": "Clipchamp & Flixier: Built-in video editors that let you type or paste a script, pick a voice, adjust pitch and pace, and drop the audio straight onto your video timeline.",
+       "reference_indexes": [
+        0,
+        5
+       ]
+      }
+     ]
+    },
+    {
+     "type": "heading",
+     "snippet": "Best Practices for AI Narration"
+    },
+    {
+     "type": "list",
+     "list": [
+      {
+       "snippet": "Write for the ear: Format your script with short sentences and use commas where you want the AI to pause and breathe.",
+       "reference_indexes": [
+        0
+       ]
+      },
+      {
+       "snippet": "Check pronunciation: AI tools can sometimes mispronounce niche names, acronyms, or complex numbers, so always preview and use pronunciation-adjustment features if available.",
+       "reference_indexes": [
+        6,
+        7
+       ]
+      },
+      {
+       "snippet": "Vary the tone: Match the voice persona to your content style—such as a warm conversational tone for vlogs, a deep narrator for documentaries, or an upbeat voice for Shorts.",
+       "reference_indexes": [
+        1,
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "type": "paragraph",
+     "snippet": "Here is a step-by-step tutorial on how to generate and add an AI voiceover to your video:"
+    },
+    {
+     "type": "paragraph",
+     "snippet": "Are you looking for a free tool, a specific accent or language, or help with voice cloning? Let me know and I can narrow down the best choice for you."
+    }
+   ],
+   "references": [
+    {
+     "index": 0,
+     "title": "YouTube",
+     "link": "https://www.google.com/goto?url=CAESaAHEIkXXTb7zkKWAyJU-ssh7Lh_-HzBF9KpaexcWoCJIq7yX3onU-Ex67Nb5h7ngpxwoYM5wUx0BPnXKwqPPhdqFqw3cC0B6LraL7fglpv5h3MtGKRc-LMkroOpSf_mwq1TMGwXAGQlS",
+     "snippet": "here's how to add an AI voice over to a video using Flixier. this works whether you have footage that needs narration a screen recording sitting in silence or a se",
+     "source": "YouTube",
+     "source_icon": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://www.youtube.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+     "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSMWHA2jm4-QRl0wpcon_v8Yf-vHVqwu86Kq0RoOfT6NkTWhN-qZawUh7isvpWyBxuopJkVDSU34Wz8fPUGFi0eMbp0dty5tvJBG7WMyEdgiwpzB3VYyXIEH5kY0yzBwVLI8853xx85KpOSww4MHR5iaPj8"
+    },
+    {
+     "index": 1,
+     "title": "YouTube Voiceover Generator - AI Voice for YouTube Videos | AnySpeech",
+     "link": "https://www.google.com/goto?url=CAESbQHEIkXX-hc0GliRZshKVpAgzYNq1pCqpZ8XIU9AYqo7GJn-mGJaRUqfq3MNcRsmRQWJ7ZTS_kH-fuaB4JZ00SsC5DZnAkS1Qn0DDWve6FtQpWYXhLNpGjWe4XyMnbKlwiSnv6mW1ditat0ZwF0",
+     "snippet": "YouTube Voiceover Generator for Every Creator Create professional voiceovers for your YouTube videos with AI. Natural voices for tutorials, reviews, gaming comment...",
+     "source": "AnySpeech",
+     "source_icon": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://anyspeech.io&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+     "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQng4aNuYH-oiMPhUb4Akl6ENkZ92-jhYTfukMq5BOoC0CJ9BdgiEdvlpkF-oE4ev0WEn8bioebLGgkbb0UQMRw4Eu72gRg_1Orh0miRd_cJB5GyU3QcfQZ96UzHDIa8n9BkHGscsK6EIb8dWgomNahvGg"
+    },
+    {
+     "index": 2,
+     "title": "Youtube AI Voices | ElevenLabs Voice Library",
+     "link": "https://www.google.com/goto?url=CAESaAHEIkXXrDiJM-idQN0T1T-cOZjzprX6sPcNbbnxwPZclr0Lwga8cxhvg0U9HTrRQJUEffRiVI0eZbx4mOPCbTqa_YTTeRV2jw1Ut4KmZG8SyBs_nB8ip9x6Uvr_Gq_Qs2itjHaGW5Y4",
+     "snippet": "YouTube AI Voices: ElevenLabs Voice Library provides 17,000+ AI-generated, high-retention text-to-speech voices optimized for YouTube intros, explainers, tutorials...",
+     "source": "ElevenLabs",
+     "source_icon": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://elevenlabs.io&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+     "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQPig7w82_43RT5wxNXNkBOeqpujM76Ck67yWorD9NAOTRDwSCMwhf07S5q9yG3ABeI-ZDDY_YGg1ngLuHbxUDlVBhUHs5WQSPSs7za3ZmQ0Mb0vLm0-uAgJCXwXi29-iFDrUBfw6i6OWfIOElqFRde15g"
+    },
+    {
+     "index": 3,
+     "title": "AI Voice Generator: Text to Speech Online - Canva",
+     "link": "https://www.google.com/goto?url=CAESbwHEIkXX_F51pxYR5ZKPyx_cndhR-L_HPiHAOYmsrHma7WQ4L371cv7I7U_zyBPrZ1Ug9RzT4qwjThF0Vhn2vd1Fqz_MN20Jj8BtbEnPzRNmowGVFLqgwbR_l2tyA9bGKmvgdiTe8fFsPjSC1p9-rQ",
+     "snippet": "Instantly turn text into voiceovers with Canva's AI voice generator, no voice talent or equipment needed. Generate a script⁠(opens in a new tab or window) or enter...",
+     "source": "Canva",
+     "source_icon": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://www.canva.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+     "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTT8rByZIl5w3kAfcSSWd_ahP8RQCLopAoopphWxgCt1VR0BvHGP5qOD95YZba2RxjvG9fGVglk3QFJGXalfVcESwTlwHF2Jd0VOJJ_X-eOnv6syr0re0fHU_SVZMPueYA1BnMZNEqLnRKMSHC2dopJVxo"
+    },
+    {
+     "index": 4,
+     "title": "Free AI Voice Generator! AI voiceovers, no sign-up required.",
+     "link": "https://www.google.com/goto?url=CAESZgHEIkXXRgGMJTY-i3YuvfJhXXxvquEQrde7gSOgP7uy70n8XZgRBh-WmlKKicbGxMoFFpDyj1YlaotBjfp3Fa30HckhfU7f3EUx0BhCxgmtiYeI-02LRSnxMIe9HikrJzyAOg6iIg",
+     "snippet": "Product: Speechify AI Voice Generator and Studio (text-to-speech API, mobile/desktop apps, Chrome extension). Capabilities: Over 1,000 lifelike AI voices, 60+ lang...",
+     "source": "Speechify",
+     "source_icon": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://speechify.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+     "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQZePYYl6gIzIyo1loTR6sS7T8qNt0vKrKmVYkZQEmK7oAXEXBcNKmQCqREjyFKketLlPd_cPtd6Qy8yC9Qh1AgmSs2__GogenRbOrCmN0atBqBI4cy1C3F88EIGViscqyFAPaLmNGwEJ7eh5QL7ClA5iE"
+    },
+    {
+     "index": 5,
+     "title": "AI voiceover generator | Text to speech for video",
+     "link": "https://www.google.com/goto?url=CAESdwHEIkXXPNFEUoUXiGy-j3JG-8u2Lu-tsVNvuNEFQmijjh08gB5Sk0ONyLX5REDPUjwiwN_4adlp3hiJDtLDgcK_JvHreFnYPpp91pyg_nBuXQYF0M5VmAgDHIvByC2fNl2zfkC8bTTwN6k5J0nNgj7ezRWqWdz0",
+     "snippet": "Features: Realistic AI text-to-speech voiceovers from typed scripts; 400 voices; adjustable pitch, emotion, and pace (0.5x to 2x); 80 languages (feminine, masculin...",
+     "source": "Clipchamp",
+     "source_icon": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://clipchamp.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+     "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSEMb6pAdl1KTh9_ZrhZdr1QcYS7wR2ri3NR7UyUiYSz_x1rilZzqkALenvTdptjXO7krYvQ2Jy4GE-GuECJZWIKyC07tASEG4kyluH5EtVLyYCNTp5vg_5gSr8VRYDQC-HDzY5AZaEp3UFVIVXnKEdhFY"
+    },
+    {
+     "index": 6,
+     "title": "Half of the voices I hear on YouTube are A.I. : r/Cyberpunk - Reddit",
+     "link": "https://www.google.com/goto?url=CAESnQEBxCJF11qA3dZ51uHs8DoqkqttgVv19EQ3kBMAqSgWZ3M1FNKbvU8DCDxn7vjLuMZ7pVlWAnLkaxg7GOO9oPSk4VZGWHL2Mi4yEdBmTh062VeNTT8ynabdXwKYUeTCaV8w8RbTjvyKCU25-Q1bm-bk4lcwzOfyfeZXiApohIaZByXAkGU01xTzAsvbtgtZIcoeUx4BKpA1A-sHtsK2",
+     "snippet": "AI Voice Limitations: While AI voice technology is improving, it often struggles with accurate pronunciation of names, homographs (words with the same spelling but...",
+     "source": "Reddit",
+     "source_icon": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://www.reddit.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+     "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS0ju4BEl6QHFJdeWYmttpofTqBmDiOLsGTSAKxKet1kD08hy5bic9abXAeg0DTzl5f0_hYgy3nKHoxs_9FRpGoVN4JzsUYCLi6ELcdkpNIMnHP7A5mb-Cn1hxJysSOSYZRw66Nicm8NWCo4OeWDUoyJbU"
+    },
+    {
+     "index": 7,
+     "title": "Free AI Voice Generator: Create realistic voices | Adobe Firefly",
+     "link": "https://www.google.com/goto?url=CAEShAEBxCJF1wpXQuYOFyfaghM29ptoIVZ9E2tk1E9t8CHYzZSLktv0KaQQYBMS5v47IMfLbqn1vQBn-82Af2zfgFlcwyIJedvBTceAC6RGGWGZcF0hzoId-CbUbDz0p1g7sLJBxyFK7-TE3CWxwan8usJfJwJzYpk4A7N55S64Ev4_wzZMJgg",
+     "snippet": "Overview: Adobe Firefly provides a free AI voice generator to convert text into natural speech for podcasts, ads, eLearning, and videos. Features: Supports 20+ lan...",
+     "source": "Adobe",
+     "source_icon": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://www.adobe.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+     "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQsznYPSbmdIOc0ealgrSf_Mo_He3-c0bUemCMBe4m0U6rMxEu3-_Xd2vce3qHMVob7b_V7ZK-OJXurRCM3-aJAW7OkjvXhPsV8y6FA0B94YgQ_-mAzXhzhxOVs-hIsHWK71oOEvTZp2ClrPjq4pSYj97A"
+    }
+   ]
+  },
+  "organic_results": [
+   {
+    "position": 1,
+    "title": "Most realistic AI Voiceover with Unmixr Voiceover Studio",
+    "link": "https://www.youtube.com/watch?v=CapZoRT3Puo",
+    "displayed_link": "2.9K+ views",
+    "date": "3 years ago",
+    "thumbnail": "https://serpapi.com/searches/6afd66b4c8ef265cdb355f0b/images/Ek5JXDoj2OSoHXys_lhT_Or8mdpQ0sJw79Dbxln4zYo.jpg",
+    "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8_9hAAAAhUlEQVR4AWNwL_ChCFPHgP8MxqxA7ArEKVBcCcUNIAznI-RdQXrABgAZpv8ZjP6Tg0F6QQbsosCAXSADHmGVVPIC0jKEDHgAMuAbmgRE445D___feYzXIJBeBigH04BVW_9DAcgwqEGYaik2gGIvUByIlEbjDooTEiwps5GRlNmolpkowgBVP9wMSzSKGAAAAABJRU5ErkJggg.png",
+    "snippet": "Share your videos with friends, family, and the world.",
+    "duration": "3:05",
+    "about_this_result": {
+     "source": {
+      "description": "Share your videos with friends, family, and the world.",
+      "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8_9hAAAAhUlEQVR4AWNwL_ChCFPHgP8MxqxA7ArEKVBcCcUNIAznI-RdQXrABgAZpv8ZjP6Tg0F6QQbsosCAXSADHmGVVPIC0jKEDHgAMuAbmgRE445D___feYzXIJBeBigH04BVW_9DAcgwqEGYaik2gGIvUByIlEbjDooTEiwps5GRlNmolpkowgBVP9wMSzSKGAAAAABJRU5ErkJggg.png"
+     }
+    },
+    "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CpoBL2dvdG8_dXJsPUNBRVNhQUhFSWtYWG9RTkhsS2YwaWVZWnhnWDBBNkZEcjhEb1lISmprMG1ZU212RDRtdzdKN01lT1hXY05CUS0zRzFUYXA4TGVXYjdkem43Uk1tM2w4UnJFYzdQaVRqOFBnYkw0a0dKX3YwYWg3NDFrNmNpcHhkRFZfeWZwV0RWbGVvQW1hOHAza01scFJzcxIWChAKBAgwSAIKBAhISAIKAgg_GgIIABoWEgAaACIAKgAyADoAQgBKAFoAcgB6ACICEAFIAFgAaAA",
+    "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CpoBL2dvdG8_dXJsPUNBRVNhQUhFSWtYWG9RTkhsS2YwaWVZWnhnWDBBNkZEcjhEb1lISmprMG1ZU212RDRtdzdKN01lT1hXY05CUS0zRzFUYXA4TGVXYjdkem43Uk1tM2w4UnJFYzdQaVRqOFBnYkw0a0dKX3YwYWg3NDFrNmNpcHhkRFZfeWZwV0RWbGVvQW1hOHAza01scFJzcxIWChAKBAgwSAIKBAhISAIKAgg_GgIIABoWEgAaACIAKgAyADoAQgBKAFoAcgB6ACICEAFIAFgAaAA",
+    "video_link": "https://encrypted-vtbn0.gstatic.com/video?q=tbn:ANd9GcTECPNtQ1nXUyEfLFkvsC2wYvVYEaru4nKFVw",
+    "source": "YouTube · Dylan John"
+   },
+   {
+    "position": 2,
+    "title": "Best AI Voice Generator for YouTube Creators (2026)",
+    "link": "https://speechactors.com/article/best-ai-voice-generator-for-youtube",
+    "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=CAESgQEBxCJF11np_j-YjYCY0W71PCl1W9_2rHbe24Pl_i6w7NNjCf0CR-6D53IGD0Fj07leGrIym802mTXOXByfsvwTaNY0cllypyKcqAk_VwxUjucDAKVAOW5CUNSzs-Evy2RaKKuam6Kwh9nzUu9ZHyJmm7l6ubsj7MaZKz9_PLc696Q&ved=2ahUKEwjIlt_DkZGYAxVdibAFHRd4E1YQFnoECDcQAQ&uoh=1",
+    "displayed_link": "https://speechactors.com › Articles",
+    "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAYAAAByDd-UAAAAy0lEQVR4AWJwL_ChKx54C58kpagAuq0DEoBBIArDESxhoCtiE1NckGtgCJO4B5wwAEVPlTHgB0HgAzdVJKhoCfkjoGKlkSC3G8wdsBaXQcUcKhORHewvZ0bUmEvI7wajzgsqjRi5VZAnwFqwghVJk2CNjoKNOTkFcmeeV0HWcW6ApOM36qfAztgjGgB5JxgGQLm9pPHmT1NubouE3Fc3PlJgEoy3Dm-xHN7OcD1l5Lfc-IabwQTSAMS7X21suN3toKIB5fc3_M9D-HQP40kfG1HisLwAAAAASUVORK5CYII.png",
+    "snippet": "The best AI voice generator for YouTube creators is one that combines natural voices, fast previews, commercial-safe usage, and a workflow that supports scripts ...",
+    "snippet_highlighted_words": [
+     "one that combines natural voices, fast previews, commercial-safe usage"
+    ],
+    "about_this_result": {
+     "source": {
+      "description": "The best AI voice generator for YouTube creators is one that combines natural voices, fast previews, commercial-safe usage, and a workflow that supports scripts ...",
+      "source_info_link": "https://speechactors.com/article/best-ai-voice-generator-for-youtube",
+      "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAYAAAByDd-UAAAAy0lEQVR4AWJwL_ChKx54C58kpagAuq0DEoBBIArDESxhoCtiE1NckGtgCJO4B5wwAEVPlTHgB0HgAzdVJKhoCfkjoGKlkSC3G8wdsBaXQcUcKhORHewvZ0bUmEvI7wajzgsqjRi5VZAnwFqwghVJk2CNjoKNOTkFcmeeV0HWcW6ApOM36qfAztgjGgB5JxgGQLm9pPHmT1NubouE3Fc3PlJgEoy3Dm-xHN7OcD1l5Lfc-IabwQTSAMS7X21suN3toKIB5fc3_M9D-HQP40kfG1HisLwAAAAASUVORK5CYII.png"
+     },
+     "languages": [
+      "en"
+     ],
+     "regions": [
+      "US"
+     ]
+    },
+    "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=Cr0BL2dvdG8_dXJsPUNBRVNnUUVCeENKRjExUzZ5R21UeGJLRU42bGx5Y1AyYUVJYXpGY2RwTjA3Q2pPaXMxMk1vUjMxMmV1OEJKZW04Um5lVl9lR3JleFVYQmE4Q0JnT2dUZ3dkWXE4WnpjYXhBUFk2bzhmTnZKMWs2WTdMM0lsWHF0em5iaXdBcXhTNXFQemZGZzBYLTNwbE9qMzIySkZRY1REUnhTWWkwbGFKUG1SNlRRMkhHLU9kRGREUm9nEgQaAggAGt0FEgAaACIAKgAyBggDEgJ1czoAQgQIARAASgBaAHIAegCCQLkFCAAQABgAIAAqCQoCYWkVUmyLQCqKAQoIbmFycmF0b3IVAAAAABoJbmFycmF0aW9uGgpuYXJyYXRvcidzGgluYXJyYXRvcnMaCnZvaWNlIG92ZXIaDWl2O3A7bmFycmF0b3IaBXZvaWNlGgl2b2ljZW92ZXIaBnNwZWVjaBoFYXVkaW8aCWFubm91bmNlchoGdm9pY2VzGghuYXJyYXRlZCoKCgNmb3IVAAAAACodCgd5b3V0dWJlFZ4llD8aDXlvdXR1YmV2aWRlb3MqKgoGdmlkZW9zFaXp0j0aBWNsaXBzGgV2aWRlbxoNeW91dHViZXZpZGVvczK9AS9nb3RvP3VybD1DQUVTZ1FFQnhDSkYxMVM2eUdtVHhiS0VONmxseWNQMmFFSWF6RmNkcE4wN0NqT2lzMTJNb1IzMTJldThCSmVtOFJuZVZfZUdyZXhVWEJhOENCZ09nVGd3ZFlxOFp6Y2F4QVBZNm84Zk52SjFrNlk3TDNJbFhxdHpuYml3QXF4UzVxUHpmRmcwWC0zcGxPajMyMkpGUWNURFJ4U1lpMGxhSlBtUjZUUTJIRy1PZERkRFJvZzpBQmVzdCA8Yj5BSTwvYj4gVm9pY2UgR2VuZXJhdG9yIGZvciA8Yj5Zb3VUdWJlPC9iPiBDcmVhdG9ycyAoMjAyNilCsAFUaGUgYmVzdCBBSSB2b2ljZSBnZW5lcmF0b3IgZm9yIFlvdVR1YmUgY3JlYXRvcnMgaXMgPGI-b25lIHRoYXQgY29tYmluZXMgbmF0dXJhbCB2b2ljZXMsIGZhc3QgcHJldmlld3MsIGNvbW1lcmNpYWwtc2FmZSB1c2FnZTwvYj4sIGFuZCBhIHdvcmtmbG93IHRoYXQgc3VwcG9ydHMgc2NyaXB0cyZuYnNwOy4uLkoDZm9yUgV2aWRlbyICEAFIAFgAaAA",
+    "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=Cr0BL2dvdG8_dXJsPUNBRVNnUUVCeENKRjExUzZ5R21UeGJLRU42bGx5Y1AyYUVJYXpGY2RwTjA3Q2pPaXMxMk1vUjMxMmV1OEJKZW04Um5lVl9lR3JleFVYQmE4Q0JnT2dUZ3dkWXE4WnpjYXhBUFk2bzhmTnZKMWs2WTdMM0lsWHF0em5iaXdBcXhTNXFQemZGZzBYLTNwbE9qMzIySkZRY1REUnhTWWkwbGFKUG1SNlRRMkhHLU9kRGREUm9nEgQaAggAGt0FEgAaACIAKgAyBggDEgJ1czoAQgQIARAASgBaAHIAegCCQLkFCAAQABgAIAAqCQoCYWkVUmyLQCqKAQoIbmFycmF0b3IVAAAAABoJbmFycmF0aW9uGgpuYXJyYXRvcidzGgluYXJyYXRvcnMaCnZvaWNlIG92ZXIaDWl2O3A7bmFycmF0b3IaBXZvaWNlGgl2b2ljZW92ZXIaBnNwZWVjaBoFYXVkaW8aCWFubm91bmNlchoGdm9pY2VzGghuYXJyYXRlZCoKCgNmb3IVAAAAACodCgd5b3V0dWJlFZ4llD8aDXlvdXR1YmV2aWRlb3MqKgoGdmlkZW9zFaXp0j0aBWNsaXBzGgV2aWRlbxoNeW91dHViZXZpZGVvczK9AS9nb3RvP3VybD1DQUVTZ1FFQnhDSkYxMVM2eUdtVHhiS0VONmxseWNQMmFFSWF6RmNkcE4wN0NqT2lzMTJNb1IzMTJldThCSmVtOFJuZVZfZUdyZXhVWEJhOENCZ09nVGd3ZFlxOFp6Y2F4QVBZNm84Zk52SjFrNlk3TDNJbFhxdHpuYml3QXF4UzVxUHpmRmcwWC0zcGxPajMyMkpGUWNURFJ4U1lpMGxhSlBtUjZUUTJIRy1PZERkRFJvZzpBQmVzdCA8Yj5BSTwvYj4gVm9pY2UgR2VuZXJhdG9yIGZvciA8Yj5Zb3VUdWJlPC9iPiBDcmVhdG9ycyAoMjAyNilCsAFUaGUgYmVzdCBBSSB2b2ljZSBnZW5lcmF0b3IgZm9yIFlvdVR1YmUgY3JlYXRvcnMgaXMgPGI-b25lIHRoYXQgY29tYmluZXMgbmF0dXJhbCB2b2ljZXMsIGZhc3QgcHJldmlld3MsIGNvbW1lcmNpYWwtc2FmZSB1c2FnZTwvYj4sIGFuZCBhIHdvcmtmbG93IHRoYXQgc3VwcG9ydHMgc2NyaXB0cyZuYnNwOy4uLkoDZm9yUgV2aWRlbyICEAFIAFgAaAA",
+    "source": "Speechactors",
+    "read_more_link": "https://www.google.com/goto?url=CAES4QEBxCJF14lqKe2Sf5tbufEGJeJgJboBJSZeogxkCAXOacS84FYnZM7b1MKoeTyEc0U4dueY21zf0H9sSkzkUpaHAMMCZ0MA3c9IPLynZ8o2qt4m5rXexs2LzilJ6nMUJcYUMbiJNIBX2hztW3XmA6L87WwLx1uJQZKL0KWCoheJ_pcu2hejBdmvjhULGYGhl7yKyCxDlFINFRfo1abYYiz0bsUawi9Tz5fLcCjjGUxJ7Wi55Sd-J1tiuG836ATDw6Qach54fdMdHuULh2dK6kF-oWw3GwCb7AWsnfXPcXF6cD0&gsessionid=nhQBJgU4wC5K0HJ3baPfPIpruSSrpqFT2tmNBcSH2crNN_W50dj82g"
+   },
+   {
+    "position": 3,
+    "title": "How to Choose an AI Voice for YouTube Narration | Voxelle",
+    "link": "https://aivoicewage.com/blog/ai-voice-for-youtube-narration",
+    "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=CAESeAHEIkXXQXDtiW20yAhCd0gPeh8E5xfiAAze2udPzk150W-Vqa14kyR_Fghx-9qSEX-jd2m4aaODWDeUwm5cfpnEZLb6InGxjNtfkBJ7wIdQ72WpZbALUZ3PlMfdjiD6yiK1crYR-r_p7InkR__AFdsvU8rwKk22KA&ved=2ahUKEwjIlt_DkZGYAxVdibAFHRd4E1YQFnoECDYQAQ&uoh=1",
+    "displayed_link": "https://aivoicewage.com › blog › ai-voice-for-youtube-...",
+    "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAPFBMVEVHcEwmQDUmPzQmPzQmPzQmQDUmPzQmQDURMCkbNi5QZk_g97mPpHxyh2ewxpQmPzSes4e70p3c9LYmQDVnwX_FAAAAFHRSTlMAUq3m_zDvMf_________l____MkiA-pwAAACRSURBVHgBfZMDFgUxFEPrJmPsf60fYyYHxS0ezSTrfDjIO2tWxRRuSnG5Fh41Xc7hRfkH0xtMp0fB68NumxdldabObD6wLhucYGvCGTIcbi8QmCG7suAFou8xQTRlzQAcIYeBO0TX4RWyLPkOfysN9bPaIO2KDoIOnwi81ylTydZlYsY3OMrSnJSfijpPSLTDFzTKETMm5bULAAAAAElFTkSuQmCC.png",
+    "date": "Oct 5, 2026",
+    "snippet": "A practical checklist for picking a text-to-speech voice your viewers won't click away from — pace, clarity, language, and length.",
+    "snippet_highlighted_words": [
+     "pace, clarity, language, and length"
+    ],
+    "about_this_result": {
+     "source": {
+      "description": "A practical checklist for picking a text-to-speech voice your viewers won't click away from — pace, clarity, language, and length.",
+      "source_info_link": "https://aivoicewage.com/blog/ai-voice-for-youtube-narration",
+      "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAPFBMVEVHcEwmQDUmPzQmPzQmPzQmQDUmPzQmQDURMCkbNi5QZk_g97mPpHxyh2ewxpQmPzSes4e70p3c9LYmQDVnwX_FAAAAFHRSTlMAUq3m_zDvMf_________l____MkiA-pwAAACRSURBVHgBfZMDFgUxFEPrJmPsf60fYyYHxS0ezSTrfDjIO2tWxRRuSnG5Fh41Xc7hRfkH0xtMp0fB68NumxdldabObD6wLhucYGvCGTIcbi8QmCG7suAFou8xQTRlzQAcIYeBO0TX4RWyLPkOfysN9bPaIO2KDoIOnwi81ylTydZlYsY3OMrSnJSfijpPSLTDFzTKETMm5bULAAAAAElFTkSuQmCC.png"
+     },
+     "languages": [
+      "en"
+     ],
+     "regions": [
+      "US"
+     ]
+    },
+    "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CrABL2dvdG8_dXJsPUNBRVNlQUhFSWtYWG1WVlF1REU3Z3VVSXRTQllKdTluelZJNmlWMjM5MXlUeHgydVpSMEdoQ3FITE1uckhra1lES2M0ZUQwc2VNM19TTEhfS29PY1pFUFVZZ0VyMEVjbGFtREFqLUR1cl8yQm9kZjgtQUJYQWpYQWhkbWhZTkI4WDI2RkpHQ2VETDdUZmZSTVNHTFQwY0I3OGFQbkdXUHJCdGM0VWcSBBoCCAAatQUSABoAIgAqADIGCAMSAnVzOgBCBAgBEABKAFoAcgB6AIJAkQUIABAAGAAgACoJCgJhaRWPEjNAKooBCghuYXJyYXRvchUAAAAAGgluYXJyYXRpb24aCm5hcnJhdG9yJ3MaCW5hcnJhdG9ycxoKdm9pY2Ugb3ZlchoNaXY7cDtuYXJyYXRvchoFdm9pY2UaCXZvaWNlb3ZlchoGc3BlZWNoGgVhdWRpbxoJYW5ub3VuY2VyGgZ2b2ljZXMaCG5hcnJhdGVkKgoKA2ZvchUAAAAAKh0KB3lvdXR1YmUVbG-CQBoNeW91dHViZXZpZGVvcyoqCgZ2aWRlb3MViv9ZPxoFY2xpcHMaBXZpZGVvGg15b3V0dWJldmlkZW9zMrABL2dvdG8_dXJsPUNBRVNlQUhFSWtYWG1WVlF1REU3Z3VVSXRTQllKdTluelZJNmlWMjM5MXlUeHgydVpSMEdoQ3FITE1uckhra1lES2M0ZUQwc2VNM19TTEhfS29PY1pFUFVZZ0VyMEVjbGFtREFqLUR1cl8yQm9kZjgtQUJYQWpYQWhkbWhZTkI4WDI2RkpHQ2VETDdUZmZSTVNHTFQwY0I3OGFQbkdXUHJCdGM0VWc6R0hvdyB0byBDaG9vc2UgYW4gPGI-QUk8L2I-IFZvaWNlIGZvciA8Yj5Zb3VUdWJlIE5hcnJhdGlvbjwvYj4gfCBWb3hlbGxlQo8BQSBwcmFjdGljYWwgY2hlY2tsaXN0IGZvciBwaWNraW5nIGEgdGV4dC10by1zcGVlY2ggdm9pY2UgeW91ciB2aWV3ZXJzIHdvbiYjMzk7dCBjbGljayBhd2F5IGZyb20g4oCUIDxiPnBhY2UsIGNsYXJpdHksIGxhbmd1YWdlLCBhbmQgbGVuZ3RoPC9iPi5KA2ZvclIFdmlkZW8iAhABSABYAGgA",
+    "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CrABL2dvdG8_dXJsPUNBRVNlQUhFSWtYWG1WVlF1REU3Z3VVSXRTQllKdTluelZJNmlWMjM5MXlUeHgydVpSMEdoQ3FITE1uckhra1lES2M0ZUQwc2VNM19TTEhfS29PY1pFUFVZZ0VyMEVjbGFtREFqLUR1cl8yQm9kZjgtQUJYQWpYQWhkbWhZTkI4WDI2RkpHQ2VETDdUZmZSTVNHTFQwY0I3OGFQbkdXUHJCdGM0VWcSBBoCCAAatQUSABoAIgAqADIGCAMSAnVzOgBCBAgBEABKAFoAcgB6AIJAkQUIABAAGAAgACoJCgJhaRWPEjNAKooBCghuYXJyYXRvchUAAAAAGgluYXJyYXRpb24aCm5hcnJhdG9yJ3MaCW5hcnJhdG9ycxoKdm9pY2Ugb3ZlchoNaXY7cDtuYXJyYXRvchoFdm9pY2UaCXZvaWNlb3ZlchoGc3BlZWNoGgVhdWRpbxoJYW5ub3VuY2VyGgZ2b2ljZXMaCG5hcnJhdGVkKgoKA2ZvchUAAAAAKh0KB3lvdXR1YmUVbG-CQBoNeW91dHViZXZpZGVvcyoqCgZ2aWRlb3MViv9ZPxoFY2xpcHMaBXZpZGVvGg15b3V0dWJldmlkZW9zMrABL2dvdG8_dXJsPUNBRVNlQUhFSWtYWG1WVlF1REU3Z3VVSXRTQllKdTluelZJNmlWMjM5MXlUeHgydVpSMEdoQ3FITE1uckhra1lES2M0ZUQwc2VNM19TTEhfS29PY1pFUFVZZ0VyMEVjbGFtREFqLUR1cl8yQm9kZjgtQUJYQWpYQWhkbWhZTkI4WDI2RkpHQ2VETDdUZmZSTVNHTFQwY0I3OGFQbkdXUHJCdGM0VWc6R0hvdyB0byBDaG9vc2UgYW4gPGI-QUk8L2I-IFZvaWNlIGZvciA8Yj5Zb3VUdWJlIE5hcnJhdGlvbjwvYj4gfCBWb3hlbGxlQo8BQSBwcmFjdGljYWwgY2hlY2tsaXN0IGZvciBwaWNraW5nIGEgdGV4dC10by1zcGVlY2ggdm9pY2UgeW91ciB2aWV3ZXJzIHdvbiYjMzk7dCBjbGljayBhd2F5IGZyb20g4oCUIDxiPnBhY2UsIGNsYXJpdHksIGxhbmd1YWdlLCBhbmQgbGVuZ3RoPC9iPi5KA2ZvclIFdmlkZW8iAhABSABYAGgA",
+    "source": "aivoicewage.com"
+   },
+   {
+    "position": 4,
+    "title": "7 Tweaks That Make Voices Sound Instantly Better",
+    "link": "https://www.google.com/goto?url=CAEScQHEIkXXXUq6UNeAvUtJGMpBbti8Mg2523TAMpwoCpBU2MXjV_msiFLCqJnvIFrwOFhFICUHLmMaxJp1k2WnzCnkSOMCyD6vpO-8sKrw687xdA_OX7-jGTyO18ByXiSCFbNjfZTnylVr-scJHtm6L8Xy&gsessionid=nhQBJgU4wC5K0HJ3baPfPIpruSSrpqFT2tmNBcSH2crNN_W50dj82g",
+    "displayed_link": "https://www.youtube.com",
+    "date": "Jul 20, 2026",
+    "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSukdrqmiuobs5kfyoWKcbLWzS7YisaHZNhgMZChElrTsD9gnMJn5kv1Q&s",
+    "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAABJklEQVR4Ae2WpVaFQRSFcaeS4QVwIjTiLbgk7D1w9xeg4FQcOu6acHeXtNnDmsFd7in_WetLI-f7dbYDAFEsAUvgoeAQ5k5iSQFpIH1kkMyQFXJMTsgpwTuc6jlHes2M3qNP71mge7g76DLNg8gygZ1QckGmuSdZJ7Azq8RDCSQTCJGgBCoFBWqVQLegQJcSmPnWIr9oICMXcIr4C4FJJbD9rUX-NtzX-CIQlfVbgS0lcP4jAVNt_UCA7acCZ0oAPxfQdXMLFNUBvpHflvgbAVM7h0B6zrfeD3kB-Ucg_xLKf4biPyLJX3GH9GFUogRSBQUSTSBZEwskQpFs1USyl6E0gRSRJtJPhsnci1B69oVQeqzXzOo9-kmj3juBeDw2BkSxBCyBO-9s03HRLVCoAAAAAElFTkSuQmCC.png",
+    "snippet": "... AI voiceovers for your videos, podcasts, or projects? Try ElevenLabs and experience industry-leading AI voices, voice cloning, dubbing, and ...",
+    "duration": "4:31",
+    "about_this_result": {
+     "source": {
+      "description": "... AI voiceovers for your videos, podcasts, or projects? Try ElevenLabs and experience industry-leading AI voices, voice cloning, dubbing, and ...",
+      "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAABJklEQVR4Ae2WpVaFQRSFcaeS4QVwIjTiLbgk7D1w9xeg4FQcOu6acHeXtNnDmsFd7in_WetLI-f7dbYDAFEsAUvgoeAQ5k5iSQFpIH1kkMyQFXJMTsgpwTuc6jlHes2M3qNP71mge7g76DLNg8gygZ1QckGmuSdZJ7Azq8RDCSQTCJGgBCoFBWqVQLegQJcSmPnWIr9oICMXcIr4C4FJJbD9rUX-NtzX-CIQlfVbgS0lcP4jAVNt_UCA7acCZ0oAPxfQdXMLFNUBvpHflvgbAVM7h0B6zrfeD3kB-Ucg_xLKf4biPyLJX3GH9GFUogRSBQUSTSBZEwskQpFs1USyl6E0gRSRJtJPhsnci1B69oVQeqzXzOo9-kmj3juBeDw2BkSxBCyBO-9s03HRLVCoAAAAAElFTkSuQmCC.png"
+     }
+    },
+    "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CqYBL2dvdG8_dXJsPUNBRVNjUUhFSWtYWFhVcTZVTmVBdlV0SkdNcEJidGk4TWcyNTIzVEFNcHdvQ3BCVTJNWGpWX21zaUZMQ3FKbnZJRnJ3T0ZoRklDVUhMbU1heEpwMWsyV256Q25rU09NQ3lENnZwTy04c0tydzY4N3hkQV9PWDctakdUeU8xOEJ5WGlTQ0ZiTmpmWlRueWxWci1zY0pIdG02TDhYeRIWChAKBAgwSAIKBAhISAIKAgg_GgIIABoWEgAaACIAKgAyADoAQgBKAFoAcgB6ACICEAFIAFgAaAA",
+    "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CqYBL2dvdG8_dXJsPUNBRVNjUUhFSWtYWFhVcTZVTmVBdlV0SkdNcEJidGk4TWcyNTIzVEFNcHdvQ3BCVTJNWGpWX21zaUZMQ3FKbnZJRnJ3T0ZoRklDVUhMbU1heEpwMWsyV256Q25rU09NQ3lENnZwTy04c0tydzY4N3hkQV9PWDctakdUeU8xOEJ5WGlTQ0ZiTmpmWlRueWxWci1zY0pIdG02TDhYeRIWChAKBAgwSAIKBAhISAIKAgg_GgIIABoWEgAaACIAKgAyADoAQgBKAFoAcgB6ACICEAFIAFgAaAA",
+    "source": "YouTube · Guide Glimpse"
+   },
+   {
+    "position": 5,
+    "title": "Your Guide to the Best AI Voice Tools for YouTube",
+    "link": "https://www.google.com/goto?url=CAESiQEBxCJF11_AUIZFcPtvFZ4rrTMP7fL89g4S6CEjlr9Ph_XSnBA3Kyrg9KgZ7TUaSmgtd_hmyYK6i-7m2NRArLxCTBwVBZPj30zaI5GJXRJmQYYTxfQOjmvQv0BPp44_uMB6yW5jtKAXJLuELc2z1w4bquhEWPqH3yEB2MC6Rxqt1fJzelno92pf8Q",
+    "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=CAESiQEBxCJF15wvWrw25gQZkwfN1I7s80k4nFvLdXDOuhJHNrp6vsYdm7qtZQ6u_KuZlCpKb7mq0kzkDtLqb5Gpy5-v4foCR_WYhv3_OyzI7SlmKQcoBOz7DZJi4juqj_KideEaDfkRmsg_uBqbeoQYSfgWOE0AkVaKM6z75ug2U3SoVJTRtE_dDhW7Bw&ved=2ahUKEwjIlt_DkZGYAxVdibAFHRd4E1YQFnoECDMQAQ&uoh=1",
+    "displayed_link": "https://cloningbyai.com › best-ai-voice-tools › best-ai-v...",
+    "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAn1BMVEVHcEwOECQLCx4LDCEKChsLDSELChkLChwKDSMKCBwLDyULCh0OO2QRHzgKDSIKAAwPOWIKCRYNHDcehcsORXMLCyASHC4hg8cdgMUfgMYiiM8Mdr0MDBwKCBMhhc0ghM0NfsoKAAAZidUff8MggsgPhdMYcLkff8kifL4ScLIci9UPleoTk-YYccIjgL8RkuURkeMSarsUZK4KDCAiidC-hKd_AAAANXRSTlMAEUTJlU87onzkhGf___p02DHdNqtbCSs9c0r_JRxDgP_CjGJW-mMhF3so4Kc1C8na0Y-sD9AUTAwAAAC1SURBVHgB1ckDEsRAEEDRHiu21jaS-59tU1yrnD-eBx0OobeECaWEvTYupFKa4pcojGXbjhQv0fUcP7AD91nCECKPA8QqStLsAfNCliKpeokodT9_xIEcjqBtNNTjR5xMezPVm897atabTh5wsWy31drX7bFcwHPhZkuDHbxqPz4c14vT6ZzAH8WMcxP72PgxDrNsYfANmp4xXNdG09jtp2NeyxusKtzjCPUQ8qt03_Sggu51AYGJDNidqJrXAAAAAElFTkSuQmCC.png",
+    "snippet": "Best AI Voice Tools for YouTube (2026 Guide) · 1. ElevenLabs – Most Realistic Voiceovers · 2. Ssemble – Realistic & Automatic Subtitels · 3. Murf.ai – Great for ...",
+    "snippet_highlighted_words": [
+     "1. ElevenLabs – Most Realistic Voiceovers"
+    ],
+    "about_this_result": {
+     "source": {
+      "description": "Best AI Voice Tools for YouTube (2026 Guide) · 1. ElevenLabs – Most Realistic Voiceovers · 2. Ssemble – Realistic & Automatic Subtitels · 3. Murf.ai – Great for ...",
+      "source_info_link": "https://www.google.com/goto?url=CAESiQEBxCJF11_AUIZFcPtvFZ4rrTMP7fL89g4S6CEjlr9Ph_XSnBA3Kyrg9KgZ7TUaSmgtd_hmyYK6i-7m2NRArLxCTBwVBZPj30zaI5GJXRJmQYYTxfQOjmvQv0BPp44_uMB6yW5jtKAXJLuELc2z1w4bquhEWPqH3yEB2MC6Rxqt1fJzelno92pf8Q",
+      "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAn1BMVEVHcEwOECQLCx4LDCEKChsLDSELChkLChwKDSMKCBwLDyULCh0OO2QRHzgKDSIKAAwPOWIKCRYNHDcehcsORXMLCyASHC4hg8cdgMUfgMYiiM8Mdr0MDBwKCBMhhc0ghM0NfsoKAAAZidUff8MggsgPhdMYcLkff8kifL4ScLIci9UPleoTk-YYccIjgL8RkuURkeMSarsUZK4KDCAiidC-hKd_AAAANXRSTlMAEUTJlU87onzkhGf___p02DHdNqtbCSs9c0r_JRxDgP_CjGJW-mMhF3so4Kc1C8na0Y-sD9AUTAwAAAC1SURBVHgB1ckDEsRAEEDRHiu21jaS-59tU1yrnD-eBx0OobeECaWEvTYupFKa4pcojGXbjhQv0fUcP7AD91nCECKPA8QqStLsAfNCliKpeokodT9_xIEcjqBtNNTjR5xMezPVm897atabTh5wsWy31drX7bFcwHPhZkuDHbxqPz4c14vT6ZzAH8WMcxP72PgxDrNsYfANmp4xXNdG09jtp2NeyxusKtzjCPUQ8qt03_Sggu51AYGJDNidqJrXAAAAAElFTkSuQmCC.png"
+     },
+     "languages": [
+      "en"
+     ],
+     "regions": [
+      "US"
+     ]
+    },
+    "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CsgBL2dvdG8_dXJsPUNBRVNpUUVCeENKRjExX0FVSVpGY1B0dkZaNHJyVE1QN2ZMODlnNFM2Q0VqbHI5UGhfWFNuQkEzS3lyZzlLZ1o3VFVhU21ndGRfaG15WUs2aS03bTJOUkFyTHhDVEJ3VkJaUGozMHphSTVHSlhSSm1RWVlUeGZRT2ptdlF2MEJQcDQ0X3VNQjZ5VzVqdEtBWEpMdUVMYzJ6MXc0YnF1aEVXUHFIM3lFQjJNQzZSeHF0MWZKemVsbm85MnBmOFESBBoCCAAahQYSABoAIgAqADIGCAMSAnVzOgBCBAgBEABKAFoAcgB6AIJA4QUIABAAGAAgACoJCgJhaRUUksRAKooBCghuYXJyYXRvchUAAAAAGgluYXJyYXRpb24aCm5hcnJhdG9yJ3MaCW5hcnJhdG9ycxoKdm9pY2Ugb3ZlchoNaXY7cDtuYXJyYXRvchoFdm9pY2UaCXZvaWNlb3ZlchoGc3BlZWNoGgVhdWRpbxoJYW5ub3VuY2VyGgZ2b2ljZXMaCG5hcnJhdGVkKgoKA2ZvchUAAAAAKh0KB3lvdXR1YmUV-Hh3QBoNeW91dHViZXZpZGVvcyoqCgZ2aWRlb3MV_EeFQBoFY2xpcHMaBXZpZGVvGg15b3V0dWJldmlkZW9zMsgBL2dvdG8_dXJsPUNBRVNpUUVCeENKRjExX0FVSVpGY1B0dkZaNHJyVE1QN2ZMODlnNFM2Q0VqbHI5UGhfWFNuQkEzS3lyZzlLZ1o3VFVhU21ndGRfaG15WUs2aS03bTJOUkFyTHhDVEJ3VkJaUGozMHphSTVHSlhSSm1RWVlUeGZRT2ptdlF2MEJQcDQ0X3VNQjZ5VzVqdEtBWEpMdUVMYzJ6MXc0YnF1aEVXUHFIM3lFQjJNQzZSeHF0MWZKemVsbm85MnBmOFE6P1lvdXIgR3VpZGUgdG8gdGhlIEJlc3QgPGI-QUk8L2I-IFZvaWNlIFRvb2xzIGZvciA8Yj5Zb3VUdWJlPC9iPkLPAUJlc3QgQUkgVm9pY2UgVG9vbHMgZm9yIFlvdVR1YmUgKDIwMjYgR3VpZGUpICZtaWRkb3Q7IDxiPjEuIEVsZXZlbkxhYnMg4oCTIE1vc3QgUmVhbGlzdGljIFZvaWNlb3ZlcnM8L2I-ICZtaWRkb3Q7IDIuIFNzZW1ibGUg4oCTIFJlYWxpc3RpYyAmYW1wOyBBdXRvbWF0aWMgU3VidGl0ZWxzICZtaWRkb3Q7IDMuIE11cmYuYWkg4oCTIEdyZWF0IGZvciZuYnNwOy4uLkoDZm9yUgV2aWRlbyICEAFIAFgAaAA",
+    "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CsgBL2dvdG8_dXJsPUNBRVNpUUVCeENKRjExX0FVSVpGY1B0dkZaNHJyVE1QN2ZMODlnNFM2Q0VqbHI5UGhfWFNuQkEzS3lyZzlLZ1o3VFVhU21ndGRfaG15WUs2aS03bTJOUkFyTHhDVEJ3VkJaUGozMHphSTVHSlhSSm1RWVlUeGZRT2ptdlF2MEJQcDQ0X3VNQjZ5VzVqdEtBWEpMdUVMYzJ6MXc0YnF1aEVXUHFIM3lFQjJNQzZSeHF0MWZKemVsbm85MnBmOFESBBoCCAAahQYSABoAIgAqADIGCAMSAnVzOgBCBAgBEABKAFoAcgB6AIJA4QUIABAAGAAgACoJCgJhaRUUksRAKooBCghuYXJyYXRvchUAAAAAGgluYXJyYXRpb24aCm5hcnJhdG9yJ3MaCW5hcnJhdG9ycxoKdm9pY2Ugb3ZlchoNaXY7cDtuYXJyYXRvchoFdm9pY2UaCXZvaWNlb3ZlchoGc3BlZWNoGgVhdWRpbxoJYW5ub3VuY2VyGgZ2b2ljZXMaCG5hcnJhdGVkKgoKA2ZvchUAAAAAKh0KB3lvdXR1YmUV-Hh3QBoNeW91dHViZXZpZGVvcyoqCgZ2aWRlb3MV_EeFQBoFY2xpcHMaBXZpZGVvGg15b3V0dWJldmlkZW9zMsgBL2dvdG8_dXJsPUNBRVNpUUVCeENKRjExX0FVSVpGY1B0dkZaNHJyVE1QN2ZMODlnNFM2Q0VqbHI5UGhfWFNuQkEzS3lyZzlLZ1o3VFVhU21ndGRfaG15WUs2aS03bTJOUkFyTHhDVEJ3VkJaUGozMHphSTVHSlhSSm1RWVlUeGZRT2ptdlF2MEJQcDQ0X3VNQjZ5VzVqdEtBWEpMdUVMYzJ6MXc0YnF1aEVXUHFIM3lFQjJNQzZSeHF0MWZKemVsbm85MnBmOFE6P1lvdXIgR3VpZGUgdG8gdGhlIEJlc3QgPGI-QUk8L2I-IFZvaWNlIFRvb2xzIGZvciA8Yj5Zb3VUdWJlPC9iPkLPAUJlc3QgQUkgVm9pY2UgVG9vbHMgZm9yIFlvdVR1YmUgKDIwMjYgR3VpZGUpICZtaWRkb3Q7IDxiPjEuIEVsZXZlbkxhYnMg4oCTIE1vc3QgUmVhbGlzdGljIFZvaWNlb3ZlcnM8L2I-ICZtaWRkb3Q7IDIuIFNzZW1ibGUg4oCTIFJlYWxpc3RpYyAmYW1wOyBBdXRvbWF0aWMgU3VidGl0ZWxzICZtaWRkb3Q7IDMuIE11cmYuYWkg4oCTIEdyZWF0IGZvciZuYnNwOy4uLkoDZm9yUgV2aWRlbyICEAFIAFgAaAA",
+    "source": "cloningbyai.com",
+    "read_more_link": "https://www.google.com/goto?url=CAESmgMBxCJF10HyF7y6gxOTJPF4Aji2qDPdtazyosJu7ZSj7hO-HjPJKaymFdex0I6kt0Fc2t5ry4AY_qGTHF2KmED9GyL0I3vZMajvEe8NLqutfXdHxZeMaqu6BTlkoatRvhT2FHg8OE1v4cH7wjGnh0VlV_O4wVBx054t7ikzLoYfGegN_YPn2ygN7gvwFHku9Fq6WfPfYnEAdPW7WGAItDMVUglIcvyxczgqjrTpH14FM4h24D_WeSltEFSq9JP66yqj8Foi6icDlXJOFuGSIcFpd_LkOEyFXp6WPd0LY8tnMTwxTwYq2hfcZLsb3GBMEgYwp3AyRhX1OslO7MNS2O6315NqRrNYuehVTcjtLuN283-2yr91U-QzHY--52FSiU2NEsmK7XSTk90pNSzk03XVkn9IKeijIi84osMOdvLCJ3N1s8HCmCFTolG5Zr4dwx8leNO2CYW_bSk5ZpU1mik8WRzAvcnWw_AP-R9bm4LgAH6iCwZYwya90ItgUng5iwxxQWbFT6EavQtfUT94oc-qHxQ2xmn9X9LlOA&gsessionid=nhQBJgU4wC5K0HJ3baPfPIpruSSrpqFT2tmNBcSH2crNN_W50dj82g"
+   },
+   {
+    "position": 6,
+    "title": "Top AI Voices for Instagram and Youtube Videos: 2025",
+    "link": "https://www.google.com/goto?url=CAESjgEBxCJF1zWUfc_mXueBsNLTTuCqCmp9Q8CFjJaxGikjNjVF0xrMrkptB5HWMCbGYiLBTaJqyXfTgc9mgisA7QEZ5TzZkbzghCEIhYBF1ftfVWFPQVTunKlznJ4RigmnNMmDxiRzr8LlG1luIxLIvWwK5U1IWvCjz3XmqU_Wwj1p2EBlhE7WMGE11ism5TQo",
+    "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=CAESjgEBxCJF17-2zgMsX93m_26xzJrYYyk9nifwTR7Oiw1B1AlC_VSml169pYVeqaundGgwX60ycd6z-9ZfqFqNhlET1kuvbcrFL1S4_xzo96DgoA_q_XSQT3ZQlB0CAZCnoNRkZ33PAT6mIItD9Lgf8YWE9bSmdQPw2DKS8Odl6pt7-oz1tWviozKcPGBQdqPr&ved=2ahUKEwjIlt_DkZGYAxVdibAFHRd4E1YQFnoECDQQAQ&uoh=1",
+    "displayed_link": "https://narrationbox.com › blog › top-ai-voices-for-inst...",
+    "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAANlBMVEVHcExBuXFBuXFBuXFBuXFBuXFBuXFBuXFBuXFBuXE3t2tux4_5_fvt9_H___8ptGSf2LTE5tCuO4kYAAAACnRSTlMAM4XF6v9hGN8_vTC2xgAAAMVJREFUeAF90wUSgDAMRNHaIgmk6f0vCxWc6cd5MzjmzDofgOCdNe-GgLMwPGic8GgaL5vxae7YqSN-q0ee_nHKNuCKCFfDjuFmzLsuKyEXjLF3E9lNOFa1xp0WVYSJEkMlZXbGPw2ISSRxRm_Cy0CqVI8bzGVLtpyqMnIV87EWNGMRUSoYmq0UW5Srh_UAKImsZ4SWN67gkhMp8xNdfQjlkCwacziy1-MjZcK9cH_w9DQM_VfWf9n9z6T_gfU_zc5H3fkdNhVpESVkSVMhAAAAAElFTkSuQmCC.png",
+    "date": "Jul 17, 2025",
+    "snippet": "Find the best AI voices for Reels and Shorts in 2025. Boost reach, engagement, and scale your content fast with Narration Box. Ask ChatGPT.",
+    "snippet_highlighted_words": [
+     "ation"
+    ],
+    "about_this_result": {
+     "source": {
+      "description": "Find the best AI voices for Reels and Shorts in 2025. Boost reach, engagement, and scale your content fast with Narration Box. Ask ChatGPT.",
+      "source_info_link": "https://www.google.com/goto?url=CAESjgEBxCJF1zWUfc_mXueBsNLTTuCqCmp9Q8CFjJaxGikjNjVF0xrMrkptB5HWMCbGYiLBTaJqyXfTgc9mgisA7QEZ5TzZkbzghCEIhYBF1ftfVWFPQVTunKlznJ4RigmnNMmDxiRzr8LlG1luIxLIvWwK5U1IWvCjz3XmqU_Wwj1p2EBlhE7WMGE11ism5TQo",
+      "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAANlBMVEVHcExBuXFBuXFBuXFBuXFBuXFBuXFBuXFBuXFBuXE3t2tux4_5_fvt9_H___8ptGSf2LTE5tCuO4kYAAAACnRSTlMAM4XF6v9hGN8_vTC2xgAAAMVJREFUeAF90wUSgDAMRNHaIgmk6f0vCxWc6cd5MzjmzDofgOCdNe-GgLMwPGic8GgaL5vxae7YqSN-q0ee_nHKNuCKCFfDjuFmzLsuKyEXjLF3E9lNOFa1xp0WVYSJEkMlZXbGPw2ISSRxRm_Cy0CqVI8bzGVLtpyqMnIV87EWNGMRUSoYmq0UW5Srh_UAKImsZ4SWN67gkhMp8xNdfQjlkCwacziy1-MjZcK9cH_w9DQM_VfWf9n9z6T_gfU_zc5H3fkdNhVpESVkSVMhAAAAAElFTkSuQmCC.png"
+     },
+     "languages": [
+      "en"
+     ],
+     "regions": [
+      "US"
+     ]
+    },
+    "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=Cs4BL2dvdG8_dXJsPUNBRVNqZ0VCeENKRjF6V1VmY19tWHVlQnNOTFRUdUNxQ21wOVE4Q0ZqSmF4R2lrak5qVkYweHJNcmtwdEI1SFdNQ2JHWWlMQlRhSnF5WGZUZ2M5bWdpc0E3UUVaNVR6WmtiemdoQ0VJaFlCRjFmdGZWV0ZQUVZUdW5LbHpuSjRSaWdtbk5NbUR4aVJ6cjhMbEcxbHVJeExJdld3SzVVMUlXdkNqejNYbXFVX1d3ajFwMkVCbGhFN1dNR0UxMWlzbTVUUW8SBBoCCAAa0wUSAggAGgAiACoAMgYIAxICdXM6AEIECAEQAEoAWgByAHoAgkCtBQgAEAAYACAAKgkKAmFpFTSem0AqigEKCG5hcnJhdG9yFQAAAAAaCW5hcnJhdGlvbhoKbmFycmF0b3IncxoJbmFycmF0b3JzGgp2b2ljZSBvdmVyGg1pdjtwO25hcnJhdG9yGgV2b2ljZRoJdm9pY2VvdmVyGgZzcGVlY2gaBWF1ZGlvGglhbm5vdW5jZXIaBnZvaWNlcxoIbmFycmF0ZWQqCgoDZm9yFQAAAAAqHQoHeW91dHViZRUcyoJAGg15b3V0dWJldmlkZW9zKioKBnZpZGVvcxVLy3E_GgVjbGlwcxoFdmlkZW8aDXlvdXR1YmV2aWRlb3MyzgEvZ290bz91cmw9Q0FFU2pnRUJ4Q0pGMXpXVWZjX21YdWVCc05MVFR1Q3FDbXA5UThDRmpKYXhHaWtqTmpWRjB4ck1ya3B0QjVIV01DYkdZaUxCVGFKcXlYZlRnYzltZ2lzQTdRRVo1VHpaa2J6Z2hDRUloWUJGMWZ0ZlZXRlBRVlR1bktsem5KNFJpZ21uTk1tRHhpUnpyOExsRzFsdUl4TEl2V3dLNVUxSVd2Q2p6M1htcVVfV3dqMXAyRUJsaEU3V01HRTExaXNtNVRRbzpCVG9wIDxiPkFJPC9iPiBWb2ljZXMgZm9yIEluc3RhZ3JhbSBhbmQgPGI-WW91dHViZSBWaWRlb3M8L2I-OiAyMDI1QpIBRmluZCB0aGUgYmVzdCBBSSB2b2ljZXMgZm9yIFJlZWxzIGFuZCBTaG9ydHMgaW4gMjAyNS4gQm9vc3QgcmVhY2gsIGVuZ2FnZW1lbnQsIGFuZCBzY2FsZSB5b3VyIGNvbnRlbnQgZmFzdCB3aXRoIE5hcnI8Yj5hdGlvbjwvYj4gQm94LiBBc2sgQ2hhdEdQVC5KA2ZvclIFdmlkZW8iAhABSABYAGgA",
+    "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=Cs4BL2dvdG8_dXJsPUNBRVNqZ0VCeENKRjF6V1VmY19tWHVlQnNOTFRUdUNxQ21wOVE4Q0ZqSmF4R2lrak5qVkYweHJNcmtwdEI1SFdNQ2JHWWlMQlRhSnF5WGZUZ2M5bWdpc0E3UUVaNVR6WmtiemdoQ0VJaFlCRjFmdGZWV0ZQUVZUdW5LbHpuSjRSaWdtbk5NbUR4aVJ6cjhMbEcxbHVJeExJdld3SzVVMUlXdkNqejNYbXFVX1d3ajFwMkVCbGhFN1dNR0UxMWlzbTVUUW8SBBoCCAAa0wUSAggAGgAiACoAMgYIAxICdXM6AEIECAEQAEoAWgByAHoAgkCtBQgAEAAYACAAKgkKAmFpFTSem0AqigEKCG5hcnJhdG9yFQAAAAAaCW5hcnJhdGlvbhoKbmFycmF0b3IncxoJbmFycmF0b3JzGgp2b2ljZSBvdmVyGg1pdjtwO25hcnJhdG9yGgV2b2ljZRoJdm9pY2VvdmVyGgZzcGVlY2gaBWF1ZGlvGglhbm5vdW5jZXIaBnZvaWNlcxoIbmFycmF0ZWQqCgoDZm9yFQAAAAAqHQoHeW91dHViZRUcyoJAGg15b3V0dWJldmlkZW9zKioKBnZpZGVvcxVLy3E_GgVjbGlwcxoFdmlkZW8aDXlvdXR1YmV2aWRlb3MyzgEvZ290bz91cmw9Q0FFU2pnRUJ4Q0pGMXpXVWZjX21YdWVCc05MVFR1Q3FDbXA5UThDRmpKYXhHaWtqTmpWRjB4ck1ya3B0QjVIV01DYkdZaUxCVGFKcXlYZlRnYzltZ2lzQTdRRVo1VHpaa2J6Z2hDRUloWUJGMWZ0ZlZXRlBRVlR1bktsem5KNFJpZ21uTk1tRHhpUnpyOExsRzFsdUl4TEl2V3dLNVUxSVd2Q2p6M1htcVVfV3dqMXAyRUJsaEU3V01HRTExaXNtNVRRbzpCVG9wIDxiPkFJPC9iPiBWb2ljZXMgZm9yIEluc3RhZ3JhbSBhbmQgPGI-WW91dHViZSBWaWRlb3M8L2I-OiAyMDI1QpIBRmluZCB0aGUgYmVzdCBBSSB2b2ljZXMgZm9yIFJlZWxzIGFuZCBTaG9ydHMgaW4gMjAyNS4gQm9vc3QgcmVhY2gsIGVuZ2FnZW1lbnQsIGFuZCBzY2FsZSB5b3VyIGNvbnRlbnQgZmFzdCB3aXRoIE5hcnI8Yj5hdGlvbjwvYj4gQm94LiBBc2sgQ2hhdEdQVC5KA2ZvclIFdmlkZW8iAhABSABYAGgA",
+    "source": "Narration Box"
+   },
+   {
+    "position": 7,
+    "title": "Best AI Voice Generators for Faceless YouTube Videos ...",
+    "link": "https://www.google.com/goto?url=CAESggEBxCJF1yCYd_f067ckdRWkSRrFS3LUSoV9IvBmbhuDeooQDxgKWrm-gBji0DVOU6GREl2LKt6lQYOL_IwUnS0FgmNQjEagXJ5Ty52cvsj41kEQ91PRjQRwg15c_wi9_on2da6JPm0dJ-wMhHvkEg24EzG6D8eP9E59qAZRuaA5PjMH",
+    "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=CAESggEBxCJF19lVm1hQDgYzwQDWKqJkBDNCJ_SEDrhSq5QHjmjwwgPEI3pXF_z-kQkYwRa86NeeIYxcideYJlPdv6QYhwAMxhBF0nzR--c-1hK9wTkl_wj27PCifN2dC4XjjCqeH-dP3ekj_nir_ezSd0l2xzJ_jWxAkBrGCasc0IEBGwO1&ved=2ahUKEwjIlt_DkZGYAxVdibAFHRd4E1YQFnoECDEQAQ&uoh=1",
+    "displayed_link": "https://subscribr.ai › ... › Video Production & Editing",
+    "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAYFBMVEXMPiHQPyK9Oh9QGA2qNBvUQCJfHQ8AAAB5JROeMBkjCwW0Nx01EAmOKxdaGw6AJxVzIxOGKRYaCAQuDgcnDAZtIRKXLhgKAwFBFApnHxGmMxtWGg5LFwyvNRzIPSDCOx_pjwz9AAAAm0lEQVR4AcXQNRaEQBREUQr480Zwd_a_yvEEi6nTUd125-xIx-Z6vh2iXbgeqq5w09FKD-4HS-UCPLS_MAAItWsRALG52lrCN-kjs7Xpxi-3HF9r5J8CyhWqAqh_3tgKW8C1uK66gnyF1kNrjhzJ364sYfh26rhqhR0wvkupYNr7gnerOafb-YQYIhv52TqSn8q7TnJ2I33GyXkB52QGizgSN-kAAAAASUVORK5CYII.png",
+    "snippet": "Need a voice for your faceless channel? Review the best AI voice generators that offer natural-sounding narration for your YouTube videos, saving time and ...",
+    "snippet_highlighted_words": [
+     "best AI voice generators that offer natural-sounding narration"
+    ],
+    "about_this_result": {
+     "source": {
+      "description": "Need a voice for your faceless channel? Review the best AI voice generators that offer natural-sounding narration for your YouTube videos, saving time and ...",
+      "source_info_link": "https://www.google.com/goto?url=CAESggEBxCJF1yCYd_f067ckdRWkSRrFS3LUSoV9IvBmbhuDeooQDxgKWrm-gBji0DVOU6GREl2LKt6lQYOL_IwUnS0FgmNQjEagXJ5Ty52cvsj41kEQ91PRjQRwg15c_wi9_on2da6JPm0dJ-wMhHvkEg24EzG6D8eP9E59qAZRuaA5PjMH",
+      "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAYFBMVEXMPiHQPyK9Oh9QGA2qNBvUQCJfHQ8AAAB5JROeMBkjCwW0Nx01EAmOKxdaGw6AJxVzIxOGKRYaCAQuDgcnDAZtIRKXLhgKAwFBFApnHxGmMxtWGg5LFwyvNRzIPSDCOx_pjwz9AAAAm0lEQVR4AcXQNRaEQBREUQr480Zwd_a_yvEEi6nTUd125-xIx-Z6vh2iXbgeqq5w09FKD-4HS-UCPLS_MAAItWsRALG52lrCN-kjs7Xpxi-3HF9r5J8CyhWqAqh_3tgKW8C1uK66gnyF1kNrjhzJ364sYfh26rhqhR0wvkupYNr7gnerOafb-YQYIhv52TqSn8q7TnJ2I33GyXkB52QGizgSN-kAAAAASUVORK5CYII.png"
+     },
+     "languages": [
+      "en"
+     ],
+     "regions": [
+      "US"
+     ]
+    },
+    "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=Cr4BL2dvdG8_dXJsPUNBRVNnZ0VCeENKRjF5Q1lkX2YwNjdja2RSV2tTUnJGUzNMVVNvVjlJdkJtYmh1RGVvb1FEeGdLV3JtLWdCamkwRFZPVTZHUkVsMkxLdDZsUVlPTF9Jd1VuUzBGZ21OUWpFYWdYSjVUeTUyY3ZzajQxa0VROTFQUmpRUndnMTVjX3dpOV9vbjJkYTZKUG0wZEotd01oSHZrRWcyNEV6RzZEOGVQOUU1OXFBWlJ1YUE1UGpNSBIEGgIIABrdBRIAGgAiACoAMgYIAxICdXM6AEIECAEQAEoAWgByAHoAgkC5BQgAEAAYACAAKgkKAmFpFUXDz0AqigEKCG5hcnJhdG9yFQAAAAAaCW5hcnJhdGlvbhoKbmFycmF0b3IncxoJbmFycmF0b3JzGgp2b2ljZSBvdmVyGg1pdjtwO25hcnJhdG9yGgV2b2ljZRoJdm9pY2VvdmVyGgZzcGVlY2gaBWF1ZGlvGglhbm5vdW5jZXIaBnZvaWNlcxoIbmFycmF0ZWQqCgoDZm9yFQAAAAAqHQoHeW91dHViZRW14rtAGg15b3V0dWJldmlkZW9zKioKBnZpZGVvcxWKu51AGgVjbGlwcxoFdmlkZW8aDXlvdXR1YmV2aWRlb3MyvgEvZ290bz91cmw9Q0FFU2dnRUJ4Q0pGMXlDWWRfZjA2N2NrZFJXa1NSckZTM0xVU29WOUl2Qm1iaHVEZW9vUUR4Z0tXcm0tZ0JqaTBEVk9VNkdSRWwyTEt0NmxRWU9MX0l3VW5TMEZnbU5RakVhZ1hKNVR5NTJjdnNqNDFrRVE5MVBSalFSd2cxNWNfd2k5X29uMmRhNkpQbTBkSi13TWhIdmtFZzI0RXpHNkQ4ZVA5RTU5cUFaUnVhQTVQak1IOkZCZXN0IDxiPkFJPC9iPiBWb2ljZSBHZW5lcmF0b3JzIGZvciBGYWNlbGVzcyA8Yj5Zb3VUdWJlIFZpZGVvczwvYj4gLi4uQqoBTmVlZCBhIHZvaWNlIGZvciB5b3VyIGZhY2VsZXNzIGNoYW5uZWw_IFJldmlldyB0aGUgPGI-YmVzdCBBSSB2b2ljZSBnZW5lcmF0b3JzIHRoYXQgb2ZmZXIgbmF0dXJhbC1zb3VuZGluZyBuYXJyYXRpb248L2I-IGZvciB5b3VyIFlvdVR1YmUgdmlkZW9zLCBzYXZpbmcgdGltZSBhbmQmbmJzcDsuLi5KA2ZvclIFdmlkZW8iAhABSABYAGgA",
+    "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=Cr4BL2dvdG8_dXJsPUNBRVNnZ0VCeENKRjF5Q1lkX2YwNjdja2RSV2tTUnJGUzNMVVNvVjlJdkJtYmh1RGVvb1FEeGdLV3JtLWdCamkwRFZPVTZHUkVsMkxLdDZsUVlPTF9Jd1VuUzBGZ21OUWpFYWdYSjVUeTUyY3ZzajQxa0VROTFQUmpRUndnMTVjX3dpOV9vbjJkYTZKUG0wZEotd01oSHZrRWcyNEV6RzZEOGVQOUU1OXFBWlJ1YUE1UGpNSBIEGgIIABrdBRIAGgAiACoAMgYIAxICdXM6AEIECAEQAEoAWgByAHoAgkC5BQgAEAAYACAAKgkKAmFpFUXDz0AqigEKCG5hcnJhdG9yFQAAAAAaCW5hcnJhdGlvbhoKbmFycmF0b3IncxoJbmFycmF0b3JzGgp2b2ljZSBvdmVyGg1pdjtwO25hcnJhdG9yGgV2b2ljZRoJdm9pY2VvdmVyGgZzcGVlY2gaBWF1ZGlvGglhbm5vdW5jZXIaBnZvaWNlcxoIbmFycmF0ZWQqCgoDZm9yFQAAAAAqHQoHeW91dHViZRW14rtAGg15b3V0dWJldmlkZW9zKioKBnZpZGVvcxWKu51AGgVjbGlwcxoFdmlkZW8aDXlvdXR1YmV2aWRlb3MyvgEvZ290bz91cmw9Q0FFU2dnRUJ4Q0pGMXlDWWRfZjA2N2NrZFJXa1NSckZTM0xVU29WOUl2Qm1iaHVEZW9vUUR4Z0tXcm0tZ0JqaTBEVk9VNkdSRWwyTEt0NmxRWU9MX0l3VW5TMEZnbU5RakVhZ1hKNVR5NTJjdnNqNDFrRVE5MVBSalFSd2cxNWNfd2k5X29uMmRhNkpQbTBkSi13TWhIdmtFZzI0RXpHNkQ4ZVA5RTU5cUFaUnVhQTVQak1IOkZCZXN0IDxiPkFJPC9iPiBWb2ljZSBHZW5lcmF0b3JzIGZvciBGYWNlbGVzcyA8Yj5Zb3VUdWJlIFZpZGVvczwvYj4gLi4uQqoBTmVlZCBhIHZvaWNlIGZvciB5b3VyIGZhY2VsZXNzIGNoYW5uZWw_IFJldmlldyB0aGUgPGI-YmVzdCBBSSB2b2ljZSBnZW5lcmF0b3JzIHRoYXQgb2ZmZXIgbmF0dXJhbC1zb3VuZGluZyBuYXJyYXRpb248L2I-IGZvciB5b3VyIFlvdVR1YmUgdmlkZW9zLCBzYXZpbmcgdGltZSBhbmQmbmJzcDsuLi5KA2ZvclIFdmlkZW8iAhABSABYAGgA",
+    "source": "Subscribr"
+   },
+   {
+    "position": 8,
+    "title": "AI Voiceovers for YouTube: Do They Really Sound Natural ...",
+    "link": "https://www.google.com/goto?url=CAESfwHEIkXXTAGHDbFuYvUb0GMbk087dfcgManKNKOC4A_swWYQHpLx4l0AXYX0jgIkUG15SH6hyaY9btfN4GBqFuRXQMQqenCidTZ4l3FpUOB3ZdsLMHtgEiS0SoZ0X43ryK2D2ZHPZBDMTzjeD6X5m4IlQkdAb6rS0wf3fQrbma0",
+    "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=CAESfwHEIkXXZY-CPqizpiK-LreynT6ZhgLxhf4GX1AFeo1bapaf31m9Nzg8ZEaQAiB9F3d5W6OkspzuDSFpVu0rcJROofMYGwGEYu6WCnEUyEnWrMb1B8dJq9UF00ADEYmRQnnc0S_VE5-9HgXa2-1lEMRJCFC1kxat58zTObXbbKg&ved=2ahUKEwjIlt_DkZGYAxVdibAFHRd4E1YQFnoECDIQAQ&uoh=1",
+    "displayed_link": "https://subscribr.ai › YouTube Strategy › AI for YouTube",
+    "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAYFBMVEXMPiHQPyK9Oh9QGA2qNBvUQCJfHQ8AAAB5JROeMBkjCwW0Nx01EAmOKxdaGw6AJxVzIxOGKRYaCAQuDgcnDAZtIRKXLhgKAwFBFApnHxGmMxtWGg5LFwyvNRzIPSDCOx_pjwz9AAAAm0lEQVR4AcXQNRaEQBREUQr480Zwd_a_yvEEi6nTUd125-xIx-Z6vh2iXbgeqq5w09FKD-4HS-UCPLS_MAAItWsRALG52lrCN-kjs7Xpxi-3HF9r5J8CyhWqAqh_3tgKW8C1uK66gnyF1kNrjhzJ364sYfh26rhqhR0wvkupYNr7gnerOafb-YQYIhv52TqSn8q7TnJ2I33GyXkB52QGizgSN-kAAAAASUVORK5CYII.png",
+    "snippet": "Thinking of using AI voiceovers for your YouTube videos? We review top AI voice tools for natural sound quality, features, and pricing.",
+    "snippet_highlighted_words": [
+     "AI voiceovers for your YouTube videos"
+    ],
+    "about_this_result": {
+     "source": {
+      "description": "Thinking of using AI voiceovers for your YouTube videos? We review top AI voice tools for natural sound quality, features, and pricing.",
+      "source_info_link": "https://www.google.com/goto?url=CAESfwHEIkXXTAGHDbFuYvUb0GMbk087dfcgManKNKOC4A_swWYQHpLx4l0AXYX0jgIkUG15SH6hyaY9btfN4GBqFuRXQMQqenCidTZ4l3FpUOB3ZdsLMHtgEiS0SoZ0X43ryK2D2ZHPZBDMTzjeD6X5m4IlQkdAb6rS0wf3fQrbma0",
+      "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAYFBMVEXMPiHQPyK9Oh9QGA2qNBvUQCJfHQ8AAAB5JROeMBkjCwW0Nx01EAmOKxdaGw6AJxVzIxOGKRYaCAQuDgcnDAZtIRKXLhgKAwFBFApnHxGmMxtWGg5LFwyvNRzIPSDCOx_pjwz9AAAAm0lEQVR4AcXQNRaEQBREUQr480Zwd_a_yvEEi6nTUd125-xIx-Z6vh2iXbgeqq5w09FKD-4HS-UCPLS_MAAItWsRALG52lrCN-kjs7Xpxi-3HF9r5J8CyhWqAqh_3tgKW8C1uK66gnyF1kNrjhzJ364sYfh26rhqhR0wvkupYNr7gnerOafb-YQYIhv52TqSn8q7TnJ2I33GyXkB52QGizgSN-kAAAAASUVORK5CYII.png"
+     },
+     "languages": [
+      "en"
+     ],
+     "regions": [
+      "US"
+     ]
+    },
+    "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CrkBL2dvdG8_dXJsPUNBRVNmd0hFSWtYWFRBR0hEYkZ1WXZVYjBHTWJrMDg3ZGZjZ01hbktOS09DNEFfc3dXWVFIcEx4NGwwQVhZWDBqZ0lrVUcxNVNINmh5YVk5YnRmTjRHQnFGdVJYUU1RcWVuQ2lkVFo0bDNGcFVPQjNaZHNMTUh0Z0VpUzBTb1owWDQzcnlLMkQyWkhQWkJETVR6amVENlg1bTRJbFFrZEFiNnJTMHdmM2ZRcmJtYTASBBoCCAAavwUSABoAIgAqADIGCAMSAnVzOgBCBAgBEABKAFoAcgB6AIJAmwUIABAAGAAgACoJCgJhaRVAVbBAKooBCghuYXJyYXRvchWPBGQ_GgluYXJyYXRpb24aCm5hcnJhdG9yJ3MaCW5hcnJhdG9ycxoKdm9pY2Ugb3ZlchoNaXY7cDtuYXJyYXRvchoFdm9pY2UaCXZvaWNlb3ZlchoGc3BlZWNoGgVhdWRpbxoJYW5ub3VuY2VyGgZ2b2ljZXMaCG5hcnJhdGVkKgoKA2ZvchUAAAAAKh0KB3lvdXR1YmUVMP-iQBoNeW91dHViZXZpZGVvcyoqCgZ2aWRlb3MVKYzFPxoFY2xpcHMaBXZpZGVvGg15b3V0dWJldmlkZW9zMrkBL2dvdG8_dXJsPUNBRVNmd0hFSWtYWFRBR0hEYkZ1WXZVYjBHTWJrMDg3ZGZjZ01hbktOS09DNEFfc3dXWVFIcEx4NGwwQVhZWDBqZ0lrVUcxNVNINmh5YVk5YnRmTjRHQnFGdVJYUU1RcWVuQ2lkVFo0bDNGcFVPQjNaZHNMTUh0Z0VpUzBTb1owWDQzcnlLMkQyWkhQWkJETVR6amVENlg1bTRJbFFrZEFiNnJTMHdmM2ZRcmJtYTA6STxiPkFJPC9iPiBWb2ljZW92ZXJzIGZvciA8Yj5Zb3VUdWJlPC9iPjogRG8gVGhleSBSZWFsbHkgU291bmQgTmF0dXJhbCAuLi5CjgFUaGlua2luZyBvZiB1c2luZyA8Yj5BSSB2b2ljZW92ZXJzIGZvciB5b3VyIFlvdVR1YmUgdmlkZW9zPC9iPj8gV2UgcmV2aWV3IHRvcCBBSSB2b2ljZSB0b29scyBmb3IgbmF0dXJhbCBzb3VuZCBxdWFsaXR5LCBmZWF0dXJlcywgYW5kIHByaWNpbmcuSgNmb3JSBXZpZGVvIgIQAUgAWABoAA",
+    "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CrkBL2dvdG8_dXJsPUNBRVNmd0hFSWtYWFRBR0hEYkZ1WXZVYjBHTWJrMDg3ZGZjZ01hbktOS09DNEFfc3dXWVFIcEx4NGwwQVhZWDBqZ0lrVUcxNVNINmh5YVk5YnRmTjRHQnFGdVJYUU1RcWVuQ2lkVFo0bDNGcFVPQjNaZHNMTUh0Z0VpUzBTb1owWDQzcnlLMkQyWkhQWkJETVR6amVENlg1bTRJbFFrZEFiNnJTMHdmM2ZRcmJtYTASBBoCCAAavwUSABoAIgAqADIGCAMSAnVzOgBCBAgBEABKAFoAcgB6AIJAmwUIABAAGAAgACoJCgJhaRVAVbBAKooBCghuYXJyYXRvchWPBGQ_GgluYXJyYXRpb24aCm5hcnJhdG9yJ3MaCW5hcnJhdG9ycxoKdm9pY2Ugb3ZlchoNaXY7cDtuYXJyYXRvchoFdm9pY2UaCXZvaWNlb3ZlchoGc3BlZWNoGgVhdWRpbxoJYW5ub3VuY2VyGgZ2b2ljZXMaCG5hcnJhdGVkKgoKA2ZvchUAAAAAKh0KB3lvdXR1YmUVMP-iQBoNeW91dHViZXZpZGVvcyoqCgZ2aWRlb3MVKYzFPxoFY2xpcHMaBXZpZGVvGg15b3V0dWJldmlkZW9zMrkBL2dvdG8_dXJsPUNBRVNmd0hFSWtYWFRBR0hEYkZ1WXZVYjBHTWJrMDg3ZGZjZ01hbktOS09DNEFfc3dXWVFIcEx4NGwwQVhZWDBqZ0lrVUcxNVNINmh5YVk5YnRmTjRHQnFGdVJYUU1RcWVuQ2lkVFo0bDNGcFVPQjNaZHNMTUh0Z0VpUzBTb1owWDQzcnlLMkQyWkhQWkJETVR6amVENlg1bTRJbFFrZEFiNnJTMHdmM2ZRcmJtYTA6STxiPkFJPC9iPiBWb2ljZW92ZXJzIGZvciA8Yj5Zb3VUdWJlPC9iPjogRG8gVGhleSBSZWFsbHkgU291bmQgTmF0dXJhbCAuLi5CjgFUaGlua2luZyBvZiB1c2luZyA8Yj5BSSB2b2ljZW92ZXJzIGZvciB5b3VyIFlvdVR1YmUgdmlkZW9zPC9iPj8gV2UgcmV2aWV3IHRvcCBBSSB2b2ljZSB0b29scyBmb3IgbmF0dXJhbCBzb3VuZCBxdWFsaXR5LCBmZWF0dXJlcywgYW5kIHByaWNpbmcuSgNmb3JSBXZpZGVvIgIQAUgAWABoAA",
+    "source": "Subscribr"
+   }
+  ],
+  "pagination": {
+   "current": 1,
+   "next": "https://www.google.com/search?q=ai+narrator+for+youtube+videos&sca_esv=ed9548b45829def7&hl=en&gl=us&sxsrf=AKL5yDhOood433igIo3AOhgmHDHpSSGMnQ:1794991797563&ei=tWb9aojoId2Swt0Pl_DNsAU&start=10&sa=N&sstk=AYl2yk-T5_bogBPcNb1F7uw_IZA5VpjceV-gO5zo5980MAnakvbfVbCrRQe1QvTwXE45Vp6tbdUa98ZONSspp6di5Ql-0_ZX69FSqQ&ved=2ahUKEwjIlt_DkZGYAxVdibAFHRd4E1YQ8NMDegQIShAU",
+   "other_pages": {
+    "2": "https://www.google.com/search?q=ai+narrator+for+youtube+videos&sca_esv=ed9548b45829def7&hl=en&gl=us&sxsrf=AKL5yDhOood433igIo3AOhgmHDHpSSGMnQ:1794991797563&ei=tWb9aojoId2Swt0Pl_DNsAU&start=10&sa=N&sstk=AYl2yk-T5_bogBPcNb1F7uw_IZA5VpjceV-gO5zo5980MAnakvbfVbCrRQe1QvTwXE45Vp6tbdUa98ZONSspp6di5Ql-0_ZX69FSqQ&ved=2ahUKEwjIlt_DkZGYAxVdibAFHRd4E1YQ8tMDegQIShAE",
+    "3": "https://www.google.com/search?q=ai+narrator+for+youtube+videos&sca_esv=ed9548b45829def7&hl=en&gl=us&sxsrf=AKL5yDhOood433igIo3AOhgmHDHpSSGMnQ:1794991797563&ei=tWb9aojoId2Swt0Pl_DNsAU&start=20&sa=N&sstk=AYl2yk-T5_bogBPcNb1F7uw_IZA5VpjceV-gO5zo5980MAnakvbfVbCrRQe1QvTwXE45Vp6tbdUa98ZONSspp6di5Ql-0_ZX69FSqQ&ved=2ahUKEwjIlt_DkZGYAxVdibAFHRd4E1YQ8tMDegQIShAG",
+    "4": "https://www.google.com/search?q=ai+narrator+for+youtube+videos&sca_esv=ed9548b45829def7&hl=en&gl=us&sxsrf=AKL5yDhOood433igIo3AOhgmHDHpSSGMnQ:1794991797563&ei=tWb9aojoId2Swt0Pl_DNsAU&start=30&sa=N&sstk=AYl2yk-T5_bogBPcNb1F7uw_IZA5VpjceV-gO5zo5980MAnakvbfVbCrRQe1QvTwXE45Vp6tbdUa98ZONSspp6di5Ql-0_ZX69FSqQ&ved=2ahUKEwjIlt_DkZGYAxVdibAFHRd4E1YQ8tMDegQIShAI",
+    "5": "https://www.google.com/search?q=ai+narrator+for+youtube+videos&sca_esv=ed9548b45829def7&hl=en&gl=us&sxsrf=AKL5yDhOood433igIo3AOhgmHDHpSSGMnQ:1794991797563&ei=tWb9aojoId2Swt0Pl_DNsAU&start=40&sa=N&sstk=AYl2yk-T5_bogBPcNb1F7uw_IZA5VpjceV-gO5zo5980MAnakvbfVbCrRQe1QvTwXE45Vp6tbdUa98ZONSspp6di5Ql-0_ZX69FSqQ&ved=2ahUKEwjIlt_DkZGYAxVdibAFHRd4E1YQ8tMDegQIShAK",
+    "6": "https://www.google.com/search?q=ai+narrator+for+youtube+videos&sca_esv=ed9548b45829def7&hl=en&gl=us&sxsrf=AKL5yDhOood433igIo3AOhgmHDHpSSGMnQ:1794991797563&ei=tWb9aojoId2Swt0Pl_DNsAU&start=50&sa=N&sstk=AYl2yk-T5_bogBPcNb1F7uw_IZA5VpjceV-gO5zo5980MAnakvbfVbCrRQe1QvTwXE45Vp6tbdUa98ZONSspp6di5Ql-0_ZX69FSqQ&ved=2ahUKEwjIlt_DkZGYAxVdibAFHRd4E1YQ8tMDegQIShAM",
+    "7": "https://www.google.com/search?q=ai+narrator+for+youtube+videos&sca_esv=ed9548b45829def7&hl=en&gl=us&sxsrf=AKL5yDhOood433igIo3AOhgmHDHpSSGMnQ:1794991797563&ei=tWb9aojoId2Swt0Pl_DNsAU&start=60&sa=N&sstk=AYl2yk-T5_bogBPcNb1F7uw_IZA5VpjceV-gO5zo5980MAnakvbfVbCrRQe1QvTwXE45Vp6tbdUa98ZONSspp6di5Ql-0_ZX69FSqQ&ved=2ahUKEwjIlt_DkZGYAxVdibAFHRd4E1YQ8tMDegQIShAO",
+    "8": "https://www.google.com/search?q=ai+narrator+for+youtube+videos&sca_esv=ed9548b45829def7&hl=en&gl=us&sxsrf=AKL5yDhOood433igIo3AOhgmHDHpSSGMnQ:1794991797563&ei=tWb9aojoId2Swt0Pl_DNsAU&start=70&sa=N&sstk=AYl2yk-T5_bogBPcNb1F7uw_IZA5VpjceV-gO5zo5980MAnakvbfVbCrRQe1QvTwXE45Vp6tbdUa98ZONSspp6di5Ql-0_ZX69FSqQ&ved=2ahUKEwjIlt_DkZGYAxVdibAFHRd4E1YQ8tMDegQIShAQ",
+    "9": "https://www.google.com/search?q=ai+narrator+for+youtube+videos&sca_esv=ed9548b45829def7&hl=en&gl=us&sxsrf=AKL5yDhOood433igIo3AOhgmHDHpSSGMnQ:1794991797563&ei=tWb9aojoId2Swt0Pl_DNsAU&start=80&sa=N&sstk=AYl2yk-T5_bogBPcNb1F7uw_IZA5VpjceV-gO5zo5980MAnakvbfVbCrRQe1QvTwXE45Vp6tbdUa98ZONSspp6di5Ql-0_ZX69FSqQ&ved=2ahUKEwjIlt_DkZGYAxVdibAFHRd4E1YQ8tMDegQIShAS"
+   }
+  },
+  "serpapi_pagination": {
+   "current": 1,
+   "next_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=United+States&q=ai+narrator+for+youtube+videos&start=10",
+   "next": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=United+States&q=ai+narrator+for+youtube+videos&start=10",
+   "other_pages": {
+    "2": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=United+States&q=ai+narrator+for+youtube+videos&start=10",
+    "3": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=United+States&q=ai+narrator+for+youtube+videos&start=20",
+    "4": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=United+States&q=ai+narrator+for+youtube+videos&start=30",
+    "5": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=United+States&q=ai+narrator+for+youtube+videos&start=40",
+    "6": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=United+States&q=ai+narrator+for+youtube+videos&start=50",
+    "7": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=United+States&q=ai+narrator+for+youtube+videos&start=60",
+    "8": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=United+States&q=ai+narrator+for+youtube+videos&start=70",
+    "9": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=United+States&q=ai+narrator+for+youtube+videos&start=80"
+   }
+  }
+ }
+}

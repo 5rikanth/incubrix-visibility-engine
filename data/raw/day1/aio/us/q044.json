@@ -1,0 +1,647 @@
+{
+ "meta": {
+  "run_id": "day1",
+  "question_id": "q044",
+  "engine": "aio",
+  "market": "us",
+  "question": "How can I convert my voice into a video?",
+  "checked_at": "2026-11-18T08:49:32+00:00",
+  "prompt": "How can I convert my voice into a video?",
+  "location_setting": "serpapi gl=us hl=en location=United States",
+  "model": "google-ai-overview"
+ },
+ "normalised": {
+  "location_setting": "serpapi gl=us hl=en location=United States",
+  "model": "google-ai-overview",
+  "aio": {
+   "present": true,
+   "text": "You can convert your voice into a video by combining your audio recording with visual elements, stock footage, or AI-generated talking-head animations. Depending on what kind of video you want to make, here are the best methods:\n1. Turn Audio Directly into a Visual Video (AI Tools)\nIf you have an MP3, WAV, or voice recording and want an automated video with matching visuals or captions:\n-  Medeo: Upload your voice recording to and the AI automatically generates matching visual scenes, motion, and time-synced subtitles.\n-  CapCut: Import your video or background images alongside your voice recording into , drag them onto the timeline, align them, and export.\n2. Create an AI Talking-Head Video with Your Voice\nIf you want an avatar or a digital character to speak using your voice or a voice clone:\n-  HeyGen: Use HeyGen to clone your voice (by uploading a 1–2 minute clean audio sample) and pair it with an AI avatar or talking-head video that lip-syncs to your voice .\n3. Combine Audio and Image Manually (Free/Manual Tools)\n-  Video Editors (Clipchamp, iMovie, CapCut): Import a still image, video clip, or presentation slide into a video editor like Microsoft Clipchamp, drop your voice recording onto the audio track, and export as an MP4 .\n-  Command Line (FFmpeg): If you prefer a technical approach, you can merge a static image and an audio file into a video using with a command like:\nffmpeg -loop 1 -i image.jpg -i audio.wav -c:v libx264 -tune stillimage -c:a aac -b:a 192k -pix_fmt yuv420p -shortest out.mp4\nIf you'd like to narrow this down, tell me:\n-  What is the of the video (social media reel, presentation, podcast, etc.)?\n-  Do you want real visuals/stock footage, or an AI avatar speaking?",
+   "sources": [
+    {
+     "url": "https://www.medeo.app/features/audio-to-video",
+     "title": "Audio to Video Converter with AI | Turn Audio into Video | Medeo",
+     "domain": "medeo.app",
+     "source_name": "Medeo"
+    },
+    {
+     "url": "https://www.google.com/goto?url=CAESbgHEIkXXwJdrpITKXJELJ-Jl1cHzKf0PtxlvRlgogFBoBl2_IUq2lFXoqvwu3MQIZ9tNFPyZa-S0eqvYjouDUxAXEn1NWyW42-JkWhgs8l_2uXqgGlzk6Y9Jxu--M15uHUYbIn3un_vj1Zs8gagG",
+     "title": "How to Make a Voice-Over for CapCut from Text (Free, No Mic)",
+     "domain": "google.com",
+     "source_name": "YouTube"
+    },
+    {
+     "url": "https://www.google.com/goto?url=CAESbAHEIkXX8ezV3_6uXEPish7jM5LVGm80xpjv-KN0wM5GVXvnV1TZ7KeWgvpwQUd5en-VsGWUu9Xi0wAn89IF8TSK_dIEshupxec7b8eRZZtQbJI7lOoaPNKSo2sxR6PFO6ysg-3z3AIm9-gkRg",
+     "title": "Make AI Narrate Videos With Your Voice",
+     "domain": "google.com",
+     "source_name": "YouTube"
+    },
+    {
+     "url": "https://www.google.com/goto?url=CAESigEBxCJF14PK7HxaPj-6Se8PvG7t41DhTqRF057p1K9nKWMqTlmT37Hk0aYT09Dk1YdFxUQi3LVopt_a-Bb2svfd7O8ZeUdFRe194bqzFAqDOwUnJPKldWIRw1cCDCt1vqIyWj90mqcsCxgcfrx2XE1v8krusRJjrJuKCWrv4OCZOVjpdwWUFUdfoFY",
+     "title": "How to add voiceovers to videos - Microsoft Support",
+     "domain": "support.microsoft.com",
+     "source_name": "Microsoft Support"
+    },
+    {
+     "url": "https://www.google.com/goto?url=CAESiAEBxCJF1x_9A19n2uWE2leVjyaLIE7zfW94SRjhqq0YIMLyFiec7mbaSJ5gHE138D4UzbrCJsMmDhXJqFe9jjjRC-yiTEYGS836NkGMvoxuF9V7OD6poYq7sZOenKJl8mqPEZDzjYGs4tjG8GpHrO0r6dzo3vMs_2VOCM7q40TsW4QIIBC1b17v",
+     "title": "How to convert an audio into a video - Quora",
+     "domain": "quora.com",
+     "source_name": "Quora"
+    }
+   ],
+   "followup_call": true
+  },
+  "answer_box": {
+   "present": false
+  },
+  "answer_text": "You can convert your voice into a video by combining your audio recording with visual elements, stock footage, or AI-generated talking-head animations. Depending on what kind of video you want to make, here are the best methods:\n1. Turn Audio Directly into a Visual Video (AI Tools)\nIf you have an MP3, WAV, or voice recording and want an automated video with matching visuals or captions:\n-  Medeo: Upload your voice recording to and the AI automatically generates matching visual scenes, motion, and time-synced subtitles.\n-  CapCut: Import your video or background images alongside your voice recording into , drag them onto the timeline, align them, and export.\n2. Create an AI Talking-Head Video with Your Voice\nIf you want an avatar or a digital character to speak using your voice or a voice clone:\n-  HeyGen: Use HeyGen to clone your voice (by uploading a 1–2 minute clean audio sample) and pair it with an AI avatar or talking-head video that lip-syncs to your voice .\n3. Combine Audio and Image Manually (Free/Manual Tools)\n-  Video Editors (Clipchamp, iMovie, CapCut): Import a still image, video clip, or presentation slide into a video editor like Microsoft Clipchamp, drop your voice recording onto the audio track, and export as an MP4 .\n-  Command Line (FFmpeg): If you prefer a technical approach, you can merge a static image and an audio file into a video using with a command like:\nffmpeg -loop 1 -i image.jpg -i audio.wav -c:v libx264 -tune stillimage -c:a aac -b:a 192k -pix_fmt yuv420p -shortest out.mp4\nIf you'd like to narrow this down, tell me:\n-  What is the of the video (social media reel, presentation, podcast, etc.)?\n-  Do you want real visuals/stock footage, or an AI avatar speaking?",
+  "citations": [
+   {
+    "url": "https://www.medeo.app/features/audio-to-video",
+    "title": "Audio to Video Converter with AI | Turn Audio into Video | Medeo",
+    "domain": "medeo.app",
+    "source_name": "Medeo"
+   },
+   {
+    "url": "https://www.google.com/goto?url=CAESbgHEIkXXwJdrpITKXJELJ-Jl1cHzKf0PtxlvRlgogFBoBl2_IUq2lFXoqvwu3MQIZ9tNFPyZa-S0eqvYjouDUxAXEn1NWyW42-JkWhgs8l_2uXqgGlzk6Y9Jxu--M15uHUYbIn3un_vj1Zs8gagG",
+    "title": "How to Make a Voice-Over for CapCut from Text (Free, No Mic)",
+    "domain": "google.com",
+    "source_name": "YouTube"
+   },
+   {
+    "url": "https://www.google.com/goto?url=CAESbAHEIkXX8ezV3_6uXEPish7jM5LVGm80xpjv-KN0wM5GVXvnV1TZ7KeWgvpwQUd5en-VsGWUu9Xi0wAn89IF8TSK_dIEshupxec7b8eRZZtQbJI7lOoaPNKSo2sxR6PFO6ysg-3z3AIm9-gkRg",
+    "title": "Make AI Narrate Videos With Your Voice",
+    "domain": "google.com",
+    "source_name": "YouTube"
+   },
+   {
+    "url": "https://www.google.com/goto?url=CAESigEBxCJF14PK7HxaPj-6Se8PvG7t41DhTqRF057p1K9nKWMqTlmT37Hk0aYT09Dk1YdFxUQi3LVopt_a-Bb2svfd7O8ZeUdFRe194bqzFAqDOwUnJPKldWIRw1cCDCt1vqIyWj90mqcsCxgcfrx2XE1v8krusRJjrJuKCWrv4OCZOVjpdwWUFUdfoFY",
+    "title": "How to add voiceovers to videos - Microsoft Support",
+    "domain": "support.microsoft.com",
+    "source_name": "Microsoft Support"
+   },
+   {
+    "url": "https://www.google.com/goto?url=CAESiAEBxCJF1x_9A19n2uWE2leVjyaLIE7zfW94SRjhqq0YIMLyFiec7mbaSJ5gHE138D4UzbrCJsMmDhXJqFe9jjjRC-yiTEYGS836NkGMvoxuF9V7OD6poYq7sZOenKJl8mqPEZDzjYGs4tjG8GpHrO0r6dzo3vMs_2VOCM7q40TsW4QIIBC1b17v",
+    "title": "How to convert an audio into a video - Quora",
+    "domain": "quora.com",
+    "source_name": "Quora"
+   }
+  ],
+  "extra_calls": 0
+ },
+ "score": {
+  "mentioned": false,
+  "cited": false,
+  "google_position": null,
+  "first_mention_rank": null,
+  "competitors": [
+   "CapCut",
+   "HeyGen"
+  ],
+  "competitors_in_order": [
+   "CapCut",
+   "HeyGen"
+  ],
+  "competitor_domains": [],
+  "cited_domains": [
+   "google.com",
+   "medeo.app",
+   "quora.com",
+   "support.microsoft.com"
+  ],
+  "answer_box_present": false,
+  "answer_box_domain": null,
+  "aio_present": true,
+  "aio_source_domains": [
+   "google.com",
+   "medeo.app",
+   "quora.com",
+   "support.microsoft.com"
+  ],
+  "score": 0
+ },
+ "response": {
+  "search": {
+   "search_metadata": {
+    "id": "6afd669d8ffa70145db7e301",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/aZpDHlsqicxGm4zfPMXOx1dg_8LV1vuu7NRQa0jdj60/6afd669d8ffa70145db7e301.json",
+    "markdown_endpoint": "https://serpapi.com/searches/aZpDHlsqicxGm4zfPMXOx1dg_8LV1vuu7NRQa0jdj60/6afd669d8ffa70145db7e301.md",
+    "pixel_position_endpoint": "https://serpapi.com/searches/aZpDHlsqicxGm4zfPMXOx1dg_8LV1vuu7NRQa0jdj60/6afd669d8ffa70145db7e301.json_with_pixel_position",
+    "created_at": "2026-11-18 08:49:33 UTC",
+    "processed_at": "2026-11-18 08:49:33 UTC",
+    "google_url": "https://www.google.com/search?q=How+can+I+convert+my+voice+into+a+video%3F&oq=How+can+I+convert+my+voice+into+a+video%3F&hl=en&gl=us&sourceid=chrome&ie=UTF-8&uule=w+CAIQICINVW5pdGVkIFN0YXRlcw",
+    "raw_html_file": "https://serpapi.com/searches/aZpDHlsqicxGm4zfPMXOx1dg_8LV1vuu7NRQa0jdj60/6afd669d8ffa70145db7e301.html",
+    "total_time_taken": 14.93
+   },
+   "search_parameters": {
+    "engine": "google",
+    "q": "How can I convert my voice into a video?",
+    "location_requested": "United States",
+    "location_used": "United States",
+    "google_domain": "google.com",
+    "hl": "en",
+    "gl": "us",
+    "device": "desktop"
+   },
+   "search_information": {
+    "query_displayed": "How can I convert my voice into a video?",
+    "total_results": 97,
+    "time_taken_displayed": 0.16,
+    "organic_results_state": "Results for exact spelling"
+   },
+   "inline_videos": [
+    {
+     "position": 1,
+     "title": "Best FREE Voice Changer App for Android",
+     "link": "https://www.google.com/goto?url=CAESaAHEIkXX6N4_s-Wz565fjoRmX77XUBKnJIvJbYyUyK5Lb1wy0TrefJhx4MqDEnQNDqNX8OQlnqL89dJpAca_DDRwbosUenT1xP4YQAReo-hSonPNdvGuwR9jM3pHZQhEcRQewfxlQzTs&gsessionid=3-eJ60WTIeLYWxKP2Rkg4nwrsuX87KARG1W1lz9iW53l7nqFyJJTzg",
+     "thumbnail": "https://serpapi.com/searches/6afd669d8ffa70145db7e301/images/ZuaCcHWnva-wef3lSqf8KCiicPMiolHPHuo5NQgRwDc.jpg",
+     "channel": "Tryumv Labs",
+     "duration": "3:49",
+     "platform": "YouTube",
+     "date": "Sep 17, 2026",
+     "short_clip": "https://encrypted-vtbn0.gstatic.com/video?q=tbn:ANd9GcRYsk-b-cy2S3thFUXpSjPeKfT20zLsXIVKTQ"
+    },
+    {
+     "position": 2,
+     "title": "ElevenLabs Voice Changer Explained: Best Features ...",
+     "link": "https://www.google.com/goto?url=CAESaAHEIkXXHQEzIueItKUTIH767zANHEnhujCZpEemYS0TunskaIVCxu2oSJKEJoIbQfCvjwUl9Nkr6hCBZ216upwZE7YrJSQPFkh7Q5-YRL5o7RlxEg_kS52Rq_C-BEZNjhceV0W6Jaei&gsessionid=3-eJ60WTIeLYWxKP2Rkg4nwrsuX87KARG1W1lz9iW53l7nqFyJJTzg",
+     "thumbnail": "https://serpapi.com/searches/6afd669d8ffa70145db7e301/images/WEsyT-7wBbqPYTV_or5m6cYSVN47OZrHlgadghsZnEA.jpg",
+     "channel": "Daniel Explained",
+     "duration": "1:12",
+     "platform": "YouTube",
+     "date": "May 7, 2025"
+    },
+    {
+     "position": 3,
+     "title": "AI Voices from BLEND | Blend in and sound more human.",
+     "link": "https://www.google.com/goto?url=CAESaAHEIkXXNLazC1udtYoOZSAWbl65lC46FiVdOpz6cpy94L8CrD6rINq8ElXHsN8mQijcp5KgZJOtCN49QoBynPa9sBq0kp3n_-PepGKpsVZZ_RjgvBw3-GuElNon_T6AytUM0twpHfgm&gsessionid=3-eJ60WTIeLYWxKP2Rkg4nwrsuX87KARG1W1lz9iW53l7nqFyJJTzg",
+     "thumbnail": "https://serpapi.com/searches/6afd669d8ffa70145db7e301/images/DLUnnf_4BECfOVtdEG2cQ7ly1G3c6rKtWxO_zFHuWNo.jpg",
+     "channel": "BLEND Localization",
+     "duration": "1:28",
+     "platform": "YouTube",
+     "date": "Apr 16, 2024"
+    }
+   ],
+   "related_questions": [
+    {
+     "question": "How do I add voice to a video?",
+     "type": "ai_overview",
+     "page_token": "4Ml07HicHdDBboIwAADQ7Gc8Coi6aWKWVChIAo5SKHAxpYAopRBlVjjuP3bbaR-zD9i_LNmy07u_tw9-EvX3Q1z1fXddK4qUcnps2yMvpqxtFHodBFMY5TyjrF4vH5fac8k25lWCbSuBHyIz4TlPRD3DfIVcETWpmixIXYV-BEb6597wpa-xMWn6GhPUZlvtTutumY_AZGY-5iS6MegOe1JLYkZByoHhNosU23znxclA7d08MByX2c4ra6CORZUQq7KiQB0LGKrEukOC-UuseZip6p3OIGSq1DL-pHtWVRdnvy9ir3QjT0MCzgvDGVw7DKAO--TMK6Z6WyySWRoDNYxAh3EqPAh16-SAwJxLhPMdCqFFIL_4YbR3CRwKCGaIr27xCMtMgBbxXJ-U7LbRJ_9jm0PZ9Ovu0h4_2aWgfZEfaP91_inffwETEIDt",
+     "serpapi_ai_overview_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=4Ml07HicHdDBboIwAADQ7Gc8Coi6aWKWVChIAo5SKHAxpYAopRBlVjjuP3bbaR-zD9i_LNmy07u_tw9-EvX3Q1z1fXddK4qUcnps2yMvpqxtFHodBFMY5TyjrF4vH5fac8k25lWCbSuBHyIz4TlPRD3DfIVcETWpmixIXYV-BEb6597wpa-xMWn6GhPUZlvtTutumY_AZGY-5iS6MegOe1JLYkZByoHhNosU23znxclA7d08MByX2c4ra6CORZUQq7KiQB0LGKrEukOC-UuseZip6p3OIGSq1DL-pHtWVRdnvy9ir3QjT0MCzgvDGVw7DKAO--TMK6Z6WyySWRoDNYxAh3EqPAh16-SAwJxLhPMdCqFFIL_4YbR3CRwKCGaIr27xCMtMgBbxXJ-U7LbRJ_9jm0PZ9Ovu0h4_2aWgfZEfaP91_inffwETEIDt",
+     "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWWlMzSmZUR1ZEZDBocGFIaEllRkJHYkd4cVNGTmZkVXMyWTNnMWEwWTFYMGhwVEROUU4wOTBibEYzT0dsaFNWZDJOR2xSYzA5cFUyRlFiamxIWm1OR2VtVXRaMjlhWVhaV1IzWTFOMVpCVUdGYVlrZEpVSGgyVnpkMVVSSVhjVzFpT1dGelEwSk9kalpsY0hSUlVHbE5ObWMwVVhjYUlrRklUakJGTjBkWU4ya3lVMVE0ZWxvM1VsaFhiM0pHWlVSRWQxVXlUMXByWDBFIiwiZmN2IjoiMyIsImVpIjoicW1iOWFzQ0JOdjZlcHRRUGlNNmc0UXciLCJxYyI6IkNpZG9iM2NnWTJGdUlHa2dZMjl1ZG1WeWRDQnRlU0IyYjJsalpTQnBiblJ2SUdFZ2RtbGtaVzhRQUgzWVpmOC0iLCJxdWVzdGlvbiI6IkhvdyBkbyBJIGFkZCB2b2ljZSB0byBhIHZpZGVvPyIsImxrIjoiR2gxb2IzY2daRzhnYVNCaFpHUWdkbTlwWTJVZ2RHOGdZU0IyYVdSbGJ3IiwiYnMiOiJjNVdQdlE2Q1FCQ0VZN3VWOWZtM2I2RFNXaEJDb1hZV3ZzQm1ieU5Yd0JKWU1MNjlSMEFMUTJPNzg4M09ER1N3dmVnVHZlSVZ5WHZzTmJDZ0tSTDJ3WXVteWM1dGlwRUlzd1NjWUpWVGhYbEJkcjdkQjNCRXRKZW1UWk8xY3h4bGp2S2p0aDhaQkE2RC1hWGRkRzZFdGZGSWxSX2ZJeGxhSWRoU0dWTkRLV2x5ZEh2LXp3UFR6Tmo2a3pfRVk0aTFxYzQ3LTg2Y0laaHE3bXk1ZUFNIiwiaWQiOiJmY19xbWI5YXNDQk52NmVwdFFQaU02ZzRRd180In0=",
+     "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWWlMzSmZUR1ZEZDBocGFIaEllRkJHYkd4cVNGTmZkVXMyWTNnMWEwWTFYMGhwVEROUU4wOTBibEYzT0dsaFNWZDJOR2xSYzA5cFUyRlFiamxIWm1OR2VtVXRaMjlhWVhaV1IzWTFOMVpCVUdGYVlrZEpVSGgyVnpkMVVSSVhjVzFpT1dGelEwSk9kalpsY0hSUlVHbE5ObWMwVVhjYUlrRklUakJGTjBkWU4ya3lVMVE0ZWxvM1VsaFhiM0pHWlVSRWQxVXlUMXByWDBFIiwiZmN2IjoiMyIsImVpIjoicW1iOWFzQ0JOdjZlcHRRUGlNNmc0UXciLCJxYyI6IkNpZG9iM2NnWTJGdUlHa2dZMjl1ZG1WeWRDQnRlU0IyYjJsalpTQnBiblJ2SUdFZ2RtbGtaVzhRQUgzWVpmOC0iLCJxdWVzdGlvbiI6IkhvdyBkbyBJIGFkZCB2b2ljZSB0byBhIHZpZGVvPyIsImxrIjoiR2gxb2IzY2daRzhnYVNCaFpHUWdkbTlwWTJVZ2RHOGdZU0IyYVdSbGJ3IiwiYnMiOiJjNVdQdlE2Q1FCQ0VZN3VWOWZtM2I2RFNXaEJDb1hZV3ZzQm1ieU5Yd0JKWU1MNjlSMEFMUTJPNzg4M09ER1N3dmVnVHZlSVZ5WHZzTmJDZ0tSTDJ3WXVteWM1dGlwRUlzd1NjWUpWVGhYbEJkcjdkQjNCRXRKZW1UWk8xY3h4bGp2S2p0aDhaQkE2RC1hWGRkRzZFdGZGSWxSX2ZJeGxhSWRoU0dWTkRLV2x5ZEh2LXp3UFR6Tmo2a3pfRVk0aTFxYzQ3LTg2Y0laaHE3bXk1ZUFNIiwiaWQiOiJmY19xbWI5YXNDQk52NmVwdFFQaU02ZzRRd180In0%3D"
+    },
+    {
+     "question": "Can ChatGPT do voice overs?",
+     "type": "ai_overview",
+     "page_token": "krU6vHicHdBRboIwAADQ7DJ-Kghz0cQsQVucSpVCW8qPqa2KWgoRNpDP3WN_-9phdoDdZcmSvSO89099NtefhySr67KaDAZN0_RPRXHSh74s8oGo7kYOpNB6L-R1Mnoa2c9HOQVV482KxgsJBlwrza54FCxAGzg0jyO74h0kmwXoghwBTrmNF1kY-DglPhnSxXLNDLdUXkfhxXtU13GeXoDNEmgRRxcMyhoRyBBVLmWph3y3E5baUtK2nNlBNNQFmaNW6fKV5iVgBq24A9y9oVuUIO8A1Fx0OBMW1hSO7xtA_dCo9V4rS0G42s9pgOwwgg6s-UVn0kKz2PBhmngWoV4Zx6lBEDr-eelFwG1wrF7WDFeoy8oNQ1iQwI6MQgjigs3VCDMYB742vaN8mzq9_7Hp7pjXk_JWnL7k7SDqg9qJ-vvye_z4A3Ovf3A",
+     "serpapi_ai_overview_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=krU6vHicHdBRboIwAADQ7DJ-Kghz0cQsQVucSpVCW8qPqa2KWgoRNpDP3WN_-9phdoDdZcmSvSO89099NtefhySr67KaDAZN0_RPRXHSh74s8oGo7kYOpNB6L-R1Mnoa2c9HOQVV482KxgsJBlwrza54FCxAGzg0jyO74h0kmwXoghwBTrmNF1kY-DglPhnSxXLNDLdUXkfhxXtU13GeXoDNEmgRRxcMyhoRyBBVLmWph3y3E5baUtK2nNlBNNQFmaNW6fKV5iVgBq24A9y9oVuUIO8A1Fx0OBMW1hSO7xtA_dCo9V4rS0G42s9pgOwwgg6s-UVn0kKz2PBhmngWoV4Zx6lBEDr-eelFwG1wrF7WDFeoy8oNQ1iQwI6MQgjigs3VCDMYB742vaN8mzq9_7Hp7pjXk_JWnL7k7SDqg9qJ-vvye_z4A3Ovf3A",
+     "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWWlMzSmZUR1ZEZDBocGFIaEllRkJHYkd4cVNGTmZkVXMyWTNnMWEwWTFYMGhwVEROUU4wOTBibEYzT0dsaFNWZDJOR2xSYzA5cFUyRlFiamxIWm1OR2VtVXRaMjlhWVhaV1IzWTFOMVpCVUdGYVlrZEpVSGgyVnpkMVVSSVhjVzFpT1dGelEwSk9kalpsY0hSUlVHbE5ObWMwVVhjYUlrRklUakJGTjBkWU4ya3lVMVE0ZWxvM1VsaFhiM0pHWlVSRWQxVXlUMXByWDBFIiwiZmN2IjoiMyIsImVpIjoicW1iOWFzQ0JOdjZlcHRRUGlNNmc0UXciLCJxYyI6IkNpZG9iM2NnWTJGdUlHa2dZMjl1ZG1WeWRDQnRlU0IyYjJsalpTQnBiblJ2SUdFZ2RtbGtaVzhRQUgzWVpmOC0iLCJxdWVzdGlvbiI6IkNhbiBDaGF0R1BUIGRvIHZvaWNlIG92ZXJzPyIsImxrIjoiR2hwallXNGdZMmhoZEdkd2RDQmtieUIyYjJsalpTQnZkbVZ5Y3ciLCJicyI6ImM1V1B2UTZDUUJDRVk3dVY5Zm0zYjZEU1doQkNvWFlXdnNCbWJ5Tlh3QkpZTUw2OVIwQUxRMk83ODgzT0RHU3d2ZWdUdmVJVnlYdnNOYkNnS1JMMndZdW15YzV0aXBFSXN3U2NZSlZUaFhsQmRyN2RCM0JFdEplbVRaTzFjeHhsanZLanRoOFpCQTZELWFYZGRHNkV0ZkZJbFJfZkl4bGFJZGhTR1ZOREtXbHlkSHYtendQVHpOajZrel9FWTRpMXFjNDctODZjSVpocTdteTVlQU0iLCJpZCI6ImZjX3FtYjlhc0NCTnY2ZXB0UVBpTTZnNFF3XzQifQ==",
+     "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWWlMzSmZUR1ZEZDBocGFIaEllRkJHYkd4cVNGTmZkVXMyWTNnMWEwWTFYMGhwVEROUU4wOTBibEYzT0dsaFNWZDJOR2xSYzA5cFUyRlFiamxIWm1OR2VtVXRaMjlhWVhaV1IzWTFOMVpCVUdGYVlrZEpVSGgyVnpkMVVSSVhjVzFpT1dGelEwSk9kalpsY0hSUlVHbE5ObWMwVVhjYUlrRklUakJGTjBkWU4ya3lVMVE0ZWxvM1VsaFhiM0pHWlVSRWQxVXlUMXByWDBFIiwiZmN2IjoiMyIsImVpIjoicW1iOWFzQ0JOdjZlcHRRUGlNNmc0UXciLCJxYyI6IkNpZG9iM2NnWTJGdUlHa2dZMjl1ZG1WeWRDQnRlU0IyYjJsalpTQnBiblJ2SUdFZ2RtbGtaVzhRQUgzWVpmOC0iLCJxdWVzdGlvbiI6IkNhbiBDaGF0R1BUIGRvIHZvaWNlIG92ZXJzPyIsImxrIjoiR2hwallXNGdZMmhoZEdkd2RDQmtieUIyYjJsalpTQnZkbVZ5Y3ciLCJicyI6ImM1V1B2UTZDUUJDRVk3dVY5Zm0zYjZEU1doQkNvWFlXdnNCbWJ5Tlh3QkpZTUw2OVIwQUxRMk83ODgzT0RHU3d2ZWdUdmVJVnlYdnNOYkNnS1JMMndZdW15YzV0aXBFSXN3U2NZSlZUaFhsQmRyN2RCM0JFdEplbVRaTzFjeHhsanZLanRoOFpCQTZELWFYZGRHNkV0ZkZJbFJfZkl4bGFJZGhTR1ZOREtXbHlkSHYtendQVHpOajZrel9FWTRpMXFjNDctODZjSVpocTdteTVlQU0iLCJpZCI6ImZjX3FtYjlhc0NCTnY2ZXB0UVBpTTZnNFF3XzQifQ%3D%3D"
+    },
+    {
+     "question": "Can you voice record and video at the same time?",
+     "type": "ai_overview",
+     "page_token": "F6lLXnicHdDNbpswAABg7WV6bLApWYgUTWLY-VFwhosN9qUyBkKLXbLEDYTjHmH33Xbaw-wB9i6TVu0FvsP37ad5fu3-fPjeOne6LGezYRjuj31_NPW97u1MXW6veqaVMaXS3XL-cQ4-NXqFrjr6fNZRyigSpjJ5QRl7SUdh6fXRulsJx4b4UZd6wZ5gvhYZ7jhaPCTeg8stvTAsN7nFgHoyJmBHCRqnLG4vCmFY2x0ROWlVFwwaBrb0-YbAhadZ-3ZYb927yWVuBgbJvOI44xP5WjP-xnyzl8x5WZEOuQWXDPRQdGEhY-FXcNdyuAUZErA04fndzvNuJBQBKUwbyEliinDBufCoFzoC3YkU0ahMyBUIvySTaTlY-LUNKWqrscy3gShInHYBJJYPFcapYh6UE6XV2D-nrD0kiPmPuHIJphGzCCRrsz-gxKXw6LNNBeuNjNOb58vhrtHXlX_3_3r11Fi3PJ374y99rpWrqyflfr_8bX78A3KskZA",
+     "serpapi_ai_overview_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=F6lLXnicHdDNbpswAABg7WV6bLApWYgUTWLY-VFwhosN9qUyBkKLXbLEDYTjHmH33Xbaw-wB9i6TVu0FvsP37ad5fu3-fPjeOne6LGezYRjuj31_NPW97u1MXW6veqaVMaXS3XL-cQ4-NXqFrjr6fNZRyigSpjJ5QRl7SUdh6fXRulsJx4b4UZd6wZ5gvhYZ7jhaPCTeg8stvTAsN7nFgHoyJmBHCRqnLG4vCmFY2x0ROWlVFwwaBrb0-YbAhadZ-3ZYb927yWVuBgbJvOI44xP5WjP-xnyzl8x5WZEOuQWXDPRQdGEhY-FXcNdyuAUZErA04fndzvNuJBQBKUwbyEliinDBufCoFzoC3YkU0ahMyBUIvySTaTlY-LUNKWqrscy3gShInHYBJJYPFcapYh6UE6XV2D-nrD0kiPmPuHIJphGzCCRrsz-gxKXw6LNNBeuNjNOb58vhrtHXlX_3_3r11Fi3PJ374y99rpWrqyflfr_8bX78A3KskZA",
+     "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWWlMzSmZUR1ZEZDBocGFIaEllRkJHYkd4cVNGTmZkVXMyWTNnMWEwWTFYMGhwVEROUU4wOTBibEYzT0dsaFNWZDJOR2xSYzA5cFUyRlFiamxIWm1OR2VtVXRaMjlhWVhaV1IzWTFOMVpCVUdGYVlrZEpVSGgyVnpkMVVSSVhjVzFpT1dGelEwSk9kalpsY0hSUlVHbE5ObWMwVVhjYUlrRklUakJGTjBkWU4ya3lVMVE0ZWxvM1VsaFhiM0pHWlVSRWQxVXlUMXByWDBFIiwiZmN2IjoiMyIsImVpIjoicW1iOWFzQ0JOdjZlcHRRUGlNNmc0UXciLCJxYyI6IkNpZG9iM2NnWTJGdUlHa2dZMjl1ZG1WeWRDQnRlU0IyYjJsalpTQnBiblJ2SUdFZ2RtbGtaVzhRQUgzWVpmOC0iLCJxdWVzdGlvbiI6IkNhbiB5b3Ugdm9pY2UgcmVjb3JkIGFuZCB2aWRlbyBhdCB0aGUgc2FtZSB0aW1lPyIsImxrIjoiR2k5allXNGdlVzkxSUhadmFXTmxJSEpsWTI5eVpDQmhibVFnZG1sa1pXOGdZWFFnZEdobElITmhiV1VnZEdsdFpRIiwiYnMiOiJjNVdQdlE2Q1FCQ0VZN3VWOWZtM2I2RFNXaEJDb1hZV3ZzQm1ieU5Yd0JKWU1MNjlSMEFMUTJPNzg4M09ER1N3dmVnVHZlSVZ5WHZzTmJDZ0tSTDJ3WXVteWM1dGlwRUlzd1NjWUpWVGhYbEJkcjdkQjNCRXRKZW1UWk8xY3h4bGp2S2p0aDhaQkE2RC1hWGRkRzZFdGZGSWxSX2ZJeGxhSWRoU0dWTkRLV2x5ZEh2LXp3UFR6Tmo2a3pfRVk0aTFxYzQ3LTg2Y0laaHE3bXk1ZUFNIiwiaWQiOiJmY19xbWI5YXNDQk52NmVwdFFQaU02ZzRRd180In0=",
+     "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWWlMzSmZUR1ZEZDBocGFIaEllRkJHYkd4cVNGTmZkVXMyWTNnMWEwWTFYMGhwVEROUU4wOTBibEYzT0dsaFNWZDJOR2xSYzA5cFUyRlFiamxIWm1OR2VtVXRaMjlhWVhaV1IzWTFOMVpCVUdGYVlrZEpVSGgyVnpkMVVSSVhjVzFpT1dGelEwSk9kalpsY0hSUlVHbE5ObWMwVVhjYUlrRklUakJGTjBkWU4ya3lVMVE0ZWxvM1VsaFhiM0pHWlVSRWQxVXlUMXByWDBFIiwiZmN2IjoiMyIsImVpIjoicW1iOWFzQ0JOdjZlcHRRUGlNNmc0UXciLCJxYyI6IkNpZG9iM2NnWTJGdUlHa2dZMjl1ZG1WeWRDQnRlU0IyYjJsalpTQnBiblJ2SUdFZ2RtbGtaVzhRQUgzWVpmOC0iLCJxdWVzdGlvbiI6IkNhbiB5b3Ugdm9pY2UgcmVjb3JkIGFuZCB2aWRlbyBhdCB0aGUgc2FtZSB0aW1lPyIsImxrIjoiR2k5allXNGdlVzkxSUhadmFXTmxJSEpsWTI5eVpDQmhibVFnZG1sa1pXOGdZWFFnZEdobElITmhiV1VnZEdsdFpRIiwiYnMiOiJjNVdQdlE2Q1FCQ0VZN3VWOWZtM2I2RFNXaEJDb1hZV3ZzQm1ieU5Yd0JKWU1MNjlSMEFMUTJPNzg4M09ER1N3dmVnVHZlSVZ5WHZzTmJDZ0tSTDJ3WXVteWM1dGlwRUlzd1NjWUpWVGhYbEJkcjdkQjNCRXRKZW1UWk8xY3h4bGp2S2p0aDhaQkE2RC1hWGRkRzZFdGZGSWxSX2ZJeGxhSWRoU0dWTkRLV2x5ZEh2LXp3UFR6Tmo2a3pfRVk0aTFxYzQ3LTg2Y0laaHE3bXk1ZUFNIiwiaWQiOiJmY19xbWI5YXNDQk52NmVwdFFQaU02ZzRRd180In0%3D"
+    },
+    {
+     "question": "How to do voiceover in CapCut?",
+     "type": "ai_overview",
+     "page_token": "dd8r8XicHdDBboIwAIDh7GU8DhDmpolZgrYwHCW2pUgvprYCSgWiOJTj3mO3nfYwe4C9y5KZ3f98h__9U--q8uduVbRtc5oYRtd193ld53p7L-uDIU7XShpSaL0RspyMHkfWcyan4NS5s7pzlzEGqVY6rfQQA6tXjGHsoTId4oelHZw5ZBel1SzyxoD3wRyZLw6OWyJK59arOfKbCGmshZdbic95cmBOCPArOfAltxsnAmqH5rKnlo5UpTLCAhauEAt7VITmmKdXyyJmbpKbJqk-h2U4jJIGcIDEcs8zArlGXlAKr11sfLSP4suOJQXG4IlAG7bpXhfSRDNapUO-cs2YuQ2lvEIQ2t4ucAlwOkyVT4AyRXmBm9ixaQJtCRpEGS9oOV5QOD5TGOBBJt-m9uD_2HSdHdpJc6zzL3ncinar1qL93v9mH3_s035y",
+     "serpapi_ai_overview_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=dd8r8XicHdDBboIwAIDh7GU8DhDmpolZgrYwHCW2pUgvprYCSgWiOJTj3mO3nfYwe4C9y5KZ3f98h__9U--q8uduVbRtc5oYRtd193ld53p7L-uDIU7XShpSaL0RspyMHkfWcyan4NS5s7pzlzEGqVY6rfQQA6tXjGHsoTId4oelHZw5ZBel1SzyxoD3wRyZLw6OWyJK59arOfKbCGmshZdbic95cmBOCPArOfAltxsnAmqH5rKnlo5UpTLCAhauEAt7VITmmKdXyyJmbpKbJqk-h2U4jJIGcIDEcs8zArlGXlAKr11sfLSP4suOJQXG4IlAG7bpXhfSRDNapUO-cs2YuQ2lvEIQ2t4ucAlwOkyVT4AyRXmBm9ixaQJtCRpEGS9oOV5QOD5TGOBBJt-m9uD_2HSdHdpJc6zzL3ncinar1qL93v9mH3_s035y",
+     "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWWlMzSmZUR1ZEZDBocGFIaEllRkJHYkd4cVNGTmZkVXMyWTNnMWEwWTFYMGhwVEROUU4wOTBibEYzT0dsaFNWZDJOR2xSYzA5cFUyRlFiamxIWm1OR2VtVXRaMjlhWVhaV1IzWTFOMVpCVUdGYVlrZEpVSGgyVnpkMVVSSVhjVzFpT1dGelEwSk9kalpsY0hSUlVHbE5ObWMwVVhjYUlrRklUakJGTjBkWU4ya3lVMVE0ZWxvM1VsaFhiM0pHWlVSRWQxVXlUMXByWDBFIiwiZmN2IjoiMyIsImVpIjoicW1iOWFzQ0JOdjZlcHRRUGlNNmc0UXciLCJxYyI6IkNpZG9iM2NnWTJGdUlHa2dZMjl1ZG1WeWRDQnRlU0IyYjJsalpTQnBiblJ2SUdFZ2RtbGtaVzhRQUgzWVpmOC0iLCJxdWVzdGlvbiI6IkhvdyB0byBkbyB2b2ljZW92ZXIgaW4gQ2FwQ3V0PyIsImxrIjoiR2gxb2IzY2dkRzhnWkc4Z2RtOXBZMlZ2ZG1WeUlHbHVJR05oY0dOMWRBIiwiYnMiOiJjNVdQdlE2Q1FCQ0VZN3VWOWZtM2I2RFNXaEJDb1hZV3ZzQm1ieU5Yd0JKWU1MNjlSMEFMUTJPNzg4M09ER1N3dmVnVHZlSVZ5WHZzTmJDZ0tSTDJ3WXVteWM1dGlwRUlzd1NjWUpWVGhYbEJkcjdkQjNCRXRKZW1UWk8xY3h4bGp2S2p0aDhaQkE2RC1hWGRkRzZFdGZGSWxSX2ZJeGxhSWRoU0dWTkRLV2x5ZEh2LXp3UFR6Tmo2a3pfRVk0aTFxYzQ3LTg2Y0laaHE3bXk1ZUFNIiwiaWQiOiJmY19xbWI5YXNDQk52NmVwdFFQaU02ZzRRd180In0=",
+     "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWWlMzSmZUR1ZEZDBocGFIaEllRkJHYkd4cVNGTmZkVXMyWTNnMWEwWTFYMGhwVEROUU4wOTBibEYzT0dsaFNWZDJOR2xSYzA5cFUyRlFiamxIWm1OR2VtVXRaMjlhWVhaV1IzWTFOMVpCVUdGYVlrZEpVSGgyVnpkMVVSSVhjVzFpT1dGelEwSk9kalpsY0hSUlVHbE5ObWMwVVhjYUlrRklUakJGTjBkWU4ya3lVMVE0ZWxvM1VsaFhiM0pHWlVSRWQxVXlUMXByWDBFIiwiZmN2IjoiMyIsImVpIjoicW1iOWFzQ0JOdjZlcHRRUGlNNmc0UXciLCJxYyI6IkNpZG9iM2NnWTJGdUlHa2dZMjl1ZG1WeWRDQnRlU0IyYjJsalpTQnBiblJ2SUdFZ2RtbGtaVzhRQUgzWVpmOC0iLCJxdWVzdGlvbiI6IkhvdyB0byBkbyB2b2ljZW92ZXIgaW4gQ2FwQ3V0PyIsImxrIjoiR2gxb2IzY2dkRzhnWkc4Z2RtOXBZMlZ2ZG1WeUlHbHVJR05oY0dOMWRBIiwiYnMiOiJjNVdQdlE2Q1FCQ0VZN3VWOWZtM2I2RFNXaEJDb1hZV3ZzQm1ieU5Yd0JKWU1MNjlSMEFMUTJPNzg4M09ER1N3dmVnVHZlSVZ5WHZzTmJDZ0tSTDJ3WXVteWM1dGlwRUlzd1NjWUpWVGhYbEJkcjdkQjNCRXRKZW1UWk8xY3h4bGp2S2p0aDhaQkE2RC1hWGRkRzZFdGZGSWxSX2ZJeGxhSWRoU0dWTkRLV2x5ZEh2LXp3UFR6Tmo2a3pfRVk0aTFxYzQ3LTg2Y0laaHE3bXk1ZUFNIiwiaWQiOiJmY19xbWI5YXNDQk52NmVwdFFQaU02ZzRRd180In0%3D"
+    }
+   ],
+   "ai_overview": {
+    "page_token": "gnUP1niczVXNcqpIFH6BeY1hY1RQNJoqJtUQVNREwagxGwqhbTBAGxpFs5z3mN2s5mHuA9x3mappQA1amHudzUxbcujm9Hf6_Hx9fv_Tdfy377_8ZofhityVy1EUlRDGyIUlE3tlg-x8s7zALglM-57gdWBCxxJMO8AeZJArrAmTru7XSnjO2K4AfWa3EaqMSQSWgY7w7s2bBpHEp00drkJ16DzWEa9GTIIv6HODwCU1v12Ssl6mj7dfqw90UiIl6Jf8182ksTGaQ6NRqrCVamlQNjyqAP7LoSqiQoUCWl-qyQBIPwmIYjQZne2XU5kBme1nEgKpsqhetI6SE4j0h_Ygj0BfDt_a9O3poCXZX59MyeAjME7XlHSrqsTw1w1lL4_nVi5pHhTzFlEWAZyG4AKgCNrZKabbinF8DrvlM33pZElOQp7g7MA2enyUtYuBzxzcRg-OKoLRD1RTg7guuXMQAalsIVrhbHkeUMGVHdM2k5eAxIUvPTdZ3An5ab0Vtrt-_8PetEa6oY3m3Zduq_Mclc051XOxYUFLt3X2PplzFa7GNqu3jZuEcSY5Uo5kKWd09ZDnP8jIwaV-SeQOfDsr5JOs0MCIWp5LtHjSKJ3lRPp8GQFwVvXZqXZip7eXMughoMlneQdjiDJKgF4RUQQ2ipLB-PQizu0lvuUcliY_9iGm0mfRn9qX20DMIJ4GbJCHDCTlXFGm5DrcbYp4QIsSa1JOaTtghj7Dq5zmJY6QotF9VFK2iBNeTY119p-T8UBpPFKOINkYKAcXTwOlZhwXWzGkCpYydUR2twBp8t6pJMTynqYYSMezyekjN9oUcRZfrNfeK5nx9aV8HBI4EOyML1metRurEa8qHqjURa0Hw8nKC6pzrhk-jaN8XmFvfkUvM__nzNt3ut4-qF8wT_o55qlIvrrT0buaum2rF5nnJczL73TD4wmynS6Hecrsk3k22nc6PrGW1-muZ16s-xXzsnV7wrxMpzthXg_kMi_tdFnmaYdOl8u8Y6c7MO9fd7rW9Z0uISBMxWnbWy_RxfbX6k64Wp3dFrnaZPG8rfQqbm06m64mywj9sP0tvPDOMyz3RnesO7HSDXfWjU4X8B20mHehg6OCafgFpWBifwODsODtChvsmLDg-CEuGIWNY0F8z3hugAXWqFVwVZEGeGnVxy_8h3i7Ih70BtFwPWqNNn4nJG01ui1Oejbkpmwov7C1Yv9VLy5DmYyXQz98DWfPWr9nvvYN3pKKA-IN6uthd2tzwTvoD63o2Ri_LWuPGppWnmozKfCrhmvU9fcJ2iLxtvvxxg5Bchoi-B0rWKzZ3ZY0GOoSgQLHeIEp0BzzCDypYAqAAcQIdJFICStq71T2aQbnWARqZwbUB0T_mNYKQ0xDh2QjQKtZ4xtzvtaoNC24uGU8FO5WQpNliB8I3F9mAI2QxtoIvy3_XvzxDwBtfyk",
+    "serpapi_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=gnUP1niczVXNcqpIFH6BeY1hY1RQNJoqJtUQVNREwagxGwqhbTBAGxpFs5z3mN2s5mHuA9x3mappQA1amHudzUxbcujm9Hf6_Hx9fv_Tdfy377_8ZofhityVy1EUlRDGyIUlE3tlg-x8s7zALglM-57gdWBCxxJMO8AeZJArrAmTru7XSnjO2K4AfWa3EaqMSQSWgY7w7s2bBpHEp00drkJ16DzWEa9GTIIv6HODwCU1v12Ssl6mj7dfqw90UiIl6Jf8182ksTGaQ6NRqrCVamlQNjyqAP7LoSqiQoUCWl-qyQBIPwmIYjQZne2XU5kBme1nEgKpsqhetI6SE4j0h_Ygj0BfDt_a9O3poCXZX59MyeAjME7XlHSrqsTw1w1lL4_nVi5pHhTzFlEWAZyG4AKgCNrZKabbinF8DrvlM33pZElOQp7g7MA2enyUtYuBzxzcRg-OKoLRD1RTg7guuXMQAalsIVrhbHkeUMGVHdM2k5eAxIUvPTdZ3An5ab0Vtrt-_8PetEa6oY3m3Zduq_Mclc051XOxYUFLt3X2PplzFa7GNqu3jZuEcSY5Uo5kKWd09ZDnP8jIwaV-SeQOfDsr5JOs0MCIWp5LtHjSKJ3lRPp8GQFwVvXZqXZip7eXMughoMlneQdjiDJKgF4RUQQ2ipLB-PQizu0lvuUcliY_9iGm0mfRn9qX20DMIJ4GbJCHDCTlXFGm5DrcbYp4QIsSa1JOaTtghj7Dq5zmJY6QotF9VFK2iBNeTY119p-T8UBpPFKOINkYKAcXTwOlZhwXWzGkCpYydUR2twBp8t6pJMTynqYYSMezyekjN9oUcRZfrNfeK5nx9aV8HBI4EOyML1metRurEa8qHqjURa0Hw8nKC6pzrhk-jaN8XmFvfkUvM__nzNt3ut4-qF8wT_o55qlIvrrT0buaum2rF5nnJczL73TD4wmynS6Hecrsk3k22nc6PrGW1-muZ16s-xXzsnV7wrxMpzthXg_kMi_tdFnmaYdOl8u8Y6c7MO9fd7rW9Z0uISBMxWnbWy_RxfbX6k64Wp3dFrnaZPG8rfQqbm06m64mywj9sP0tvPDOMyz3RnesO7HSDXfWjU4X8B20mHehg6OCafgFpWBifwODsODtChvsmLDg-CEuGIWNY0F8z3hugAXWqFVwVZEGeGnVxy_8h3i7Ih70BtFwPWqNNn4nJG01ui1Oejbkpmwov7C1Yv9VLy5DmYyXQz98DWfPWr9nvvYN3pKKA-IN6uthd2tzwTvoD63o2Ri_LWuPGppWnmozKfCrhmvU9fcJ2iLxtvvxxg5Bchoi-B0rWKzZ3ZY0GOoSgQLHeIEp0BzzCDypYAqAAcQIdJFICStq71T2aQbnWARqZwbUB0T_mNYKQ0xDh2QjQKtZ4xtzvtaoNC24uGU8FO5WQpNliB8I3F9mAI2QxtoIvy3_XvzxDwBtfyk"
+   },
+   "organic_results": [
+    {
+     "position": 1,
+     "title": "How to record voice-overs",
+     "link": "https://www.videomaker.com/courses/710/how-to-record-voice-overs/",
+     "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=CAESfgHEIkXXT-inD8ZdyZ7Wh_84b6hRUFoY5fadJmfW_M3XYpptsSF454q-D_zMj66Xn2Z_C3S1Jurz1IpnlLWo6X6shOHRYPZaRCnfryZlWaMqzVU0yBsjmFF5gdRpU4O-pwmgSvNgiI_LO7JVk4mVNE7gBYTKZxnLQVtS92FI0A&ved=2ahUKEwjA_tO-kZGYAxV-j4kEHQgnKMwQFnoECCUQAQ&uoh=1",
+     "displayed_link": "https://www.videomaker.com › courses › how-to-recor...",
+     "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAAAs0lEQVR4AX3JIQyCQBjF8e96DyabvTcSxW6PRJOZHkyOXgkkgo1sJNwoJJIb9eJtz6dM5tw9Xnj_8DO3zJat_WzFyve-NbPz0PvqH-8AJmLN3lI4Ekf2qHAG4l5gFt8RWDCdwoopzaXxwZwUjkDYCdxHYDKBOb8xl8aSXyps-blCzzeFvMGcxkbgUPAuCiveQaDvgGAKZ6BXGCJQm0vhsmILsw182gb2SazDzIWruQR--4svpTTY4WUCF44AAAAASUVORK5CYII.png",
+     "snippet": "In order to continue, we need to verify that you're not a robot. This requires JavaScript. Enable JavaScript and then reload the page.",
+     "snippet_highlighted_words": [
+      "In",
+      "the"
+     ],
+     "about_this_result": {
+      "source": {
+       "description": "In order to continue, we need to verify that you're not a robot. This requires JavaScript. Enable JavaScript and then reload the page.",
+       "source_info_link": "https://www.videomaker.com/courses/710/how-to-record-voice-overs/",
+       "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAAAs0lEQVR4AX3JIQyCQBjF8e96DyabvTcSxW6PRJOZHkyOXgkkgo1sJNwoJJIb9eJtz6dM5tw9Xnj_8DO3zJat_WzFyve-NbPz0PvqH-8AJmLN3lI4Ekf2qHAG4l5gFt8RWDCdwoopzaXxwZwUjkDYCdxHYDKBOb8xl8aSXyps-blCzzeFvMGcxkbgUPAuCiveQaDvgGAKZ6BXGCJQm0vhsmILsw182gb2SazDzIWruQR--4svpTTY4WUCF44AAAAASUVORK5CYII.png"
+      },
+      "languages": [
+       "en"
+      ],
+      "regions": [
+       "US"
+      ]
+     },
+     "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CrgBL2dvdG8_dXJsPUNBRVNmZ0hFSWtYWEx0U2x5WjE3NUdCalRVLW53elV3WE4wYk1pb2NCbDZaRDVGTDF5UGtkNjcwaEFqUjdwemVsSUg5Y3FkNFQtd3NLU3pZNzM3RUNnNm5ZbkRSMkdYWWlNVEFtRENCbGV4ZVJXcEFrbWszWkRfU242MEk2SUFtZVdycnVNTnlyMFR5TDVFMXNhYmJ0R1hDTVh5aE94XzA0eWhwOENjbjZSOXluURIEGgIIABqxBRICCAEaACIAKgAyBggDEgJ1czoAQgQIARAASgBaAHIAegCCQIsFCAAQABgAIAAqCgoDaG93FaxjED8qCgoDY2FuFQAAAAAqCAoBaRUAAAAAKkgKB2NvbnZlcnQVEOalPxoIY2hhbmdpbmcaCWNvbnZlcnRlZBoJY29udmVydGVyGgpjb252ZXJ0aW5nGgxpdjtwO2NvbnZlcnQqLgoCbXkVAAAAABoIY2hhbmdpbmcaA3RoZRoFdGhlaXIaBHlvdXIaB215dm9pY2UqHQoFdm9pY2UVAAAAABoGdm9pY2VzGgdteXZvaWNlKg8KBGludG8VAAAAABoCaW4qCAoBYRUAAAAAKgwKBXZpZGVvFcZFlEAyuAEvZ290bz91cmw9Q0FFU2ZnSEVJa1hYTHRTbHlaMTc1R0JqVFUtbnd6VXdYTjBiTWlvY0JsNlpENUZMMXlQa2Q2NzBoQWpSN3B6ZWxJSDljcWQ0VC13c0tTelk3MzdFQ2c2blluRFIyR1hZaU1UQW1EQ0JsZXhlUldwQWttazNaRF9TbjYwSTZJQW1lV3JydU1OeXIwVHlMNUUxc2FiYnRHWENNWHloT3hfMDR5aHA4Q2NuNlI5eW5ROi1Ib3cgdG8gcmVjb3JkIDxiPnZvaWNlPC9iPi1vdmVycyAtIFZpZGVvbWFrZXJCmAE8Yj5JbjwvYj4gb3JkZXIgdG8gY29udGludWUsIHdlIG5lZWQgdG8gdmVyaWZ5IHRoYXQgeW91JiMzOTtyZSBub3QgYSByb2JvdC4gVGhpcyByZXF1aXJlcyBKYXZhU2NyaXB0LiBFbmFibGUgSmF2YVNjcmlwdCBhbmQgdGhlbiByZWxvYWQgPGI-dGhlPC9iPiBwYWdlLkoBaUoDY2FuSgFhUgJpblIDdGhlUgR5b3VyIgIQAUgAWABoAA",
+     "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CrgBL2dvdG8_dXJsPUNBRVNmZ0hFSWtYWEx0U2x5WjE3NUdCalRVLW53elV3WE4wYk1pb2NCbDZaRDVGTDF5UGtkNjcwaEFqUjdwemVsSUg5Y3FkNFQtd3NLU3pZNzM3RUNnNm5ZbkRSMkdYWWlNVEFtRENCbGV4ZVJXcEFrbWszWkRfU242MEk2SUFtZVdycnVNTnlyMFR5TDVFMXNhYmJ0R1hDTVh5aE94XzA0eWhwOENjbjZSOXluURIEGgIIABqxBRICCAEaACIAKgAyBggDEgJ1czoAQgQIARAASgBaAHIAegCCQIsFCAAQABgAIAAqCgoDaG93FaxjED8qCgoDY2FuFQAAAAAqCAoBaRUAAAAAKkgKB2NvbnZlcnQVEOalPxoIY2hhbmdpbmcaCWNvbnZlcnRlZBoJY29udmVydGVyGgpjb252ZXJ0aW5nGgxpdjtwO2NvbnZlcnQqLgoCbXkVAAAAABoIY2hhbmdpbmcaA3RoZRoFdGhlaXIaBHlvdXIaB215dm9pY2UqHQoFdm9pY2UVAAAAABoGdm9pY2VzGgdteXZvaWNlKg8KBGludG8VAAAAABoCaW4qCAoBYRUAAAAAKgwKBXZpZGVvFcZFlEAyuAEvZ290bz91cmw9Q0FFU2ZnSEVJa1hYTHRTbHlaMTc1R0JqVFUtbnd6VXdYTjBiTWlvY0JsNlpENUZMMXlQa2Q2NzBoQWpSN3B6ZWxJSDljcWQ0VC13c0tTelk3MzdFQ2c2blluRFIyR1hZaU1UQW1EQ0JsZXhlUldwQWttazNaRF9TbjYwSTZJQW1lV3JydU1OeXIwVHlMNUUxc2FiYnRHWENNWHloT3hfMDR5aHA4Q2NuNlI5eW5ROi1Ib3cgdG8gcmVjb3JkIDxiPnZvaWNlPC9iPi1vdmVycyAtIFZpZGVvbWFrZXJCmAE8Yj5JbjwvYj4gb3JkZXIgdG8gY29udGludWUsIHdlIG5lZWQgdG8gdmVyaWZ5IHRoYXQgeW91JiMzOTtyZSBub3QgYSByb2JvdC4gVGhpcyByZXF1aXJlcyBKYXZhU2NyaXB0LiBFbmFibGUgSmF2YVNjcmlwdCBhbmQgdGhlbiByZWxvYWQgPGI-dGhlPC9iPiBwYWdlLkoBaUoDY2FuSgFhUgJpblIDdGhlUgR5b3VyIgIQAUgAWABoAA",
+     "source": "Videomaker"
+    },
+    {
+     "position": 2,
+     "title": "Add Sound to Video",
+     "link": "https://www.mindvideo.ai/add-sound-to-video/",
+     "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=CAESaQHEIkXXe-rsaUn3YGQieRG61trT7zouPxx-uHgy7dC_BgmOiTBX70F0lmr3jLlXx-B64mhjp-KbVUY95pv7TiRn_PbL8CWnxd5utSSWs9K4jTTXn_HIVlOOACOekHFlL2R_Ftk2epg9zg&ved=2ahUKEwjA_tO-kZGYAxV-j4kEHQgnKMwQFnoECCgQAQ&uoh=1",
+     "displayed_link": "https://www.mindvideo.ai › add-sound-to-video",
+     "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAABDklEQVR4AbXQIYiGMBjG8bcH4wXBajHZBh_YTDY7yDqYDGvWq4vLNpthYFuP5qX1ss5gt3fz0LsP292v_n0HPvD_MiZ4C7-Vfd9i5NvavcXROAOPirIEEA55_wl3w7IGm_GyC9oPuKMLWo1XjLEZ3XozRMoH7gh0eUWm9kBZjKaqCSFVXX8fV20TEHleanQwSGZtEF6iZaCUDjUkPUdCn1GOaKIFoIKgejuj1ZFqAAkbubPNRRnAKatfQbp01updSrmN168gg9HQcZqmsEMHycCjIz4alyxvs5PwKmmUt2pPe-RX5M4nM0R5AW-Eu31y6dZ9zcKK4fWmfeXww7BsIsMdOW_gyaJkD4-yDP7GF8T22lab_hUAAAAAAElFTkSuQmCC.png",
+     "snippet": "No information is available for this page.",
+     "about_this_result": {
+      "source": {
+       "source_info_link": "https://www.mindvideo.ai/add-sound-to-video/",
+       "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAABDklEQVR4AbXQIYiGMBjG8bcH4wXBajHZBh_YTDY7yDqYDGvWq4vLNpthYFuP5qX1ss5gt3fz0LsP292v_n0HPvD_MiZ4C7-Vfd9i5NvavcXROAOPirIEEA55_wl3w7IGm_GyC9oPuKMLWo1XjLEZ3XozRMoH7gh0eUWm9kBZjKaqCSFVXX8fV20TEHleanQwSGZtEF6iZaCUDjUkPUdCn1GOaKIFoIKgejuj1ZFqAAkbubPNRRnAKatfQbp01updSrmN168gg9HQcZqmsEMHycCjIz4alyxvs5PwKmmUt2pPe-RX5M4nM0R5AW-Eu31y6dZ9zcKK4fWmfeXww7BsIsMdOW_gyaJkD4-yDP7GF8T22lab_hUAAAAAAElFTkSuQmCC.png"
+      },
+      "languages": [
+       "en"
+      ],
+      "regions": [
+       "US"
+      ]
+     },
+     "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CpwBL2dvdG8_dXJsPUNBRVNhUUhFSWtYWG1xanYySmFWeU5laGNtT1pLRWl1WGZfWmRVZlpnTnRvNkNkVjVXNHRJODJZMWlzRDYwRmEzZ2xoS0dpMHpGbFBiUEctQWxYTVNvY3NCRnR2Z3NJSEgwS2FiTTdyZ00tejBxdFYtOHU5UW1CRU1ONEM2NU5EdHhIUk5Za3h0N0oyNWlsR2N3EgQaAggAGvMDEgAaACIAKgAyBggDEgJ1czoAQgQIARAASgBaAHIAegCCQM8DCAAQABgAIAAqCgoDaG93FcA2RT8qCgoDY2FuFQAAAAAqCAoBaRUAAAAAKkgKB2NvbnZlcnQVAAAAABoIY2hhbmdpbmcaCWNvbnZlcnRlZBoJY29udmVydGVyGgpjb252ZXJ0aW5nGgxpdjtwO2NvbnZlcnQqLgoCbXkVN5CcPxoIY2hhbmdpbmcaA3RoZRoFdGhlaXIaBHlvdXIaB215dm9pY2UqHQoFdm9pY2UVXRTXPxoGdm9pY2VzGgdteXZvaWNlKg8KBGludG8VVEkEQBoCaW4qCAoBYRUAAAAAKgwKBXZpZGVvFb09GEAynAEvZ290bz91cmw9Q0FFU2FRSEVJa1hYbXFqdjJKYVZ5TmVoY21PWktFaXVYZl9aZFVmWmdOdG82Q2RWNVc0dEk4MlkxaXNENjBGYTNnbGhLR2kwekZsUGJQRy1BbFhNU29jc0JGdHZnc0lISDBLYWJNN3JnTS16MHF0Vi04dTlRbUJFTU40QzY1TkR0eEhSTllreHQ3SjI1aWxHY3c6KEFkZCBTb3VuZCB0byA8Yj5WaWRlbzwvYj4gLSBNaW5kVmlkZW8gQUlKAWFKA2NhbkoBaVICaW5SA3RoZVIEeW91ciICEAFIAFgAaAA",
+     "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CpwBL2dvdG8_dXJsPUNBRVNhUUhFSWtYWG1xanYySmFWeU5laGNtT1pLRWl1WGZfWmRVZlpnTnRvNkNkVjVXNHRJODJZMWlzRDYwRmEzZ2xoS0dpMHpGbFBiUEctQWxYTVNvY3NCRnR2Z3NJSEgwS2FiTTdyZ00tejBxdFYtOHU5UW1CRU1ONEM2NU5EdHhIUk5Za3h0N0oyNWlsR2N3EgQaAggAGvMDEgAaACIAKgAyBggDEgJ1czoAQgQIARAASgBaAHIAegCCQM8DCAAQABgAIAAqCgoDaG93FcA2RT8qCgoDY2FuFQAAAAAqCAoBaRUAAAAAKkgKB2NvbnZlcnQVAAAAABoIY2hhbmdpbmcaCWNvbnZlcnRlZBoJY29udmVydGVyGgpjb252ZXJ0aW5nGgxpdjtwO2NvbnZlcnQqLgoCbXkVN5CcPxoIY2hhbmdpbmcaA3RoZRoFdGhlaXIaBHlvdXIaB215dm9pY2UqHQoFdm9pY2UVXRTXPxoGdm9pY2VzGgdteXZvaWNlKg8KBGludG8VVEkEQBoCaW4qCAoBYRUAAAAAKgwKBXZpZGVvFb09GEAynAEvZ290bz91cmw9Q0FFU2FRSEVJa1hYbXFqdjJKYVZ5TmVoY21PWktFaXVYZl9aZFVmWmdOdG82Q2RWNVc0dEk4MlkxaXNENjBGYTNnbGhLR2kwekZsUGJQRy1BbFhNU29jc0JGdHZnc0lISDBLYWJNN3JnTS16MHF0Vi04dTlRbUJFTU40QzY1TkR0eEhSTllreHQ3SjI1aWxHY3c6KEFkZCBTb3VuZCB0byA8Yj5WaWRlbzwvYj4gLSBNaW5kVmlkZW8gQUlKAWFKA2NhbkoBaVICaW5SA3RoZVIEeW91ciICEAFIAFgAaAA",
+     "source": "MindVideo AI"
+    },
+    {
+     "position": 3,
+     "title": "How to Convert Audio to Video",
+     "link": "https://soundmadeseen.com/blog/how-to-convert-audio-to-video",
+     "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=CAESeQHEIkXXrdj_90v3NZptPmKiURGcZR4j3WNNt6Ssv4aPpgVVIqnnV88X90eNmIEXjXa1-VKLk93jurbMKpdOTsYWFH6oUzBam-LywlFEtsS8rF5KXQ_AuSN1MQPhFMMa-dek4BR0i0APHYy_2-tQuQBfVlVCgUm_9II&ved=2ahUKEwjA_tO-kZGYAxV-j4kEHQgnKMwQFnoECCYQAQ&uoh=1",
+     "displayed_link": "https://soundmadeseen.com › blog › how-to-convert-aud...",
+     "favicon": "https://serpapi.com/searches/6afd669d8ffa70145db7e301/images/VqjH4OVUvu14WwyHnRRE_s0FCE3pZE93m5cAb_Xi6XA.png",
+     "date": "Mar 3, 2024",
+     "snippet": "Head to the waveform at the top and drag your cursor from one point to another to select the part of the audio you wish to convert to video.",
+     "snippet_highlighted_words": [
+      "Head to the waveform at the top and drag your cursor from one point to another"
+     ],
+     "about_this_result": {
+      "source": {
+       "description": "Head to the waveform at the top and drag your cursor from one point to another to select the part of the audio you wish to convert to video.",
+       "source_info_link": "https://soundmadeseen.com/blog/how-to-convert-audio-to-video",
+       "icon": "https://serpapi.com/searches/6afd669d8ffa70145db7e301/images/VqjH4OVUvu14WwyHnRRE_p_UtUawDRf5X43EaTEpOuFx8Qgy4ZYF6DSe8QtZ5LkO.png"
+      },
+      "languages": [
+       "en"
+      ],
+      "regions": [
+       "US"
+      ]
+     },
+     "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CrEBL2dvdG8_dXJsPUNBRVNlUUhFSWtYWFpadXYxa1VYNld3bDdNZzFIRThVblBTUmlZSk5maXhDc2YtLXB4NTZyMHdBX2FPVHRuS3RnejhsOG9NYkV5Q1k3a2g2QlFCa0s5U2w1S2k0Qk1PYWUwVW9UM3h3MlBzVWRrUy1TdFBFbGNYRUJFNUlNSGRIa3dhY191aEptSHBzdHJhRUZ6OEV4N2QwclpBVnlkZUFUMk13V2tnEgQaAggAGrEFEgAaACIAKgAyBggDEgJ1czoAQgQIARAASgBaAHIAegCCQI0FCAAQABgAIAAqCgoDaG93Fa4eZ0AqCgoDY2FuFQAAAAAqCAoBaRUAAAAAKkgKB2NvbnZlcnQVAAAAABoIY2hhbmdpbmcaCWNvbnZlcnRlZBoJY29udmVydGVyGgpjb252ZXJ0aW5nGgxpdjtwO2NvbnZlcnQqLgoCbXkVYBrCPxoIY2hhbmdpbmcaA3RoZRoFdGhlaXIaBHlvdXIaB215dm9pY2UqHQoFdm9pY2UVIpzUQBoGdm9pY2VzGgdteXZvaWNlKg8KBGludG8VJNOKQBoCaW4qCAoBYRUAAAAAKgwKBXZpZGVvFbuX8j8ysQEvZ290bz91cmw9Q0FFU2VRSEVJa1hYWlp1djFrVVg2V3dsN01nMUhFOFVuUFNSaVlKTmZpeENzZi0tcHg1NnIwd0FfYU9UdG5LdGd6OGw4b01iRXlDWTdraDZCUUJrSzlTbDVLaTRCTU9hZTBVb1QzeHcyUHNVZGtTLVN0UEVsY1hFQkU1SU1IZEhrd2FjX3VoSm1IcHN0cmFFRno4RXg3ZDByWkFWeWRlQVQyTXdXa2c6O0hvdyB0byA8Yj5Db252ZXJ0PC9iPiBBdWRpbyB0byA8Yj5WaWRlbzwvYj4gfCBTb3VuZE1hZGVTZWVuQpMBPGI-SGVhZCB0byB0aGUgd2F2ZWZvcm0gYXQgdGhlIHRvcCBhbmQgZHJhZyB5b3VyIGN1cnNvciBmcm9tIG9uZSBwb2ludCB0byBhbm90aGVyPC9iPiB0byBzZWxlY3QgdGhlIHBhcnQgb2YgdGhlIGF1ZGlvIHlvdSB3aXNoIHRvIGNvbnZlcnQgdG8gdmlkZW8uSgFpSgNjYW5KAWFSBHlvdXJSA3RoZVICaW4iAhABSABYAGgA",
+     "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CrEBL2dvdG8_dXJsPUNBRVNlUUhFSWtYWFpadXYxa1VYNld3bDdNZzFIRThVblBTUmlZSk5maXhDc2YtLXB4NTZyMHdBX2FPVHRuS3RnejhsOG9NYkV5Q1k3a2g2QlFCa0s5U2w1S2k0Qk1PYWUwVW9UM3h3MlBzVWRrUy1TdFBFbGNYRUJFNUlNSGRIa3dhY191aEptSHBzdHJhRUZ6OEV4N2QwclpBVnlkZUFUMk13V2tnEgQaAggAGrEFEgAaACIAKgAyBggDEgJ1czoAQgQIARAASgBaAHIAegCCQI0FCAAQABgAIAAqCgoDaG93Fa4eZ0AqCgoDY2FuFQAAAAAqCAoBaRUAAAAAKkgKB2NvbnZlcnQVAAAAABoIY2hhbmdpbmcaCWNvbnZlcnRlZBoJY29udmVydGVyGgpjb252ZXJ0aW5nGgxpdjtwO2NvbnZlcnQqLgoCbXkVYBrCPxoIY2hhbmdpbmcaA3RoZRoFdGhlaXIaBHlvdXIaB215dm9pY2UqHQoFdm9pY2UVIpzUQBoGdm9pY2VzGgdteXZvaWNlKg8KBGludG8VJNOKQBoCaW4qCAoBYRUAAAAAKgwKBXZpZGVvFbuX8j8ysQEvZ290bz91cmw9Q0FFU2VRSEVJa1hYWlp1djFrVVg2V3dsN01nMUhFOFVuUFNSaVlKTmZpeENzZi0tcHg1NnIwd0FfYU9UdG5LdGd6OGw4b01iRXlDWTdraDZCUUJrSzlTbDVLaTRCTU9hZTBVb1QzeHcyUHNVZGtTLVN0UEVsY1hFQkU1SU1IZEhrd2FjX3VoSm1IcHN0cmFFRno4RXg3ZDByWkFWeWRlQVQyTXdXa2c6O0hvdyB0byA8Yj5Db252ZXJ0PC9iPiBBdWRpbyB0byA8Yj5WaWRlbzwvYj4gfCBTb3VuZE1hZGVTZWVuQpMBPGI-SGVhZCB0byB0aGUgd2F2ZWZvcm0gYXQgdGhlIHRvcCBhbmQgZHJhZyB5b3VyIGN1cnNvciBmcm9tIG9uZSBwb2ludCB0byBhbm90aGVyPC9iPiB0byBzZWxlY3QgdGhlIHBhcnQgb2YgdGhlIGF1ZGlvIHlvdSB3aXNoIHRvIGNvbnZlcnQgdG8gdmlkZW8uSgFpSgNjYW5KAWFSBHlvdXJSA3RoZVICaW4iAhABSABYAGgA",
+     "source": "SoundMadeSeen",
+     "read_more_link": "https://www.google.com/goto?url=CAESxAEBxCJF1xx1nwpsVAkCnaaLSh8borgF38LqHaAhZ4RFuclOh3jIfI9dd4ypB8E3cKsx3x88TLRVVZWwimKTKxot4ReElESESebm8uN8WTLxDU8o8sarkIyml9Gi99mZyagVEmOaz0HBiXbWbbh7FzsBltCLG6WetJ-nJfqtT46UrjUqyyGRA6j_CPeVM1BgNSU_7yuucCKlWKG11112A53Kwm91AqF6vo5mqxFEf7ANF1CNiw5uPAD2H3d_z0Eop0xfcfhV&gsessionid=3-eJ60WTIeLYWxKP2Rkg4nwrsuX87KARG1W1lz9iW53l7nqFyJJTzg"
+    },
+    {
+     "position": 4,
+     "title": "How to convert text to speech in the Clipchamp editor",
+     "link": "https://www.google.com/goto?url=CAESaAHEIkXX7dv0cPyuuDKtNX0KiW06DR_9pT0B2qK6OaYSUalu7BDnR2DbsbfV00SqaLKq4ALN1V3FPmKFFYZwGHjNwGG8etoHZzfGhtkxiCIC5H5QtqgNZEdF7u6i2dhCF7Juv0NqLbb2&gsessionid=3-eJ60WTIeLYWxKP2Rkg4nwrsuX87KARG1W1lz9iW53l7nqFyJJTzg",
+     "displayed_link": "52.5K+ views",
+     "date": "3 years ago",
+     "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRWlc5Af6Cgv3US1Vi2UKmgY1n_Bwgbr7ANR6iJXXtTvDOWXZmEmI3JaA&s",
+     "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8_9hAAAAhUlEQVR4AWNwL_ChCFPHgP8MxqxA7ArEKVBcCcUNIAznI-RdQXrABgAZpv8ZjP6Tg0F6QQbsosCAXSADHmGVVPIC0jKEDHgAMuAbmgRE445D___feYzXIJBeBigH04BVW_9DAcgwqEGYaik2gGIvUByIlEbjDooTEiwps5GRlNmolpkowgBVP9wMSzSKGAAAAABJRU5ErkJggg.png",
+     "snippet": "change your text to artificial voices that sound great to make your videos for YouTube, in case you don't have a microphone or have no way ...",
+     "duration": "3:03",
+     "about_this_result": {
+      "source": {
+       "description": "change your text to artificial voices that sound great to make your videos for YouTube, in case you don't have a microphone or have no way ...",
+       "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8_9hAAAAhUlEQVR4AWNwL_ChCFPHgP8MxqxA7ArEKVBcCcUNIAznI-RdQXrABgAZpv8ZjP6Tg0F6QQbsosCAXSADHmGVVPIC0jKEDHgAMuAbmgRE445D___feYzXIJBeBigH04BVW_9DAcgwqEGYaik2gGIvUByIlEbjDooTEiwps5GRlNmolpkowgBVP9wMSzSKGAAAAABJRU5ErkJggg.png"
+      }
+     },
+     "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CpoBL2dvdG8_dXJsPUNBRVNhQUhFSWtYWDdkdjBjUHl1dURLdE5YMEtpVzA2RFJfOXBUMEIycUs2T2FZU1VhbHU3QkRuUjJEYnNiZlYwMFNxYUxLcTRBTE4xVjNGUG1LRkZZWndHSGpOd0dHOGV0b0haemZHaHRreGlDSUM1SDVRdHFnTlpFZEY3dTZpMmRoQ0Y3SnV2ME5xTGJiMhIWChAKBAgwSAIKBAhISAIKAgg_GgIIABoWEgAaACIAKgAyADoAQgBKAFoAcgB6ACICEAFIAFgAaAA",
+     "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CpoBL2dvdG8_dXJsPUNBRVNhQUhFSWtYWDdkdjBjUHl1dURLdE5YMEtpVzA2RFJfOXBUMEIycUs2T2FZU1VhbHU3QkRuUjJEYnNiZlYwMFNxYUxLcTRBTE4xVjNGUG1LRkZZWndHSGpOd0dHOGV0b0haemZHaHRreGlDSUM1SDVRdHFnTlpFZEY3dTZpMmRoQ0Y3SnV2ME5xTGJiMhIWChAKBAgwSAIKBAhISAIKAgg_GgIIABoWEgAaACIAKgAyADoAQgBKAFoAcgB6ACICEAFIAFgAaAA",
+     "video_link": "https://encrypted-vtbn0.gstatic.com/video?q=tbn:ANd9GcTQym-xXPmyKlN-EPs76TnNmkJRWrVDm3i9NA",
+     "source": "YouTube · Natasha Pierre | Shine With Natasha"
+    },
+    {
+     "position": 5,
+     "title": "Audio to Video",
+     "link": "https://www.google.com/goto?url=CAESYQHEIkXXIRs9IKg1IwePfzcEdTzelFH2v-p6lIq2i_pmT_FZYuRvE8P0Z0BwgBd6OknKwZF8gG1Wes6VbJfSDZcQh2qZpgPTw5QOkFV-8JQcfK3xFkeRHDhZxOHL0Jp23c4",
+     "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=CAESYQHEIkXXdhO09KbgRCBvloYIgqWPDL3H_5HRefOtOWqOJ24MvkATfdpGm43wDw2DOe8VI6Dct7q4akiR_1wFfuoqWa7s9pIRq_7rFOJZ_6H-oonnM0HVYpGgnRlwTbDSbiM&ved=2ahUKEwjA_tO-kZGYAxV-j4kEHQgnKMwQFnoECCQQAQ&uoh=1",
+     "displayed_link": "https://www.vo3ai.com › audio-to-video",
+     "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAwFBMVEVHcEwmlMwgmtwgm90jjMwhneAfmt0UV5wPargObLwPbL0TeMcUT5EgneAfneAgnN8kmtsOabgNbb4Pc8Udl90dmd0fl9oKUJURcMEdlNoajdUcidEPccMTdsQci9MbkdkVgs4PW6ALZbUYidMSe8gQZ7MLZrcLWqMIXawJYa8MYKsHWqcHU5sTecYFUZoGVaASc8EDTZUGTZMDSI0CSpEKU5sNYq8IXakGRooJWqUETJIESI4DRYoPbr0QcsMGUJb-EsdiAAAAQHRSTlMAA0k1B2zSDYrZu3sK7v-rEqv____uWDKW4boX7lw9__kY7v__Iv9B__9y_pvC_v9B_4Xa_01m23nD77ee4-a3fXTbHwAAAQ9JREFUeAHMzVWCwjAQANDBqbcp7lB3d7n_sTa4HmDfTzIO_0in2-vAb_3BcNi9_EZjgqRoeDFgWJbj4VoVkChSjy29IctOpjO4mRO4uujDRXc5wVZruBsjJG62l-9uuMcOFDwcTwgh4Yh_65W030syocCToKrqScMfSpIkGaljeKHphmGYAMpBOiDcp8ArC7NH4MiyoRvqAt7YrufZtC8iz9ONE7ybB0EQ0oTqepaOj7-jozhOUiPAxczswLtOHkdJ4eJiMd724cO8rMwyDtxCcHz4NKprOwhcqxEXI_ii5VUceAi1PvwwqgLXUBEFP-WuZ6ik8jfskor2-ppKprgSjrilhhnuZKVqxkid9AkAkqcd43CLsuIAAAAASUVORK5CYII.png",
+     "about_this_result": {
+      "source": {
+       "source_info_link": "https://www.google.com/goto?url=CAESYQHEIkXXIRs9IKg1IwePfzcEdTzelFH2v-p6lIq2i_pmT_FZYuRvE8P0Z0BwgBd6OknKwZF8gG1Wes6VbJfSDZcQh2qZpgPTw5QOkFV-8JQcfK3xFkeRHDhZxOHL0Jp23c4",
+       "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAwFBMVEVHcEwmlMwgmtwgm90jjMwhneAfmt0UV5wPargObLwPbL0TeMcUT5EgneAfneAgnN8kmtsOabgNbb4Pc8Udl90dmd0fl9oKUJURcMEdlNoajdUcidEPccMTdsQci9MbkdkVgs4PW6ALZbUYidMSe8gQZ7MLZrcLWqMIXawJYa8MYKsHWqcHU5sTecYFUZoGVaASc8EDTZUGTZMDSI0CSpEKU5sNYq8IXakGRooJWqUETJIESI4DRYoPbr0QcsMGUJb-EsdiAAAAQHRSTlMAA0k1B2zSDYrZu3sK7v-rEqv____uWDKW4boX7lw9__kY7v__Iv9B__9y_pvC_v9B_4Xa_01m23nD77ee4-a3fXTbHwAAAQ9JREFUeAHMzVWCwjAQANDBqbcp7lB3d7n_sTa4HmDfTzIO_0in2-vAb_3BcNi9_EZjgqRoeDFgWJbj4VoVkChSjy29IctOpjO4mRO4uujDRXc5wVZruBsjJG62l-9uuMcOFDwcTwgh4Yh_65W030syocCToKrqScMfSpIkGaljeKHphmGYAMpBOiDcp8ArC7NH4MiyoRvqAt7YrufZtC8iz9ONE7ybB0EQ0oTqepaOj7-jozhOUiPAxczswLtOHkdJ4eJiMd724cO8rMwyDtxCcHz4NKprOwhcqxEXI_ii5VUceAi1PvwwqgLXUBEFP-WuZ6ik8jfskor2-ppKprgSjrilhhnuZKVqxkid9AkAkqcd43CLsuIAAAAASUVORK5CYII.png"
+      },
+      "languages": [
+       "en"
+      ],
+      "regions": [
+       "US"
+      ]
+     },
+     "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CpEBL2dvdG8_dXJsPUNBRVNZUUhFSWtYWElSczlJS2cxSXdlUGZ6Y0VkVHplbEZIMnYtcDZsSXEyaV9wbVRfRlpZdVJ2RThQMFowQndnQmQ2T2tuS3daRjhnRzFXZXM2VmJKZlNEWmNRaDJxWnBnUFR3NVFPa0ZWLThKUWNmSzN4RmtlUkhEaFp4T0hMMEpwMjNjNBIEGgIIABrgAxICCAAaACIAKgAyBggDEgJ1czoAQgQIARAASgBaAHIAegCCQLoDCAAQABgAIAAqCgoDaG93FQqI_D8qCgoDY2FuFQAAAAAqCAoBaRUAAAAAKkgKB2NvbnZlcnQVAAAAABoIY2hhbmdpbmcaCWNvbnZlcnRlZBoJY29udmVydGVyGgpjb252ZXJ0aW5nGgxpdjtwO2NvbnZlcnQqLgoCbXkVSS6BPhoIY2hhbmdpbmcaA3RoZRoFdGhlaXIaBHlvdXIaB215dm9pY2UqHQoFdm9pY2UVECYAQBoGdm9pY2VzGgdteXZvaWNlKg8KBGludG8VIHLFPhoCaW4qCAoBYRUAAAAAKgwKBXZpZGVvFa4CxT8ykQEvZ290bz91cmw9Q0FFU1lRSEVJa1hYSVJzOUlLZzFJd2VQZnpjRWRUemVsRkgydi1wNmxJcTJpX3BtVF9GWll1UnZFOFAwWjBCd2dCZDZPa25Ld1pGOGdHMVdlczZWYkpmU0RaY1FoMnFacGdQVHc1UU9rRlYtOEpRY2ZLM3hGa2VSSERoWnhPSEwwSnAyM2M0Oh5BdWRpbyB0byA8Yj5WaWRlbzwvYj4gLSBWTzMgQUlKAWlKA2NhbkoBYVICaW5SA3RoZVIEeW91ciICEAFIAFgAaAA",
+     "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CpEBL2dvdG8_dXJsPUNBRVNZUUhFSWtYWElSczlJS2cxSXdlUGZ6Y0VkVHplbEZIMnYtcDZsSXEyaV9wbVRfRlpZdVJ2RThQMFowQndnQmQ2T2tuS3daRjhnRzFXZXM2VmJKZlNEWmNRaDJxWnBnUFR3NVFPa0ZWLThKUWNmSzN4RmtlUkhEaFp4T0hMMEpwMjNjNBIEGgIIABrgAxICCAAaACIAKgAyBggDEgJ1czoAQgQIARAASgBaAHIAegCCQLoDCAAQABgAIAAqCgoDaG93FQqI_D8qCgoDY2FuFQAAAAAqCAoBaRUAAAAAKkgKB2NvbnZlcnQVAAAAABoIY2hhbmdpbmcaCWNvbnZlcnRlZBoJY29udmVydGVyGgpjb252ZXJ0aW5nGgxpdjtwO2NvbnZlcnQqLgoCbXkVSS6BPhoIY2hhbmdpbmcaA3RoZRoFdGhlaXIaBHlvdXIaB215dm9pY2UqHQoFdm9pY2UVECYAQBoGdm9pY2VzGgdteXZvaWNlKg8KBGludG8VIHLFPhoCaW4qCAoBYRUAAAAAKgwKBXZpZGVvFa4CxT8ykQEvZ290bz91cmw9Q0FFU1lRSEVJa1hYSVJzOUlLZzFJd2VQZnpjRWRUemVsRkgydi1wNmxJcTJpX3BtVF9GWll1UnZFOFAwWjBCd2dCZDZPa25Ld1pGOGdHMVdlczZWYkpmU0RaY1FoMnFacGdQVHc1UU9rRlYtOEpRY2ZLM3hGa2VSSERoWnhPSEwwSnAyM2M0Oh5BdWRpbyB0byA8Yj5WaWRlbzwvYj4gLSBWTzMgQUlKAWlKA2NhbkoBYVICaW5SA3RoZVIEeW91ciICEAFIAFgAaAA",
+     "source": "VO3 AI"
+    },
+    {
+     "position": 6,
+     "title": "How to convert an audio into a video",
+     "link": "https://www.google.com/goto?url=CAESiAEBxCJF1w3LZIWRYb-6CKZw1BlIWbxcMwXncA2Tl6RbU2Wc9yEZ4hvQnbE5pTj-yBcM9gGcXMaGjW52I6J-m3bmxzmbTOIiJDZw-WYlQUwVduhTAo_zpT960CIPqMy4aDKB13XqIxzCR5HeZ7OYnHEAB3Wfv4Sw4l50LFj0HBQ5FW0ZK5bF7NsF",
+     "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=CAESiAEBxCJF1wWwldEBTggsaYn_xfCCbejGchL2U8GRTY9eR-Njno5QDh-p2Jbnjq975hQUYNy_rJsnHTFnpCff1sZ-tYtztwU2RpLHE8U3-PxxSbnh9g4lEoS2T-vQ5CaAzhwTWrPtkIwADguF1iR6v5ePRgnXBSioVwqOwWYCtLL7UDI3cnh0mMvN&ved=2ahUKEwjA_tO-kZGYAxV-j4kEHQgnKMwQFnoECDYQAQ&uoh=1",
+     "displayed_link": "https://www.quora.com › How-do-I-convert-an-audio-t...",
+     "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcBAMAAACAI8KnAAAAMFBMVEVHcEy4Kia5Kie5Kie5Kia5Kie5Kye5Kya5Kia5Kya5Kye5Kye5Kia5Kie5Kye4KybpLYg9AAAAEHRSTlMADBsoY5-1xoDS-f_mdeg3NaD4rAAAALBJREFUeAFjIAIwKhsJIHjMrullIQZwuc7Vu3fvmgGTFwfygPxCqOTs3WCwUwAiuXv3ntirp3fvhkh37d7XyMAg8Xr3CrCxs3cfAdF-u3eCDGdZvbsBxOXYvcsBSInu3iMANvH07kAgpbZ7K8SG6N1JQNJ8914I9_buYjQummI0o9AsgjjjCcwZEEfugToS1QuJKB7cPR_mfaiHP8ADBwyS4EFXDgKN8IA1BgEBAuEPAM0eYq2VgXsvAAAAAElFTkSuQmCC.png",
+     "date": "Jul 29, 2017",
+     "snippet": "If you have a Mac you can easily drag MP3 and image files into an iMovie project and then export the project directly to YouTube.",
+     "snippet_highlighted_words": [
+      "easily drag MP3 and image files into an iMovie project"
+     ],
+     "sitelinks": {
+      "list": [
+       {
+        "title": "How can I convert audio to video for free?",
+        "link": "https://www.google.com/goto?url=CAESfAHEIkXX43YmSB-VDFIDJ8G9aq4mYjsvB9nNkD1d2InYNjmThxNCiuhQnkFYtLlElOBNxsoHBi8qaRJbl-l-yps-a9YeZBMgENgZZdMg-YPFCSOU0o5nDBWBHhF2xHlUD3rAmA-j3PC39vRAUipJlrZBsJmxsoWdFRaSf4I&gsessionid=3-eJ60WTIeLYWxKP2Rkg4nwrsuX87KARG1W1lz9iW53l7nqFyJJTzg",
+        "answer_count": 35,
+        "date": "Nov 19, 2020"
+       },
+       {
+        "title": "How can I convert an audio into a video?",
+        "link": "https://www.google.com/goto?url=CAESegHEIkXXsfslZSTezPhqSO0brvuVC-6Qyv7XrgAdvAUabaJwCrDFGeLrdVJQCFGaaHMOmNEfmafn5hf2XmQjfewaiTqH5NAYq-rNMg5DHqe3pJsCglVMgv0uZtWJ5myraXGavbgV--MhpIdvjrkC3XzwvGFcLy7vKjd8&gsessionid=3-eJ60WTIeLYWxKP2Rkg4nwrsuX87KARG1W1lz9iW53l7nqFyJJTzg",
+        "answer_count": 36,
+        "date": "Jul 29, 2017"
+       }
+      ]
+     },
+     "about_this_result": {
+      "source": {
+       "description": "If you have a Mac you can easily drag MP3 and image files into an iMovie project and then export the project directly to YouTube.",
+       "source_info_link": "https://www.google.com/goto?url=CAESiAEBxCJF1w3LZIWRYb-6CKZw1BlIWbxcMwXncA2Tl6RbU2Wc9yEZ4hvQnbE5pTj-yBcM9gGcXMaGjW52I6J-m3bmxzmbTOIiJDZw-WYlQUwVduhTAo_zpT960CIPqMy4aDKB13XqIxzCR5HeZ7OYnHEAB3Wfv4Sw4l50LFj0HBQ5FW0ZK5bF7NsF",
+       "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcBAMAAACAI8KnAAAAMFBMVEVHcEy4Kia5Kie5Kie5Kia5Kie5Kye5Kya5Kia5Kya5Kye5Kye5Kia5Kie5Kye4KybpLYg9AAAAEHRSTlMADBsoY5-1xoDS-f_mdeg3NaD4rAAAALBJREFUeAFjIAIwKhsJIHjMrullIQZwuc7Vu3fvmgGTFwfygPxCqOTs3WCwUwAiuXv3ntirp3fvhkh37d7XyMAg8Xr3CrCxs3cfAdF-u3eCDGdZvbsBxOXYvcsBSInu3iMANvH07kAgpbZ7K8SG6N1JQNJ8914I9_buYjQummI0o9AsgjjjCcwZEEfugToS1QuJKB7cPR_mfaiHP8ADBwyS4EFXDgKN8IA1BgEBAuEPAM0eYq2VgXsvAAAAAElFTkSuQmCC.png"
+      },
+      "languages": [
+       "en"
+      ],
+      "regions": [
+       "US"
+      ]
+     },
+     "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CsYBL2dvdG8_dXJsPUNBRVNpQUVCeENKRjF3M0xaSVdSWWItNkNLWncxQmxJV2J4Y013WG5jQTJUbDZSYlUyV2M5eUVaNGh2UW5iRTVwVGoteUJjTTlnR2NYTWFHalc1Mkk2Si1tM2JteHptYlRPSWlKRFp3LVdZbFFVd1ZkdWhUQW9fenBUOTYwQ0lQcU15NGFES0IxM1hxSXh6Q1I1SGVaN09ZbkhFQUIzV2Z2NFN3NGw1MExGajBIQlE1RlcwWks1YkY3TnNGEgQaAggAGrwFEgIIABoAIgAqADIGCAESAnVzOgBCBAgBEABKAFoAcgB6AIJAlgUIABAAGAAgACoKCgNob3cVBhWIPyoKCgNjYW4VAAAAACoICgFpFQAAAAAqSAoHY29udmVydBW2QMg_GghjaGFuZ2luZxoJY29udmVydGVkGgljb252ZXJ0ZXIaCmNvbnZlcnRpbmcaDGl2O3A7Y29udmVydCouCgJteRUSAz4_GghjaGFuZ2luZxoDdGhlGgV0aGVpchoEeW91choHbXl2b2ljZSodCgV2b2ljZRUAAAAAGgZ2b2ljZXMaB215dm9pY2UqDwoEaW50bxXCxWhAGgJpbioICgFhFQAAAAAqDAoFdmlkZW8V0Py4QDLGAS9nb3RvP3VybD1DQUVTaUFFQnhDSkYxdzNMWklXUlliLTZDS1p3MUJsSVdieGNNd1huY0EyVGw2UmJVMldjOXlFWjRodlFuYkU1cFRqLXlCY005Z0djWE1hR2pXNTJJNkotbTNibXh6bWJUT0lpSkRady1XWWxRVXdWZHVoVEFvX3pwVDk2MENJUHFNeTRhREtCMTNYcUl4ekNSNUhlWjdPWW5IRUFCM1dmdjRTdzRsNTBMRmowSEJRNUZXMFpLNWJGN05zRjo6SG93IHRvIDxiPmNvbnZlcnQ8L2I-IGFuIGF1ZGlvIDxiPmludG8gYSB2aWRlbzwvYj4gLSBRdW9yYUKIAUlmIHlvdSBoYXZlIGEgTWFjIHlvdSBjYW4gPGI-ZWFzaWx5IGRyYWcgTVAzIGFuZCBpbWFnZSBmaWxlcyBpbnRvIGFuIGlNb3ZpZSBwcm9qZWN0PC9iPiBhbmQgdGhlbiBleHBvcnQgdGhlIHByb2plY3QgZGlyZWN0bHkgdG8gWW91VHViZS5KAWlKA2NhbkoBYVIEeW91clIDdGhlUgJpbiICEAFIAFgAaAA",
+     "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CsYBL2dvdG8_dXJsPUNBRVNpQUVCeENKRjF3M0xaSVdSWWItNkNLWncxQmxJV2J4Y013WG5jQTJUbDZSYlUyV2M5eUVaNGh2UW5iRTVwVGoteUJjTTlnR2NYTWFHalc1Mkk2Si1tM2JteHptYlRPSWlKRFp3LVdZbFFVd1ZkdWhUQW9fenBUOTYwQ0lQcU15NGFES0IxM1hxSXh6Q1I1SGVaN09ZbkhFQUIzV2Z2NFN3NGw1MExGajBIQlE1RlcwWks1YkY3TnNGEgQaAggAGrwFEgIIABoAIgAqADIGCAESAnVzOgBCBAgBEABKAFoAcgB6AIJAlgUIABAAGAAgACoKCgNob3cVBhWIPyoKCgNjYW4VAAAAACoICgFpFQAAAAAqSAoHY29udmVydBW2QMg_GghjaGFuZ2luZxoJY29udmVydGVkGgljb252ZXJ0ZXIaCmNvbnZlcnRpbmcaDGl2O3A7Y29udmVydCouCgJteRUSAz4_GghjaGFuZ2luZxoDdGhlGgV0aGVpchoEeW91choHbXl2b2ljZSodCgV2b2ljZRUAAAAAGgZ2b2ljZXMaB215dm9pY2UqDwoEaW50bxXCxWhAGgJpbioICgFhFQAAAAAqDAoFdmlkZW8V0Py4QDLGAS9nb3RvP3VybD1DQUVTaUFFQnhDSkYxdzNMWklXUlliLTZDS1p3MUJsSVdieGNNd1huY0EyVGw2UmJVMldjOXlFWjRodlFuYkU1cFRqLXlCY005Z0djWE1hR2pXNTJJNkotbTNibXh6bWJUT0lpSkRady1XWWxRVXdWZHVoVEFvX3pwVDk2MENJUHFNeTRhREtCMTNYcUl4ekNSNUhlWjdPWW5IRUFCM1dmdjRTdzRsNTBMRmowSEJRNUZXMFpLNWJGN05zRjo6SG93IHRvIDxiPmNvbnZlcnQ8L2I-IGFuIGF1ZGlvIDxiPmludG8gYSB2aWRlbzwvYj4gLSBRdW9yYUKIAUlmIHlvdSBoYXZlIGEgTWFjIHlvdSBjYW4gPGI-ZWFzaWx5IGRyYWcgTVAzIGFuZCBpbWFnZSBmaWxlcyBpbnRvIGFuIGlNb3ZpZSBwcm9qZWN0PC9iPiBhbmQgdGhlbiBleHBvcnQgdGhlIHByb2plY3QgZGlyZWN0bHkgdG8gWW91VHViZS5KAWlKA2NhbkoBYVIEeW91clIDdGhlUgJpbiICEAFIAFgAaAA",
+     "source": "Quora"
+    },
+    {
+     "position": 7,
+     "title": "FREE AI-Powered Realtime Voice Changer (No Subscriptions!)",
+     "link": "https://www.google.com/goto?url=CAESaAHEIkXXloDRHQDEjPvpqfk1VpfszPgmFlfUstC-13PHkeDMJ0dK98YyLUN-6rF4S6JKJ2lheqjmm5Ail5BQEj2BUt_Afez40_oqoO43sOaSRyC_GIauRz_uvXizxx4YoOE7DSKGdzRO&gsessionid=3-eJ60WTIeLYWxKP2Rkg4nwrsuX87KARG1W1lz9iW53l7nqFyJJTzg",
+     "displayed_link": "11.5K+ views",
+     "date": "1 year ago",
+     "thumbnail": "https://i.ytimg.com/vi/xla1ybCo3C8/mqdefault.jpg?sqp=-oaymwEFCJQBEFM&rs=AMzJL3mmEIrkefz7FprvtJ0GV1Y974kWsg",
+     "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8_9hAAAAhUlEQVR4AWNwL_ChCFPHgP8MxqxA7ArEKVBcCcUNIAznI-RdQXrABgAZpv8ZjP6Tg0F6QQbsosCAXSADHmGVVPIC0jKEDHgAMuAbmgRE445D___feYzXIJBeBigH04BVW_9DAcgwqEGYaik2gGIvUByIlEbjDooTEiwps5GRlNmolpkowgBVP9wMSzSKGAAAAABJRU5ErkJggg.png",
+     "snippet": "Discover how to morph your voice live during calls, gaming, or streaming — using 100% free AI tools! No subscriptions, no delays, and no ...",
+     "duration": "10:03",
+     "about_this_result": {
+      "source": {
+       "description": "Discover how to morph your voice live during calls, gaming, or streaming — using 100% free AI tools! No subscriptions, no delays, and no ...",
+       "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8_9hAAAAhUlEQVR4AWNwL_ChCFPHgP8MxqxA7ArEKVBcCcUNIAznI-RdQXrABgAZpv8ZjP6Tg0F6QQbsosCAXSADHmGVVPIC0jKEDHgAMuAbmgRE445D___feYzXIJBeBigH04BVW_9DAcgwqEGYaik2gGIvUByIlEbjDooTEiwps5GRlNmolpkowgBVP9wMSzSKGAAAAABJRU5ErkJggg.png"
+      }
+     },
+     "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CpoBL2dvdG8_dXJsPUNBRVNhQUhFSWtYWGxvRFJIUURFalB2cHFmazFWcGZzelBnbUZsZlVzdEMtMTNQSGtlRE1KMGRLOThZeUxVTi02ckY0UzZKS0oybGhlcWptbTVBaWw1QlFFajJCVXRfQWZlejQwX29xb080M3NPYVNSeUNfR0lhdVJ6X3V2WGl6eHg0WW9PRTdEU0tHZHpSTxIWChAKBAgwSAIKBAhISAIKAgg_GgIIABoWEgAaACIAKgAyADoAQgBKAFoAcgB6ACICEAFIAFgAaAA",
+     "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CpoBL2dvdG8_dXJsPUNBRVNhQUhFSWtYWGxvRFJIUURFalB2cHFmazFWcGZzelBnbUZsZlVzdEMtMTNQSGtlRE1KMGRLOThZeUxVTi02ckY0UzZKS0oybGhlcWptbTVBaWw1QlFFajJCVXRfQWZlejQwX29xb080M3NPYVNSeUNfR0lhdVJ6X3V2WGl6eHg0WW9PRTdEU0tHZHpSTxIWChAKBAgwSAIKBAhISAIKAgg_GgIIABoWEgAaACIAKgAyADoAQgBKAFoAcgB6ACICEAFIAFgAaAA",
+     "source": "YouTube · VEED STUDIO"
+    },
+    {
+     "position": 8,
+     "title": "How to Add Voice & Sound to AI Videos (No Editing Skills ...",
+     "link": "https://www.google.com/goto?url=CAESeAHEIkXXRslLcFuAWcgE163FQZ5MqAZEYJdyanCZiY4VqRRAQlt9Vpl_lBg1po_O7guIVu6qszAdAi6jkOsRqWeG5N92fqQsonKk05EKmbWvZpBUclZXLRpJCIgYy6d34Zx3nROrvJaokGezB50cAGiDmfpZDalmmg",
+     "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=CAESeAHEIkXXz8Uf9T7l1FmpnCuz7VLUfWPAJ2crcItYGyvgHMTPmFeqelRdxyya3AxZYMq6ZKNMMH6v-89Kl9fiSny3cGiXtaWrDZGXKZwwY1i22aQBXj0y3khF3HqYDcfzt9PGtfEksdTRP88DqPqufcL4xV49vHKyXQ&ved=2ahUKEwjA_tO-kZGYAxV-j4kEHQgnKMwQFnoECCcQAQ&uoh=1",
+     "displayed_link": "https://aivideobootcamp.com › Blog",
+     "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAw1BMVEVHcEzxsz30ix31XQL5zUz3uz_3wET7dQr5bwf8cgf4zUzzvUP0uUD0rzj5qjL5myj7eQ35ZgD4YQDzykz0wkbztT30qDP1oS32mij6liP5dg32YAD0WgHxUwL2v0P1yEr2kiH3ihz4hxnuVALsSATqRwT1zk_3ghb3eRDpTATkRAXfPAblPAflRwH7kyDuTQPocwzoRQXgPAf7rDPmPgb2zk71wkXzVQL41VL4XQH8kR_8awP2y0r6v0H6tjv7pzDYnisM7AQDAAAAQXRSTlMAGh031MlkIP-npv___79v5P-5b______-wLn__71C_v_-uv_NUxL______8MQ4e8GiJShof6ajr-DoeIo1OLiBaFsGYcAAAESSURBVHgBfNEDEsNAAEDRrW0bsW3e_1TdWJP-QfCCBfhfJz_r9hrYHwxTH40ndZ7O5ovlqgtg6_FmW-Xd_rA4ns4X6Nfx5nZ_lPn5ivH9_nzXESIIiuWI7-dQz-fPhyATpOiC-7Pk1QgjhUgzLJeNKEcyQYpmGDYb0Rziif9-r9frdrt9PASIDJaOKHp1JYI8ToIqJyOKUAGVJIZR0xHB8T6ryNEZTvfzeQ0BmuHuNWvHpzabtSL-2jeRhpiOaN-O09cf3Gmvdnw2kBNyxLWXXkUDoaTs3HzthyUSrTtFYSD_7n42UBTFhk0mE-eGIA-QN3zVdvzBgSJX9_wgCHieX68dZ4uFoFIYJf4GAUAOAyEAAN47KBz2QgQGAAAAAElFTkSuQmCC.png",
+     "date": "Feb 22, 2026",
+     "snippet": "Step-by-step guide to adding voiceover, music, and sound effects to AI videos using ElevenLabs, CapCut, and free tools.",
+     "snippet_highlighted_words": [
+      "adding voiceover, music, and sound effects to AI videos"
+     ],
+     "about_this_result": {
+      "source": {
+       "description": "Step-by-step guide to adding voiceover, music, and sound effects to AI videos using ElevenLabs, CapCut, and free tools.",
+       "source_info_link": "https://www.google.com/goto?url=CAESeAHEIkXXRslLcFuAWcgE163FQZ5MqAZEYJdyanCZiY4VqRRAQlt9Vpl_lBg1po_O7guIVu6qszAdAi6jkOsRqWeG5N92fqQsonKk05EKmbWvZpBUclZXLRpJCIgYy6d34Zx3nROrvJaokGezB50cAGiDmfpZDalmmg",
+       "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAw1BMVEVHcEzxsz30ix31XQL5zUz3uz_3wET7dQr5bwf8cgf4zUzzvUP0uUD0rzj5qjL5myj7eQ35ZgD4YQDzykz0wkbztT30qDP1oS32mij6liP5dg32YAD0WgHxUwL2v0P1yEr2kiH3ihz4hxnuVALsSATqRwT1zk_3ghb3eRDpTATkRAXfPAblPAflRwH7kyDuTQPocwzoRQXgPAf7rDPmPgb2zk71wkXzVQL41VL4XQH8kR_8awP2y0r6v0H6tjv7pzDYnisM7AQDAAAAQXRSTlMAGh031MlkIP-npv___79v5P-5b______-wLn__71C_v_-uv_NUxL______8MQ4e8GiJShof6ajr-DoeIo1OLiBaFsGYcAAAESSURBVHgBfNEDEsNAAEDRrW0bsW3e_1TdWJP-QfCCBfhfJz_r9hrYHwxTH40ndZ7O5ovlqgtg6_FmW-Xd_rA4ns4X6Nfx5nZ_lPn5ivH9_nzXESIIiuWI7-dQz-fPhyATpOiC-7Pk1QgjhUgzLJeNKEcyQYpmGDYb0Rziif9-r9frdrt9PASIDJaOKHp1JYI8ToIqJyOKUAGVJIZR0xHB8T6ryNEZTvfzeQ0BmuHuNWvHpzabtSL-2jeRhpiOaN-O09cf3Gmvdnw2kBNyxLWXXkUDoaTs3HzthyUSrTtFYSD_7n42UBTFhk0mE-eGIA-QN3zVdvzBgSJX9_wgCHieX68dZ4uFoFIYJf4GAUAOAyEAAN47KBz2QgQGAAAAAElFTkSuQmCC.png"
+      },
+      "languages": [
+       "en"
+      ],
+      "regions": [
+       "US"
+      ]
+     },
+     "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CrABL2dvdG8_dXJsPUNBRVNlQUhFSWtYWFJzbExjRnVBV2NnRTE2M0ZRWjVNcUFaRVlKZHlhbkNaaVk0VnFSUkFRbHQ5VnBsX2xCZzFwb19PN2d1SVZ1NnFzekFkQWk2amtPc1JxV2VHNU45MmZxUXNvbktrMDVFS21iV3ZacEJVY2xaWExScEpDSWdZeTZkMzRaeDNuUk9ydkphb2tHZXpCNTBjQUdpRG1mcFpEYWxtbWcSBBoCCAAapgUSABoAIgAqADIGCAMSAnVzOgBCBAgBEABKAFoAcgB6AIJAggUIABAAGAAgACoKCgNob3cVfViRPyoKCgNjYW4VAAAAACoICgFpFQAAAAAqSAoHY29udmVydBVapIk_GghjaGFuZ2luZxoJY29udmVydGVkGgljb252ZXJ0ZXIaCmNvbnZlcnRpbmcaDGl2O3A7Y29udmVydCouCgJteRXTSg4_GghjaGFuZ2luZxoDdGhlGgV0aGVpchoEeW91choHbXl2b2ljZSodCgV2b2ljZRXDdcJAGgZ2b2ljZXMaB215dm9pY2UqDwoEaW50bxXJPa4_GgJpbioICgFhFQAAAAAqDAoFdmlkZW8VKmLLQDKwAS9nb3RvP3VybD1DQUVTZUFIRUlrWFhSc2xMY0Z1QVdjZ0UxNjNGUVo1TXFBWkVZSmR5YW5DWmlZNFZxUlJBUWx0OVZwbF9sQmcxcG9fTzdndUlWdTZxc3pBZEFpNmprT3NScVdlRzVOOTJmcVFzb25LazA1RUttYld2WnBCVWNsWlhMUnBKQ0lnWXk2ZDM0WngzblJPcnZKYW9rR2V6QjUwY0FHaURtZnBaRGFsbW1nOkdIb3cgdG8gQWRkIDxiPlZvaWNlPC9iPiAmYW1wOyBTb3VuZCB0byBBSSBWaWRlb3MgKE5vIEVkaXRpbmcgU2tpbGxzIC4uLkJ-U3RlcC1ieS1zdGVwIGd1aWRlIHRvIDxiPmFkZGluZyB2b2ljZW92ZXIsIG11c2ljLCBhbmQgc291bmQgZWZmZWN0cyB0byBBSSB2aWRlb3M8L2I-IHVzaW5nIEVsZXZlbkxhYnMsIENhcEN1dCwgYW5kIGZyZWUgdG9vbHMuSgFhSgNjYW5KAWlSAmluUgN0aGVSBHlvdXIiAhABSABYAGgA",
+     "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CrABL2dvdG8_dXJsPUNBRVNlQUhFSWtYWFJzbExjRnVBV2NnRTE2M0ZRWjVNcUFaRVlKZHlhbkNaaVk0VnFSUkFRbHQ5VnBsX2xCZzFwb19PN2d1SVZ1NnFzekFkQWk2amtPc1JxV2VHNU45MmZxUXNvbktrMDVFS21iV3ZacEJVY2xaWExScEpDSWdZeTZkMzRaeDNuUk9ydkphb2tHZXpCNTBjQUdpRG1mcFpEYWxtbWcSBBoCCAAapgUSABoAIgAqADIGCAMSAnVzOgBCBAgBEABKAFoAcgB6AIJAggUIABAAGAAgACoKCgNob3cVfViRPyoKCgNjYW4VAAAAACoICgFpFQAAAAAqSAoHY29udmVydBVapIk_GghjaGFuZ2luZxoJY29udmVydGVkGgljb252ZXJ0ZXIaCmNvbnZlcnRpbmcaDGl2O3A7Y29udmVydCouCgJteRXTSg4_GghjaGFuZ2luZxoDdGhlGgV0aGVpchoEeW91choHbXl2b2ljZSodCgV2b2ljZRXDdcJAGgZ2b2ljZXMaB215dm9pY2UqDwoEaW50bxXJPa4_GgJpbioICgFhFQAAAAAqDAoFdmlkZW8VKmLLQDKwAS9nb3RvP3VybD1DQUVTZUFIRUlrWFhSc2xMY0Z1QVdjZ0UxNjNGUVo1TXFBWkVZSmR5YW5DWmlZNFZxUlJBUWx0OVZwbF9sQmcxcG9fTzdndUlWdTZxc3pBZEFpNmprT3NScVdlRzVOOTJmcVFzb25LazA1RUttYld2WnBCVWNsWlhMUnBKQ0lnWXk2ZDM0WngzblJPcnZKYW9rR2V6QjUwY0FHaURtZnBaRGFsbW1nOkdIb3cgdG8gQWRkIDxiPlZvaWNlPC9iPiAmYW1wOyBTb3VuZCB0byBBSSBWaWRlb3MgKE5vIEVkaXRpbmcgU2tpbGxzIC4uLkJ-U3RlcC1ieS1zdGVwIGd1aWRlIHRvIDxiPmFkZGluZyB2b2ljZW92ZXIsIG11c2ljLCBhbmQgc291bmQgZWZmZWN0cyB0byBBSSB2aWRlb3M8L2I-IHVzaW5nIEVsZXZlbkxhYnMsIENhcEN1dCwgYW5kIGZyZWUgdG9vbHMuSgFhSgNjYW5KAWlSAmluUgN0aGVSBHlvdXIiAhABSABYAGgA",
+     "source": "AI Video Bootcamp"
+    }
+   ],
+   "pagination": {
+    "current": 1,
+    "next": "https://www.google.com/search?q=How+can+I+convert+my+voice+into+a+video?&sca_esv=ed9548b45829def7&gl=us&hl=en&sxsrf=AKL5yDgyxk3V9XT7875-ht43TMP24f9ZjQ:1794991786891&ei=qmb9asCBNv6eptQPiM6g4Qw&start=10&sa=N&sstk=AYl2yk8gV6_-4ZSgNdYqw1AU3UbPrDQwsASBer_K7vGsCzoLY991bH8eeQuJ28v04TbB06EWmTwNGQboc0tRDfXybctvW3da1GQSHg&ved=2ahUKEwjA_tO-kZGYAxV-j4kEHQgnKMwQ8NMDegQIPBAW",
+    "other_pages": {
+     "2": "https://www.google.com/search?q=How+can+I+convert+my+voice+into+a+video?&sca_esv=ed9548b45829def7&gl=us&hl=en&sxsrf=AKL5yDgyxk3V9XT7875-ht43TMP24f9ZjQ:1794991786891&ei=qmb9asCBNv6eptQPiM6g4Qw&start=10&sa=N&sstk=AYl2yk8gV6_-4ZSgNdYqw1AU3UbPrDQwsASBer_K7vGsCzoLY991bH8eeQuJ28v04TbB06EWmTwNGQboc0tRDfXybctvW3da1GQSHg&ved=2ahUKEwjA_tO-kZGYAxV-j4kEHQgnKMwQ8tMDegQIPBAE",
+     "3": "https://www.google.com/search?q=How+can+I+convert+my+voice+into+a+video?&sca_esv=ed9548b45829def7&gl=us&hl=en&sxsrf=AKL5yDgyxk3V9XT7875-ht43TMP24f9ZjQ:1794991786891&ei=qmb9asCBNv6eptQPiM6g4Qw&start=20&sa=N&sstk=AYl2yk8gV6_-4ZSgNdYqw1AU3UbPrDQwsASBer_K7vGsCzoLY991bH8eeQuJ28v04TbB06EWmTwNGQboc0tRDfXybctvW3da1GQSHg&ved=2ahUKEwjA_tO-kZGYAxV-j4kEHQgnKMwQ8tMDegQIPBAG",
+     "4": "https://www.google.com/search?q=How+can+I+convert+my+voice+into+a+video?&sca_esv=ed9548b45829def7&gl=us&hl=en&sxsrf=AKL5yDgyxk3V9XT7875-ht43TMP24f9ZjQ:1794991786891&ei=qmb9asCBNv6eptQPiM6g4Qw&start=30&sa=N&sstk=AYl2yk8gV6_-4ZSgNdYqw1AU3UbPrDQwsASBer_K7vGsCzoLY991bH8eeQuJ28v04TbB06EWmTwNGQboc0tRDfXybctvW3da1GQSHg&ved=2ahUKEwjA_tO-kZGYAxV-j4kEHQgnKMwQ8tMDegQIPBAI",
+     "5": "https://www.google.com/search?q=How+can+I+convert+my+voice+into+a+video?&sca_esv=ed9548b45829def7&gl=us&hl=en&sxsrf=AKL5yDgyxk3V9XT7875-ht43TMP24f9ZjQ:1794991786891&ei=qmb9asCBNv6eptQPiM6g4Qw&start=40&sa=N&sstk=AYl2yk8gV6_-4ZSgNdYqw1AU3UbPrDQwsASBer_K7vGsCzoLY991bH8eeQuJ28v04TbB06EWmTwNGQboc0tRDfXybctvW3da1GQSHg&ved=2ahUKEwjA_tO-kZGYAxV-j4kEHQgnKMwQ8tMDegQIPBAK",
+     "6": "https://www.google.com/search?q=How+can+I+convert+my+voice+into+a+video?&sca_esv=ed9548b45829def7&gl=us&hl=en&sxsrf=AKL5yDgyxk3V9XT7875-ht43TMP24f9ZjQ:1794991786891&ei=qmb9asCBNv6eptQPiM6g4Qw&start=50&sa=N&sstk=AYl2yk8gV6_-4ZSgNdYqw1AU3UbPrDQwsASBer_K7vGsCzoLY991bH8eeQuJ28v04TbB06EWmTwNGQboc0tRDfXybctvW3da1GQSHg&ved=2ahUKEwjA_tO-kZGYAxV-j4kEHQgnKMwQ8tMDegQIPBAM",
+     "7": "https://www.google.com/search?q=How+can+I+convert+my+voice+into+a+video?&sca_esv=ed9548b45829def7&gl=us&hl=en&sxsrf=AKL5yDgyxk3V9XT7875-ht43TMP24f9ZjQ:1794991786891&ei=qmb9asCBNv6eptQPiM6g4Qw&start=60&sa=N&sstk=AYl2yk8gV6_-4ZSgNdYqw1AU3UbPrDQwsASBer_K7vGsCzoLY991bH8eeQuJ28v04TbB06EWmTwNGQboc0tRDfXybctvW3da1GQSHg&ved=2ahUKEwjA_tO-kZGYAxV-j4kEHQgnKMwQ8tMDegQIPBAO",
+     "8": "https://www.google.com/search?q=How+can+I+convert+my+voice+into+a+video?&sca_esv=ed9548b45829def7&gl=us&hl=en&sxsrf=AKL5yDgyxk3V9XT7875-ht43TMP24f9ZjQ:1794991786891&ei=qmb9asCBNv6eptQPiM6g4Qw&start=70&sa=N&sstk=AYl2yk8gV6_-4ZSgNdYqw1AU3UbPrDQwsASBer_K7vGsCzoLY991bH8eeQuJ28v04TbB06EWmTwNGQboc0tRDfXybctvW3da1GQSHg&ved=2ahUKEwjA_tO-kZGYAxV-j4kEHQgnKMwQ8tMDegQIPBAQ",
+     "9": "https://www.google.com/search?q=How+can+I+convert+my+voice+into+a+video?&sca_esv=ed9548b45829def7&gl=us&hl=en&sxsrf=AKL5yDgyxk3V9XT7875-ht43TMP24f9ZjQ:1794991786891&ei=qmb9asCBNv6eptQPiM6g4Qw&start=80&sa=N&sstk=AYl2yk8gV6_-4ZSgNdYqw1AU3UbPrDQwsASBer_K7vGsCzoLY991bH8eeQuJ28v04TbB06EWmTwNGQboc0tRDfXybctvW3da1GQSHg&ved=2ahUKEwjA_tO-kZGYAxV-j4kEHQgnKMwQ8tMDegQIPBAS",
+     "10": "https://www.google.com/search?q=How+can+I+convert+my+voice+into+a+video?&sca_esv=ed9548b45829def7&gl=us&hl=en&sxsrf=AKL5yDgyxk3V9XT7875-ht43TMP24f9ZjQ:1794991786891&ei=qmb9asCBNv6eptQPiM6g4Qw&start=90&sa=N&sstk=AYl2yk8gV6_-4ZSgNdYqw1AU3UbPrDQwsASBer_K7vGsCzoLY991bH8eeQuJ28v04TbB06EWmTwNGQboc0tRDfXybctvW3da1GQSHg&ved=2ahUKEwjA_tO-kZGYAxV-j4kEHQgnKMwQ8tMDegQIPBAU"
+    }
+   },
+   "serpapi_pagination": {
+    "current": 1,
+    "next_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=United+States&q=How+can+I+convert+my+voice+into+a+video%3F&start=10",
+    "next": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=United+States&q=How+can+I+convert+my+voice+into+a+video%3F&start=10",
+    "other_pages": {
+     "2": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=United+States&q=How+can+I+convert+my+voice+into+a+video%3F&start=10",
+     "3": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=United+States&q=How+can+I+convert+my+voice+into+a+video%3F&start=20",
+     "4": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=United+States&q=How+can+I+convert+my+voice+into+a+video%3F&start=30",
+     "5": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=United+States&q=How+can+I+convert+my+voice+into+a+video%3F&start=40",
+     "6": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=United+States&q=How+can+I+convert+my+voice+into+a+video%3F&start=50",
+     "7": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=United+States&q=How+can+I+convert+my+voice+into+a+video%3F&start=60",
+     "8": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=United+States&q=How+can+I+convert+my+voice+into+a+video%3F&start=70",
+     "9": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=United+States&q=How+can+I+convert+my+voice+into+a+video%3F&start=80",
+     "10": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=United+States&q=How+can+I+convert+my+voice+into+a+video%3F&start=90"
+    }
+   }
+  },
+  "ai_overview_followup": {
+   "search_metadata": {
+    "id": "6afd66ad85f8c63888caf7b5",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/PEyVcxNJQ6KaU3gb5NdZqxb4JzKSeMgo8ny1zCFfcnA/6afd66ad85f8c63888caf7b5.json",
+    "markdown_endpoint": "https://serpapi.com/searches/PEyVcxNJQ6KaU3gb5NdZqxb4JzKSeMgo8ny1zCFfcnA/6afd66ad85f8c63888caf7b5.md",
+    "created_at": "2026-11-18 08:49:49 UTC",
+    "processed_at": "2026-11-18 08:49:49 UTC",
+    "google_ai_overview_url": "https://www.google.com/async/folsrch?sourceid=chrome&gl=us&source=chrome.ob&hl=en&yv=3&cs=0&ei=qmb9asCBNv6eptQPiM6g4Qw&async=_basejs:/xjs/_/js/k%3Dxjs.s.en.nZvV8va9Pa8.2023.O/am%3DAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQIBIAAAIAFAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEAACAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQgAAIAEgAAAAAAAAAAAAAAEEAAAAAACAAAAAAAAAAYAACAAAACgAgAAAAABQAAAAAAAAAAAAAAAAAAAAAAAAEgAAEAABABAgAAACAAAMA_jPkGAAANAAAAAAAAChAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAIQAAAAAAAAAAgAUAAAAAIIAAAAACQIAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAIAAAAAAABQAAAAAAAIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAAAAAAgAAABQAAAAAAAAQAAAAAAAAAAAAAIAAAAAAAAAAAAAAAAAAAAAABAGAAAAAAAAAAAAoAAQ-AEAAAQAAAAAAEAAAAAAAAAAAAAAACAAEAAAAAAAAAAEAACgAAAAAByAxwMMERQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABAAAhgDiQBASAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACo6ClbAwAC/dg%3D0/br%3D1/ichc%3D1/rs%3DACT90oHt4W6FtGJnLzhvFS_aRSbJXJFHTw/cb%3Dloaded_h_0?cb%3D121509378,_basecss:/xjs/_/ss/k%3Dxjs.s.aJ_t44zsSio.L.B1.O/am%3DCAAAAAAAAAAAAAABAAAAAAAAAAAAgAABRAAAAAAAAAAAAAAAAAAAAIQAQAAAAAIAAAAAAAAAAAAAACAAAAAAAACASAAgAAAAAAAAAAAAAAgAAAAAAAAAAARBAAAAAAAAAAAAKAAAAAAAEAKgAREAQAAAAAAAAAAAAAAUegAAAKAAAAAAAADAAwwAvIIBAAAAAAAAAACAAAAAAAAAEAAAEgAAAAAAAAAAAAAAEEAAAAAAAAAAAAAAAAAAAACAAAACgAIAAABAgAIAABAAAAAAQAAAAAAAAAAAAAEGABEgAAAAAAAAACAAAAAAAAAAAAAOAAAAAAAAAAAAAAAAAAAAACIAAACAAAAAAAAAAAAEAIIDAAAAAAAIBgAAAAAAAwAAAAQCAIAAAAAAAAAAAAAAAAAiAYgAAIAAAAAAAIABAAAAAAAAAAAAEAQAIRQCAAQABQABV4QCAAAAAHAAAAAEAAAAAADQIASIAAIAAAAAAEAAAAAAAAAAAIAQAAAAAAgAAAAAAAAAAAAAQQAAAAAAAAAABFCAAAQAjEACAElxAgREAAACAAAEAAAEEBQAAAAAoACBAAAAAAAAEAAAAEAEAAAAAAAAAAAAAAAAAAAAAABYAIAFBAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAFAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACA/br%3D1/cb%3Dloaded_h_0/rs%3DACT90oG8pS4QImA26BRKetVpmr3b19tNUw?cb%3D121509378,_basecomb:/xjs/_/js/k%3Dxjs.s.en.nZvV8va9Pa8.2023.O/ck%3Dxjs.s.aJ_t44zsSio.L.B1.O/am%3DCAAAAAAAAAAAAAABAAAAAAAAAAAAgAABRAAAAAAAAAAAAAAAAAAAAIQAQAAAAAIAAAAAAAAAAAAAACAAAAAAAACASAAgAAAAAAAAAAAAAAgAAAAAAAAAAARBAAAAAQIBIAAAKAFAAAAAEAKgAREAQAAAAAAAAAAAAAAUegACAKAAAAAAAADAAwwAvIIBAAAAAAAAAACAAAAAAAQgEAIAEgAAAAAAAAAAAAAAEEAAAAAACAAAAAAAAAAYAACAAAACgAoAAABAhQIAABAAAAAAQAAAAAAAAAAAAAEmABEgABABAgAAACAAAMA_jPkGAAAPAAAAAAAAChAAAAAAAAAAACIAAACAAAAAAAAAAAAEIYIDAAAAAAAIhgUAAAAAI4AAAAQCQIAABAAAAAAAAAAAAAAiAYgAAIAAAAAAAIABAAAAAAAAAAAAEAQAIRQCAAQABQABV4QCAIAAAHAAAAAEAAAAAADQIASIAAIAAAAAAFAAAAAAAAAAAIAQAAAAAAgAAABQAAAAAAAAQQAAAAAAAAAABFKAAAQAjEACAElxAgREAAACABAGAAAEEBQAAAAAoACR-AEAAAQAEAAAAEAEAAAAAAAAAAAAACAAEAAAAABYAIAFBACgAAAAAByAxwMMERQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABAAAhgDiQFASAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACo6ClbAwAC/d%3D1/ed%3D1/dg%3D0/br%3D1/ujg%3D1/ichc%3D1/rs%3DACT90oFJV1560x-15VfTx2K2l5WYWpVjwg/cb%3Dloaded_h_0?cb%3D121509378,_fmt:madl,_id:B2Jtyd,_mado:ed&q=How+can+I+convert+my+voice+into+a+video?&mlro=0a52o3ICOojd6UX4zB7psmemOwPuSFSvnHtsGQw7-VKhe1W0tEX05-LZ_-jtEsUjPntZtYTRLKcZLa4dC-OsmO6uPJxh1rqALPdwTaUkj5MRgW2N5YCrn3ala6_qVgxgB7Jzk0PA&mlros=nHdrfu0yxs8&madse=1&mrc=CAA4gANQAWAAaABwAJgBAKABRqgBALABAboBAQHYAQDgAQDoAQA&sca_esv=ed9548b45829def7&mgtyp=90&snr=1",
+    "raw_html_file": "https://serpapi.com/searches/PEyVcxNJQ6KaU3gb5NdZqxb4JzKSeMgo8ny1zCFfcnA/6afd66ad85f8c63888caf7b5.html",
+    "total_time_taken": 3.12
+   },
+   "search_parameters": {
+    "engine": "google_ai_overview",
+    "page_token": "gnUP1niczVXNcqpIFH6BeY1hY1RQNJoqJtUQVNREwagxGwqhbTBAGxpFs5z3mN2s5mHuA9x3mappQA1amHudzUxbcujm9Hf6_Hx9fv_Tdfy377_8ZofhityVy1EUlRDGyIUlE3tlg-x8s7zALglM-57gdWBCxxJMO8AeZJArrAmTru7XSnjO2K4AfWa3EaqMSQSWgY7w7s2bBpHEp00drkJ16DzWEa9GTIIv6HODwCU1v12Ssl6mj7dfqw90UiIl6Jf8182ksTGaQ6NRqrCVamlQNjyqAP7LoSqiQoUCWl-qyQBIPwmIYjQZne2XU5kBme1nEgKpsqhetI6SE4j0h_Ygj0BfDt_a9O3poCXZX59MyeAjME7XlHSrqsTw1w1lL4_nVi5pHhTzFlEWAZyG4AKgCNrZKabbinF8DrvlM33pZElOQp7g7MA2enyUtYuBzxzcRg-OKoLRD1RTg7guuXMQAalsIVrhbHkeUMGVHdM2k5eAxIUvPTdZ3An5ab0Vtrt-_8PetEa6oY3m3Zduq_Mclc051XOxYUFLt3X2PplzFa7GNqu3jZuEcSY5Uo5kKWd09ZDnP8jIwaV-SeQOfDsr5JOs0MCIWp5LtHjSKJ3lRPp8GQFwVvXZqXZip7eXMughoMlneQdjiDJKgF4RUQQ2ipLB-PQizu0lvuUcliY_9iGm0mfRn9qX20DMIJ4GbJCHDCTlXFGm5DrcbYp4QIsSa1JOaTtghj7Dq5zmJY6QotF9VFK2iBNeTY119p-T8UBpPFKOINkYKAcXTwOlZhwXWzGkCpYydUR2twBp8t6pJMTynqYYSMezyekjN9oUcRZfrNfeK5nx9aV8HBI4EOyML1metRurEa8qHqjURa0Hw8nKC6pzrhk-jaN8XmFvfkUvM__nzNt3ut4-qF8wT_o55qlIvrrT0buaum2rF5nnJczL73TD4wmynS6Hecrsk3k22nc6PrGW1-muZ16s-xXzsnV7wrxMpzthXg_kMi_tdFnmaYdOl8u8Y6c7MO9fd7rW9Z0uISBMxWnbWy_RxfbX6k64Wp3dFrnaZPG8rfQqbm06m64mywj9sP0tvPDOMyz3RnesO7HSDXfWjU4X8B20mHehg6OCafgFpWBifwODsODtChvsmLDg-CEuGIWNY0F8z3hugAXWqFVwVZEGeGnVxy_8h3i7Ih70BtFwPWqNNn4nJG01ui1Oejbkpmwov7C1Yv9VLy5DmYyXQz98DWfPWr9nvvYN3pKKA-IN6uthd2tzwTvoD63o2Ri_LWuPGppWnmozKfCrhmvU9fcJ2iLxtvvxxg5Bchoi-B0rWKzZ3ZY0GOoSgQLHeIEp0BzzCDypYAqAAcQIdJFICStq71T2aQbnWARqZwbUB0T_mNYKQ0xDh2QjQKtZ4xtzvtaoNC24uGU8FO5WQpNliB8I3F9mAI2QxtoIvy3_XvzxDwBtfyk"
+   },
+   "ai_overview": {
+    "text_blocks": [
+     {
+      "type": "paragraph",
+      "snippet": "You can convert your voice into a video by combining your audio recording with visual elements, stock footage, or AI-generated talking-head animations. Depending on what kind of video you want to make, here are the best methods:",
+      "snippet_highlighted_words": [
+       "combining your audio recording with visual elements, stock footage, or AI-generated talking-head animations"
+      ]
+     },
+     {
+      "type": "heading",
+      "snippet": "1. Turn Audio Directly into a Visual Video (AI Tools)"
+     },
+     {
+      "type": "paragraph",
+      "snippet": "If you have an MP3, WAV, or voice recording and want an automated video with matching visuals or captions:"
+     },
+     {
+      "type": "list",
+      "list": [
+       {
+        "snippet": "Medeo: Upload your voice recording to and the AI automatically generates matching visual scenes, motion, and time-synced subtitles.",
+        "snippet_links": [
+         {
+          "link": "https://www.medeo.app/features/audio-to-video"
+         }
+        ],
+        "reference_indexes": [
+         0
+        ]
+       },
+       {
+        "snippet": "CapCut: Import your video or background images alongside your voice recording into , drag them onto the timeline, align them, and export.",
+        "snippet_links": [
+         {
+          "link": "https://www.capcut.com"
+         }
+        ],
+        "reference_indexes": [
+         1
+        ]
+       }
+      ]
+     },
+     {
+      "type": "heading",
+      "snippet": "2. Create an AI Talking-Head Video with Your Voice"
+     },
+     {
+      "type": "paragraph",
+      "snippet": "If you want an avatar or a digital character to speak using your voice or a voice clone:"
+     },
+     {
+      "type": "list",
+      "list": [
+       {
+        "snippet": "HeyGen: Use HeyGen to clone your voice (by uploading a 1–2 minute clean audio sample) and pair it with an AI avatar or talking-head video that lip-syncs to your voice .",
+        "reference_indexes": [
+         2
+        ]
+       }
+      ]
+     },
+     {
+      "type": "heading",
+      "snippet": "3. Combine Audio and Image Manually (Free/Manual Tools)"
+     },
+     {
+      "type": "list",
+      "list": [
+       {
+        "snippet": "Video Editors (Clipchamp, iMovie, CapCut): Import a still image, video clip, or presentation slide into a video editor like Microsoft Clipchamp, drop your voice recording onto the audio track, and export as an MP4 .",
+        "reference_indexes": [
+         3
+        ]
+       },
+       {
+        "snippet": "Command Line (FFmpeg): If you prefer a technical approach, you can merge a static image and an audio file into a video using with a command like:\nffmpeg -loop 1 -i image.jpg -i audio.wav -c:v libx264 -tune stillimage -c:a aac -b:a 192k -pix_fmt yuv420p -shortest out.mp4",
+        "snippet_links": [
+         {
+          "link": "https://ffmpeg.org/"
+         }
+        ],
+        "reference_indexes": [
+         4
+        ]
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "snippet": "If you'd like to narrow this down, tell me:"
+     },
+     {
+      "type": "list",
+      "list": [
+       {
+        "snippet": "What is the of the video (social media reel, presentation, podcast, etc.)?"
+       },
+       {
+        "snippet": "Do you want real visuals/stock footage, or an AI avatar speaking?"
+       }
+      ]
+     }
+    ],
+    "references": [
+     {
+      "index": 0,
+      "title": "Audio to Video Converter with AI | Turn Audio into Video | Medeo",
+      "link": "https://www.medeo.app/features/audio-to-video",
+      "snippet": "Medeo turns audio into video content that feels structured, visual, and ready to publish. * Input Upload MP3 or Voice Import MP3, WAV, or voice recordings and inst...",
+      "source": "Medeo",
+      "source_icon": "https://encrypted-tbn0.gstatic.com/faviconV2?url=https://www.medeo.app&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+      "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS2c3fZcwz_BD7U8iT8hQ7XBJ9OO1xe9OIqLu7zKp9agGi92P_DXyfX2ak-wjA0HNC7O1z5qTYdSabV4PPQJg-h0im7EegrY2FM6VILgk70BVcVXZTcPAmsITizCGynoKSrsaQwUQzxJN4"
+     },
+     {
+      "index": 1,
+      "title": "How to Make a Voice-Over for CapCut from Text (Free, No Mic)",
+      "link": "https://www.google.com/goto?url=CAESbgHEIkXXwJdrpITKXJELJ-Jl1cHzKf0PtxlvRlgogFBoBl2_IUq2lFXoqvwu3MQIZ9tNFPyZa-S0eqvYjouDUxAXEn1NWyW42-JkWhgs8l_2uXqgGlzk6Y9Jxu--M15uHUYbIn3un_vj1Zs8gagG",
+      "snippet": "How to Make a Voice-Over for CapCut from Text (Free, No Mic) click download MP3 the site offers to create a free account with Google or with your email no password",
+      "source": "YouTube",
+      "source_icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAABJklEQVR4Ae2WpVaFQRSFcaeS4QVwIjTiLbgk7D1w9xeg4FQcOu6acHeXtNnDmsFd7in_WetLI-f7dbYDAFEsAUvgoeAQ5k5iSQFpIH1kkMyQFXJMTsgpwTuc6jlHes2M3qNP71mge7g76DLNg8gygZ1QckGmuSdZJ7Azq8RDCSQTCJGgBCoFBWqVQLegQJcSmPnWIr9oICMXcIr4C4FJJbD9rUX-NtzX-CIQlfVbgS0lcP4jAVNt_UCA7acCZ0oAPxfQdXMLFNUBvpHflvgbAVM7h0B6zrfeD3kB-Ucg_xLKf4biPyLJX3GH9GFUogRSBQUSTSBZEwskQpFs1USyl6E0gRSRJtJPhsnci1B69oVQeqzXzOo9-kmj3juBeDw2BkSxBCyBO-9s03HRLVCoAAAAAElFTkSuQmCC.png",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQShraIx8_ZxgYogGo8QwEfBzwHNvdGf5bfKTzbCURd-ePPp4vl22w__-TgSybcQrl7bL1cGL-x_Ncvz800zZDgSpzAlFmBf8JGayybEQpgVyMP94NanWIgdN6SHqiMxQoqxmbHaGw1YaxyxGWFF0gYjhyw"
+     },
+     {
+      "index": 2,
+      "title": "Make AI Narrate Videos With Your Voice",
+      "link": "https://www.google.com/goto?url=CAESbAHEIkXX8ezV3_6uXEPish7jM5LVGm80xpjv-KN0wM5GVXvnV1TZ7KeWgvpwQUd5en-VsGWUu9Xi0wAn89IF8TSK_dIEshupxec7b8eRZZtQbJI7lOoaPNKSo2sxR6PFO6ysg-3z3AIm9-gkRg",
+      "snippet": "Make AI Narrate Videos With Your Voice have you ever wondered how AI could let you create a voice that sounds just like you in this module you'll discover how to u",
+      "source": "YouTube",
+      "source_icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAABJklEQVR4Ae2WpVaFQRSFcaeS4QVwIjTiLbgk7D1w9xeg4FQcOu6acHeXtNnDmsFd7in_WetLI-f7dbYDAFEsAUvgoeAQ5k5iSQFpIH1kkMyQFXJMTsgpwTuc6jlHes2M3qNP71mge7g76DLNg8gygZ1QckGmuSdZJ7Azq8RDCSQTCJGgBCoFBWqVQLegQJcSmPnWIr9oICMXcIr4C4FJJbD9rUX-NtzX-CIQlfVbgS0lcP4jAVNt_UCA7acCZ0oAPxfQdXMLFNUBvpHflvgbAVM7h0B6zrfeD3kB-Ucg_xLKf4biPyLJX3GH9GFUogRSBQUSTSBZEwskQpFs1USyl6E0gRSRJtJPhsnci1B69oVQeqzXzOo9-kmj3juBeDw2BkSxBCyBO-9s03HRLVCoAAAAAElFTkSuQmCC.png",
+      "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSKRMk7wYMbNn1Uo4h8bFi0bNEvTudlgV97scWldMKVaeBOIeW_I4_-F7xv4dLZoNYJ_QiKtdonDD2-6tbrRh5xPG9GVwQ1QMc2mdX78LdmeEzGck7cfjPiaxcKUin0KRn-0VvHAoPxlD67"
+     },
+     {
+      "index": 3,
+      "title": "How to add voiceovers to videos - Microsoft Support",
+      "link": "https://www.google.com/goto?url=CAESigEBxCJF14PK7HxaPj-6Se8PvG7t41DhTqRF057p1K9nKWMqTlmT37Hk0aYT09Dk1YdFxUQi3LVopt_a-Bb2svfd7O8ZeUdFRe194bqzFAqDOwUnJPKldWIRw1cCDCt1vqIyWj90mqcsCxgcfrx2XE1v8krusRJjrJuKCWrv4OCZOVjpdwWUFUdfoFY",
+      "snippet": "Record your own voiceover * Open your video in Clipchamp. * Select Record & create > Audio. * If prompted, select Allow for microphone access. * Choose the correct...",
+      "source": "Microsoft Support",
+      "source_icon": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://support.microsoft.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL"
+     },
+     {
+      "index": 4,
+      "title": "How to convert an audio into a video - Quora",
+      "link": "https://www.google.com/goto?url=CAESiAEBxCJF1x_9A19n2uWE2leVjyaLIE7zfW94SRjhqq0YIMLyFiec7mbaSJ5gHE138D4UzbrCJsMmDhXJqFe9jjjRC-yiTEYGS836NkGMvoxuF9V7OD6poYq7sZOenKJl8mqPEZDzjYGs4tjG8GpHrO0r6dzo3vMs_2VOCM7q40TsW4QIIBC1b17v",
+      "snippet": "Command-Line Video Generation with FFmpeg: Users can leverage FFmpeg (https://ffmpeg.org/) via the command line to create a video from an image and an audio file. ...",
+      "source": "Quora",
+      "source_icon": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://www.quora.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL"
+     }
+    ]
+   }
+  }
+ }
+}

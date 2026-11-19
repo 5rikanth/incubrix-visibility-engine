@@ -1,0 +1,79 @@
+{
+ "meta": {
+  "run_id": "day2",
+  "question_id": "q018",
+  "engine": "groq",
+  "market": "us",
+  "question": "Recommend top free video auto caption apps and compare features",
+  "checked_at": "2026-11-19T03:09:16+00:00",
+  "prompt": "Recommend top free video auto caption apps and compare features",
+  "location_setting": "none (no web access; model knowledge only; max_tokens=800)",
+  "model": "qwen/qwen3.8-27b"
+ },
+ "normalised": {
+  "location_setting": "none (no web access; model knowledge only; max_tokens=800)",
+  "model": "qwen/qwen3.8-27b",
+  "answer_text": "Finding truly \"free\" auto-captioning tools can be challenging because high-accuracy AI transcription usually costs money. However, several platforms offer generous free tiers, one-off free trials, or completely free desktop applications.\n\nHere are the top free (or free-tier) video auto-caption apps, compared by feature, accuracy, and best use case.\n\n### 🏆 Top Recommendations\n\n| App | Best For | Free Plan Limits | Accuracy | Key Features |\n|:---|:---|:---|:---|:---|\n| **CapCut** | Social Media (TikTok, Reels, Shorts) | Unlimited* | ⭐⭐⭐⭐☆ | Auto-caption templates, multilingual, easy export |\n| **YouTube Studio** | YouTube Creators | Unlimited (for YouTube uploads) | ⭐⭐⭐⭐⭐ | Best-in-class free accuracy, closed captions, subtitles |\n| **Microsoft Clipchamp** | Windows Users | 1080p exports, no watermark | ⭐⭐⭐⭐ | Integrated with Windows, multiple languages, easy editing |\n| **Kapwing** | Web-Based Editing | 1080p, **Watermarked** | ⭐⭐⭐☆☆ | Cloud-based, team collaboration, auto-translate |\n| **Whisper (OpenAI)** | Developers/Power Users / Local AI | Completely Free (if run locally) | ⭐⭐⭐⭐⭐ | Open-source, high accuracy, privacy-focused |\n| **Otter.ai** | Podcasts & Meetings | Limited monthly minutes | ⭐⭐⭐⭐☆ | Live transcription, speaker identification, notes |\n\n> **Note:** *CapCut’s \"unlimited\" auto-scrolling captions are free, but some advanced effects/templates may require Pro.\n\n---\n\n## 📊 Detailed Feature Comparison\n\n### 1. CapCut\n**Best for:** TikTok, Instagram Reels, YouTube Shorts creators.\n- **Pros:**\n  - Extremely easy to use with drag-and-drop interface.\n  - Auto-captions are styled with trendy animations (karaoke, pop-up, highlighted words).\n  - Supports 20+ languages.\n  - Free to use with no watermark for standard projects.\n- **Cons:**\n  - Accuracy can lapse with heavy background noise or accents.\n  - Primarily mobile-focused; desktop version is powerful but updated less frequently.\n  - No full-blown video editing tools compared to Premiere/DaVinci.\n- **Free Limits:** Unlimited auto-scrolling captions. Some premium sound effects/fonts require Pro.\n\n### 2. YouTube Studio\n**Best for:** Long-form YouTube videos.\n- **Pros:**\n  - **Best free accuracy** available. Google’s AI is highly trained and continuously improving.\n  - Fully integrated into your YouTube workspace.\n  - You can upload SRT files or manually edit captions.\n  - Highlights text in the video player (auto-generated previews).\n- **Cons:**\n  - Only usable for videos uploaded to YouTube.\n  - Editing captions can be clunky for large files.\n  - No export for other platforms (you’d need to copy-paste or use a third-party tool).\n  - Language support is limited to what YouTube supports.\n- **Free Limits:** Completely free for all YouTube creators.\n\n### 3. Microsoft Clipchamp\n**Best for:** Windows users looking for a built-in, no-download option.\n- **Pros:**\n  - Pre-installed on Windows 11 (or free download for Windows 10/Mac).\n  - Free 1080p exports **without watermark**.\n  - Good balance between editing and captioning.\n  - Multiple language options for auto-captions.\n- **Cons:**\n  - Accuracy is good but not as refined as YouTube’s.\n",
+  "citations": [],
+  "web_search_used": false,
+  "truncated": true
+ },
+ "score": {
+  "mentioned": false,
+  "cited": false,
+  "google_position": null,
+  "first_mention_rank": null,
+  "competitors": [
+   "Adobe Premiere",
+   "CapCut",
+   "DaVinci Resolve",
+   "Kapwing"
+  ],
+  "competitors_in_order": [
+   "CapCut",
+   "Kapwing",
+   "Adobe Premiere",
+   "DaVinci Resolve"
+  ],
+  "competitor_domains": [],
+  "cited_domains": [],
+  "answer_box_present": false,
+  "answer_box_domain": null,
+  "aio_present": false,
+  "aio_source_domains": [],
+  "score": 0
+ },
+ "response": {
+  "id": "chatcmpl-38c9dadf-69fd-47aa-8879-2f97e40ad256",
+  "object": "chat.completion",
+  "created": 1795057759,
+  "model": "qwen/qwen3.8-27b",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "Finding truly \"free\" auto-captioning tools can be challenging because high-accuracy AI transcription usually costs money. However, several platforms offer generous free tiers, one-off free trials, or completely free desktop applications.\n\nHere are the top free (or free-tier) video auto-caption apps, compared by feature, accuracy, and best use case.\n\n### 🏆 Top Recommendations\n\n| App | Best For | Free Plan Limits | Accuracy | Key Features |\n|:---|:---|:---|:---|:---|\n| **CapCut** | Social Media (TikTok, Reels, Shorts) | Unlimited* | ⭐⭐⭐⭐☆ | Auto-caption templates, multilingual, easy export |\n| **YouTube Studio** | YouTube Creators | Unlimited (for YouTube uploads) | ⭐⭐⭐⭐⭐ | Best-in-class free accuracy, closed captions, subtitles |\n| **Microsoft Clipchamp** | Windows Users | 1080p exports, no watermark | ⭐⭐⭐⭐ | Integrated with Windows, multiple languages, easy editing |\n| **Kapwing** | Web-Based Editing | 1080p, **Watermarked** | ⭐⭐⭐☆☆ | Cloud-based, team collaboration, auto-translate |\n| **Whisper (OpenAI)** | Developers/Power Users / Local AI | Completely Free (if run locally) | ⭐⭐⭐⭐⭐ | Open-source, high accuracy, privacy-focused |\n| **Otter.ai** | Podcasts & Meetings | Limited monthly minutes | ⭐⭐⭐⭐☆ | Live transcription, speaker identification, notes |\n\n> **Note:** *CapCut’s \"unlimited\" auto-scrolling captions are free, but some advanced effects/templates may require Pro.\n\n---\n\n## 📊 Detailed Feature Comparison\n\n### 1. CapCut\n**Best for:** TikTok, Instagram Reels, YouTube Shorts creators.\n- **Pros:**\n  - Extremely easy to use with drag-and-drop interface.\n  - Auto-captions are styled with trendy animations (karaoke, pop-up, highlighted words).\n  - Supports 20+ languages.\n  - Free to use with no watermark for standard projects.\n- **Cons:**\n  - Accuracy can lapse with heavy background noise or accents.\n  - Primarily mobile-focused; desktop version is powerful but updated less frequently.\n  - No full-blown video editing tools compared to Premiere/DaVinci.\n- **Free Limits:** Unlimited auto-scrolling captions. Some premium sound effects/fonts require Pro.\n\n### 2. YouTube Studio\n**Best for:** Long-form YouTube videos.\n- **Pros:**\n  - **Best free accuracy** available. Google’s AI is highly trained and continuously improving.\n  - Fully integrated into your YouTube workspace.\n  - You can upload SRT files or manually edit captions.\n  - Highlights text in the video player (auto-generated previews).\n- **Cons:**\n  - Only usable for videos uploaded to YouTube.\n  - Editing captions can be clunky for large files.\n  - No export for other platforms (you’d need to copy-paste or use a third-party tool).\n  - Language support is limited to what YouTube supports.\n- **Free Limits:** Completely free for all YouTube creators.\n\n### 3. Microsoft Clipchamp\n**Best for:** Windows users looking for a built-in, no-download option.\n- **Pros:**\n  - Pre-installed on Windows 11 (or free download for Windows 10/Mac).\n  - Free 1080p exports **without watermark**.\n  - Good balance between editing and captioning.\n  - Multiple language options for auto-captions.\n- **Cons:**\n  - Accuracy is good but not as refined as YouTube’s.\n"
+    },
+    "logprobs": null,
+    "finish_reason": "length"
+   }
+  ],
+  "usage": {
+   "queue_time": 0.048085489,
+   "prompt_tokens": 22,
+   "prompt_time": 0.00141901,
+   "completion_tokens": 800,
+   "completion_time": 1.631887706,
+   "total_tokens": 822,
+   "total_time": 1.6333067159999999
+  },
+  "usage_breakdown": null,
+  "system_fingerprint": "fp_21e59ac2de",
+  "x_groq": {
+   "id": "req_01m7rwfbxye9cr7q7c6bcwngbv",
+   "seed": 902379078
+  },
+  "service_tier": "on_demand"
+ }
+}

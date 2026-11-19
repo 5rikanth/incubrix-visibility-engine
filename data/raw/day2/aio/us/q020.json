@@ -1,0 +1,830 @@
+{
+ "meta": {
+  "run_id": "day2",
+  "question_id": "q020",
+  "engine": "aio",
+  "market": "us",
+  "question": "What's the best way to track social media analytics?",
+  "checked_at": "2026-11-19T02:39:31+00:00",
+  "prompt": "What's the best way to track social media analytics?",
+  "location_setting": "serpapi gl=us hl=en location=United States",
+  "model": "google-ai-overview"
+ },
+ "normalised": {
+  "location_setting": "serpapi gl=us hl=en location=United States",
+  "model": "google-ai-overview",
+  "aio": {
+   "present": true,
+   "text": "The best way to track social media analytics is to tie specific metrics to clear goals, use native insights alongside web tracking like Google Analytics with UTM tags, and review performance consistently.\n1. Set Goals and Pick Key Metrics\n-  Brand awareness: Track reach, impressions, and follower growth.\n-  Engagement: Monitor likes, comments, shares, saves, and engagement rate.\n-  Traffic and conversions: Measure click-through rate (CTR), website sessions, leads, and sales.\n2. Combine the Right Tracking Tools\n-  Native platform analytics: Use built-in tools (such as Instagram Insights, Facebook Insights, LinkedIn Analytics, and TikTok Analytics) for free post-level and audience demographic data.\n-  Web analytics + UTM tags: Use Google Analytics (GA4) with consistent UTM parameters on shared links to see what users do after clicking through to your site.\n-  Third-party suites & dashboards: Consider cross-channel tools (like Buffer, Hootsuite, Sprout Social, or Zoho Social) or visual dashboards (like Looker Studio) when managing multiple accounts or reporting to teams. As noted by Social Ninja _eWH-avP8JvOkptQPm4uy2AI_29 , helpful features include real-time data, custom reports, competitor comparisons, and sentiment tracking. Jelly Academy _eWH-avP8JvOkptQPm4uy2AI_30 also recommends weighing platform compatibility, insight depth, and budget before choosing a tool. (In a single user's comment on Quora _eWH-avP8JvOkptQPm4uy2AI_31 , HipSocial by 500apps was mentioned for managing multiple accounts and tracking engagement across content types.)\n3. Review and Adjust Regularly\n-  Check reports on a set schedule—such as weekly or bi-weekly—rather than reacting to single posts.\n-  Compare formats, topics, and posting times to see what drives your top outcomes, then refine your content calendar .\nIf you share a bit more context, I can narrow this down to a concrete setup:\n-  Which social platforms are you focusing on?\n-  What is your main goal (awareness, engagement, or website traffic/sales)?\n-  Are you looking for free tools or paid software?",
+   "sources": [
+    {
+     "url": "https://www.youtube.com/watch?v=cKC92ouSRrY&t=54",
+     "title": "Master Social Media Analytics: Tips for Small Businesses",
+     "domain": "youtube.com",
+     "source_name": "YouTube"
+    },
+    {
+     "url": "https://www.admeducation.com/learn/social-media/social-media-analytics/",
+     "title": "Social Media Analytics: Which Metrics Actually Matter",
+     "domain": "admeducation.com",
+     "source_name": "www.admeducation.com"
+    },
+    {
+     "url": "https://socinator.com/blog/track-social-media-analytics/",
+     "title": "Why You Should Track Social Media Analytics for Business ...",
+     "domain": "socinator.com",
+     "source_name": "Socinator"
+    },
+    {
+     "url": "https://www.google.com/goto?url=CAES1AEBxCJF17aWwls3wy0XcVr30hvbQiWbTXjpQ7j9Lj9l_GnLUD4yfcdsyv1W-e79XBB0rC_N_DfmIuP7C-xd63y7Bhj7fpE5eb3d4U3vLenAp7s97P2k76NG246tt1hUGLNXdTgvSddF-v-7hFn6WHWfR7NBVCdHLb61ps7MmYa1WGKstm6R9hZCja4bZZDr7VqZEGi8R7etU0eLsGqLPVrsuC5TKIfMHOQaWRSGB0MTTBFA8rbUzelvsPo1sB8YAiIDMSRAExLbfbVi1wskycW0PMHKAQ",
+     "title": "Guide to Measuring Social Media Success | Worcester State University",
+     "domain": "worcester.edu",
+     "source_name": "Worcester State University"
+    },
+    {
+     "url": "https://www.google.com/goto?url=CAESaQHEIkXXJFj5x_P7V66_lLqZ_m8xTUeE37ZvNPhxqDKRPnhiEeMloAojI6eq3A2ylabEgMuENZ0P8eyP-kZT0tjDrQwjCD986H9Q-RkYXN9UOyLWOlCcgA-yj-gJit_nUnhNX6hUJgDWTw",
+     "title": "View account and content insights on Instagram - Instagram Help Center",
+     "domain": "help.instagram.com",
+     "source_name": "Instagram"
+    },
+    {
+     "url": "https://www.google.com/goto?url=CAESlwEBxCJF1zaPEAdOV4ZOIuKFPRDXrYuWtdgF45wXGHnsh1hhqk8Z2vW-oEMHHPfhj1nnltPU9mXFy8dvUaWYeA6frCEJR36U2rYD9S_1EKCEBM8x-zhWfQMYn-57nClVXlm-AK0ng36B82DefBwtqqiWd_7nkTwq58cVWUHMVnpme3tsbUA-uE9jqdHKe35VJk9sDCnuubKE",
+     "title": "Top Social Media Analytics Tools for Startups & Small ...",
+     "domain": "stormlikes.com",
+     "source_name": "Stormlikes"
+    },
+    {
+     "url": "https://www.google.com/goto?url=CAES4wEBxCJF12NgDwafM8Pyae9bwd6QbOpcC7bvbGmHp9w-rSorWzOEFUFJol1bOPWgNhnYCXfbGmzqSepmsd-JJJ2mNwnCy7RVAxLg-4LDeJdGWeHypm_01q6huudj-I6mRQ75KuPLhhOsWrj2Ku7thRThfT0aikBErMAjwSUiEcQxx4sStXp-5ftvr2ymZCZijoC3s3P-D5TMxCnWoxWaQHtOKN5dIY1FlkS8AQMBJbtkyyCWcssaZ05Y2vT33AVf-iFDvalJnh59Xv80EvE93_QjpJe0Ts9hEz2xrr7aAQZBAQqL2A",
+     "title": "What are the best social media analytics and what can ... - Quora",
+     "domain": "quora.com",
+     "source_name": "Quora"
+    },
+    {
+     "url": "https://www.google.com/goto?url=CAESkAEBxCJF19L9lGtIn3TE94LQk8fhTbJioXdV2mJMzRnydzIvRweD4J78WvgyJjF5cshhGj0Tmo5cdiWL-Fdo0fOZ-fXGQqtAtgNLPz4fwusyCA_syZkQ3CHmqcaWgh9ZPmM-VgV8b6xmhfdF55osJK9MlGg7EHDfi5Cj9h57qaj1Eq2GPEmnKgQU7tUvMyoWExg",
+     "title": "How You Can Analyze Social Media Data to Find Insights",
+     "domain": "jellyacademy.ca",
+     "source_name": "Jelly Academy"
+    },
+    {
+     "url": "https://www.google.com/goto?url=CAESjAEBxCJF10DpJtomZiP0Wq7qI4uH-7m4TV0aYkHp2XE9TdtIamsO4K_Q8jcFbup0B-tdPt_qEJTIq9EkkLYE3aMSdsVI5p-tJ_B8F8k_pqrJnj5lqlSt_CeXdJvM3v8rapJdY39vwWED2AsG1k4c9LIGoWcoSamyb4h_ekEb2XKnRHO9T3xZ0KU1VMAATQ",
+     "title": "A Complete Guide to Social Media Analytics Platforms",
+     "domain": "socialwick.com",
+     "source_name": "SocialWick"
+    },
+    {
+     "url": "https://www.google.com/goto?url=CAESdgHEIkXXXpkPacFlT2QivqRYSuGQMNuVLpFWZ9JrIiudwrBLoevgqY3SkB1iN-4_Y4aYUa6r1g6Rfym9VHQV9bFmuHD_WpyaL7lfclN1DaZeqRX6kfDmiu-hZU1KQw4kFNpTtAX2XJ6cHgmk20jQ5jMyC3DKQNk",
+     "title": "Best Social Media Analytics Tools to Track Performance",
+     "domain": "socialninja.io",
+     "source_name": "socialninja.io"
+    },
+    {
+     "url": "https://www.google.com/goto?url=CAEScwHEIkXX7c0h-aa2lyGOou7mrso0xNQNWkPLjn5KDS_8yAlKzNFmUDwYIRD1MOEC81Uv5mcMSAMaJEGuS6CaZJ8UXByjxo8jXVgWD-viMJ1knOjGsoq_sP3UtLvr2zH9M8-7UgNsfKdDSq9_Xdr2tlFX32k",
+     "title": "Your Complete Guide to Social Media Analytics - diib® - Learn",
+     "domain": "diib.com",
+     "source_name": "Diib"
+    }
+   ],
+   "followup_call": true
+  },
+  "answer_box": {
+   "present": false
+  },
+  "answer_text": "The best way to track social media analytics is to tie specific metrics to clear goals, use native insights alongside web tracking like Google Analytics with UTM tags, and review performance consistently.\n1. Set Goals and Pick Key Metrics\n-  Brand awareness: Track reach, impressions, and follower growth.\n-  Engagement: Monitor likes, comments, shares, saves, and engagement rate.\n-  Traffic and conversions: Measure click-through rate (CTR), website sessions, leads, and sales.\n2. Combine the Right Tracking Tools\n-  Native platform analytics: Use built-in tools (such as Instagram Insights, Facebook Insights, LinkedIn Analytics, and TikTok Analytics) for free post-level and audience demographic data.\n-  Web analytics + UTM tags: Use Google Analytics (GA4) with consistent UTM parameters on shared links to see what users do after clicking through to your site.\n-  Third-party suites & dashboards: Consider cross-channel tools (like Buffer, Hootsuite, Sprout Social, or Zoho Social) or visual dashboards (like Looker Studio) when managing multiple accounts or reporting to teams. As noted by Social Ninja _eWH-avP8JvOkptQPm4uy2AI_29 , helpful features include real-time data, custom reports, competitor comparisons, and sentiment tracking. Jelly Academy _eWH-avP8JvOkptQPm4uy2AI_30 also recommends weighing platform compatibility, insight depth, and budget before choosing a tool. (In a single user's comment on Quora _eWH-avP8JvOkptQPm4uy2AI_31 , HipSocial by 500apps was mentioned for managing multiple accounts and tracking engagement across content types.)\n3. Review and Adjust Regularly\n-  Check reports on a set schedule—such as weekly or bi-weekly—rather than reacting to single posts.\n-  Compare formats, topics, and posting times to see what drives your top outcomes, then refine your content calendar .\nIf you share a bit more context, I can narrow this down to a concrete setup:\n-  Which social platforms are you focusing on?\n-  What is your main goal (awareness, engagement, or website traffic/sales)?\n-  Are you looking for free tools or paid software?",
+  "citations": [
+   {
+    "url": "https://www.youtube.com/watch?v=cKC92ouSRrY&t=54",
+    "title": "Master Social Media Analytics: Tips for Small Businesses",
+    "domain": "youtube.com",
+    "source_name": "YouTube"
+   },
+   {
+    "url": "https://www.admeducation.com/learn/social-media/social-media-analytics/",
+    "title": "Social Media Analytics: Which Metrics Actually Matter",
+    "domain": "admeducation.com",
+    "source_name": "www.admeducation.com"
+   },
+   {
+    "url": "https://socinator.com/blog/track-social-media-analytics/",
+    "title": "Why You Should Track Social Media Analytics for Business ...",
+    "domain": "socinator.com",
+    "source_name": "Socinator"
+   },
+   {
+    "url": "https://www.google.com/goto?url=CAES1AEBxCJF17aWwls3wy0XcVr30hvbQiWbTXjpQ7j9Lj9l_GnLUD4yfcdsyv1W-e79XBB0rC_N_DfmIuP7C-xd63y7Bhj7fpE5eb3d4U3vLenAp7s97P2k76NG246tt1hUGLNXdTgvSddF-v-7hFn6WHWfR7NBVCdHLb61ps7MmYa1WGKstm6R9hZCja4bZZDr7VqZEGi8R7etU0eLsGqLPVrsuC5TKIfMHOQaWRSGB0MTTBFA8rbUzelvsPo1sB8YAiIDMSRAExLbfbVi1wskycW0PMHKAQ",
+    "title": "Guide to Measuring Social Media Success | Worcester State University",
+    "domain": "worcester.edu",
+    "source_name": "Worcester State University"
+   },
+   {
+    "url": "https://www.google.com/goto?url=CAESaQHEIkXXJFj5x_P7V66_lLqZ_m8xTUeE37ZvNPhxqDKRPnhiEeMloAojI6eq3A2ylabEgMuENZ0P8eyP-kZT0tjDrQwjCD986H9Q-RkYXN9UOyLWOlCcgA-yj-gJit_nUnhNX6hUJgDWTw",
+    "title": "View account and content insights on Instagram - Instagram Help Center",
+    "domain": "help.instagram.com",
+    "source_name": "Instagram"
+   },
+   {
+    "url": "https://www.google.com/goto?url=CAESlwEBxCJF1zaPEAdOV4ZOIuKFPRDXrYuWtdgF45wXGHnsh1hhqk8Z2vW-oEMHHPfhj1nnltPU9mXFy8dvUaWYeA6frCEJR36U2rYD9S_1EKCEBM8x-zhWfQMYn-57nClVXlm-AK0ng36B82DefBwtqqiWd_7nkTwq58cVWUHMVnpme3tsbUA-uE9jqdHKe35VJk9sDCnuubKE",
+    "title": "Top Social Media Analytics Tools for Startups & Small ...",
+    "domain": "stormlikes.com",
+    "source_name": "Stormlikes"
+   },
+   {
+    "url": "https://www.google.com/goto?url=CAES4wEBxCJF12NgDwafM8Pyae9bwd6QbOpcC7bvbGmHp9w-rSorWzOEFUFJol1bOPWgNhnYCXfbGmzqSepmsd-JJJ2mNwnCy7RVAxLg-4LDeJdGWeHypm_01q6huudj-I6mRQ75KuPLhhOsWrj2Ku7thRThfT0aikBErMAjwSUiEcQxx4sStXp-5ftvr2ymZCZijoC3s3P-D5TMxCnWoxWaQHtOKN5dIY1FlkS8AQMBJbtkyyCWcssaZ05Y2vT33AVf-iFDvalJnh59Xv80EvE93_QjpJe0Ts9hEz2xrr7aAQZBAQqL2A",
+    "title": "What are the best social media analytics and what can ... - Quora",
+    "domain": "quora.com",
+    "source_name": "Quora"
+   },
+   {
+    "url": "https://www.google.com/goto?url=CAESkAEBxCJF19L9lGtIn3TE94LQk8fhTbJioXdV2mJMzRnydzIvRweD4J78WvgyJjF5cshhGj0Tmo5cdiWL-Fdo0fOZ-fXGQqtAtgNLPz4fwusyCA_syZkQ3CHmqcaWgh9ZPmM-VgV8b6xmhfdF55osJK9MlGg7EHDfi5Cj9h57qaj1Eq2GPEmnKgQU7tUvMyoWExg",
+    "title": "How You Can Analyze Social Media Data to Find Insights",
+    "domain": "jellyacademy.ca",
+    "source_name": "Jelly Academy"
+   },
+   {
+    "url": "https://www.google.com/goto?url=CAESjAEBxCJF10DpJtomZiP0Wq7qI4uH-7m4TV0aYkHp2XE9TdtIamsO4K_Q8jcFbup0B-tdPt_qEJTIq9EkkLYE3aMSdsVI5p-tJ_B8F8k_pqrJnj5lqlSt_CeXdJvM3v8rapJdY39vwWED2AsG1k4c9LIGoWcoSamyb4h_ekEb2XKnRHO9T3xZ0KU1VMAATQ",
+    "title": "A Complete Guide to Social Media Analytics Platforms",
+    "domain": "socialwick.com",
+    "source_name": "SocialWick"
+   },
+   {
+    "url": "https://www.google.com/goto?url=CAESdgHEIkXXXpkPacFlT2QivqRYSuGQMNuVLpFWZ9JrIiudwrBLoevgqY3SkB1iN-4_Y4aYUa6r1g6Rfym9VHQV9bFmuHD_WpyaL7lfclN1DaZeqRX6kfDmiu-hZU1KQw4kFNpTtAX2XJ6cHgmk20jQ5jMyC3DKQNk",
+    "title": "Best Social Media Analytics Tools to Track Performance",
+    "domain": "socialninja.io",
+    "source_name": "socialninja.io"
+   },
+   {
+    "url": "https://www.google.com/goto?url=CAEScwHEIkXX7c0h-aa2lyGOou7mrso0xNQNWkPLjn5KDS_8yAlKzNFmUDwYIRD1MOEC81Uv5mcMSAMaJEGuS6CaZJ8UXByjxo8jXVgWD-viMJ1knOjGsoq_sP3UtLvr2zH9M8-7UgNsfKdDSq9_Xdr2tlFX32k",
+    "title": "Your Complete Guide to Social Media Analytics - diib® - Learn",
+    "domain": "diib.com",
+    "source_name": "Diib"
+   }
+  ],
+  "extra_calls": 0
+ },
+ "score": {
+  "mentioned": false,
+  "cited": false,
+  "google_position": null,
+  "first_mention_rank": null,
+  "competitors": [
+   "Buffer",
+   "Hootsuite"
+  ],
+  "competitors_in_order": [
+   "Buffer",
+   "Hootsuite"
+  ],
+  "competitor_domains": [],
+  "cited_domains": [
+   "admeducation.com",
+   "diib.com",
+   "help.instagram.com",
+   "jellyacademy.ca",
+   "quora.com",
+   "socialninja.io",
+   "socialwick.com",
+   "socinator.com",
+   "stormlikes.com",
+   "worcester.edu",
+   "youtube.com"
+  ],
+  "answer_box_present": false,
+  "answer_box_domain": null,
+  "aio_present": true,
+  "aio_source_domains": [
+   "admeducation.com",
+   "diib.com",
+   "help.instagram.com",
+   "jellyacademy.ca",
+   "quora.com",
+   "socialninja.io",
+   "socialwick.com",
+   "socinator.com",
+   "stormlikes.com",
+   "worcester.edu",
+   "youtube.com"
+  ],
+  "score": 0
+ },
+ "response": {
+  "search": {
+   "search_metadata": {
+    "id": "6afe6165e59325c3ea38e4b4",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/DcLJsH3zfqGD5lRgmZDGmvq0ZVZRX5bsqIAXkzhyRuA/6afe6165e59325c3ea38e4b4.json",
+    "markdown_endpoint": "https://serpapi.com/searches/DcLJsH3zfqGD5lRgmZDGmvq0ZVZRX5bsqIAXkzhyRuA/6afe6165e59325c3ea38e4b4.md",
+    "pixel_position_endpoint": "https://serpapi.com/searches/DcLJsH3zfqGD5lRgmZDGmvq0ZVZRX5bsqIAXkzhyRuA/6afe6165e59325c3ea38e4b4.json_with_pixel_position",
+    "created_at": "2026-11-19 02:39:33 UTC",
+    "processed_at": "2026-11-19 02:39:33 UTC",
+    "google_url": "https://www.google.com/search?q=What%27s+the+best+way+to+track+social+media+analytics%3F&oq=What%27s+the+best+way+to+track+social+media+analytics%3F&hl=en&gl=us&sourceid=chrome&ie=UTF-8&uule=w+CAIQICINVW5pdGVkIFN0YXRlcw",
+    "raw_html_file": "https://serpapi.com/searches/DcLJsH3zfqGD5lRgmZDGmvq0ZVZRX5bsqIAXkzhyRuA/6afe6165e59325c3ea38e4b4.html",
+    "total_time_taken": 13.47
+   },
+   "search_parameters": {
+    "engine": "google",
+    "q": "What's the best way to track social media analytics?",
+    "location_requested": "United States",
+    "location_used": "United States",
+    "google_domain": "google.com",
+    "hl": "en",
+    "gl": "us",
+    "device": "desktop"
+   },
+   "search_information": {
+    "query_displayed": "What's the best way to track social media analytics?",
+    "total_results": 97,
+    "time_taken_displayed": 0.2,
+    "organic_results_state": "Results for exact spelling"
+   },
+   "related_questions": [
+    {
+     "question": "Where do you find analytics on Instagram?",
+     "type": "ai_overview",
+     "page_token": "cZNJZ3icHVNLkqM4FFzMWbo2rukSYNyFIyomwPxtcEkFEmjjEMgGF-JTNjSGXd9lDjFnmdMM04t8uXgRGfkyXv76W1yb6t8__in7vrtvX17GcfxetG0hzt_ztn5h96nJXy6tuF7-Ootb_rb78szAsUAmQjNQyjqsaJpF-JhIqEVAkhkOA1zxMJe6CtblhADus4SayRzKaaX1RzuQqIul0OUktPGVWbYHIzs4i1ZaFNe0wXcS--qya7nwJZYYFWlQj2I-sZjioPETYmI1ICrK3VQimG4ywFNkh0oUc5u61sTdxZMtQh77lDedGdj0noOygtgHuSui8ydvQgc5CGg_j06HoEADdrv0QHwHSeKWmXgfJnxKSV_nTSjFWDvy2hrPn7CncjngyJ5DIjaHmH8lcq8g7LPI7db0UzxoZSvE6pVgxlbu0voj5kMQ45E4qsmxsTk3oYJcHEBMpw-CoqBpe0p8FH_6m1gsN8vahSUCZo4lhY6mZotfahopF4EUzf4utvw9S8o7lNA-AUjGcnlgwJ6p3Bmx3FGWFPOHwkUy8-qIq_kjpgxZ4ZE2nMQyHqAIvw6xZHCT-xERj6AOlKM1PtJqBJhoKiMSoBKlmVNWsR1ShLs1qRFgtbYLZ_u4ZPdAs2-mSj4GswECi8NI2EPg5Gs404ZWoskxBtj0Z-JaI394SSpL3oHYAMq9wz_plLsIxc5jwhZtILbYDpSHHKDhIxYM1nx--noj5fl2XvF2NbXD6nJt-Io1TEz9Nb-v2mblNfeeFTdWf1Psp_r_t9S9tTr6UCe6znRj1D3d0Glh6PuF9wsfFj60hl541qhbxrQAFFa3xCfyOi6o81qciSZ5Du2yGhYpUcslesBIOHuONniWGHIFlVTxyyw6pTo0Cx267YJxwVqH1tPvrrydLnW_rRkXz6dlttszfz5d-fZ3hU557f7J-l1l_9zcuh6-i1tkLzon-fn0uN8uW919_zFc1MQ7BPxrgl32ftJelQ2-7tUkG4KjW3xTdOmHpgJV1V43GyD9B6W1QoM",
+     "serpapi_ai_overview_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=cZNJZ3icHVNLkqM4FFzMWbo2rukSYNyFIyomwPxtcEkFEmjjEMgGF-JTNjSGXd9lDjFnmdMM04t8uXgRGfkyXv76W1yb6t8__in7vrtvX17GcfxetG0hzt_ztn5h96nJXy6tuF7-Ootb_rb78szAsUAmQjNQyjqsaJpF-JhIqEVAkhkOA1zxMJe6CtblhADus4SayRzKaaX1RzuQqIul0OUktPGVWbYHIzs4i1ZaFNe0wXcS--qya7nwJZYYFWlQj2I-sZjioPETYmI1ICrK3VQimG4ywFNkh0oUc5u61sTdxZMtQh77lDedGdj0noOygtgHuSui8ydvQgc5CGg_j06HoEADdrv0QHwHSeKWmXgfJnxKSV_nTSjFWDvy2hrPn7CncjngyJ5DIjaHmH8lcq8g7LPI7db0UzxoZSvE6pVgxlbu0voj5kMQ45E4qsmxsTk3oYJcHEBMpw-CoqBpe0p8FH_6m1gsN8vahSUCZo4lhY6mZotfahopF4EUzf4utvw9S8o7lNA-AUjGcnlgwJ6p3Bmx3FGWFPOHwkUy8-qIq_kjpgxZ4ZE2nMQyHqAIvw6xZHCT-xERj6AOlKM1PtJqBJhoKiMSoBKlmVNWsR1ShLs1qRFgtbYLZ_u4ZPdAs2-mSj4GswECi8NI2EPg5Gs404ZWoskxBtj0Z-JaI394SSpL3oHYAMq9wz_plLsIxc5jwhZtILbYDpSHHKDhIxYM1nx--noj5fl2XvF2NbXD6nJt-Io1TEz9Nb-v2mblNfeeFTdWf1Psp_r_t9S9tTr6UCe6znRj1D3d0Glh6PuF9wsfFj60hl541qhbxrQAFFa3xCfyOi6o81qciSZ5Du2yGhYpUcslesBIOHuONniWGHIFlVTxyyw6pTo0Cx267YJxwVqH1tPvrrydLnW_rRkXz6dlttszfz5d-fZ3hU557f7J-l1l_9zcuh6-i1tkLzon-fn0uN8uW919_zFc1MQ7BPxrgl32ftJelQ2-7tUkG4KjW3xTdOmHpgJV1V43GyD9B6W1QoM",
+     "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWWllrWm5TMjVMY0V4S1J6TmZORzVGWWpjeFkwbzFNVFJXZG1RME4xbFFNMUZvV1U5UWNWZE1OMDB5TW1GZlFtaHZhWFpuUlRZNFZ6Rmpla2wxWTBkVU1tSTFSRWR4WTNGSk56aExiMEZDWTJ4a2IxZGxlbTg1TkZoSlFSSVhZMjFJTFdGMFEydEdkalp5Y0hSUlVHeHlWRVpuUVZFYUlrRklUakJGTjBaS1FUZFRjVEZXY25SVFlXSkpOMDF2TjNkdlNFbGtiVlZNVjNjIiwiZmN2IjoiMyIsImVpIjoiY21ILWF0Q2tGdjZycHRRUGxyVEZnQVEiLCJxYyI6IkNqTjNhR0YwSjNNZ2RHaGxJR0psYzNRZ2QyRjVJSFJ2SUhSeVlXTnJJSE52WTJsaGJDQnRaV1JwWVNCaGJtRnNlWFJwWTNNUUFIMnR6UUFfIiwicXVlc3Rpb24iOiJXaGVyZSBkbyB5b3UgZmluZCBhbmFseXRpY3Mgb24gSW5zdGFncmFtPyIsImxrIjoiR2loM2FHVnlaU0JrYnlCNWIzVWdabWx1WkNCaGJtRnNlWFJwWTNNZ2IyNGdhVzV6ZEdGbmNtRnQiLCJicyI6ImM0M1BQUXZDTUJDQVlWd3pPV2M2Vk9pSGRyQkZIRHM0aWJOMGNEcmExQWJTSENRcG9mX2VLaWl0b2pqZnczdDNyR0JSMFFnam9DTG9xWU5hNmdwUW8tcWRMQzJRaHFPMkRxOEcyenlOZWVoX1lfbkU3TXpDb2tFSDBvSnJCT3lTTE5tQzZaU0FtZ3hZS2lVcWFFVWxNVThqSHZpeGhReS1XSFppeTBjV2h5dnVkZy1IWU5oY3Z4VlhmT0duclB4azdNTFdyNWlsVmt5bW84Y2NrYko1dXVHeF81dlBaemMiLCJpZCI6ImZjX2NtSC1hdENrRnY2cnB0UVBsclRGZ0FRXzEifQ==",
+     "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWWllrWm5TMjVMY0V4S1J6TmZORzVGWWpjeFkwbzFNVFJXZG1RME4xbFFNMUZvV1U5UWNWZE1OMDB5TW1GZlFtaHZhWFpuUlRZNFZ6Rmpla2wxWTBkVU1tSTFSRWR4WTNGSk56aExiMEZDWTJ4a2IxZGxlbTg1TkZoSlFSSVhZMjFJTFdGMFEydEdkalp5Y0hSUlVHeHlWRVpuUVZFYUlrRklUakJGTjBaS1FUZFRjVEZXY25SVFlXSkpOMDF2TjNkdlNFbGtiVlZNVjNjIiwiZmN2IjoiMyIsImVpIjoiY21ILWF0Q2tGdjZycHRRUGxyVEZnQVEiLCJxYyI6IkNqTjNhR0YwSjNNZ2RHaGxJR0psYzNRZ2QyRjVJSFJ2SUhSeVlXTnJJSE52WTJsaGJDQnRaV1JwWVNCaGJtRnNlWFJwWTNNUUFIMnR6UUFfIiwicXVlc3Rpb24iOiJXaGVyZSBkbyB5b3UgZmluZCBhbmFseXRpY3Mgb24gSW5zdGFncmFtPyIsImxrIjoiR2loM2FHVnlaU0JrYnlCNWIzVWdabWx1WkNCaGJtRnNlWFJwWTNNZ2IyNGdhVzV6ZEdGbmNtRnQiLCJicyI6ImM0M1BQUXZDTUJDQVlWd3pPV2M2Vk9pSGRyQkZIRHM0aWJOMGNEcmExQWJTSENRcG9mX2VLaWl0b2pqZnczdDNyR0JSMFFnam9DTG9xWU5hNmdwUW8tcWRMQzJRaHFPMkRxOEcyenlOZWVoX1lfbkU3TXpDb2tFSDBvSnJCT3lTTE5tQzZaU0FtZ3hZS2lVcWFFVWxNVThqSHZpeGhReS1XSFppeTBjV2h5dnVkZy1IWU5oY3Z4VlhmT0duclB4azdNTFdyNWlsVmt5bW84Y2NrYko1dXVHeF81dlBaemMiLCJpZCI6ImZjX2NtSC1hdENrRnY2cnB0UVBsclRGZ0FRXzEifQ%3D%3D"
+    },
+    {
+     "question": "What is the 5-3-1 rule for social media?",
+     "type": "ai_overview",
+     "page_token": "Z7KwtHicHZNNkqM4EIUXc5aujau6EBh32xEVE2AQP2WwASGBNg6BMGDET9u4jL2bu8ypZjc3GaYXmd8iI15mRrz319-i7pp__vi3Gsfhunl_v9_v38u-L0XxPe_bd3Z9dPn7qRf16c9CXPKP7dUxPMuUiPAN7-m2eytMM_xzSkDYhxKQGfY93HA_B0MTtNUjlPCYJdRInr6cNutxDz1AbQx8mxMf4pqZ0AkQ9ArRg1lxSTt8JbGrzrOeCxewRG9IF45hzB8sptjr3IQYWPVQpWR2Cgimq0xy5QD7CpM4pLYruE3TDA5PHruMd9DJ4lRiwm98KxgRclFmUeY3AkbyfJMimjgZ2tga7EBSdU-IkcWDjhX-KFrVSZXqFDb9RKxwi57hyKzRiZR-QraLOYYSxW6IzqGPtyD1pGmXQ1qjZ7X3usEMWpAWBFw8Mp492D-IBa_FuZKChKZI8EduYSsA_BE8A5XMuggPd2xUYSbBWwD8ao9wF8rmhED5zCA9IKuCEclH9sRNLE1htAUKs9a3HVG3WB50enYPnilS1MCqqMF5b9MhJuo-6MKv2B5-YSMYmUFVdk4n3xIHL4b3rOO3XTxuUTy4OIFXYq73mcAwR34QGe4ukNxDbPBun7gxb6d9YXCAZGGSc3XLkCMX5ngJrdHw7Eb2W3zjUEAO_W3eruvoSSdPEl0EMSlqCUQoAPRcTbm8_vQSDhHhUmzRpdeEy3mPYlb8nMXlmCahwSQq-5175xAGme3GYcv1OOx3pA39uAZyZFGFiubl1wep2Lior4uxKhbqm_IGFpebKBan_rK49nnNxKIteM2-KfCl_d_AmrNU726gEU1jmn7XHE3XaKlrnzM_Z-5m7npdKx3zrpn6Yy6pNHssVxXf6kP-0CVmxaUfSc8dMst8NiyN9DZTnHJ-7MwIvDoWENQS1WE96-1nvWLmaeZpZvDyO1Qfx1M7blrGxetx7v2m4K_Hmm9-Z-2Yt_YbG7cN_FpdhjE4iAuCpRYcl6_H6Xo5bTT78ON2WoIv3qyNwegevXmvbxbXV1trRcjbTfumaODHWpVUdf1ztZLk_wCH4U54",
+     "serpapi_ai_overview_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=Z7KwtHicHZNNkqM4EIUXc5aujau6EBh32xEVE2AQP2WwASGBNg6BMGDET9u4jL2bu8ypZjc3GaYXmd8iI15mRrz319-i7pp__vi3Gsfhunl_v9_v38u-L0XxPe_bd3Z9dPn7qRf16c9CXPKP7dUxPMuUiPAN7-m2eytMM_xzSkDYhxKQGfY93HA_B0MTtNUjlPCYJdRInr6cNutxDz1AbQx8mxMf4pqZ0AkQ9ArRg1lxSTt8JbGrzrOeCxewRG9IF45hzB8sptjr3IQYWPVQpWR2Cgimq0xy5QD7CpM4pLYruE3TDA5PHruMd9DJ4lRiwm98KxgRclFmUeY3AkbyfJMimjgZ2tga7EBSdU-IkcWDjhX-KFrVSZXqFDb9RKxwi57hyKzRiZR-QraLOYYSxW6IzqGPtyD1pGmXQ1qjZ7X3usEMWpAWBFw8Mp492D-IBa_FuZKChKZI8EduYSsA_BE8A5XMuggPd2xUYSbBWwD8ao9wF8rmhED5zCA9IKuCEclH9sRNLE1htAUKs9a3HVG3WB50enYPnilS1MCqqMF5b9MhJuo-6MKv2B5-YSMYmUFVdk4n3xIHL4b3rOO3XTxuUTy4OIFXYq73mcAwR34QGe4ukNxDbPBun7gxb6d9YXCAZGGSc3XLkCMX5ngJrdHw7Eb2W3zjUEAO_W3eruvoSSdPEl0EMSlqCUQoAPRcTbm8_vQSDhHhUmzRpdeEy3mPYlb8nMXlmCahwSQq-5175xAGme3GYcv1OOx3pA39uAZyZFGFiubl1wep2Lior4uxKhbqm_IGFpebKBan_rK49nnNxKIteM2-KfCl_d_AmrNU726gEU1jmn7XHE3XaKlrnzM_Z-5m7npdKx3zrpn6Yy6pNHssVxXf6kP-0CVmxaUfSc8dMst8NiyN9DZTnHJ-7MwIvDoWENQS1WE96-1nvWLmaeZpZvDyO1Qfx1M7blrGxetx7v2m4K_Hmm9-Z-2Yt_YbG7cN_FpdhjE4iAuCpRYcl6_H6Xo5bTT78ON2WoIv3qyNwegevXmvbxbXV1trRcjbTfumaODHWpVUdf1ztZLk_wCH4U54",
+     "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWWllrWm5TMjVMY0V4S1J6TmZORzVGWWpjeFkwbzFNVFJXZG1RME4xbFFNMUZvV1U5UWNWZE1OMDB5TW1GZlFtaHZhWFpuUlRZNFZ6Rmpla2wxWTBkVU1tSTFSRWR4WTNGSk56aExiMEZDWTJ4a2IxZGxlbTg1TkZoSlFSSVhZMjFJTFdGMFEydEdkalp5Y0hSUlVHeHlWRVpuUVZFYUlrRklUakJGTjBaS1FUZFRjVEZXY25SVFlXSkpOMDF2TjNkdlNFbGtiVlZNVjNjIiwiZmN2IjoiMyIsImVpIjoiY21ILWF0Q2tGdjZycHRRUGxyVEZnQVEiLCJxYyI6IkNqTjNhR0YwSjNNZ2RHaGxJR0psYzNRZ2QyRjVJSFJ2SUhSeVlXTnJJSE52WTJsaGJDQnRaV1JwWVNCaGJtRnNlWFJwWTNNUUFIMnR6UUFfIiwicXVlc3Rpb24iOiJXaGF0IGlzIHRoZSA1LTMtMSBydWxlIGZvciBzb2NpYWwgbWVkaWE/IiwibGsiOiJHaWQzYUdGMElHbHpJSFJvWlNBMUlETWdNU0J5ZFd4bElHWnZjaUJ6YjJOcFlXd2diV1ZrYVdFIiwiYnMiOiJjNDNQUFF2Q01CQ0FZVnd6T1djNlZPaUhkckJGSERzNGliTjBjRHJhMUFiU0hDUXBvZl9lS2lpdG9qamZ3M3QzckdCUjBRZ2pvQ0xvcVlOYTZncFFvLXFkTEMyUWhxTzJEcThHMnp5TmVlaF9ZX25FN016Q29rRUgwb0pyQk95U0xObUM2WlNBbWd4WUtpVXFhRVVsTVU4akh2aXhoUXktV0haaXkwY1doeXZ1ZGctSFlOaGN2eFZYZk9HbnJQeGs3TUxXcjVpbFZreW1vOGNja2JKNXV1R3hfNXZQWnpjIiwiaWQiOiJmY19jbUgtYXRDa0Z2NnJwdFFQbHJURmdBUV8xIn0=",
+     "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWWllrWm5TMjVMY0V4S1J6TmZORzVGWWpjeFkwbzFNVFJXZG1RME4xbFFNMUZvV1U5UWNWZE1OMDB5TW1GZlFtaHZhWFpuUlRZNFZ6Rmpla2wxWTBkVU1tSTFSRWR4WTNGSk56aExiMEZDWTJ4a2IxZGxlbTg1TkZoSlFSSVhZMjFJTFdGMFEydEdkalp5Y0hSUlVHeHlWRVpuUVZFYUlrRklUakJGTjBaS1FUZFRjVEZXY25SVFlXSkpOMDF2TjNkdlNFbGtiVlZNVjNjIiwiZmN2IjoiMyIsImVpIjoiY21ILWF0Q2tGdjZycHRRUGxyVEZnQVEiLCJxYyI6IkNqTjNhR0YwSjNNZ2RHaGxJR0psYzNRZ2QyRjVJSFJ2SUhSeVlXTnJJSE52WTJsaGJDQnRaV1JwWVNCaGJtRnNlWFJwWTNNUUFIMnR6UUFfIiwicXVlc3Rpb24iOiJXaGF0IGlzIHRoZSA1LTMtMSBydWxlIGZvciBzb2NpYWwgbWVkaWE%2FIiwibGsiOiJHaWQzYUdGMElHbHpJSFJvWlNBMUlETWdNU0J5ZFd4bElHWnZjaUJ6YjJOcFlXd2diV1ZrYVdFIiwiYnMiOiJjNDNQUFF2Q01CQ0FZVnd6T1djNlZPaUhkckJGSERzNGliTjBjRHJhMUFiU0hDUXBvZl9lS2lpdG9qamZ3M3QzckdCUjBRZ2pvQ0xvcVlOYTZncFFvLXFkTEMyUWhxTzJEcThHMnp5TmVlaF9ZX25FN016Q29rRUgwb0pyQk95U0xObUM2WlNBbWd4WUtpVXFhRVVsTVU4akh2aXhoUXktV0haaXkwY1doeXZ1ZGctSFlOaGN2eFZYZk9HbnJQeGs3TUxXcjVpbFZreW1vOGNja2JKNXV1R3hfNXZQWnpjIiwiaWQiOiJmY19jbUgtYXRDa0Z2NnJwdFFQbHJURmdBUV8xIn0%3D"
+    },
+    {
+     "question": "What are the 7 C's of social media?",
+     "type": "ai_overview",
+     "page_token": "7fcHc3icHZPNcqM4FIUX8yzpjdMdfp12qlJTYJCABCXISAJtXDLCYCN-2ibBZDfvMo8zTzBPM0wvzv0Wt-pUnVv3_PW3OnXNv3_8U4_jcH16eJim6UfV95UqfxR9-yCuc1c8HHt1Ov5ZqkvxvL30Xgx9jQLkxWbdvnkgP-z0JtNxjzXdEBTFtJGo0IcmaesZa3Q8ZNzLvpCRN5vxDcQ6D6iOAskQoCfhgzBJQVyqXl8cLd7RKyORvex6qSJdZG7DOjxiImdBOI27KGMeteOU40OQ64zy9UGLwoQikxAJeBApGfD8ABpLkkjIDoRCy-0Dqc87CgwOFRRBxAoDWYkmNQTtd2IMBs2GPNOQT43NL9FiyDr3FBuSyUx-7jIE3-gAZVvrcYAAaXgUQ3tATa2lbTxhEnGUDRY_qxtvgMn80Yy_qF8EvE0h-IgJ7xm0PUmduezQ5w64eUrRjbV8Wzab9S5wIYG3cEfwTL4wLLrKzFV0eoMbO9EdiwUykQq8i-bmc2KrzKQTb0azIDeNnLF-APTKU7kVZDiJzp2p2lxZ20ystacdiUiiUyTghhYZ_kiaJZ9_26VGNSYN0EXgvh983RWKjKQpbLHkEmx4STP6IijNaFpbzNfFLkumnCIfQ22mhgzeMjnKFt8wqV_xGbwmnWvI1LELs8YHOMLSy62SqpEamBCtsmiA9TJAU97hAWV4V2b1JWlCi9_CLDf08JUBLTFGKM98LgKMl3vM1OddQn2xXTxoV02U4axQIPr265nVYlyJS7ka63L1uNreGY_XVX9cXfviJNSqLeVJ3JngW_v_yzqhZU9R4jDHEY47OaHjOrxynZeFLwtfF772rlOF_uT47rxIq_wzNepabt26aEklYa1Cr6iSWX6FcNOGAfrMDVUftu7IGR7ydJ87iVc5SdAvmhZZTuJ_-92f5_2xHZ9aIdX9fpn9Uynv9yf59LtW-6INvotx24DP9WUYk3d1ScHiszfv97fr5fjkBO-PH0dL_5TNxhu8bu796fQBpbvewjVj3z-cO9PRHze2Ztubn-u1ZvwHzAJF6g",
+     "serpapi_ai_overview_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=7fcHc3icHZPNcqM4FIUX8yzpjdMdfp12qlJTYJCABCXISAJtXDLCYCN-2ibBZDfvMo8zTzBPM0wvzv0Wt-pUnVv3_PW3OnXNv3_8U4_jcH16eJim6UfV95UqfxR9-yCuc1c8HHt1Ov5ZqkvxvL30Xgx9jQLkxWbdvnkgP-z0JtNxjzXdEBTFtJGo0IcmaesZa3Q8ZNzLvpCRN5vxDcQ6D6iOAskQoCfhgzBJQVyqXl8cLd7RKyORvex6qSJdZG7DOjxiImdBOI27KGMeteOU40OQ64zy9UGLwoQikxAJeBApGfD8ABpLkkjIDoRCy-0Dqc87CgwOFRRBxAoDWYkmNQTtd2IMBs2GPNOQT43NL9FiyDr3FBuSyUx-7jIE3-gAZVvrcYAAaXgUQ3tATa2lbTxhEnGUDRY_qxtvgMn80Yy_qF8EvE0h-IgJ7xm0PUmduezQ5w64eUrRjbV8Wzab9S5wIYG3cEfwTL4wLLrKzFV0eoMbO9EdiwUykQq8i-bmc2KrzKQTb0azIDeNnLF-APTKU7kVZDiJzp2p2lxZ20ystacdiUiiUyTghhYZ_kiaJZ9_26VGNSYN0EXgvh983RWKjKQpbLHkEmx4STP6IijNaFpbzNfFLkumnCIfQ22mhgzeMjnKFt8wqV_xGbwmnWvI1LELs8YHOMLSy62SqpEamBCtsmiA9TJAU97hAWV4V2b1JWlCi9_CLDf08JUBLTFGKM98LgKMl3vM1OddQn2xXTxoV02U4axQIPr265nVYlyJS7ka63L1uNreGY_XVX9cXfviJNSqLeVJ3JngW_v_yzqhZU9R4jDHEY47OaHjOrxynZeFLwtfF772rlOF_uT47rxIq_wzNepabt26aEklYa1Cr6iSWX6FcNOGAfrMDVUftu7IGR7ydJ87iVc5SdAvmhZZTuJ_-92f5_2xHZ9aIdX9fpn9Uynv9yf59LtW-6INvotx24DP9WUYk3d1ScHiszfv97fr5fjkBO-PH0dL_5TNxhu8bu796fQBpbvewjVj3z-cO9PRHze2Ztubn-u1ZvwHzAJF6g",
+     "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWWllrWm5TMjVMY0V4S1J6TmZORzVGWWpjeFkwbzFNVFJXZG1RME4xbFFNMUZvV1U5UWNWZE1OMDB5TW1GZlFtaHZhWFpuUlRZNFZ6Rmpla2wxWTBkVU1tSTFSRWR4WTNGSk56aExiMEZDWTJ4a2IxZGxlbTg1TkZoSlFSSVhZMjFJTFdGMFEydEdkalp5Y0hSUlVHeHlWRVpuUVZFYUlrRklUakJGTjBaS1FUZFRjVEZXY25SVFlXSkpOMDF2TjNkdlNFbGtiVlZNVjNjIiwiZmN2IjoiMyIsImVpIjoiY21ILWF0Q2tGdjZycHRRUGxyVEZnQVEiLCJxYyI6IkNqTjNhR0YwSjNNZ2RHaGxJR0psYzNRZ2QyRjVJSFJ2SUhSeVlXTnJJSE52WTJsaGJDQnRaV1JwWVNCaGJtRnNlWFJwWTNNUUFIMnR6UUFfIiwicXVlc3Rpb24iOiJXaGF0IGFyZSB0aGUgNyBDJ3Mgb2Ygc29jaWFsIG1lZGlhPyIsImxrIjoiR2lKM2FHRjBJR0Z5WlNCMGFHVWdOeUJqSjNNZ2IyWWdjMjlqYVdGc0lHMWxaR2xoIiwiYnMiOiJjNDNQUFF2Q01CQ0FZVnd6T1djNlZPaUhkckJGSERzNGliTjBjRHJhMUFiU0hDUXBvZl9lS2lpdG9qamZ3M3QzckdCUjBRZ2pvQ0xvcVlOYTZncFFvLXFkTEMyUWhxTzJEcThHMnp5TmVlaF9ZX25FN016Q29rRUgwb0pyQk95U0xObUM2WlNBbWd4WUtpVXFhRVVsTVU4akh2aXhoUXktV0haaXkwY1doeXZ1ZGctSFlOaGN2eFZYZk9HbnJQeGs3TUxXcjVpbFZreW1vOGNja2JKNXV1R3hfNXZQWnpjIiwiaWQiOiJmY19jbUgtYXRDa0Z2NnJwdFFQbHJURmdBUV8xIn0=",
+     "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWWllrWm5TMjVMY0V4S1J6TmZORzVGWWpjeFkwbzFNVFJXZG1RME4xbFFNMUZvV1U5UWNWZE1OMDB5TW1GZlFtaHZhWFpuUlRZNFZ6Rmpla2wxWTBkVU1tSTFSRWR4WTNGSk56aExiMEZDWTJ4a2IxZGxlbTg1TkZoSlFSSVhZMjFJTFdGMFEydEdkalp5Y0hSUlVHeHlWRVpuUVZFYUlrRklUakJGTjBaS1FUZFRjVEZXY25SVFlXSkpOMDF2TjNkdlNFbGtiVlZNVjNjIiwiZmN2IjoiMyIsImVpIjoiY21ILWF0Q2tGdjZycHRRUGxyVEZnQVEiLCJxYyI6IkNqTjNhR0YwSjNNZ2RHaGxJR0psYzNRZ2QyRjVJSFJ2SUhSeVlXTnJJSE52WTJsaGJDQnRaV1JwWVNCaGJtRnNlWFJwWTNNUUFIMnR6UUFfIiwicXVlc3Rpb24iOiJXaGF0IGFyZSB0aGUgNyBDJ3Mgb2Ygc29jaWFsIG1lZGlhPyIsImxrIjoiR2lKM2FHRjBJR0Z5WlNCMGFHVWdOeUJqSjNNZ2IyWWdjMjlqYVdGc0lHMWxaR2xoIiwiYnMiOiJjNDNQUFF2Q01CQ0FZVnd6T1djNlZPaUhkckJGSERzNGliTjBjRHJhMUFiU0hDUXBvZl9lS2lpdG9qamZ3M3QzckdCUjBRZ2pvQ0xvcVlOYTZncFFvLXFkTEMyUWhxTzJEcThHMnp5TmVlaF9ZX25FN016Q29rRUgwb0pyQk95U0xObUM2WlNBbWd4WUtpVXFhRVVsTVU4akh2aXhoUXktV0haaXkwY1doeXZ1ZGctSFlOaGN2eFZYZk9HbnJQeGs3TUxXcjVpbFZreW1vOGNja2JKNXV1R3hfNXZQWnpjIiwiaWQiOiJmY19jbUgtYXRDa0Z2NnJwdFFQbHJURmdBUV8xIn0%3D"
+    },
+    {
+     "question": "What are some social media analytics tools?",
+     "type": "ai_overview",
+     "page_token": "Dm81snicHZPNbqNIFIUX8yydTdIdCmz3OFI0AkOBScCugqqC2lhAYcAUP7FJDOzmXeYN5m3maYbuxT3f4krnSkf3_P2PrNr6vz_-LYehv708P9_v9x9F1xUy_5F1zXNym9rs-dzJ6vxXLq_Z667vTM-2lBz6pqe5jX-RcRpiFgHcYQWoCfU9Wgs_A32NmnLCCh3SiJvR7KtxvR0O0APcocB3BPMhrRIL7lEIvVx2YHFc8ZbeGHHXy64T0gVJZNSsxQMmYkoIp17rRsyka49JLXNiwCjfpEqJMPRXviUgd6xJODxOYXl5JyIJVe6k0hoFFYeAuoDbPcnJeEkbSokCZ-HAmlLcEE042II8Zdt73rquCOUxI9tK1KuZRdDOFNcMlXJNZ6hRBjru-GPWUMAZbkICVl7kfqasmMJabpYbLQ6F5Tvc9igCKYEHpI59Tg0NO_pEbdfk0kgQ4QFzuim8ZMCL_Gs2yw8UUstXe5QRV1ky2lAm37Cyn2JQvqHZ4Mzqx2TGmgehFrfonkDZHJjguV2uPMkrosRzeHH3VBXVwfTHd2KN8cW4ihn2_IKGwPR3CbPWRO3PHi1n0hp-HtIvDJGKGJ6owx2hjhTT7RzYY-O14kha6oZN-RFp8pjUeESSx0ELzUBFCgLbikMyHUwLxKHsIoXvfC0LoOoPwQ6USwpX3MZq1hoKocYtk9jmCsR2MTRCK6NAoSsCeRigh49XVibDY3LNH29d80uyKpGPTS6q5DFpEzkNVXZ7HLpO3r5p8KH59Y76frW-u0hnup7oxl3f64bOC0N_W_i28H3he2foxd6665YxLaMU1pWqZSl2Rpk1pMjU7cADY05Vv4_ZvUgZrZeIipity9SRSsL8ee_gr1Qd5-N28TwsnvnC88LzQvTwuyavp3MzvDSJkE-nRbuXXDydKvHyuz2nrHG-J8Ouhl-baz-go7yGsNDRCTydxtv1_KI7x5-f5xX4EvXW7M126qx79WkLY7OzN4x9_9S_aTr4uV0r6_X2z81GUf8H8dVAiw",
+     "serpapi_ai_overview_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=Dm81snicHZPNbqNIFIUX8yydTdIdCmz3OFI0AkOBScCugqqC2lhAYcAUP7FJDOzmXeYN5m3maYbuxT3f4krnSkf3_P2PrNr6vz_-LYehv708P9_v9x9F1xUy_5F1zXNym9rs-dzJ6vxXLq_Z667vTM-2lBz6pqe5jX-RcRpiFgHcYQWoCfU9Wgs_A32NmnLCCh3SiJvR7KtxvR0O0APcocB3BPMhrRIL7lEIvVx2YHFc8ZbeGHHXy64T0gVJZNSsxQMmYkoIp17rRsyka49JLXNiwCjfpEqJMPRXviUgd6xJODxOYXl5JyIJVe6k0hoFFYeAuoDbPcnJeEkbSokCZ-HAmlLcEE042II8Zdt73rquCOUxI9tK1KuZRdDOFNcMlXJNZ6hRBjru-GPWUMAZbkICVl7kfqasmMJabpYbLQ6F5Tvc9igCKYEHpI59Tg0NO_pEbdfk0kgQ4QFzuim8ZMCL_Gs2yw8UUstXe5QRV1ky2lAm37Cyn2JQvqHZ4Mzqx2TGmgehFrfonkDZHJjguV2uPMkrosRzeHH3VBXVwfTHd2KN8cW4ihn2_IKGwPR3CbPWRO3PHi1n0hp-HtIvDJGKGJ6owx2hjhTT7RzYY-O14kha6oZN-RFp8pjUeESSx0ELzUBFCgLbikMyHUwLxKHsIoXvfC0LoOoPwQ6USwpX3MZq1hoKocYtk9jmCsR2MTRCK6NAoSsCeRigh49XVibDY3LNH29d80uyKpGPTS6q5DFpEzkNVXZ7HLpO3r5p8KH59Y76frW-u0hnup7oxl3f64bOC0N_W_i28H3he2foxd6665YxLaMU1pWqZSl2Rpk1pMjU7cADY05Vv4_ZvUgZrZeIipity9SRSsL8ee_gr1Qd5-N28TwsnvnC88LzQvTwuyavp3MzvDSJkE-nRbuXXDydKvHyuz2nrHG-J8Ouhl-baz-go7yGsNDRCTydxtv1_KI7x5-f5xX4EvXW7M126qx79WkLY7OzN4x9_9S_aTr4uV0r6_X2z81GUf8H8dVAiw",
+     "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWWllrWm5TMjVMY0V4S1J6TmZORzVGWWpjeFkwbzFNVFJXZG1RME4xbFFNMUZvV1U5UWNWZE1OMDB5TW1GZlFtaHZhWFpuUlRZNFZ6Rmpla2wxWTBkVU1tSTFSRWR4WTNGSk56aExiMEZDWTJ4a2IxZGxlbTg1TkZoSlFSSVhZMjFJTFdGMFEydEdkalp5Y0hSUlVHeHlWRVpuUVZFYUlrRklUakJGTjBaS1FUZFRjVEZXY25SVFlXSkpOMDF2TjNkdlNFbGtiVlZNVjNjIiwiZmN2IjoiMyIsImVpIjoiY21ILWF0Q2tGdjZycHRRUGxyVEZnQVEiLCJxYyI6IkNqTjNhR0YwSjNNZ2RHaGxJR0psYzNRZ2QyRjVJSFJ2SUhSeVlXTnJJSE52WTJsaGJDQnRaV1JwWVNCaGJtRnNlWFJwWTNNUUFIMnR6UUFfIiwicXVlc3Rpb24iOiJXaGF0IGFyZSBzb21lIHNvY2lhbCBtZWRpYSBhbmFseXRpY3MgdG9vbHM/IiwibGsiOiJjNVBTS3M5SUxGRklMRXBWS003UEJSSEptWWs1Q3JtcEtabUpDb2w1aVRtVkpabkp4UW9sLWZrNXhRQSIsImJzIjoiYzQzUFBRdkNNQkNBWVZ3ek9XYzZWT2lIZHJCRkhEczRpYk4wY0RyYTFBYlNIQ1Fwb2ZfZUtpaXRvampmdzN0M3JHQlIwUWdqb0NMb3FZTmE2Z3BRby1xZExDMlFocU8yRHE4RzJ6eU5lZWhfWV9uRTdNekNva0VIMG9KckJPeVNMTm1DNlpTQW1neFlLaVVxYUVVbE1VOGpIdml4aFF5LVdIWml5MGNXaHl2dWRnLUhZTmhjdnhWWGZPR25yUHhrN01MV3I1aWxWa3ltbzhjY2tiSjV1dUd4XzV2UFp6YyIsImlkIjoiZmNfY21ILWF0Q2tGdjZycHRRUGxyVEZnQVFfMSJ9",
+     "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWWllrWm5TMjVMY0V4S1J6TmZORzVGWWpjeFkwbzFNVFJXZG1RME4xbFFNMUZvV1U5UWNWZE1OMDB5TW1GZlFtaHZhWFpuUlRZNFZ6Rmpla2wxWTBkVU1tSTFSRWR4WTNGSk56aExiMEZDWTJ4a2IxZGxlbTg1TkZoSlFSSVhZMjFJTFdGMFEydEdkalp5Y0hSUlVHeHlWRVpuUVZFYUlrRklUakJGTjBaS1FUZFRjVEZXY25SVFlXSkpOMDF2TjNkdlNFbGtiVlZNVjNjIiwiZmN2IjoiMyIsImVpIjoiY21ILWF0Q2tGdjZycHRRUGxyVEZnQVEiLCJxYyI6IkNqTjNhR0YwSjNNZ2RHaGxJR0psYzNRZ2QyRjVJSFJ2SUhSeVlXTnJJSE52WTJsaGJDQnRaV1JwWVNCaGJtRnNlWFJwWTNNUUFIMnR6UUFfIiwicXVlc3Rpb24iOiJXaGF0IGFyZSBzb21lIHNvY2lhbCBtZWRpYSBhbmFseXRpY3MgdG9vbHM%2FIiwibGsiOiJjNVBTS3M5SUxGRklMRXBWS003UEJSSEptWWs1Q3JtcEtabUpDb2w1aVRtVkpabkp4UW9sLWZrNXhRQSIsImJzIjoiYzQzUFBRdkNNQkNBWVZ3ek9XYzZWT2lIZHJCRkhEczRpYk4wY0RyYTFBYlNIQ1Fwb2ZfZUtpaXRvampmdzN0M3JHQlIwUWdqb0NMb3FZTmE2Z3BRby1xZExDMlFocU8yRHE4RzJ6eU5lZWhfWV9uRTdNekNva0VIMG9KckJPeVNMTm1DNlpTQW1neFlLaVVxYUVVbE1VOGpIdml4aFF5LVdIWml5MGNXaHl2dWRnLUhZTmhjdnhWWGZPR25yUHhrN01MV3I1aWxWa3ltbzhjY2tiSjV1dUd4XzV2UFp6YyIsImlkIjoiZmNfY21ILWF0Q2tGdjZycHRRUGxyVEZnQVFfMSJ9"
+    }
+   ],
+   "ai_overview": {
+    "page_token": "818oKXiczVXfcro4FH6BfY1lL_wpaKnYzjCdBLGirW3aqrUX60DAgIIIwX-93GfZq32YfYB9mJ0N_1rQ2un2ZjczEDg5-XJycr58v_3uOsvFXz_9akfRil7y_Ha7rRHfJ65Vw77H63S_xPzMd2mI7Svqr0NsydgOfc-q-QZHXHlNudTsmNkAZ7uyteT2G_mMw1QWOMuRsdet6pGy6Gya4SpC92741CEAcQm-PDV0as3Z8rs55ac8ey1-PmuznxqtWcuaKZ0LeCYRMdBqDaFxVrvjdY85gP-0aSpwWKcAiD5zg-whX4BT2cPwtOSjNJAY3iEUAFDyJkBLrf4JSOYD2cPckZZjkG5r0toKbCSfpRBwtGZ5A0rhb_LmS9IFvrS5UktiYTCwbDjdPopOO8AAhUNQjrzzOdvCH9s3bItZLo9B8lVyUxpEP35tQUe8vwUIoc_ylgN0b8kjIsfYH7bAouGYzeJNwgpc4I2QdXXewTZOPkIa173ydCH41wYNla650zZga0xv0GgJ1u05Ph8MCOCxwfxcXzctc2pPBX6VTL9KzPVGoyFJgiT-SHiH6RvxaJF4VQiqTcdrhXhSu6nBes66gz0fJFtVnA_zgLL9H5x1AWyBYHms_KugYgIVkvsoPlAfDkuk0_ULTgC0AGiDm4tSqaqFr1OsO2wx61AGCzu5CZQYrrQTIr9FX1oUFivwvWlpdoqukNy9ISrpcMp8pByhsiENOgUrKe9HBUOg2THGkN1Wt2DkD9OBdjIhS-wAEBjfKBlIqV5VLYuz1NSCEzseVVFjcpAF6N0OeyqMc4CyqAjpp4GS-OLMgs5QUAGwlJQO6Njg263_ZU-S8-yQNgW6qe3dZgUlc1cd4vXd_ZPUkURxMJSoNyQf88r3jH-haPj_zrxc70iqd58xj3yBeYnenWbeR3qH-ql1dZp5MQvgx3on5l4lvTtmHoROgXmT5I6PYyAJ84707hvMi4P7jHnDEkKBee96V2Le4wnmpXpXYF6vm-ndKeZlevfOvO_pnf4NvUv4Z6VdWfzWc3JSBNXmejQf23agBS_nQmDUGyCoeutRQCboqyI486JLTzfdH1PHvISNXrQ3f0yZwb-0TC6Qx7Ye_UIrkW1VDItGla2-r0R-JQp1vKhQHzu6W_Es09Er-lJ395GD6RXnuaEvC3qzLe3rL2rLedoubGA9Lxsmfa0vdhf99S5aBONgNhpSdNYNn7xr_bpNqzvUa242Z7bRfxy3hOew35kZ_WfpRbqD9wjjroBb4ktvdq1K0uRVaY-Mx2k1gq3Hfbh_Xq2Hr9beiNSBq8LmTFJvNOxU9xu9Ww_1a_eun0RF5XlX9F-eH_R-cMuxbVJLrnNeiGVWFOICDBAYA6DHStUjkBUAfAhYf8NKyvAhQN0JQKx4UdtnJ8xRrE8tupFb4oVUb51jEeOWJYgG55Fov5LFOkeXoVz_A4eWHrFj0KM_53_r1j-z6Yny",
+    "serpapi_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=818oKXiczVXfcro4FH6BfY1lL_wpaKnYzjCdBLGirW3aqrUX60DAgIIIwX-93GfZq32YfYB9mJ0N_1rQ2un2ZjczEDg5-XJycr58v_3uOsvFXz_9akfRil7y_Ha7rRHfJ65Vw77H63S_xPzMd2mI7Svqr0NsydgOfc-q-QZHXHlNudTsmNkAZ7uyteT2G_mMw1QWOMuRsdet6pGy6Gya4SpC92741CEAcQm-PDV0as3Z8rs55ac8ey1-PmuznxqtWcuaKZ0LeCYRMdBqDaFxVrvjdY85gP-0aSpwWKcAiD5zg-whX4BT2cPwtOSjNJAY3iEUAFDyJkBLrf4JSOYD2cPckZZjkG5r0toKbCSfpRBwtGZ5A0rhb_LmS9IFvrS5UktiYTCwbDjdPopOO8AAhUNQjrzzOdvCH9s3bItZLo9B8lVyUxpEP35tQUe8vwUIoc_ylgN0b8kjIsfYH7bAouGYzeJNwgpc4I2QdXXewTZOPkIa173ydCH41wYNla650zZga0xv0GgJ1u05Ph8MCOCxwfxcXzctc2pPBX6VTL9KzPVGoyFJgiT-SHiH6RvxaJF4VQiqTcdrhXhSu6nBes66gz0fJFtVnA_zgLL9H5x1AWyBYHms_KugYgIVkvsoPlAfDkuk0_ULTgC0AGiDm4tSqaqFr1OsO2wx61AGCzu5CZQYrrQTIr9FX1oUFivwvWlpdoqukNy9ISrpcMp8pByhsiENOgUrKe9HBUOg2THGkN1Wt2DkD9OBdjIhS-wAEBjfKBlIqV5VLYuz1NSCEzseVVFjcpAF6N0OeyqMc4CyqAjpp4GS-OLMgs5QUAGwlJQO6Njg263_ZU-S8-yQNgW6qe3dZgUlc1cd4vXd_ZPUkURxMJSoNyQf88r3jH-haPj_zrxc70iqd58xj3yBeYnenWbeR3qH-ql1dZp5MQvgx3on5l4lvTtmHoROgXmT5I6PYyAJ84707hvMi4P7jHnDEkKBee96V2Le4wnmpXpXYF6vm-ndKeZlevfOvO_pnf4NvUv4Z6VdWfzWc3JSBNXmejQf23agBS_nQmDUGyCoeutRQCboqyI486JLTzfdH1PHvISNXrQ3f0yZwb-0TC6Qx7Ye_UIrkW1VDItGla2-r0R-JQp1vKhQHzu6W_Es09Er-lJ395GD6RXnuaEvC3qzLe3rL2rLedoubGA9Lxsmfa0vdhf99S5aBONgNhpSdNYNn7xr_bpNqzvUa242Z7bRfxy3hOew35kZ_WfpRbqD9wjjroBb4ktvdq1K0uRVaY-Mx2k1gq3Hfbh_Xq2Hr9beiNSBq8LmTFJvNOxU9xu9Ww_1a_eun0RF5XlX9F-eH_R-cMuxbVJLrnNeiGVWFOICDBAYA6DHStUjkBUAfAhYf8NKyvAhQN0JQKx4UdtnJ8xRrE8tupFb4oVUb51jEeOWJYgG55Fov5LFOkeXoVz_A4eWHrFj0KM_53_r1j-z6Yny"
+   },
+   "organic_results": [
+    {
+     "position": 1,
+     "title": "Top Social Media Analytics Tools for Startups & Small ...",
+     "link": "https://stormlikes.com/blog/top-social-media-analytics-tools-for-startups-small-businesses",
+     "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=CAESlwEBxCJF1_9ucT6XQ9IDGux4qWVQmLbQFQcF18rLb1K8i360wlGjyMwQp3HpgzSviHBGScPjHaFifOhJ2MB20Kc4t5SZcK8q4SZLoR23RV0x-Uc_QoL9Zp-hA2F_57moHuxWlgcpzl9KFjPbRiHqE4sFHaiFjHbHtWUoqEGXEBtbbhMOwK0ST8v4QxytVpFO0WhCJkMXhZRY&ved=2ahUKEwjQpa3TgJOYAxX-lYkEHRZaEUAQFnoECBoQAQ&uoh=1",
+     "displayed_link": "https://stormlikes.com › blog › top-social-media-analyti...",
+     "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAe1BMVEX____y8fLBv8K7ubze3d_49_jh4OJoZG0AAAAxKTlHQU4fFCm2tLjS0dM7NEKXlZrLys0VBiF5dX1ZVV-pp6u8u77m5efr6-wqITOHg4p1cXl_fIOMiY8AABAAAAgKABoQAB4FABhBO0hOSVStq7BeWmMdDyiin6VtaXIUkA1-AAAA7UlEQVR4AcXLRZbEQBADURXLzNDMcP8TGsYwtO-_yxdKfJKQSsNIZfGHcex57PkCvwQMDaI4EUizYSCxyrnORa7CgjkWLDEyGNgKiiUmEWugKVoyGg5ugA2n1nCMbrvbGEBU6FnWGHmxKvGDTuUUa1rsMGvk3udgijEmqVUH8njKesTIbjDa8ASeL1fv3LeTP8U9Bo7U-eF0w52n8-XwmKLDoD1uLbNDASTec-tPsSYGL_adbYNRtsHIcI9BXV3fCl8kNTD93PGTpsNsw0eEiQyjNOcNKxmwl9RG79h7lvjBqvuegzuswH8iqfFpHQnIDd9J3MOOAAAAAElFTkSuQmCC.png",
+     "date": "Mar 28, 2023",
+     "snippet": "For many, Google Analytics is more than just a website traffic and engagement report monitor. It can also be used to analyze social media ...",
+     "snippet_highlighted_words": [
+      "Google Analytics"
+     ],
+     "about_this_result": {
+      "source": {
+       "description": "For many, Google Analytics is more than just a website traffic and engagement report monitor. It can also be used to analyze social media ...",
+       "source_info_link": "https://stormlikes.com/blog/top-social-media-analytics-tools-for-startups-small-businesses",
+       "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAe1BMVEX____y8fLBv8K7ubze3d_49_jh4OJoZG0AAAAxKTlHQU4fFCm2tLjS0dM7NEKXlZrLys0VBiF5dX1ZVV-pp6u8u77m5efr6-wqITOHg4p1cXl_fIOMiY8AABAAAAgKABoQAB4FABhBO0hOSVStq7BeWmMdDyiin6VtaXIUkA1-AAAA7UlEQVR4AcXLRZbEQBADURXLzNDMcP8TGsYwtO-_yxdKfJKQSsNIZfGHcex57PkCvwQMDaI4EUizYSCxyrnORa7CgjkWLDEyGNgKiiUmEWugKVoyGg5ugA2n1nCMbrvbGEBU6FnWGHmxKvGDTuUUa1rsMGvk3udgijEmqVUH8njKesTIbjDa8ASeL1fv3LeTP8U9Bo7U-eF0w52n8-XwmKLDoD1uLbNDASTec-tPsSYGL_adbYNRtsHIcI9BXV3fCl8kNTD93PGTpsNsw0eEiQyjNOcNKxmwl9RG79h7lvjBqvuegzuswH8iqfFpHQnIDd9J3MOOAAAAAElFTkSuQmCC.png"
+      },
+      "languages": [
+       "en"
+      ],
+      "regions": [
+       "US"
+      ]
+     },
+     "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CtoBL2dvdG8_dXJsPUNBRVNsd0VCeENKRjE1aWMyUDFhSEtSck1ieURuSVFJeE5seVF0MjJtWjA0cXJLWEIyNFVDTGJSdUdDb1YzLUE1UWs1ZDFVdThsUzl0NWU1anhFZ3Vua0lPZlZTM3FNNGZsQUotcEZFMnFPTGc3UnN2ekxRWVF1aGg5cHdkMGpTeERha21YdFY5SERuWk5nQThhRk5razJCcDExaTU2YWZnbmduN195OFFrYXZmTm9iQ09qSmc1aktrYUR2NEUtTWNuOEwyZnVrX3NZbUs2bmwSBBoCCAAawwgSABoAIgAqADIGCAMSAnVzOgBCBAgBEABKAFoAcgB6AIJAnwgIABAAGAAgACoaCgZ3aGF0J3MV8kp0PxoEd2hhdBoFd2hhdHMqCgoDdGhlFQAAAAAqeAoEYmVzdBV4emhAGgcxMCB3YXlzGhBhbHRlcm5hdGl2ZSB3YXlzGgZiZXR0ZXIaBWdyZWF0Gg5tb3N0IGVmZmVjdGl2ZRoGbmljZXN0GgdwZXJmZWN0GgZwcm9wZXIaBXJpZ2h0Ggh0cmFja2luZxoHYmVzdHdheSppCgN3YXkVAAAAABoHMTAgd2F5cxoQYWx0ZXJuYXRpdmUgd2F5cxoEZm9ybRoDaG93GgZtZXRob2QaBXBsYWNlGgVyb3V0ZRoIc29sdXRpb24aCHRyYWNraW5nGgR3YXlzGgdiZXN0d2F5KgkKAnRvFQAAAAAqSAoFdHJhY2sVAAAAABoEZmluZBoGZm9sbG93GgZsb2NhdGUaB21vbml0b3IaCm1vbml0b3JpbmcaBXRyYWNlGgh0cmFja2luZyowCgZzb2NpYWwVOILoQBoLc29jaWFsbWVkaWEaFHNvY2lhbG1lZGlhYW5hbHl0aWNzKmAKBW1lZGlhFR9e4EAaB21lZGlhJ3MaCm1vbml0b3JpbmcaCm5ldHdvcmtpbmcaC3NvY2lhbG1lZGlhGhRzb2NpYWxtZWRpYWFuYWx5dGljcxoObWVkaWFhbmFseXRpY3MqTAoJYW5hbHl0aWNzFYs32EAaCGFuYWx5c2lzGgptb25pdG9yaW5nGhRzb2NpYWxtZWRpYWFuYWx5dGljcxoObWVkaWFhbmFseXRpY3My2gEvZ290bz91cmw9Q0FFU2x3RUJ4Q0pGMTVpYzJQMWFIS1JyTWJ5RG5JUUl4Tmx5UXQyMm1aMDRxcktYQjI0VUNMYlJ1R0NvVjMtQTVRazVkMVV1OGxTOXQ1ZTVqeEVndW5rSU9mVlMzcU00ZmxBSi1wRkUycU9MZzdSc3Z6TFFZUXVoaDlwd2QwalN4RGFrbVh0VjlIRG5aTmdBOGFGTmtrMkJwMTFpNTZhZmduZ243X3k4UWthdmZOb2JDT2pKZzVqS2thRHY0RS1NY244TDJmdWtfc1ltSzZubDpEVG9wIDxiPlNvY2lhbCBNZWRpYSBBbmFseXRpY3M8L2I-IFRvb2xzIGZvciBTdGFydHVwcyAmYW1wOyBTbWFsbCAuLi5CmQFGb3IgbWFueSwgPGI-R29vZ2xlIEFuYWx5dGljczwvYj4gaXMgbW9yZSB0aGFuIGp1c3QgYSB3ZWJzaXRlIHRyYWZmaWMgYW5kIGVuZ2FnZW1lbnQgcmVwb3J0IG1vbml0b3IuIEl0IGNhbiBhbHNvIGJlIHVzZWQgdG8gYW5hbHl6ZSBzb2NpYWwgbWVkaWEmbmJzcDsuLi5KA3RoZUoCdG9SBHdoYXRSA2hvdyICEAFIAFgAaAA",
+     "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CtoBL2dvdG8_dXJsPUNBRVNsd0VCeENKRjE1aWMyUDFhSEtSck1ieURuSVFJeE5seVF0MjJtWjA0cXJLWEIyNFVDTGJSdUdDb1YzLUE1UWs1ZDFVdThsUzl0NWU1anhFZ3Vua0lPZlZTM3FNNGZsQUotcEZFMnFPTGc3UnN2ekxRWVF1aGg5cHdkMGpTeERha21YdFY5SERuWk5nQThhRk5razJCcDExaTU2YWZnbmduN195OFFrYXZmTm9iQ09qSmc1aktrYUR2NEUtTWNuOEwyZnVrX3NZbUs2bmwSBBoCCAAawwgSABoAIgAqADIGCAMSAnVzOgBCBAgBEABKAFoAcgB6AIJAnwgIABAAGAAgACoaCgZ3aGF0J3MV8kp0PxoEd2hhdBoFd2hhdHMqCgoDdGhlFQAAAAAqeAoEYmVzdBV4emhAGgcxMCB3YXlzGhBhbHRlcm5hdGl2ZSB3YXlzGgZiZXR0ZXIaBWdyZWF0Gg5tb3N0IGVmZmVjdGl2ZRoGbmljZXN0GgdwZXJmZWN0GgZwcm9wZXIaBXJpZ2h0Ggh0cmFja2luZxoHYmVzdHdheSppCgN3YXkVAAAAABoHMTAgd2F5cxoQYWx0ZXJuYXRpdmUgd2F5cxoEZm9ybRoDaG93GgZtZXRob2QaBXBsYWNlGgVyb3V0ZRoIc29sdXRpb24aCHRyYWNraW5nGgR3YXlzGgdiZXN0d2F5KgkKAnRvFQAAAAAqSAoFdHJhY2sVAAAAABoEZmluZBoGZm9sbG93GgZsb2NhdGUaB21vbml0b3IaCm1vbml0b3JpbmcaBXRyYWNlGgh0cmFja2luZyowCgZzb2NpYWwVOILoQBoLc29jaWFsbWVkaWEaFHNvY2lhbG1lZGlhYW5hbHl0aWNzKmAKBW1lZGlhFR9e4EAaB21lZGlhJ3MaCm1vbml0b3JpbmcaCm5ldHdvcmtpbmcaC3NvY2lhbG1lZGlhGhRzb2NpYWxtZWRpYWFuYWx5dGljcxoObWVkaWFhbmFseXRpY3MqTAoJYW5hbHl0aWNzFYs32EAaCGFuYWx5c2lzGgptb25pdG9yaW5nGhRzb2NpYWxtZWRpYWFuYWx5dGljcxoObWVkaWFhbmFseXRpY3My2gEvZ290bz91cmw9Q0FFU2x3RUJ4Q0pGMTVpYzJQMWFIS1JyTWJ5RG5JUUl4Tmx5UXQyMm1aMDRxcktYQjI0VUNMYlJ1R0NvVjMtQTVRazVkMVV1OGxTOXQ1ZTVqeEVndW5rSU9mVlMzcU00ZmxBSi1wRkUycU9MZzdSc3Z6TFFZUXVoaDlwd2QwalN4RGFrbVh0VjlIRG5aTmdBOGFGTmtrMkJwMTFpNTZhZmduZ243X3k4UWthdmZOb2JDT2pKZzVqS2thRHY0RS1NY244TDJmdWtfc1ltSzZubDpEVG9wIDxiPlNvY2lhbCBNZWRpYSBBbmFseXRpY3M8L2I-IFRvb2xzIGZvciBTdGFydHVwcyAmYW1wOyBTbWFsbCAuLi5CmQFGb3IgbWFueSwgPGI-R29vZ2xlIEFuYWx5dGljczwvYj4gaXMgbW9yZSB0aGFuIGp1c3QgYSB3ZWJzaXRlIHRyYWZmaWMgYW5kIGVuZ2FnZW1lbnQgcmVwb3J0IG1vbml0b3IuIEl0IGNhbiBhbHNvIGJlIHVzZWQgdG8gYW5hbHl6ZSBzb2NpYWwgbWVkaWEmbmJzcDsuLi5KA3RoZUoCdG9SBHdoYXRSA2hvdyICEAFIAFgAaAA",
+     "source": "Stormlikes",
+     "read_more_link": "https://www.google.com/goto?url=CAES7wEBxCJF13xNqqounEkbzDiLgXhloI5Iq4Kg5p8cWRa_kB_GLwtWMR6qlrr8uZChV0dAtqtk3gIOe2Z5Tq7dJV4i1d1ENIPYRmAWGM78cB_ZcgBNJhPHBdIHJUC8UKjhYKrcIMuEb5pLUEzaHJTe6jnGD17bEbsAGQcgLze8XQZI8M3FnqS2rjJMstbK72Wdhm4ICGW5m2yIreuAiA7lml64N4omsuyC6OeQMny5Vle6lo0u22S20XbzpbfG7Tsq-1tHS3y3cxndEDa-N_h7dZCmQdfKcz0AiHmVFvxkKzA8_McJpL4ricSHEPyUyMC9Fg&gsessionid=Q-MoTQAt5Bu_FyvSPGoPytKJD2WC0uMKyk09UmPWGWYUZgCWw3WqbQ"
+    },
+    {
+     "position": 2,
+     "title": "Social Media Analytics: Which Metrics Actually Matter",
+     "link": "https://www.admeducation.com/learn/social-media/social-media-analytics/",
+     "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=CAEShAEBxCJF19KeVI7TSQEu5YIdz9sIUG7mqwiNfp72KiMS5t169TqVWsaDZGNqVEszz299L6rH-pJrz7CxuTelMsLO9eg3SGcy78vrn6bIpXrNIeg_q105yRXcU4QtT9V8P5MjEfG0QAG6T6qXW-8VK5xp43VOYqfW8CIC39-_XgBtsvUpSRw&ved=2ahUKEwjQpa3TgJOYAxX-lYkEHRZaEUAQFnoECB4QAQ&uoh=1",
+     "displayed_link": "https://www.admeducation.com › learn › social-media-a...",
+     "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAdVBMVEVSJV1SJV5SJF5QIVxOHltQIl1RJV5MGllEAFJeNWlwUHp0VX1fOWpCAFCFbI3RyNT29Pf___-mlqxKFFdGCVRtS3fl4Ofw7PGikaiVf5vi3ONaL2abiKIyAEN_Y4eFa414W4Gei6PJv8y0pbjBtcWNdZTZ0tx1BDr2AAABW0lEQVR4AV3Th3aEIBAFUGYgYskoLyBbU7b-_ydmjqJbnt1roRpDGt0_R6-Wu0wlbJ2zNMe5D1WqphD7um7atqlrz2pt9_mhSAqVcdIPAZow9OJJAr7ihEyUxow1uU2ywXZC3eodgP1Xdzh02z2A4_eMhtikIxB-JDprXZSfAPyub_o_YB-9KXXwaY-cF6w32CRLa6zeCAXjCRg9PcWPQEHJOMtrE8m5oG2AH08vcT8FfQ9EfkVOCx4RpNI7ulU0tbWpJCgao-VRpLcsLeR3QP2OdZiQXQc09gmYyB4w4fRz7YGXxO1azzM2wlS9_rKgG4GL0LNdMKNqfQVuwmb-n9oNYe0VrjOwFV8aVrbANS9IljfA_reWlER-9kCu5zdZkV0aAIT7-XwPAIanYaJh6TNKci-8YkWVqpdxex2G63YUz1U6329ecQm7mOo6RcekSbV_TAQ9LFXh9fAPUjkb7vF8tT8AAAAASUVORK5CYII.png",
+     "date": "Apr 4, 2026",
+     "snippet": "Tools for Tracking Social Media Analytics Social, Hootsuite, Metricool, or Socialinsider, all of which consolidate multi-channel data into one ...",
+     "snippet_highlighted_words": [
+      "Social, Hootsuite, Metricool, or Socialinsider"
+     ],
+     "rich_snippet": {
+      "top": {
+       "detected_extensions": {
+        "rating": 9.9,
+        "reviews": 26549
+       },
+       "extensions": [
+        "9.9/10(26,549)"
+       ]
+      }
+     },
+     "about_this_result": {
+      "source": {
+       "description": "Tools for Tracking Social Media Analytics Social, Hootsuite, Metricool, or Socialinsider, all of which consolidate multi-channel data into one ...",
+       "source_info_link": "https://www.admeducation.com/learn/social-media/social-media-analytics/",
+       "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAdVBMVEVSJV1SJV5SJF5QIVxOHltQIl1RJV5MGllEAFJeNWlwUHp0VX1fOWpCAFCFbI3RyNT29Pf___-mlqxKFFdGCVRtS3fl4Ofw7PGikaiVf5vi3ONaL2abiKIyAEN_Y4eFa414W4Gei6PJv8y0pbjBtcWNdZTZ0tx1BDr2AAABW0lEQVR4AV3Th3aEIBAFUGYgYskoLyBbU7b-_ydmjqJbnt1roRpDGt0_R6-Wu0wlbJ2zNMe5D1WqphD7um7atqlrz2pt9_mhSAqVcdIPAZow9OJJAr7ihEyUxow1uU2ywXZC3eodgP1Xdzh02z2A4_eMhtikIxB-JDprXZSfAPyub_o_YB-9KXXwaY-cF6w32CRLa6zeCAXjCRg9PcWPQEHJOMtrE8m5oG2AH08vcT8FfQ9EfkVOCx4RpNI7ulU0tbWpJCgao-VRpLcsLeR3QP2OdZiQXQc09gmYyB4w4fRz7YGXxO1azzM2wlS9_rKgG4GL0LNdMKNqfQVuwmb-n9oNYe0VrjOwFV8aVrbANS9IljfA_reWlER-9kCu5zdZkV0aAIT7-XwPAIanYaJh6TNKci-8YkWVqpdxex2G63YUz1U6329ecQm7mOo6RcekSbV_TAQ9LFXh9fAPUjkb7vF8tT8AAAAASUVORK5CYII.png"
+      },
+      "languages": [
+       "en"
+      ],
+      "regions": [
+       "US"
+      ]
+     },
+     "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CsEBL2dvdG8_dXJsPUNBRVNoQUVCeENKRjE3NzlORE5rUXhtekE3MkpZREo1NGszYWpMRHVadU5WTnVxODczcVJXY0l4ZHJGSzQybE1ualJjX284V3hwZkxCVmwxZkhhTzZxLXd1YVBBOFBrbGVGMnU4ak9FZ3BmMjZyWVpKMzZGVGdnRUlieTMyS2VqQVZIXzlxZHQ3WWswQTI1QnNMdzMyaE1yWjU2SDlnZkxpZnF6ekF4UXlVT3ZYeUM2eTRMMm9oZxIEGgIIABqnCBIAGgAiACoAMgYIARICdXM6AEIECAEQAEoAWgByAHoAgkCDCAgAEAAYACAAKhoKBndoYXQncxUAAAAAGgR3aGF0GgV3aGF0cyoKCgN0aGUVAAAAACp4CgRiZXN0FQAAAAAaBzEwIHdheXMaEGFsdGVybmF0aXZlIHdheXMaBmJldHRlchoFZ3JlYXQaDm1vc3QgZWZmZWN0aXZlGgZuaWNlc3QaB3BlcmZlY3QaBnByb3BlchoFcmlnaHQaCHRyYWNraW5nGgdiZXN0d2F5KmkKA3dheRUAAAAAGgcxMCB3YXlzGhBhbHRlcm5hdGl2ZSB3YXlzGgRmb3JtGgNob3caBm1ldGhvZBoFcGxhY2UaBXJvdXRlGghzb2x1dGlvbhoIdHJhY2tpbmcaBHdheXMaB2Jlc3R3YXkqCQoCdG8VAAAAACpICgV0cmFjaxVz04ZAGgRmaW5kGgZmb2xsb3caBmxvY2F0ZRoHbW9uaXRvchoKbW9uaXRvcmluZxoFdHJhY2UaCHRyYWNraW5nKjAKBnNvY2lhbBX4oQpBGgtzb2NpYWxtZWRpYRoUc29jaWFsbWVkaWFhbmFseXRpY3MqYAoFbWVkaWEVyM4IQRoHbWVkaWEncxoKbW9uaXRvcmluZxoKbmV0d29ya2luZxoLc29jaWFsbWVkaWEaFHNvY2lhbG1lZGlhYW5hbHl0aWNzGg5tZWRpYWFuYWx5dGljcypMCglhbmFseXRpY3MVJaMEQRoIYW5hbHlzaXMaCm1vbml0b3JpbmcaFHNvY2lhbG1lZGlhYW5hbHl0aWNzGg5tZWRpYWFuYWx5dGljczLBAS9nb3RvP3VybD1DQUVTaEFFQnhDSkYxNzc5TkROa1F4bXpBNzJKWURKNTRrM2FqTER1WnVOVk51cTg3M3FSV2NJeGRyRks0MmxNbmpSY19vOFd4cGZMQlZsMWZIYU82cS13dWFQQThQa2xlRjJ1OGpPRWdwZjI2cllaSjM2RlRnZ0VJYnkzMktlakFWSF85cWR0N1lrMEEyNUJzTHczMmhNclo1Nkg5Z2ZMaWZxenpBeFF5VU92WHlDNnk0TDJvaGc6PDxiPlNvY2lhbCBNZWRpYSBBbmFseXRpY3M8L2I-OiBXaGljaCBNZXRyaWNzIEFjdHVhbGx5IE1hdHRlckKeAVRvb2xzIGZvciBUcmFja2luZyBTb2NpYWwgTWVkaWEgQW5hbHl0aWNzIDxiPlNvY2lhbCwgSG9vdHN1aXRlLCBNZXRyaWNvb2wsIG9yIFNvY2lhbGluc2lkZXI8L2I-LCBhbGwgb2Ygd2hpY2ggY29uc29saWRhdGUgbXVsdGktY2hhbm5lbCBkYXRhIGludG8gb25lJm5ic3A7Li4uSgN0aGVKAnRvUgNob3dSBHdoYXQiAhABSABYAGgA",
+     "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CsEBL2dvdG8_dXJsPUNBRVNoQUVCeENKRjE3NzlORE5rUXhtekE3MkpZREo1NGszYWpMRHVadU5WTnVxODczcVJXY0l4ZHJGSzQybE1ualJjX284V3hwZkxCVmwxZkhhTzZxLXd1YVBBOFBrbGVGMnU4ak9FZ3BmMjZyWVpKMzZGVGdnRUlieTMyS2VqQVZIXzlxZHQ3WWswQTI1QnNMdzMyaE1yWjU2SDlnZkxpZnF6ekF4UXlVT3ZYeUM2eTRMMm9oZxIEGgIIABqnCBIAGgAiACoAMgYIARICdXM6AEIECAEQAEoAWgByAHoAgkCDCAgAEAAYACAAKhoKBndoYXQncxUAAAAAGgR3aGF0GgV3aGF0cyoKCgN0aGUVAAAAACp4CgRiZXN0FQAAAAAaBzEwIHdheXMaEGFsdGVybmF0aXZlIHdheXMaBmJldHRlchoFZ3JlYXQaDm1vc3QgZWZmZWN0aXZlGgZuaWNlc3QaB3BlcmZlY3QaBnByb3BlchoFcmlnaHQaCHRyYWNraW5nGgdiZXN0d2F5KmkKA3dheRUAAAAAGgcxMCB3YXlzGhBhbHRlcm5hdGl2ZSB3YXlzGgRmb3JtGgNob3caBm1ldGhvZBoFcGxhY2UaBXJvdXRlGghzb2x1dGlvbhoIdHJhY2tpbmcaBHdheXMaB2Jlc3R3YXkqCQoCdG8VAAAAACpICgV0cmFjaxVz04ZAGgRmaW5kGgZmb2xsb3caBmxvY2F0ZRoHbW9uaXRvchoKbW9uaXRvcmluZxoFdHJhY2UaCHRyYWNraW5nKjAKBnNvY2lhbBX4oQpBGgtzb2NpYWxtZWRpYRoUc29jaWFsbWVkaWFhbmFseXRpY3MqYAoFbWVkaWEVyM4IQRoHbWVkaWEncxoKbW9uaXRvcmluZxoKbmV0d29ya2luZxoLc29jaWFsbWVkaWEaFHNvY2lhbG1lZGlhYW5hbHl0aWNzGg5tZWRpYWFuYWx5dGljcypMCglhbmFseXRpY3MVJaMEQRoIYW5hbHlzaXMaCm1vbml0b3JpbmcaFHNvY2lhbG1lZGlhYW5hbHl0aWNzGg5tZWRpYWFuYWx5dGljczLBAS9nb3RvP3VybD1DQUVTaEFFQnhDSkYxNzc5TkROa1F4bXpBNzJKWURKNTRrM2FqTER1WnVOVk51cTg3M3FSV2NJeGRyRks0MmxNbmpSY19vOFd4cGZMQlZsMWZIYU82cS13dWFQQThQa2xlRjJ1OGpPRWdwZjI2cllaSjM2RlRnZ0VJYnkzMktlakFWSF85cWR0N1lrMEEyNUJzTHczMmhNclo1Nkg5Z2ZMaWZxenpBeFF5VU92WHlDNnk0TDJvaGc6PDxiPlNvY2lhbCBNZWRpYSBBbmFseXRpY3M8L2I-OiBXaGljaCBNZXRyaWNzIEFjdHVhbGx5IE1hdHRlckKeAVRvb2xzIGZvciBUcmFja2luZyBTb2NpYWwgTWVkaWEgQW5hbHl0aWNzIDxiPlNvY2lhbCwgSG9vdHN1aXRlLCBNZXRyaWNvb2wsIG9yIFNvY2lhbGluc2lkZXI8L2I-LCBhbGwgb2Ygd2hpY2ggY29uc29saWRhdGUgbXVsdGktY2hhbm5lbCBkYXRhIGludG8gb25lJm5ic3A7Li4uSgN0aGVKAnRvUgNob3dSBHdoYXQiAhABSABYAGgA",
+     "source": "admeducation.com"
+    },
+    {
+     "position": 3,
+     "title": "Your Complete Guide to Social Media Analytics",
+     "link": "https://diib.com/learn/what-is-social-media-analytics/",
+     "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=CAEScwHEIkXXUvYSNxK9AuPfmFYHyZ2Ng03aYI9YESi5VcrWp-bRn1KkAtYPtoT39xkLKACLjm_SoV_qGQ6wjF-Ylnl0q1H0p2yFBpXJgj01dJqDe1XMLNVhiHAaQZhFWnsFMV2s18B9GjfJ2U96z42iGegnTgM&ved=2ahUKEwjQpa3TgJOYAxX-lYkEHRZaEUAQFnoECCEQAQ&uoh=1",
+     "displayed_link": "https://diib.com › learn › what-is-social-media-analytics",
+     "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAACdklEQVR4AWJAAaGhzHq1UXn6tdHr9Gqi7gDxPyD7PyUYZAbILJCZILOBtjAyYAM6VZHiQIWHQZpoimuid4LsQrEcKOgGYL8ceCQBgij8i86ID9FZ0dm27bVt27Zt27atsLZrNqlkWbPZnnWSYb289zWqMiPCe0ik4gdmYSYBiK2JkRzCQ_y-GaUIFx-eyTTe_-cWVDcVweRwO7gn-3H6ZwhQIhPghPZTRTg-yusLuF3IEed_Y0QmwEmdZwQgdoK5kDdacAdggwDwMs5sKAA-th7ALsBp_ddgHOEAWeVp0NVdqwjq6a4DhwQvOGvweh5AVaM8ABwwIsQTRgdbKGDhY2KoDTxS_FUD4JseTMb8QzKAeqDFPOOEogR44aRO9Yf2fyGuMF41AMe1HsPoAG07HsOyWqxJB9APsyNDvHjcPSmsyZYKMG9rX7tosoZfvQ3ltmFlYyEZYptx-kvG7-XuQFldHhleMf3AGl4wekv6_OpsGUcQR4afPfVZw0-eeqQPzgpfO4BWsPW8FeFFW057QNSEhvRfeGAe4ITWExjubyJT12Tf5bT4E4x0HV01cPT_XTmDyDbWfV5_JxYlwCOHf1R_LoZSUkniPI1GkCXWeIC9v27WcKJD_-5AZkWa0iM4Kj9GqXDMxv8EPoyQIJyTfNhwtxR_vAtKAWA2HsE3Rjjvcd3yq-J2t7ZXzp11ZzVklKeBS5IvXBO11Xhh9uwY1BoiRYCt01sgATrj2yC7GUBAsyZKVb826jW9LAfZpdUQo8KADJTKQ_mBEjMJ9Igp7ynXRs0G2cWAC-hUR5gAHdIM6rUAo-YPFXz7G0gf0a2NbgSZjW4fAFts1RId7ffDAAAAAElFTkSuQmCC.png",
+     "snippet": "Social media analytics allows you to track key metrics and progress. By implementing a well-designed social media strategy, you'll grow faster than ever.",
+     "snippet_highlighted_words": [
+      "track key metrics and progress"
+     ],
+     "about_this_result": {
+      "source": {
+       "description": "Social media analytics allows you to track key metrics and progress. By implementing a well-designed social media strategy, you'll grow faster than ever.",
+       "source_info_link": "https://diib.com/learn/what-is-social-media-analytics/",
+       "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAACdklEQVR4AWJAAaGhzHq1UXn6tdHr9Gqi7gDxPyD7PyUYZAbILJCZILOBtjAyYAM6VZHiQIWHQZpoimuid4LsQrEcKOgGYL8ceCQBgij8i86ID9FZ0dm27bVt27Zt27atsLZrNqlkWbPZnnWSYb289zWqMiPCe0ik4gdmYSYBiK2JkRzCQ_y-GaUIFx-eyTTe_-cWVDcVweRwO7gn-3H6ZwhQIhPghPZTRTg-yusLuF3IEed_Y0QmwEmdZwQgdoK5kDdacAdggwDwMs5sKAA-th7ALsBp_ddgHOEAWeVp0NVdqwjq6a4DhwQvOGvweh5AVaM8ABwwIsQTRgdbKGDhY2KoDTxS_FUD4JseTMb8QzKAeqDFPOOEogR44aRO9Yf2fyGuMF41AMe1HsPoAG07HsOyWqxJB9APsyNDvHjcPSmsyZYKMG9rX7tosoZfvQ3ltmFlYyEZYptx-kvG7-XuQFldHhleMf3AGl4wekv6_OpsGUcQR4afPfVZw0-eeqQPzgpfO4BWsPW8FeFFW057QNSEhvRfeGAe4ITWExjubyJT12Tf5bT4E4x0HV01cPT_XTmDyDbWfV5_JxYlwCOHf1R_LoZSUkniPI1GkCXWeIC9v27WcKJD_-5AZkWa0iM4Kj9GqXDMxv8EPoyQIJyTfNhwtxR_vAtKAWA2HsE3Rjjvcd3yq-J2t7ZXzp11ZzVklKeBS5IvXBO11Xhh9uwY1BoiRYCt01sgATrj2yC7GUBAsyZKVb826jW9LAfZpdUQo8KADJTKQ_mBEjMJ9Igp7ynXRs0G2cWAC-hUR5gAHdIM6rUAo-YPFXz7G0gf0a2NbgSZjW4fAFts1RId7ffDAAAAAElFTkSuQmCC.png"
+      },
+      "languages": [
+       "en"
+      ],
+      "regions": [
+       "US"
+      ]
+     },
+     "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CqkBL2dvdG8_dXJsPUNBRVNjd0hFSWtYWEZ1c0dkMXRrYUV5QVJuSkk4UlBESWp2RkxQRS1DMHRhaV96eVloV1pTSFlKak84SU5aazVNR0ljaUZSUUtQeVNyNFNiTklLeXRlSkhSQm91ZnpMNlpKaXZjbW1LTHZBMmlsUC1OOEVPX2FnR3laWVFNa0ZnQ1VIUnQ1VXZ3Wlh4M0h4Qm1rZFNTYWZTNDlsVWVPQRIEGgIIABqeCBIAGgAiACoAMgYIAxICdXM6AEIECAEQAEoAWgByAHoAgkD6BwgAEAAYACAAKhoKBndoYXQncxWPM5U-GgR3aGF0GgV3aGF0cyoKCgN0aGUVAAAAACp4CgRiZXN0FeCywz0aBzEwIHdheXMaEGFsdGVybmF0aXZlIHdheXMaBmJldHRlchoFZ3JlYXQaDm1vc3QgZWZmZWN0aXZlGgZuaWNlc3QaB3BlcmZlY3QaBnByb3BlchoFcmlnaHQaCHRyYWNraW5nGgdiZXN0d2F5KmkKA3dheRWpUk4_GgcxMCB3YXlzGhBhbHRlcm5hdGl2ZSB3YXlzGgRmb3JtGgNob3caBm1ldGhvZBoFcGxhY2UaBXJvdXRlGghzb2x1dGlvbhoIdHJhY2tpbmcaBHdheXMaB2Jlc3R3YXkqCQoCdG8VAAAAACpICgV0cmFjaxUAAAAAGgRmaW5kGgZmb2xsb3caBmxvY2F0ZRoHbW9uaXRvchoKbW9uaXRvcmluZxoFdHJhY2UaCHRyYWNraW5nKjAKBnNvY2lhbBWeQARBGgtzb2NpYWxtZWRpYRoUc29jaWFsbWVkaWFhbmFseXRpY3MqYAoFbWVkaWEVLQ4DQRoHbWVkaWEncxoKbW9uaXRvcmluZxoKbmV0d29ya2luZxoLc29jaWFsbWVkaWEaFHNvY2lhbG1lZGlhYW5hbHl0aWNzGg5tZWRpYWFuYWx5dGljcypMCglhbmFseXRpY3MVlsLxQBoIYW5hbHlzaXMaCm1vbml0b3JpbmcaFHNvY2lhbG1lZGlhYW5hbHl0aWNzGg5tZWRpYWFuYWx5dGljczKpAS9nb3RvP3VybD1DQUVTY3dIRUlrWFhGdXNHZDF0a2FFeUFSbkpJOFJQRElqdkZMUEUtQzB0YWlfenlZaFdaU0hZSmpPOElOWms1TUdJY2lGUlFLUHlTcjRTYk5JS3l0ZUpIUkJvdWZ6TDZaSml2Y21tS0x2QTJpbFAtTjhFT19hZ0d5WllRTWtGZ0NVSFJ0NVV2d1pYeDNIeEJta2RTU2FmUzQ5bFVlT0E6RVlvdXIgQ29tcGxldGUgR3VpZGUgdG8gPGI-U29jaWFsIE1lZGlhIEFuYWx5dGljczwvYj4gLSBkaWliwq4gLSBMZWFybkKkAVNvY2lhbCBtZWRpYSBhbmFseXRpY3MgYWxsb3dzIHlvdSB0byA8Yj50cmFjayBrZXkgbWV0cmljcyBhbmQgcHJvZ3Jlc3M8L2I-LiBCeSBpbXBsZW1lbnRpbmcgYSB3ZWxsLWRlc2lnbmVkIHNvY2lhbCBtZWRpYSBzdHJhdGVneSwgeW91JiMzOTtsbCBncm93IGZhc3RlciB0aGFuIGV2ZXIuSgJ0b0oDdGhlUgR3aGF0UgNob3ciAhABSABYAGgA",
+     "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CqkBL2dvdG8_dXJsPUNBRVNjd0hFSWtYWEZ1c0dkMXRrYUV5QVJuSkk4UlBESWp2RkxQRS1DMHRhaV96eVloV1pTSFlKak84SU5aazVNR0ljaUZSUUtQeVNyNFNiTklLeXRlSkhSQm91ZnpMNlpKaXZjbW1LTHZBMmlsUC1OOEVPX2FnR3laWVFNa0ZnQ1VIUnQ1VXZ3Wlh4M0h4Qm1rZFNTYWZTNDlsVWVPQRIEGgIIABqeCBIAGgAiACoAMgYIAxICdXM6AEIECAEQAEoAWgByAHoAgkD6BwgAEAAYACAAKhoKBndoYXQncxWPM5U-GgR3aGF0GgV3aGF0cyoKCgN0aGUVAAAAACp4CgRiZXN0FeCywz0aBzEwIHdheXMaEGFsdGVybmF0aXZlIHdheXMaBmJldHRlchoFZ3JlYXQaDm1vc3QgZWZmZWN0aXZlGgZuaWNlc3QaB3BlcmZlY3QaBnByb3BlchoFcmlnaHQaCHRyYWNraW5nGgdiZXN0d2F5KmkKA3dheRWpUk4_GgcxMCB3YXlzGhBhbHRlcm5hdGl2ZSB3YXlzGgRmb3JtGgNob3caBm1ldGhvZBoFcGxhY2UaBXJvdXRlGghzb2x1dGlvbhoIdHJhY2tpbmcaBHdheXMaB2Jlc3R3YXkqCQoCdG8VAAAAACpICgV0cmFjaxUAAAAAGgRmaW5kGgZmb2xsb3caBmxvY2F0ZRoHbW9uaXRvchoKbW9uaXRvcmluZxoFdHJhY2UaCHRyYWNraW5nKjAKBnNvY2lhbBWeQARBGgtzb2NpYWxtZWRpYRoUc29jaWFsbWVkaWFhbmFseXRpY3MqYAoFbWVkaWEVLQ4DQRoHbWVkaWEncxoKbW9uaXRvcmluZxoKbmV0d29ya2luZxoLc29jaWFsbWVkaWEaFHNvY2lhbG1lZGlhYW5hbHl0aWNzGg5tZWRpYWFuYWx5dGljcypMCglhbmFseXRpY3MVlsLxQBoIYW5hbHlzaXMaCm1vbml0b3JpbmcaFHNvY2lhbG1lZGlhYW5hbHl0aWNzGg5tZWRpYWFuYWx5dGljczKpAS9nb3RvP3VybD1DQUVTY3dIRUlrWFhGdXNHZDF0a2FFeUFSbkpJOFJQRElqdkZMUEUtQzB0YWlfenlZaFdaU0hZSmpPOElOWms1TUdJY2lGUlFLUHlTcjRTYk5JS3l0ZUpIUkJvdWZ6TDZaSml2Y21tS0x2QTJpbFAtTjhFT19hZ0d5WllRTWtGZ0NVSFJ0NVV2d1pYeDNIeEJta2RTU2FmUzQ5bFVlT0E6RVlvdXIgQ29tcGxldGUgR3VpZGUgdG8gPGI-U29jaWFsIE1lZGlhIEFuYWx5dGljczwvYj4gLSBkaWliwq4gLSBMZWFybkKkAVNvY2lhbCBtZWRpYSBhbmFseXRpY3MgYWxsb3dzIHlvdSB0byA8Yj50cmFjayBrZXkgbWV0cmljcyBhbmQgcHJvZ3Jlc3M8L2I-LiBCeSBpbXBsZW1lbnRpbmcgYSB3ZWxsLWRlc2lnbmVkIHNvY2lhbCBtZWRpYSBzdHJhdGVneSwgeW91JiMzOTtsbCBncm93IGZhc3RlciB0aGFuIGV2ZXIuSgJ0b0oDdGhlUgR3aGF0UgNob3ciAhABSABYAGgA",
+     "source": "Diib",
+     "read_more_link": "https://www.google.com/goto?url=CAESzAEBxCJF10C6Jaa1QyJuuonweLKrKsfS3-oj-zYZIVOpptb_7if5gfK1RpP_FA6plHamSgvkf15LdwLYFUSgBwgkQuiKh0RJzPDa_8i1xqatLpUF5DFcgWytMoBahiNjDrgua80lpvOMuT1n3v_8MU5it6hAS4_oWnQkyqW-TMheI3EhlXESEFxVOYB6sC5mHToI-dQIRN8m5K6lo0_u6FHMOzm6_ruUIbIXGbb50kWhJtRLAVabXdbzS6NLr2kSD1Ok51_tD7_Jvgw9MKo&gsessionid=Q-MoTQAt5Bu_FyvSPGoPytKJD2WC0uMKyk09UmPWGWYUZgCWw3WqbQ"
+    },
+    {
+     "position": 4,
+     "title": "Social Media Analytics-6 Best Metrics to Track",
+     "link": "https://www.google.com/goto?url=CAESewHEIkXXDOvYce_Q11mWZ93Lz3UR38taVolfKYMpvzmoJHfaPU63o00UyN-e5Z45rgfCSv-AKh0H511iRKuMXSVBTPIB9vjoidXFOa-sX0XMiWKUltrxrMC9IabA8lQZdWnMjz2tYK5vm-H6FNbEkciHdyJOKINW0JAVcQ",
+     "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=CAESewHEIkXXHsuDGpt5vzCN497BOoRlJPTvi2S0zgiYopzuWG4Hk4pZmC4VT7za8ld7-T93kUB1duH-CsGWl6-mpPZqSkuLeRJKJHtuJXL1upZA1VCy7P9Jn6kxtwY9OXGkrgjRqaLU6BgrkTXIgRsCFwK--840Jp7Ju8LmEw&ved=2ahUKEwjQpa3TgJOYAxX-lYkEHRZaEUAQFnoECCAQAQ&uoh=1",
+     "displayed_link": "https://poweradspy.com › social-media-analytics-whats-w...",
+     "favicon": "https://serpapi.com/searches/6afe6165e59325c3ea38e4b4/images/DU0pe3noJKNmBsJY92NnpmVLmk3oYGzku_4Ln3FAH1Q.png",
+     "snippet": "Social media analytics is more comprehensive than tracking the likes, followings, retweets, clicks, previews, and impressions on social channels.",
+     "snippet_highlighted_words": [
+      "Social media analytics",
+      "tracking",
+      "social"
+     ],
+     "about_this_result": {
+      "source": {
+       "description": "Social media analytics is more comprehensive than tracking the likes, followings, retweets, clicks, previews, and impressions on social channels.",
+       "source_info_link": "https://www.google.com/goto?url=CAESewHEIkXXDOvYce_Q11mWZ93Lz3UR38taVolfKYMpvzmoJHfaPU63o00UyN-e5Z45rgfCSv-AKh0H511iRKuMXSVBTPIB9vjoidXFOa-sX0XMiWKUltrxrMC9IabA8lQZdWnMjz2tYK5vm-H6FNbEkciHdyJOKINW0JAVcQ",
+       "icon": "https://serpapi.com/searches/6afe6165e59325c3ea38e4b4/images/DU0pe3noJKNmBsJY92NnppB4ZyO4jFqcEpwVRE7jOz-ncvhDqCtEJJSw9zXuw26Z.png"
+      },
+      "languages": [
+       "en"
+      ],
+      "regions": [
+       "US"
+      ]
+     },
+     "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CrQBL2dvdG8_dXJsPUNBRVNld0hFSWtYWERPdlljZV9RMTFtV1o5M0x6M1VSMzh0YVZvbGZLWU1wdnptb0pIZmFQVTYzbzAwVXlOLWU1WjQ1cmdmQ1N2LUFLaDBINTExaVJLdU1YU1ZCVFBJQjl2am9pZFhGT2Etc1gwWE1pV0tVbHRyeHJNQzlJYWJBOGxRWmRXbk1qejJ0WUs1dm0tSDZGTmJFa2NpSGR5Sk9LSU5XMEpBVmNREgQaAggAGrgIEgIIABoAIgAqADIGCAMSAnVzOgBCBAgBEABKAFoAcgB6AIJAkggIABAAGAAgACoaCgZ3aGF0J3MV66IZPhoEd2hhdBoFd2hhdHMqCgoDdGhlFQAAAAAqeAoEYmVzdBUf-eA-GgcxMCB3YXlzGhBhbHRlcm5hdGl2ZSB3YXlzGgZiZXR0ZXIaBWdyZWF0Gg5tb3N0IGVmZmVjdGl2ZRoGbmljZXN0GgdwZXJmZWN0GgZwcm9wZXIaBXJpZ2h0Ggh0cmFja2luZxoHYmVzdHdheSppCgN3YXkV2VSDPhoHMTAgd2F5cxoQYWx0ZXJuYXRpdmUgd2F5cxoEZm9ybRoDaG93GgZtZXRob2QaBXBsYWNlGgVyb3V0ZRoIc29sdXRpb24aCHRyYWNraW5nGgR3YXlzGgdiZXN0d2F5KgkKAnRvFQAAAAAqSAoFdHJhY2sVaCsZQBoEZmluZBoGZm9sbG93GgZsb2NhdGUaB21vbml0b3IaCm1vbml0b3JpbmcaBXRyYWNlGgh0cmFja2luZyowCgZzb2NpYWwVBg0CQRoLc29jaWFsbWVkaWEaFHNvY2lhbG1lZGlhYW5hbHl0aWNzKmAKBW1lZGlhFXYi6kAaB21lZGlhJ3MaCm1vbml0b3JpbmcaCm5ldHdvcmtpbmcaC3NvY2lhbG1lZGlhGhRzb2NpYWxtZWRpYWFuYWx5dGljcxoObWVkaWFhbmFseXRpY3MqTAoJYW5hbHl0aWNzFbqY4UAaCGFuYWx5c2lzGgptb25pdG9yaW5nGhRzb2NpYWxtZWRpYWFuYWx5dGljcxoObWVkaWFhbmFseXRpY3MytAEvZ290bz91cmw9Q0FFU2V3SEVJa1hYRE92WWNlX1ExMW1XWjkzTHozVVIzOHRhVm9sZktZTXB2em1vSkhmYVBVNjNvMDBVeU4tZTVaNDVyZ2ZDU3YtQUtoMEg1MTFpUkt1TVhTVkJUUElCOXZqb2lkWEZPYS1zWDBYTWlXS1VsdHJ4ck1DOUlhYkE4bFFaZFduTWp6MnRZSzV2bS1INkZOYkVrY2lIZHlKT0tJTlcwSkFWY1E6UDxiPlNvY2lhbCBNZWRpYSBBbmFseXRpY3M8L2I-LTYgPGI-QmVzdDwvYj4gTWV0cmljcyB0byA8Yj5UcmFjazwvYj4gLSBQb3dlckFkU3B5QqYBPGI-U29jaWFsIG1lZGlhIGFuYWx5dGljczwvYj4gaXMgbW9yZSBjb21wcmVoZW5zaXZlIHRoYW4gPGI-dHJhY2tpbmc8L2I-IHRoZSBsaWtlcywgZm9sbG93aW5ncywgcmV0d2VldHMsIGNsaWNrcywgcHJldmlld3MsIGFuZCBpbXByZXNzaW9ucyBvbiA8Yj5zb2NpYWw8L2I-IGNoYW5uZWxzLkoCdG9KA3RoZVIEd2hhdFIDaG93IgIQAUgAWABoAA",
+     "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CrQBL2dvdG8_dXJsPUNBRVNld0hFSWtYWERPdlljZV9RMTFtV1o5M0x6M1VSMzh0YVZvbGZLWU1wdnptb0pIZmFQVTYzbzAwVXlOLWU1WjQ1cmdmQ1N2LUFLaDBINTExaVJLdU1YU1ZCVFBJQjl2am9pZFhGT2Etc1gwWE1pV0tVbHRyeHJNQzlJYWJBOGxRWmRXbk1qejJ0WUs1dm0tSDZGTmJFa2NpSGR5Sk9LSU5XMEpBVmNREgQaAggAGrgIEgIIABoAIgAqADIGCAMSAnVzOgBCBAgBEABKAFoAcgB6AIJAkggIABAAGAAgACoaCgZ3aGF0J3MV66IZPhoEd2hhdBoFd2hhdHMqCgoDdGhlFQAAAAAqeAoEYmVzdBUf-eA-GgcxMCB3YXlzGhBhbHRlcm5hdGl2ZSB3YXlzGgZiZXR0ZXIaBWdyZWF0Gg5tb3N0IGVmZmVjdGl2ZRoGbmljZXN0GgdwZXJmZWN0GgZwcm9wZXIaBXJpZ2h0Ggh0cmFja2luZxoHYmVzdHdheSppCgN3YXkV2VSDPhoHMTAgd2F5cxoQYWx0ZXJuYXRpdmUgd2F5cxoEZm9ybRoDaG93GgZtZXRob2QaBXBsYWNlGgVyb3V0ZRoIc29sdXRpb24aCHRyYWNraW5nGgR3YXlzGgdiZXN0d2F5KgkKAnRvFQAAAAAqSAoFdHJhY2sVaCsZQBoEZmluZBoGZm9sbG93GgZsb2NhdGUaB21vbml0b3IaCm1vbml0b3JpbmcaBXRyYWNlGgh0cmFja2luZyowCgZzb2NpYWwVBg0CQRoLc29jaWFsbWVkaWEaFHNvY2lhbG1lZGlhYW5hbHl0aWNzKmAKBW1lZGlhFXYi6kAaB21lZGlhJ3MaCm1vbml0b3JpbmcaCm5ldHdvcmtpbmcaC3NvY2lhbG1lZGlhGhRzb2NpYWxtZWRpYWFuYWx5dGljcxoObWVkaWFhbmFseXRpY3MqTAoJYW5hbHl0aWNzFbqY4UAaCGFuYWx5c2lzGgptb25pdG9yaW5nGhRzb2NpYWxtZWRpYWFuYWx5dGljcxoObWVkaWFhbmFseXRpY3MytAEvZ290bz91cmw9Q0FFU2V3SEVJa1hYRE92WWNlX1ExMW1XWjkzTHozVVIzOHRhVm9sZktZTXB2em1vSkhmYVBVNjNvMDBVeU4tZTVaNDVyZ2ZDU3YtQUtoMEg1MTFpUkt1TVhTVkJUUElCOXZqb2lkWEZPYS1zWDBYTWlXS1VsdHJ4ck1DOUlhYkE4bFFaZFduTWp6MnRZSzV2bS1INkZOYkVrY2lIZHlKT0tJTlcwSkFWY1E6UDxiPlNvY2lhbCBNZWRpYSBBbmFseXRpY3M8L2I-LTYgPGI-QmVzdDwvYj4gTWV0cmljcyB0byA8Yj5UcmFjazwvYj4gLSBQb3dlckFkU3B5QqYBPGI-U29jaWFsIG1lZGlhIGFuYWx5dGljczwvYj4gaXMgbW9yZSBjb21wcmVoZW5zaXZlIHRoYW4gPGI-dHJhY2tpbmc8L2I-IHRoZSBsaWtlcywgZm9sbG93aW5ncywgcmV0d2VldHMsIGNsaWNrcywgcHJldmlld3MsIGFuZCBpbXByZXNzaW9ucyBvbiA8Yj5zb2NpYWw8L2I-IGNoYW5uZWxzLkoCdG9KA3RoZVIEd2hhdFIDaG93IgIQAUgAWABoAA",
+     "source": "PowerAdSpy"
+    },
+    {
+     "position": 5,
+     "title": "What are the best social media analytics and what can ...",
+     "link": "https://www.google.com/goto?url=CAES4wEBxCJF159hSjqxFmf71Ct7PX1JljmX-PDn0CNJLnQe5-Gu52SJRRDOf4fxwuyoO-gc9D0-Hpeni-3KNkSH01fNAR2AmovBeO1aRMN9uOuSErkkm_OuiC0vihH29-fdPQwfxbu5KsCuf7ShSbpXR8-IMmY0CFBEkh74QPRc22ZAf70dx9K_RkjlIDdw0oUln27aBPjFEcq9oF-X9mR6Lyuq8GpQzDoSS77liPC6MLYTQJp2tgXNEWaBgGR_iqpIhp76MOkscvBzFav9u6rnX9Rjvi52D44g7zd30bibRlImkzWhMQ",
+     "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=CAES4wEBxCJF1zRVE5XTUT8hoj7_tZJtLqT9nJxMou-zhByU_7wYWGSBZz0ys_iqyv8FL9EEftqliM8iElC0_k4fXF57Icwh0ELC3hG1Q9R8qprqRsZDBV0anWhGy23OvD1gvMIru70POITYZHhJxKIeWtDw4UHXgdnTnYFD4Js1WCoU__4arx7lENzv-3pwuLCk2sXUpGkP8JYfOMJiUavLSYwCkfBpYSiq_LYEOzZF6F6YJaRdwPTPKry1xe_ORjx3YdRlL8c0tFXBZpZEfcdJqcn8vrmJjaxS7xK-OxvxydaJdvPLug&ved=2ahUKEwjQpa3TgJOYAxX-lYkEHRZaEUAQFnoECCQQAQ&uoh=1",
+     "displayed_link": "https://www.quora.com › What-are-the-best-social-medi...",
+     "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcBAMAAACAI8KnAAAAMFBMVEVHcEy4Kia5Kie5Kie5Kia5Kie5Kye5Kya5Kia5Kya5Kye5Kye5Kia5Kie5Kye4KybpLYg9AAAAEHRSTlMADBsoY5-1xoDS-f_mdeg3NaD4rAAAALBJREFUeAFjIAIwKhsJIHjMrullIQZwuc7Vu3fvmgGTFwfygPxCqOTs3WCwUwAiuXv3ntirp3fvhkh37d7XyMAg8Xr3CrCxs3cfAdF-u3eCDGdZvbsBxOXYvcsBSInu3iMANvH07kAgpbZ7K8SG6N1JQNJ8914I9_buYjQummI0o9AsgjjjCcwZEEfugToS1QuJKB7cPR_mfaiHP8ADBwyS4EFXDgKN8IA1BgEBAuEPAM0eYq2VgXsvAAAAAElFTkSuQmCC.png",
+     "date": "Apr 22, 2019",
+     "snippet": "A graph database, like Neo4j or OrientDB, will help you track individuals, the people they know, and how they are linked. This is very important ...",
+     "snippet_highlighted_words": [
+      "Neo4j or OrientDB"
+     ],
+     "about_this_result": {
+      "source": {
+       "description": "A graph database, like Neo4j or OrientDB, will help you track individuals, the people they know, and how they are linked. This is very important ...",
+       "source_info_link": "https://www.google.com/goto?url=CAES4wEBxCJF159hSjqxFmf71Ct7PX1JljmX-PDn0CNJLnQe5-Gu52SJRRDOf4fxwuyoO-gc9D0-Hpeni-3KNkSH01fNAR2AmovBeO1aRMN9uOuSErkkm_OuiC0vihH29-fdPQwfxbu5KsCuf7ShSbpXR8-IMmY0CFBEkh74QPRc22ZAf70dx9K_RkjlIDdw0oUln27aBPjFEcq9oF-X9mR6Lyuq8GpQzDoSS77liPC6MLYTQJp2tgXNEWaBgGR_iqpIhp76MOkscvBzFav9u6rnX9Rjvi52D44g7zd30bibRlImkzWhMQ",
+       "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcBAMAAACAI8KnAAAAMFBMVEVHcEy4Kia5Kie5Kie5Kia5Kie5Kye5Kya5Kia5Kya5Kye5Kye5Kia5Kie5Kye4KybpLYg9AAAAEHRSTlMADBsoY5-1xoDS-f_mdeg3NaD4rAAAALBJREFUeAFjIAIwKhsJIHjMrullIQZwuc7Vu3fvmgGTFwfygPxCqOTs3WCwUwAiuXv3ntirp3fvhkh37d7XyMAg8Xr3CrCxs3cfAdF-u3eCDGdZvbsBxOXYvcsBSInu3iMANvH07kAgpbZ7K8SG6N1JQNJ8914I9_buYjQummI0o9AsgjjjCcwZEEfugToS1QuJKB7cPR_mfaiHP8ADBwyS4EFXDgKN8IA1BgEBAuEPAM0eYq2VgXsvAAAAAElFTkSuQmCC.png"
+      },
+      "languages": [
+       "en"
+      ],
+      "regions": [
+       "US"
+      ]
+     },
+     "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CsACL2dvdG8_dXJsPUNBRVM0d0VCeENKRjE1OWhTanF4Rm1mNzFDdDdQWDFKbGptWC1QRG4wQ05KTG5RZTUtR3U1MlNKUlJET2Y0Znh3dXlvTy1nYzlEMC1IcGVuaS0zS05rU0gwMWZOQVIyQW1vdkJlTzFhUk1OOXVPdVNFcmtrbV9PdWlDMHZpaEgyOS1mZFBRd2Z4YnU1S3NDdWY3U2hTYnBYUjgtSU1tWTBDRkJFa2g3NFFQUmMyMlpBZjcwZHg5S19Sa2psSURkdzBvVWxuMjdhQlBqRkVjcTlvRi1YOW1SNkx5dXE4R3BRekRvU1M3N2xpUEM2TUxZVFFKcDJ0Z1hORVdhQmdHUl9pcXBJaHA3Nk1Pa3NjdkJ6RmF2OXU2cm5YOVJqdmk1MkQ0NGc3emQzMGJpYlJsSW1reldoTVESBBoCCAAawgkSABoAIgAqADIGCAMSAnVzOgBCBAgBEABKAFoAcgB6AIJAngkIABAAGAAgACoaCgZ3aGF0J3MVu4T2PRoEd2hhdBoFd2hhdHMqCgoDdGhlFQAAAAAqeAoEYmVzdBWKxU4_GgcxMCB3YXlzGhBhbHRlcm5hdGl2ZSB3YXlzGgZiZXR0ZXIaBWdyZWF0Gg5tb3N0IGVmZmVjdGl2ZRoGbmljZXN0GgdwZXJmZWN0GgZwcm9wZXIaBXJpZ2h0Ggh0cmFja2luZxoHYmVzdHdheSppCgN3YXkVAAAAABoHMTAgd2F5cxoQYWx0ZXJuYXRpdmUgd2F5cxoEZm9ybRoDaG93GgZtZXRob2QaBXBsYWNlGgVyb3V0ZRoIc29sdXRpb24aCHRyYWNraW5nGgR3YXlzGgdiZXN0d2F5KgkKAnRvFQAAAAAqSAoFdHJhY2sVlqLJPxoEZmluZBoGZm9sbG93GgZsb2NhdGUaB21vbml0b3IaCm1vbml0b3JpbmcaBXRyYWNlGgh0cmFja2luZyowCgZzb2NpYWwVG6YKQRoLc29jaWFsbWVkaWEaFHNvY2lhbG1lZGlhYW5hbHl0aWNzKmAKBW1lZGlhFd52CkEaB21lZGlhJ3MaCm1vbml0b3JpbmcaCm5ldHdvcmtpbmcaC3NvY2lhbG1lZGlhGhRzb2NpYWxtZWRpYWFuYWx5dGljcxoObWVkaWFhbmFseXRpY3MqTAoJYW5hbHl0aWNzFY56DkEaCGFuYWx5c2lzGgptb25pdG9yaW5nGhRzb2NpYWxtZWRpYWFuYWx5dGljcxoObWVkaWFhbmFseXRpY3MywAIvZ290bz91cmw9Q0FFUzR3RUJ4Q0pGMTU5aFNqcXhGbWY3MUN0N1BYMUpsam1YLVBEbjBDTkpMblFlNS1HdTUyU0pSUkRPZjRmeHd1eW9PLWdjOUQwLUhwZW5pLTNLTmtTSDAxZk5BUjJBbW92QmVPMWFSTU45dU91U0Vya2ttX091aUMwdmloSDI5LWZkUFF3ZnhidTVLc0N1ZjdTaFNicFhSOC1JTW1ZMENGQkVraDc0UVBSYzIyWkFmNzBkeDlLX1JramxJRGR3MG9VbG4yN2FCUGpGRWNxOW9GLVg5bVI2THl1cThHcFF6RG9TUzc3bGlQQzZNTFlUUUpwMnRnWE5FV2FCZ0dSX2lxcElocDc2TU9rc2N2QnpGYXY5dTZyblg5Ump2aTUyRDQ0Zzd6ZDMwYmliUmxJbWt6V2hNUTpWPGI-V2hhdDwvYj4gYXJlIHRoZSA8Yj5iZXN0IHNvY2lhbCBtZWRpYSBhbmFseXRpY3M8L2I-IGFuZCA8Yj53aGF0PC9iPiBjYW4gLi4uIC0gUXVvcmFCoAFBIGdyYXBoIGRhdGFiYXNlLCBsaWtlIDxiPk5lbzRqIG9yIE9yaWVudERCPC9iPiwgd2lsbCBoZWxwIHlvdSB0cmFjayBpbmRpdmlkdWFscywgdGhlIHBlb3BsZSB0aGV5IGtub3csIGFuZCBob3cgdGhleSBhcmUgbGlua2VkLiBUaGlzIGlzIHZlcnkgaW1wb3J0YW50Jm5ic3A7Li4uSgN0aGVKAnRvUgR3aGF0UgNob3ciAhABSABYAGgA",
+     "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CsACL2dvdG8_dXJsPUNBRVM0d0VCeENKRjE1OWhTanF4Rm1mNzFDdDdQWDFKbGptWC1QRG4wQ05KTG5RZTUtR3U1MlNKUlJET2Y0Znh3dXlvTy1nYzlEMC1IcGVuaS0zS05rU0gwMWZOQVIyQW1vdkJlTzFhUk1OOXVPdVNFcmtrbV9PdWlDMHZpaEgyOS1mZFBRd2Z4YnU1S3NDdWY3U2hTYnBYUjgtSU1tWTBDRkJFa2g3NFFQUmMyMlpBZjcwZHg5S19Sa2psSURkdzBvVWxuMjdhQlBqRkVjcTlvRi1YOW1SNkx5dXE4R3BRekRvU1M3N2xpUEM2TUxZVFFKcDJ0Z1hORVdhQmdHUl9pcXBJaHA3Nk1Pa3NjdkJ6RmF2OXU2cm5YOVJqdmk1MkQ0NGc3emQzMGJpYlJsSW1reldoTVESBBoCCAAawgkSABoAIgAqADIGCAMSAnVzOgBCBAgBEABKAFoAcgB6AIJAngkIABAAGAAgACoaCgZ3aGF0J3MVu4T2PRoEd2hhdBoFd2hhdHMqCgoDdGhlFQAAAAAqeAoEYmVzdBWKxU4_GgcxMCB3YXlzGhBhbHRlcm5hdGl2ZSB3YXlzGgZiZXR0ZXIaBWdyZWF0Gg5tb3N0IGVmZmVjdGl2ZRoGbmljZXN0GgdwZXJmZWN0GgZwcm9wZXIaBXJpZ2h0Ggh0cmFja2luZxoHYmVzdHdheSppCgN3YXkVAAAAABoHMTAgd2F5cxoQYWx0ZXJuYXRpdmUgd2F5cxoEZm9ybRoDaG93GgZtZXRob2QaBXBsYWNlGgVyb3V0ZRoIc29sdXRpb24aCHRyYWNraW5nGgR3YXlzGgdiZXN0d2F5KgkKAnRvFQAAAAAqSAoFdHJhY2sVlqLJPxoEZmluZBoGZm9sbG93GgZsb2NhdGUaB21vbml0b3IaCm1vbml0b3JpbmcaBXRyYWNlGgh0cmFja2luZyowCgZzb2NpYWwVG6YKQRoLc29jaWFsbWVkaWEaFHNvY2lhbG1lZGlhYW5hbHl0aWNzKmAKBW1lZGlhFd52CkEaB21lZGlhJ3MaCm1vbml0b3JpbmcaCm5ldHdvcmtpbmcaC3NvY2lhbG1lZGlhGhRzb2NpYWxtZWRpYWFuYWx5dGljcxoObWVkaWFhbmFseXRpY3MqTAoJYW5hbHl0aWNzFY56DkEaCGFuYWx5c2lzGgptb25pdG9yaW5nGhRzb2NpYWxtZWRpYWFuYWx5dGljcxoObWVkaWFhbmFseXRpY3MywAIvZ290bz91cmw9Q0FFUzR3RUJ4Q0pGMTU5aFNqcXhGbWY3MUN0N1BYMUpsam1YLVBEbjBDTkpMblFlNS1HdTUyU0pSUkRPZjRmeHd1eW9PLWdjOUQwLUhwZW5pLTNLTmtTSDAxZk5BUjJBbW92QmVPMWFSTU45dU91U0Vya2ttX091aUMwdmloSDI5LWZkUFF3ZnhidTVLc0N1ZjdTaFNicFhSOC1JTW1ZMENGQkVraDc0UVBSYzIyWkFmNzBkeDlLX1JramxJRGR3MG9VbG4yN2FCUGpGRWNxOW9GLVg5bVI2THl1cThHcFF6RG9TUzc3bGlQQzZNTFlUUUpwMnRnWE5FV2FCZ0dSX2lxcElocDc2TU9rc2N2QnpGYXY5dTZyblg5Ump2aTUyRDQ0Zzd6ZDMwYmliUmxJbWt6V2hNUTpWPGI-V2hhdDwvYj4gYXJlIHRoZSA8Yj5iZXN0IHNvY2lhbCBtZWRpYSBhbmFseXRpY3M8L2I-IGFuZCA8Yj53aGF0PC9iPiBjYW4gLi4uIC0gUXVvcmFCoAFBIGdyYXBoIGRhdGFiYXNlLCBsaWtlIDxiPk5lbzRqIG9yIE9yaWVudERCPC9iPiwgd2lsbCBoZWxwIHlvdSB0cmFjayBpbmRpdmlkdWFscywgdGhlIHBlb3BsZSB0aGV5IGtub3csIGFuZCBob3cgdGhleSBhcmUgbGlua2VkLiBUaGlzIGlzIHZlcnkgaW1wb3J0YW50Jm5ic3A7Li4uSgN0aGVKAnRvUgR3aGF0UgNob3ciAhABSABYAGgA",
+     "source": "Quora",
+     "read_more_link": "https://www.google.com/goto?url=CAESuQIBxCJF19CJ-fpis0dwJ8ytqxJz_pofmt_KlkiU4cC0zQFNtzfUl5fDuUvXc6U-O95uunjeRwhyK2mdAY2iTbPM7mC743sldnY2j_JpG5cnSZVlHYlm8zJccP_D82R0N28FwyRgSSzakYC_IoGU0QZIohHElbia7FXnIjj-4S8nso87x_0gjhp3_OgSZnCA22dR8LWuJxM4-1VJi6DIofWLLS4wv3erJWC6Lldxzym933qk16rKxu1HSluKk8JHwzU1ZZCRFHxr_gyfP8cd4h_XhX7fZO1x0rssCegzXxQEpBPKnqKkF6SzADPsewxNevGrrdwVOyGQerMbjc62RC7_uO_6aanIosA9qxL6URz6CtDvx0NwGU3RrsxkXrTAf-xMP48C5w33KRGwgaszn_eRabLnQeM1k9lP&gsessionid=Q-MoTQAt5Bu_FyvSPGoPytKJD2WC0uMKyk09UmPWGWYUZgCWw3WqbQ"
+    },
+    {
+     "position": 6,
+     "title": "Best Social Media Analytics Tools to Track Performance",
+     "link": "https://www.google.com/goto?url=CAESdgHEIkXX-HDAivOs63R4NZ-NrpN3RC3-9hdQucyo_pSbszvhgn11k_Ex2mw7eImCvFPMv1e5UBH9u3mpPzNlsSU6xrbH0oAjL7SL9DNHS5QFauNtyYwnz1xa0tsLh1_c1j-lJZtHluUj-7uGntGnAKXe-b0lmdw",
+     "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=CAESdgHEIkXX7jaR-aZNudS25kWpmBKLJfoZRQ5CjgtnKiHZ9kfyaH867od0VFDhJXlIY97-XpX40gzjMbJRb1sKSHXFUAr2ie6drebpQf8zIbBRPzMRZ8FNXyppnGD3XtO6oZC0H8H8ioWRpGzleHHXiygMbalOMak&ved=2ahUKEwjQpa3TgJOYAxX-lYkEHRZaEUAQFnoECCIQAQ&uoh=1",
+     "displayed_link": "https://socialninja.io › blog › social-media-analytics-tools",
+     "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgBAMAAACBVGfHAAAAKlBMVEVHcEwgLz8kNUYgLz4mN0klNkglNkgmN0klNkcjM0QlNUclNkglNUclNkjrVTwxAAAADnRSTlMAEyEH_-LC9HpJOZNfoDJmQcAAAACzSURBVHgBYxi0QICBUYGBWYHBmMHYgNkAKOBqkOKu0OIyy53bxZPFCSjg0uNSkuxSUuXK6-IDFmjJ9p0S5cri6crm5gEWWMztPSXS1cTTldXbFyzgBBbgnOXK7uMGMcMaJMDABdQFESjZDRJgjXRlKXSFGgoUABmqUusCFjiS4Xskyl3E03WJi4uJI8iMXS4ul11cqlyPJJeouPuAXLrFzeCI-yrXlgshS1w8GBgMoGjoAQDCEjIWnjxmJwAAAABJRU5ErkJggg.png",
+     "date": "Sep 25, 2024",
+     "snippet": "Google Analytics is a top choice. It shows how social media brings traffic to your website and tracks sales. Facebook, Twitter, and Instagram ...",
+     "snippet_highlighted_words": [
+      "Google Analytics"
+     ],
+     "about_this_result": {
+      "source": {
+       "description": "Google Analytics is a top choice. It shows how social media brings traffic to your website and tracks sales. Facebook, Twitter, and Instagram ...",
+       "source_info_link": "https://www.google.com/goto?url=CAESdgHEIkXX-HDAivOs63R4NZ-NrpN3RC3-9hdQucyo_pSbszvhgn11k_Ex2mw7eImCvFPMv1e5UBH9u3mpPzNlsSU6xrbH0oAjL7SL9DNHS5QFauNtyYwnz1xa0tsLh1_c1j-lJZtHluUj-7uGntGnAKXe-b0lmdw",
+       "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgBAMAAACBVGfHAAAAKlBMVEVHcEwgLz8kNUYgLz4mN0klNkglNkgmN0klNkcjM0QlNUclNkglNUclNkjrVTwxAAAADnRSTlMAEyEH_-LC9HpJOZNfoDJmQcAAAACzSURBVHgBYxi0QICBUYGBWYHBmMHYgNkAKOBqkOKu0OIyy53bxZPFCSjg0uNSkuxSUuXK6-IDFmjJ9p0S5cri6crm5gEWWMztPSXS1cTTldXbFyzgBBbgnOXK7uMGMcMaJMDABdQFESjZDRJgjXRlKXSFGgoUABmqUusCFjiS4Xskyl3E03WJi4uJI8iMXS4ul11cqlyPJJeouPuAXLrFzeCI-yrXlgshS1w8GBgMoGjoAQDCEjIWnjxmJwAAAABJRU5ErkJggg.png"
+      },
+      "languages": [
+       "en"
+      ],
+      "regions": [
+       "US"
+      ]
+     },
+     "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=Cq0BL2dvdG8_dXJsPUNBRVNkZ0hFSWtYWC1IREFpdk9zNjNSNE5aLU5ycE4zUkMzLTloZFF1Y3lvX3BTYnN6dmhnbjExa19FeDJtdzdlSW1DdkZQTXYxZTVVQkg5dTNtcFB6TmxzU1U2eHJiSDBvQWpMN1NMOUROSFM1UUZhdU50eVl3bnoxeGEwdHNMaDFfYzFqLWxKWnRIbHVVai03dUdudEduQUtYZS1iMGxtZHcSBBoCCAAanAgSAggAGgAiACoAMgYIAxICdXM6AEIECAEQAEoAWgByAHoAgkD2BwgAEAAYACAAKhoKBndoYXQncxXE6tE-GgR3aGF0GgV3aGF0cyoKCgN0aGUVAAAAACp4CgRiZXN0FfpGnz8aBzEwIHdheXMaEGFsdGVybmF0aXZlIHdheXMaBmJldHRlchoFZ3JlYXQaDm1vc3QgZWZmZWN0aXZlGgZuaWNlc3QaB3BlcmZlY3QaBnByb3BlchoFcmlnaHQaCHRyYWNraW5nGgdiZXN0d2F5KmkKA3dheRUAAAAAGgcxMCB3YXlzGhBhbHRlcm5hdGl2ZSB3YXlzGgRmb3JtGgNob3caBm1ldGhvZBoFcGxhY2UaBXJvdXRlGghzb2x1dGlvbhoIdHJhY2tpbmcaBHdheXMaB2Jlc3R3YXkqCQoCdG8VAAAAACpICgV0cmFjaxV4EZVAGgRmaW5kGgZmb2xsb3caBmxvY2F0ZRoHbW9uaXRvchoKbW9uaXRvcmluZxoFdHJhY2UaCHRyYWNraW5nKjAKBnNvY2lhbBXoytdAGgtzb2NpYWxtZWRpYRoUc29jaWFsbWVkaWFhbmFseXRpY3MqYAoFbWVkaWEV4RrQQBoHbWVkaWEncxoKbW9uaXRvcmluZxoKbmV0d29ya2luZxoLc29jaWFsbWVkaWEaFHNvY2lhbG1lZGlhYW5hbHl0aWNzGg5tZWRpYWFuYWx5dGljcypMCglhbmFseXRpY3MVAoC3QBoIYW5hbHlzaXMaCm1vbml0b3JpbmcaFHNvY2lhbG1lZGlhYW5hbHl0aWNzGg5tZWRpYWFuYWx5dGljczKtAS9nb3RvP3VybD1DQUVTZGdIRUlrWFgtSERBaXZPczYzUjROWi1OcnBOM1JDMy05aGRRdWN5b19wU2JzenZoZ24xMWtfRXgybXc3ZUltQ3ZGUE12MWU1VUJIOXUzbXBQek5sc1NVNnhyYkgwb0FqTDdTTDlETkhTNVFGYXVOdHlZd256MXhhMHRzTGgxX2Mxai1sSlp0SGx1VWotN3VHbnRHbkFLWGUtYjBsbWR3OkQ8Yj5CZXN0IFNvY2lhbCBNZWRpYSBBbmFseXRpY3M8L2I-IFRvb2xzIHRvIDxiPlRyYWNrPC9iPiBQZXJmb3JtYW5jZUKdATxiPkdvb2dsZSBBbmFseXRpY3M8L2I-IGlzIGEgdG9wIGNob2ljZS4gSXQgc2hvd3MgaG93IHNvY2lhbCBtZWRpYSBicmluZ3MgdHJhZmZpYyB0byB5b3VyIHdlYnNpdGUgYW5kIHRyYWNrcyBzYWxlcy4gRmFjZWJvb2ssIFR3aXR0ZXIsIGFuZCBJbnN0YWdyYW0mbmJzcDsuLi5KAnRvSgN0aGVSA2hvd1IEd2hhdCICEAFIAFgAaAA",
+     "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=Cq0BL2dvdG8_dXJsPUNBRVNkZ0hFSWtYWC1IREFpdk9zNjNSNE5aLU5ycE4zUkMzLTloZFF1Y3lvX3BTYnN6dmhnbjExa19FeDJtdzdlSW1DdkZQTXYxZTVVQkg5dTNtcFB6TmxzU1U2eHJiSDBvQWpMN1NMOUROSFM1UUZhdU50eVl3bnoxeGEwdHNMaDFfYzFqLWxKWnRIbHVVai03dUdudEduQUtYZS1iMGxtZHcSBBoCCAAanAgSAggAGgAiACoAMgYIAxICdXM6AEIECAEQAEoAWgByAHoAgkD2BwgAEAAYACAAKhoKBndoYXQncxXE6tE-GgR3aGF0GgV3aGF0cyoKCgN0aGUVAAAAACp4CgRiZXN0FfpGnz8aBzEwIHdheXMaEGFsdGVybmF0aXZlIHdheXMaBmJldHRlchoFZ3JlYXQaDm1vc3QgZWZmZWN0aXZlGgZuaWNlc3QaB3BlcmZlY3QaBnByb3BlchoFcmlnaHQaCHRyYWNraW5nGgdiZXN0d2F5KmkKA3dheRUAAAAAGgcxMCB3YXlzGhBhbHRlcm5hdGl2ZSB3YXlzGgRmb3JtGgNob3caBm1ldGhvZBoFcGxhY2UaBXJvdXRlGghzb2x1dGlvbhoIdHJhY2tpbmcaBHdheXMaB2Jlc3R3YXkqCQoCdG8VAAAAACpICgV0cmFjaxV4EZVAGgRmaW5kGgZmb2xsb3caBmxvY2F0ZRoHbW9uaXRvchoKbW9uaXRvcmluZxoFdHJhY2UaCHRyYWNraW5nKjAKBnNvY2lhbBXoytdAGgtzb2NpYWxtZWRpYRoUc29jaWFsbWVkaWFhbmFseXRpY3MqYAoFbWVkaWEV4RrQQBoHbWVkaWEncxoKbW9uaXRvcmluZxoKbmV0d29ya2luZxoLc29jaWFsbWVkaWEaFHNvY2lhbG1lZGlhYW5hbHl0aWNzGg5tZWRpYWFuYWx5dGljcypMCglhbmFseXRpY3MVAoC3QBoIYW5hbHlzaXMaCm1vbml0b3JpbmcaFHNvY2lhbG1lZGlhYW5hbHl0aWNzGg5tZWRpYWFuYWx5dGljczKtAS9nb3RvP3VybD1DQUVTZGdIRUlrWFgtSERBaXZPczYzUjROWi1OcnBOM1JDMy05aGRRdWN5b19wU2JzenZoZ24xMWtfRXgybXc3ZUltQ3ZGUE12MWU1VUJIOXUzbXBQek5sc1NVNnhyYkgwb0FqTDdTTDlETkhTNVFGYXVOdHlZd256MXhhMHRzTGgxX2Mxai1sSlp0SGx1VWotN3VHbnRHbkFLWGUtYjBsbWR3OkQ8Yj5CZXN0IFNvY2lhbCBNZWRpYSBBbmFseXRpY3M8L2I-IFRvb2xzIHRvIDxiPlRyYWNrPC9iPiBQZXJmb3JtYW5jZUKdATxiPkdvb2dsZSBBbmFseXRpY3M8L2I-IGlzIGEgdG9wIGNob2ljZS4gSXQgc2hvd3MgaG93IHNvY2lhbCBtZWRpYSBicmluZ3MgdHJhZmZpYyB0byB5b3VyIHdlYnNpdGUgYW5kIHRyYWNrcyBzYWxlcy4gRmFjZWJvb2ssIFR3aXR0ZXIsIGFuZCBJbnN0YWdyYW0mbmJzcDsuLi5KAnRvSgN0aGVSA2hvd1IEd2hhdCICEAFIAFgAaAA",
+     "source": "socialninja.io"
+    },
+    {
+     "position": 7,
+     "title": "A Complete Guide to Social Media Analytics Platforms",
+     "link": "https://www.google.com/goto?url=CAESjAEBxCJF15Yiws3nJO8AWQ3U8oeDQZPXCOeSJTB2RUjFyfG3ahT8lrvMt3tdS0kYeKby3ScIFQDbOqnAVE7XbxWHQuYCMCLYwuz9azuw1xVTyjZeScI0ZFZoi6Jl2f173MV5xs_QlDeADgyazJcq8n0oECZyhZF9jV4PKdoiochI6N72lSwrl7JvqWUnEQ",
+     "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=CAESjAEBxCJF15ksxRDgzqP4w2QZjc_-Fnwbeu-2Jr4yKbv-pflLu1QbwnOPMznveagCQDIwFCzVk53-tJw7bhY-TktPy6-SulXMkDLcbwR7zdjJmtxttZqPyWQq2tX7meuoyOiJFZmArLK7qJTO1JB477A3zELHHw8DPy6P6R6SeqGG9QcWwF-TMH2tXojcLg&ved=2ahUKEwjQpa3TgJOYAxX-lYkEHRZaEUAQFnoECB8QAQ&uoh=1",
+     "displayed_link": "https://www.socialwick.com › Blog",
+     "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAb1BMVEVHcEzRPMC8OeimN__QPL27OuqwOPioN_39Q0P2QV_fPqLrQICxOPPuQHrpQIi_Ouf-Q0CtN_z8Q0z_Qz7TPbylNv__RDarN_6zOPi7Oe74QlzgPqD9Q0bzQW3oP4zYPbDuQHvEO9_KO9LTPb3PPMc9bjZBAAAAF3RSTlMArlrNIYC3DQ2slVudedbcvsTPynDU1Jg5lEoAAADGSURBVCiRjc9ZEoMgEARQSdzXmJggCrje_4xhQA0WYKV_X3VPjef9lyiP3PbGtdPuGOPwwhy6WduG5t3DCLkZmG_WWszHe9E0LwABC245Qo1_whAWhVXVNM_rsqQ61pIImaQNQ4_0piSwVVrfa92AHDVlnP_u-kD7JBDnhVYF22pA45hoV5GaVLVRpDy9qibLEogxpjfF3SZFaVYoYqzwjGSSOhHfYkq6LjFNEaX0GRsYJ4psBgpEXzYTeVwY6MdpYtlt53wBhTUcSYQdAEYAAAAASUVORK5CYII.png",
+     "date": "Nov 15, 2024",
+     "snippet": "HootSuite is a social media analytics tool designed to provide social media users with a complete picture of the results of their social media ...",
+     "snippet_highlighted_words": [
+      "HootSuite"
+     ],
+     "about_this_result": {
+      "source": {
+       "description": "HootSuite is a social media analytics tool designed to provide social media users with a complete picture of the results of their social media ...",
+       "source_info_link": "https://www.google.com/goto?url=CAESjAEBxCJF15Yiws3nJO8AWQ3U8oeDQZPXCOeSJTB2RUjFyfG3ahT8lrvMt3tdS0kYeKby3ScIFQDbOqnAVE7XbxWHQuYCMCLYwuz9azuw1xVTyjZeScI0ZFZoi6Jl2f173MV5xs_QlDeADgyazJcq8n0oECZyhZF9jV4PKdoiochI6N72lSwrl7JvqWUnEQ",
+       "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAb1BMVEVHcEzRPMC8OeimN__QPL27OuqwOPioN_39Q0P2QV_fPqLrQICxOPPuQHrpQIi_Ouf-Q0CtN_z8Q0z_Qz7TPbylNv__RDarN_6zOPi7Oe74QlzgPqD9Q0bzQW3oP4zYPbDuQHvEO9_KO9LTPb3PPMc9bjZBAAAAF3RSTlMArlrNIYC3DQ2slVudedbcvsTPynDU1Jg5lEoAAADGSURBVCiRjc9ZEoMgEARQSdzXmJggCrje_4xhQA0WYKV_X3VPjef9lyiP3PbGtdPuGOPwwhy6WduG5t3DCLkZmG_WWszHe9E0LwABC245Qo1_whAWhVXVNM_rsqQ61pIImaQNQ4_0piSwVVrfa92AHDVlnP_u-kD7JBDnhVYF22pA45hoV5GaVLVRpDy9qibLEogxpjfF3SZFaVYoYqzwjGSSOhHfYkq6LjFNEaX0GRsYJ4psBgpEXzYTeVwY6MdpYtlt53wBhTUcSYQdAEYAAAAASUVORK5CYII.png"
+      },
+      "languages": [
+       "en"
+      ],
+      "regions": [
+       "US"
+      ]
+     },
+     "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CswBL2dvdG8_dXJsPUNBRVNqQUVCeENKRjE1WWl3czNuSk84QVdRM1U4b2VEUVpQWENPZVNKVEIyUlVqRnlmRzNhaFQ4bHJ2TXQzdGRTMGtZZUtieTNTY0lGUURiT3FuQVZFN1hieFdIUXVZQ01DTFl3dXo5YXp1dzF4VlR5alplU2NJMFpGWm9pNkpsMmYxNzNNVjV4c19RbERlQURneWF6SmNxOG4wb0VDWnloWkY5alY0UEtkb2lvY2hJNk43MmxTd3JsN0p2cVdVbkVREgQaAggAGrEIEgAaACIAKgAyBggCEgJ1czoAQgQIARAASgBaAHIAegCCQI0ICAAQABgAIAAqGgoGd2hhdCdzFUj9Vz8aBHdoYXQaBXdoYXRzKgoKA3RoZRUAAAAAKngKBGJlc3QVp-mvPxoHMTAgd2F5cxoQYWx0ZXJuYXRpdmUgd2F5cxoGYmV0dGVyGgVncmVhdBoObW9zdCBlZmZlY3RpdmUaBm5pY2VzdBoHcGVyZmVjdBoGcHJvcGVyGgVyaWdodBoIdHJhY2tpbmcaB2Jlc3R3YXkqaQoDd2F5FQAAAAAaBzEwIHdheXMaEGFsdGVybmF0aXZlIHdheXMaBGZvcm0aA2hvdxoGbWV0aG9kGgVwbGFjZRoFcm91dGUaCHNvbHV0aW9uGgh0cmFja2luZxoEd2F5cxoHYmVzdHdheSoJCgJ0bxUAAAAAKkgKBXRyYWNrFYiRLT8aBGZpbmQaBmZvbGxvdxoGbG9jYXRlGgdtb25pdG9yGgptb25pdG9yaW5nGgV0cmFjZRoIdHJhY2tpbmcqMAoGc29jaWFsFWkozUAaC3NvY2lhbG1lZGlhGhRzb2NpYWxtZWRpYWFuYWx5dGljcypgCgVtZWRpYRXo2MRAGgdtZWRpYSdzGgptb25pdG9yaW5nGgpuZXR3b3JraW5nGgtzb2NpYWxtZWRpYRoUc29jaWFsbWVkaWFhbmFseXRpY3MaDm1lZGlhYW5hbHl0aWNzKkwKCWFuYWx5dGljcxV-qK1AGghhbmFseXNpcxoKbW9uaXRvcmluZxoUc29jaWFsbWVkaWFhbmFseXRpY3MaDm1lZGlhYW5hbHl0aWNzMswBL2dvdG8_dXJsPUNBRVNqQUVCeENKRjE1WWl3czNuSk84QVdRM1U4b2VEUVpQWENPZVNKVEIyUlVqRnlmRzNhaFQ4bHJ2TXQzdGRTMGtZZUtieTNTY0lGUURiT3FuQVZFN1hieFdIUXVZQ01DTFl3dXo5YXp1dzF4VlR5alplU2NJMFpGWm9pNkpsMmYxNzNNVjV4c19RbERlQURneWF6SmNxOG4wb0VDWnloWkY5alY0UEtkb2lvY2hJNk43MmxTd3JsN0p2cVdVbkVROjtBIENvbXBsZXRlIEd1aWRlIHRvIDxiPlNvY2lhbCBNZWRpYSBBbmFseXRpY3M8L2I-IFBsYXRmb3Jtc0KeATxiPkhvb3RTdWl0ZTwvYj4gaXMgYSBzb2NpYWwgbWVkaWEgYW5hbHl0aWNzIHRvb2wgZGVzaWduZWQgdG8gcHJvdmlkZSBzb2NpYWwgbWVkaWEgdXNlcnMgd2l0aCBhIGNvbXBsZXRlIHBpY3R1cmUgb2YgdGhlIHJlc3VsdHMgb2YgdGhlaXIgc29jaWFsIG1lZGlhJm5ic3A7Li4uSgN0aGVKAnRvUgR3aGF0UgNob3ciAhABSABYAGgA",
+     "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CswBL2dvdG8_dXJsPUNBRVNqQUVCeENKRjE1WWl3czNuSk84QVdRM1U4b2VEUVpQWENPZVNKVEIyUlVqRnlmRzNhaFQ4bHJ2TXQzdGRTMGtZZUtieTNTY0lGUURiT3FuQVZFN1hieFdIUXVZQ01DTFl3dXo5YXp1dzF4VlR5alplU2NJMFpGWm9pNkpsMmYxNzNNVjV4c19RbERlQURneWF6SmNxOG4wb0VDWnloWkY5alY0UEtkb2lvY2hJNk43MmxTd3JsN0p2cVdVbkVREgQaAggAGrEIEgAaACIAKgAyBggCEgJ1czoAQgQIARAASgBaAHIAegCCQI0ICAAQABgAIAAqGgoGd2hhdCdzFUj9Vz8aBHdoYXQaBXdoYXRzKgoKA3RoZRUAAAAAKngKBGJlc3QVp-mvPxoHMTAgd2F5cxoQYWx0ZXJuYXRpdmUgd2F5cxoGYmV0dGVyGgVncmVhdBoObW9zdCBlZmZlY3RpdmUaBm5pY2VzdBoHcGVyZmVjdBoGcHJvcGVyGgVyaWdodBoIdHJhY2tpbmcaB2Jlc3R3YXkqaQoDd2F5FQAAAAAaBzEwIHdheXMaEGFsdGVybmF0aXZlIHdheXMaBGZvcm0aA2hvdxoGbWV0aG9kGgVwbGFjZRoFcm91dGUaCHNvbHV0aW9uGgh0cmFja2luZxoEd2F5cxoHYmVzdHdheSoJCgJ0bxUAAAAAKkgKBXRyYWNrFYiRLT8aBGZpbmQaBmZvbGxvdxoGbG9jYXRlGgdtb25pdG9yGgptb25pdG9yaW5nGgV0cmFjZRoIdHJhY2tpbmcqMAoGc29jaWFsFWkozUAaC3NvY2lhbG1lZGlhGhRzb2NpYWxtZWRpYWFuYWx5dGljcypgCgVtZWRpYRXo2MRAGgdtZWRpYSdzGgptb25pdG9yaW5nGgpuZXR3b3JraW5nGgtzb2NpYWxtZWRpYRoUc29jaWFsbWVkaWFhbmFseXRpY3MaDm1lZGlhYW5hbHl0aWNzKkwKCWFuYWx5dGljcxV-qK1AGghhbmFseXNpcxoKbW9uaXRvcmluZxoUc29jaWFsbWVkaWFhbmFseXRpY3MaDm1lZGlhYW5hbHl0aWNzMswBL2dvdG8_dXJsPUNBRVNqQUVCeENKRjE1WWl3czNuSk84QVdRM1U4b2VEUVpQWENPZVNKVEIyUlVqRnlmRzNhaFQ4bHJ2TXQzdGRTMGtZZUtieTNTY0lGUURiT3FuQVZFN1hieFdIUXVZQ01DTFl3dXo5YXp1dzF4VlR5alplU2NJMFpGWm9pNkpsMmYxNzNNVjV4c19RbERlQURneWF6SmNxOG4wb0VDWnloWkY5alY0UEtkb2lvY2hJNk43MmxTd3JsN0p2cVdVbkVROjtBIENvbXBsZXRlIEd1aWRlIHRvIDxiPlNvY2lhbCBNZWRpYSBBbmFseXRpY3M8L2I-IFBsYXRmb3Jtc0KeATxiPkhvb3RTdWl0ZTwvYj4gaXMgYSBzb2NpYWwgbWVkaWEgYW5hbHl0aWNzIHRvb2wgZGVzaWduZWQgdG8gcHJvdmlkZSBzb2NpYWwgbWVkaWEgdXNlcnMgd2l0aCBhIGNvbXBsZXRlIHBpY3R1cmUgb2YgdGhlIHJlc3VsdHMgb2YgdGhlaXIgc29jaWFsIG1lZGlhJm5ic3A7Li4uSgN0aGVKAnRvUgR3aGF0UgNob3ciAhABSABYAGgA",
+     "source": "SocialWick",
+     "read_more_link": "https://www.google.com/goto?url=CAES5AEBxCJF18XXArSmq8bSMrqRlJizW8uBnNUIvzCR42RciRRH46CBaR9Fwro8YZ9Kv82ID_4tCZJpWuZ5nLudKeGdAXhN--XcY-1WkiaHSSIMHqLKirmc4gu8u8UKMNAwAXWLsOQeX-t4y5btBTiktd5r1BB6KRvYRjkjm4evPQQ2JKADgpHGb0swcKOev4q1X0ahBU872Mbq_po_uNIBn7OInlpI_Frfcatw4zIkemm9eZ62QZzoDBuw2FT6lHX0m2Fj-z9F8phDIMf1nGFQA2Gn8HuJeY8YWlDpyN-SXvVljObhIio&gsessionid=Q-MoTQAt5Bu_FyvSPGoPytKJD2WC0uMKyk09UmPWGWYUZgCWw3WqbQ"
+    },
+    {
+     "position": 8,
+     "title": "Why You Should Track Social Media Analytics for Business ...",
+     "link": "https://www.google.com/goto?url=CAESdQHEIkXXBKvN7j9bgium2im-d8YGc6S2AXfeWQDyCwiS3ELem7nm67CEcueEX79g6JCjR3ZUlg8qUvY9K9D2e_qzY0dpAK4bdbGXiCIjkYq8byrX0ytSPqpzhe22WUWNmgjwMOnPnr-aPEuEXT0mK6Uf9QcwDA",
+     "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=CAESdQHEIkXXoHcZ_foDO3O5ysZ5YMicGeMMdhn6lk8z89mCINwll5pc8Heo8A9egbOACOkJgLTGrCJlu1xGcbroIMb2rjQu-rRl31exPIlvjQzE_ur8FZGFLNOSQmxisZuH0GArhGmDhNTfPWasrpdsqSqV_RHx5w&ved=2ahUKEwjQpa3TgJOYAxX-lYkEHRZaEUAQFnoECCMQAQ&uoh=1",
+     "displayed_link": "https://socinator.com › blog › track-social-media-analytics",
+     "favicon": "https://serpapi.com/searches/6afe6165e59325c3ea38e4b4/images/DU0pe3noJKNmBsJY92NnpuLoYpSLt1Bkyg8ImgPX2HM.png",
+     "date": "Dec 11, 2024",
+     "snippet": "The best way to track social media analytics is by measuring key metrics such as engagement rates, which allows you to identify what resonates ...",
+     "snippet_highlighted_words": [
+      "measuring key metrics such as engagement rates"
+     ],
+     "about_this_result": {
+      "source": {
+       "description": "The best way to track social media analytics is by measuring key metrics such as engagement rates, which allows you to identify what resonates ...",
+       "source_info_link": "https://www.google.com/goto?url=CAESdQHEIkXXBKvN7j9bgium2im-d8YGc6S2AXfeWQDyCwiS3ELem7nm67CEcueEX79g6JCjR3ZUlg8qUvY9K9D2e_qzY0dpAK4bdbGXiCIjkYq8byrX0ytSPqpzhe22WUWNmgjwMOnPnr-aPEuEXT0mK6Uf9QcwDA",
+       "icon": "https://serpapi.com/searches/6afe6165e59325c3ea38e4b4/images/DU0pe3noJKNmBsJY92NnpiKigX3y9rBZPi0Aqf8PAfwTOPlA--jvdqUUZdB11bd1.png"
+      },
+      "languages": [
+       "en"
+      ],
+      "regions": [
+       "US"
+      ]
+     },
+     "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CqwBL2dvdG8_dXJsPUNBRVNkUUhFSWtYWEJLdk43ajliZ2l1bTJpbS1kOFlHYzZTMkFYZmVXUUR5Q3dpUzNFTGVtN25tNjdDRWN1ZUVYNzlnNkpDalIzWlVsZzhxVXZZOUs5RDJlX3F6WTBkcEFLNGJkYkdYaUNJamtZcThieXJYMHl0U1BxcHpoZTIyV1VXTm1nandNT25QbnItYVBFdUVYVDBtSzZVZjlRY3dEQRIEGgIIABqZCBIAGgAiACoAMgYIAxICdXM6AEIECAEQAEoAWgByAHoAgkD1BwgAEAAYACAAKhoKBndoYXQncxUO0zk_GgR3aGF0GgV3aGF0cyoKCgN0aGUVAAAAACp4CgRiZXN0FUfBpz8aBzEwIHdheXMaEGFsdGVybmF0aXZlIHdheXMaBmJldHRlchoFZ3JlYXQaDm1vc3QgZWZmZWN0aXZlGgZuaWNlc3QaB3BlcmZlY3QaBnByb3BlchoFcmlnaHQaCHRyYWNraW5nGgdiZXN0d2F5KmkKA3dheRWg-iRAGgcxMCB3YXlzGhBhbHRlcm5hdGl2ZSB3YXlzGgRmb3JtGgNob3caBm1ldGhvZBoFcGxhY2UaBXJvdXRlGghzb2x1dGlvbhoIdHJhY2tpbmcaBHdheXMaB2Jlc3R3YXkqCQoCdG8VAAAAACpICgV0cmFjaxWJ4NVAGgRmaW5kGgZmb2xsb3caBmxvY2F0ZRoHbW9uaXRvchoKbW9uaXRvcmluZxoFdHJhY2UaCHRyYWNraW5nKjAKBnNvY2lhbBWZOOFAGgtzb2NpYWxtZWRpYRoUc29jaWFsbWVkaWFhbmFseXRpY3MqYAoFbWVkaWEVIFjZQBoHbWVkaWEncxoKbW9uaXRvcmluZxoKbmV0d29ya2luZxoLc29jaWFsbWVkaWEaFHNvY2lhbG1lZGlhYW5hbHl0aWNzGg5tZWRpYWFuYWx5dGljcypMCglhbmFseXRpY3MVdyr1QBoIYW5hbHlzaXMaCm1vbml0b3JpbmcaFHNvY2lhbG1lZGlhYW5hbHl0aWNzGg5tZWRpYWFuYWx5dGljczKsAS9nb3RvP3VybD1DQUVTZFFIRUlrWFhCS3ZON2o5YmdpdW0yaW0tZDhZR2M2UzJBWGZlV1FEeUN3aVMzRUxlbTdubTY3Q0VjdWVFWDc5ZzZKQ2pSM1pVbGc4cVV2WTlLOUQyZV9xelkwZHBBSzRiZGJHWGlDSWprWXE4YnlyWDB5dFNQcXB6aGUyMldVV05tZ2p3TU9uUG5yLWFQRXVFWFQwbUs2VWY5UWN3REE6Q1doeSBZb3UgU2hvdWxkIDxiPlRyYWNrIFNvY2lhbCBNZWRpYSBBbmFseXRpY3M8L2I-IGZvciBCdXNpbmVzcyAuLi5CngFUaGUgYmVzdCB3YXkgdG8gdHJhY2sgc29jaWFsIG1lZGlhIGFuYWx5dGljcyBpcyBieSA8Yj5tZWFzdXJpbmcga2V5IG1ldHJpY3Mgc3VjaCBhcyBlbmdhZ2VtZW50IHJhdGVzPC9iPiwgd2hpY2ggYWxsb3dzIHlvdSB0byBpZGVudGlmeSB3aGF0IHJlc29uYXRlcyZuYnNwOy4uLkoCdG9KA3RoZVIEd2hhdFIDaG93IgIQAUgAWABoAA",
+     "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CqwBL2dvdG8_dXJsPUNBRVNkUUhFSWtYWEJLdk43ajliZ2l1bTJpbS1kOFlHYzZTMkFYZmVXUUR5Q3dpUzNFTGVtN25tNjdDRWN1ZUVYNzlnNkpDalIzWlVsZzhxVXZZOUs5RDJlX3F6WTBkcEFLNGJkYkdYaUNJamtZcThieXJYMHl0U1BxcHpoZTIyV1VXTm1nandNT25QbnItYVBFdUVYVDBtSzZVZjlRY3dEQRIEGgIIABqZCBIAGgAiACoAMgYIAxICdXM6AEIECAEQAEoAWgByAHoAgkD1BwgAEAAYACAAKhoKBndoYXQncxUO0zk_GgR3aGF0GgV3aGF0cyoKCgN0aGUVAAAAACp4CgRiZXN0FUfBpz8aBzEwIHdheXMaEGFsdGVybmF0aXZlIHdheXMaBmJldHRlchoFZ3JlYXQaDm1vc3QgZWZmZWN0aXZlGgZuaWNlc3QaB3BlcmZlY3QaBnByb3BlchoFcmlnaHQaCHRyYWNraW5nGgdiZXN0d2F5KmkKA3dheRWg-iRAGgcxMCB3YXlzGhBhbHRlcm5hdGl2ZSB3YXlzGgRmb3JtGgNob3caBm1ldGhvZBoFcGxhY2UaBXJvdXRlGghzb2x1dGlvbhoIdHJhY2tpbmcaBHdheXMaB2Jlc3R3YXkqCQoCdG8VAAAAACpICgV0cmFjaxWJ4NVAGgRmaW5kGgZmb2xsb3caBmxvY2F0ZRoHbW9uaXRvchoKbW9uaXRvcmluZxoFdHJhY2UaCHRyYWNraW5nKjAKBnNvY2lhbBWZOOFAGgtzb2NpYWxtZWRpYRoUc29jaWFsbWVkaWFhbmFseXRpY3MqYAoFbWVkaWEVIFjZQBoHbWVkaWEncxoKbW9uaXRvcmluZxoKbmV0d29ya2luZxoLc29jaWFsbWVkaWEaFHNvY2lhbG1lZGlhYW5hbHl0aWNzGg5tZWRpYWFuYWx5dGljcypMCglhbmFseXRpY3MVdyr1QBoIYW5hbHlzaXMaCm1vbml0b3JpbmcaFHNvY2lhbG1lZGlhYW5hbHl0aWNzGg5tZWRpYWFuYWx5dGljczKsAS9nb3RvP3VybD1DQUVTZFFIRUlrWFhCS3ZON2o5YmdpdW0yaW0tZDhZR2M2UzJBWGZlV1FEeUN3aVMzRUxlbTdubTY3Q0VjdWVFWDc5ZzZKQ2pSM1pVbGc4cVV2WTlLOUQyZV9xelkwZHBBSzRiZGJHWGlDSWprWXE4YnlyWDB5dFNQcXB6aGUyMldVV05tZ2p3TU9uUG5yLWFQRXVFWFQwbUs2VWY5UWN3REE6Q1doeSBZb3UgU2hvdWxkIDxiPlRyYWNrIFNvY2lhbCBNZWRpYSBBbmFseXRpY3M8L2I-IGZvciBCdXNpbmVzcyAuLi5CngFUaGUgYmVzdCB3YXkgdG8gdHJhY2sgc29jaWFsIG1lZGlhIGFuYWx5dGljcyBpcyBieSA8Yj5tZWFzdXJpbmcga2V5IG1ldHJpY3Mgc3VjaCBhcyBlbmdhZ2VtZW50IHJhdGVzPC9iPiwgd2hpY2ggYWxsb3dzIHlvdSB0byBpZGVudGlmeSB3aGF0IHJlc29uYXRlcyZuYnNwOy4uLkoCdG9KA3RoZVIEd2hhdFIDaG93IgIQAUgAWABoAA",
+     "source": "Socinator"
+    },
+    {
+     "position": 9,
+     "title": "How You Can Analyze Social Media Data to Find Insights",
+     "link": "https://www.google.com/goto?url=CAESkAEBxCJF10-dShnlw4jCI-_CTGn0bjX163dxoH6-gSaX1FBt5k0elml8b8fiJ-jTZYl77ENiv4hSDgpWZlDXGL3eENxBFv-kCFTw0TH2wqHbf7PKaCkk33D3Eo_S14fqQ_9CMEpbHfSLWMJ3xaLRqdQzA42lpo0EO6eI0-oLhoNOIU2pMJxZGIEyKu3EO-uVZ20",
+     "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=CAESkAEBxCJF11J0y_TTsZKULkJqHucLLNoDzqqOToZVKKbpH8f4oBJljKcfiZFAWxnBd8Z6PsFD3vE2ygUPagqyx6xn6nscPfFNeakj8JK5P991izTvZTitatxFxichlVq0sN-E_Zc7mc7WUDT-FiD9ePwDh73K0tsmMWaENjFv0dWg3qL_gjOQUxDcYaQ-uLRpyJE&ved=2ahUKEwjQpa3TgJOYAxX-lYkEHRZaEUAQFnoECCYQAQ&uoh=1",
+     "displayed_link": "https://jellyacademy.ca › blog › how-you-can-analyze-so...",
+     "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABoAAAAgCAMAAAA7dZg3AAAAKlBMVEVZvelHcEy55fdWvelPuedgwOo6suVNuedCteY6suXR7vkwsORvxeskreOlG4ZRAAAADXRSTlNhAA5MbjXhe5i_B_MiPro3NwAAAPxJREFUKJGtk9uSAyEIRLkKqPn_313UGcdsJU-7_TTlQbqFBBy-KAF-UVI8KuXROCbehfR69Efk4fQZFQYutFAL47qRQEiwJ2raZ-uNHOwlEonK5XresuuWM9OJlledXu5uAUdCC693wvYfT97B3lBt5VbTLakDnaVbTGNfn1F9kPlEHZTmjueW1zu6TMSg89bcMkYONXLsVhLlNF03shyqz8pEmqlaXw2Z-o3KjBEDcSeGmh2zYTbhlVB7GBoOINdy2xEeaJhhFdRf78qUQolQGXs7kaWXjiRpkgO2GxHIOpkI1caXR8mfdtqgKd4o_Y5_BUjFB40-W3Qd_QDfyA_HcF7X6AAAAABJRU5ErkJggg.png",
+     "date": "Jul 10, 2024",
+     "snippet": "Set Clear Objectives: · Choose the Right Tools: · Identify Key Metrics: · Monitor Trends and Patterns: · Benchmark Against Competitors: · Iterate and ...",
+     "snippet_highlighted_words": [
+      "Set Clear Objectives"
+     ],
+     "sitelinks": {
+      "inline": [
+       {
+        "title": "Identify Key Metrics",
+        "link": "https://www.google.com/goto?url=CAEStAEBxCJF154paxljgGW_0go4q0-oBReZ_jV8uQUAcLdnzKYXnLrJFlZ5G0wozicY5SLIIb7MKL5v60rGSbrLqSoARrvPLKTJz2Uakb5bY1GUoa_KUexlRNA6TNp6ZtQe9Jd6bYrmKmm-jyB7bEe98RUHEMis3vZg1w8ERPQUcRfJYFoEyFzAmvJkzS3ZQM3fHE6_mGV86ABvw-lR5Ut4fV4lOFzgnA4Y_enrBMPI_v7NItXmEvk&gsessionid=Q-MoTQAt5Bu_FyvSPGoPytKJD2WC0uMKyk09UmPWGWYUZgCWw3WqbQ"
+       },
+       {
+        "title": "Monitor Trends And Patterns",
+        "link": "https://www.google.com/goto?url=CAESvgEBxCJF12a04KygUvBsoaK-wN5i1nhkJlZRVfASD-YrYDKHRJxZ7mHnIClSafT3XkLGdyZ5EslelgOlSuKSKhZN7v9Gx8Yq21T5e9ZZgoBJtRsc-5tKRNdNZxQ0K-jE_9L8fSS7ecA3cKVeyfNKsSF3PP_7tfiOz8UQdhg4H6UbF72Hf28OW4W8Dc3EnSiNA2zM_uVVvHwFyMXjFvu5cWMCsrsp7LF2fj4-1Q8wx5_V5PLQx-mEtXemD0Um3lTw&gsessionid=Q-MoTQAt5Bu_FyvSPGoPytKJD2WC0uMKyk09UmPWGWYUZgCWw3WqbQ"
+       },
+       {
+        "title": "Benchmark Against...",
+        "link": "https://www.google.com/goto?url=CAESvgEBxCJF12tZGJVT7nJ4mzqQOwamPTQQutISQHtvw7BbyOv85CRjyrAvozfCvwteNv12JEW-qnOfD4lnj4oKN-OKXG7EWtfOzwzgWfEqUcYQDx3ImbFQ-48YykREbTe6w28R6PlAIOCRhxSyb-F2ZXjbtCBHT1JCNHc3PyIQp0QXIPHBtLEyLcj97d88P81E7H7fyeIXjnL1p_5BSDjFa09qmFb6DFiFywgVxSPQGg0Wrt0_czaiw86HLvO09SWS&gsessionid=Q-MoTQAt5Bu_FyvSPGoPytKJD2WC0uMKyk09UmPWGWYUZgCWw3WqbQ"
+       }
+      ]
+     },
+     "about_this_result": {
+      "source": {
+       "description": "Set Clear Objectives: · Choose the Right Tools: · Identify Key Metrics: · Monitor Trends and Patterns: · Benchmark Against Competitors: · Iterate and ...",
+       "source_info_link": "https://www.google.com/goto?url=CAESkAEBxCJF10-dShnlw4jCI-_CTGn0bjX163dxoH6-gSaX1FBt5k0elml8b8fiJ-jTZYl77ENiv4hSDgpWZlDXGL3eENxBFv-kCFTw0TH2wqHbf7PKaCkk33D3Eo_S14fqQ_9CMEpbHfSLWMJ3xaLRqdQzA42lpo0EO6eI0-oLhoNOIU2pMJxZGIEyKu3EO-uVZ20",
+       "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABoAAAAgCAMAAAA7dZg3AAAAKlBMVEVZvelHcEy55fdWvelPuedgwOo6suVNuedCteY6suXR7vkwsORvxeskreOlG4ZRAAAADXRSTlNhAA5MbjXhe5i_B_MiPro3NwAAAPxJREFUKJGtk9uSAyEIRLkKqPn_313UGcdsJU-7_TTlQbqFBBy-KAF-UVI8KuXROCbehfR69Efk4fQZFQYutFAL47qRQEiwJ2raZ-uNHOwlEonK5XresuuWM9OJlledXu5uAUdCC693wvYfT97B3lBt5VbTLakDnaVbTGNfn1F9kPlEHZTmjueW1zu6TMSg89bcMkYONXLsVhLlNF03shyqz8pEmqlaXw2Z-o3KjBEDcSeGmh2zYTbhlVB7GBoOINdy2xEeaJhhFdRf78qUQolQGXs7kaWXjiRpkgO2GxHIOpkI1caXR8mfdtqgKd4o_Y5_BUjFB40-W3Qd_QDfyA_HcF7X6AAAAABJRU5ErkJggg.png"
+      },
+      "languages": [
+       "en"
+      ],
+      "regions": [
+       "US"
+      ]
+     },
+     "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CtEBL2dvdG8_dXJsPUNBRVNrQUVCeENKRjEwLWRTaG5sdzRqQ0ktX0NUR24wYmpYMTYzZHhvSDYtZ1NhWDFGQnQ1azBlbG1sOGI4ZmlKLWpUWllsNzdFTml2NGhTRGdwV1psRFhHTDNlRU54QkZ2LWtDRlR3MFRIMndxSGJmN1BLYUNrazMzRDNFb19TMTRmcVFfOUNNRXBiSGZTTFdNSjN4YUxScWRRekE0MmxwbzBFTzZlSTAtb0xob05PSVUycE1KeFpHSUV5S3UzRU8tdVZaMjASBBoCCAAa8ggSABoAIgAqADIGCAMSAnVzOgBCBAgBEABKAFoAcgIIAXoAgkDMCAgAEAAYACAAKhoKBndoYXQncxWtAJ4_GgR3aGF0GgV3aGF0cyoKCgN0aGUVAAAAACp4CgRiZXN0FZ836z8aBzEwIHdheXMaEGFsdGVybmF0aXZlIHdheXMaBmJldHRlchoFZ3JlYXQaDm1vc3QgZWZmZWN0aXZlGgZuaWNlc3QaB3BlcmZlY3QaBnByb3BlchoFcmlnaHQaCHRyYWNraW5nGgdiZXN0d2F5KmkKA3dheRVtLuU_GgcxMCB3YXlzGhBhbHRlcm5hdGl2ZSB3YXlzGgRmb3JtGgNob3caBm1ldGhvZBoFcGxhY2UaBXJvdXRlGghzb2x1dGlvbhoIdHJhY2tpbmcaBHdheXMaB2Jlc3R3YXkqCQoCdG8VAAAAACpICgV0cmFjaxVBYDNAGgRmaW5kGgZmb2xsb3caBmxvY2F0ZRoHbW9uaXRvchoKbW9uaXRvcmluZxoFdHJhY2UaCHRyYWNraW5nKjAKBnNvY2lhbBVT6tdAGgtzb2NpYWxtZWRpYRoUc29jaWFsbWVkaWFhbmFseXRpY3MqYAoFbWVkaWEVg0LUQBoHbWVkaWEncxoKbW9uaXRvcmluZxoKbmV0d29ya2luZxoLc29jaWFsbWVkaWEaFHNvY2lhbG1lZGlhYW5hbHl0aWNzGg5tZWRpYWFuYWx5dGljcypMCglhbmFseXRpY3MVjDLhPxoIYW5hbHlzaXMaCm1vbml0b3JpbmcaFHNvY2lhbG1lZGlhYW5hbHl0aWNzGg5tZWRpYWFuYWx5dGljczLRAS9nb3RvP3VybD1DQUVTa0FFQnhDSkYxMC1kU2hubHc0akNJLV9DVEduMGJqWDE2M2R4b0g2LWdTYVgxRkJ0NWswZWxtbDhiOGZpSi1qVFpZbDc3RU5pdjRoU0RncFdabERYR0wzZUVOeEJGdi1rQ0ZUdzBUSDJ3cUhiZjdQS2FDa2szM0QzRW9fUzE0ZnFRXzlDTUVwYkhmU0xXTUozeGFMUnFkUXpBNDJscG8wRU82ZUkwLW9MaG9OT0lVMnBNSnhaR0lFeUt1M0VPLXVWWjIwOks8Yj5Ib3c8L2I-IFlvdSBDYW4gQW5hbHl6ZSA8Yj5Tb2NpYWwgTWVkaWE8L2I-IERhdGEgdG8gPGI-RmluZDwvYj4gSW5zaWdodHNCyAE8Yj5TZXQgQ2xlYXIgT2JqZWN0aXZlczwvYj46ICZtaWRkb3Q7IENob29zZSB0aGUgUmlnaHQgVG9vbHM6ICZtaWRkb3Q7IElkZW50aWZ5IEtleSBNZXRyaWNzOiAmbWlkZG90OyBNb25pdG9yIFRyZW5kcyBhbmQgUGF0dGVybnM6ICZtaWRkb3Q7IEJlbmNobWFyayBBZ2FpbnN0IENvbXBldGl0b3JzOiAmbWlkZG90OyBJdGVyYXRlIGFuZCZuYnNwOy4uLkoDdGhlSgJ0b1IDaG93UgR3aGF0IgIQAUgAWABoAA",
+     "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CtEBL2dvdG8_dXJsPUNBRVNrQUVCeENKRjEwLWRTaG5sdzRqQ0ktX0NUR24wYmpYMTYzZHhvSDYtZ1NhWDFGQnQ1azBlbG1sOGI4ZmlKLWpUWllsNzdFTml2NGhTRGdwV1psRFhHTDNlRU54QkZ2LWtDRlR3MFRIMndxSGJmN1BLYUNrazMzRDNFb19TMTRmcVFfOUNNRXBiSGZTTFdNSjN4YUxScWRRekE0MmxwbzBFTzZlSTAtb0xob05PSVUycE1KeFpHSUV5S3UzRU8tdVZaMjASBBoCCAAa8ggSABoAIgAqADIGCAMSAnVzOgBCBAgBEABKAFoAcgIIAXoAgkDMCAgAEAAYACAAKhoKBndoYXQncxWtAJ4_GgR3aGF0GgV3aGF0cyoKCgN0aGUVAAAAACp4CgRiZXN0FZ836z8aBzEwIHdheXMaEGFsdGVybmF0aXZlIHdheXMaBmJldHRlchoFZ3JlYXQaDm1vc3QgZWZmZWN0aXZlGgZuaWNlc3QaB3BlcmZlY3QaBnByb3BlchoFcmlnaHQaCHRyYWNraW5nGgdiZXN0d2F5KmkKA3dheRVtLuU_GgcxMCB3YXlzGhBhbHRlcm5hdGl2ZSB3YXlzGgRmb3JtGgNob3caBm1ldGhvZBoFcGxhY2UaBXJvdXRlGghzb2x1dGlvbhoIdHJhY2tpbmcaBHdheXMaB2Jlc3R3YXkqCQoCdG8VAAAAACpICgV0cmFjaxVBYDNAGgRmaW5kGgZmb2xsb3caBmxvY2F0ZRoHbW9uaXRvchoKbW9uaXRvcmluZxoFdHJhY2UaCHRyYWNraW5nKjAKBnNvY2lhbBVT6tdAGgtzb2NpYWxtZWRpYRoUc29jaWFsbWVkaWFhbmFseXRpY3MqYAoFbWVkaWEVg0LUQBoHbWVkaWEncxoKbW9uaXRvcmluZxoKbmV0d29ya2luZxoLc29jaWFsbWVkaWEaFHNvY2lhbG1lZGlhYW5hbHl0aWNzGg5tZWRpYWFuYWx5dGljcypMCglhbmFseXRpY3MVjDLhPxoIYW5hbHlzaXMaCm1vbml0b3JpbmcaFHNvY2lhbG1lZGlhYW5hbHl0aWNzGg5tZWRpYWFuYWx5dGljczLRAS9nb3RvP3VybD1DQUVTa0FFQnhDSkYxMC1kU2hubHc0akNJLV9DVEduMGJqWDE2M2R4b0g2LWdTYVgxRkJ0NWswZWxtbDhiOGZpSi1qVFpZbDc3RU5pdjRoU0RncFdabERYR0wzZUVOeEJGdi1rQ0ZUdzBUSDJ3cUhiZjdQS2FDa2szM0QzRW9fUzE0ZnFRXzlDTUVwYkhmU0xXTUozeGFMUnFkUXpBNDJscG8wRU82ZUkwLW9MaG9OT0lVMnBNSnhaR0lFeUt1M0VPLXVWWjIwOks8Yj5Ib3c8L2I-IFlvdSBDYW4gQW5hbHl6ZSA8Yj5Tb2NpYWwgTWVkaWE8L2I-IERhdGEgdG8gPGI-RmluZDwvYj4gSW5zaWdodHNCyAE8Yj5TZXQgQ2xlYXIgT2JqZWN0aXZlczwvYj46ICZtaWRkb3Q7IENob29zZSB0aGUgUmlnaHQgVG9vbHM6ICZtaWRkb3Q7IElkZW50aWZ5IEtleSBNZXRyaWNzOiAmbWlkZG90OyBNb25pdG9yIFRyZW5kcyBhbmQgUGF0dGVybnM6ICZtaWRkb3Q7IEJlbmNobWFyayBBZ2FpbnN0IENvbXBldGl0b3JzOiAmbWlkZG90OyBJdGVyYXRlIGFuZCZuYnNwOy4uLkoDdGhlSgJ0b1IDaG93UgR3aGF0IgIQAUgAWABoAA",
+     "source": "Jelly Academy",
+     "read_more_link": "https://www.google.com/goto?url=CAES8AIBxCJF18qzMIRvNm5E-9xNqOjaAk3myX9N8pxArMVdLtQH2XEZqYRWGv1VZtvMacLyvhYvNp-djaKYN6bDn7OL1nVQlhe6Yz3kXBymUUWHdeO9j0-RmI0Bn8JKay8FwPeAGhKA412vfixXcA1Ga_Mb9XTeOSl87RyZKn9orcBJHpKVb4ZQ-8aXQa8PPfvT5KsxDfL_uTt1AWsV-96Kkt4FLa1cI4v9aKh_iiJAtJmbyW6kWjK3xiSRx-ITelLTk_6VnmkyEtjMnNEWUtekxdls20pw2GYAolrytP2Y_hACX7cczumHA2rlO0ttjmCrFliXB-OHl2QQhWTtNU95X2-oE0Egwd4us_0YTzoIdDlXpahfUFJ5xiZRW-ZYOYHLfUbNe6Aexzky8MB9bv1jFc3JX_1IgkaGwvPTVenS4Y0yTiuOncngDJIT_qavrFfImvpkW5oTW7Hvf2X6uhIUQ6bNgivdlYKNdHC6QImUAKDUqg&gsessionid=Q-MoTQAt5Bu_FyvSPGoPytKJD2WC0uMKyk09UmPWGWYUZgCWw3WqbQ"
+    }
+   ],
+   "pagination": {
+    "current": 1,
+    "next": "https://www.google.com/search?q=What's+the+best+way+to+track+social+media+analytics?&sca_esv=8497185c4cc8e04b&gl=us&hl=en&sxsrf=AKL5yDi8DDJDZW3Og04tsXc5sEd2MuB0aA:1795055986374&ei=cmH-atCkFv6rptQPlrTFgAQ&start=10&sa=N&sstk=AYl2yk94Qy6udhRx8sE_6GS2SJd8__ZW797fKegOW3ZmxzCE7JJeOxkT6oeAONgDoGknRyVIG-i9otJAtv6dRrFRfciXXVodwyTAGw&ved=2ahUKEwjQpa3TgJOYAxX-lYkEHRZaEUAQ8NMDegQIPBAW",
+    "other_pages": {
+     "2": "https://www.google.com/search?q=What's+the+best+way+to+track+social+media+analytics?&sca_esv=8497185c4cc8e04b&gl=us&hl=en&sxsrf=AKL5yDi8DDJDZW3Og04tsXc5sEd2MuB0aA:1795055986374&ei=cmH-atCkFv6rptQPlrTFgAQ&start=10&sa=N&sstk=AYl2yk94Qy6udhRx8sE_6GS2SJd8__ZW797fKegOW3ZmxzCE7JJeOxkT6oeAONgDoGknRyVIG-i9otJAtv6dRrFRfciXXVodwyTAGw&ved=2ahUKEwjQpa3TgJOYAxX-lYkEHRZaEUAQ8tMDegQIPBAE",
+     "3": "https://www.google.com/search?q=What's+the+best+way+to+track+social+media+analytics?&sca_esv=8497185c4cc8e04b&gl=us&hl=en&sxsrf=AKL5yDi8DDJDZW3Og04tsXc5sEd2MuB0aA:1795055986374&ei=cmH-atCkFv6rptQPlrTFgAQ&start=20&sa=N&sstk=AYl2yk94Qy6udhRx8sE_6GS2SJd8__ZW797fKegOW3ZmxzCE7JJeOxkT6oeAONgDoGknRyVIG-i9otJAtv6dRrFRfciXXVodwyTAGw&ved=2ahUKEwjQpa3TgJOYAxX-lYkEHRZaEUAQ8tMDegQIPBAG",
+     "4": "https://www.google.com/search?q=What's+the+best+way+to+track+social+media+analytics?&sca_esv=8497185c4cc8e04b&gl=us&hl=en&sxsrf=AKL5yDi8DDJDZW3Og04tsXc5sEd2MuB0aA:1795055986374&ei=cmH-atCkFv6rptQPlrTFgAQ&start=30&sa=N&sstk=AYl2yk94Qy6udhRx8sE_6GS2SJd8__ZW797fKegOW3ZmxzCE7JJeOxkT6oeAONgDoGknRyVIG-i9otJAtv6dRrFRfciXXVodwyTAGw&ved=2ahUKEwjQpa3TgJOYAxX-lYkEHRZaEUAQ8tMDegQIPBAI",
+     "5": "https://www.google.com/search?q=What's+the+best+way+to+track+social+media+analytics?&sca_esv=8497185c4cc8e04b&gl=us&hl=en&sxsrf=AKL5yDi8DDJDZW3Og04tsXc5sEd2MuB0aA:1795055986374&ei=cmH-atCkFv6rptQPlrTFgAQ&start=40&sa=N&sstk=AYl2yk94Qy6udhRx8sE_6GS2SJd8__ZW797fKegOW3ZmxzCE7JJeOxkT6oeAONgDoGknRyVIG-i9otJAtv6dRrFRfciXXVodwyTAGw&ved=2ahUKEwjQpa3TgJOYAxX-lYkEHRZaEUAQ8tMDegQIPBAK",
+     "6": "https://www.google.com/search?q=What's+the+best+way+to+track+social+media+analytics?&sca_esv=8497185c4cc8e04b&gl=us&hl=en&sxsrf=AKL5yDi8DDJDZW3Og04tsXc5sEd2MuB0aA:1795055986374&ei=cmH-atCkFv6rptQPlrTFgAQ&start=50&sa=N&sstk=AYl2yk94Qy6udhRx8sE_6GS2SJd8__ZW797fKegOW3ZmxzCE7JJeOxkT6oeAONgDoGknRyVIG-i9otJAtv6dRrFRfciXXVodwyTAGw&ved=2ahUKEwjQpa3TgJOYAxX-lYkEHRZaEUAQ8tMDegQIPBAM",
+     "7": "https://www.google.com/search?q=What's+the+best+way+to+track+social+media+analytics?&sca_esv=8497185c4cc8e04b&gl=us&hl=en&sxsrf=AKL5yDi8DDJDZW3Og04tsXc5sEd2MuB0aA:1795055986374&ei=cmH-atCkFv6rptQPlrTFgAQ&start=60&sa=N&sstk=AYl2yk94Qy6udhRx8sE_6GS2SJd8__ZW797fKegOW3ZmxzCE7JJeOxkT6oeAONgDoGknRyVIG-i9otJAtv6dRrFRfciXXVodwyTAGw&ved=2ahUKEwjQpa3TgJOYAxX-lYkEHRZaEUAQ8tMDegQIPBAO",
+     "8": "https://www.google.com/search?q=What's+the+best+way+to+track+social+media+analytics?&sca_esv=8497185c4cc8e04b&gl=us&hl=en&sxsrf=AKL5yDi8DDJDZW3Og04tsXc5sEd2MuB0aA:1795055986374&ei=cmH-atCkFv6rptQPlrTFgAQ&start=70&sa=N&sstk=AYl2yk94Qy6udhRx8sE_6GS2SJd8__ZW797fKegOW3ZmxzCE7JJeOxkT6oeAONgDoGknRyVIG-i9otJAtv6dRrFRfciXXVodwyTAGw&ved=2ahUKEwjQpa3TgJOYAxX-lYkEHRZaEUAQ8tMDegQIPBAQ",
+     "9": "https://www.google.com/search?q=What's+the+best+way+to+track+social+media+analytics?&sca_esv=8497185c4cc8e04b&gl=us&hl=en&sxsrf=AKL5yDi8DDJDZW3Og04tsXc5sEd2MuB0aA:1795055986374&ei=cmH-atCkFv6rptQPlrTFgAQ&start=80&sa=N&sstk=AYl2yk94Qy6udhRx8sE_6GS2SJd8__ZW797fKegOW3ZmxzCE7JJeOxkT6oeAONgDoGknRyVIG-i9otJAtv6dRrFRfciXXVodwyTAGw&ved=2ahUKEwjQpa3TgJOYAxX-lYkEHRZaEUAQ8tMDegQIPBAS",
+     "10": "https://www.google.com/search?q=What's+the+best+way+to+track+social+media+analytics?&sca_esv=8497185c4cc8e04b&gl=us&hl=en&sxsrf=AKL5yDi8DDJDZW3Og04tsXc5sEd2MuB0aA:1795055986374&ei=cmH-atCkFv6rptQPlrTFgAQ&start=90&sa=N&sstk=AYl2yk94Qy6udhRx8sE_6GS2SJd8__ZW797fKegOW3ZmxzCE7JJeOxkT6oeAONgDoGknRyVIG-i9otJAtv6dRrFRfciXXVodwyTAGw&ved=2ahUKEwjQpa3TgJOYAxX-lYkEHRZaEUAQ8tMDegQIPBAU"
+    }
+   },
+   "serpapi_pagination": {
+    "current": 1,
+    "next_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=United+States&q=What%27s+the+best+way+to+track+social+media+analytics%3F&start=10",
+    "next": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=United+States&q=What%27s+the+best+way+to+track+social+media+analytics%3F&start=10",
+    "other_pages": {
+     "2": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=United+States&q=What%27s+the+best+way+to+track+social+media+analytics%3F&start=10",
+     "3": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=United+States&q=What%27s+the+best+way+to+track+social+media+analytics%3F&start=20",
+     "4": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=United+States&q=What%27s+the+best+way+to+track+social+media+analytics%3F&start=30",
+     "5": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=United+States&q=What%27s+the+best+way+to+track+social+media+analytics%3F&start=40",
+     "6": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=United+States&q=What%27s+the+best+way+to+track+social+media+analytics%3F&start=50",
+     "7": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=United+States&q=What%27s+the+best+way+to+track+social+media+analytics%3F&start=60",
+     "8": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=United+States&q=What%27s+the+best+way+to+track+social+media+analytics%3F&start=70",
+     "9": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=United+States&q=What%27s+the+best+way+to+track+social+media+analytics%3F&start=80",
+     "10": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=United+States&q=What%27s+the+best+way+to+track+social+media+analytics%3F&start=90"
+    }
+   }
+  },
+  "ai_overview_followup": {
+   "search_metadata": {
+    "id": "6afe6173c1c556f432654fe6",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/-JWU-oXHq44hzDeUIsywrmfGuiQFaMw3kLptDCXLgXA/6afe6173c1c556f432654fe6.json",
+    "markdown_endpoint": "https://serpapi.com/searches/-JWU-oXHq44hzDeUIsywrmfGuiQFaMw3kLptDCXLgXA/6afe6173c1c556f432654fe6.md",
+    "created_at": "2026-11-19 02:39:47 UTC",
+    "processed_at": "2026-11-19 02:39:47 UTC",
+    "google_ai_overview_url": "https://www.google.com/async/folsrch?source=chrome.ob&gl=us&sourceid=chrome&hl=en&yv=3&cs=0&ei=cmH-atCkFv6rptQPlrTFgAQ&async=_basejs:/xjs/_/js/k%3Dxjs.s.en.d750cf7g4qI.2023.O/am%3DAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAIEAiAAACABQAAAAAAAAAAAAAAAAAAAAAAAAAAAABAAAgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEAAAiAAIAEAAAAAAAAAAAAAAAEEAAAAgAAAAAAAAACAAQAACAAgAIgAAAAAoAAAAAAAAAAAAAAAAAAAAAAACAABCAAAQAQIAAAAgAAAgH8Y8w0AABoAAAAAAACgAAEAAAAAAAAAAAAAAAAAAAAAAAAAAABACAAAAAAAAAAAYAEAAAAAAAgAACAABAgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAIAAAAAEABAAAAAAAAIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAAAAAAIAAAAEABAAAAAAAAAQAAAAAAAAAACAAAAAAAAAAAAAAAAAAAAAAAIAwAAAAAAAAAAACgABD4AQAACAAAAAAAAAQAAAAAAAAAAAAAAAIAAQAAAAAAAEAAAAAKAAAAwAF4PMAQQQEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAIAAHMgSQgAAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAqesrWAIA/dg%3D0/br%3D1/ichc%3D1/rs%3DACT90oGbsrCHdxIvAwb_LQVnAuDjc5NNgA/cb%3Dloaded_h_0/pc%3D1?cb%3D122277074,_basecss:/xjs/_/ss/k%3Dxjs.s.-BA-6im8rcY.L.B1.O/am%3DEAAAAAAAAAAAAAACAAAAAAAAAAAAAAECiAAAAAAAAAAAAAAAAAAAAIQAQAAAAAIAAAAAAAAAAAAAAEAAAAAAAAAAkQBAAAAAAAAAAAAAABAAAAAAAAAAAAACQQAAAAAAAAAAACgAAAAAABACoAERAEAAAAAAAAAAAAAAFHoAAACgAAAAAAAA8AADAL9gAAAAAAAAAAAAEAAAAAAAAAEAIAEAAAAAAAAAAAAAAAEEAAAAAAAAAAAAAAAAAAAACAAgQCgAAAAABFAAAAACAAAAAgAAAAAAAAAACDAAiAABAAAAAAAAgAAAAAAAAAAAABwAAAAAAAAAAAAAAAAAAAAAIAQAAAAgAAAAAAAAAAABgOAAAAAAAACCAQAAAACAAQAAQCAAAAgAAAAAAAAAAAAAACIBiAAAgAAAAAAAgAEAAAAAAAAAAAAEAUAIhQAAAUABQMAVoUAAAAAADgAAAAQAAAAAANAgBIgAAgAAAAAAQAAAAAAAAAAAAEIAAAAAIAAAAAAAAAAAAAAEAQAAAAAAAAAQQAECEAAwAgkAJMUJEBABAAQAAAgAAAggKAAAAACgAIEAAAAAAACAAAAAAEQAAAAAAAAAEAAAAAAAAAAAAIAFAFhAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAKAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAg/br%3D1/cb%3Dloaded_h_0/rs%3DACT90oEDxvpB7dx-UcuOPT7F744NU7smUg?cb%3D122277074,_basecomb:/xjs/_/js/k%3Dxjs.s.en.d750cf7g4qI.2023.O/ck%3Dxjs.s.-BA-6im8rcY.L.B1.O/am%3DEAAAAAAAAAAAAAACAAAAAAAAAAAAAAECiAAAAAAAAAAAAAAAAAAAAIQAQAAAAAIAAAAAAAAAAAAAAEAAAAAAAAAAkQBAAAAAAAAAAAAAABAAAAAAAAAAAAACQQAAAAIEAiAAACgBQAAAABACoAERAEAAAAAAAAAAAAAAFHoAAgCgAAAAAAAA8AADAL9gAAAAAAAAAAAAEAAAAEAAAiEAIAEAAAAAAAAAAAAAAAEEAAAAgAAAAAAAAACAAQAACAAgQKgAAAAApFAAAAACAAAAAgAAAAAAAAAACDABiAABQAQIAAAAgAAAgH8Y8w0AAB4AAAAAAACgAAEAAAAAAAAAIAQAAAAgAAAAAAAAAABBiOAAAAAAAACCYQEAAACAAQgAQCAABAgAAAAAAAAAAAAAACIBiAAAgAAAAAAAgAEAAAAAAAAAAAAEAUAIhQAAAUABQMAVoUAAIAAADgAAAAQAAAAAANAgBIgAAgAAAAAAUAAAAAAAAAAAAEIAAAAAIAAAAEABAAAAAAAEAQAAAAAAAAAQSAECEAAwAgkAJMUJEBABAAQAIAwAAAggKAAAAACgAJH4AQAACACAAAAAAEQAAAAAAAAAEAAAAAIAAQAAAIAFAFhAAAAKAAAAwAF4PMAQQQEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAIAAHMgaQgAAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAqesrWAIA/d%3D1/ed%3D1/dg%3D0/br%3D1/ujg%3D1/ichc%3D1/rs%3DACT90oE6uVjWhhqIqZ50qb12Aq-muVqgYQ/cb%3Dloaded_h_0/pc%3D1?cb%3D122277074,_fmt:madl,_id:B2Jtyd,_mado:ed&q=What's+the+best+way+to+track+social+media+analytics?&mlro=0a6D7y1ZE8iTwkhAeXn2dsz1kx9KuxtkqWqfVUsQ3HrTmGaGDs-xQJ6vv3hbKSW80XrKFfbKX7Z7OBPQccH0c84ZJfGE77YzCDVbS_-tB8SyryXpuUzeybtENlEB6f7ELIci-yvaH1raGlOK&mlros=jH4oZXRaKqM&madse=1&mrc=CAA4kANQAWAAaABwAJgBAKABRqgBALABAboBAQHYAQDgAQDoAQA&sca_esv=8497185c4cc8e04b&mgtyp=41&snr=1",
+    "raw_html_file": "https://serpapi.com/searches/-JWU-oXHq44hzDeUIsywrmfGuiQFaMw3kLptDCXLgXA/6afe6173c1c556f432654fe6.html",
+    "total_time_taken": 6.63
+   },
+   "search_parameters": {
+    "engine": "google_ai_overview",
+    "page_token": "818oKXiczVXfcro4FH6BfY1lL_wpaKnYzjCdBLGirW3aqrUX60DAgIIIwX-93GfZq32YfYB9mJ0N_1rQ2un2ZjczEDg5-XJycr58v_3uOsvFXz_9akfRil7y_Ha7rRHfJ65Vw77H63S_xPzMd2mI7Svqr0NsydgOfc-q-QZHXHlNudTsmNkAZ7uyteT2G_mMw1QWOMuRsdet6pGy6Gya4SpC92741CEAcQm-PDV0as3Z8rs55ac8ey1-PmuznxqtWcuaKZ0LeCYRMdBqDaFxVrvjdY85gP-0aSpwWKcAiD5zg-whX4BT2cPwtOSjNJAY3iEUAFDyJkBLrf4JSOYD2cPckZZjkG5r0toKbCSfpRBwtGZ5A0rhb_LmS9IFvrS5UktiYTCwbDjdPopOO8AAhUNQjrzzOdvCH9s3bItZLo9B8lVyUxpEP35tQUe8vwUIoc_ylgN0b8kjIsfYH7bAouGYzeJNwgpc4I2QdXXewTZOPkIa173ydCH41wYNla650zZga0xv0GgJ1u05Ph8MCOCxwfxcXzctc2pPBX6VTL9KzPVGoyFJgiT-SHiH6RvxaJF4VQiqTcdrhXhSu6nBes66gz0fJFtVnA_zgLL9H5x1AWyBYHms_KugYgIVkvsoPlAfDkuk0_ULTgC0AGiDm4tSqaqFr1OsO2wx61AGCzu5CZQYrrQTIr9FX1oUFivwvWlpdoqukNy9ISrpcMp8pByhsiENOgUrKe9HBUOg2THGkN1Wt2DkD9OBdjIhS-wAEBjfKBlIqV5VLYuz1NSCEzseVVFjcpAF6N0OeyqMc4CyqAjpp4GS-OLMgs5QUAGwlJQO6Njg263_ZU-S8-yQNgW6qe3dZgUlc1cd4vXd_ZPUkURxMJSoNyQf88r3jH-haPj_zrxc70iqd58xj3yBeYnenWbeR3qH-ql1dZp5MQvgx3on5l4lvTtmHoROgXmT5I6PYyAJ84707hvMi4P7jHnDEkKBee96V2Le4wnmpXpXYF6vm-ndKeZlevfOvO_pnf4NvUv4Z6VdWfzWc3JSBNXmejQf23agBS_nQmDUGyCoeutRQCboqyI486JLTzfdH1PHvISNXrQ3f0yZwb-0TC6Qx7Ye_UIrkW1VDItGla2-r0R-JQp1vKhQHzu6W_Es09Er-lJ395GD6RXnuaEvC3qzLe3rL2rLedoubGA9Lxsmfa0vdhf99S5aBONgNhpSdNYNn7xr_bpNqzvUa242Z7bRfxy3hOew35kZ_WfpRbqD9wjjroBb4ktvdq1K0uRVaY-Mx2k1gq3Hfbh_Xq2Hr9beiNSBq8LmTFJvNOxU9xu9Ww_1a_eun0RF5XlX9F-eH_R-cMuxbVJLrnNeiGVWFOICDBAYA6DHStUjkBUAfAhYf8NKyvAhQN0JQKx4UdtnJ8xRrE8tupFb4oVUb51jEeOWJYgG55Fov5LFOkeXoVz_A4eWHrFj0KM_53_r1j-z6Yny"
+   },
+   "ai_overview": {
+    "text_blocks": [
+     {
+      "type": "paragraph",
+      "snippet": "The best way to track social media analytics is to tie specific metrics to clear goals, use native insights alongside web tracking like Google Analytics with UTM tags, and review performance consistently.",
+      "snippet_highlighted_words": [
+       "tie specific metrics to clear goals, use native insights alongside web tracking like Google Analytics with UTM tags, and review performance consistently"
+      ],
+      "reference_indexes": [
+       0,
+       1,
+       2
+      ]
+     },
+     {
+      "type": "heading",
+      "snippet": "1. Set Goals and Pick Key Metrics"
+     },
+     {
+      "type": "list",
+      "list": [
+       {
+        "snippet": "Brand awareness: Track reach, impressions, and follower growth."
+       },
+       {
+        "snippet": "Engagement: Monitor likes, comments, shares, saves, and engagement rate."
+       },
+       {
+        "snippet": "Traffic and conversions: Measure click-through rate (CTR), website sessions, leads, and sales.",
+        "reference_indexes": [
+         0,
+         1,
+         2,
+         3
+        ]
+       }
+      ]
+     },
+     {
+      "type": "heading",
+      "snippet": "2. Combine the Right Tracking Tools"
+     },
+     {
+      "type": "list",
+      "list": [
+       {
+        "snippet": "Native platform analytics: Use built-in tools (such as Instagram Insights, Facebook Insights, LinkedIn Analytics, and TikTok Analytics) for free post-level and audience demographic data.",
+        "reference_indexes": [
+         0,
+         1,
+         4,
+         5
+        ]
+       },
+       {
+        "snippet": "Web analytics + UTM tags: Use Google Analytics (GA4) with consistent UTM parameters on shared links to see what users do after clicking through to your site.",
+        "reference_indexes": [
+         1
+        ]
+       },
+       {
+        "snippet": "Third-party suites & dashboards: Consider cross-channel tools (like Buffer, Hootsuite, Sprout Social, or Zoho Social) or visual dashboards (like Looker Studio) when managing multiple accounts or reporting to teams. As noted by Social Ninja _eWH-avP8JvOkptQPm4uy2AI_29 , helpful features include real-time data, custom reports, competitor comparisons, and sentiment tracking. Jelly Academy _eWH-avP8JvOkptQPm4uy2AI_30 also recommends weighing platform compatibility, insight depth, and budget before choosing a tool. (In a single user's comment on Quora _eWH-avP8JvOkptQPm4uy2AI_31 , HipSocial by 500apps was mentioned for managing multiple accounts and tracking engagement across content types.)",
+        "reference_indexes": [
+         0,
+         1,
+         6,
+         7,
+         8,
+         9
+        ]
+       }
+      ]
+     },
+     {
+      "type": "heading",
+      "snippet": "3. Review and Adjust Regularly"
+     },
+     {
+      "type": "list",
+      "list": [
+       {
+        "snippet": "Check reports on a set schedule—such as weekly or bi-weekly—rather than reacting to single posts."
+       },
+       {
+        "snippet": "Compare formats, topics, and posting times to see what drives your top outcomes, then refine your content calendar .",
+        "reference_indexes": [
+         0,
+         10
+        ]
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "snippet": "If you share a bit more context, I can narrow this down to a concrete setup:"
+     },
+     {
+      "type": "list",
+      "list": [
+       {
+        "snippet": "Which social platforms are you focusing on?"
+       },
+       {
+        "snippet": "What is your main goal (awareness, engagement, or website traffic/sales)?"
+       },
+       {
+        "snippet": "Are you looking for free tools or paid software?"
+       }
+      ]
+     }
+    ],
+    "references": [
+     {
+      "index": 0,
+      "title": "Master Social Media Analytics: Tips for Small Businesses",
+      "link": "https://www.youtube.com/watch?v=cKC92ouSRrY&t=54",
+      "snippet": "Master Social Media Analytics: Tips for Small Businesses all right let's go over some key metrics that every business should be tracking no matter the platform. re",
+      "source": "YouTube",
+      "source_icon": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://www.youtube.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+      "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQQaUPr_GBAjxp-5nZswJpurgbYYS1bf0X5p07-KbQSBocG6LLYI831MWVTCONwDiPmC7QoYbN6dQlCMXzLxNaX9uc81CCaaDz_WUCYI4zzh6sb28G80JUcxGlBothVSvDfkzzdIf23Y26_MEK-xyV4hpB-"
+     },
+     {
+      "index": 1,
+      "title": "Social Media Analytics: Which Metrics Actually Matter",
+      "link": "https://www.admeducation.com/learn/social-media/social-media-analytics/",
+      "snippet": "# Tools for Tracking Social Media Analytics Google Analytics, or GA4 specifically in its current form, handles the one piece none of the social-native tools can re...",
+      "source": "www.admeducation.com",
+      "source_icon": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://www.admeducation.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+      "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS4amzywOeOk6xNvnGCHkXcAF2RFlAIcuE8qLEmH4LZCwCCX0CrmgRUkvYS3LZMK4ucHec1jqPN9JFSPGCk_YtfrIeOSoV2J-TArRsr64nWdc6cNxTcw-5ARWOOr5OO35iK7taWkxAoOIg"
+     },
+     {
+      "index": 2,
+      "title": "Why You Should Track Social Media Analytics for Business ...",
+      "link": "https://socinator.com/blog/track-social-media-analytics/",
+      "snippet": "1. Define Your Social Media Goals Begin by determining your goals for your social media presence. Are you aiming to grow brand awareness, drive engagement, or incr...",
+      "source": "Socinator",
+      "source_icon": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://socinator.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+      "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ1WMucav85-ce0DCLEWD1m0Sp6p9TFHX93lsSCjsnH4qCzKkcAJ1b5KwEZ61xjctNiwOSzjXvmAeQ1Dge_g10TpmourGB8x3FtpYtAXJpijO2LpFjyHnm4de2E0E37XZ02KKE1arAbc4ptyj0bS8Xh_kU"
+     },
+     {
+      "index": 3,
+      "title": "Guide to Measuring Social Media Success | Worcester State University",
+      "link": "https://www.google.com/goto?url=CAES1AEBxCJF17aWwls3wy0XcVr30hvbQiWbTXjpQ7j9Lj9l_GnLUD4yfcdsyv1W-e79XBB0rC_N_DfmIuP7C-xd63y7Bhj7fpE5eb3d4U3vLenAp7s97P2k76NG246tt1hUGLNXdTgvSddF-v-7hFn6WHWfR7NBVCdHLb61ps7MmYa1WGKstm6R9hZCja4bZZDr7VqZEGi8R7etU0eLsGqLPVrsuC5TKIfMHOQaWRSGB0MTTBFA8rbUzelvsPo1sB8YAiIDMSRAExLbfbVi1wskycW0PMHKAQ",
+      "snippet": "Defining Key Performance Indicators (KPIs) for Your Social Media Goals * Likes, Comments, and Shares: Interactions from your audience. * Engagement Rate: The perce...",
+      "source": "Worcester State University",
+      "source_icon": "https://encrypted-tbn0.gstatic.com/faviconV2?url=https://www.worcester.edu&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL"
+     },
+     {
+      "index": 4,
+      "title": "View account and content insights on Instagram - Instagram Help Center",
+      "link": "https://www.google.com/goto?url=CAESaQHEIkXXJFj5x_P7V66_lLqZ_m8xTUeE37ZvNPhxqDKRPnhiEeMloAojI6eq3A2ylabEgMuENZ0P8eyP-kZT0tjDrQwjCD986H9Q-RkYXN9UOyLWOlCcgA-yj-gJit_nUnhNX6hUJgDWTw",
+      "snippet": "If you have a professional account, tap Insights below For professionals. If you have a personal account, tap Your dashboard below Your insights and tools. You'll ...",
+      "source": "Instagram",
+      "source_icon": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://help.instagram.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL"
+     },
+     {
+      "index": 5,
+      "title": "Top Social Media Analytics Tools for Startups & Small ...",
+      "link": "https://www.google.com/goto?url=CAESlwEBxCJF1zaPEAdOV4ZOIuKFPRDXrYuWtdgF45wXGHnsh1hhqk8Z2vW-oEMHHPfhj1nnltPU9mXFy8dvUaWYeA6frCEJR36U2rYD9S_1EKCEBM8x-zhWfQMYn-57nClVXlm-AK0ng36B82DefBwtqqiWd_7nkTwq58cVWUHMVnpme3tsbUA-uE9jqdHKe35VJk9sDCnuubKE",
+      "snippet": "Top free social media analytics tools for startups and small businesses Before getting started on social media analytics tools, be sure to look at any and all repo...",
+      "source": "Stormlikes",
+      "source_icon": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://stormlikes.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+      "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTKX3a_XHMFp6DmLu7Tcp7p-0CsXk29nYvDTOrW5hVX6a8lFZ4zBH_kd5z28y-3wOnAMJaf2EXDRP_Cey7iR7J1HE7soGS1iek350Hg5W4Lpg7TOmItdhcZyxkyDBFUgatU_BIumFaONCr4WxuDjPVI5h4"
+     },
+     {
+      "index": 6,
+      "title": "What are the best social media analytics and what can ... - Quora",
+      "link": "https://www.google.com/goto?url=CAES4wEBxCJF12NgDwafM8Pyae9bwd6QbOpcC7bvbGmHp9w-rSorWzOEFUFJol1bOPWgNhnYCXfbGmzqSepmsd-JJJ2mNwnCy7RVAxLg-4LDeJdGWeHypm_01q6huudj-I6mRQ75KuPLhhOsWrj2Ku7thRThfT0aikBErMAjwSUiEcQxx4sStXp-5ftvr2ymZCZijoC3s3P-D5TMxCnWoxWaQHtOKN5dIY1FlkS8AQMBJbtkyyCWcssaZ05Y2vT33AVf-iFDvalJnh59Xv80EvE93_QjpJe0Ts9hEz2xrr7aAQZBAQqL2A",
+      "snippet": "Analytics Tools: Tools like HipSocial by 500apps offer features for social media analytics, enabling users to manage multiple accounts and platforms, analyze audie...",
+      "source": "Quora",
+      "source_icon": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://www.quora.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL"
+     },
+     {
+      "index": 7,
+      "title": "How You Can Analyze Social Media Data to Find Insights",
+      "link": "https://www.google.com/goto?url=CAESkAEBxCJF19L9lGtIn3TE94LQk8fhTbJioXdV2mJMzRnydzIvRweD4J78WvgyJjF5cshhGj0Tmo5cdiWL-Fdo0fOZ-fXGQqtAtgNLPz4fwusyCA_syZkQ3CHmqcaWgh9ZPmM-VgV8b6xmhfdF55osJK9MlGg7EHDfi5Cj9h57qaj1Eq2GPEmnKgQU7tUvMyoWExg",
+      "snippet": "In this blog post, we'll explore how you can effectively analyze social media data to uncover valuable insights and stay ahead of the curve. * Choose the Right Too...",
+      "source": "Jelly Academy",
+      "source_icon": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://jellyacademy.ca&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSaeiLgs3NCuB8rMqFZ3wZ7qP3FEzpwzBZS2U9Hzw-QFVG8ABhoAT80ZEp3XAti3ZUCJ8dSvId92woXpu_uGGymEEaMeKeo_k10FLtZucYZ4k1CR15l7U5URHbyGJuFPxR3vOMG2eH1hqMXJIBP5kXhjDs"
+     },
+     {
+      "index": 8,
+      "title": "A Complete Guide to Social Media Analytics Platforms",
+      "link": "https://www.google.com/goto?url=CAESjAEBxCJF10DpJtomZiP0Wq7qI4uH-7m4TV0aYkHp2XE9TdtIamsO4K_Q8jcFbup0B-tdPt_qEJTIq9EkkLYE3aMSdsVI5p-tJ_B8F8k_pqrJnj5lqlSt_CeXdJvM3v8rapJdY39vwWED2AsG1k4c9LIGoWcoSamyb4h_ekEb2XKnRHO9T3xZ0KU1VMAATQ",
+      "snippet": "# Zoho Social Zoho Analytics is an excellent tool for tracking, visualizing, and analyzing social media activity without hassles. It has excellent features such as...",
+      "source": "SocialWick",
+      "source_icon": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://www.socialwick.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+      "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTqR_uEOLKxpaqlyslMpgWmQ4GRcmEOGCQTfC7JSMK-Xx09MyAT98tOPZ-PBC14d5OsXcoXjLUWiKhzYuJ6dOWZYrmCfugUJg1HIC8RlHSG-qT8Kt0_thnqm-bm122lI5FDAhxXP2IvxWI"
+     },
+     {
+      "index": 9,
+      "title": "Best Social Media Analytics Tools to Track Performance",
+      "link": "https://www.google.com/goto?url=CAESdgHEIkXXXpkPacFlT2QivqRYSuGQMNuVLpFWZ9JrIiudwrBLoevgqY3SkB1iN-4_Y4aYUa6r1g6Rfym9VHQV9bFmuHD_WpyaL7lfclN1DaZeqRX6kfDmiu-hZU1KQw4kFNpTtAX2XJ6cHgmk20jQ5jMyC3DKQNk",
+      "snippet": "# What are some key metrics to track with social media analytics? These help understand what works and what doesn't. What features should I look for in a social me...",
+      "source": "socialninja.io",
+      "source_icon": "https://encrypted-tbn0.gstatic.com/faviconV2?url=https://socialninja.io&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL"
+     },
+     {
+      "index": 10,
+      "title": "Your Complete Guide to Social Media Analytics - diib® - Learn",
+      "link": "https://www.google.com/goto?url=CAEScwHEIkXX7c0h-aa2lyGOou7mrso0xNQNWkPLjn5KDS_8yAlKzNFmUDwYIRD1MOEC81Uv5mcMSAMaJEGuS6CaZJ8UXByjxo8jXVgWD-viMJ1knOjGsoq_sP3UtLvr2zH9M8-7UgNsfKdDSq9_Xdr2tlFX32k",
+      "snippet": "Every person who comes to your social media page leaves a trail of data. This data is at the core of analytics. Depending on the program you use, you'll be given r...",
+      "source": "Diib",
+      "source_icon": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://diib.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+      "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTFKTmYDmAhMxvh_7Iyim2q6Db0en0MCBYBxHgbWNAdsYvCkQndUdChQuxSg7yF9d99LAAafv4Xo8Smz1ZB2kPJsU36lZ7miZxO7rmO2qbDyxaBplWeID4xRAiLsoW56P6bd70z-b7mdn18UrSANk75R0c"
+     }
+    ]
+   }
+  }
+ }
+}

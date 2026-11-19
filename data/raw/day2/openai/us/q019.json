@@ -1,0 +1,362 @@
+{
+ "meta": {
+  "run_id": "day2",
+  "question_id": "q019",
+  "engine": "openai",
+  "market": "us",
+  "question": "How do YouTubers add captions to their videos?",
+  "checked_at": "2026-11-19T02:41:33+00:00",
+  "prompt": "How do YouTubers add captions to their videos?",
+  "location_setting": "user_location.country=US, tool_choice=required",
+  "model": "gpt-5-mini-2025-08-07"
+ },
+ "normalised": {
+  "location_setting": "user_location.country=US, tool_choice=required",
+  "model": "gpt-5-mini-2025-08-07",
+  "answer_text": "Short answer — there are several ways. Most common options YouTubers use:\n\n- Let YouTube auto‑generate captions, then edit them. YouTube can create automatic captions for supported languages; creators should review and fix errors (auto captions can miss words, punctuation or speaker info). ([support.google.com](https://support.google.com/youtube/answer/6373554?hl=en-on&utm_source=openai))\n\n- Upload a caption/subtitle file you create (SRT, VTT, SBV, etc.). This is the most reliable way to get accurate timing and text. You can create SRT/VTT in a text editor or export them from tools (Premiere Pro, Descript, Otter, transcription services). YouTube accepts multiple formats. ([support.google.com](https://support.google.com/youtube/answer/2734698?hl=en&utm_source=openai))\n\n- Paste a transcript and use YouTube’s “Auto‑sync” (paste full transcript; YouTube aligns words to the video). This is faster than typing timings manually but still needs a review pass. ([blog.youtube](https://blog.youtube/news-and-events/caption-my-youtube-videos/?utm_source=openai))\n\n- Type or edit captions directly in YouTube Studio’s captions editor (manual entry/timing). Useful for short videos or small fixes. ([support.google.com](https://support.google.com/youtube/answer/2734796?guide=2734661&hl=en&utm_source=openai))\n\n- Use third‑party services (automated or human captioning) that deliver SRT/VTT or can push captions directly to your YouTube video (examples: Rev, 3PlayMedia, Amberscript, Descript, Otter). Human services cost more but are more accurate. ([support.google.com](https://support.google.com/youtube/answer/9861599?hl=en-386&utm_source=openai))\n\nA quick how‑to (upload or edit captions in YouTube Studio)\n1. Sign in to YouTube Studio → Subtitles (left menu). Select the video. ([support.google.com](https://support.google.com/youtube/answer/2734796?guide=2734661&hl=en&utm_source=openai))  \n2. Add language → choose “Upload file” (with timings) or “Transcribe and auto‑sync” (paste transcript) or “Create new subtitles or CC” (type manually). If YouTube already made automatic captions you can “Duplicate & edit” to fix them. ([support.google.com](https://support.google.com/youtube/answer/2734796?guide=2734661&hl=en&utm_source=openai))  \n3. Save/publish the caption track.\n\nWhen to burn captions into the video (open/hard captions)\n- If you want captions always visible (for social clips, or platforms that don’t support sidecar files), add them in your editor and export (hardcoded). Tools like Descript, Premiere and Final Cut can burn captions into the image or export SRT for soft captions. ([descript.com](https://www.descript.com/tools/add-subtitles-video?utm_source=openai))\n\nBest practices\n- Prefer SRT/VTT when possible (widely supported). ([support.google.com](https://support.google.com/youtube/answer/2734698?hl=en&utm_source=openai))  \n- Include non‑speech info (e.g., [music], [applause]) and speaker labels if multiple people speak. ([humber.ca](https://humber.ca/makingaccessiblemedia/modules/03/transcript/How%20to%20Create%20an%20SRT%20File%20for%20Subtitles%20and%20Captions.pdf?utm_source=openai))  \n- Review auto captions — they’re convenient but not publication‑ready. ([support.google.com](https://support.google.com/youtube/answer/6373554?hl=en-on&utm_source=openai))\n\nA note on community contributions\n- YouTube removed the public “Community Contributions” caption feature in 2020, so viewers can no longer add captions for other people’s videos; creators can still invite subtitle editors via channel permissions or upload files themselves. ([support.google.com](https://support.google.com/youtube/thread/73769191/community-contributions-deprecation-improving-captions-on-youtube?hl=en&utm_source=openai))\n\nIf you want, tell me which workflow you prefer (auto, upload SRT, paste transcript, use a service, or burn‑in), and I’ll give step‑by‑step instructions tailored to your tools (e.g., how to export an SRT from Descript/Premiere or how to edit YouTube’s auto captions).",
+  "citations": [
+   {
+    "url": "https://support.google.com/youtube/answer/6373554?hl=en-on&utm_source=openai",
+    "title": "Use automatic captioning - YouTube Help",
+    "domain": "support.google.com"
+   },
+   {
+    "url": "https://support.google.com/youtube/answer/2734698?hl=en&utm_source=openai",
+    "title": "Supported subtitle and closed caption files - YouTube Help",
+    "domain": "support.google.com"
+   },
+   {
+    "url": "https://blog.youtube/news-and-events/caption-my-youtube-videos/?utm_source=openai",
+    "title": "How to add captions to YouTube videos for better accessibility - YouTube Blog",
+    "domain": "blog.youtube"
+   },
+   {
+    "url": "https://support.google.com/youtube/answer/2734796?guide=2734661&hl=en&utm_source=openai",
+    "title": "Add subtitles & captions - YouTube Help",
+    "domain": "support.google.com"
+   },
+   {
+    "url": "https://support.google.com/youtube/answer/9861599?hl=en-386&utm_source=openai",
+    "title": "Third-party tools & services - YouTube Help",
+    "domain": "support.google.com"
+   },
+   {
+    "url": "https://www.descript.com/tools/add-subtitles-video?utm_source=openai",
+    "title": "Add Subtitles to Video | Auto-Generate in One Click | Descript",
+    "domain": "descript.com"
+   },
+   {
+    "url": "https://humber.ca/makingaccessiblemedia/modules/03/transcript/How%20to%20Create%20an%20SRT%20File%20for%20Subtitles%20and%20Captions.pdf?utm_source=openai",
+    "title": "How to Create an SRT File for Subtitles and Captions | Rev Explains",
+    "domain": "humber.ca"
+   },
+   {
+    "url": "https://support.google.com/youtube/thread/73769191/community-contributions-deprecation-improving-captions-on-youtube?hl=en&utm_source=openai",
+    "title": "Community Contributions deprecation & improving captions on YouTube - YouTube Community",
+    "domain": "support.google.com"
+   }
+  ],
+  "web_search_used": true
+ },
+ "score": {
+  "mentioned": false,
+  "cited": false,
+  "google_position": null,
+  "first_mention_rank": null,
+  "competitors": [
+   "Adobe Premiere",
+   "Descript"
+  ],
+  "competitors_in_order": [
+   "Adobe Premiere",
+   "Descript"
+  ],
+  "competitor_domains": [
+   "Descript"
+  ],
+  "cited_domains": [
+   "blog.youtube",
+   "descript.com",
+   "humber.ca",
+   "support.google.com"
+  ],
+  "answer_box_present": false,
+  "answer_box_domain": null,
+  "aio_present": false,
+  "aio_source_domains": [],
+  "score": 0
+ },
+ "response": {
+  "id": "resp_08cdf0a514e4beb8006afe61debd2c87d0b6babf5ef2ef0dd0",
+  "object": "response",
+  "created_at": 1795056094,
+  "status": "completed",
+  "access_programs": null,
+  "background": false,
+  "billing": {
+   "payer": "developer"
+  },
+  "completed_at": 1795056136,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "image": {
+   "context_compression": "disabled"
+  },
+  "incomplete_details": null,
+  "input_transformations": [],
+  "instructions": null,
+  "max_output_tokens": null,
+  "max_tool_calls": null,
+  "model": "gpt-5-mini-2025-08-07",
+  "moderation": null,
+  "output": [
+   {
+    "id": "rs_08cdf0a514e4beb8006afe61df216087d0ac594348b06388cc",
+    "type": "reasoning",
+    "content": [],
+    "encrypted_content": "gAAAAABq_mIKAEvWKhAbIOy0eZt-CmSolryALfxL6TpY_wzx7FXS-hbo_DoIR9uS6eJBcrL0og52JRuKmyBfEIdrMewDk7zoAEchtbEV_mZ18BAj6K333UxmDFHra0B4WjGqGZBdKKmQztNmGlkbJRaTdRQVG82Nvt97iztjvXpPdI7SrkRPO7tcO-5lvLaH9fw6qXOvwPRrkrv8xCCM__bRmntXXfWLQSHzEmcTr1MuU81m3K9To8jdGBh0RE4etZiL9bUTkT4xhaN5yB5Vje2tEv0ZTpPNfSggHlW2Zfm9Gknp90DTJQWPTFTO1DdtGaMxTIBlxMCgiyfEUeRjeuCNBwvyIEglkvhBSE0G62YC380g5NwNlYi8Na0sbD31SbOVMDmVH8UHsOBD2T-PzfNY1VRdj588xBCQ9Dh6Ga_Itl9Tt15E9mgT441y_jyzSGN9zds1FwezRoz6wjfnLzN6iqZtJkg6d6yGiwexhHz1JGQb8Wo3eIak_8OdPkK2cQhe74Jw2O7oZ3j6iDi9IGQKveiUpsmcSE_jsFHJEHGBVKYh5cggQsKfA3G3d7RM3_gvyaiTVEe9wdXAVT8X3Sc21PQDJpIWwVfnzVwnYN_7uQZPTbTu-tO9O0IMPVXdKkupoUzAJbvnA8PvM178C8-8BTTFoLdCvAQdrlEOamUx_shwSiyspKs-zinJbIHxBHuur-dXBBx_oKHl4LpZbDDP8bZagw5lsgk8yPDv2Elf96jTnBtZL1kZauw9B_ztP3bx6FfW9uV_e8y8b_ddSwTQiV8b0K4KcQffJ0TZz5qNkKqxG76gyalj7DNm8V-IStrcoC_f21bqSotuaPS_eTH6VhyovukPsvIzUsADlvkIxvcl9YXofR2A0aFsJfDHlVxp-PdPy0kQcEM6yfIMc986XBZMl0cCp1kNTcPPy2ps1DsjszujVyHRvBqZovyn6_iQ0PNyeG8mFqzQBxKB35L43Vg5IEV8Ew50aX2OSTchFA1F7vR29_N7xTcDrloeTDjvz5PT3taCxvoEneg3hOqrZpG_NsSP4QektYXevGKn4WiNTapp3AesJLZ6C1jZTvpSDCtGtJBjLSHZWDr0zLrERbpQqumZpediiVl5ll-O726FxugQlRi3mRiwbFCsqJDs8gGtCgTUTtznjCFC9AfmtsvHG7Eubw4yQRPMNfao0jLg3WG5WmKKk4Wy5ywBBE6fn-nRlHaurdTQyEUe2UoJ47waCRIh1rkoOY9zVusSagN1I7dsh5Wm3__T6qb1-dYVghJCin2Wvn8_4vHpQabyHScARRm_h0u5N8duQanLqZfk44lsPgyGc_UWghree5PLAxz0Z6bHTGvQMF12aDOqDlCfP3w3wlYoPBObJ9TkjzJ-7i-pFwTGvYs2vK9Nmx6k7ev1O-gpkXm0lhXKr8cw3ZpUQrV9Np-0eyH7lsbEuLPYBm90IJr5tOCjhNqpAzdlnvnLTc0JxlVxZikYJDHIbSKjaLQiQGGh3gWaB46nwr4GXIWCuSXUjv2mKKBnjwUZWsWBIJGUU92ofyGwZ9m_kd2oXYMODuX6ptzR1KUpDYUNgMSJ3LnzMJWw4Zr1thFmPZZJmFy031eZwtxyNp78B7pMphP6TlaX0n6d3_EHNUFbG6yc8jqHBgYMvBYKH9aw2t-nFgQw7bQOjmRSkFVoNgIn7_YhuOWw_gbNVQWDYY4dBvMLZzQos3PcRVkh-8e7mkawo_to8DU2A0RDedzhmSJYKZZiozzfLmCjdfqgT5LYeVe5mZkwGfnaJqbA5gLU-sW_odFBnY1cuU3PCxhbiymHD2OqUwvxJYfs15lHnqVMMKwkWIl6Mbusce05AJGXZzE735ygY9pUd_HYYHGoEJxHz7vO19EefNn74j8otpD0Qx8gtN2kvD9ewPOzHDR9mHZBATgzRgEEmVhJua5cKZV0-IthUXb-0qtbEC0YomQ89DIGuzP600lorR3fjDBb9rEHn-_kHU2Nzcv1Z76bYO37SekGVymSFO09RPMmnG6qzjdN0_9tq8UdCCGdL5yaaw7dxp-bzjalWy7Eigm-p6j7_QjcWe4PWdXlN-Fn9YtAZp112g8xp66wnch0pa0S1Ay7GaEBceYNSGD2uZYmYjHu3uXo2uYW7n42_uZx6qHPYW4GrM76L0m5hHlo9ozEIuFas9CpwoGQbwNgMqWGBPXNIisZ9CRp_eE3S-vjUnAUbT_A55XMaaV8us8CcsEZga06fHz2npoCDF1YhAwUhV8kjfOK4foRaSqJ5g24BevqHUrepnIGNwSAOb3Dt3hHkip6RktFJOCR2rhjNwdFa7YFyLmhacm8CAmRmnm9pH-zVl2ceofv9_lBsu6WeH3DY8Y5x_WSu8XVopMZBGqzUTX1RQl6TbE41ifylViUDianN24DfsCTBKBTGKQ4uG6FKCU7O79UIAwlWwPkIvB28fa2vsWTBZ0JuNcxdyK0K31h6rxaQuNyf-JNwjTxwHpHtK9LDfzzamKRfjsoDdtGcqISmd9l3pWMCGBayH5mF3L0fZqfrhcHLtPcrHXcbLF30g35TbDnNpsYnOQY2wvuCmDjey_e-mGWMRHiovccWJcB_dnnnYu07ckXC6XXGbliy8xZ0XmW86v-F58qDE6vkbXTWjCgrRxGmEEy8MNRBrDRvm-DMJ6QYFSiT9On5t_oB0olAG7ts6LIsJB2fc8LYkyYCdkSFTY5z1Qisf6Kv5MWFaNmGyzea9J0kOIfzx_vMcW9FKUjNR-OooQz15NdEj6zpEEf2VNP1ogbuHr0fipC_-GUFu3dQwciT3U5i_fYCnpKs0eU7MyFGsm2fc1vFCn8UlRI4Qaapr44N05uP-_z2JWFpUw3DVE7IWcHuAog8ZEx3YUCtU7aNkNPRC7LFe__JyVHUTJy42QL_8suDzbVfv6Ubx_FtWcOpM9CGQRp0D8QU2w_OrM_O6rdCLrOZ51V7jeK4IbcahAR6goWbOXHf-Ae9tNjdhPWDBNsg_qn2r04Ds25dgG53eOC0lg4je3zC_5Lz13nI2yD1O1FDit1Nnz6oyQWDstTuUExKcWyggJCO-5SdBGtLNw-4rfRK8rUzVbX7y7kNT_VUEE6W-iDtNz8qvxF2eGxqTAn3FiwKG8h0y7BWQ7SMC9otcL16buFKAByjHxah7T0CzOV7D7-NJ_clnOtWNHRfoxV2PMHoDGR2zy2KmV_JacLCuDK43yUawTnF0mcCBAv3XUu0z5z129_qJ4oVxvhEbjHCjP5f2jJG9XEESDs7sqOT1sSwiDnqQN-VLDxA0ZLFJ8x9gDqRNt-V2ctFr6ZKes09SR9ClSllDbqD_B2VAPXzf4u7VOu83COuxNDTrikwovaprW7uinIB1hJUGhpP4HlfU12w_H9jovQJJg3DNhdHC2S3H29lzJdfZHHcT7B837Cy62c9He_HiegvUvWKLyK2J7-sUO7XVCJDhYYT4jew5J82RCeO2cD4cvK-FgfWwWFlWdcTfquyvtlaQE3ZbMh8S9bLheB4sVoOAS6VbCBNqW200FzW3dS-V4UeyHcEfiMM5mE9ItkVx6syMsevs3VwhfciQwFA0PMCJ_FbP2h5pTOg-N61PoLLOePlVpebCj9MtSNbptTMFfh8vxUrq4jeLCqebsyZ6gJqX7eA9A-0CCOgxFUn__CGa9LkDxGm9-95R3Yn9QtEtUkSDSttKVupcCOdfs1gX6HrggfADpQ5MWFjJRIBXlIvHt8bwoQaGDXkapWeRUFgP30gRXYfyi5jt8nETr5m4NbAxCnrfcsTxEV4rplxtZtRLzHQpUBMt6hiY-2ELbzYfdcwO0yktRZZAp10mCGWurUcxLq3w60hH0KTp-1qeJuTS8hIPlW1FK3BCgbE-Z2sGoKRiUl5BjKURFN6F4hP-aFLIxkx4NXIm5IAI-I8_qhFedhT24VvMzeApGeoFDaFS5HC3fvmtXlB-tYpk9RlGVfJ5HYrDVFVcX_k2POomlKadYbOktqkzorw2FTWFEopi7UuxF-sDVEHSwPiIrMiE4d6YvtWBv3lKxOG_deqLOKKTzNAscQv_rJNtHtO-W0mf8DOobEJDxmGQrpWUFMmrjRt9Yq-oOWUslX0u8ipsEQTXz3Oc7cX7kjxP0GiThhwDZzkDLBJqEdtBpoR27otOq3JXsXd8jYHWFBGc1vTXqiOjChBt5FoR8lzx_GpKF6s2_1YkHnxdVpbMgRCmAJS3XyQYwFXR51V5Tq-fyHGXEQfLfwJ6Qx_IGhQo-WjklnPLknpPj3B-sfnzeC2fti164a5H_fWwYZdQx6tnuFcJgUW27nfjJfPpREhAuVT3AXgKWSUSEozOmdE8TVI33netf-_1XiUljSUEj19HHp8Xpq5ELcp6qgtW_J-3DALmNnuafVsJK12y9KpQwidJ7yuyCoNQqVEPdnTM7MEtiWHwIAJE-oVgrCxiw3gg8fy9opBEaVO9z_e3MV9QGnv38zbvOBfbfB4Wzh4mqpk4BK8cynSXNH9illieI4PwLmPF430Z8p7yo9H8XhfE6E31KNdbn-RLh_ejqzyh86I8S7dqhAcOMlhrkmbzI2Z8lBXp0lqzzBlubursSEzupRH2BOEWJj1w47WHVHFF5HF1crvLGsUfQLRgYD-ZO6z7VDmX_8oyfMrMAakD3qHxD3trYR2ITCuPPbLDIIfImVu7zg8ttBJrwsYrOO1-sO409qrvQ_U3aFTGfZGE7gwtX2YUY3Xjze_Z_qKYwPKF_TowqAcplPWVzupwHttnavNDGKIccWRkGM6OHanEFZ3DkX-efHzACw57PoHE8DSlZrzhJ455KY9oC97LQdYJqiHX7X_FkASfvd_kJqkDT19-ChJa3HQDVN6a2lwmiPExbVcU-YTNU3gzHhwKu6OL-nRjQslLpcVZey0VHQj39kYc9QcNH9iEvv8djyHZT62UISJPEhU2bDdxEheL-WfP5gjT-ZJnRbbpu8kVfkOVpWXnu-zjIwuNXg6B6JpSwWOihzqOz4pbHaI4QdX_eiCy9Bo_9-vTqHOvQSlr1BqS2EXELesEWFFwkfFpi2Zj3SgtKQJQKr9loD0X0IbN0RcCi7aVpmf9ZjwOX9uQfqRaNq2arAogWcwaRdmDcNmJnB2s2GfGU-TfHyQNjUbqgWU4hE6eQ9iy9Z-FN_wiJ4m4WTk4Nv-Oq_bfoK-bMs4jxi2mf6yxFRX99Iu7LYQYmkB__KBf9DyS-j5tTkQQB3ye7_zELc5KsQglIRu8DiizSmuYoTS6O8QWEUSJ2aZq3O_BvWFdlDmxIZCjwdRaREZKk_ghwmR-7X6-6MRpyezE8Nz4ZLFLFa1yy00p77Wulnhfr327MOPcO3VsDUJoay5FzwAbTZch-RENcMyzPntsSa1vIJ1JHmlvFjYfXdCWnVK_LKAE1z8umCU9s5vYCb5nD-ibhG_MkEMlFMy1PxWtdYEUoA4PXWhhaYrt0kthw2yMQeNhre21R0LAFawLQWwcuRxaZuKIVHSOr858sHZaCB8GgHvdYmbMnN0L7O-p4318HeZiyJGtPDKQZT_MiUCW87m2n7JO1eMRHSl-OFJgejNJfJZgeJClmamgSk27eg9U0v01Hmff2J45SdtcIQXQIDq8U3Z05r6hwWeRKjgte9QgpAQ7yN1o-7hlP6OnYtVKhSAP0ZySXFAzuD_dl8kLchZXsuqGNEY1jyFTlMR4SFjv69Qgdm8pnyo3XBHMpthuAthPTnBiQMj1cLmV_R-mLJefknv4A96S0wd4fxfSaQJJMoEi9_lX-Zk_y8fbTe5XapRuKacEcm4sQr6huWn1Q0wVOVpKu_xlFRZ1q_CpKLgFsGqaIKbRkVsjJLectzsLyfBvcAfKbTc3nF1Pl96UHSFWztuESoYns5ND3LofSPWfaQjZm8EEXEpkGBob2aasCOYDKK9-I5dEeofE7m3sgiE_6e5jqLbdTteamY6Fx-lv9VIkZzLLoNOElo9wohlmNI6Y1XGR2nYZb94pWmsghUaAuNoMdYs7fLhaETFh10Xqur0QiybPJba-mMfg25gTutIDOgKv7830zeSaiogKBsZESIDEKutbQEVKQub7P68XaOCDINPdode71tTjwXxFO7Eke8iQ4CdkqCSaChWpj-QBu4Fj59dBl2jreCej5kqpRnXnqC9NOZsz1zBXqIsq_WVKC-Tm7SkXdJn0K7XPd7VDy8ziGpUIrOgnSYhx3e0R5XkXxuTimAeoRCds-xJogc_wXCd_XxMK2UNYYzg12G06Ke-Mk3iTcQvsDQYC8it6NWu0TwgZfUVfpBMXAhUUx4vUDxSxqx7V9RYPYXCeNIaIgHCYdMhzZuEE-6JsGsr-WQTfPfeHoQYOhsldpZwbVZb1-MthLp0j1Kiv4wBOIq1AVD-BRLk8j7gf-zT9LvKUd4mZNxRSkDuZXZD-Sm-_7jvIFovjIt1f4b3pxIhlNStdp24t5dRp2p5P-u9cmS3mwPWlBPrBB-q5fsA_OLRb5bp1renz24sMiTL92NGHzCfTVK57DZGFG8WYB0XKD3Us0eVIdKFAatEmpp3IMNTxqLZrSB9lPMpV_bHmyjDIiNwWJ97siJRWa79Hrx1RHImYVm2Nb8ApTrTZVy6pOD1Xv6kWBYkmRz49IPjbp-ddswgBKBxHG3S2ZZsxwOg0IMuHPNbRoap0eKM0SUW-44yZM6j7wNFe-xhMdb3_jztIhoI9lzoQGGmShuMUjOrRZDCrQlolnM_CfTmJ7z05qrn5nY_Gxhaf17M6DaTDm9gOgL0xvO0LrImSBSTO_oilQaN2zeXZ2n_-OqgiBNqwxtYYkPfcDpKo9opkA=",
+    "summary": []
+   },
+   {
+    "id": "ws_08cdf0a514e4beb8006afe61e3bb6487d0a32ecf62270ca7c6",
+    "type": "web_search_call",
+    "status": "completed",
+    "action": {
+     "type": "search",
+     "queries": [
+      "YouTube add captions how to YouTube Studio support.google.com YouTube subtitles upload SRT VTT",
+      "YouTube edit automatic captions YouTube Studio edit captions support.google.com",
+      "YouTube caption file formats supported .srt .sbv .vtt support.google.com YouTube captions file formats",
+      "How do YouTubers add captions methods upload transcript auto-sync third-party services Rev Descript Otter Happy Scribe"
+     ],
+     "query": "YouTube add captions how to YouTube Studio support.google.com YouTube subtitles upload SRT VTT"
+    }
+   },
+   {
+    "id": "rs_08cdf0a514e4beb8006afe61e675a487d084949bb68b874870",
+    "type": "reasoning",
+    "content": [],
+    "encrypted_content": "gAAAAABq_mIKMdqytHnHVJ6dwiu2ddhQ1_Sq_vWlju5mm544tOKVabyhoGMWrIuNnwbhFxnd6L-wG8d-vO7nBecIUAPcmoZW6v0UneejVl2IuZnJOrct4iU9YOMUeqV-8Q6vcGqRK6HfnoyTenB2BXfN6qgFm3cIRYjMMwwJKrqpJMhT1Xqu4ETOn58QzkDfWCVnTrO_9bQEVyOXOyQr00Jypl-JDAwfUFr7HP3InvVbrHt1dU_SoN-gQufjkGXXJNwavxRWpQ-CzzMjJgRoYJgTxy1Pro_xGZXm32QR3P5JLzrbjGhgGi4w2sGmpM516bSMEj7I4ld3NcPKHRK-tPgb1uqM8FYk9zJIPv8Zo8yZ7eoh1-xlSrhxwwiIqAfHDaQNx4R1TMSQl3B29Z-DlHtm94t_GB4eKD2WkGbZcGeudvRZKwIA2yGfrSGXMCjbaz3o4_6rr6Eb-1qlROF8SR_bNqn2tpp1B6e5NzAAxwtgJv3M0wMk5Z4cqA3GEvkvSgBkprQ8iycRQeYtREsHk2XZKxsjTtIImOC7aKaomCDcbBapk6BF_sWoS0CNVgwfLWIzPO7P91ZupL48xwy-xQzTbHTkAYCaFoTKfxAQ47XulzFw_PfS6OB2iAse0IMYhD3GIMVp7YSSjzQDXqxT1GcIOxS_L5JXJWvAnwos1-Qno9Zl8SrjINslQLvupgclsTQsnWPtNuP-H_fnYZn9S6fU--DSyw8i3_eNu5F52a60I0x6w4HPUTBB3AxsXvaS4O2zV-TEkyJ5ZBa0JvawJDIa4tyMJ88t7iKQZHlPwoxRlf-WMoM8RnwN2nb3CaZWiHS5S_MGrZIukMuWAhXG8KrXLAPGGvOf6WbexWc-BhryZQFpdTwGiQB8Cf2vPbjBnLf9s6D46mWU92ARm3zU-1nxxw5uIyYuuQa2MFdfvyMTA2Xwxciw6L_qW4UmWi3HqET5rQExklKWGLAFlEqQ3dN9_TfwbAsTSe3IpwQ2t4gnFOyLmZs4OT--y0vKPkaepK6UhcaDeCxAqCMy5HGaIAKtc2nboWM6y9grKAXeeTJrvCLbRPBVMr-QDSp1dtKQSUKMUvjGa5rkkrDjk1QpoZcVpTqCztLevoOLDyPXf4LJyQ95H6YofywIGjpWNZ6p4JNRtVv7UK3zmgKgtA51D3QevM0HudyEAvImnkN29w7ipqP-OXCC1f3tvfTniVLWZimUnASXzpZbTuJGlwmELW_MaTb5Q9TAbSW6HnyDT585LUlwkfDXpV5dZBidOC5t_VzWHC3OFnqT2k08NJBK-aOnJLXCOfyW9V2Qae8F1zfCfCzSa4Yrs-JlbMwuSFO7lJu7EQaz6b-SklGZRyG3f3j1oQ9kvkN-Sd2d-1GHRAADSm9npHRM_SfOS5kjbDV-ZDjr2eWj9kyq-qHavCa72itgI6WTetw8gILdiYdg8FP4-OulMHUlxi23S0gLxdoraV-TNH7Q_dzFFhuiqwaw09EYauLkIAC7cHYfNY6rkOxdBgOfpWWxJPXf1n6o6br9zDQq5IAMgnFLomeOe0IOnGpCjYrCYsTSUF5Y-xpfiLG4icVbSj7vW7PyEUy5sTkAEhupCjv1idwSpoBjR9KQMIxonw10GU7wAgmkNml-FRchIFVexJ2ZHubYnB_DOV1lL7HACYCN0VraiMoAFsMvMtMnQX-aC93gc_0ZeNEwlN64TAektToLKaWaGS-xucCo9FCfiO54h-l9QU1-F5qPAM7qDqHBg5qM5aR8Z6nCfjJWY_g6BxwZI63r0SnnSZqbCvY_wpXgV0xsHCtvY91SkTEANx4S5Y2cZh1L23Sta6Zr9-uRsj5HpgXDsOo2uoivy6yGuS7IJ1TyiMR38ODBOpW-ObQIxDc1qxPPxeCFQ8tyS8_n3Tly0vU-e_00vVybivUy2k-BeziWBuAYfaxYapIwB5C2rOZ4M58iW8wH2EmwX1uY5EBfnwYPbXQjUdfCu3th_rm7c4UBlHzkT0GzzsYnhAFA1Xd4G5Qyhl3AIVX4C9A4sBxfPNxr5mAQzbrhvawAiMoyAVKE6yR_FuAp0WOZb6HZj9j9rR-B7Sysw44zMDyNPJwHSrBo13a0PmtDzWNTSirZZ4GwUo5MRT01rkIzPqtZKA3faTJAT05RXvHH9SQ_Sm4fz4OiOH0vK3RJfgwyfUxzb5QgkeVlxbDp3x_bMXrMIPC-NAIikvtDtI3CpPEr7Lz79p2qgHD-KW8QFxMzBCGNk1VScVTMukCVdfkKbfalElY-CIgIIQDH1WoSf5-TBZs77v39g8h8tQHQ8d_p9JZoEdZpel1mzk1xIYbjvKaD6_3WwPpSXjZwPok5Qtl7S4PUZvFh7qA26_IYAmsOzjhnvgMq9gjhtrFxjYpWxA1AZDqZQWnJYhoqzzIhP_WDOG52vgA1UKG7gGme9FATBHZKLg1y78TDQoq6rY67oDax1vkaKCXAxcf6zv618GpUH83S_kQw20HXJPM3jyhuAXdq8Rmn1yzngH0aaFVnIqE7UwdeTRPrmuw_QODrSXZIZoMzp7hffY9Nxc2m-rp_B7W2-aG-8I2w4hP7HU6PNQjzirV3qww0UFyajrF2NxzguZHpJPCw7Z6QCxY3eEJpeZmRTzvH1lAdw1OIb9JURcdWZO4esHW5wDj0hoYQg-gco0esZdQOpzJGLl9sFltVXMPPwancAleG1_9QBz_LpUMdrKLnKOlv0PtF9_BwPVw8ogxVWKt2oUjbUgWN02GYS3H8LQ5Jfo1uYhMAmPRdTRM_cgVVyAZ5goECbl4j0GGN_ORrifbJJ_XlQ9ofrS6BP7EYoxBpR6yr6LlIK4Z8p_7pbZOfl_RUYrHQKIwwszHOARuaL6nIzVUILXk1J1D48oM5pjmE0149cFuzhCaK_leJ_EKdywsmcegqDLY9KF9wXe8LJgU-U5UYEShOBYYlN9MPPllMU3YRFJ-Xucu3USqv43ZhismrLLqw2hMyexlMBadToCTStL_I8BvqN1bTQo0LJStYOZ4gr8sY2YyyZB7XhW2VZGnnQt1Wg2_eDeo0qpHyetdr6JwVl1371MPsymlUjhDjeAlAj9T_KJGneq4a6GqC5XuBK9G_1Eb12OE-G4UIX0-OQC4NiamfYJiaPYBqkoWu-lSRipE38TraqKq_ZwCeAtY7yrrKJj8OsNrJJ-dNuT5Ufe7BDqxVcxqM8eOBCzlJCC3b5_CctP0oLLcyzHcPw84W4RGoeWxH0N10mX6GrkNVUT4oYkfwnV31PcUc0_XJfITtSWDW_nrs8BxmnNap63vAoYlqHgXysKzntlWhW7X0id0_6aEz1_OpGtunfE5wl4P3YTqtRB9ANu0xFTBqvkbwaB7W_xEPyrDsyYfHMcI4P8xbtuIoDArijFBTSm5MhYR2s4T_TS5hzS4WiOn91v2gC2w_mZdu68FRpWYwa_LC-F2XqVFjPsDE4SZDeDxCp5knQorjuhKX4-nA70J-Sg==",
+    "summary": []
+   },
+   {
+    "id": "ws_08cdf0a514e4beb8006afe61e7d0a887d084b129eea6d6294b",
+    "type": "web_search_call",
+    "status": "completed",
+    "action": {
+     "type": "search",
+     "queries": [
+      "Rev closed captions YouTube how to upload SRT Rev.com YouTube captions service",
+      "Descript export SRT captions how to export subtitles Descript srt export guide",
+      "Otter.ai export srt captions export subtitles Otter export srt"
+     ],
+     "query": "Rev closed captions YouTube how to upload SRT Rev.com YouTube captions service"
+    }
+   },
+   {
+    "id": "rs_08cdf0a514e4beb8006afe61ead62487d0891f1f82fe563ddc",
+    "type": "reasoning",
+    "content": [],
+    "encrypted_content": "gAAAAABq_mIKwuH7D1zDOJ_mex7OEp1QS0n-_m_t4GMLCJ8DSSgqVTr_GSofIUZ32_BohJwNSkPBGl2gnDBYHcNe7SV2emh1ogyAOmI_sDglREGe8E-wS-vwpElVoEb2y5DmftUPgFbjWzyD01x2Npx92uUfOzlZ9E98rqcUSQSVVYtmSRY9U20bOH6AJ2eizd0CftG1VzxqN7xVC1apN5_Fl4o0RKX3Gs83_BEsKzXFtkN6M9on2lQiBAR1NFucPPXz8kE8Wp-WJpUNm4hmwRlABct1oIIc62UijpB6mMOC13Wxw62wmxjI4XGCEjxAfJvbZ4ydP__2StPMpitb4hbaglAjMiN8B2PzBYtVyC6481GS4iopaEhehzLneQLHI1U3Pbb6zBvs9SoRdQy_6kX41CNU2ilXqsH7ugx84hVIw3y017pdUK9XPW6onSZYohyIIgWcvmuPvBusPViEnFMJOlxpl72KW1Zu716rVGNeVdxOQC2VMlwuRmXag97YlzgCHupf5WckPLTWHqog9DuVMUb2Y9ncLOsr_G7yugLiC84FDtJbCZndzhyX318RdzUF7hG_xyIiP_E-Xtysh0Qr3qmJlddvDMpK0swrp5g9nWaW_Yrt7hawhcJzNu-MuZBp_VAadqtnh1xYKGL8hxkIDZc3CnVoCPZPWDyitV98o0WlmQ6oU8mMS6eTJP8q_OW4ZeXNZMPA-BkyH0uHcFJsRtPa8MeIhwTdvuJnNrE5IM2sTl5G5HvY8PFhLkHIviri28sigoPMExRjNvOq-MHuDK3nZVir0kAWUBMDgfhF3dzypt2wqGhxLvnL1-9AzWtyACQY8xDVln803dS5MLvW1szhpoasFyBbwgFtGcc-saHuCYgtF2uqQ2w_jEhyyrlLJXP51ojZ9kyckdBuwk4ssFEpnEy2HCu-0I6v-Yip4BdIum7d7ngoX-3ZiOGcs-ovrL-ujSHw7J69BuxzVodhwSunmIPRa8rl2ZAGDoNWX4SYSMRN1lDOYP6mRBDSCHh0tIInWk-cT2kdtX7Qmo5-QR_jjBIly7VjjgNwg5bhwzzVEeQrYbWVE-L0nZKJwkk1B353w75nUv5Ma7tHIaCVaNPmhsneweaZE9GCfF32wLTFvulKSx6ZjBgP9LMnOaGio0TusAQ-15AFOd4E4swx1YWLCZzVHzr30t0-VTg21kwkfziOgOTA_UBoL09T1mRTtkbyLtbN5_hfo9-1-iih03etveNzEEp1M2m2pNMg-m9uP8Z8HHef_O6kRU6qEurpNXZ_qzvrEUzTfWzy6UOrRbw2b0SJPo1cU_GMJz4DvWLSQXWB_yJw9am_xc-CAb2eYCGdCq-0nOjPEkAKVMme-qLsBgUFwc5Tge8KG9-TmaKd9pv_p5fEICPUnSXlydyKkj6L3Ts_Y3LpN2H5pq1MM2KTBz6jh47XCOhd_GVBQg4G7T6AuHc9VLyk8vWXFloyVnrCqhTM8dMx7Vlq5NvAbxI0gDmnc_mZUssahocUI0gKRx3qQnqvfpkMcPm_8KFrZ6iJPLM0oq-4bK8rwSIQ9h4v1bStp6_h6J1tcO1lF_40EhF5-WRlao2AA8oai5QYfqhSgsOqXCs2cwiFbuVAYSFPGqheDe8wjye1QPpsgyAZiEgwrXKKSOGTgkg0XnQyFhgu9xXmd7Ask8GCKt2oEHwZ-tVaa0QlkhU6bmVItQKyJGCIRmtkIf1QgdEiJUlYr6AKYivlfskBtnEqBqehbrs3SiPWiaxeMsuL6oWI7Y1hwGFMbHrFLmhOwawDTgEta20r0atl1hGa7ktnIKm6hD1UdeE-DruzCNfsWb_ftMj5osCWCrgNEcYLbiCg1Gi6nhXWAG7k3pMu8ukMhqUoWoO5fkBp6oP1pWQMjizs9OOpdya3jwLzg4f-nF-kXPRA6gT0uQvAmtulI04EGW2m_IWxuaruMY0R-OLW0qqVwOsYxgwarQyXvI6NSr9LoHNDHeOvcj1IhUDS_iwdzieiLNlb09FKt23kwUe_psnf10DyHA6pNDMIr2IflJvCTtI19yBNVBjuRS6pfXFu_VXkfqb93lDEMpw5oPUzhU_SXdoI02rE4_gpRP25-fDhvSuSwLj_R1FNHR5coelbSFU3RIBTj-VT6OWeHpDUAP4_oTYJ-dZoO48ad24cWBBY9Cqqxs-ivgkjCwUcVXeL1dGtvz0HGD8aSqMQh6Bd85nqvEU4UgDzcFztp2BZBCR4HrYOyTG7pjGSLx4CblblvgPh-SWfablDIkwL5tXmuY6JeayNOKgvqqxG9Y92KU-J67OMWSeW4rb-K4NWepsscheu07c0KDIsMAnlgANax6XwX_FaCQZtrz_ChNxJ9fLYMCi3kj2BkqiVgcWfQeMsCOQkvKnIzPtWSHKXtRlCrIjXORRgeinfOHsBK0zsUqij9KQpQsdqadJF_UzGTea1fCdyos8tM7H21AVqIvWGG_VZfLb68afi3Nh5-Cf48sTEIFoLgotgGrMJVXEitolHtKai-uPkq6_XCErbay3OBRmTVE7o8JfcudsLHmwlKSUXPDyLm4t73FTYkO8CIL3MLV3GbrXI3texjpQJbiPaRcDksII8Vwgp6h1g5CDBofIi1RXlr3ogdwsVbsUYhkWD3x9gupjVWFD_X6NyUQMANKgvKUsJOsqqSOK8nD1ufO6N19l9ridenDZgM1yxguFIHa-jQk1DCmztSi-UOJq1UYs1jro8zYvveCJwRXIHVkik_qeMRnm1dXIiFrflso1Er-Y67o-DsnwqSaYlcmwPyR4ToiO8czC0nYkjH86j6v63_n9ca5JTJb3HCINLUIYv7adGewmgsA32yLDr2bNFAxGjwWzKAwdhrxlk-Yn2wAN5uWVEpOPzYpicX8x6zC61isDl24lyWsK5tO3enQ-cDp3RMrhqUk_znAPpNUckFwod-LZmcCfF7-P_o90bqHyksq2j8aKZBFYOFDI5SGmORIzhp2hTQCM7F3NbQinC_MO-4TeQN9wKZycDix-9xelmwwovUriWjyXc-dFPGtqUvfCKL92theIp89Gj9DzMzMqAQbucRdJOm8sGrQwJNif5Uy4wGruPR6W1gz24pITSlZBRxM4KJrddvM847GxmsuptnEjc9xxjky3StDfQ4EMUjKG-I8c0BsxABDyWVG9FPWoUUCl_reSnJI9azFWcbHUFQNpd54xvYdTkzUoviJEKv_ySFA7gj0inkQ9jvxEZFWnQf4MO7RQnf85EHBKm6lNDqbZ82-ksCD9NYIL0q7RBh-I7AD2R6nvex0q8gTDGHfZoWtSF9t8jSRlNatrvQNt8ezib8laHSphjVys4QUZxcFhfmJA-555ZR5eecWURbIuN3sUwkIY_HU1mM8fLVUdy4yOm96AOnF0mnki1dBTwAkHys8qTBx7w_i6O90cTdd0ppm20hmlNS8WAFl8lHDSzMroj4tgzrEXeneopo_zpAZXxNSyDoDci4Sqa_m5T59bN30Rqu5J55TYfOGozvZ4p7KP-aqgvS1eweWfgNC-AjWvpSgEMyzOmuUC08fvvTdxsmxZf7E79YSOR8jeSf21osP6qznpWi2_z-s0So6u44JCoGk5xESnrclOB7HYtFTUolFjH67ClUiGwBdXw2KGXr8_9PLAKlK-VekswRlzRRfRgpAtLJNzNVJRJbv2aF_InfuS9g7TQhECWeYbfBJ5wLK3IZNYvnBCUc-nZItjXgoXjaY53zrEKhBjureOePV9JaniONeJIRlqipllKuH8G5Wb20IL4ecfpSPAN9j3qxKEfNBDA7f7FH00bo4uVcSv23Ypzj2FTFiGmQEJnFUjJWbbWTxCdiH7omLg5vNLPtk_dKU4PoiOjrpgMVyrSsGPEy_w2ei6-PKyx4haui-ZcbSoVBurzPYbkKz5AIQ8MxQath4n5BNaarUrUb9dvymoc-a61lak4_LoveBV_B79cqBL2JGfOdriO7ta8FG0uFH3AxwA7xrXJlB3JoAQ1ggqzTTgwKk7QRqJjzGvwysdBSf1xKWwXHXX6-zgyqelZtWA_vTnDgNI5ihxWSaV5FnzrLG3ktYh2QrPAY6Xr-4nn0A5R5sTTXtWO7oPZwL_WOE3EXNrVukb8vNDDL3MNuV8O4AoISiQ_28kzbMz8Fe5-E1Hgs-doOCh3-k88E1sKJE-ZjytoWiL_Srzr6l7OQZ58Sue3DWAl1k5qu2BvMzZImz28WP2JsVQu2L9Z9C7n3sA-CXmsZx7IqbZhJZ113a5KJPCfVke0RT8cVFKRHffZu77XYI2LTb6CYgnJZ92w4n5uRHniheZPRbUFaLIN5ROX_BxURaInGPRTxFAoEU3SSDvwlfWbuBEDZT9l4Sk4BewLIS3_BWbGs436Y_HRPcFvi_Wa5hawSIL_RwBZzHdYEgtWvE378C7uh1tQy5CkCxNNHaFN7fuiQxlUwLNfWjq5xKMMlVbyMGmUdIfKNEDJq3a3AILdffLmakaQtvNPn0gimxp_Jhdj_oNKJyTxr2jY-1wPG8k15f0xnUGXW10T22O9Y4IeGatwiGAH1-4xZeUmsTv7y0NIFTnitOrG5k_S1Xi1_VVwQXLhlDYG3-QZAlAqCHklx5KhpBeB0GuXUh6lkOEsCAxAPLOOHj-d0AFA-zVsiolDmD6dJjepfSTfxssm_tAc-GDWkrjL_NuT8WtPj50WglDSmCDTpaRoLoNr4fpLNXBPMKcuv5Q2OU7Gapxp3hzjNdZrlMsUYms61KZuBa8x7RXsSczFfVrXfkR2riLe3XQkEmOOnzP-8o9kYsolGH-9_Jkiu40iefHD4yYsMJwGPfQiuhAtaF9WEt8_vxCGCavcIcRRvkVDdy3t3PrzF5ZbkktB3EKtY32t5-4210daaZ5-vCzgoHTx15HjiUg7t-Svl0ZVnJhIhMbRkWQc4CuUj3xRJQ0gQ4rauxnyr6KjlWzh3q33_zX6u6gSuubsgwD0rax0bJFXCszsiF3SEMYSr-7kolrYSIEI16dmco3H8Iqngb-14psl5jrZeNOsB65vTtwM16gXuji-uwCoGo5NH5zJY_-onRWMj2SGS1kW-YVbtEr7fd2yYj-ZXFUaQUM_otRHwcrqoPlXLuIrB9ncdFGheTRhdMbehKuBJsQoNyhtw_CaLS9oIF3OU96xKlp2lj3XW3eJT_7Sh06NvhhkOzwhczYYhiqOwuA5llA3hAep1HRuNG29irBNWyxUaPaAl-a66iIfJ17xu2hO0BeCQwZmUMIeK63lNQbY8Bc9tyubcvLmBrxDnGSVINJQ7V2d3E2hDm2Yc8V3pNWaixrkCbcojYrDIWOlXosoDCLvivJrvJg8T25h-9pa-VxY2Ht-kMMO8uqa6XsDXysd3Y91kR60-IbO7FRzkdQEickVoQ61RFDp9TB5pMi1y4IG0e4kSrRqTi3dI33pSic3k3ooXWeGJF2iFucPj6wSaSPlrGY_H2THnVLfog_FiGvByfGFWyobSRt7XAMtFtTLBRcN-eR5jfIPlqV-F3itY_we0Ub9wmdyhCE6hGHTNpKsr0wFLy0Osam6hCTclFVhwOIg38Y59D_OJWVEkZU2dZyGTIMquH5LjMmTjsF9risb3EzHOysFFYNFyK1UvVCTtblH22ma_w7WxLQKvnhDQ9VC64wQsUHzGGW601_jPiQwNBltjBwFcxIcQFvp3ngHJ7sM-XVAkLpQf0zAhkB4Nli0g8qD71d3J_y_S7ojVFaBhbDI4RpNTcuR6-w0gpZbS9NvXQaBF13SGfGc96-oBuyWggw15GYwUZYdoKY4liFPELk8xagpSzy_pc2Ft3YDbNmQUsgQ0qYOl3sG35njywnZEaiVPZlG1DjRbGSFCL2u-4KjTVC6V2-1UyHxl9Q1JSp8aT5iuY3E-6AvvdxVViA2U2QPzmgWGighQGZd9Qsm6mxAZ3J7sTm_PQH3zWEmi0OtdvTUGNh7_NDOZe_Xt-ssUhNINaZ_PukZEFbaK2phWgbKNWeuG_Nqco3N3PNC_TrXtfLyE51kICdE8-2lBJf8Bu90mbzqkmnyAziXoBXl7g1f2OcKlqHbFNFJngCRnz96Ntbd8RvPT_a3uPe6VoqgXE5eCTvqEyvIFHbknHYjTtcpFfOQEefY-MkZoYJF_0be85MMXG9lvBhkGJaKn0_5YS8-bsMkfrWlKYCOGh4LP6goI5GiclOrFZHKkYA-SXgzxw4qd8ziVvRkGJ_yPY7Il-7xqgMzjFzKCeYILbTJsLaA_zOncpa66j0lz7fwr1zdKDt442K6Asv7wYSOzqb_KUfekbQE5H4cf0TGNH3x7_mdz_Z8649a4OmjK8R8LWkgpVHavC-CKM9zxWq_lpK83ARCcSkv-qqkbAEmErMzqlnHY3S-pMHeLjia6J77A5nYYcqvBXsrc51CI6s6ETrBqSfXFC_NvUw1jzwsJ4wtgLIyZjxautGvSbbQaL3sA87DseOygK_Ec1QUrxHa8lGrrrc7cuKdj-uz0bjW5qyNNK8NC-tMOy4yzNuHyQKIwCl-168992uIAXrAHa4QCf5ownq_ZiwXmThT0R-NfEG4mw_FwsfMZgB_gUa5dbmm0aSdzBxm1J8bjlv1b8vOiRTpLoX32rcOrYkWVDK6c3PTpdJzQEC-BLP3F5DVmId2aB2P-reWwMAa3VyvshFXutosPUgawLMej-mURY2XD8l35923sF0JwnHnVglQBw_t7Xt_HbX7ABx8YzJC5kv-PBwXEus-krtVKCCyzF2z35UJPnDIotlND8QiyENt1GonKzWiEvUYpHLL9FS6PjqR02cEFvo9BV6cHtkrOTUbS3rOf7nMBHsZWP0YWNSCYuhAaShUohbN6xxG5NSMNyPfpt0EVIaokTZtjKDaUoRf55WigHw43rQ_gfZ-fCAOqrVmKQz5dsXbvKbGzb5NjvMml4atiGwLZza52J0wBQK1VMG0ddNpoorwyZGNam3PmUNCHYwCKIo630OMq-LmzjI-V-1wn5xNBUPCK01AlIyWZUZdz62W4VHgtD7nWjeOo537TzUGMVbYN4qcIhNxviYFSWXuBEYbkujKeB1P2gdIdo_Xh9UM6Yv3qk50s46nwkPwkc2nFmph2300GsxwcDAJXZ1Ju9ptE_Vk8CCX3KSdWbfMp-GlkEs6oG77sMWYjfv4d7uiP3QTVD4hTxHZHGhfww_rT5itKWvzQnKwSsCCqN9u_bLbtlavZmQAnZ4Pgv7YTHkgvfgLU-UnTspRsYITbd3IYSJdAWMG_53InDbAI9BuKcXu4QOAvlkGU48LvpKOBBa6FZSQEBbU4I1blrh6kNUUZCJ9Tx4a1C_y9UM1wNwY9qCsurpG9blbacOLpijNlbAs43efaki90rPVS0su_33N3ZU4Pv-zT8HmiunorTpwQHJ8aBMFChI1Nbxo4lz_9walrTi7BiuWe_qml872ix6XH1vWH9VBTTCfI4w-IKAyJnJMerJnCYlCuZC19FxCAa0zpPbvycAbxNPfPKXPnJ2K8g7wlvYOcZ80_0L5xfuxxN1zZ_64Io7j3VeLSbbeHQUzxD1QwiCRUFuhsU9jQAuZgmO8fxTl1irhopRjfvLmwOkpHggcw0RCvT6hPz6p3bP8l8bJiMWqv6X90FtEn1LaQjFGS5FWqsliAxDNowC4yhobNwY-JsFzCvm-HA1enRNaIv92Kh0koWAJ-8dF4wj-kGwZ_1AUejSY1ALG36cSZewcXfhaHZxQ2CcAZ6KlVMne1ed-mwNykVElbceEO_mfitZ7mQiKXQklXazzZbVniNU_IDYsixlKII7RtDF91rJEj4r-E_Q5nwhVmvBS1ZETSgnuqdWqiHye-ef40wjW5zhiKJdPmROzN5WqgBMJnWvGLRxwzJfNqn7rRwOd5jzwgQfc-rpGgmLMtsWYfp2rRWWimH5TzU712RimzWiWq9V4csknse5tq8DAUs3Zu0kxmvPUf-ZN87rgXS2F93RHaHhHbysjbBtIIyvc0FVwMmpjqWXWvV2pPuM0a74UKlr4GBkBjkZ-2VFhFB6KnWgHEO8BhdzI7DtPTSrtzdiSVB6PRmLCXJVGWnplC6woovwt6BtrFjO0YM_YMMQRvZ6ANXm5pLMHVZGGtDvoAXH-WAvRFpIFDSE_KDIieOhJKRYQuxNz7hqWBOrHcpL0lom2CpoEMkfmOuwDQDDXc4K7tZDRDtpETUNRE-pdb4cibZSGH0LJbfsfCPxsOkme1aRk18kJYzRGky8XGfU9KgfQNWDFLQE5aIZkufPTtAfonZPXkK_9D4Lr4Rheh0RQ2WM5_x8Nw-YS_yankmf_7EmX-9Wo-p1-z6w1m-RG3FRR8WQ6FxMJx3u0gdfWStWwQjwdHmO2M2Vi3t57MK4p9xFsnzmBFHAReQfH0WWveqjgKFYm9685KQNcWP5JzSi---7H7_McWqUW6aSnmX251Q1ysSKeXInWJd4-K9MiMlvzULl1-59OiXLowWVGkaC23xm60AwDFvP-tS6mcB3gmQRNTI6x9XgytzNHE2MWtPy9aiCrXVFtRAMYL-RJpV4HXFe2BuE0QJ-pwnmtTyBfz85A1EK288cVnYL1HrpaMTGJaKqjCq8NU5rF6lMh2cHLobzipVls9YCkgJ9SOQC0ZBoFG_9WjNWtff_z16bCIEk2x-npGa75JU5YP3Osyq7yEo_0B8ArzOLNh40rp0ReZXz53YBLDzEkkIMcdDnfRvznGvM5s_Fe5ZltB1UHuumHumwL_MQquZt_nicNZ-JhLGwNxSQzZLX1WuGHze0rS3vZ98NqV7nr_0FOPLSg0vkNV-RhH7vwSe5kjk0Z2Ve5DX31Q5f9Kr3a",
+    "summary": []
+   },
+   {
+    "id": "ws_08cdf0a514e4beb8006afe61f2fa4487d0b6f451053436ccd5",
+    "type": "web_search_call",
+    "status": "completed",
+    "action": {
+     "type": "search",
+     "queries": [
+      "YouTube community contributions disabled 2020 remove community contributions subtitles support.google.com community contributions removed",
+      "Are community-contributed subtitles on YouTube still available community contributions removed 2020 blog.google.com"
+     ],
+     "query": "YouTube community contributions disabled 2020 remove community contributions subtitles support.google.com community contributions removed"
+    }
+   },
+   {
+    "id": "rs_08cdf0a514e4beb8006afe61f5547c87d08dc89631070ab8b2",
+    "type": "reasoning",
+    "content": [],
+    "encrypted_content": "gAAAAABq_mIKgF2vh10LRmvD4mZFBv-2T9T3HRE5Wjm-i2WMz1GkZnIz9FyFCNqvFrBbR2FF69ELN6drCQI0oSYSjIYiktO9LahNc3KIwMpEglnK67ZZC-u5CSOE0ngXzyP-UXXnt43JBY3hzSBEdRJd93jP9YyBmIya5L3_yDW2zuUe50UyGhfXpqsKjVA6kH0deTT_9MLSi7fkWaA8JzgnGZJb8VTMjIU43eieR3jFDEzuDqWszpJjEm5XIGnuhUYeCBX2IhS7yb0P0_TuBR2ku5QcHinPW-boGKxDhPyp9D6vuoyOmZXKrl_QWVbB40bAtD_WmsTASJk-QkAMD98fI6ohEk_1rOvk9W9C9lWWQpqfkjwXHmPvdBlTqE8_nPRQigWSlhGldV2bJ-TgJRXSZZ2pZh6ERDLC2-OUoMcZCOp7hS_hVqPsBH04f10M_S7CssZWJpLe9i1hMfCkX0rIpoXiwAAzuiA4HyqiLngz_qoOneioatVlthHOFX2-9XImCac9frdfWjRDs_WiowYW5ReODfScFJWHl_hNjonxABcLHvyzEUP2kI3uaNgR6SPT_1XONtJBcZ9zUtgpjrT3qhhizLipuSM83FnizVg60muEtlzL_vBuusi76_XksAyNvO5D0bmENchyoQkk5fHzBFprotcTDk624HOMchGhn7H7DDqcFXjVZeVlAYs8D9ClNAVOeBIthQJPqAOxNbr7Yax19H_J0a22t9tBVdmNGxfOR7JDo7vDpwQhQqQUVGFopsd7iCbSDzCPhxPXS7HCtNA9VHnhvrxD9hrCIWqDzQE6EqMMlMeEGj_qqmQ7b3oNWWuRmMWTvR4pt6qqY1AJNYl1M0T6QNJq-OJWrmxaEmVt9tN-DRcC7rjaw12Gpl1IFruAu66dsRRWUpyoF12rYXkWnaUfJYCLMw7oE_2_p9bN6AY8ufvjV3IS7Kp_SJ0-kpe_z_2zTAXDcDrjlevQKDze8In68HI0ROK6Lx6BUYd_9vi-a0CVSLnm8u-3Gp3_HVu__8Xy8a_Vj6HWH0n2G41_pYKyX4lL90ol8uJQTuTKu2py65wXjYOXZY7hAY-430fCDRnMrT5brgBCMR_ov8BhGP80rrm_CeO5XQM0j0o50BLQHSrl28B6xuHx6p58KAQ0lcbchAMEI44Hr_Amkziem_6_nPXHGhPD-OFToAlWrY81bOwig--wix-9DvM4MqQ-Adhi7RgTX0ByfdTIQSz-J6hKeertCP5F_vtu1-fX5OJpFUdt7bPRwWeFSbo12_Z0A-xmWRC7mmDsN69z3VinJDK7lw8FGsrrzWJRVlzqnX0iLfYWjbg6H-T1cRdD6FNdLl2ogo3EsJxSIxiogmQK7oS9p_f2OAFe6sf2j0eNlLvzFHcyGujTjfFBYE2Z4CuQYAc6TH-vZVzEbT-UFuDuigmnqLhltvy0hlCk8QUIsj1Yl9B-BEZJ8wserFadW8HH-MmM2XSS8MaLmbi9o4AsYmVQ2R3cElExj6cRGAr_y9LvQf8gYMaJ-Up0rkV0oI35hpO7JuqrJw6T63H58DsJ7Uxh3Du2apEc7-SqiAjMz7TFvusHiTM_17m1L7NxwSk9JVkIcads6IophBRXMiHKIPLSRmYAceWcm1j7p9_L_-y0NkrSbgfcBqOzF-vW2r4iTTI-cQLuyB8dVLgrl1pdxellxJaYm9YzLeAJnrtFm6fB4-eRfFECO_Zfs2W9xQTlc3WSg50mFup7wennbf3PZNvKnKE5N7jJhYGNDSRQO04n5fZ4XzB72NfJLNRWOJKUGL0vWKS02UWdktgyXThf11EaX67llxjfq9ozPpKmjCQt1NHToYStvGzif556wJznjj_G1zCoju4X-xHixel8Imb-MMi_IhuRMmJ6HHUfbpSINsMq24jNjLEpdDS4zXnxWWzm93GkO8T7dQShD5JhX7_IKDx84NzT98183kwaBOueGKWApYfuUTkmmtEADte5P1o1rmFqDem0zF1q2IC5Hhhc1rJmpxf5WUQRF8bNE5gX_WGndQSbfZ49W1OQEPgciwTI5aPT_99TahpaI4BtvO-3jTAlRul9TKmZPqmTh-hVmSs3NH4Bf5bResZHHFqRY3CcgTFPurc85GGVSiGmC3qM_eXr3F2_n0Pq06OSpWm7TJb_y-lYOc-daq3lvVqXb-jQrXgeDsHsO4AOLB4YlXiY8-px8XFeP8OKHIdqghXfPaOyq8pDA5b9bDPIM6u0nasAbMZMCGFiCn6_PgMWDOJvkOhSbsHtYVAZ2bwOW0UimoFaXdfoMjj9JNjrXGPAo6FKR1W9v9E7YPnqTHo4DfkSOtX_G5_JYmwE4L1MzOGkc3cH8_N2ojKi1_MdducZ_L8bHfLoTxW6_oMzxdlWI59HsP05rSpV-UcWp2TwOQkV4dC_3pFYf3q9ZVQoDxlHRlfCpM4C0vkQzpZk7WJMTteZJGhfyuZIpXvNVrVp1gsDMPb7x1jsjhcf7xoWfX-8Ya3iUrUIOsubCn3hQdVsMY-XG2UjLtsLf9fmE5UJgKPx73h4ysU_hDZ-iBBxnBRAS5JQkiXG8IEi1WNwBoHWxXhjWmSa8_X3OoZbEyHXK2wRztpj167Zvgk1tCBNPeKc7h6EgsjYx2rcdqtRJwyC1Q2gbB27_JoWIayk8vSmB7L1iz5ZseFArxN34WJ4zKXzfNG3pMcvt4b7RVkQEwvAWLtrEghJfOiuBUTUHE7bG-bmiOGmg5KvhpYIRzNMOqzRnGCZzbJ0_2IyBGZ4-uxlDa4nfNvn-e9HUy5Iy6hsqS8XAgCh3FwpAz18io9-vgzQlss1nZs77wtkMNArcQsitkfGKuYC_8XZgyyewo7e3afQgnTRlNyZNNYwiL55jEAYUDK2a3zl6wuEskIAYmP8g-JJquwtki9MRFhDyOr1tUBuzlnt2rHt9Z-VB8CJ9Ik9TR4zSHof2dJPoSJHFg2ZE84MAbC3N_9-m8z0J_YQmYt4CULpX_QQBJ28nVje8n7wbaYawaCU5TM-Ej8qHmy3o2DMI91VMmghBJ1VaUnuNZR0tlhOKN_pLttptM1r9dgXhJkpp--v221MTK2kG-RIq5M5PLug73tLNl9D2-bhose46OPKnXQZNB22Wb3PWOA5rNXW6QJIvbCfod6bFWrFUHWIQNxC1Sa2NRBzfAeKYvpVfhDzGS_mPU4JT3neFgyhQmNIH3EF_V95Xi13sW47tF0_VnS-P9248NkRWnt-FnrXCAIFAOxpd_o8DsJ6fl3oOCPgD-D6uEG2yt3n16JGw4JISq-_Bt4AaDOWirEn3lmeh_YZLvqoxFJtxpbEMST_1GtzR_9gu-eJMrZw8La6jhK-hR5NbC1DThkPwWRiXuyDNe0Hcblu9OrSTL_iEwbmNgTvEiB0YEQ2ZSUvmSR20zmWMsT4u8rIGOG87X2S0-nXg_BRBWFtgNapHKUnhDtyx3Yu4du282GXWYMiwfbjo_6ULo0euE-dy-Foz7HFXCZPDncMURUjQoAhbpE6qY-vuq19j6_GcMucZr0qZhBOsBOiqMxfwhxdBt1ar6XDfFSWkqqOofkEy-fbbIg5zHX9KUSSwQ_R4haLQ0mWLO2j_hFiQXu9_OwXD9Hvbg6NhAH9fzXodbzgoGZ3t1g-UOrwxm4fB2ac3V9fXVHsOyNke5RdWHyUiFuJ6WKUwKiPOsfrbQG60x5wiKzB9Z5Y3lxE2a7B0x_152Qxh7Ao5_uofGSGvqq8sF-j_C_jvrNB8IbX_OAmlZ80OPcmVZZVPMtqpTNS_a4sJKxFp2MKSlW2DIIAo88zvmxEZKaDMZGCi6mk94C3AWxd3QO7JfP63ATJFF2g9UVSnOR7KT4LqguXP1f3_x_DeNMFynmk2bn2R2J9J_CKqx_V1Jcdk3oeBCkJYBkNRpwtfTRtU6hdTVOr_mopaoaIrgnDVgtiX2F2Cy8Dp5mml0c1LlLB2QgkvQbNuJVQpu0E7IS45Z3p--kjdLZX8HxkBDoFS9qy0Q7tQJB9Z6D1HUd8i0GmvyJ78s-kiZEtIKqMEFanTwmbvdj3Gwxz4QB86-9GsEqowel18HMWhb1ySs9t7VISDvTweNTo9-VSFEtn73jjHe8_gLR_L3M1is6EYlXHL2bpHqeYF1OlGKhguk-upydaxfPVitq7TPqkUAx4LLyv7MjqrExnTFLsk8892uLHbTrKIe8rwkgKTq25lf45uWuveRJuFaGJ1AB45YpZXP8E9yJzjUJ18HZwiX2KadXvk4AfSzUmKRhePBDRfQvgFbD932UlGTplT2jcrXtnoe0T06LE9qkR7iss8ssPyga6P2Kw5_cff3PbQVqm80okyqiUe3Pa5X6sBeMpP9wxtV54x1WL_1ABFYU7iWxdlc6gq_Vl6PY1NbzkON1ITTNNOgNVkcgHr9ROnH32qjzFc31SDuyd-1rzkKXN_Rx19bMMD6ktFZMl7-BF7ofit_YfSXgKOEAqijkDzGSuE2SyB8GjlU-grLX-VAtPvj9csopKUPROj1y2qkY077RrjwVZXLkZcrFqIMxTjZAP7la96tHV0cUP7oM7MAI9vlCaWkv0V5ukAEqrO7HAePXvNcJurZCFG7aavWArhOntLBK6IOjmQYcODdzHjHe_QLExKdrx6dlCBGIukNMKwg2dhv-7bUcE2M4qeixV1tsxO7goZ5WYcgSVuih6ooAxs0YN-xJVrHw1ElPcUAxr7Ql-ehVjIGE7aojsZWDP3nGjtm9p6rb21lGYHpIcgKBQI7EsfEp__5of4Zdij3D85m55O9K2TGG2eN-ei7nCjNkR1x5DpsahvEbyP_wkJKt_mn8xsFD8vPuOJNdw-AoXLR8wL1HDggafliDUw0HXO9g8-4ZxIWXgsqlOhc4Ud44i3K2iqinO6w8KUr1aLWxbAwOyAs7eBVgNM1PkUHq1XurMSYD_zhpD5gZTnmYwjeEx6tC9f1dR7w1PlDB6yzUpZG3Jq-Hg7pBz2j2kQn1LFd4o8HK7ypzxNlKH-PItxqQtPrAUQwKBZHkBbH2CquWL0fV2JauMjQyTpUrX2qBxQrluG1Wh6F_gCwk3bznyQwc3hC33VXlhPhO00sDCI33luSsNNwtl0nfZeslgGzjlgGR7kh1UgbjlUubfrc_uWeM_CvHZ6eZ6Gr67sEbTmmPhSlU4Bm8Wy2aDrRhWOLX35o72GSTe0oF2OwpwR67DecVT66AAH0_l-eWY0VlWwaNT9umKwXMSbB-VtPgs5ihQe5Ls_I7_Y_BUX-QhToxywxX7zKpOVEcbzNa1SNGyoQdgodXbSysoqgLG-rbTx0JBgI5gmp-BuYM4bPEHlXVKJcCq1HWV1Vf4TsUCQAJwaWoesIEoBCUFbuaN1pYGzGcMe_Nt7Oh6fF1aH0PByJqcaUQFCrl7X1T-T9RHjUcAy2TJ_vDgJotjKJ0_VxXWwlHo6zSTUZ8u6vT8K_346kgT1ASw3YYRHZgv_qzyBh6K0dsQvSx0WPslmbIg9QbeVhdgLRCaKZW7Ba-8M4w0uf5-wKCv0r4q6eft2A5C-uExE2IfHd9gChuYeXEmyBfvEWbLLf2OelpgVac_crzTAUGoItVoDuknDlUZHSTyKsxWLDhsRhTLiwydTTEsGL1t6ISHEqD2YvdKiT-slOUL8AQCa0WqYLYjinZ1gPRKgVNSLzZqVDQVb2rAgYYEBrV89yQofb9s7D2CkqKtiwxxamXUbtqYQL5VkwFlbcTAHotGSKngV0Gpxmv02FxQDhNGdlfM-UQMGcc2UCgSpBvLQL515UqExUq2G-Y5cgJuMVkSyi963ZFk82JGpLQPxvlRyT5INy5HWC0O-qx-u-mq9s4oUkNyct8V3-KSzURZgwLUUFF_u-HvGhDEHRYHSyj0N-ThjIOw84u_lGo9jyZ8G-10OtbVSaMzh1IHVxpE6EkBcJf5Rb1takSX7XGcmiNMswDVsBGSBqw3LkvIadxPieT7Cz2ehOPQUxlylTPNyNjsl_MGNDrgLOqarQWKIUMjtbumc2fthMrzO6kXnFChuXsGgUBIZ06KaVB7KWxlQFcJ6-ApRD08m3GZRTSBOfUrZASppy3ia2QdSLRf1IdbnepaSpfcXyLbZL-Ml6CqvMJ4N9e-lBRgsfQsYr12tMAqxCjEm6ypQ7-kFPewZi7XGcoi4nUfpJLxL3UNoU1LT_GotFPKhissFu02K7lG_9gLvsGSTv0uDOET4O9iSF0_tri6BLgGm-oRvYzusLpdR0Ke7F02pqIzwuQJzgEvURfAP4iLA_AdxD2umo0KDnlDYp3Wl9blLRbyZgMMe3VORknhrUMzNe3HyrzKceStSENu1HhfmfuLvhT67md0FN9vCGmWJDpIOVxNmzqKJWC14zWecDssImnKYbrYSldZiT_PXNeJFzJP4GbJ4QqZe3BG03vAwWgRE_st6i-NjUoqRA_z-HEdyeOSCnVbTvnF_s9aDdQTH7GtFV9Gzib-3zbjS9cq-kG3rEC7FXthQOLZj0LslBM_LLC8WLmxAXqkYyYzsRWLQW3sYyNBHQbxb8iv_zLay5uLy_3Nr8hm4qDe0oVKDAalNJ4-KoLk-JX6zmdbeRF4UbmBE8uikOS2z9l932k30PAro0oyw5PaXBw7Jqx14ZsJkX0uL8zojnX_eGZ6LdRJEmKlLJtierBvRO-9Na2DcqjOnPYZGLNokWWJUgYnQH_5OiVdmpl6cb4FNABVUbGg9ITfpW9k_31FiumoiM3AAJvASMLpcB0n_UyFMhB8e0TuRYbHfx0vz2ePKGKNYYtgP5DE4i9G8-cKPGAN_h9TVVch4jJyD0uWu0Yv2ygN7WKgS7-fUiLphVj3E6fYKV1vhsIfx-5YHyiAonwCXlBZr-_FcLyX0dxIqO2x_HytuitASXu0W2Vy3RPvJx2H7l5CSER7QRy_nGiXi9k6lhpTyme1mFEGH5ms2SquI-RBPMuUgvADOug8i6nrcDN4-x2xMUd_qGlXApiKNPe1Gky3-rgkXQt92Y39dmkglF_f45v8QE1b1zQK6-0qW-tPAXlT6UmjwBocOu8tiSJtWRsN1iObcbxoLLo6mBDI-JOMY1aIjdpuOWOzF3tgtWynEi7JdMA75RL0_RZemG4M8o0s9zV0luJEqzBXjfsQBHy1UIk4SGc_8q-VXNxOkHcj6WTHm5hA1RzM4zrqQknM8lMIsux3IIwg0nLVlrvZlZ-YRI-KdriuIH4XYvYYkDfM_5vBoUD13Ncttg7p-wsfoCE529CTRxNP7mrnXYsIEfbVVxpYAx-ZNW_FADLYUiTLPAwvHksehzqpQ8Zt18AZbEVGVYto8nnV0j4fStPnIqkNfSbcdFekGM7iWjKrTn-V3EN4ZQ0KKXjhhVd0fvsI7CobgXyjpMAbQumZu8LwrdQBuabq57LMdplv9sDUOuDJ_enXjQQqaWPV8SWQwTgLnPI-TGd4TRTwJGooTX1fAB4hWiD5IpM7_lRm9DW4d7_W_tYLxE5Mh4COJ9odoMyvFljBrq1zEx6ccN4pWKcNOLKlBQb_AEVefsHyrBgWmGC9D_JDuEnGQ4VQmX1D1UX8PtMD126Es3rS8pM1TujVvgRCUcG2cDnDGPNR7iy2fmJLWhGa5gSS_8-MFD8hqqehZT7snm9wxMDo8gdaoHjNzn3bDzk5oh0q5_H1mC16BC2OUYwYN6XquhWgoJ7baL-6aFuNdtDVDmB1E1tw6xhUhFRxtQBn43sJUOGntAuCXi6VsY9oXKOcjGgGLHmrMJON1CkenFOT8WscPGPk3lBZTQC3FXOKGUEpET7Rg-7Z2vTaJIXrJRJvaW1WLsy0RUVHHjWcivYO7nUo3z0cn8_Mo1V96wzskmeHXPkS3FK5GaBbQD9t-opUSftCKenOC2ScynNgTQ4eZRtzJtBMPrYJPHxAG8bBeInT5Of6sfOM-IY8vohnGsQAN9PSnG5qVDPsQjr0uPTuEnBL_PpnQDx_bK92VnOEOMUVY_ykcL8gM80Rc8i7Z3Um9lgYWyhN9im86rP0xZQV_HJJ1eOKSqKWs4QOMoUa4JrwRHTD0RZ50-u4hUxmOBnYu5cttJMm3OM8DxhrId1TA63ufICbCYHi4pVhBkaZyfMl025kfDts82VCPKSi0OT32b9kvDTlGXZlwFlsGIfs7m1NbksHDm8zDeQMAzF_UqpIkq9gyFoY2NZf_NrbI7J1Q-T6zOzhCzlxF7gVYYPmRPcCBAAi8dIqWpaRpnJv9ijVmNySOcr14a7oAwrWgZcCIoOVIDKG6I0VRQVHgtGxueyqRAS7fKJOgDruZaGeUXUK46tZVzvsuD9929GSrL0-qyBUCvW44_NUZmbapu9z2PBbaqsEzwkXdEB-fzbA-OE24JNliPyiZI120fHzyqcgRQKvdkHhgx8JdP70ZRAhx3XEwm2SQbVmpNwr7CI9ngqZ9HuQlYZPWyT8BN5SF0Jl6NLvVCOXSj5ZNmvg4-GaZXLwn7wMuvRYbdq8WkVmggXKAVlqHDXZtoVDKEg6PA8T-fwT3nJ13E5Q7o8MdYcBs3ktrOO7qBPSWyB-u1dLya6Ct1iEZortSzVQHv48PizWRkO-r4UXongWhQtxwwV02S35mo5srUQiLR16gqYBtr8=",
+    "summary": []
+   },
+   {
+    "id": "msg_08cdf0a514e4beb8006afe61fd057887d0a97b8f89ae9778e1",
+    "type": "message",
+    "status": "completed",
+    "content": [
+     {
+      "type": "output_text",
+      "annotations": [
+       {
+        "type": "url_citation",
+        "end_index": 391,
+        "start_index": 291,
+        "title": "Use automatic captioning - YouTube Help",
+        "url": "https://support.google.com/youtube/answer/6373554?hl=en-on&utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 777,
+        "start_index": 680,
+        "title": "Supported subtitle and closed caption files - YouTube Help",
+        "url": "https://support.google.com/youtube/answer/2734698?hl=en&utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 1064,
+        "start_index": 965,
+        "title": "How to add captions to YouTube videos for better accessibility - YouTube Blog",
+        "url": "https://blog.youtube/news-and-events/caption-my-youtube-videos/?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 1309,
+        "start_index": 1198,
+        "title": "Add subtitles & captions - YouTube Help",
+        "url": "https://support.google.com/youtube/answer/2734796?guide=2734661&hl=en&utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 1651,
+        "start_index": 1550,
+        "title": "Third-party tools & services - YouTube Help",
+        "url": "https://support.google.com/youtube/answer/9861599?hl=en-386&utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 1895,
+        "start_index": 1784,
+        "title": "Add subtitles & captions - YouTube Help",
+        "url": "https://support.google.com/youtube/answer/2734796?guide=2734661&hl=en&utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 2244,
+        "start_index": 2133,
+        "title": "Add subtitles & captions - YouTube Help",
+        "url": "https://support.google.com/youtube/answer/2734796?guide=2734661&hl=en&utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 2690,
+        "start_index": 2604,
+        "title": "Add Subtitles to Video | Auto-Generate in One Click | Descript",
+        "url": "https://www.descript.com/tools/add-subtitles-video?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 2855,
+        "start_index": 2758,
+        "title": "Supported subtitle and closed caption files - YouTube Help",
+        "url": "https://support.google.com/youtube/answer/2734698?hl=en&utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 3126,
+        "start_index": 2957,
+        "title": "How to Create an SRT File for Subtitles and Captions | Rev Explains",
+        "url": "https://humber.ca/makingaccessiblemedia/modules/03/transcript/How%20to%20Create%20an%20SRT%20File%20for%20Subtitles%20and%20Captions.pdf?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 3300,
+        "start_index": 3200,
+        "title": "Use automatic captioning - YouTube Help",
+        "url": "https://support.google.com/youtube/answer/6373554?hl=en-on&utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 3740,
+        "start_index": 3576,
+        "title": "Community Contributions deprecation & improving captions on YouTube - YouTube Community",
+        "url": "https://support.google.com/youtube/thread/73769191/community-contributions-deprecation-improving-captions-on-youtube?hl=en&utm_source=openai"
+       }
+      ],
+      "logprobs": [],
+      "text": "Short answer — there are several ways. Most common options YouTubers use:\n\n- Let YouTube auto‑generate captions, then edit them. YouTube can create automatic captions for supported languages; creators should review and fix errors (auto captions can miss words, punctuation or speaker info). ([support.google.com](https://support.google.com/youtube/answer/6373554?hl=en-on&utm_source=openai))\n\n- Upload a caption/subtitle file you create (SRT, VTT, SBV, etc.). This is the most reliable way to get accurate timing and text. You can create SRT/VTT in a text editor or export them from tools (Premiere Pro, Descript, Otter, transcription services). YouTube accepts multiple formats. ([support.google.com](https://support.google.com/youtube/answer/2734698?hl=en&utm_source=openai))\n\n- Paste a transcript and use YouTube’s “Auto‑sync” (paste full transcript; YouTube aligns words to the video). This is faster than typing timings manually but still needs a review pass. ([blog.youtube](https://blog.youtube/news-and-events/caption-my-youtube-videos/?utm_source=openai))\n\n- Type or edit captions directly in YouTube Studio’s captions editor (manual entry/timing). Useful for short videos or small fixes. ([support.google.com](https://support.google.com/youtube/answer/2734796?guide=2734661&hl=en&utm_source=openai))\n\n- Use third‑party services (automated or human captioning) that deliver SRT/VTT or can push captions directly to your YouTube video (examples: Rev, 3PlayMedia, Amberscript, Descript, Otter). Human services cost more but are more accurate. ([support.google.com](https://support.google.com/youtube/answer/9861599?hl=en-386&utm_source=openai))\n\nA quick how‑to (upload or edit captions in YouTube Studio)\n1. Sign in to YouTube Studio → Subtitles (left menu). Select the video. ([support.google.com](https://support.google.com/youtube/answer/2734796?guide=2734661&hl=en&utm_source=openai))  \n2. Add language → choose “Upload file” (with timings) or “Transcribe and auto‑sync” (paste transcript) or “Create new subtitles or CC” (type manually). If YouTube already made automatic captions you can “Duplicate & edit” to fix them. ([support.google.com](https://support.google.com/youtube/answer/2734796?guide=2734661&hl=en&utm_source=openai))  \n3. Save/publish the caption track.\n\nWhen to burn captions into the video (open/hard captions)\n- If you want captions always visible (for social clips, or platforms that don’t support sidecar files), add them in your editor and export (hardcoded). Tools like Descript, Premiere and Final Cut can burn captions into the image or export SRT for soft captions. ([descript.com](https://www.descript.com/tools/add-subtitles-video?utm_source=openai))\n\nBest practices\n- Prefer SRT/VTT when possible (widely supported). ([support.google.com](https://support.google.com/youtube/answer/2734698?hl=en&utm_source=openai))  \n- Include non‑speech info (e.g., [music], [applause]) and speaker labels if multiple people speak. ([humber.ca](https://humber.ca/makingaccessiblemedia/modules/03/transcript/How%20to%20Create%20an%20SRT%20File%20for%20Subtitles%20and%20Captions.pdf?utm_source=openai))  \n- Review auto captions — they’re convenient but not publication‑ready. ([support.google.com](https://support.google.com/youtube/answer/6373554?hl=en-on&utm_source=openai))\n\nA note on community contributions\n- YouTube removed the public “Community Contributions” caption feature in 2020, so viewers can no longer add captions for other people’s videos; creators can still invite subtitle editors via channel permissions or upload files themselves. ([support.google.com](https://support.google.com/youtube/thread/73769191/community-contributions-deprecation-improving-captions-on-youtube?hl=en&utm_source=openai))\n\nIf you want, tell me which workflow you prefer (auto, upload SRT, paste transcript, use a service, or burn‑in), and I’ll give step‑by‑step instructions tailored to your tools (e.g., how to export an SRT from Descript/Premiere or how to edit YouTube’s auto captions)."
+     }
+    ],
+    "role": "assistant"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "in_memory",
+  "reasoning": {
+   "context": "current_turn",
+   "effort": "medium",
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "store": true,
+  "temperature": 1.0,
+  "text": {
+   "format": {
+    "type": "text"
+   },
+   "verbosity": "medium"
+  },
+  "tool_choice": "required",
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "total_tokens": 0
+   },
+   "web_search": {
+    "num_requests": 3
+   }
+  },
+  "tools": [
+   {
+    "type": "web_search",
+    "return_token_budget": "default",
+    "search_content_types": [
+     "text"
+    ],
+    "search_context_size": "medium",
+    "user_location": {
+     "type": "approximate",
+     "city": null,
+     "country": "US",
+     "region": null,
+     "timezone": null
+    }
+   }
+  ],
+  "top_logprobs": 0,
+  "top_p": 1.0,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 18214,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    },
+    "cached_tokens": 3456
+   },
+   "output_tokens": 2701,
+   "output_tokens_details": {
+    "reasoning_tokens": 1728
+   },
+   "total_tokens": 20915
+  },
+  "user": null,
+  "metadata": {}
+ }
+}

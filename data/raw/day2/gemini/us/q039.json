@@ -1,0 +1,75 @@
+{
+ "meta": {
+  "run_id": "day2",
+  "question_id": "q039",
+  "engine": "gemini",
+  "market": "us",
+  "question": "How to add subtitles manually?",
+  "checked_at": "2026-11-19T02:50:36+00:00",
+  "prompt": "How to add subtitles manually?",
+  "location_setting": "none (Search grounding off: model knowledge only)",
+  "model": "gemini-3.5-flash-lite"
+ },
+ "normalised": {
+  "location_setting": "none (Search grounding off: model knowledge only)",
+  "model": "gemini-3.5-flash-lite",
+  "answer_text": "Adding subtitles manually can be done in a few different ways depending on what you want the final result to be. \n\nHere are the three most common methods:\n1. **Creating an SRT file** (Best for standard video players and uploading to YouTube/Vimeo).\n2. **Using free desktop software** (Best for beginners who want a visual interface).\n3. **Hardcoding subtitles** (Permanently burning subtitles into the video file).\n\n---\n\n### Method 1: Creating an SRT File (The Universal Method)\nAn `.srt` (SubRip Subtitle) file is just a simple text file with timestamps and text. You can create one using Notepad (Windows) or TextEdit (Mac).\n\n**1. Open a text editor** and format your subtitles like this:\n```text\n1\n00:00:01,000 --> 00:00:04,500\nThis is the first subtitle line.\n\n2\n00:00:05,000 --> 00:00:08,200\nThis is the second subtitle line.\n```\n* **Format breakdown:**\n  * **Number:** The sequence number of the subtitle.\n  * **Timestamp:** `Hours:Minutes:Seconds,Milliseconds --> Hours:Minutes:Seconds,Milliseconds` (Use a comma for milliseconds, not a dot).\n  * **Text:** What you want to appear on the screen. Leave a blank line between entries.\n\n**2. Save the file:**\n* Go to **File > Save As**.\n* Name your file something like `video-name.srt`.\n* In the \"Save as type\" dropdown, select **All Files (*.*)** (this ensures it doesn't save as a `.txt` file).\n* **Important:** Set the encoding to **UTF-8** so special characters and emojis display correctly.\n\n**3. Test it:** Put the `.srt` file in the same folder as your video, give it the **exact same file name** as the video (e.g., `myvideo.mp4` and `myvideo.srt`), and open it in VLC Media Player. The subtitles should load automatically.\n\n---\n\n### Method 2: Using Free Subtitle Software (Easiest Visual Method)\nTyping timestamps manually in Notepad is tedious. Free software lets you watch the video and place subtitles using a visual timeline.\n\n**Recommended Free Software:** **Subtitle Edit** (Windows) or **Aegisub** (Windows & Mac).\n\n**Basic steps using Subtitle Edit:**\n1. Download and open **Subtitle Edit**.\n2. Go to **Video > Open video file** and select your video.\n3. Click the **Add** button (or press Insert) to create a new subtitle line.\n4. Play the video, and use hotkeys to set the **Start time** and **End time** as the person speaks.\n5. Type the text into the text box.\n6. Once finished, go to **File > Save as** and save it as a SubRip (`.srt`) file.\n\n---\n\n### Method 3: \"Hardcoding\" Subtitles (Burning them into the video)\nIf you want the subtitles to be permanently glued to the video (so viewers can't turn them off, like on TikTok or Instagram reels), you need to \"hardcode\" them.\n\n**Using VLC Media Player:**\n1. Open VLC and go to **Media > Stream**.\n2. Click **Add** and select your video file.\n3. Click **Stream** at the bottom, then click **Next**.\n4. Check the **Activate transcoding** box.\n5. Choose a profile (like **Video - H.264 + MP3 (MP4)**) and click the **Wrench/Edit** icon next to it.\n6. Go to the **Subtitles** tab, check **Subtitles**, and check **Overlay subtitles on the video**. \n7. Browse to select your `.srt` file, click **Save**, choose a destination file name, and click **Stream**.\n\n**Using Video Editing Software:**\nIf you use software like **Adobe Premiere Pro, DaVinci Resolve, CapCut, or iMovie**:\n1. Import your video into the timeline.\n2. Use the text tool to type your subtitles directly onto the video track, aligning them with the audio. \n3. Export/render the video.",
+  "citations": [],
+  "web_search_used": false,
+  "search_queries": []
+ },
+ "score": {
+  "mentioned": false,
+  "cited": false,
+  "google_position": null,
+  "first_mention_rank": null,
+  "competitors": [
+   "Adobe Premiere",
+   "CapCut",
+   "DaVinci Resolve"
+  ],
+  "competitors_in_order": [
+   "Adobe Premiere",
+   "DaVinci Resolve",
+   "CapCut"
+  ],
+  "competitor_domains": [],
+  "cited_domains": [],
+  "answer_box_present": false,
+  "answer_box_domain": null,
+  "aio_present": false,
+  "aio_source_domains": [],
+  "score": 0
+ },
+ "response": {
+  "candidates": [
+   {
+    "content": {
+     "parts": [
+      {
+       "text": "Adding subtitles manually can be done in a few different ways depending on what you want the final result to be. \n\nHere are the three most common methods:\n1. **Creating an SRT file** (Best for standard video players and uploading to YouTube/Vimeo).\n2. **Using free desktop software** (Best for beginners who want a visual interface).\n3. **Hardcoding subtitles** (Permanently burning subtitles into the video file).\n\n---\n\n### Method 1: Creating an SRT File (The Universal Method)\nAn `.srt` (SubRip Subtitle) file is just a simple text file with timestamps and text. You can create one using Notepad (Windows) or TextEdit (Mac).\n\n**1. Open a text editor** and format your subtitles like this:\n```text\n1\n00:00:01,000 --> 00:00:04,500\nThis is the first subtitle line.\n\n2\n00:00:05,000 --> 00:00:08,200\nThis is the second subtitle line.\n```\n* **Format breakdown:**\n  * **Number:** The sequence number of the subtitle.\n  * **Timestamp:** `Hours:Minutes:Seconds,Milliseconds --> Hours:Minutes:Seconds,Milliseconds` (Use a comma for milliseconds, not a dot).\n  * **Text:** What you want to appear on the screen. Leave a blank line between entries.\n\n**2. Save the file:**\n* Go to **File > Save As**.\n* Name your file something like `video-name.srt`.\n* In the \"Save as type\" dropdown, select **All Files (*.*)** (this ensures it doesn't save as a `.txt` file).\n* **Important:** Set the encoding to **UTF-8** so special characters and emojis display correctly.\n\n**3. Test it:** Put the `.srt` file in the same folder as your video, give it the **exact same file name** as the video (e.g., `myvideo.mp4` and `myvideo.srt`), and open it in VLC Media Player. The subtitles should load automatically.\n\n---\n\n### Method 2: Using Free Subtitle Software (Easiest Visual Method)\nTyping timestamps manually in Notepad is tedious. Free software lets you watch the video and place subtitles using a visual timeline.\n\n**Recommended Free Software:** **Subtitle Edit** (Windows) or **Aegisub** (Windows & Mac).\n\n**Basic steps using Subtitle Edit:**\n1. Download and open **Subtitle Edit**.\n2. Go to **Video > Open video file** and select your video.\n3. Click the **Add** button (or press Insert) to create a new subtitle line.\n4. Play the video, and use hotkeys to set the **Start time** and **End time** as the person speaks.\n5. Type the text into the text box.\n6. Once finished, go to **File > Save as** and save it as a SubRip (`.srt`) file.\n\n---\n\n### Method 3: \"Hardcoding\" Subtitles (Burning them into the video)\nIf you want the subtitles to be permanently glued to the video (so viewers can't turn them off, like on TikTok or Instagram reels), you need to \"hardcode\" them.\n\n**Using VLC Media Player:**\n1. Open VLC and go to **Media > Stream**.\n2. Click **Add** and select your video file.\n3. Click **Stream** at the bottom, then click **Next**.\n4. Check the **Activate transcoding** box.\n5. Choose a profile (like **Video - H.264 + MP3 (MP4)**) and click the **Wrench/Edit** icon next to it.\n6. Go to the **Subtitles** tab, check **Subtitles**, and check **Overlay subtitles on the video**. \n7. Browse to select your `.srt` file, click **Save**, choose a destination file name, and click **Stream**.\n\n**Using Video Editing Software:**\nIf you use software like **Adobe Premiere Pro, DaVinci Resolve, CapCut, or iMovie**:\n1. Import your video into the timeline.\n2. Use the text tool to type your subtitles directly onto the video track, aligning them with the audio. \n3. Export/render the video.",
+       "thoughtSignature": "EnsKeQFpFH0TCU+F9oR1EAs3YCgS7rZZ2RgfLcGTHl0Klu0JIG4NT74Jft7fPTozgIcmyqT2Usvbzwas3WZt2Sd86/kSOSDuxAxcDvvF5ImOwVDTbiRqdTh5P+aYxrjllI4HXnTQbkF04SMyaCGmBcHwfqxrRaJdXF1Czts="
+      }
+     ],
+     "role": "model"
+    },
+    "finishReason": "STOP",
+    "index": 0
+   }
+  ],
+  "usageMetadata": {
+   "promptTokenCount": 7,
+   "candidatesTokenCount": 947,
+   "totalTokenCount": 954,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 7
+    }
+   ],
+   "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.5-flash-lite",
+  "responseId": "_WP-asnvML7h4t4P-unoiAc"
+ }
+}

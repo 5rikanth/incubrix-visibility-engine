@@ -1,0 +1,317 @@
+{
+ "meta": {
+  "run_id": "day2",
+  "question_id": "q057",
+  "engine": "openai",
+  "market": "us",
+  "question": "how to make ai video",
+  "checked_at": "2026-11-19T02:42:34+00:00",
+  "prompt": "how to make ai video",
+  "location_setting": "user_location.country=US, tool_choice=required",
+  "model": "gpt-5-mini-2025-08-07"
+ },
+ "normalised": {
+  "location_setting": "user_location.country=US, tool_choice=required",
+  "model": "gpt-5-mini-2025-08-07",
+  "answer_text": "Good question — there are several ways to make an “AI video” depending on the style and purpose (text-to-video, avatar/talking-head, image→motion, or AI-assisted editing). Which do you want to make? Short social clip, explainer/tutorial, talking-head course video, cinematic short, or something else?\n\nBelow is a short, practical workflow + tool suggestions and quick prompt examples to get you started.\n\n1) Pick the format and tool\n- Text-to-video (generate scenes from a script): good for short cinematic or concept clips — popular options include Runway, Google Veo, Pika, Kling, Veo and others. ([m2toolkit.com](https://www.m2toolkit.com/blog/best-ai-video-generators?utm_source=openai))  \n- Avatar / talking-head (AI presenter that reads your script): use Synthesia, HeyGen, or similar services. Good for tutorials, courses, internal comms. ([designrush.com](https://www.designrush.com/agency/video-production/trends/ai-video-generators?utm_source=openai))  \n- Image→motion or stylized clips (turn images or sketches into moving scenes): Pika, Kaiber, Runway and Luma are common choices. ([timtis.com](https://www.timtis.com/blog/best-ai-video-generation-tools-in-2026/?utm_source=openai))  \n- AI-assisted editing / voice / captions: Descript, Adobe Firefly Video and ElevenLabs for voiceovers; use AI editors to transcribe, edit, overdub and caption. ([digitalcameraworld.com](https://www.digitalcameraworld.com/tech/live/the-biggest-lightroom-and-photoshop-updates-could-be-just-around-the-corner-heres-how-to-watch-adobe-maxs-biggest-announcements?utm_source=openai))\n\n2) Plan: script, length, and assets\n- Write a short script or shot list and decide aspect ratio (16:9 for YouTube, 9:16 for Reels/TikTok, 1:1 for some socials). For tutorials, break the content into small steps/chunks. ([stepvideo.io](https://stepvideo.io/blog/how-to-make-a-tutorial-video?utm_source=openai))\n\n3) Generate: prompts & settings (text-to-video)\n- General prompt structure: describe the scene + camera action + style + mood + color/lighting + duration/aspect. Example:\n  - “Wide shot of a rainy neon city street at night, slow dolly forward, neon reflections, cinematic 35mm film look, moody synthwave score, 8 seconds, 16:9.”  \n- Start short (3–8 seconds per clip) and iterate — many services have length/credit limits. Use the provider’s prompt guide and examples to learn what works. ([youtube.com](https://www.youtube.com/watch?v=yi0GtvoxwKw&utm_source=openai))\n\n4) Stitch & edit\n- Use an editor (Runway, Descript, Premiere/CapCut) to assemble generated clips, trim, stabilize, and add transitions. Use AI tools to generate or clean voiceovers (ElevenLabs) and create subtitles automatically. ([digitalcameraworld.com](https://www.digitalcameraworld.com/tech/live/the-biggest-lightroom-and-photoshop-updates-could-be-just-around-the-corner-heres-how-to-watch-adobe-maxs-biggest-announcements?utm_source=openai))\n\n5) Review legal & safety\n- Check each tool’s licensing and content/usage rules (commercial vs. non‑commercial, copyrighted assets, likeness rights). Platforms differ on licensing and allowed content — read their terms before publishing. ([dupple.com](https://dupple.com/learn/best-ai-video-generators?utm_source=openai))\n\n6) Export & optimize\n- Export with appropriate codec/bitrate for your platform. Add captions, thumbnail, and metadata for discoverability.\n\nQuick example workflows\n- Short social promo (15–30s): generate several 3–6s text-to-video clips (Pika/Runway), edit in CapCut or Runway, add an ElevenLabs voiceover and captions, export 9:16. ([timtis.com](https://www.timtis.com/blog/best-ai-video-generation-tools-in-2026/?utm_source=openai))  \n- Course lesson (talking-head): create avatar in Synthesia/HeyGen with your script, add slides or screen-recording, edit in Descript for captions/transcript. ([designrush.com](https://www.designrush.com/agency/video-production/trends/ai-video-generators?utm_source=openai))\n\nStarter suggestions\n- If you want an easy, fast experiment: try Runway or Pika for short text-to-video clips and ElevenLabs for voice. Read the provider’s prompt examples and iterate. ([m2toolkit.com](https://www.m2toolkit.com/blog/best-ai-video-generators?utm_source=openai))\n\nWould you like:\n- a step-by-step tutorial for one specific tool (which one?), or\n- 3 short sample prompts tailored to the video type you want to make (social clip, tutorial, or avatar)?",
+  "citations": [
+   {
+    "url": "https://www.m2toolkit.com/blog/best-ai-video-generators?utm_source=openai",
+    "title": "Best AI Video Generators in 2026: 9 Compared | M2Toolkit",
+    "domain": "m2toolkit.com"
+   },
+   {
+    "url": "https://www.designrush.com/agency/video-production/trends/ai-video-generators?utm_source=openai",
+    "title": "Top 10 AI Video Generators in 2026",
+    "domain": "designrush.com"
+   },
+   {
+    "url": "https://www.timtis.com/blog/best-ai-video-generation-tools-in-2026/?utm_source=openai",
+    "title": "Best AI Video Generation Tools in 2026",
+    "domain": "timtis.com"
+   },
+   {
+    "url": "https://www.digitalcameraworld.com/tech/live/the-biggest-lightroom-and-photoshop-updates-could-be-just-around-the-corner-heres-how-to-watch-adobe-maxs-biggest-announcements?utm_source=openai",
+    "title": "You probably missed some major photo and video editing news this week. Here's a recap of the biggest news from Adobe Max",
+    "domain": "digitalcameraworld.com"
+   },
+   {
+    "url": "https://stepvideo.io/blog/how-to-make-a-tutorial-video?utm_source=openai",
+    "title": "How to Make a Tutorial Video (2026 Guide) · stepvideo",
+    "domain": "stepvideo.io"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=yi0GtvoxwKw&utm_source=openai",
+    "title": "How to Prompt for Text to Video | Runway Academy - YouTube",
+    "domain": "youtube.com"
+   },
+   {
+    "url": "https://dupple.com/learn/best-ai-video-generators?utm_source=openai",
+    "title": "The Best AI Video Generators in 2026 (Compared and Ranked)",
+    "domain": "dupple.com"
+   }
+  ],
+  "web_search_used": true
+ },
+ "score": {
+  "mentioned": false,
+  "cited": false,
+  "google_position": null,
+  "first_mention_rank": null,
+  "competitors": [
+   "Adobe Premiere",
+   "CapCut",
+   "Descript",
+   "ElevenLabs",
+   "HeyGen",
+   "Synthesia"
+  ],
+  "competitors_in_order": [
+   "Synthesia",
+   "HeyGen",
+   "Descript",
+   "ElevenLabs",
+   "Adobe Premiere",
+   "CapCut"
+  ],
+  "competitor_domains": [],
+  "cited_domains": [
+   "designrush.com",
+   "digitalcameraworld.com",
+   "dupple.com",
+   "m2toolkit.com",
+   "stepvideo.io",
+   "timtis.com",
+   "youtube.com"
+  ],
+  "answer_box_present": false,
+  "answer_box_domain": null,
+  "aio_present": false,
+  "aio_source_domains": [],
+  "score": 0
+ },
+ "response": {
+  "id": "resp_088759691ca1f87e006afe621c586c87d0a8d96d41868167f3",
+  "object": "response",
+  "created_at": 1795056156,
+  "status": "completed",
+  "access_programs": null,
+  "background": false,
+  "billing": {
+   "payer": "developer"
+  },
+  "completed_at": 1795056181,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "image": {
+   "context_compression": "disabled"
+  },
+  "incomplete_details": null,
+  "input_transformations": [],
+  "instructions": null,
+  "max_output_tokens": null,
+  "max_tool_calls": null,
+  "model": "gpt-5-mini-2025-08-07",
+  "moderation": null,
+  "output": [
+   {
+    "id": "rs_088759691ca1f87e006afe621cc2d887d0ac2b07c55e5756ce",
+    "type": "reasoning",
+    "content": [],
+    "encrypted_content": "gAAAAABq_mI2imEAyVgZBqvulUMpYhTp0mRhWH3fGTtt6G3epIslBXJXvjiBcULRt8g73W4vx8KhdhZVu5ezyDFJOXA2ti2zRQCVTBh5JciA4EMH5pcfGuP2vhJucHk88VbwHihPsfHn-LPreX7QVC5bkrd8QGGbD6a9tUSSxGJUfM4cltWCJEfctfoU7Yq-xxFWmnQZMul-NqJh24q3nSnvmpV9QjCqON66DQ8vM-b_itGOQPJTBHnJk8Rj_HlM1lBuE95niTO3u3gbINRBDjGYjWV_H-2dl9cS9QBbleYQzyFoPxN7HrwfMuDk4s6snajF50NCR-RQYkD6rS1DwSHiCgyhtbLXvTwzu2N5udQGBE42olU8aVz83K8msJc-twvZTdHKb9Bj5PZ7Gnq6_CBAp3GrHYo8P90qNntk_0WdFNoCVFNHwOrcxXlzSkIgcICQCqQnok6Qq9jzEb1BJ1AuCAkfG6DbnCa0jPrpZT_ojuUqk-3MhX8nOONK7FjiUvK0XWAGd1HgUmRelqLJmOmfcljVVzLFEKrIBH9VUWQdXMDUGmflH_rYBNnnjCGfJ1S0mLdiSwn08bf1v-VpsA9vQqwDxgAjQl7AhMzQ4XTVZkiReaAc-x2z6JDjSFhd1VMsnuVZ2jSQxV53R-g-pHYkK6aKzcB1JhTqf7f26j-bb7V0Cp8Iv2l-JMguQVoJzEwwIsJmt-PmhaWouCaE4n6QDHri9z169F0Oc_cXTu3n4IQAVMadr-zcYUaOUnyZnShaUjZDnlF5H3F8FU5_XdmwX025En3s-nmGFyZih1Xb1BV-XfmLg94O3WB52gfiu0lLWp2m_LsMc3mz4MiyxZvI77isVna8flQI5d_TNf2eMXsEkdwS8h_Qm1PO5FM6sOQlSHLfJLEHSULAgmeieEpsdgltF9oqxxMUq1lI6SkGHuf1GLvHpzL7HRDphBbRrrJxeKpMZnYlVejo-SAK7t0xpnvFcriP-fTLY-EhibF8XjwUiv-x8SuMC-liQNOC19sMapOeyOll74dpzUAppodZDSB-1pCdrMyh9NBAgH2l82j4IWq8f0H6F8YuTOxdBbXIrGW79Rnzmt8gN-mckaUStTx5GExpKxwNJR86vcySZjPTxt4X9R8JvcHdtK_-xf2j_qdSN69uiiZLZOJ2V_aTbLpP0C4VGQFbWM6TmZtHbfnr0qS24-h8Oftpy5F5jlhhDZkE20tdGq6Nt443v2w6a7JN0gc0diqYTzrtyrtlEoHkwMVyeAPq1b4jvMUnbUrTxes6MB3wnLKK48maoMNz5tcJskjOwuI6KS3fouog1SvUTc5e1nA_zA57Dd0Fh2XGSVpbWR2tXr9P2twDwZyCcT4_ua--ivo9v7essHaszvB2O_fVYHzM02jE7Nfw378amf8JM0zie6HerFAiRwDnagj7OY-UV3E0fNNzqWHh7kB3tL4YtkyhRLuEpt4e-9a4q5cgNTr8lJzs_SsSSWjCWItPWI9E53K5q4YD9TY5JgO3t27ZqgiEnoEOnnskYJaODDeoxA_QYVO5ScyS4BqJN7WW9wWeaa7Y9I9YbJUhP1DRrqdFr3M2BLb5VLGSrel-qaI6EsRga3Q6pS00mb3d68v85XaVPJo9DcShFgi6Ce1mixVuem82UunWnbJgXprNuQOvTSy7IiWmvZgFE2UUyfJOdmY77dLmMCXPCQO3qpsX3OTcZe2AXCo5rXOk2tDihl1Jd_P01EiH8IHeB_jIwhsV7aJ2WQHfHAAIdvTCgJgUQNaSRMbvGF0iUXbNG3qtVqDrKa0TE4-bKhi7TP7sszal0OEWJrWsxXlem64Q8vuUH1aflRS43UTjPo0J7nR0c0J5kx78M1iYDzpwE3ftlqgnkb27t9NWt0CCSdhMCkq2MzafEG7VaaF-ozW-eo5mViGoIMZjGhUsM_mEhWQIEaxfgqOvOqFTUPkWIu_Tem4MIiKxGlDWh3xPZ295Dm8ktex6njaG0RUMnsm953Qj_DIMD2Ql2RcQORjVZi1hQ3mwWVPagze340u9dZ_bGmr--EYZld0P3HayX5K1fSRPajjZzUwk9Ifq4Ft3weuLp37aq6763RANQ3AfUYPltDz5-CNYMVr5o_d45uIv2xYzaAbASPBDW0Js6emxcuaBYTrtiA3KSvKcv_FctA-2xMLGYfHkRQLnGnugOIwJnl8OjlysQxjLQ3WwCbEcv7ob7FBJAnspgob1jGksEabqmy3Xk5DlOvNjgqxz5hbEezmXoO9UeofAJSluEaQR3U4Zyy6kFP12Z0LX5bNtP5cvGzE-5JLmbE4InJNBOTzAOexp_yA9kAw3QC-1lDzaXQi9XfzxRpG1SrNK5OT6nG1NQca8m6GNTHn2LdECf3TbQOj5hpsnvjQlQTNSD63Gbdf-DGZsb57O6ibzI4PREuks_i0_3Bdfj_idETYkUOt5fMNmWnkcZ6bPQvYaI7q3ggM-KPv60ZCAre8ZcBVCeR10wYIJCbksb2YUN0USI3wtDl1f9VmwxfnT5EzHlYANf8US0k89DQYoWNtg0BAJFhH1u_hqtqR1Hnz9FvbRB7ccYRibCgGTBCcTffiHwQ77Y7ZDoNkgT_ZnOQLW-N2yZiEnPWeU96-7eEBni9B9NaHB4NjhNYHOYln65H7kNcjxVN49K_bKjLE_ZnrVyJujZs5QU9C6Dw6zvlTNiXpf_A2cEqEQ07AYFyuLvMrWyfhccIVHGWNYIHD3zAdvEa0ISmEMKbvWx-iPHmG9B3998gybN7TF9DyPaK1jvLGpsYHpZ04XWEfXFO2SyClbC5fnohtdgsEC40_6SM8h6uO9eeQt-P6I0XGDPU2-qRlhFdDi93txGqFAcDG9dimKcUQMp6ESn6JwUYFJ9mEZf1BZDCnuLrE5YLy25uUM6GNbWvTe5X1ePp5JzPfCACP_H9kNwMqcglcxAehrDVlylLgpvTG2SbCcH9NhavZJmKKbpTyaRkgWD3Rb4ZoJu1ujrdgsyu_wPUkFo1owa9U0stHbV37k3GJUqZRjNexHdflLLR65fLtR1hUVlw9psRMZ_5sIPShSEtj6-1_T0meNcN5zw1yqAhYPmAAI1aOwIXJQjiyB2l54MzzyeAFduXnu0yWeoQq3oumlL8E0PnA_wAbUvO2ZN5j86HdhyNu_uBCnYHEfJQ15g12B8vEICWmYoTg7_kRGoVLWoR-c6Bt06KyItWdt0hxAa2X1Q1RkJjetUDQPiUfSlevnfn5jnguZ_S0N6rTq3mA-krJs6jri8bsnOopuXdTTKocvb4_tM70xAqBoF1sV9zVgMci6IUDUtupOP8nvZs1BtVN-57CNved0oPJJ3AGqP1EWEKvKhuiZbvzJ6JC1eSwIuuNmwMhdaWFaBBx2iSZ4vpNCOLCBB7rsn0Rd33KxL8mRBX7HIMX4Prrm-ZXyp-YQLftaUqCGavpTntfjpVf3KlqOB7Lws4lpt_038RVE7NLqi3IwzFenuAfqj7_a_RycuY-s6vREMPOQQzkT33IYj5y8t7wLU7dyUl7Mk0G2-pUcTQAtDxi_Te8uKJfUD-j6u-hpIlEC08hj7YvufPHdPUAFkkBXIPL_3xm580m4zxYg9aeVC_M4pkl8wSbo3g6oYCNU7WgC47pcz8QSr8sBJPFYjs9k6NT7gyDj3m4otoLHyIQjjb477AXx6zz-ETVXW_rd9H9KY8p0gPU20X3y414Oo1qMnnMD7TIVhnysCiw1YajSm41y0Ya6ycLE29VjppkmaeZO5tHLs38YiwcGgyEyA0KOLOJG-H0f2eax7f_qAUPYn6mudhGEfd4yiRTis7xpt-O_8ecc6FfLGHOANLtg_3NS5AbwyNt9MkZ3V_RnS4z0msGRZoLwnKqBF59B-_6cOLCjCU_vGX_S05XqAob-nkB16cUEHSir63EEnGVSaYC_Jy7FT3iPbHVsuKnfEMoJOXnCEWmjJDa_4-GhU0swPtlH6Vg4-l-_egtdyp6ewleAInSOuR7iyTkNWFYIKrLeI-tMoYxbRhhGwK6C4VREHEJyIOAknL1_G1E8qccLIKCeho4gYip0GLqRo2UvyVKvGTH9T68SkqXGqsMHbcIo-fgJpJpXYgjKmGLcZSCw7S0pqMFlACvwgsAnSopAgIf8Eh2zOMkVjZeJ8aM-SAd7S21YtSE4HlCCNM41tnrNc7i_Yqc6EhbsXbHz7Ww3dTli2qVap8sGr3NoWJKNLDC3cs0_3jAxdQJ7JkjnUJTmJojkGQn_G4rhI0AGXg7k-qcZlbnUfTTglC44FRg0SSu6noa80l5o0RYAx4KHfbkKgUShOiE6GrUxcu2YWoSnbZxIfhFIzh2crjWxUHR6PMAgu0ffDSnpuZtm_TH5nkvpeCe5XEhnfRomSLxE4M9WT-QyA6GgQVYADIZB-1Z-JdUItnkaGg9LVfLpB7XT8QzxdAVl4YWGuuE9XT2uRAUA2tWCKwH3HPQbKbLgq2DpTwbjAglM8B_s5wd6f3_Rx05jpaKMFjYIwiFwlpQfW2FCvnlrJ7r4vpTdJGmgiFJUzDs33-741nWfCyKmAWYkqrpESNnKJ6GGOmhSgra6pe-ZNCVmKoR5pe7IHVpeKnxyCAgfuOyqQOvcIDZ-gH-EYea4XLsaVKLuA9aJytk7wGLbQ02FkoVvfdZumEETt9jzSdjN_xZYDFel0rZ3dgscZy9pGfn0o07Qc3FYO-3MpE9S7lt3jvJlv-7QnZYfbRzv93GaeOKmEagqREtsK2sV2CASLolX8QlwQaGMB2wqi_pWKexVvOSMysq7eA5AqozmunbQfeBcZsSiNVD0I6Cy-q2YwDaP9vVPVzJyIRp-pZj4uC-OX-Xp_pbjO-KSSgom7GpA4M0Mcy2S1LgBK_69JMXZ1cyfYoYn9Xw0x44jmGuSUUdoJYV3319b50p7Upr7Asmg15Lsa7GVvOunob_b4Crj2pOSNup_YLluK-m4t10CCsTWqiFhUVIKG5Sy62by_YCt-RiR-QDQ4hT1LViZYipNTzb9nQUKhk5NqpbxC74hdXumIwffTJWoCg5hsgMhbnsbm5mlUnt1FVGJ2cI-Yxe0FB2uYyDGql5PDSxN7AMH1OCvUl5L6gJvUhN1db2kpfU7jm3aeVmoct_Wj4c6-SClKTrzvD2ac9VDqZQ-xm-IB38L9V-mbf4xsk6ZwHjd8Yee7qdrVGTSPP4beDmyqxTTJn8a2v3I2SYRrZCLrmS7851oXs_p5WWKC5tLHoNSMJpKK0MstfWwiNaHlKKSzTNsSbcDFayP7r2SGU6U2INFyo4_fC4Ei89dI_8bLue3-qd765_-6U46ETyOY7rVnxffC4gd5cx20sPGuHmPUOBXq57VAhkaeTO3f1Q0BtwfXCLylRrvlFS8pawR0SKrJdd6TNVbloWGpBmutTe-Id5vPGeYH8OhlaKjTQoK-vKbCudwydvLvNiDERYUVLjQK87aP8xedv-_3brZ1nu1BU3AvGwzhPutlZkcBLd5_KosCbN-nMflqIN8ZbYmPNyosugmdmw-6tXSr2d0fOfB4SJRaUQ92xpELXcsdzFTXFJ5LI7_lV8_JCuu3_qNU-5Hurom8IXKlRHtaGQ-OM_wFnM9jglJQwmPbtdSijn7X9lleNmybaQ2TzijOFF5efNgyBiDd5642qZTWVcYk20-y6dmimqYgPuAGi0nTrCD6YlqUAgVXimkU6jjRCETXw8I0_FbFQ84dQ==",
+    "summary": []
+   },
+   {
+    "id": "ws_088759691ca1f87e006afe6220b73087d0aec6c9dd12f4b9d2",
+    "type": "web_search_call",
+    "status": "completed",
+    "action": {
+     "type": "search",
+     "queries": [
+      "how to make AI video tutorial",
+      "best AI video generators 2026 list Runway Gen-2 Pika Labs Kaiber Synthesia Pika",
+      "text-to-video Runway Gen-2 tutorial how to use"
+     ],
+     "query": "how to make AI video tutorial"
+    }
+   },
+   {
+    "id": "rs_088759691ca1f87e006afe6222dde887d0be76935af70ae797",
+    "type": "reasoning",
+    "content": [],
+    "encrypted_content": "gAAAAABq_mI2GccQGHgCjKyzAFsM1vcfez18G0AmyZCCuO3mYC5NSYVS4i4PTTXEIQoLu_xY7z5DpO48QU78RPkZyriMmyZdGYVLBXPIQG2RTp5j6DycQK1rEFpbp9CiH7J7AurC1i8xLyiAJVixwGKhYj8OprpPptjgGMj0bWUeVY0qxNxqEeJ-F92efwTL9wCF-xQ7Dw_7I3q6qGamUcCkKvnHSOAL85lSGdQ_2nF0JBEX9fBJ0FvwWDtdVgcT-TrNa8hZTnKFHWy1t1eO7IvmtfguwbcAASaecPtiusHmWZhR7sQ1pxYR2RyD28PUDR6cDvKBpLsKqdZpKjqhjJ7MtncZAdUxFSKc6Pr_mroeQZhIU9TXkQxDKuVhR6mHHF-zI8P1E6E31pbUVRBtJu2G_6ZldDnlROV8AleLimqOLerd4jrW6owT87-ASJFUK9shYvy9viF8sJIgCf6Pv3hHdRN-bM2v1tawssAUW1MQy7rQrDzk3dhXCobStBSK3Mpf7zeK75XbU7dIUgyDmNNemC30loKPcdLEcXHO7DYFJmjbF8vH6PZDMzGFYsp58OBXujbLkFiVmzvs5gctzO9HmG0uV3TS9ILa1zIFlAfHZQYaKQwyR1ZZsUfX5Kf2zY2eGEOPfBxC1-Z8Au0i0ixay74lkifHkXMl25Csp8cD6cUD8edppQt6h4exS38UYIEwLqv4w_EQexTyLuddUHzmbA1sm2XVczkJLZrG0xzHED9Rw-R1DeG-4npkrys-OxHq1hMISHYpXQl_9FmpIsOGQNwdYKzIJGeE9agbMNak8ug7AacOyLeReV7PTuxCB_fE922iQnCJB8CtdmYc-iTNcmH1mc_GBvFyIa5fJixfMGhVm5qzbekTxA991BBAJvrxoQ9cDKNGogpIe840cZuE4rRSGdbDr3ZYXzGbiwkITL-yix7MIXnIohBwiExCvccSPZds1WJqQoeDahL5Go8qITp0XZlwF0nK-8LnhtBtm5RKHLmUMlsTfk-RQUse9Jjb9p4HnI5zj54SivSZlRCTaqx6vam_hEuFrClrGM_En3rDCFzPkm8JXxd2R9dUBNNFkeCAMHZ1tjDt7LwOD6Mm2iFWtOsQ-uRWCcCHRvGEW89-cuZk-Zk4HwEgHrFEvarJgMwwjLbLScfhQRgZ2myXSG4ocQa6qdcYW4no8qirMNxUG8wL98LXn37ny5GCFwO3tMlkxW3yWZ2VErqNbXpCx_sRX0APomRR8ZbhhtKBJPMIZGpqVMFZ_fobHQYQ8yng97ItEHUlN5E61CNRJTc1bOW_VbMdlylZPIrKGFZKgo-6aKZf8FzslvDda_nC4hy9WR3Uswx097Amf0RvrE3hK57GiEQxwDyHuo3Li9vCwbwYHLWo56NvCdAHe1IU9Kmx-2CRYfDYLMDDD0u1nL4g1xz2rT1wNWp8FuihUziZ8F9B_XXAy10WZwPUH48Io6VDrTUxUHjVWVC2ifLyeF2UhrTQXcrBg2-rrL3B3I4FLIic3NWC6K_2ISUtscSifg7DYY5zJPm_Xzlwoisr7wJc_DoAxz1xe3b9IqjBMrCzENnKBDTngV5yicU0HwcnaDSWcVtUbfS0oy5lY8BQLe8uRFTtg78kEPpbpbHp8ppFDJDKfEWtX5vthMepAl_s2N8SmgVCcDwCjwQ4abyv6CzIe2AnwqL9BpZxcjh8COy6k0vGhkbY9XICxRgrOc4rU6ix3IYAz0OGdEo2C1qdmVDz9x_u1x8O6JLtRG1rxebQdIEMOYHm0EUSsfNh81JlCJcUn2SXiuC6MYbtpPdhuuzFOfpIZpSkD689-ZNsEXoWBXnF_patT-Bl0smZlW5xd8utbMYYC-vzpqktMWMVNSiz5Es8TtsiSC7l9GqHkkomtYrNB9DgKnhcOYGmFsfEz9ZLSQzMbAbAZ-HcJfPQcbvWILMEns3-tp9fcfzdHTS4nCY-1PZ7sf_cvZSjPf8AgnI0Jjam0V2uEkmnRlIqZcuLj4LUolWc84uaqS_-XVJPa6JKB_4GJ9bgxNEAmZytPwnWG3RSzbgvQIR0QC5XVoZbZcHD8a-bEKFRVWCXecpsPTLQJMDGWA6DLeJ4EO9EMAhA2iTk8465V2cRPUNzCHmPC4P1zRdSch--yjUs2LbGqu8F9_6iC_Z1oBScrbI2JCqEy6XzpFmYSgHKWhgxDyn6ESZLQxLQPPaeI2TifuOaSbzccdFwqBWGaahxwtL_gftjaACewtOnwEuZPmzFjnVnLNAHIF9kh2W5xPg9IQqdLM2jACYX7HF7PtehycycOIWFEpyTiKazQUMJGbZZZrsYpVZ65F1oXY-57Tk3SnAiHWUm7J3UahEoii4MlrQ0Uk4OqS5nusTGdzhFFfQOgAkXXv6XfCSLinDDnlEsVgj9cabHi-6JWFhyc402etFb85vH9o5SruyzyacJNLdQrB_RQU6cfoWGSxj-33nTchJoRrZqbRlq9SMF9UjHdCDB0E1RBsYoSIB4vF5X7EtQhppyrgLMunctPWASWGz1rxgKi_bjQdrXwYeppfUHuqZp5vXBrXTOOAhdmDDv2rk-JTbVvvsF2IDT9p2KmMRHKWhGOT-r8YYcCR49cjwZhgvCgwgH4BS1dQdI3IOzJx0n5UKgfCh6nzjDHio3bMx9lVeapommD9S_zrw4D8Di1BwdgdvMpe2Z79YxI93k7mPxKMrospu9HRfs9ZQwA1l44zQ3b1cE_5nW6SDmSZhPF0kPZaatVZZH91Ewt2H0bu8oUqV4gm9FVN1OUzKW0pe0OnetWth2P6vYl-wTva8uM9dYBjH2b7zLnF4CwMJwRvuOoiENttRVFEGWf9N3kGclTBohONPfuzROtYqGFAB7PahdFgX7RXGnUjuUTE5OxyFsLt1xj-4eIuPoeYCFwMIHD__g9UquJsMQ7OLSyko7oBTKGo2FDlITUOqZGofcL8p8JcqX9LHokU2L8DNZ3cH_ataoOFTzUqqIL7Y2fAzC276hhavqeNgds5FcW8tc3SItzf_6BAe_2uJkh7d8c8t14sKwCgb7hbnJ3UUPxOyzv9ktgzPlINT9dnqjr_mbCtN6cPA5ASen7F1tD35XHPDXbLd9apPKOA4GONe6Hcbe3tx2ar2X7R40uQVrtmAPiw9Qru-hspWVBxuUfMr1Rb9aEzfawatKlkHaIHnPLCSenpm7pfkx9UrdAqHqtgPzDeVf-XrXljV7FSOjp479Q6InqMO7VaQUGCix4SJlIG_y5kogBpv3Fftwe-pQdpz53BFiwHjd3otNj4kakUG3JagfujRzoIb9Vs3yBjW3Qx_88w1ZLWd_IKTW6FzLI5NeuRkIfTXXu6aJSdZbsC8EV21ndS7-dd1PaudUDX61HCL4qHNwLdt8_e5dER1ifC-svr9nBQSHWL6NoLHRH_2BANafFn22Vo4db8_YKIEf0p504Ev2KkLsJwakpe2ScRA17E1W1Bdr7nhnwnnM4hJA82-DzmSfjWvgK-hNWen5KLWnt0yEd7u2XW4Y3U2s-1Grg1i7jPGZK7Mebx1ft-B_EQHgDIcArKl00StjDWv3ahvrs7rLxw5L1s6pHsUEc6GuBrM6MG6NCAkVa30UMx5x6kY6LG83fQ22NougrhJfGLtQxYuiofq-F7mafbHCkoo0tr37HmxSccsVhmVcDtyytTHprNA34rs4U5hcKOs3VTGjDMZDbD9Ew7j-9VYCseyfzYpEahgVOip3zcVnXxZXiH_9kHTMaKQ3h-y4W3cSVgj8OnhZ2lS4LEM7I8GH08ZwObuR6-EVuHtMOTga95F7BE0v-vl7eDqmk-BXkgZnomnLP2OWe2Z0wgU20yxV36WXsSTtlCQ0KS9wwoXHFfAVddk4oJs6hB6L6wQeZNB_Ph_m0_kTCJKZkgUDNEnYGpT3zMzHl0s5UNSLF8NeeY0w7-KM2UYqzEaFz-wY9eRdDJRcOpgLaYCDEAmdOqA1L2U_BLvN2nRtnhLN37OnzLlW9fBxbkOvHr1giVbg9UzZ9oSpaNOpDRGXQIHlXrRLwZtRJOXtRnjh7bwbGD3tAAB4Tpgbbu8qa4wUg8fsOWJV9HbadODUyEeWLMo6XpiNUr0fcf5Xi4_cvFDpUvGiTiJ0M_V3OCgLw2y674IIn7AV0tnVaEodgewuRHPD30sptx7WTVhQLcK4_XJEUR_zHSMBhEnO4RwHq80I-p_6T1aYJfdpXq_sECgMUW6uQpMemopj9ESsoJzISq5J2IJNLBSb8vNoR-ND7iPWjlsj2YgpvC8uEvv5yX9NbDQK6mU2TyAwLBgTx_zBNXOpkWRrLSd4bGr_3YI21Oic5XVmi-TuZl27gFcqLFZTQMcP6RY6Ms0BRy-myf1FMsJaf6DAKm-bO0kC8cmIQXQMSlAMAVDRKS5vcRxL1PG0yBzX_EHLiE6r70zqjBu2VbgWhrelwUXDPQ6yIphD7IO3VC1pkyGaTDlWAgA9lBAFv5kZfT-V-h8Ogd1fXdUfzrH_m0-TviASwx3UewbE4wTG5TJhZT_pECofBK-sstDgc6_Al4sy3Jjt-kaN-Y5XG5xF4QU3fmpGc6nAbDJZXSn36tLg59YWPXBHy62Xppa6T6bwpVfzZw0VqM67M6WpLNvdvrSOY_xpfkhzjbraHhrmZCL0Un0akVbAuLqLgAQgQOIXdOzcCl4pfjVd5eQjpUyEcUj8hT8a306bZ0cHsqZnYy-ELVXuR7BPGzMspFMDxj2oplME88Rwaamj528g55_JPDO7dbYATHae5gRHT_WZDk4Xdh7lWHC6dUXbkYgLSW5XbCwy3NEhnzzIlFh69rJumh5rQgmeFtq5GWepSoIT8Td84c1JA9sKwPHW4vTtNg_wzZdL9LrE-4cmUbQMJVpjAyrN7kC1eHSpo0lG6T93wtMG20nnQHiEdK8pcrJ4ZGiQf2PEhTfpwdNQVPmKLSndrpD3Eh9ClnushMXs93m4HW_f2Z-hMB1Ak3j-68-ztmhcb6zy7hSBuAa8RE4SR_vBB5AhIExKXMJG23QJZiTxbw8FL-Br_545PvOITO8cGMf0epF6O6RnFXx-t_uO9-nTBtTtF-rvW5LHgdJWQtTPFUfPM-oFfnJhDIGINbmU2NBeS9mUMSILyE21CId4B0YmFmN7xAj3zwVzd6CjmtqrF1LAVUPGY5P-w0FeHftWChIhaGiF0lpmCe_LQV4W2m689TKeFC4Enlf5uKNNI6WIuGUGjGFEDHykQLEPMlMcavoBoYugT-0r5ghoTtbLKJ2viyjxFl23_pL1JyJkhITkXTh4sVGEzcf6Kl7p6yi2fUc4HLGE1KTKtd6EK9T9QzecfI-iruhX6rGcTqVEo259nzuNZdF8kiGUFMOH-9vPJclp04s6HbjuSa_YbEHGYxINI96NIdlBdAlXUKX3fmDxqxHEEIFElSVCJTiWqDHKQ4NvhhSS1wF23aGPSTRSqqw1tWudqCIj5M2yOVfdbpnF3SMMqmIIAJ1QEYR5wEr4pRa7XENDgeNxxEeOQM1ZHgbF_Bc5qaFhgpv3hsRZ_Q_6MXK17TVUos10HB1l3BVrBZ3hnl9tmF7b6dQ9uK-QMotI54O1alS8fmCzhN6_l3uZOLSvBPdRRct7cvjCz8tWQtSQy4OHUITdkJfuRXc5D-tODCU9PZ2f6CLXYyOjYgIoMvo-CdoIfNgBxW9xTOqAA5iLqTvfNr1IHdNy3guqzMpIilBfx0zAFrz_S_wKKX0Plkk5j6iI4CUHoE6D44QP3omNlNiB1-uJvr9GTTaYgRTLzKWsHIBCBY2eifmapePvkWcdsdoUctF1_f9fk3vj5xFIaLgCqUdmZZnAxgmdzQGCt044ZWgWihhCQvLKNff_TDBlKDv6upAvx-L6x97VRT4f2kn4YOoTZlKtj5LZ64RSIvJ3viYfDvVG1K3lw2h7HTkthuCRo6TmeqjJwndnmRZe5miif-W390IbmW9eIaD9bQw-CDZ14O-N5v-mFoXD7d_IbIy2EIcJIA7CWYVk8GDsbs3zHDS72a_SYGFuZhOH_5shXLixF5tTOvYwfA3WiaFC65csSxCaghyBBd1-INOa6kNmUFEcLMAeS9BM9T3VIJKX_iVUetMn55dRzQoD8DR9sgkTdzD_SSp0LwVt9uG1aUdKqAxs-6fdzHknA0lMup4BLjXfsc4I4CPOA74qums22oB40GD1Ko0SN3tj3RAXX2xS5MS-y2MyjtDY-PZAu46EQpt5zvyZ3LwHUlIxI-8IQ6YiUnwcz1Qa9TkBVTEqsoldmHmU-D7EJBKXXD6vNC2mTN2Xvr8SNOH0VKvnqKXNE4GgpvbsYjaEVwZA2PuiRgTaN1I8D9Q4zY8XVKaopA33MKy1GAj4T5boFUOomUZSqBbLrnagFDIpQ-WKMd14h3m01rMk07upo6XcTPQn4eHpvYG_UMXkdZRQirRVCvu_PngX_BgMcdxm4tzvE34cV3B6IMXrLgIJ1E_dvLK0kC_53ZygtvKsPRM08BBR2Kn13Gb2CUvwuU22QW7Ccetlin7lp4ib5XLXim4-YnVhuDHRfUT1ODGYcVY9ApL_JsK6XpMO5M_1jw5Erbfo-DlZ2yGOHV_cJAGj8tR0YOAKXeNbIF12UudQoyyfsNEN3GUNcLapW_bpzt-TonhOmOtc8q8gO4a72K6S8bn8ETx6uF_XwI1vZQzJ9Bud2568LXyAEvqzdc6hKNkqjjnHk7Q5rmjgf9sI273aHb9_1h7yqG5Bm-9YH4aJTQeje8uqGPHbszqbfIZNCQOS9GMUSqK1bh7Jnn9UQQNa5To-YaW9znxh5z7I8xDj_ys69C8nUlKgdTDTKng5RXq77DLcacwTjhAlOJnfcbe2qSvQDFizXDlq_26h6WbZr3DkVxPCPXqYwsVVSI5g0LE_1fheDKP42jHc0-BGlBlpY_Jx1WCITJtxZiTPmnyI6Rgx0nnxI79BVCcDdss-v2gWQDgLeCu_DMEbkcaXl9ufV16eVWSY2TvT8P_qIJDXqX2vze_25dcXMuBPW_LXPwcQ9eD2VUzUOKvhzWKNrqrPKDKfvusA1oHa6Y53WmNb_3F0og7KRKYVE8RP0I6Lmjv8rFepNIhiUO-RcishjQFJl3uYZovrE51QcstNbZ1JYEF9uoRs_x7hyh_Gda5h9cuuMfCS_vJnKAdJn2lMN9KS1birnbQcKAIL31n34pAxyysBePrJf8h3bYwVyVORozqYJaKYxqrzrj5Iom4RM-kxvo2kRMOYwDcwI_Ls6vL7vWlLp5pe0ablf9_fUICCpu2LwfJA8yvCeXI12amKtvYi7zHp2mK9aG_FwoIuHf3Xrjl8Y12VdmlkO8t4kiY9eggAbbqfdYbk10bxFeMHHEzwT1D82y9wKXrqdvkoz6YlMPq1cuE-mCnK4e_00k2oNIxePlYHwOJIt0zIUU9cGUj1T4EibDYVzjh7lMSSYGD79cqRDunE5TOjA9UEasyDsDbdrgruxq-_1KjvlUPX0WTecTECOMV6JbT0mXn78jM-g9G682d4WJrBQMIWRweFYiBFrjmQ6GEjY3my6-5-0oKZkRcOxqyJd7wiIut5Zit5kTeFfRqlAIu3nEiXE_l5O0LS_trQHdq8xKEbs2bfJEJxN3JWKK-PRig3N8iBmH0KDQwM0QKgTHe5LPLpg3y0JvWpWe179eO2rhgqVueM3we3nxuU28YtoqPIfWr4V5_Tx5Ms8BPVG60azt4aQJ2TG3DWnBywvk-8GFpDTsdz8fZpryzDRkPVjuv2eo49LIjVuuuR3IYz8nO8dHo_pWJTNWJUsWx5oNO865hkT2j_BXjU0QjvbsEtFp63440q_QfYPchHFDRs6J4cJ5HXMGpL1_gnT3DCpOTMH5UhB6SJmNOZO1EzM6m3OKH-6vq8vgnxwjYIjLF6nXdTXHehH3oJCxnwEaswlfxLIzQDv0cDmqvI-1eXKVRZhiv86Z9dqlvzjFrAL7WZxr75O1F3fhlSsBY5vsLUR0Kd2P1l72iTIkyseC3BpqwffSkN2oDzK1hoj7vaCE0cfElAWKpEXLHMah8YQH-D_Id-1qZyqqVwdGJdwJ7Jg69TGniUGBGG-51HZfNxje1tmJwFzBYlHSFL1YibL_e4E2koDzP8X-jJaY3RXgtUlOw_7_0EqKw0IvLqEEHRKo4CfkJ3oxg-SOnOGmZZIAzv9QP-kzBF9Qvsu6NeUmjunyIi3BP7TEB88Pxy8jqr1C2pNtjjbQ3pOoYAfmoQNR9OS9Cm2SMe38rhVMRTWqgQRV1QJBhYwsFXAMWqrtdL15pnRuszq2KqEBCNunGo88JemwffSEwMZSQ7fnP77n1y2VHsSGeT2E7PwCZ8u8a5LbweQ1awipM6muqmiU2e8hS824iOh7Rr_QZgvh4u6CIEm9UlGBCc3CygSVeSmUi7G9CsVbJIYshpSyqR6u127jORskaQjEaYYlWfX08oiyBvjfNXEGjG8flHQ62iy4JAxgOeLqXMtiSliguz4yCf0NYB91oDOnfkxQzfumhfkuyGkf6gLy55XnVDMqxyZsDp8ccBTYOO43P-thn9SkBHsBHtDd47u08eWnoyqGucqfGwi7jqmq109fZQikXGi78sugmKOHSj1xciYCBDDpHTJuSVFTx7aEn_bWAVJn2G9qOHgXyWCfW9p5Xp1iJ6_PH_lL0yOoeyWEOj8yXbQMhO9HRSBwEzEOz7JCOHVctSM7nxIusuiyK08vhHPy3KSZF_98_PXWuujdu8uWBbl9Cr6V1Mhcam0nzsmMmEUBinrkJwL_GWf4B0GAGTN756aJBxrjahqnRTiK6BqpBXR6Dkkyr4EJ7FjQdjMxZSGRmZkrGfRrxMoOMKkKjm3nF08DV_XEB5L9GrBHFB-NHOc-L2D0kLsxz8d7OnfP9LhbN0aLTJPWHs_7oHoe8LAmC2q8fQYghMFHPOOOcTMd4ctvAJiapSS2N46oE3ZXojM3_6ECfqmDKS1S5i-eMEFabDkjZOtafcW9I2qUV2oPxfDDJNKF_ZY7TlVE2AXuvOLAeIm09h7i6xqg_ND36yUG5i7NzpkMcgZ7pB7jPlfZx95w1Ut0uA8eWWG__0sab2R0md93tH750e5O22EgqCbUTXgAljRsYTlyQ9Ez7m3xamw8twcdQJEJ6AKWsrZSqLC3chloMYzgKpDs5ILrg9bdBUiMOHK4HZTsPKdVlFjy4HoudaEh89tgCXEuL-_pR1CkB3I1mxGaRiV1dPXptgHIb_zOn6AkNVAAP7IHAOkNop2q4aKSdQ0yOaibRstdNk7Jt3n_VPQxu3WYEieqtEyYFQHYybfxDAHzhsQvpv72jiGOEC5dFr37HDnldVhtrvBFp2zC80z3ODPHRJZq0AneeJWrZ-vIRB3peKM-eOup31m_6YGYgoqImvgCOL6gzLgbzKM4Q8numZG26Ftocv78x8uaskVLvUI4NT-O5NOoaRYMM13Dww-tZUJ2AJU_tzlPfMou8C7tsp5YSdLLHH8zkKTciB5_7PJSru0gL94VQKUvjlobTKd7Yc9u1rmEMZnYucUiSJhghFisNPmnnyTzMEm64WKzvFrU2i_ZS8m5X4aqBJHFxkWvIpCmiSWqHi-etmhfvC0yM3I6uXxVEVllDeFPS4l0jAqjoKA6Ay7r2Vr0vcMaCxvPkMq-osKmZPH_KcxsLHjbRE1o8ilByaAWh5-L8swN26Ppj32TPZdSm8sGLC20cYwA8rmh_mKfbrq79ieoE88PmBTCSUq9a2bamRctO0nkI5RCMG3Ylc0z5v-E9iw3GvF6hw4-RoYmr2B_GKmjnm1Opcs9EHQpgovlzPtxqcOC5m_1CAX3bnpzxO-d36HdNxAf9rP3SBCO7-3ejdHJ7GG_GOpi45gR5UmIEE_3abliwwwQltXaaEJwxwHFA3lvxy-naH2iKveeMfKfl5mKZP7kfb9VS7PDtcwXFJ5aLItuXDGIIMYGsOKQX5hC79v7vi-aJG_8d_GmZhU1n39DP2hObgjghiWSuXLpycYPJyTKsgz74bF8OrpszDHlTl5SXbj0NFmLNQoAyWJku4hDZEWhmMPBQ-X4E_t8RAj0ttlsh4Pjdg3ljVhLi5WpALXXIXsfkDBrsbe0RGfg7Hoos3Ao5VlPcWypBMYk8oZd23ZGGcOMYTkSS5juamB5Qm2maFY84xRnbQb2C0McWYjZCH4GnhECAZP1OJtYDwdIwLHMg3fXUmCVZBrJQLX0bV1lLGwl1HwFGG5r5bKy77Z7NYZh0zQfUsWHlQL7xV4pqqLQ1pXJOm7EvZIi9p_bJat710ozwyKZuE7uVyywIetTkKGFEwbOqwWtMHEDa8xn3Ul4V9WBPn84JwhRrALSF-UmcakD8PXkM1OODEV5TcwqQdOed6TxfZLyXCJM7pa2VQF9wfDNsNipG2NiqPIikIfQiCWuVThywJ8-yL2INAsUYk7ZDhQ4DT6mFENPiCVhDJnoPPkDpApBBkJeskga5venOYbJGV_MV6JK-u7obHyL4aYj5VXiALEuE-LZL9DDhHqVc7RtjTwDGdS9C8tNQo0vLMhwZ4kB9tdLzMp7-pYlVDeEywdSQXpW8tAhg61XMVDgQeDG5wBhC06yDKG7e3BI4eYcJ5c09Q5kGWYIT4tT2j0z_109QXC4ao9ALI9plKXvmnO5dS0XT81kULbBRZVivjy0I67X-smPKj1IOv9fAxEZ4yCTUy3KGWQG-ab-j3RWQzi8lS5IVm_Oqf6jvASgz1lMC7izuLxElZGn9bqPXHmB4Iq9n0vItHmwggweIkwe2ofbCkaX-NinvZ2fYZjE5megqpXm99IOG2BpxWYRNLW3cvxPC984wR0FPW9d-bu6lNz4iyx-9x6br7-wP8zya9htP_Z1PHBM5FdGrRw2gs-n-dhJXIVCvzRS-vqXf7Fz47iCRXmamfmGAtxymlulPWsSw55lADZX363vSw1Tc5Z26wqqe0cXtF6j2-mnhuVsX4adcZr5vIzZ-J335fuW-Lgqk93LqhSgDIuBVcyOmsF-MY_YylELjC7nb9YV70kANdCzhswUpYSR_4tudVGPk64cPcWLDLZ2351GmfF7SoJh4u2enGyLdagJrsMrXzHzjn9XpQyy9Uonxuc1vnWpdCuYNT69hwIzZZNFdYpHftzqDAN1os9oddS-EP_YJnw1eMIoHg-NrSGkBGzPCEJOCNyohsrXE56MucGr0Yd0VthvCrQNv8sGDBcd_CB78H1ig1S_7U6athljFuxYGU-IU8hdvdBr4dAsZ6wJlQoOSQpTxFaB3CjjEJPmIaiA3gvdcm3zj87slqk_betDtoJAS_EUr9Q2F81EZt50xWKKM-xS9NyEeQNgiKP2OcX7qCefPvZrXgkWUNHLpXteko1pFKgoQcyVsIrFDvyykbvRWqjDTeu7pL9pJe48l2SXGH8XOJ8BFpFqcll3tBj_pFQWuIFwVXypbJaKH6ZhMl9rE60BR5-qKTdFtBUNvQK5UlY9Al3ibS6fE2e36X7Up7pxAgfvORR-0T2dKQE6JWGJ4j9u31r-ELGuFQM4mnbZGyd28quURuC-OuFrdY3vf_pa-qzEiqaIJRPFlFc44UTM7W2lm9ro4O1DcX12khXW4494hj6qOlqtVWaNBxRW_kSrUQtpBIB58y7HF6TQWNI8yI_jG5cvkEeCj9-KG6xT0FGAJANFbgIklUwf13H8sL78d5a8yaaH2aE_2EuKVyszwBXoU5gpa69wVRAwISnCc1eiFWL8Vt6E5VSpx50JLOIO5Y_tZy0r3pZ7fPOCNMKHcdjz-_6i72leN3mUv1yNTckplHfT7TtYvqfoH7oNmiGafXoQrL3m4VFa2yGIn0fG2YeU5OS94fV_0EceAmAUQOudtO6HK_ZXnV0B1GT5KkQewcUA2D8c-c0QLOPcgFNgBD5Q3S8FROec9IfqJcfbmsXk-R1faMt4hdjLFFp2KbbV7Xc_E5g4PRe8jW71ZfoqNCIJVXc-4w4R3KnHIYNAGfOnykywhc3NFh4Gg--XdBVn7ZvJAKCmpq7iED7e10o-BvDCYRZc0Abh2YNoIPlEu4bMI5N8Ao7-OuQqJP7WS858GPsvvFkEvAkSG-MHJ7mZ_CFvE1FD5Ogn58l5HQ299PfdlohSv5ODC--QhSbFgktiEGNkpM1gh3hLaln91i94HrDXFBPt6MQuUSEUZgXefTr4RyQfDmvnenzIWN26wynPnUNjVPKaFS5uZaWG8ilYpnG8QPLX-XxY5rOiHPq83L91FoR5h-xsiCK_GWeD72zfmatvXSENxRQTE6E1p1iHaUVc4uv6YbX6AQsFLWEiD0sS4MqbMA3jAj7NqzVzlKL_-MxPS-4jDyXgNcfPEZ2IwjobRMgT-Ab3nIsHu0CtmGyTkZ6uH3UycMeWivIWN5vlvB4Q6HoRxmdCiDOaGwXBk9wWS_ZGVOwPYjCjiphgNWhwt6rxqzGpxO-pYVTU5eOyucDudMpkeV6hsdrVhO1BS_p4juP6jHAs2JxwvNmKpbkaQQ6tToyp9Npp5c_GjB57BiP_XHrtEyAZeAbM_yvg15o1nfesPDA5kD_GL3p1aajd4IVDvkdMTT3MgEbAsLCinW16uU26Ch3dmGZ0iXPO_Q56m4R-5d2qp9eU561kwMHqSRoyrsQ1MoWKZWcqHDzTQjF3oaJcUFhNxpx0TUpSkfUS3IUlOuvnK2JXbNPmd9O2oj0-ftWSenkqjJgpX2MFXXj6DIwKP0l1wIk80agsH_j2aOyEb9kpL9vLMmUzunL_Ua6Ebs1Hs_BpBxSfDlwPxi_O8ZXGLsts9-iZvlDUH8vE580TDbMxPMJ3zAKmW_NsqU7_Gsw13jjLbZANfabXCjVSyLeeSm",
+    "summary": []
+   },
+   {
+    "id": "msg_088759691ca1f87e006afe622b8b4c87d0b14b8e98132a7bf0",
+    "type": "message",
+    "status": "completed",
+    "content": [
+     {
+      "type": "output_text",
+      "annotations": [
+       {
+        "type": "url_citation",
+        "end_index": 691,
+        "start_index": 599,
+        "title": "Best AI Video Generators in 2026: 9 Compared | M2Toolkit",
+        "url": "https://www.m2toolkit.com/blog/best-ai-video-generators?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 961,
+        "start_index": 846,
+        "title": "Top 10 AI Video Generators in 2026",
+        "url": "https://www.designrush.com/agency/video-production/trends/ai-video-generators?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 1194,
+        "start_index": 1093,
+        "title": "Best AI Video Generation Tools in 2026",
+        "url": "https://www.timtis.com/blog/best-ai-video-generation-tools-in-2026/?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 1575,
+        "start_index": 1357,
+        "title": "You probably missed some major photo and video editing news this week. Here's a recap of the biggest news from Adobe Max",
+        "url": "https://www.digitalcameraworld.com/tech/live/the-biggest-lightroom-and-photoshop-updates-could-be-just-around-the-corner-heres-how-to-watch-adobe-maxs-biggest-announcements?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 1886,
+        "start_index": 1796,
+        "title": "How to Make a Tutorial Video (2026 Guide) · stepvideo",
+        "url": "https://stepvideo.io/blog/how-to-make-a-tutorial-video?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 2455,
+        "start_index": 2377,
+        "title": "How to Prompt for Text to Video | Runway Academy - YouTube",
+        "url": "https://www.youtube.com/watch?v=yi0GtvoxwKw&utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 2905,
+        "start_index": 2687,
+        "title": "You probably missed some major photo and video editing news this week. Here's a recap of the biggest news from Adobe Max",
+        "url": "https://www.digitalcameraworld.com/tech/live/the-biggest-lightroom-and-photoshop-updates-could-be-just-around-the-corner-heres-how-to-watch-adobe-maxs-biggest-announcements?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 3227,
+        "start_index": 3144,
+        "title": "The Best AI Video Generators in 2026 (Compared and Ranked)",
+        "url": "https://dupple.com/learn/best-ai-video-generators?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 3663,
+        "start_index": 3562,
+        "title": "Best AI Video Generation Tools in 2026",
+        "url": "https://www.timtis.com/blog/best-ai-video-generation-tools-in-2026/?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 3939,
+        "start_index": 3824,
+        "title": "Top 10 AI Video Generators in 2026",
+        "url": "https://www.designrush.com/agency/video-production/trends/ai-video-generators?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 4217,
+        "start_index": 4125,
+        "title": "Best AI Video Generators in 2026: 9 Compared | M2Toolkit",
+        "url": "https://www.m2toolkit.com/blog/best-ai-video-generators?utm_source=openai"
+       }
+      ],
+      "logprobs": [],
+      "text": "Good question — there are several ways to make an “AI video” depending on the style and purpose (text-to-video, avatar/talking-head, image→motion, or AI-assisted editing). Which do you want to make? Short social clip, explainer/tutorial, talking-head course video, cinematic short, or something else?\n\nBelow is a short, practical workflow + tool suggestions and quick prompt examples to get you started.\n\n1) Pick the format and tool\n- Text-to-video (generate scenes from a script): good for short cinematic or concept clips — popular options include Runway, Google Veo, Pika, Kling, Veo and others. ([m2toolkit.com](https://www.m2toolkit.com/blog/best-ai-video-generators?utm_source=openai))  \n- Avatar / talking-head (AI presenter that reads your script): use Synthesia, HeyGen, or similar services. Good for tutorials, courses, internal comms. ([designrush.com](https://www.designrush.com/agency/video-production/trends/ai-video-generators?utm_source=openai))  \n- Image→motion or stylized clips (turn images or sketches into moving scenes): Pika, Kaiber, Runway and Luma are common choices. ([timtis.com](https://www.timtis.com/blog/best-ai-video-generation-tools-in-2026/?utm_source=openai))  \n- AI-assisted editing / voice / captions: Descript, Adobe Firefly Video and ElevenLabs for voiceovers; use AI editors to transcribe, edit, overdub and caption. ([digitalcameraworld.com](https://www.digitalcameraworld.com/tech/live/the-biggest-lightroom-and-photoshop-updates-could-be-just-around-the-corner-heres-how-to-watch-adobe-maxs-biggest-announcements?utm_source=openai))\n\n2) Plan: script, length, and assets\n- Write a short script or shot list and decide aspect ratio (16:9 for YouTube, 9:16 for Reels/TikTok, 1:1 for some socials). For tutorials, break the content into small steps/chunks. ([stepvideo.io](https://stepvideo.io/blog/how-to-make-a-tutorial-video?utm_source=openai))\n\n3) Generate: prompts & settings (text-to-video)\n- General prompt structure: describe the scene + camera action + style + mood + color/lighting + duration/aspect. Example:\n  - “Wide shot of a rainy neon city street at night, slow dolly forward, neon reflections, cinematic 35mm film look, moody synthwave score, 8 seconds, 16:9.”  \n- Start short (3–8 seconds per clip) and iterate — many services have length/credit limits. Use the provider’s prompt guide and examples to learn what works. ([youtube.com](https://www.youtube.com/watch?v=yi0GtvoxwKw&utm_source=openai))\n\n4) Stitch & edit\n- Use an editor (Runway, Descript, Premiere/CapCut) to assemble generated clips, trim, stabilize, and add transitions. Use AI tools to generate or clean voiceovers (ElevenLabs) and create subtitles automatically. ([digitalcameraworld.com](https://www.digitalcameraworld.com/tech/live/the-biggest-lightroom-and-photoshop-updates-could-be-just-around-the-corner-heres-how-to-watch-adobe-maxs-biggest-announcements?utm_source=openai))\n\n5) Review legal & safety\n- Check each tool’s licensing and content/usage rules (commercial vs. non‑commercial, copyrighted assets, likeness rights). Platforms differ on licensing and allowed content — read their terms before publishing. ([dupple.com](https://dupple.com/learn/best-ai-video-generators?utm_source=openai))\n\n6) Export & optimize\n- Export with appropriate codec/bitrate for your platform. Add captions, thumbnail, and metadata for discoverability.\n\nQuick example workflows\n- Short social promo (15–30s): generate several 3–6s text-to-video clips (Pika/Runway), edit in CapCut or Runway, add an ElevenLabs voiceover and captions, export 9:16. ([timtis.com](https://www.timtis.com/blog/best-ai-video-generation-tools-in-2026/?utm_source=openai))  \n- Course lesson (talking-head): create avatar in Synthesia/HeyGen with your script, add slides or screen-recording, edit in Descript for captions/transcript. ([designrush.com](https://www.designrush.com/agency/video-production/trends/ai-video-generators?utm_source=openai))\n\nStarter suggestions\n- If you want an easy, fast experiment: try Runway or Pika for short text-to-video clips and ElevenLabs for voice. Read the provider’s prompt examples and iterate. ([m2toolkit.com](https://www.m2toolkit.com/blog/best-ai-video-generators?utm_source=openai))\n\nWould you like:\n- a step-by-step tutorial for one specific tool (which one?), or\n- 3 short sample prompts tailored to the video type you want to make (social clip, tutorial, or avatar)?"
+     }
+    ],
+    "role": "assistant"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "in_memory",
+  "reasoning": {
+   "context": "current_turn",
+   "effort": "medium",
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "store": true,
+  "temperature": 1.0,
+  "text": {
+   "format": {
+    "type": "text"
+   },
+   "verbosity": "medium"
+  },
+  "tool_choice": "required",
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "total_tokens": 0
+   },
+   "web_search": {
+    "num_requests": 1
+   }
+  },
+  "tools": [
+   {
+    "type": "web_search",
+    "return_token_budget": "default",
+    "search_content_types": [
+     "text"
+    ],
+    "search_context_size": "medium",
+    "user_location": {
+     "type": "approximate",
+     "city": null,
+     "country": "US",
+     "region": null,
+     "timezone": null
+    }
+   }
+  ],
+  "top_logprobs": 0,
+  "top_p": 1.0,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 9027,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    },
+    "cached_tokens": 3456
+   },
+   "output_tokens": 2287,
+   "output_tokens_details": {
+    "reasoning_tokens": 1280
+   },
+   "total_tokens": 11314
+  },
+  "user": null,
+  "metadata": {}
+ }
+}

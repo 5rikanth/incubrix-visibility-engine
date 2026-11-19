@@ -1,0 +1,384 @@
+{
+ "meta": {
+  "run_id": "day1",
+  "question_id": "q054",
+  "engine": "claude",
+  "market": "us",
+  "question": "How do I clone my voice from a video?",
+  "checked_at": "2026-11-18T08:54:00+00:00",
+  "prompt": "How do I clone my voice from a video?",
+  "location_setting": "user_location.country=US, tool_choice=any (search required)",
+  "model": "claude-haiku-5-5"
+ },
+ "normalised": {
+  "location_setting": "user_location.country=US, tool_choice=any (search required)",
+  "model": "claude-haiku-5-5",
+  "answer_text": "You can do this in two ways: upload the video to a tool that accepts it directly, or pull the audio out and upload that.\n\n**Option 1: Upload the video directly.** Some platforms build the voice from the audio in your video. Rask, for example, builds the voice print from the audio already in your source video, with no separate recording step. Wavel works similarly: you upload your video to the Wavel AI platform, choose the language, and name the voice. Wavel also notes that the better the audio quality, the more accurate the voice clone will be.\n\n**Option 2: Extract the audio first.** Many voice cloning tools won't accept video files. One guide says the clone tool accepts MP3, WAV or WebM, not the original video file. The steps are:\n\n1. Find a stretch of the video where only your voice is speaking. One guide suggests 15 to 30 seconds where only the target voice is speaking, ideally without music.\n2. Extract that section as an MP3 or WAV using any audio extraction tool.\n3. Upload the file to a voice cloning tool and create the clone.\n\n**Tips for a better clone:**\n- Use clean audio. Background noise gets copied too. One guide notes that a clone copies everything in your sample: room echo, a humming fan, and similar noise.\n- Sample length varies by tool. Some tools need only a few seconds, while others want more. One guide suggests 1 to 3 minutes for an instant clone and 30 minutes or more for a professional clone. Check the requirements of the tool you choose.\n- Once the clone exists, you can apply it to new speech. For example, with LALAL.AI you upload your audio or video file, select your cloned voice as the voice pack, and start processing.\n\nIf you're cloning your own voice, you're fine. If you're using someone else's voice, get their permission first.",
+  "citations": [
+   {
+    "url": "https://www.rask.ai/voicecloning",
+    "title": "AI Voice Cloning - Realistic AI Voice Generator in Minutes",
+    "domain": "rask.ai"
+   },
+   {
+    "url": "https://wavel.ai/studio/ai-voice-cloner/clone-voice-from-video",
+    "title": "Clone Voice from Video online",
+    "domain": "wavel.ai"
+   },
+   {
+    "url": "https://www.vocallab.ai/ai-tools/clone-voice-from-video",
+    "title": "Clone a Voice from a Video File — Extract Audio First",
+    "domain": "vocallab.ai"
+   },
+   {
+    "url": "https://www.revid.ai/blog/how-to-clone-voice-with-ai",
+    "title": "How to Clone Your Voice With AI (2026): Free and Paid",
+    "domain": "revid.ai"
+   },
+   {
+    "url": "https://www.lalal.ai/voice-cloning/",
+    "title": "AI Voice Cloning: Generate Lifelike Voice Replicas",
+    "domain": "lalal.ai"
+   }
+  ],
+  "sources_consulted": [
+   {
+    "url": "https://www.lalal.ai/voice-cloning/",
+    "title": "AI Voice Cloning: Generate Lifelike Voice Replicas",
+    "domain": "lalal.ai"
+   },
+   {
+    "url": "https://www.veed.io/learn/what-is-voice-cloning",
+    "title": "What is voice cloning? How AI voice cloning works in 2026",
+    "domain": "veed.io"
+   },
+   {
+    "url": "https://wavel.ai/studio/ai-voice-cloner/clone-voice-from-video",
+    "title": "Clone Voice from Video online",
+    "domain": "wavel.ai"
+   },
+   {
+    "url": "https://filmora.wondershare.com/audio/how-to-clone-voice.html",
+    "title": "How to Clone Voice in 2 Ways-Create AI Voices![2026] - Filmora",
+    "domain": "filmora.wondershare.com"
+   },
+   {
+    "url": "https://www.rask.ai/voicecloning",
+    "title": "AI Voice Cloning - Realistic AI Voice Generator in Minutes",
+    "domain": "rask.ai"
+   },
+   {
+    "url": "https://www.revid.ai/blog/how-to-clone-voice-with-ai",
+    "title": "How to Clone Your Voice With AI (2026): Free and Paid",
+    "domain": "revid.ai"
+   },
+   {
+    "url": "https://www.vocallab.ai/ai-tools/clone-voice-from-video",
+    "title": "Clone a Voice from a Video File — Extract Audio First",
+    "domain": "vocallab.ai"
+   },
+   {
+    "url": "https://voicedub.ai/clone",
+    "title": "AI Voice Cloning for Covers",
+    "domain": "voicedub.ai"
+   },
+   {
+    "url": "https://www.scribd.com/document/833878540/Script-AI-voice",
+    "title": "100% found this document useful (1 vote)",
+    "domain": "scribd.com"
+   },
+   {
+    "url": "https://workspace.google.com/marketplace/app/aistem_klonen/36624761175",
+    "title": "workspace.google.com",
+    "domain": "workspace.google.com"
+   }
+  ],
+  "web_search_used": true
+ },
+ "score": {
+  "mentioned": false,
+  "cited": false,
+  "google_position": null,
+  "first_mention_rank": null,
+  "competitors": [],
+  "competitors_in_order": [],
+  "competitor_domains": [],
+  "cited_domains": [
+   "lalal.ai",
+   "rask.ai",
+   "revid.ai",
+   "vocallab.ai",
+   "wavel.ai"
+  ],
+  "answer_box_present": false,
+  "answer_box_domain": null,
+  "aio_present": false,
+  "aio_source_domains": [],
+  "score": 0
+ },
+ "response": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011ChA7S2bynqBbBKeKGdVqe",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "server_tool_use",
+    "id": "srvtoolu_0187bRm3pTkgRWELsS89zeg2",
+    "name": "web_search",
+    "input": {
+     "query": "how to clone your voice from a video"
+    }
+   },
+   {
+    "type": "web_search_tool_result",
+    "tool_use_id": "srvtoolu_0187bRm3pTkgRWELsS89zeg2",
+    "content": [
+     {
+      "type": "web_search_result",
+      "title": "AI Voice Cloning: Generate Lifelike Voice Replicas",
+      "url": "https://www.lalal.ai/voice-cloning/",
+      "encrypted_content": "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",
+      "page_age": "631 days ago"
+     },
+     {
+      "type": "web_search_result",
+      "title": "What is voice cloning? How AI voice cloning works in 2026",
+      "url": "https://www.veed.io/learn/what-is-voice-cloning",
+      "encrypted_content": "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",
+      "page_age": "5 days ago"
+     },
+     {
+      "type": "web_search_result",
+      "title": "Clone Voice from Video online",
+      "url": "https://wavel.ai/studio/ai-voice-cloner/clone-voice-from-video",
+      "encrypted_content": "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",
+      "page_age": "592 days ago"
+     },
+     {
+      "type": "web_search_result",
+      "title": "How to Clone Voice in 2 Ways-Create AI Voices![2026] - Filmora",
+      "url": "https://filmora.wondershare.com/audio/how-to-clone-voice.html",
+      "encrypted_content": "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",
+      "page_age": "1362 days ago"
+     },
+     {
+      "type": "web_search_result",
+      "title": "AI Voice Cloning - Realistic AI Voice Generator in Minutes",
+      "url": "https://www.rask.ai/voicecloning",
+      "encrypted_content": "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",
+      "page_age": "118 days ago"
+     },
+     {
+      "type": "web_search_result",
+      "title": "How to Clone Your Voice With AI (2026): Free and Paid",
+      "url": "https://www.revid.ai/blog/how-to-clone-voice-with-ai",
+      "encrypted_content": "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",
+      "page_age": "11 days ago"
+     },
+     {
+      "type": "web_search_result",
+      "title": "Clone a Voice from a Video File — Extract Audio First",
+      "url": "https://www.vocallab.ai/ai-tools/clone-voice-from-video",
+      "encrypted_content": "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",
+      "page_age": null
+     },
+     {
+      "type": "web_search_result",
+      "title": "AI Voice Cloning for Covers",
+      "url": "https://voicedub.ai/clone",
+      "encrypted_content": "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",
+      "page_age": null
+     },
+     {
+      "type": "web_search_result",
+      "title": "100% found this document useful (1 vote)",
+      "url": "https://www.scribd.com/document/833878540/Script-AI-voice",
+      "encrypted_content": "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",
+      "page_age": null
+     },
+     {
+      "type": "web_search_result",
+      "title": "workspace.google.com",
+      "url": "https://workspace.google.com/marketplace/app/aistem_klonen/36624761175",
+      "encrypted_content": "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",
+      "page_age": null
+     }
+    ],
+    "caller": {
+     "type": "direct"
+    }
+   },
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQSlwsKEAgTGAI4AUIIdGhpbmtpbmcSDBmopZHg2KudPbdtWRoMbxWChxY0Idlh4cm9IjBTmfVd9cULpZvOuD5PEeLRNHkK8kL2gfskD9iEur12LPCMxRwasyzMcOU38+EKYmQqtAqjrtcm0DBch8KqQNN+KXCShxpCqH+HFYP2d9drWNTFjpdIrSxhLl718POOp6+YeoRbSmjvYm4JmRyhIasDMDeLagaLCCKPrn+n2UnfsCNPxXwDYwOw/EQmGhr88nj6jTTdBmHcDym4EcPIhurPuIBqhFQxZzwL+IwGJmcVoM1PXwXEX3NR7NYwF7+TUdoHN2P5fnipoSFKsLtp+at4LMp0tjH/pD4phlgghEGuERS823m8+GGTJ/3lU36tayA0OwLfxRRmA/HvPTeF5YkkRUxLtbqBGM9AZq6Js7s9JoAfFnyhmroVGP9aXh8cS9ZHgkNmyxNV4WgGlKg0gjQo0yfj3P5pCzoFZL8LfAn1p50HLDWuADguHaFx+NHr6SEbexVCHzcRb3bVzddbgy4RQTJmKTDd+2KzcN/tJwdAqvDWejzejbbDvGMjTudJencjuOJuOLqgVHp6WCEOx67sLqOYk9VjzwRiyi6TN7aGt1YShRnlKDAOblt/e1fs0hNQWkXBq/Ywzi8KIEYEcxmOU/3EvLBEPFIBog7FJkbT3KczuO/vSAH48dZ6ES64fEEJOka7G7VDXtB7+aMzdcEA14sYXt22+Ge4DxitYnX7hPoXwaEpP/WCFjnrlaCe3lOWDOBM4B7jTQnM2waF7QcvSLofiw24aotqjcIvBleE5Oci1O1ItSayIEYXqgh2lv8g/JUvUBn8hWtlyfM3HVUah/F/0UDrBW5k3k2lqnJvwdkGbRJVxVKEuRmdc5JtcVeaFHObAuE2dXZkW5K30/XslW0hFaQvCDtMZ6HVUwnzee7jZJe2QWcw7dyae9OcB3KAtjcrzR93Fgxwl4hkln7dx/ReMbtDlTAbsHBZe221nrQpTG07NHqO5h4w8oUVV+AVAmZ4xrYzGLHaYYx4jDQ0My5K2FaqPcRuK51pT8hS/kndnJztBhVSMzaziBqwSMI2SZNcIw2N5wDnMluXtd+BhtHZmUc+PIZWP0fM/i1wLHFxYRXGgh2/cjxfr4pOXVfFrY+dV4mOjFRgB9pAx3fIA8ukDE7EfgmZR/hhlGstIU6Tw3Ue0MN1FUqNndQV/p1weJwINUgYnRZIUS/GIqauSCl390OcWGu2qetUVDi2KzwhM2p2uEkAVk45ZMIBEFEh+22dXrbBqGquVUcEECv6QmyxzhT/DgtJqVbC8VA1KU1e8ruUiSgpZYcHOsVTrfmJBvyo4/ef1nzywUchTfyzHF5wKKC9FrVmQfX0LyOFA6o1MbPcl4h8Z0vjZrO8/rRR8GFRw/L5wWGtpXXCS6mQi9cdmyIawR9vS4Y3GEZvfIgmRAl/LLNszEny9U3z/2SGb1gb36JzixBHCccoJJZJtH0n0MC5in32B4Kk7nCYBUhmCfAg4mymijpxhexVkKUyn0NTEy1kl6P5XyMpXTNecUgamssgMn70raAsHj3R+O5nojErzjxHhXlJPr0B3otzvGAC/olqD1gGilbDm5U7PLUeBmnd2fqvTp9Q2AAvuAN9Z5FHTFWJF6Sg5D1ozLRUzQ+KSmNbailQwFjeRfEIo72vBu4pI9SinL4Eysc6ft2wSnk5xk9tb1JxiU8khmfD25qJYoRCT3sxLCqoLeZ2aWPDrs8+aWIJmeqRjNmoD3DKFJaJHh5wXflBsXcLQLqA8um+lFzblzC7YEgpXU3fHEnkpbSXJq2hUtwA0a6XGMkuzi6jZ53l6LEPDFl2/+5Toapz6iVbdrZ35ZS3A2GEaLNGqmIdubqGIqLqcVqLr6uSakK0McwYAQ=="
+   },
+   {
+    "type": "text",
+    "text": "You can do this in two ways: upload the video to a tool that accepts it directly, or pull the audio out and upload that.\n\n**Option 1: Upload the video directly.** Some platforms build the voice from the audio in your video. Rask, for example, "
+   },
+   {
+    "citations": [
+     {
+      "type": "web_search_result_location",
+      "cited_text": "Rask builds the voice print from the audio already in your source video, there's no separate recording step.\n\n",
+      "url": "https://www.rask.ai/voicecloning",
+      "title": "AI Voice Cloning - Realistic AI Voice Generator in Minutes",
+      "encrypted_index": "Eo8BCioIFRgCIiRiMjZiZmU3NS1iZTU5LTQxZDctYTE0Yi1lNDNhMzAwNWM2MTkSDC+mpdxpXrN1MSQWbRoMAfUEOuwU9Q7fxtgtIjAkoeaSLONFjQMtlb2V/9/1ONKKxeE1mA8kChi72665Kgp/anMJwka2Ow+bCZbGsEsqE2Yu99xJy6MwaUetRcXTDp2a64sYBA=="
+     }
+    ],
+    "type": "text",
+    "text": "builds the voice print from the audio already in your source video, with no separate recording step."
+   },
+   {
+    "type": "text",
+    "text": " Wavel works similarly: you "
+   },
+   {
+    "citations": [
+     {
+      "type": "web_search_result_location",
+      "cited_text": "… To clone a voice from a video, **simply upload your video to the Wavel AI platform**.\n\n",
+      "url": "https://wavel.ai/studio/ai-voice-cloner/clone-voice-from-video",
+      "title": "Clone Voice from Video online",
+      "encrypted_index": "Eo8BCioIFRgCIiRiMjZiZmU3NS1iZTU5LTQxZDctYTE0Yi1lNDNhMzAwNWM2MTkSDPfC8T/s8obvgOO6gRoM7R1mDRyg+j81YN5eIjAfH4UrEztVvAwDKo0oniDprdf1CRvT4yhJOGjc78bOgidX0AN2wzrFB/Xrw0PDcesqE0x4UdGUb0DKJb7AtyvFDzxHSvUYBA=="
+     }
+    ],
+    "type": "text",
+    "text": "upload your video to the Wavel AI platform"
+   },
+   {
+    "type": "text",
+    "text": ", choose the language, and name the voice. Wavel also notes that "
+   },
+   {
+    "citations": [
+     {
+      "type": "web_search_result_location",
+      "cited_text": "The better the audio quality, the more accurate the voice clone will be. ",
+      "url": "https://wavel.ai/studio/ai-voice-cloner/clone-voice-from-video",
+      "title": "Clone Voice from Video online",
+      "encrypted_index": "EpABCioIFRgCIiRiMjZiZmU3NS1iZTU5LTQxZDctYTE0Yi1lNDNhMzAwNWM2MTkSDN68LFsZ2D4gdNEEyxoMcXhLKPjV/2EjBf68IjA23HJ/0e4Y0OFFRfb42Watz39O3UQszhbk8jsFYKLKT++yHtB7ij4gRtJmSVOnjGEqFAA5mCf31pEtWNMD72CXafVKLpxqGAQ="
+     }
+    ],
+    "type": "text",
+    "text": "the better the audio quality, the more accurate the voice clone will be."
+   },
+   {
+    "type": "text",
+    "text": "\n\n**Option 2: Extract the audio first.** Many voice cloning tools won't accept video files. One guide says "
+   },
+   {
+    "citations": [
+     {
+      "type": "web_search_result_location",
+      "cited_text": "· 3 **Upload the extracted file The clone tool accepts MP3, WAV or WebM, not the original** video file.\n\n",
+      "url": "https://www.vocallab.ai/ai-tools/clone-voice-from-video",
+      "title": "Clone a Voice from a Video File — Extract Audio First",
+      "encrypted_index": "Eo8BCioIFRgCIiRiMjZiZmU3NS1iZTU5LTQxZDctYTE0Yi1lNDNhMzAwNWM2MTkSDOoeCQzi13nKHlLFshoMJrbpqMpwrmumCHyLIjBxwPMujav3EizqHUWShIMxJCjMNFOch0GyfEBJWj2274rIM8pCBlxZkBgux6lxOaQqE/Aah69uSwE12p3Izmw3ZGZ9QgoYBA=="
+     }
+    ],
+    "type": "text",
+    "text": "the clone tool accepts MP3, WAV or WebM, not the original video file."
+   },
+   {
+    "type": "text",
+    "text": " The steps are:\n\n1. Find a stretch of the video where only your voice is speaking. One guide suggests "
+   },
+   {
+    "citations": [
+     {
+      "type": "web_search_result_location",
+      "cited_text": "1 Find a clean stretch of the video 15 to 30 seconds where only the target voice is speaking, ideally without music.\n",
+      "url": "https://www.vocallab.ai/ai-tools/clone-voice-from-video",
+      "title": "Clone a Voice from a Video File — Extract Audio First",
+      "encrypted_index": "Eo8BCioIFRgCIiRiMjZiZmU3NS1iZTU5LTQxZDctYTE0Yi1lNDNhMzAwNWM2MTkSDDC4h3mkgNWd3NEANRoMJjlmtm8IWE0RsB1/IjA9znw4qST8Rafa13xcZ7vCI6M3FNSfyc45TgEHHpjerviP+XZGHKVAaPRwhoxwLLgqEyipqETejd6nGoz0+yhtIVqc31UYBA=="
+     }
+    ],
+    "type": "text",
+    "text": "15 to 30 seconds where only the target voice is speaking, ideally without music."
+   },
+   {
+    "type": "text",
+    "text": "\n2. Extract that section as an MP3 or WAV using any audio extraction tool.\n3. Upload the file to a voice cloning tool and create the clone.\n\n**Tips for a better clone:**\n- Use clean audio. Background noise gets copied too. One guide notes that "
+   },
+   {
+    "citations": [
+     {
+      "type": "web_search_result_location",
+      "cited_text": "A clone copies everything in your sample: room echo, a humming fan, and the stiff \"announcer voice\" people slip into in front of a mic.\n\n",
+      "url": "https://www.revid.ai/blog/how-to-clone-voice-with-ai",
+      "title": "How to Clone Your Voice With AI (2026): Free and Paid",
+      "encrypted_index": "Eo8BCioIFRgCIiRiMjZiZmU3NS1iZTU5LTQxZDctYTE0Yi1lNDNhMzAwNWM2MTkSDP5EgYXcs4OvgG8sjBoM0IXQFk1dMUp7zb4EIjDETNgGjaI4mhHq8D/2Bpa+QN2clyh64c+g/T4I7R+Y1YASHFM0XQIeAB1iD5IiVSEqE+dEWIL1HS/dRs4Q5Puu7nvkApIYBA=="
+     }
+    ],
+    "type": "text",
+    "text": "a clone copies everything in your sample: room echo, a humming fan"
+   },
+   {
+    "type": "text",
+    "text": ", and similar noise.\n- Sample length varies by tool. Some tools need only a few seconds, while others want more. One guide suggests "
+   },
+   {
+    "citations": [
+     {
+      "type": "web_search_result_location",
+      "cited_text": "Aim for 1 to 3 minutes for an instant clone and 30 minutes or more for a professional clone.\n\n",
+      "url": "https://www.revid.ai/blog/how-to-clone-voice-with-ai",
+      "title": "How to Clone Your Voice With AI (2026): Free and Paid",
+      "encrypted_index": "Eo8BCioIFRgCIiRiMjZiZmU3NS1iZTU5LTQxZDctYTE0Yi1lNDNhMzAwNWM2MTkSDD0IX/rUv2dwUp019RoMrZ7s2sjN+miy1LXnIjApSS8PK7wXhC3lq1vCb3W4KieMV+e/6eKcxDvoQR3L+88OR7pIhE5vIwAMIVrnhhsqE3ZvXwOk2cgy5DCAzqvjVUuj4b4YBA=="
+     }
+    ],
+    "type": "text",
+    "text": "1 to 3 minutes for an instant clone and 30 minutes or more for a professional clone."
+   },
+   {
+    "type": "text",
+    "text": " Check the requirements of the tool you choose.\n- Once the clone exists, you can apply it to new speech. For example, with LALAL.AI you "
+   },
+   {
+    "citations": [
+     {
+      "type": "web_search_result_location",
+      "cited_text": "Upload your audio or video file to LALAL.AI Voice Changer, select your cloned voice as the voice pack, and start processing. ",
+      "url": "https://www.lalal.ai/voice-cloning/",
+      "title": "AI Voice Cloning: Generate Lifelike Voice Replicas",
+      "encrypted_index": "EpABCioIFRgCIiRiMjZiZmU3NS1iZTU5LTQxZDctYTE0Yi1lNDNhMzAwNWM2MTkSDAaQ3ZkSHNnQnovR1BoM9dKklkwobQF4bX4eIjCs7sojj0wY22DldmaDIOQwvCDZcRdlqPHeZQv1oWLiN3mZgb79DIn+0B+zDY+sT40qFPevNqtD3WeVdQRljhH0wNqp16qDGAQ="
+     }
+    ],
+    "type": "text",
+    "text": "upload your audio or video file, select your cloned voice as the voice pack, and start processing."
+   },
+   {
+    "type": "text",
+    "text": "\n\nIf you're cloning your own voice, you're fine. If you're using someone else's voice, get their permission first."
+   }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 15040,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 1066,
+   "output_tokens_details": {
+    "thinking_tokens": 289
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard",
+   "server_tool_use": {
+    "web_search_requests": 1,
+    "web_fetch_requests": 0
+   }
+  },
+  "diagnostics": null
+ }
+}

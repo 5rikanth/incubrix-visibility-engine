@@ -1,0 +1,75 @@
+{
+ "meta": {
+  "run_id": "day2",
+  "question_id": "q004",
+  "engine": "groq",
+  "market": "us",
+  "question": "How do I make my own AI avatar for videos?",
+  "checked_at": "2026-11-19T02:57:36+00:00",
+  "prompt": "How do I make my own AI avatar for videos?",
+  "location_setting": "none (no web access; model knowledge only; max_tokens=800)",
+  "model": "qwen/qwen3.8-27b"
+ },
+ "normalised": {
+  "location_setting": "none (no web access; model knowledge only; max_tokens=800)",
+  "model": "qwen/qwen3.8-27b",
+  "answer_text": "Creating your own AI avatar for videos has become much more accessible in recent years. The process generally involves two main stages: **creating the visual appearance** and **making it move/speak** (animation and lip-syncing).\n\nHere’s a step-by-step guide to the most popular and reliable methods, ranging from easy online tools to advanced local setups.\n\n### Step 1: Choose Your Platform\nThere are three main categories of tools:\n\n1.  **End-to-End Avatar Generators (Easiest)**: These platforms let you upload a photo or video, and they handle everything (animation, lip-sync, background).\n    *   **HeyGen**: Highly realistic, supports cloning your voice and face from a short video.\n    *   **D-ID**: Great for animating static photos with speech.\n    *   **Synthesia**: Professional-grade, uses pre-built avatars or custom ones (custom requires a subscription).\n    *   **Hedra** (by Hedra AI): Excellent for expressive, high-quality talking heads from a single image + audio.\n    *   **Akool**: Real-time and offline options, very realistic.\n\n2.  **Open-Source/Local Tools (Free & Private, but Complex)**: Run on your own computer (requires a good GPU).\n    *   **SadTalker** + **Wav2Lip**: Classic combo for realistic lip-sync on static images or videos.\n    *   **SadTalker** is great for head movements; **Wav2Lip** ensures lips match the audio precisely.\n    *   **LivePortrait** (Newer): Very high quality, fast, and expressive. You can run it locally or via Hugging Face Spaces.\n    *   **MuseTalk**: Real-time lip-sync, very high quality.\n\n3.  **Custom 3D Avatars (Highest Control, Hardest)**:\n    *   **Ready Player Me** (to create 3D model) + **Unreal Engine** or **MetaHuman Creator** + **Rococo** (for AI-driven animation).\n    *   This is overkill for most users but allows for full-body avatars in games or VR.\n\n---\n\n### Step 2: The Process (Recommended Method for Most Users)\nFor 90% of creators, using an **end-to-end platform like HeyGen or Hedra** is the best balance of quality and ease.\n\n#### Option A: Using HeyGen (Recommended for Quality)\n1.  **Sign Up**: Create an account on HeyGen.\n2.  **Create Custom Avatar**:\n    *   Go to \"Avatars\" > \"Create Custom Avatar.\"\n    *   Choose \"Video-Based Avatar\" (most realistic) or \"Photo-Based Avatar.\"\n    *   **For Video-Based**: Record a 2–3 minute video of yourself talking directly to the camera in good lighting. Speak clearly and naturally.\n    *   **Voice Clone**: HeyGen will ask for a simple voice sample (60–90 seconds) to clone your voice.\n3.  **Generate**:\n    *   Once your avatar is processed (takes a few minutes), go to \"Video Generator.\"\n    *   Enter your script or upload an audio file.\n    *   Select your custom avatar.\n    *   Click \"Generate.\" HeyGen will render a video of your avatar speaking your text with perfect lip-sync and natural head movements.\n\n#### Option B: Using Hedra (for Expressive Results from a Single Image)\n1.  **Get a Good Photo**: Use a high-frontal photo of your face with a neutral background.\n2.  **Upload to Hedra**:\n    *   Go to [hedra.com](https://hedra.com).\n    *  ",
+  "citations": [],
+  "web_search_used": false,
+  "truncated": true
+ },
+ "score": {
+  "mentioned": false,
+  "cited": false,
+  "google_position": null,
+  "first_mention_rank": null,
+  "competitors": [
+   "HeyGen",
+   "Synthesia"
+  ],
+  "competitors_in_order": [
+   "HeyGen",
+   "Synthesia"
+  ],
+  "competitor_domains": [],
+  "cited_domains": [],
+  "answer_box_present": false,
+  "answer_box_domain": null,
+  "aio_present": false,
+  "aio_source_domains": [],
+  "score": 0
+ },
+ "response": {
+  "id": "chatcmpl-a9e8eb89-eb59-4d9e-a665-85ac1e64f82d",
+  "object": "chat.completion",
+  "created": 1795057059,
+  "model": "qwen/qwen3.8-27b",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "Creating your own AI avatar for videos has become much more accessible in recent years. The process generally involves two main stages: **creating the visual appearance** and **making it move/speak** (animation and lip-syncing).\n\nHere’s a step-by-step guide to the most popular and reliable methods, ranging from easy online tools to advanced local setups.\n\n### Step 1: Choose Your Platform\nThere are three main categories of tools:\n\n1.  **End-to-End Avatar Generators (Easiest)**: These platforms let you upload a photo or video, and they handle everything (animation, lip-sync, background).\n    *   **HeyGen**: Highly realistic, supports cloning your voice and face from a short video.\n    *   **D-ID**: Great for animating static photos with speech.\n    *   **Synthesia**: Professional-grade, uses pre-built avatars or custom ones (custom requires a subscription).\n    *   **Hedra** (by Hedra AI): Excellent for expressive, high-quality talking heads from a single image + audio.\n    *   **Akool**: Real-time and offline options, very realistic.\n\n2.  **Open-Source/Local Tools (Free & Private, but Complex)**: Run on your own computer (requires a good GPU).\n    *   **SadTalker** + **Wav2Lip**: Classic combo for realistic lip-sync on static images or videos.\n    *   **SadTalker** is great for head movements; **Wav2Lip** ensures lips match the audio precisely.\n    *   **LivePortrait** (Newer): Very high quality, fast, and expressive. You can run it locally or via Hugging Face Spaces.\n    *   **MuseTalk**: Real-time lip-sync, very high quality.\n\n3.  **Custom 3D Avatars (Highest Control, Hardest)**:\n    *   **Ready Player Me** (to create 3D model) + **Unreal Engine** or **MetaHuman Creator** + **Rococo** (for AI-driven animation).\n    *   This is overkill for most users but allows for full-body avatars in games or VR.\n\n---\n\n### Step 2: The Process (Recommended Method for Most Users)\nFor 90% of creators, using an **end-to-end platform like HeyGen or Hedra** is the best balance of quality and ease.\n\n#### Option A: Using HeyGen (Recommended for Quality)\n1.  **Sign Up**: Create an account on HeyGen.\n2.  **Create Custom Avatar**:\n    *   Go to \"Avatars\" > \"Create Custom Avatar.\"\n    *   Choose \"Video-Based Avatar\" (most realistic) or \"Photo-Based Avatar.\"\n    *   **For Video-Based**: Record a 2–3 minute video of yourself talking directly to the camera in good lighting. Speak clearly and naturally.\n    *   **Voice Clone**: HeyGen will ask for a simple voice sample (60–90 seconds) to clone your voice.\n3.  **Generate**:\n    *   Once your avatar is processed (takes a few minutes), go to \"Video Generator.\"\n    *   Enter your script or upload an audio file.\n    *   Select your custom avatar.\n    *   Click \"Generate.\" HeyGen will render a video of your avatar speaking your text with perfect lip-sync and natural head movements.\n\n#### Option B: Using Hedra (for Expressive Results from a Single Image)\n1.  **Get a Good Photo**: Use a high-frontal photo of your face with a neutral background.\n2.  **Upload to Hedra**:\n    *   Go to [hedra.com](https://hedra.com).\n    *  "
+    },
+    "logprobs": null,
+    "finish_reason": "length"
+   }
+  ],
+  "usage": {
+   "queue_time": 0.0483262,
+   "prompt_tokens": 23,
+   "prompt_time": 0.001295019,
+   "completion_tokens": 800,
+   "completion_time": 1.64217373,
+   "total_tokens": 823,
+   "total_time": 1.643468749
+  },
+  "usage_breakdown": null,
+  "system_fingerprint": "fp_424cb89518",
+  "x_groq": {
+   "id": "req_01m7rvt016ekh824n59raasmnk",
+   "seed": 75595582
+  },
+  "service_tier": "on_demand"
+ }
+}

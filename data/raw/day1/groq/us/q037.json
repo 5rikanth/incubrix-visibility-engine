@@ -1,0 +1,89 @@
+{
+ "meta": {
+  "run_id": "day1",
+  "question_id": "q037",
+  "engine": "groq",
+  "market": "us",
+  "question": "How can I convert text to a video?",
+  "checked_at": "2026-11-18T09:36:59+00:00",
+  "prompt": "How can I convert text to a video?",
+  "location_setting": "none (no web access; model knowledge only; max_tokens=800)",
+  "model": "qwen/qwen3.8-27b"
+ },
+ "normalised": {
+  "location_setting": "none (no web access; model knowledge only; max_tokens=800)",
+  "model": "qwen/qwen3.8-27b",
+  "answer_text": "Converting text to video generally falls into two categories, depending on what kind of video you want to create:\n\n1. **AI-Generated Visuals**: Creating actual moving images/scenes from your text description (e.g., \"a cat flying over a city\").\n2. **Text-to-Speech (TTS) Videos**: Creating a video with a voiceover generated from your text, often paired with static images, stock footage, or subtitles (common for educational content, audiobooks, or social media clips).\n\nHere’s how to do both:\n\n### 🎥 Option 1: AI-Generated Video from Text\nUse AI video generators that interpret your text prompt and create cinematic footage.\n\n**Popular Tools:**\n- **Runway ML (Gen-2)**: High-quality, realistic generations. Great for artistic and cinematic clips.\n- **Pika Labs**: User-friendly, good for animations and stylized content.\n- **Luma Dream Machine**: Known for high fidelity and physics accuracy.\n- **Kling AI**: Powerful for longer, coherent videos.\n- **Sora** (by OpenAI): Currently in limited access, but state-of-the-art.\n- **Stable Video Diffusion**: Open-source, good for local developers.\n\n**Steps:**\n1. Write a detailed prompt describing the scene, style, camera movement, and mood.\n   - *Example*: “A serene Japanese garden at sunset, cherry blossoms falling, gentle breeze, cinematic, 4k.”\n2. Upload the prompt to your chosen AI video tool.\n3. Generate the video. Most tools produce 5–10 second clips.\n4. Edit and stitch multiple clips together if needed.\n\n---\n\n### 🎙️ Option 2: Text-to-Speech + Visuals (Voiceover Videos)\nIdeal for YouTube explainers, podcasts, course content, or TikTok/Reels with narration.\n\n**Popular Tools:**\n- **InVideo AI**: Enter a script or topic, and it generates a full video with stock footage, voiceover, and subtitles.\n- **Pictory**: Converts blog posts or scripts into videos with stock media and TTS.\n- **Synthesia**: Creates AI avatars that speak your text (great for corporate presentations).\n- **Descript**: Edit video by editing the text transcript. Also includes strong TTS.\n- **CapCut**: Free tool with TTS features and easy editing.\n- **Murf.ai** or **ElevenLabs**: High-quality TTS engines that you can integrate into any video editor.\n\n**Steps:**\n1. **Write your script**.\n2. **Generate voiceover**:\n   - Use a TTS service (e.g., ElevenLabs, Murf) to convert text to audio.\n   - Or use built-in TTS in tools like CapCut or Pictory.\n3. **Add visuals**:\n   - Upload stock footage (from Pexels, Pixabay, or Getty).\n   - Or use AI-generated images alongside the voiceover.\n4. **Edit**: Sync audio with visuals, add subtitles, music, and transitions.\n5. **Export and share**.\n\n---\n\n### 🛠️ DIY Workflow (Free & Flexible)\nIf you want full control and low cost:\n1. **Voiceover**: Use **ElevenLabs** (free tier) or **NaturalReader** to generate high-quality TTS from your text.\n2. **Visuals**: Use **Canva** or **CapCut** to create slides/thumbnails or add stock video.\n3. **Assembly**: Import the audio and visuals into **DaVinci Resolve** (free) or **Premiere Pro** to edit.\n4. **Subtitles**: Use the text to auto-generate captions in your editor.\n\n",
+  "citations": [],
+  "web_search_used": false,
+  "truncated": true
+ },
+ "score": {
+  "mentioned": false,
+  "cited": false,
+  "google_position": null,
+  "first_mention_rank": null,
+  "competitors": [
+   "Adobe Premiere",
+   "Canva",
+   "CapCut",
+   "DaVinci Resolve",
+   "Descript",
+   "ElevenLabs",
+   "InVideo",
+   "Pictory",
+   "Synthesia"
+  ],
+  "competitors_in_order": [
+   "InVideo",
+   "Pictory",
+   "Synthesia",
+   "Descript",
+   "CapCut",
+   "ElevenLabs",
+   "Canva",
+   "DaVinci Resolve",
+   "Adobe Premiere"
+  ],
+  "competitor_domains": [],
+  "cited_domains": [],
+  "answer_box_present": false,
+  "answer_box_domain": null,
+  "aio_present": false,
+  "aio_source_domains": [],
+  "score": 0
+ },
+ "response": {
+  "id": "chatcmpl-8324b7e5-d021-4231-8f1d-1a673c3e7119",
+  "object": "chat.completion",
+  "created": 1794994622,
+  "model": "qwen/qwen3.8-27b",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "Converting text to video generally falls into two categories, depending on what kind of video you want to create:\n\n1. **AI-Generated Visuals**: Creating actual moving images/scenes from your text description (e.g., \"a cat flying over a city\").\n2. **Text-to-Speech (TTS) Videos**: Creating a video with a voiceover generated from your text, often paired with static images, stock footage, or subtitles (common for educational content, audiobooks, or social media clips).\n\nHere’s how to do both:\n\n### 🎥 Option 1: AI-Generated Video from Text\nUse AI video generators that interpret your text prompt and create cinematic footage.\n\n**Popular Tools:**\n- **Runway ML (Gen-2)**: High-quality, realistic generations. Great for artistic and cinematic clips.\n- **Pika Labs**: User-friendly, good for animations and stylized content.\n- **Luma Dream Machine**: Known for high fidelity and physics accuracy.\n- **Kling AI**: Powerful for longer, coherent videos.\n- **Sora** (by OpenAI): Currently in limited access, but state-of-the-art.\n- **Stable Video Diffusion**: Open-source, good for local developers.\n\n**Steps:**\n1. Write a detailed prompt describing the scene, style, camera movement, and mood.\n   - *Example*: “A serene Japanese garden at sunset, cherry blossoms falling, gentle breeze, cinematic, 4k.”\n2. Upload the prompt to your chosen AI video tool.\n3. Generate the video. Most tools produce 5–10 second clips.\n4. Edit and stitch multiple clips together if needed.\n\n---\n\n### 🎙️ Option 2: Text-to-Speech + Visuals (Voiceover Videos)\nIdeal for YouTube explainers, podcasts, course content, or TikTok/Reels with narration.\n\n**Popular Tools:**\n- **InVideo AI**: Enter a script or topic, and it generates a full video with stock footage, voiceover, and subtitles.\n- **Pictory**: Converts blog posts or scripts into videos with stock media and TTS.\n- **Synthesia**: Creates AI avatars that speak your text (great for corporate presentations).\n- **Descript**: Edit video by editing the text transcript. Also includes strong TTS.\n- **CapCut**: Free tool with TTS features and easy editing.\n- **Murf.ai** or **ElevenLabs**: High-quality TTS engines that you can integrate into any video editor.\n\n**Steps:**\n1. **Write your script**.\n2. **Generate voiceover**:\n   - Use a TTS service (e.g., ElevenLabs, Murf) to convert text to audio.\n   - Or use built-in TTS in tools like CapCut or Pictory.\n3. **Add visuals**:\n   - Upload stock footage (from Pexels, Pixabay, or Getty).\n   - Or use AI-generated images alongside the voiceover.\n4. **Edit**: Sync audio with visuals, add subtitles, music, and transitions.\n5. **Export and share**.\n\n---\n\n### 🛠️ DIY Workflow (Free & Flexible)\nIf you want full control and low cost:\n1. **Voiceover**: Use **ElevenLabs** (free tier) or **NaturalReader** to generate high-quality TTS from your text.\n2. **Visuals**: Use **Canva** or **CapCut** to create slides/thumbnails or add stock video.\n3. **Assembly**: Import the audio and visuals into **DaVinci Resolve** (free) or **Premiere Pro** to edit.\n4. **Subtitles**: Use the text to auto-generate captions in your editor.\n\n"
+    },
+    "logprobs": null,
+    "finish_reason": "length"
+   }
+  ],
+  "usage": {
+   "queue_time": 0.38183539,
+   "prompt_tokens": 21,
+   "prompt_time": 0.002107349,
+   "completion_tokens": 800,
+   "completion_time": 1.503793281,
+   "total_tokens": 821,
+   "total_time": 1.50590063
+  },
+  "usage_breakdown": null,
+  "system_fingerprint": "fp_c17bd6bdd1",
+  "x_groq": {
+   "id": "req_01m7q08j5vejprmxes41ajp6c8",
+   "seed": 1412742161
+  },
+  "service_tier": "on_demand"
+ }
+}

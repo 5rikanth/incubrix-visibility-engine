@@ -1,0 +1,69 @@
+{
+ "meta": {
+  "run_id": "day1",
+  "question_id": "q032",
+  "engine": "groq",
+  "market": "us",
+  "question": "Which AI video generator is the best?",
+  "checked_at": "2026-11-18T09:32:49+00:00",
+  "prompt": "Which AI video generator is the best?",
+  "location_setting": "none (no web access; model knowledge only; max_tokens=800)",
+  "model": "qwen/qwen3.8-27b"
+ },
+ "normalised": {
+  "location_setting": "none (no web access; model knowledge only; max_tokens=800)",
+  "model": "qwen/qwen3.8-27b",
+  "answer_text": "There is no single \"best\" AI video generator because the right choice depends entirely on what you need it for. Different tools excel in different areas such as realism, animation style, control, or ease of use.\n\nHere’s a breakdown of the top contenders as of mid-2024, categorized by their strengths:\n\n### 🏆 Top Picks by Use Case\n\n#### 1. **Best for Realism & Cinematic Quality**\n- **Runway Gen-2 / Gen-3 Alpha**\n  - **Pros:** Industry leader in photorealism. Excellent camera controls (move, zoom, pan). Strong prompt adherence.\n  - **Cons:** Can be expensive; credit-based system.\n- **Luma Dream Machine**\n  - **Pros:** Highly realistic, fast generation, good motion consistency. Free tier is generous.\n  - **Cons:** Less control over specific camera movements compared to Runway.\n- **Kling AI** (from China, recently available globally)\n  - **Pros:** Stunning realism, often outperforms others in human movement and coherence. Limited free trial.\n  - **Cons:** Access may vary by region; interface is less polished.\n\n#### 2. **Best for Animation & Stylized Video**\n- **Pika Labs**\n  - **Pros:** Great for anime, 3D animation, and stylized content. Easy-to-use \"lip-sync\" and \"sound effects\" features. Fun, community-driven vibe.\n  - **Cons:** Less suited for hyper-realistic human footage.\n- **Haiper**\n  - **Pros:** Excellent for short, stylized clips. Good free tier.\n  - **Cons:** Shorter clip lengths.\n\n#### 3. **Best for Creative Control & Editing Integration**\n- **Runway (again)** – It’s not just a generator; it’s a full video editing suite with AI tools (inpainting, background removal, etc.). If you need to edit and generate in one place, Runway is best.\n- **Adobe Firefly Video (Coming/Early Access)**\n  - **Pros:** Deep integration with Adobe Creative Cloud. Ethical training data.\n  - **Cons:** Still maturing; not as powerful as dedicated video AIs yet.\n\n#### 4. **Best for Text-to-Video with Strong Coherence**\n- **Sora** (OpenAI)\n  - **Pros:** Widely regarded as the most advanced in terms of scene consistency, physics, and complex motion.\n  - **Cons:** **Not publicly available yet.** Only accessible via limited research preview. Keep an eye on OpenAI announcements.\n- **Google Veo**\n  - **Pros:** Integrates with Google’s other tools. High quality.\n  - **Cons:** Limited public access; primarily available through Vertex AI for enterprise.\n\n#### 5. **Best Free or Low-Cost Starting Point**\n- **Luma Dream Machine** (generous free daily credits)\n- **Kling AI** (free daily credits)\n- **Pika** (limited free credits, but good for testing stylized content)\n\n---\n\n### 🔑 Key Factors to Choose\n\n| If you want... | Try... |\n|----------------|--------|\n| Photorealistic human motion | **Runway Gen-3**, **Kling AI**, **Luma** |\n| Anime/3D/Cartoon styles | **Pika**, **Luma**, **Haiper** |\n| Full editing suite + AI | **Runway** |\n| Best overall potential (wait for public release) | **Sora** (OpenAI) |\n| Integration with Adobe tools | **Adobe Firefly** (watch for updates) |\n\n---\n\n### 💡 Recommendation\n- **For most creative pros:**",
+  "citations": [],
+  "web_search_used": false,
+  "truncated": true
+ },
+ "score": {
+  "mentioned": false,
+  "cited": false,
+  "google_position": null,
+  "first_mention_rank": null,
+  "competitors": [],
+  "competitors_in_order": [],
+  "competitor_domains": [],
+  "cited_domains": [],
+  "answer_box_present": false,
+  "answer_box_domain": null,
+  "aio_present": false,
+  "aio_source_domains": [],
+  "score": 0
+ },
+ "response": {
+  "id": "chatcmpl-7da1fe82-2891-47dd-84c2-13942f1a7cf1",
+  "object": "chat.completion",
+  "created": 1794994372,
+  "model": "qwen/qwen3.8-27b",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "There is no single \"best\" AI video generator because the right choice depends entirely on what you need it for. Different tools excel in different areas such as realism, animation style, control, or ease of use.\n\nHere’s a breakdown of the top contenders as of mid-2024, categorized by their strengths:\n\n### 🏆 Top Picks by Use Case\n\n#### 1. **Best for Realism & Cinematic Quality**\n- **Runway Gen-2 / Gen-3 Alpha**\n  - **Pros:** Industry leader in photorealism. Excellent camera controls (move, zoom, pan). Strong prompt adherence.\n  - **Cons:** Can be expensive; credit-based system.\n- **Luma Dream Machine**\n  - **Pros:** Highly realistic, fast generation, good motion consistency. Free tier is generous.\n  - **Cons:** Less control over specific camera movements compared to Runway.\n- **Kling AI** (from China, recently available globally)\n  - **Pros:** Stunning realism, often outperforms others in human movement and coherence. Limited free trial.\n  - **Cons:** Access may vary by region; interface is less polished.\n\n#### 2. **Best for Animation & Stylized Video**\n- **Pika Labs**\n  - **Pros:** Great for anime, 3D animation, and stylized content. Easy-to-use \"lip-sync\" and \"sound effects\" features. Fun, community-driven vibe.\n  - **Cons:** Less suited for hyper-realistic human footage.\n- **Haiper**\n  - **Pros:** Excellent for short, stylized clips. Good free tier.\n  - **Cons:** Shorter clip lengths.\n\n#### 3. **Best for Creative Control & Editing Integration**\n- **Runway (again)** – It’s not just a generator; it’s a full video editing suite with AI tools (inpainting, background removal, etc.). If you need to edit and generate in one place, Runway is best.\n- **Adobe Firefly Video (Coming/Early Access)**\n  - **Pros:** Deep integration with Adobe Creative Cloud. Ethical training data.\n  - **Cons:** Still maturing; not as powerful as dedicated video AIs yet.\n\n#### 4. **Best for Text-to-Video with Strong Coherence**\n- **Sora** (OpenAI)\n  - **Pros:** Widely regarded as the most advanced in terms of scene consistency, physics, and complex motion.\n  - **Cons:** **Not publicly available yet.** Only accessible via limited research preview. Keep an eye on OpenAI announcements.\n- **Google Veo**\n  - **Pros:** Integrates with Google’s other tools. High quality.\n  - **Cons:** Limited public access; primarily available through Vertex AI for enterprise.\n\n#### 5. **Best Free or Low-Cost Starting Point**\n- **Luma Dream Machine** (generous free daily credits)\n- **Kling AI** (free daily credits)\n- **Pika** (limited free credits, but good for testing stylized content)\n\n---\n\n### 🔑 Key Factors to Choose\n\n| If you want... | Try... |\n|----------------|--------|\n| Photorealistic human motion | **Runway Gen-3**, **Kling AI**, **Luma** |\n| Anime/3D/Cartoon styles | **Pika**, **Luma**, **Haiper** |\n| Full editing suite + AI | **Runway** |\n| Best overall potential (wait for public release) | **Sora** (OpenAI) |\n| Integration with Adobe tools | **Adobe Firefly** (watch for updates) |\n\n---\n\n### 💡 Recommendation\n- **For most creative pros:**"
+    },
+    "logprobs": null,
+    "finish_reason": "length"
+   }
+  ],
+  "usage": {
+   "queue_time": 0.050460686,
+   "prompt_tokens": 20,
+   "prompt_time": 0.001274603,
+   "completion_tokens": 800,
+   "completion_time": 1.725786187,
+   "total_tokens": 820,
+   "total_time": 1.72706079
+  },
+  "usage_breakdown": null,
+  "system_fingerprint": "fp_21e59ac2de",
+  "x_groq": {
+   "id": "req_01m7q00y0te7wsmmsygm5jvyez",
+   "seed": 1089670744
+  },
+  "service_tier": "on_demand"
+ }
+}

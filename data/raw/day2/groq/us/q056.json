@@ -1,0 +1,69 @@
+{
+ "meta": {
+  "run_id": "day2",
+  "question_id": "q056",
+  "engine": "groq",
+  "market": "us",
+  "question": "How to use AI to write a YouTube script?",
+  "checked_at": "2026-11-19T03:40:56+00:00",
+  "prompt": "How to use AI to write a YouTube script?",
+  "location_setting": "none (no web access; model knowledge only; max_tokens=800)",
+  "model": "qwen/qwen3.8-27b"
+ },
+ "normalised": {
+  "location_setting": "none (no web access; model knowledge only; max_tokens=800)",
+  "model": "qwen/qwen3.8-27b",
+  "answer_text": "Using AI to write a YouTube script is a powerful way to accelerate your production process, but the key to success lies in **how you prompt** and **how you edit**. AI is excellent at structure, brainstorming, and drafting, but it lacks human nuance, personal voice, and current context.\n\nHere’s a step-by-step guide to effectively use AI for YouTube scripts, from concept to final draft.\n\n### 1. Preparation: Define Your Inputs\nBefore you open any AI tool, answer these questions. The more specific your input, the better the output.\n\n*   **Topic:** What is the video about? (e.g., \"5 Budget Travel Tips for 2024\")\n*   **Target Audience:** Who is it for? (e.g., \"College students with little money\")\n*   **Tone/Style:** How should it sound? (e.g., \"Humorous, fast-paced, like MrBeast but less extreme\" or \"Calm, educational, like Vox\")\n*   **Goal:** What do you want viewers to do? (e.g., \"Subscribe,\" \"Buy a product,\" \"Learn a skill\")\n*   **Length:** How many words? (Rule of thumb: 150–180 words per minute. A 10-minute video needs ~1,500 words.)\n*   **Key Points:** List 3–5 mandatory points you want covered.\n\n### 2. Step-by-Step Prompting Strategy\nDon’t ask for the whole script in one go. Break it down into stages.\n\n#### Stage 1: Generate a Hook & Outline\nStart by asking for a strong structure. This ensures your video keeps people watching.\n\n> **Prompt Example:**\n> \"I’m making a YouTube video titled '[Title]' aimed at [Audience]. The tone is [Tone].\n>\n> Please create:\n> 1. **3 Alternative Hooks** (0–30 seconds) that are catchy and create curiosity without giving away the full answer.\n> 2. **A Detailed Outline** with:\n>    - Intro (Hook + Brief Thesis + Credibility Statement)\n>    - Main Points (3–5 sections)\n>    - Outro (Summary + Call to Action)\n>    - Estimated time for each section.\n>\n> Key points to include: [List your 3–5 points].\"\n\n#### Stage 2: Write Section by Section\nAI loses quality over long outputs. Generate the script in chunks.\n\n> **Prompt Example (for one section):**\n> \"Write the **Introduction** based on the outline above.\n> - Start with a strong visual cue or question.\n> - Keep sentences short and punchy for spoken word.\n> - Include a 'stay' hook to encourage viewers to keep watching.\n> - Do not use phrases like 'In this video, I will...' instead, say something more engaging.\n> - Length: ~150 words.\"\n\nRepeat this for each main point and the outro.\n\n#### Stage 3: Add Visual Cues & B-Roll Suggestions\nYouTube is visual. Ask the AI to suggest what should be on screen.\n\n> **Prompt Example:**\n> \"Review the script section for [Main Point 1]. Add descriptive visual cues in [brackets] for B-roll, text overlays, or screen recordings that would enhance the explanation. For example: [B-ROLL: Close-up of hands typing code].\"\n\n### 3. Refining & Humanizing the Script\nThis is the most critical step. **Never publish an AI script without editing.**\n\n*   **Read It Aloud:** If it doesn’t sound like you when spoken, rewrite it.\n*   **Add Personal Anecdotes:** AI can’t share your life experiences",
+  "citations": [],
+  "web_search_used": false,
+  "truncated": true
+ },
+ "score": {
+  "mentioned": false,
+  "cited": false,
+  "google_position": null,
+  "first_mention_rank": null,
+  "competitors": [],
+  "competitors_in_order": [],
+  "competitor_domains": [],
+  "cited_domains": [],
+  "answer_box_present": false,
+  "answer_box_domain": null,
+  "aio_present": false,
+  "aio_source_domains": [],
+  "score": 0
+ },
+ "response": {
+  "id": "chatcmpl-bb2cd436-ff33-4644-bf92-593d37b11594",
+  "object": "chat.completion",
+  "created": 1795059659,
+  "model": "qwen/qwen3.8-27b",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "Using AI to write a YouTube script is a powerful way to accelerate your production process, but the key to success lies in **how you prompt** and **how you edit**. AI is excellent at structure, brainstorming, and drafting, but it lacks human nuance, personal voice, and current context.\n\nHere’s a step-by-step guide to effectively use AI for YouTube scripts, from concept to final draft.\n\n### 1. Preparation: Define Your Inputs\nBefore you open any AI tool, answer these questions. The more specific your input, the better the output.\n\n*   **Topic:** What is the video about? (e.g., \"5 Budget Travel Tips for 2024\")\n*   **Target Audience:** Who is it for? (e.g., \"College students with little money\")\n*   **Tone/Style:** How should it sound? (e.g., \"Humorous, fast-paced, like MrBeast but less extreme\" or \"Calm, educational, like Vox\")\n*   **Goal:** What do you want viewers to do? (e.g., \"Subscribe,\" \"Buy a product,\" \"Learn a skill\")\n*   **Length:** How many words? (Rule of thumb: 150–180 words per minute. A 10-minute video needs ~1,500 words.)\n*   **Key Points:** List 3–5 mandatory points you want covered.\n\n### 2. Step-by-Step Prompting Strategy\nDon’t ask for the whole script in one go. Break it down into stages.\n\n#### Stage 1: Generate a Hook & Outline\nStart by asking for a strong structure. This ensures your video keeps people watching.\n\n> **Prompt Example:**\n> \"I’m making a YouTube video titled '[Title]' aimed at [Audience]. The tone is [Tone].\n>\n> Please create:\n> 1. **3 Alternative Hooks** (0–30 seconds) that are catchy and create curiosity without giving away the full answer.\n> 2. **A Detailed Outline** with:\n>    - Intro (Hook + Brief Thesis + Credibility Statement)\n>    - Main Points (3–5 sections)\n>    - Outro (Summary + Call to Action)\n>    - Estimated time for each section.\n>\n> Key points to include: [List your 3–5 points].\"\n\n#### Stage 2: Write Section by Section\nAI loses quality over long outputs. Generate the script in chunks.\n\n> **Prompt Example (for one section):**\n> \"Write the **Introduction** based on the outline above.\n> - Start with a strong visual cue or question.\n> - Keep sentences short and punchy for spoken word.\n> - Include a 'stay' hook to encourage viewers to keep watching.\n> - Do not use phrases like 'In this video, I will...' instead, say something more engaging.\n> - Length: ~150 words.\"\n\nRepeat this for each main point and the outro.\n\n#### Stage 3: Add Visual Cues & B-Roll Suggestions\nYouTube is visual. Ask the AI to suggest what should be on screen.\n\n> **Prompt Example:**\n> \"Review the script section for [Main Point 1]. Add descriptive visual cues in [brackets] for B-roll, text overlays, or screen recordings that would enhance the explanation. For example: [B-ROLL: Close-up of hands typing code].\"\n\n### 3. Refining & Humanizing the Script\nThis is the most critical step. **Never publish an AI script without editing.**\n\n*   **Read It Aloud:** If it doesn’t sound like you when spoken, rewrite it.\n*   **Add Personal Anecdotes:** AI can’t share your life experiences"
+    },
+    "logprobs": null,
+    "finish_reason": "length"
+   }
+  ],
+  "usage": {
+   "queue_time": 0.048331281,
+   "prompt_tokens": 22,
+   "prompt_time": 0.001252319,
+   "completion_tokens": 800,
+   "completion_time": 1.5550590020000001,
+   "total_tokens": 822,
+   "total_time": 1.556311321
+  },
+  "usage_breakdown": null,
+  "system_fingerprint": "fp_424cb89518",
+  "x_groq": {
+   "id": "req_01m7ry9bdkesjbp4w3xw6dzzz8",
+   "seed": 255811121
+  },
+  "service_tier": "on_demand"
+ }
+}

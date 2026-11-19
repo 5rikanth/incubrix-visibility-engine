@@ -1,0 +1,89 @@
+{
+ "meta": {
+  "run_id": "day2",
+  "question_id": "q037",
+  "engine": "groq",
+  "market": "us",
+  "question": "How can I convert text to a video?",
+  "checked_at": "2026-11-19T03:25:06+00:00",
+  "prompt": "How can I convert text to a video?",
+  "location_setting": "none (no web access; model knowledge only; max_tokens=800)",
+  "model": "qwen/qwen3.8-27b"
+ },
+ "normalised": {
+  "location_setting": "none (no web access; model knowledge only; max_tokens=800)",
+  "model": "qwen/qwen3.8-27b",
+  "answer_text": "Converting text to video generally falls into two main categories, depending on what kind of video you want to create:\n\n### 1. Text-to-Text-to-Video (AI Generated Footage)\nThis is where AI creates actual video clips (scenes, characters, landscapes) from a textual prompt.\n- **Tools**: Sora (OpenAI, limited access), Runway Gen-2, Pika Labs, Luma Dream Machine, Kling AI, Haiper.\n- **How it works**: You describe a scene (e.g., “a dog running in the rain at night, cinematic lighting”), and the AI generates a short video clip (usually 4–10 seconds).\n- **Best for**: Creative storytelling, concept previews, social media content, art projects.\n\n### 2. Text-to-Speech + Slideshow/Animation (Explainer or Talking-Head Videos)\nThis is where your text becomes **narration** (audio), and you pair it with visuals (images, stock footage, animations, or an AI avatar).\n- **Tools**:\n  - **InVideo AI**: You type a script or topic, and it automatically generates a full video with stock footage, voiceover, subtitles, and music.\n  - **Synthesia / HeyGen**: Create realistic AI avatars that speak your text. Great for corporate training, presentations, or marketing.\n  - **CapCut / Canva**: More manual but user-friendly. Use the “Text to Speech” feature to generate voiceover, then add your own images/video clips and captions.\n  - **TikTok / Instagram Reels**: Built-in “Text to Speech” features that turn your caption into a narrated audio track, which you can edit with your own visuals.\n\n---\n\n### Step-by-Step Guide (Most Common Use Case: Explainer Video)\n\n1. **Write or Refine Your Script**\n   - Keep sentences short and conversational.\n   - Break it into scenes.\n\n2. **Generate Voiceover**\n   - Use a TTS (Text-to-Speech) tool like ElevenLabs, Murf AI, or built-in tools in CapCut/Canva.\n   - Choose a voice that matches your brand or content tone.\n\n3. **Select or Generate Visuals**\n   - **Option A (Stock Footage)**: Use InVideo, Pexels, or Storyblocks to find royalty-free clips matching your script.\n   - **Option B (AI Images)**: Use Midjourney or DALL·E to generate still images, then animate them slightly (e.g., using Runway or Kapwing).\n   - **Option C (AI Avatars)**: Use Synthesia or HeyGen if you want a consistent presenter.\n\n4. **Edit and Combine**\n   - Use a video editor (CapCut, iMovie, DaVinci Resolve, Adobe Premiere) to align the audio with visuals.\n   - Add subtitles/captions (important for social media where people watch without sound).\n   - Add background music and sound effects.\n\n5. **Export**\n   - Choose the right resolution and format (e.g., 1080p MP4 for YouTube, 9:16 vertical for TikTok/Reels).\n\n---\n\n### Quick Tool Recommendations by Goal\n\n| Goal | Recommended Tools |\n|------|-------------------|\n| **Fully AI-generated cinematic clips** | Runway Gen-2, Pika, Luma Dream Machine |\n| **Explainer/marketing video with stock footage** | InVideo AI, Synthesia |\n| **Social media short (TikTok/Reels/Shorts)** | CapCut, InShot, TikTok’s native TTS |\n| **Professional presentation with AI avatar** | Synthesia, HeyGen",
+  "citations": [],
+  "web_search_used": false,
+  "truncated": true
+ },
+ "score": {
+  "mentioned": false,
+  "cited": false,
+  "google_position": null,
+  "first_mention_rank": null,
+  "competitors": [
+   "Adobe Premiere",
+   "Canva",
+   "CapCut",
+   "DaVinci Resolve",
+   "ElevenLabs",
+   "HeyGen",
+   "InVideo",
+   "Kapwing",
+   "Synthesia"
+  ],
+  "competitors_in_order": [
+   "InVideo",
+   "Synthesia",
+   "HeyGen",
+   "CapCut",
+   "Canva",
+   "ElevenLabs",
+   "Kapwing",
+   "DaVinci Resolve",
+   "Adobe Premiere"
+  ],
+  "competitor_domains": [],
+  "cited_domains": [],
+  "answer_box_present": false,
+  "answer_box_domain": null,
+  "aio_present": false,
+  "aio_source_domains": [],
+  "score": 0
+ },
+ "response": {
+  "id": "chatcmpl-9135ed63-b6cc-4b21-83d4-bfca426ffe34",
+  "object": "chat.completion",
+  "created": 1795058709,
+  "model": "qwen/qwen3.8-27b",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "Converting text to video generally falls into two main categories, depending on what kind of video you want to create:\n\n### 1. Text-to-Text-to-Video (AI Generated Footage)\nThis is where AI creates actual video clips (scenes, characters, landscapes) from a textual prompt.\n- **Tools**: Sora (OpenAI, limited access), Runway Gen-2, Pika Labs, Luma Dream Machine, Kling AI, Haiper.\n- **How it works**: You describe a scene (e.g., “a dog running in the rain at night, cinematic lighting”), and the AI generates a short video clip (usually 4–10 seconds).\n- **Best for**: Creative storytelling, concept previews, social media content, art projects.\n\n### 2. Text-to-Speech + Slideshow/Animation (Explainer or Talking-Head Videos)\nThis is where your text becomes **narration** (audio), and you pair it with visuals (images, stock footage, animations, or an AI avatar).\n- **Tools**:\n  - **InVideo AI**: You type a script or topic, and it automatically generates a full video with stock footage, voiceover, subtitles, and music.\n  - **Synthesia / HeyGen**: Create realistic AI avatars that speak your text. Great for corporate training, presentations, or marketing.\n  - **CapCut / Canva**: More manual but user-friendly. Use the “Text to Speech” feature to generate voiceover, then add your own images/video clips and captions.\n  - **TikTok / Instagram Reels**: Built-in “Text to Speech” features that turn your caption into a narrated audio track, which you can edit with your own visuals.\n\n---\n\n### Step-by-Step Guide (Most Common Use Case: Explainer Video)\n\n1. **Write or Refine Your Script**\n   - Keep sentences short and conversational.\n   - Break it into scenes.\n\n2. **Generate Voiceover**\n   - Use a TTS (Text-to-Speech) tool like ElevenLabs, Murf AI, or built-in tools in CapCut/Canva.\n   - Choose a voice that matches your brand or content tone.\n\n3. **Select or Generate Visuals**\n   - **Option A (Stock Footage)**: Use InVideo, Pexels, or Storyblocks to find royalty-free clips matching your script.\n   - **Option B (AI Images)**: Use Midjourney or DALL·E to generate still images, then animate them slightly (e.g., using Runway or Kapwing).\n   - **Option C (AI Avatars)**: Use Synthesia or HeyGen if you want a consistent presenter.\n\n4. **Edit and Combine**\n   - Use a video editor (CapCut, iMovie, DaVinci Resolve, Adobe Premiere) to align the audio with visuals.\n   - Add subtitles/captions (important for social media where people watch without sound).\n   - Add background music and sound effects.\n\n5. **Export**\n   - Choose the right resolution and format (e.g., 1080p MP4 for YouTube, 9:16 vertical for TikTok/Reels).\n\n---\n\n### Quick Tool Recommendations by Goal\n\n| Goal | Recommended Tools |\n|------|-------------------|\n| **Fully AI-generated cinematic clips** | Runway Gen-2, Pika, Luma Dream Machine |\n| **Explainer/marketing video with stock footage** | InVideo AI, Synthesia |\n| **Social media short (TikTok/Reels/Shorts)** | CapCut, InShot, TikTok’s native TTS |\n| **Professional presentation with AI avatar** | Synthesia, HeyGen"
+    },
+    "logprobs": null,
+    "finish_reason": "length"
+   }
+  ],
+  "usage": {
+   "queue_time": 0.072770261,
+   "prompt_tokens": 21,
+   "prompt_time": 0.001462777,
+   "completion_tokens": 800,
+   "completion_time": 1.556652013,
+   "total_tokens": 821,
+   "total_time": 1.5581147899999999
+  },
+  "usage_breakdown": null,
+  "system_fingerprint": "fp_a1293f40b5",
+  "x_groq": {
+   "id": "req_01m7rxcbene41bezr44jvv3gbe",
+   "seed": 1178444104
+  },
+  "service_tier": "on_demand"
+ }
+}

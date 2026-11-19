@@ -1,0 +1,282 @@
+{
+ "meta": {
+  "run_id": "day1",
+  "question_id": "q076",
+  "engine": "openai",
+  "market": "us",
+  "question": "how to turn on podcast video spotify",
+  "checked_at": "2026-11-18T08:51:45+00:00",
+  "prompt": "how to turn on podcast video spotify",
+  "location_setting": "user_location.country=US, tool_choice=required",
+  "model": "gpt-5-mini-2025-08-07"
+ },
+ "normalised": {
+  "location_setting": "user_location.country=US, tool_choice=required",
+  "model": "gpt-5-mini-2025-08-07",
+  "answer_text": "Short answer — open Spotify’s video controls and enable video for podcasts in Settings.\n\nStep-by-step (mobile: iPhone / Android)\n- Open Spotify and tap your profile picture (top-right).  \n- Tap Settings and privacy → Content and display.  \n- Under Videos and Canvas, switch on the video options you want (this enables video podcasts / other videos on your account). ([support.spotify.com](https://support.spotify.com/gq-en/article/video-settings/))\n\nStep-by-step (web / desktop)\n- Web player: click your profile picture → Settings → under Videos and Canvas switch the video options on. ([support.spotify.com](https://support.spotify.com/gq-en/article/video-settings/))  \n- Desktop app: look in Settings (click your profile picture) / Display or Content & display for the same video toggles. Many desktop episodes also have a per‑episode “Show/Hide video” or “Switch to video” control in the Now Playing panel you can use to reveal the video. ([support.spotify.com](https://support.spotify.com/gq-en/article/video-settings/))\n\nNotes & troubleshooting\n- If you still only hear audio, check Data‑saving / Downloads & streaming for the “Audio‑only streaming (or downloads) for video podcasts” option — if that’s on, video will be suppressed when using mobile data (and downloads only save audio). ([support.spotify.com](https://support.spotify.com/us/article/internet-and-data-usage/))  \n- If videos aren’t appearing after you’ve enabled them: update the app, restart it, clear the Spotify cache or reinstall, and sign out/sign back in. If you’re on a Premium Family plan the plan manager can control members’ video settings. ([support.spotify.com](https://support.spotify.com/gq-en/article/video-settings/))\n\nIf you tell me whether you’re on iPhone, Android, Windows, or the web player I’ll give exact taps/clicks for your device and walk you through it.",
+  "citations": [
+   {
+    "url": "https://support.spotify.com/gq-en/article/video-settings/",
+    "title": "Video settings - Spotify",
+    "domain": "support.spotify.com"
+   },
+   {
+    "url": "https://support.spotify.com/us/article/internet-and-data-usage/",
+    "title": "Internet and data usage - Spotify",
+    "domain": "support.spotify.com"
+   }
+  ],
+  "web_search_used": true
+ },
+ "score": {
+  "mentioned": false,
+  "cited": false,
+  "google_position": null,
+  "first_mention_rank": null,
+  "competitors": [],
+  "competitors_in_order": [],
+  "competitor_domains": [],
+  "cited_domains": [
+   "support.spotify.com"
+  ],
+  "answer_box_present": false,
+  "answer_box_domain": null,
+  "aio_present": false,
+  "aio_source_domains": [],
+  "score": 0
+ },
+ "response": {
+  "id": "resp_00e12261512458d3006afd67222b6887d08791e9d426297115",
+  "object": "response",
+  "created_at": 1794991906,
+  "status": "completed",
+  "access_programs": null,
+  "background": false,
+  "billing": {
+   "payer": "developer"
+  },
+  "completed_at": 1794991934,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "image": {
+   "context_compression": "disabled"
+  },
+  "incomplete_details": null,
+  "input_transformations": [],
+  "instructions": null,
+  "max_output_tokens": null,
+  "max_tool_calls": null,
+  "model": "gpt-5-mini-2025-08-07",
+  "moderation": null,
+  "output": [
+   {
+    "id": "rs_00e12261512458d3006afd67236d4c87d0a825e4c50dd9957c",
+    "type": "reasoning",
+    "content": [],
+    "encrypted_content": "gAAAAABq_WdBinSvp6maCkP_PRLR8P10Mw3757alYgv8yF3oJvu5KkdbFlDs5S74FQDdQRKgLk64bjcVa5zqgTBUET3iDiqDlRuHKVu37h14dX5oK0CzwmbFSNXKA9ofC5Fn4jzvYh7l5nGWce2sdhnqHV3A9cK8IXXQgHzEYZ93tCpdoomICF2GOeA0YpL8KaJY8orcWyklDW5nWe9fjPszrwmFo21MoMMVwpYtOwt9VG9kx7WqnbTzA4t4Qk4JCn61oAP7mjXFgj8Qj_qnjXLgp2WTOEZwyWjHSYsKM5wybWIkT8EeF67CptFI_N0Yrd_HEMnQ5_doYvkWK_SgFHhh3wp_6ZqHmi-MDDqB9SkKz6sONXhNdBePBa8B046n_G2E6bSwfVRHjero7KCijZUmLUNjuRRIVA1BtMXd-F3ocHjKWQHtwSq9dOE3wgW6bH06C-yixYyDsFt0L_JPwvInbLZeSIUl_SxaXRMdIe0b1zWg7RwqtNOGxSEqk3PhMfGubzNWVDoPDhA12PKw4AbLOqUnmQPl_A0o_IWWkYVrvpyqLcj2B0CB3pPe7AWBcsNJEDiZhjxBLxCgLLiRlcCvmH37B9MbYaU-aIXWXtmOO-qvjXUnwRibAN4zsdyt3NQ7TFms1xggcIBd5epmO6pu0HOjcYJ2cZxJ21NlrULQxlwYSKGvRkKB2Y_rBYsOwMAOngJTZfFizAzzWN2tt1tL1mcLA0-FBlalWvVn_U_widaxD-JSB7GgNeZkv9X8PyU4FPHf5VUt3sZdrjHGmvYUuB0AIDiiVmVZ0RS5KW-Cf7rFLJTxfkir6HPFBzFdQ5ADax4tOb9i0jOEhNz_EKz3MHOCylUf6Ia9kZqm_WqGpJEIS5qHm0ZA7Il4uqG805XSB7V9Iud7U8noddjcQilA89-NzCMatM7B4UrP_XMfDNhmCZVotcwg17TvY_zhgLXsGrGj9MCnvHtPD0QA0wYDSUp6jIs1cTghf1GC_9G9cT_tNi7eApHpWu8dVBm70xBXhA-rlaF8dEfTOvQzdiiWgWF_Vnq_N9KPKRvjdhh8F_EEVLK0zJ71vD8buBedy0eDDQOPVUhY3GKUSBn1QUp8Ya1QAXgWCgZZfTWD9O5KKiyw31prUiXSxhmoQTU4KDXZVz_q6OZ6c-JHQzRzQib-rV5BChosjnlUFQSsa9bOfmn5-FdiZJyQhwm_IJn4Ys1TY_c5fMwHt-_8C7OK0qYhYZxSMYSjxUT7BZo95xVVr_MPlj1R8fky59QYQWZP1aQ_cOuI7W_3bAGP4CTd7uDTgG2zB2yrtEmtcBT6KR_N5ehNgW7RtHzaDnoC0Go2fA3Cp5aT3R9_hRUdgo_rSlu5BkDKySKoXB9075GmsNzE3iTOwgMHWSkQMMfgf3Wyvl6IQcbvQR0x-LawVbucKfvM7kebzU29of5vln-jOInYYvYrrLlJOCL-aFmuf9ae3B-I9PRO1TtqE80GQEggPOaiPcOEvM304wDZo_6vYKOrxqB9nK_FR9FBO9McZWooP-1z8lw3HdiGDwLQz-H7AdyD_jNrqCunTzXVMxRIx6OPSBzIaMdrdfVKqMNm7jbZWTwyaBacAx4zH2uJAFeitc-DHGOeSa-_0JUmi5BEWHgl_xsFTgr2Ed_r1oHaHceR-JqS1LqBdraotWVLtsni9O8adDROsEMwCHIkPk1Q3AN4ZmxEzZMdvcG0u2Fvtuokc0xsrmsLmNh4Ez-bNJ_S-xK5b83CIArmDifoYJY7AtVyQpXxRUDskV9UlFXb1iR1Ta8s5aUdnU4330IMUQNCmPNJO3nW65qeb2paUSo5xaKcdpQ5fFig6ujyKNDMsrh0inmpNdIMzmIo7iUMbeTBNtF3PxuRsfQ-VB2Dd7xyQ3dG6NJwuyTGBtLakDYe8M4qrRUnaoRJtiZxtVyBXXQg6-wDkCNBsuBd1LyixlOHROD_e_smZ0PsG4OVW228J8_HZsL8goAM0w0_1k1H-u-m0a0CYw6a17-L9BQ8-1f3mPY8LIeKE_acOYDRO9U-UrHD_aBUIuFNcK6nt1P--nqZgMx39ob4H3sepbC-uCaUR1eHre0el3MpPOcnU8MVRSWb3Q7S4UV5-zEWzFGRhHX794emDADn-bLcwKdX41wiPwjeDDT9mn_xWc4f6xEe0qZECfzqhpbPYe7gxuZNQt0VI3AwU2CEb5Y7cqoP_5SfuBncPbNuS13aQf1069AN7ZivdiAMX-SmBBg-l00Rh8KgREuxgG8AqSakl4mrUa7zHoYof7BshqNigh3oBhu5dH6r3rp5qjSImblda3kcCqDvWBwcyk-yNBXUAdx8O3-NHWEiCImGyIUGzymJLOPcMylPsOZoN2JA2D1C447BLwaC3dqHWLdNVh3P3NdDHqxiZLZF7zAtQx_yRmL_3FQh0aZBTwZBk0WrllTZsMcTwIpGfnR57TWPWi1rvGdUvk8669Y4oojI3_MIThRHGs8kBk7SJ4XxK5EeeleXvxOApenkhvshRQaGk7eB5s9JcwHHuMvi1ZhxqkwsSTblX6g0ZUdStSjhBNtfWLJBbrOfMPLogkzV_A-dLcyzRWESfShhfH0Mxp1VbRd62SZ7l5dhYb5ysF_TNOH8Q_bIzWa3K25C7opJ7oDOVr2vQXIbzXKABf4SN_e7jqbcDErSATqFoZbfGsqwenUGuCqrw7gYN4jmQh0YmaDRl8EddE18WvsN3db32sSrKN5VQTShWTftF159_n-PzusKjGuU9V7HaokioYrBgj1QIqC1ZH6Lo5douKEeIxYD3eIoWNurvw98lg7PRD7O6o2GY5YrspITQlQBNUzYrwSaQC74S5oG_OaXvt27UDN2VrikarvOqQC4lV9PN3zmnez5eYf68TOJNTXrwzG_GS0BeFSCftk24P9JT0bde-CAYzHJaiyFIat40e_ze3Yl1Z56IT4rEKI2RNT4zn_zq4v7ptCl5uhl2oacLvOMWEEZbxeVvzrE1A3X9RpvRhCWxUsSN_IWEqKU_rCv99NLkAImegPscat5HiAKFt_Gk50YoSiBQy-VXO3ACPNvigXEFX5mFe19rH3NnV0mHwBtnHPODwsQ3cpe8PEPJIUc-I96aDMePZI4FtooAQUpytVuMhK6jTgdmY2lslHfx4Ii2REiMiOPxbopihAmHfLctM3UCquRffx7cZ-5eQIqLi2LUdirqDhGsgrCEGxiQK8WeEo8EAnEDZtDoMJ6jvCePoCxogwuX5v1Pnt28rmV3vR-CmGawaJkeHzbbR9VvFDVHmoNHKTDGwFSxNZyl7KlFgv34PY5qEBdvuRXXkOqEy0zzi1hqoAWKhYrcKTcLANEKs-jfsaOv98P5vxNs6T2ALhewqobKt4V2fpskHGJuao7Rxke-HlHHE2SmS3VhvP3f18-k_NiSoPeeBzyLVxx7NXf3uxRn5TOJHvAcJ6gkYFXJty6rWuWexw-TjA9fDuNK_AtITuV3ZcVTTPzu0R_2vugZPR2-fONu0oowZxlIRf6WtDJkwLloRLezA8y5zMna7DDtizlTtBXHZIPgd0RjCOqb-cuaNbpI5KDzb_bkYXhZPUeOeZatH8o4wuOLXqysWXK1XCb46WT3w_fDnN2_FWRQcxBvOEsOw4l3bgssrdGB-GB-mBjuteE4YPfEXOU2wT3s7LjYXm7UxQmG73oBnmpD-FiRso89JDn8Fcl--UVZkzU5TNrGCzT00ehvtQC_GhmCYnfChMhgr8kixMqQC0I9I-fvtmQuxkNVgL7pmAyNhEXzNDW_hivi5HEXhDn9eNG3B9yYpEoU-Yfzct53nNDuMUyj4LlIyjZ6Yd_JS1zXyUQ0LUOyzkxHt3PEolzHJ625GtswL-qyyhrKLHKyzOvVfGS6D1QkQMgFiqhbLpwy1KHxukv5IB7-EE9LgHg7HzQANWtuVK4piiYkP02kUdf-MSfGEA=",
+    "summary": []
+   },
+   {
+    "id": "ws_00e12261512458d3006afd6724f0cc87d0a0113efdc8028d3a",
+    "type": "web_search_call",
+    "status": "completed",
+    "action": {
+     "type": "search",
+     "queries": [
+      "how to enable video podcasts on Spotify mobile iPhone Android",
+      "turn on video podcasts Spotify desktop app",
+      "Spotify video podcasts how to play video podcasts settings enable 2026"
+     ],
+     "query": "how to enable video podcasts on Spotify mobile iPhone Android"
+    }
+   },
+   {
+    "id": "rs_00e12261512458d3006afd67271bd087d0a9e10c5b80e9fd4f",
+    "type": "reasoning",
+    "content": [],
+    "encrypted_content": "gAAAAABq_WdBFrp75WBKQfE7Ua2VYbpT1fVgJp90rL5mEyee0CcPKiBIg9zGUX_Dj-gpKff6P-t8vl5DzLZnaMEIfSMeboyvjEttyvHA96PI7_ESdduZ9XyHtw8j-fvldF0j3wFlKF6HLddLl2VmzyGQQya7h_0TGveXIM77YeRLudwi-Q74g82g0U7BUqtHg3H8HZhFe6HP-3lw6awSmf7-ibBYCaaZn0gIy5YiaNREqjXvgqpgPF41iReK-zNiLEbVHLzwHXg8H3DWOHQYpimXGxz_3OI97aj6IbMMSWJiKI6ugcG2wADZTkmvgFBHifdQlcLH9xfYzO9z6ef9yc_S9bYaEdKJARTVlqO31uw6tTIZjAwmni0cc9JmcrWXyf2dpPVs8fZndW9CrgPPblZxSOJeIcWlIyupuOJsaSvHmbiGw6RpKSk_AjACPXnZE8qN9vxyc0Vo3HANzx-vinfQk0SFhU607PushnJE-W5xQHGiW70TJJj7RfXaikolXZDJRaQSyGRFuIViDcaCXMtCKj7yRS0UAJuCjz4xPfTluB8TMEdKtv9N5-3b7THddVSOs2nggWGLwQsfMRwA6I7btPI7z5LHNLUpBKtYug_Ew7bVKXBDDlk7G-g1Br1959xmV70lTRKYgfDXZ3DmUIo1RnBJ2H8zQg0nKmaosUM4Y36mdykCYvEvaOK3HjUkK74tnZesW4UzgEkLXEgMk0cGCz1lL2MexEbA1gbnXSZY_a7dMEWtCLXa4xBVwsgXlkjYGiSVztHMpT_C0HmHBRb0GOEEBjPdbZiJJ3Ko8og73CZ5n8mYM44ygLvLf4Tl1gVX0RpyV5ueM3S1WqUTBMZdbF5PuZqGt3O1thLr_YzGYLPdmaG78-fUoEB6gfuLrZwaeAdpQc09tNB9XkdYiv3jgT_Af6QYTNgFvlytEBBozUFQxbtxhV9FjE7-Zea7W8HoBog0HXi7Y5JLo7yB-nwq2wFyQm1Qbtkqb1SohZpZVEQklmNdC92VbvLLamyTxBE-jTtcwjPOKLdE4JTxSVPSb_u-RyxeWG_ZJ7s6fPHg0JdCUMohBDeBae6IEI97XRgGs_-JPAGr4ABsz5F5-QcC_TRVencrC4Uxzbi-QJ9xJUYJllOB9yvIUm6IRlgeLLQbNvl1KPxNBsQCOixcKmnTXV02U3rVkFuUQ2MmMdEFwEe63a8j4R_yM8l6w9ufgTpEdu1b4xcrgjZjYLw8jnginR2uWkU2nx_GAIeuzg7afbhDBlFiNFTSByhaAXN4V6_0ygrevvukc0XNLkQOY-J71s2mB3WThIV_9zteHckOYzn0CQkrfB8aTtXxP_JJRdb5Fj2SD6AgXbxO8o31ticAsRLW1XhHFv2Etriq40-5Vfz-TWAMwoPq95J9CqiSWayff1XD2SbRnLeRDgI9viqOuNPXuzPS76yOM2Y5EQWDrJb5Qt-Sh6bNFDCIlttGjmbYwV2REdfiGt71g54o7S4AVhA7WSwtcgCf8aQFvbPybmQNGp7sCzzDS38fBxLwzq8KC6e1zeIRbF4ar_OeASFiOfR5AAlN8CnQaVlaMo46diyZnthLzjHw_epk95P7flkcbUkSQZOARnD0bo2tZE2tV5aB5-Qeo4hwysaXUvGRoAcfVc4CAPcRI-UM7L-drZhqqRoKhM_KuOJ3G2EnhZo9ehSW-08dDYhcaCufo2Gz4I_0CP_jmPlKnvHvchAKb3paIvt_QCRin1IdBX9GFBbaIwrNziw8f0jtNMd19y4Qhq1p338yMBtG8n-jdgXeaICe4YyVfAm3w5ZwfPTxs_BXwqIPy0fzmXGtTEyW7bgGnp45xYuC0AQOhwlH3c-zPB06i7XkUQIjd2DGBneFHz6-Wdll-pv4wXJcpShKNaq82zcgoUg_sGfsMqDTTmopisJu_vCH40BXJthKePY78ZA6eAY-WFYXDQEHKaWEZqd2NZK5Ghlq4sA-_KZcLOuu3Bk1hqBdOL-2BitKDWSoRLV7C54YXlM_h5uD2H9lwykNtR9z6gm0n7hDJG5UdasPFxOnhTZkBjDkzLptNyU2lKUQDcXSKmrCHdeEe0qruRd-8ts_0l6VPNJbsRd2VIXRM7Yn5QGUkYKAnACpwcakwDmHSRw5UbaQ-MM-kWkgsmMOFcv3k3WhFtsBUpEzY2HC9PTardys-OnhxdkzmPDKsK4hG5VqJB9LjYnGKu9wrRhMwAfE-G880E5lWBHjhW6la4kVLvEgGdzeXnEm2SMgus1u5_TvCYkMC-F9wVXfmLfn3aO1oSEVceGrHsLHcVcoFRlqPo7_Hu6UO3B_xMeAYkV9xucl8N3IY_Z6uVAP07QFu2ewcznj9nCpO0rZ3fDeDzTJAQ20UjUPdlYgRnOsft2u-FNO_DfbvUKfq5ReDWmgs-N_DUH9psJptK2KPxQFsksKUPaUIE0D5BXESFsCWWenku5gX2aq1o7r3hN0Ym7ehoLY1INnPtmqkwJMYdtbVzw78jQ0Ku8F2w64vShTrggdK3OqTB4TOe2W19jazGHixGoco7J-Y0nkntu2PmjqezozZzG7tdRh-AmE-FPB3PSc4NcxDzmyL8U680LMhBxbayLnvrdPv4SjPRzyI5YNMbKISnrVwiok4UmANGuRQQyAHj3_CmbyMi8l2AbIcH8KwE7_AKnDZ8c_4rha2gVKroE5atTqCtrvzw1N3RjITDLlWAc9AjJVjb0QesLx9z74zNH40WLd7NWB8rIM10nSu5kavnZ_nbYfg4j7BVoDFSOKnRPfswY4v7i0KnVKM6m4iJkjYRhypmpbaVFnFW3SsavnNKKPezt8Wv7uJcXdo38r3PWGypik_ufJngttwHQs8SCFJbworCYf00TeRBLmNjOT2kA7oG_DZS9myeEfuisql3fdYuMhAzZ-0fXbSPLlR_s0Xun4RKw-1nXIBqdSzE3qWadvdN48i9Eo4LrJ7YdtAY-uRL07T8bcu136f4xOUqaiZ_qvj7apurDtRJwTtUpNeSxROM2kzNq9-T8mTL-4-YhKpP6p0UUp5uRQdt67fo2cLxb7iXjfwGVBOl9uoUDAgRO5HOegM_Uwt06MOrtRKM7trjnyeOuMVSgm34aTbKMwXjPInndTrHS2aASfKJUfs4MDhHqMSYZ2S_nkdy0D7QQp0vkuyRpif3iFq3468v7eV97dD4Gy5lTymOfnJMjHniGfpLtZFA8Qqm9oZxYmgTxmN16k4SmRxiBcfIUmPf5AJ6D4sIdS6HVe7N-QqGdWe64z6wIvt1xYjR3NBzjSmJZrY28t6R1-YgF9N5Fsqn_zo-LE63puwhLYpHd3KnH08aIgAcP_ra7lPNm3KsoQHblZV99aiXvRd1wtdXy2_o5M8kfO7Degnhx5SymOVh8ytSUFWkasgdQ_x83R9Zgsq8CsGa9LjaCQAj__rtI4YypxCf15FkVzyS2Zc9O1B9rukFfQMuwna1eoBJ5-EqE3AhuRrSabP5bClXgUeVA6Mccsaogn7XZoyOVf5Sh1SvtJZW6ZCw3zAr0LvVhR4w7JM9JkKNKcArgDYnT6j1tEjWHSh7-kBmazwNbcXY2r8AYSlMTGasSBh9JiCzAf8EsWk4nnFOUpr_PpHgBw5GdY2OVWQXbwRB1ATNAQ7Cur5FUxWqM37HJ4y1Uo1wf4Uw082XFUijeeYg==",
+    "summary": []
+   },
+   {
+    "id": "ws_00e12261512458d3006afd67285d7087d0a9dbb7b96030baf8",
+    "type": "web_search_call",
+    "status": "completed",
+    "action": {
+     "type": "open_page",
+     "url": "https://support.spotify.com/gq-en/article/video-settings/"
+    }
+   },
+   {
+    "id": "rs_00e12261512458d3006afd67295f0887d0b26a5cfadc69985d",
+    "type": "reasoning",
+    "content": [],
+    "encrypted_content": "gAAAAABq_WdBKMXflwvP9pK1UFQTtVsQhCuBw3KTVM3COq9Ft9UFPcBElnVGuUQChCGfdGgL2nA0G63QefO7kFRc_qdey_FwBqPNK7fnw2auldcv81SAVoPCgefyVlz_qIbIGlpWZIXF4YmsTJewKZa8vb2UaGl2_J8vD76rEk7Zu6uMj3-lHfmh7QtVaVt_MiapDkez-3paeVTP1zmw47j-ACDemRFVuKq6N3kp-qEx0ApA9Z8APqO2xVlFdnrxAu8VzSC3tysXMfMHMVulgKO5MefiS295vSlsN4ibSTtJC5cNUFhssKrjn9gZksE5JaDIAhiSiQ_4yi2fIVoks38ESM94yGDhHDJc6J6PKxUXl7RkvaBJlgNFOaLhAl0PRzTK_tYTfwU4DfwSi33b7RiUYmE_mmoEYlXitNZyKR4M3pwxPx3mYwNlb8ADaQ4G7q5xKVCPUlrE3gS_hXMM_MT6dc4bGxvWgHdSPs6mfA2KmQiFbO9fvhIrZnRo0bzb7rdEuGhpMuQgzMu0sHIkOMLILfh_WtAGaEQ4n_0p_ekHvmF1tVFNKvZclLGonbvE0exdz7W_gZZlR4HRt3vqCIaVZ2rqIFAAuyxaNm-L1rLnqOrGnx-CfQixgKm8ECGuIJvkkbULDQQH5HIs3D3TC_vbhsMv_7SoxIcK4b6kuMR5VG51cMSWQxBPevCbuLDd0heiSR1l7D1fGOO9YXh4IdKLE7JWjGUuao8Ua2YhintTtMJd_zN3MqFkGFWe53Kyp0mlYHXQfeJMVXo4Zd2KBTO1mF4Oz4gGufHmHwoiol7Ll4hQt-3VxNAbMJVtk4zmQKtPGqoVvvCAnMp-qOtJjV0zlvuL-MeKkzWeIz9q9YIUmBSW1Z5kpsCpQ-3JhYblO4QXA-o8DB1ZMSeSlqi0ckwsENmydrVaOguryvTzy7D6j3-8_4Eg2Myh8ErU9lic3e6ESR6RPfDig3J7daKKdf7NTXULKAyaorkEaoLEQuph3fyY4aXhYACUjdtfPUAcW1Ur7HFdkI1zaMPt6Jil1cGAIb4dTkghBdOcqA7xPe5vjqZgufRDZw4pavxMdqIZNHxPYHqay3QgPY-7rTOMJvrHD0xyKWX7fkHYfIcpGzLtHVTgHzH6eM4E1OOeevrevO4B02VnXvI_XE_n5Vtq3CHXMabwW6i0_xfHNojR5OTh5hXF3PSXuqnDlUrrUSI4nHU-qbN8Y7FvVsUoGJaEd-VXFfyEgWcYcuE9-6y3YS0jgKRdC1cZ9b6hicjQF1xER3VP93BdwXG8GWlmTDD0ctLgyn1-o_5VeJjfCVV3iSkOs2NHAJN3q677Oe9_bkb0aMTCOOs7VOaN_L_JrKpgsKjZiE1gbWBpOXdnrlg8cHqGwruXsouk5srUU0Vp1CxCtqlX-wS9zH84NQ9ghVIVLVEKm8PhnbEo-JQUQuSa5L8tMzUf0_3PvJKHHLnXmul0T4wNHnTo7rMCZX9AHEarrPiXpNf_dIPLsoiTIQcJSog9DIYnWPnLIQS41CQyuprRelv3njR7g31zxc3YiC7PNfhXRgVJ960fiPro-8BIcUOFDyOacZfLlzClEwY5fQt8IraUdNIVQvhqx60gFRV2MjOMFKWrGYqvizdVhyMUECBfWTYTWKW6z3IUYAhLJiH_7FnMzVyWH0n0eYaOsOm0H6Tw3EKiBhx0poOOxS5KPFI8u8_uNKnOFUvg9JrLb2NlQd_xc-Q4wrWiD2CuQUUnrmH_x_PQxZDAUDKNb3b1mISi40UgASOGXsbTRn7qlaurLTK1NGXMx7rQLAX_XtHt1PuCgXdMz1YS0pqzttx3qyUsMHniHaBlZsElLr6vQ0ovdl5TsXpIEEfCu-kQ9aQExKHLFDN1TRkQ-yrWw1kXVYwdAEk5_r59DeKQbFzcoMzDD4gcNUXXXNH3kzomNvkOicNt-l0aJskXL7fBeJv-lBFspD6iFWkiwIm-LnoNw1yR6QBdoQty11_UAxJOs1HQNnSGwXJuQL8BSGXyWLQShRPnsNKTq6bMnF_pUthLLeKpOekd5zb5BBsyUX1PlJOh3PvKUcpYlAo1DvfT9adrzhPNf7aVQArEN_izQ7qvSKLSG4sdq9zl6yb2MIQN2BtgZJvXgpBRo_wH5G9r0dSA3sK_otT4G3OeccUxOVw2oxqQHHk1kpxRnCrok-k7DGspk0hOGY2f1lPqc3J10tBTXp_B4rsTHFrruXH3AYYGnBwRXLfrc6VQHdmK1yt5zne1o25PTJkPMGE3YR7GR1XIKZi4u3xUhGc6fAmCfvC44oQHSejcjknhNPp0_uWeFPaawjDo5CJJ6q5oFekyQYSnjQeHtd8EZc5ETJ6CNO0yUfeu3q9kDJv-qsJKGVK-in5fU_Z_sLfHNF0MMvqYCrB-p7f-uEtD5lnxiy1_reHznP7IeANqT7-DBTo_7GuAx5GC1askQsT6CIoPDwtBmMkCEusU7PdwbQA6zesYA1Y7CnQBItMVfJ1aM-EGUtelpsFqmAO-W7n-gu1knQpSmgYIi9dJyGXkCMSD9MjKoxy5jhuE63IY4noa45Aa670HcRtbqHviJBxUWcSiNJJYzpOjU1pC6usn19Pn99AOadArIyuSJxBy4iETD1rVg0KOYsKGGA3XKtvgYPRdRbmSfNT29Ao2ngmz8jNa53szfl2-XT1Q_pjGiIdKxRJ87x8wyN3Y3342yJ9mnmu92-VaFkNYGxfhd77DGjkyjRR48nF_IIVO-2e4p35nayPX5FPw9i0F9VvGPQ94DubgS7OjnaKELIjHy5B_zzn83RIltSOoF2hVRB1WzDmm0h-xwOm0o95W07igvDqST6G_TqC_gG2MF2BIzy9qKrRMwi1rMyzCq9gRDFf3iqIkrRfcxLBzrMByTEt878_WnF9RVHSmIq_fdDP23C429BccknGEi4hgSp9MlKpqdyUtfIFN6as4SH965Nd72kgMfCujpri2qxitRxv9Obo9oUtGYWXqCU5xpULjLN3ucxF9DJY-vrSvP-7g40QezCKVHZzlxReK-qOQQn8ejohkWNAKU3ZdvsqjFuHGWrXl_05EbGSlbWpWl00Otge4tBb5Psx6Z0F2ZnvVVwv47iYyj4Fn_6BMCsYto-SZOLs2sVozh-G4r0BRVQqlX6XwF6wKaDawQ3Ih8xd0tFDBrW8Zhq1jzHaAvxDwlXHCyX93oOY8b6PtqJVm5OiLYN_PY3AiMj9uEvWI4nq-1XiWHcLAYlhwl78v7ObFVxoka0RBgzs993Jhf6b4lm2Oc78anF3uIFdw7AtizM1fEC2xg987e5aANKcUnL_fYF_DyxPxqjKNqeTvu1ZaJc-05R4koqSESVxcDY3vDOeyuceofi0x2JNqZtiLWsgAKCQC30I4iuUZQIidIrfI4TtBCj9mS7Q6wlivLqniZzyPXN9N4MAsc3tYPJ2mJ0-bTmpjqdkILYoq9zTqt_ZQd235TOFNrQLAD8C0RpuPdXBAJxQbVSpd8GgKSgQQA0WV-0PYbNVKzAu3SWkbHPH_33FXqH9_SFqicm7fhFFq_foHpdMYgzE0vTDhZwXoA2qWGasLxuR3Q8h-ENWwrBbKRzEp_EHhDW3tjSot4cRNKqGtEPGp5cDO8BTWQxudhg7VfI4Kcyqpn8ScwRREfnfpSo2idzZ1u4sM0SesGW8AhRa09gb6elFaPBTMuFwAJja_qi4YB7GXRypgZI8vxY_-Eus-gDx2r2EE7Imd0yD-IbEY7_pZMagh7R8T4oNX2VWlaKky9wX8Huyuq93I6cygHr2h2RyYr5K9Ha-6vTz4zkz0Yess0vjiDveK5YqdhuVPs5hHIESefy0h6XORuq4HUud15eNtJXLx3nrrQhif3gsHxMF44YK3PojOQkQ19VDMaekr2EqC9uCr6kTlSSqnx95f_xwphzfF_rTEYZvRS_M0FiCCXHt38PJ4VYk6z9qe-7ltT5lGVqIHoLviYaba6v3jA4W9obz0wD7ONxC4YLcl1PhbEvIsFvKkpA20cyBg0Z3yWlMNsLJfTgrKpsPlWenZAD_ifh7-MX-MtQEN0GEFG6F3I_4np2--GUcFmm9iM00uZp3Y4ntXFMTSTFghoKYcIq8EYeQGjYrqrtZNUB5f2PlfL2baI81TuBucEWLjDaRbf7vuS1f69XRipUX1J1NJU7oVjEWjOhAvqUwEwKhblWP7AfsiB3ArAWaNU1tQq9GUKW3QET3yvvBkKT1H_kEeSf4vBty-_M_NtUPzZKeYVlmiJR0aJMhaf8CPsIWpKHPP01KZEEAQsMXHfpZQpvtpi_q792XyVAhtLvIL5KdsLQ0AamkkOjlEoqEgOW1ymwWUVy5z4ZXv-9M8GlovG51DJxU3XbG_fasz0pKjzxSTAMymiaCsfBDz61P8jzhUI0LyKV4bEXBMS3SDt5gaCXhAlnwWrzz9zOyZa0HltdSo7LK-twPNKhdGd9Ek009cLcdJ8qTkkewEOElomh9mOVo6WOW0WB3hvuQ0GNcGpigYDED-wP8wMx7Ljx_TPGuyjSEbZ_07UujEkFTEfqd-o2lCCzW_qwNVXv7Ar6df_N-4ZUW3PgiMSsXj8GXBVZrAwAaLbK5PbJcBnaaojWTaZvkU2mOFC-lWJIIA4C-l391EOz_64C1atX-vWCfzOxQGJxBTyHMcaT1PtsTDLsuoDqcVNu3YsdmNR9mm2is4_ofUZk31TVmiQ3j-DqqUvO8nmGytIFblxW__M6014bSozgWS-GuqHDhUrFg7NsXfxCPNp4bgrdmI1Byqmrs-iH4_YVlxjR8mtTEBTUSI5C1A-4PGgkLCqAV8VJ4KEOYhYwSWlU16y7C0pdkWV_8WpJwNNek-SugUtRwbbf80SKt1nyQrUeXvMbuA--SV1X688XYnhBRIdeNRStEeXKrDCZs9B63NtdyMsA9Dhtnra8MGEKtm139hiWS39SzWoy2dzcklZn1eZxNUghrMIbBID_2pYZnslP8b52jKRMTNyk03q26xVusIQ5FHe2cLJ15BTubNaUMgxmiEHCqbl3UKwnhJRJEY8msJVE9rSgeUtga1pXKSI2ksX6Zb2PdRK5M4lRnwjF18Oh-GkSrsxHY-k1t_7pCSMG5QPQk3qksMYsm_7LxkMNLIznAN8mDbfGgln6gQJzpnMCAZCZnMt5iO2YL5R5DOjx4GI175jA24Mm7z3Z6Cr7gF-nfB-TGSJVM9FBf-J4lU_Qfi06X7c3Px6bOOoNPmqNF8KuPmBZqsYnoGnt_m6xApLzyalj1hqSsL8oS2hxrLR497pQk1wcZQoXok3Tr6eUbgxdSBKRh1T7-MmQZx3cxSqrMq6dRRuPf3_8_0S8KY9Tw127avb4nwKdacWMjVYkMBj-mhDyype8hW2rKu1LryKzBpihtKwvh2--yggt7RePVaQ_lUOvU0f5Upce8toq0o93UJNCP_EM3RCNDmuVcoD6OccWoKg-Qs_hVzCi-TkJvaxKRSpA1H8WHAaYzfBejbsbYrAqXSvr1LA30AqNHzkqCG2ncHHbh-odU00_gw5cdp6TkDpKznkTq-O2h0ssem5p2YhXT9neHBCEsfWYAetHZ0-6-Gi5-_Zjzp8-tLwF-ikALfOmocMDS090eN7AHP-8DmKCPPI2CnFkjYFMIjE9IMJyv-KBTJEtlW-pCDaW4vsznQzoja18Q0995zpGU-r2fPEaqiNoaC7Eiz_JZxcCMxFg35b0CCOxZKKGmlXSPLU6F0NmmGqKpxU6g0e2LJm-_QW6UFMF-vG3NroIunpVe7yaAB0Q==",
+    "summary": []
+   },
+   {
+    "id": "ws_00e12261512458d3006afd672c8ac087d093fe8cf68abbd242",
+    "type": "web_search_call",
+    "status": "completed",
+    "action": {
+     "type": "search",
+     "queries": [
+      "Audio-only streaming for video podcasts Spotify setting \"audio-only streaming for video podcasts\"",
+      "Spotify 'Audio-only streaming' video podcasts setting mobile"
+     ],
+     "query": "Audio-only streaming for video podcasts Spotify setting \"audio-only streaming for video podcasts\""
+    }
+   },
+   {
+    "id": "rs_00e12261512458d3006afd672ed63c87d099f0de76b0d7f065",
+    "type": "reasoning",
+    "content": [],
+    "encrypted_content": "gAAAAABq_WdBHfHxduSnIWyw4aUH6X33WjATkc2grdHogLMVlDJfk9sc0yKgBoNyPVXpIKviiv7Yvu7RYGWZ012jUBamPf6PUTbCdThjMzMGdpZvgiWeruPTKF4oXgoWbwCUmfvM9YWd1ZKaDFs_JZDqGQlFq7b_2udKMZFLiVFE9r0STJV1iKp_gI6Dueu3R9nQfFO8Rs3o1BadlkdRxqQO1dRMzBtZ9SXSdHhkD9zJdKp5IF3Fwl6qfEqkDXjSjFv5zVxf7vtedbrAPWMbf_gwR9A06n4v41hTA-2YpnXPrRWVJr44d3rQ3Efu3Y1lj7UTx4USYbNyR2C4RS1eLDuBye7CWpQKv2O3tfQzBoNcdeeLFzMJI-bUZXm5TZ_1qyldY5Z1H3C3Yia5mWHu1An0XD1nQJLNnq_wpMa5j9dCc9XmRjZBKLQjJC0vrNscaLmLBPhoT-8bD6MXLIDE5gyxn3wmv80fg0zRgBiFcrQMoQmYSDuwpxtguUoSsm3kHR1zXE8YCvY2bK2oTfIIjwSx0d7cx7WfNTlp0rImAjxol59C6zmnHzj7cFQJMlvhzP3H7wVyR8H9wKdpX3YiFSAlhVFPCEkbeipUsXadllyjLulHyPZbk9xNxixzGKq7rihUwBauFn17Cv0bj2LyTIAQKcxOHnyEFZ-taIVGoGcEOVo5gybRU4AWPKaxPEU-oK_9CidbrMz-zAvOTewoowoG-UzGxwVEmQffwMGYxLL4X4WcnxNtitIW5v98QEt0pziZUxCvDyXH1Fnr2bnDdEDzrLAb4ZfT3Y9cdXXldY6Grpmp5rTXaiivlU1CChsBWZF_xiw0jCZ4RbrHlEQBu0KAtg_c_i48gx1I-xKSa9c4IxNtJ0SxEIP9dYNuSVRHPMvLgJ4jyixMdqxgs9oy3f43zHK7-q0QbqsgQy3p6Env2z_edDh0f7dO65lvuJgMjc7uItr0bZzOO4pyPS9iOssZo5sM_bs15xGNMu86qgPVMrKq5xwf3a0JdEZxopUTRocWUT9wGYsTMfXdBxEYHYqsH_L7pzO6e-fWENYNWPI6eM_tBo6DQip-J5Z2afhMgFA65hWlKK-vYfpRbMoIE7vA2namtMkL3RLzymlofia873I3W-UujR2Qtm5uUASIM0F9_wNFI_ALPSHSUDa3NC8dbWwRHcWwoZvv-2UEcl9kFtGhqPGQthyFExkifUTNy4JpyaFMJnsZXWgWheqA_cKlZpIhsrKn2en8mYyGuR8vDH0unmzwzmnB7Gh2xzglEoObemT1go3kKxOwX5VemluoyJPctAanLIQZeFGqzHFWdZobOmS-4GFHtqskv1yN0u9UuVjDSLn_AykXSzbtaN0xlxbmkDDodXwi3u65lRT8Whkxeuf6PrNxYbeYbbusZmM9jnJ8er6zmC_zkpqmDbihfJZGMfsmaoIstS_dmnBUOdVfzQn3W9XwwHRwdxpB5KqzAM1Lhipge36Hx-0k9deAEhaooOVBeSQNAGVepxpDKObroWSfwjtep8Hv8wnz-WQGWITXWN7GBcW-WD032cXrHl8TY4XZSAO6Vie5NTQe-x9V4fNiTYKB_fhaBQyRXdPdNHBBNfA1wodObn2_C1Q2EO5OJ_FiJbxDU8k9_tbC6-93kuFYk3tU737qU3LnKbOnM_16DILmY8DhAqiA6YJd_2pSZ9-9VV1iTxB4hDcpA97yOqKrR4MTLBfrs-1sY6bvAcVxlhiJvHVtG6YnZTNaM_vZHvkrpF1I2jtEa4iBl1spG9QdEG0MASZ5zSaXoXnRfQQEmtyhLqeT1hH3slm29Ngh5OebTYHo2zlOvG97Lm5RbDrACASmjv6bqIPgT2BUcjDROTHYyI7ryerx0ZBlyZSZgD_SMzSSoQ6kgheAmLNoXOutQ0ab0t_jFetKkVqhbPIt-G4KsDpZmd8Awv0r287QbAk87ws5t-7orN60cHEqW_HJ_vPoaGfYQ36ID2i2naISPGhmStpAoFCFF5VYZ00XcPsfA-2NZK1TDvcPk9lkXoHUtw1TCqzIptHVRZo5RC7zSThLZJqkMJXc5qbMBgtZF08UJENyrrvsH6RpR8JfN-n1jmeuUrj4_gEwtfxfFII9M7L51xxfAXx8lNxY2K_V3fvZzhP0tjdGmmB_KLk4sjeKJRWZvsEBCfsYyuit0CNGfHCLCyJJkroJudkKpccLyhXsKNeG7bfLOpj8PipsAJx06IfNsagnIJzN4xO4gdIt6B28uIAkOJQeqr29y2tx7dkQsEAufFoCbLnWCe5EqliNT3gORNI_3Mlsmy2m7a3NbdJFP4jD9Q0fXUnBQtjBibLN0E4hfQrWMM-FfvvsRB5QONgJ8K6xecWDctMi07_b-e2PnzM9W6OM4NKwRSJumwSIulpYq7bXCsOk2qBuarQrmsY5NqNB5jDN1LjmYBOyu9YmpWxULCe7sBY_ESeYD39igKFwOMkaruyQlajj1H-9-oDGIjtMHZaDqkXeN9LuwoqStIAzZy9-mMW8OhNiq8s7sJ_LDyOg-cKEDfwpqKVyXwJnMlz5kbA2eXUOsBnARpJ9P6a9RrMSkKKNeosJsRl3V5XoVw_JckpTryE6wLEoQrJlVN5eXZ6j8Ar0_96qTURVdVhoyZ_1ShzmXogsfNRCDZWfM5Fo5ToRWb7Kr995Gg4=",
+    "summary": []
+   },
+   {
+    "id": "ws_00e12261512458d3006afd672f62c487d0b68f10ff0f1e9118",
+    "type": "web_search_call",
+    "status": "completed",
+    "action": {
+     "type": "open_page",
+     "url": "https://support.spotify.com/us/article/internet-and-data-usage/"
+    }
+   },
+   {
+    "id": "rs_00e12261512458d3006afd673085d487d0bea7feeb8c71a830",
+    "type": "reasoning",
+    "content": [],
+    "encrypted_content": "gAAAAABq_WdBa74GlBLxZ83VeWKiccQR1qS7qMGLXgtGO8HWSp1ck6tvI48QmlzoRUJ-ixHBqDQLaH8p3CbJpbyDecs7Dc41TcH1zmsHHy2Il3FrleqLexERmlQIlo-2CwZHPUSqUn2ZvLqxcA92mR1fgD99ZxqGgE7CBDiarFPhbpLkRby-b3NBAwPHmuiaYbnYXWyxTJj6fdRe55hcW4MLExe7KqvLVItMuElJqPL85pFDmRDzottCS9GEnyRrZG12LbG9Lj8618qATjNuujldySDnzAp0IiTNK6VjIgEifuQmmcTYwHlYrfR7E9YvwYv42KmatGJ0gYU7CjDYJrdo2R81PdmoMg9BCH0VQC7SPkkhayHdPqidccK58C2tsppf8NHrRYEHRD1fTcRzjkVsvcFZq_QLdNkfqJQ1qf-QOwZFNptcWW3qwd8TtXkn0mT2RX-XAUS0HS-hjxS6w6YRchYMwaQrtNlgpyg9nS1fnkpAXpWzYPAdhq46Ox1ZxY8FJRrrGwdp1SVYBLGs0vWSoRX3kfnabz1sj3Wb8AbMvSSw-zkqvQEj4s6kPS1XM0IRJKSPBmDrEu1cw0Pq6YzAUFkoLVsTQFU8PXJ-CvUWx1zMw-8kw_kC6rDt3FES3c3Hap5QZxCQ737gOW11NaFfwARgDHO_pEAVAJYVsh-T-xAVMq8K1LXcG_E63Nc7i5MMwVstg1Dn25YRBzigvkKMhjNPe26kb7QaDoqUWiU-1NIVJxW11fn5ZMDgSpb1XVSYbPaNeyycyaNj_UknOdGuwOFed_jz4fF3LojUM6d42IBVySMECEPSKQtNzoYyAKh7UMgpojDheNRlTpW-sNBehTYGLhcC6OGkOPVImJqCcx1-czjmsv5MYY-MpMYDvSdO8Z66dwPDM-k_pHa7GtwhCuwLGft0yFgpPq6iJbuLoBfOlctebwzY74Pc0N9Dx0XwArxiXz3In46bHi8vUJnpxLQZouQObh3JQrYvBLNDM3Q9WCN0yXDNgToJgZ6YJSR5L3HcnjfV-gAEuANTJ2iWt1xtoVilyxuuAXCf5Kmdgo94_6CJn8JxPH73vs5iA7Ra_cTYCjiX1k4kCLvPedR7wQnTqKt8kebiI-0xGE4nT_aK_koFM1A_UbFOXgeXokHD7RoGvqpZIF7t6pJI4n0zq5_GQgDRGzBygJNid6NYzL07jgQHq7ziLExLITr-lh4Clf4u1gXdmnGfnnHTn2Q-_HFz2y3t1qicuEqP06EdJkGuUbneqF7mjhLLrM_kZyuA5Jn_iP97ADQdXRY6PL-7RmImFvD_MvQu1gPUPtASwiYalSzXZKwZ8YJTzQc3PFASJYECuAoCTu_1kjLgVQOhi1k_0WoYntBXzkKYnGgITdvzR8KN-eBq7g6_V5KClW_7rZfffYkCJS2SqulIX_JvVhnU0BvZMekX0cbXk3CjLc8Wpb-IIiAQq-fTb1o6WeGQGjrr-cnMjOhn0QFxm-E3RyTalf0IZsCRMZ83PmFjm-K42NeYinme00J1ZmcLc7JlpSmiLtuYoqZrg2K5kGSsyKD0M525IgdQUHGIowSx0SsyJ1YchUYyRhztzn8I1qIkTiX4gFGwq4BkGs1IaZJpIXoP-qhn98sa4SaCh58DVub_GvioX8dtyD_yOeSJVIDEJifIdwRGt8Y0Gt5Of5XToD6c3FT109OIkJqJThT9GgsGGI6EybcHU10187GKeQBVpgmiY7BbqmylgnCTuuF8dUpfN0Vkuz9DuEWsGJArD6XFAFRKah-aXjUEh-YJof6TGgAdj7MxGnYrkemCn7C8uuoF9zso93dROfP8MOfg9q84SnUzEbi6yVRUo90wUNmiGZ7NyuEdmjRCEPWSAA-uwRJ_2uOSLgGtQyCCnzI78Pf4h76-06o9wOnqAPF4nWbvDCczhrO4I3VmT75B_kaICjjyjZhH0SMvx6yfetlM6STPNB4AvuXYXhXcQuD6GthbweH3zdRcAz4fO1AvRECWJBj2D5DbXXsBECMZ3MxRSfTBbAgynganAjU1F4yoi4Z3_FukZjshmQkzXh_LUGwI8vKCfgXf7B0yRjWqBr51C4RcJryRZLXVcjRHuFlRJbTTB2lzz8Q7fmbs52QNVcR20QdUTdy7pIs2JrQgKQZpYjiqVJVmL9bnZlgiSyodrhIIa71i8SRtEnQx-Jr-G0-QQ5IY6HQZae1MJH1sOXwl17MYp6HdEkEPVsmuqy4ni-Id4NgI9GFIEDkRakLLeH2Z1hTNpG0nV6XPqt-4gUxRHUxt4vxkSRNamPDfmC6lHUEb6Xl25jURvCOkBYQ5fdtmHwBMPGAucwndqUXREzyd_jkvVT6QCrdfSLFXs7spaDvI1t5gG3J741C1BgnwklrSS5QMIzPr4gqW15AgY2ev0S1qVysZRwzIeGZ8yBsO5t4oSgadNS7MyrqqMhHp-Dbf92_bXOpgOcwkTaCPEUziGUZko0549eB1emHpfbCy6FM1ejNNDcXx0yz4bf_XtY0Pv1Uh3CGjt5hQaPV0Wh3IHamZy8S5teyxMcqcRPtzWMusu9yyGZMKX81l_7AM8F4xg_Zwy2hpQyHz6fRpb8S91Dl6I7pEe9hKE8cVsBvJfMdTF8Nco8Dm__PdnyOelEFr9Kd59o5Nlb7z8SOxr6ovT2n8oRrZCe_vGA-_DwXswxBZcQg5BiXQHAHdknp4DSdPAPnsoD2eoF8kY7r7KZy57PhQ-S_3sKPIwhXYuMcfd3GG5863ay4_0TBKukV3EANoS5lYRmmszzIPnEIXdEtQbWev8uDDHwhIVfOdw1jGESRBVLTJ07DEUGxDk7hO_JuznimtwWoViIR212lSi1_keFHO_5kGl75e5xMZrrFdlQortOvS29uK027GFjqzUIjmWCtxdGsJNq4nLPVjoVr_zRmkva2ySZ2upzAOQlkC9q4q-FCDD9Hktl-uGHdlpiVBm5oMCJVCHOJl4oRHFP-6TNgMm6mPlSN-RclyxSj47N3G8gN6J9z68W7ox165UdJ6qjth7PG2-j9gj1Elg6a03L80_pR1dgnTXDrCTTrZGlUIRnX1ldg3Jbhq6RY2pn_-pzyFHeSXabKETYXd2oKsO49cByJCH7GRU2h3IGj_jpshxdJcLpjUR5eza3qKFNpHTsho10kVSNsirmMPa-vWy58FZwF3dFXp6dSUH_YcwcvUOUkb2-_NEz50FDPP7-ibTzmnA4lZQOo6mUyd0ot0NWBv4sDlLsypPohhzBQedlbM2KwY1nzj-F1_REnma81AcMrxzVVmOS5HRWd6LLgL_8NEYsq1UiJ2G6U6253SnhzGjAq5S7uS7qQ7wZ-16peAwmjPYtSAJMWmUleAOkAFF0KEUADhPQKQCZKtS-VEuDPo1L32Ola3EjvNkiTko3MhPILt9ram9Iqvc4HRzPkDgHBmJi42YbBzHsKv4Tv3PVfs3PuJWOGCDnEt9hVAnySHU3qLBAzn8_D45UZbGGpzDOUvNe9u29lLN3xuMkk46JepRsqOfKhheI13hqFD4u66fbpqGYgFqEx0hlNSJ6nzyesPnuwLCPmMsLrau_ZfLmV6YjtRYuM9CR6JxQM_8hY64NrXytJLcNFD6ERJtxeCn2inUCuivPsJMWfLnbi0bDToSkNRvkeIoJdtClTSQKxGUXXFGhQ3ju4hhldvL1fgeltW27skcYGFmMrj1flqszo5h7-1WdtG5l7E5gNcNky7KCAZJEPkWBTn8XbCWELXDxVtC6XjQw7tYD3JK6pxW0wFz5mlH0en_0jfbISqrQZ8_nKu8N3Dq_fQvLLPid_l2kem8MMYch7ythL5rnIfiRtrq7aOpjt-ZZOUyRhDRIiNQyNtvmEAXX8pDD-HKyC2CBzOqsSCo6RtBpxyxBjv88hVtyubt8GK8KPfUyQGKfWasARbqoAMMHb-hRwyFMreHBrbaN_DD3hqlWqUfPiuGP3rY3Din8Jw4JT9S_sHgDx3DjnI1ScoRuyzhSk1klgRILlkApm5ZNSGRWfrmRZyFP-8e0o8p35TF54CLaue0gJz5Ne7fUgr21IwaKz3NdiPFd0ZASt7sigHu0A1JqXSUo-c42xzdGCPhK0h7D7pT3vWnOvZp9bcWRCwr0t-JyQ1ONt07NugdPeEqAj32qbMf4Po2tf1F-lIQg6xZEAYKGnUmcJ8MIiKMzyLJRpgSzhswUwNh4rzRRV7kGot58GBypc5kCaNoUvReJoVnQWaZOohfw7lI0e_nO1EDlZBrQAclC__oWhOndaWzENhtx93qt3IoxAXF3pZ66vxgDi1ufvMR4AtOJts6theS-sPoNGOyMG2mVTjZpidvyimlyoGhf7IQlZJIAvhHu6ZH3D6eB3sSpE5ve3mUsIBG5csBOuAC_0aKzvM4UJAyPZSh5Lc1ydDITcZ0hUQZuHSn66EE0AI39JxA-rMwbYnu7m7ZkDO52RDebktz0lE5PymDc3DojrQU4qgP0_vteFJQR6rhCHSjUSlzT4eKriWHNk0_8lbrbTFI4cpKSqiACSxq2VSL7XWzLFPEGZH-04gr6wmw4h3S91DBY_5-xKjAQad73E_UTsH7JDI059KEhG6Sh9y-hpo9y-UV9_CVNFzHrf5wI3Hhqm-XLMWQgaohC--iovdi1IEH98nKv1O_5sCyDRXdX898Sw7bNbSWJmXhoZl6Z5dbfE0EZ4cfVE3OFM3oulyY7oRCcuRFrs3-OmnfbNSkqXJUfvjmWtjBtNcLWSKGgzShhIKLtqDhRBF-A7GUyKOfuFYw0tyjoW1Wxn-1ZaduzWRSlYPc4SYIUOTxJ6-SN5liUW5SV-OtQ3cONnMRTveDxIH_1Wmb58acBi3em1fG-5pHpHpCsIIKdPDRs87oSH3mEEcgbOpxJlmQINSweB-fO9CUx6pH5Q38hyaZD6l46b4rcFsXpTy-IcZA2j67g-wXoElV84O7Z9jDosS9P3u1O-WZASi3LahozUnodOIRsW9RdR1VRu0YFKikaSAcrbY_Ix58hSkOXMQatO1q2zObaP0byHomRGG3lwOnqaW4kTbHjtIho1S8tfEKJp79kjpicAc3vNCXC_A2XjbUEAes09kbDCgtWLUBU5TlPMyk7VJ3D5zV8wQhhBlpqDXSXzrNgQglRYBXugX8vG_u0v55DhgUYmjwF1oxKt_BrT1JJtso7laFU9LguSVQ76Rt-r_gLUQiviuiGetPP2AOlQzbJA4KCNgApuTr2mLAm9xVIYnoy_ZYZNBDuocNGhG7A63Jd86twmLWi1iNY_3vlkOx3NZT1ET2_ftjORu0px9ghh6ckJbxbVqbzOYBX7JSqY1wD14LHYBUMVi9KZJt9Hu2kVIkRUqIoj_bbNUkLvpEv_UY6Zc8jgZrV6E1FpauS5DWuLJp8mTVTU3NYxpAv3b3lLD82uFVfTT0BfsIVKGm0HuRHeVAtWaHdnKytoYuvfzniB0J3OEaX-RX6EKQhphVzCFTno2dUSU9y6e7IVah0Oke3VW-ujm_5YYhiSsJKaIRjIVmNejl_YrwnuaEx4-pc71snbV7ou-R8CYcwImXWe7z6l47lN5Nr0DpyGaP37lox6gzZtEhRF6DIcxjTsa0ijJXo4IYYkO3P9Au-FpoT59BOh6tkptrm7QSJMm8s5Cg2iZ0ugbmI_4SkhwjedxLG_Gt0H13QHAtwLAoeF1TnoO9f6lMUJVlx-5_BUaQcqJiujao1690g5qxxfANaQMm1h_2X34UNB0bnqyZz17f3irL0G4pcbawgbkJHOnT9b5E9KuOUFcyhoyzFPCSzfSpSBNOapB9ydJ22r7AnGXEpyb2mDdqCszj3PXGvoZPK7nIaLyiFYiwoorR3HTsGAFpHmKHognWVIRI8SCXrmLsRFPRYZYEM37TUGOixn8eMZ167aRF7hsd-yh8ghlzTQ6udpGEiwKLy7fBZRwdR31BrB_9cKsiBUw88VmEHgCgAaxyZukdLdBOAyCtSsdVxc0LnAZIr9PIGbDD0Y8-YB_1BjOViNi7C9Dg3_JMY9b59cUP3amTxO8InN7R9LSg9ujOr0LNYA6bZfErv3fgMBbvSqINxETxVc56BbR84QF426QblVojqb5c6RN297k-JoGMcuRu8wTT4XC7pKWkEmDY2yLrBnT97LxmLq0LGICLao1RTu02kZCcbLLVsrEyzqSCUY447KxiNkRDEyyXrOhKHfkObXJ-4h0GMpqfccPDHyVqGP3xT6mz87rJ__VzAHlbPKlfSiyFbL-1COcmV5poBbE8xUEM3b4edNuSnNVtDtRFQFZZtNGtme4B6B-WZcUxt5gcRSVFyk9BvgbH6QEYsoruvIiS5WtpWbsGyk5THgsGdC7pxfmekchwRZ5U9CadQ0IHqpIBkbHBmggylwv79aakrUpGhSwEOyNOQyAMw63EeTF1BTrYmNfTh8PYlkgDLZJX14Hy7Z32aY6OuRcA7xE8wZddcR23wj6Omm43_RwhU9PhmRYlWB4wQgmr5AHfVsQvJSAOT4lBEaPHd4Patlk5DjIZvDcuL2rLYdLEI9SfR6ug2PS-z-ijXpdahmrZlPZW0B264BSXXDYNVK0QtVX6RA0fhTTZ4Wpuf7yRhQ2nhdWnPXyuJjEz6RoB27TixLQWWnZWvI-Z257zrLChwfzmBGlzHDlUAkYkiz4VkSGJ6WiPOPsYNbJPxltQIKXZs816NSIjWnTHpNPK6G9qkAQdwoVZS8cHU9NpVdu0VE5_jd0Tq5_pjm4ewfjvLljQyZMIk28P2N85DDCZR0k5An5akSgl6qWkuRg7inszHZqJpr2EpTMgaAVVWhyNn1cdWutkX_kmaRozfPEYdRLRNN5VTRB4qfMdfUapSVMOE90Rc3TOC0tHq8Y_80oc2PZA8mysjghSHJ76ntCfrWTu-SI_nvbecDtazlFkpKr0aN39SRWxyZ5vxXM_crk9hvc-Fwh5RkXaPK8Ay8MEKwPsUA0-lLeGxvppR9NGb1xSr1urYtqTtQYE5ma7R5MOiSji0L722b7f4vnT9fS29noSYEUC5SFae6XBR96dH8IvxJ31nuuXcoeO9RBWoCZ5uVxGoegRwtOY8uqcPI1-tufcAfJcu-a4HzLoHkwbobeSeSHGsK0HLbR9_NQ4npBD7KvxKCueAduiAvZu-AOO-HIkkCVBZrGZfg6hM6O5fI8qAQ_9pszb9pHIwQR3iQXvM_eHLsQrJqRjKsiQUy1E3fQzYTF5D-PaoiPSEkFED4pq7kOM9eaq3v26vsXPVEMbLjye3t0A0vIoRJN9Sxjg1aQtYJ-yWDXufuAtJ8CsJu3erHpdGPNFqrnOrLKBe6CQanqUa81VQO3Ob38894r-5n_ghKOFRqHUQApNMIFG6Pbko-5qUXg0YzflWb82AMjX8ueI62ETTglchP4v9V_fyb7FWd1H_ffmT3IDM8fk0ihQO12OPq8vor6hSpKjDax0FhO0w8Nd2ft-cWrbJxXaH3Uq1gNOMYCDCLpL4IZXL7BtQ3N7-Z3lyh1q34xetwZESaS3mZVuUQwxoUgH5GiTlJCj_vLhsX1K8elycqaFL8ZgUw15jGHT_Q7ne3pD5vCqc72ePb9bN5B8Qbo0S9IZAWK4TvwB2VPs1vxN7hBALTPJrmmfuyBJugN4jsJF8wSZVXUdaTp0gUR2Gpb2z83N9jnQ4Yw0DQWG_S-bwrqWRtpXZAg64O7hjSYcsUweP2U9dUI1kufGPjcnrVCkRxRhRLm3Yrd_GlDIu98xs7n2V-rcnN_0nlFxT6YMI85zonRCtLkiFBeMno1H3ffezVNGVEAL4nl-pvMi3mpv6Vatq1Sc3_mawXFRXG_7N2SXbvd1T26ODeXIFdD4SozwLhQ3uqjt5CVk8SSbWuAePVeawq4h7J_O2fFpCm3coRmIUl8yoF390zy6PKI3vDE2mHWWUb5EBygFB16DFbze5Wy32XgoV4aFCXYcn0kHYsu2VcvP9bZe-eikr-VwMzs66HfjjYlVm_YiVzgz27xW2KDt57bReGizTSSWw3wtSMg8m7SN4qz6PllLV1PgoWTbWbe3O3UB_4PnmtZRHCzDIMR0tKyw4BszVSf0f1fZBMVtq7mqNqIJozeziAqoYi0_pA0HdNEggichsXnrqRMG10OkWdB984b2UZajBElB9ducbg6PqZacnJf7hCjSbdkHlp1V2kN-LwAOhcUewvK3__u9O2iCq5Op-1v0dNad2I_OxZdOMH1-PsQV3xM61D8T1o1MabqwhJpHl_WZX5jqUNv2o5Oqqe55Z54Y7q05ovD1PYT4rn0mfwZW3zAs3kR1OmPg_rFoJ7ou9TDVWbtU8YLNusOKCqbqFG7bQXkVkhEKELUjKfvlTAE6WFlZUezMQwKC2rw7EZb-Pif1SS0B6xg-14RGwZ7TrpIL2ldCrBmT0_OySdcOhfww0XU0ovXNpWxnp0gx_TTS_Q8w7kJxruqluZ-GB5bjA5mcn3jpOJzptGV0QRc1feLVEP27MSEzpmCj5YSRGb8o-VavXAbsAPq1uK1HSq2B-GTlX2vR5fWGPHJQwh5mkVUA7vBUe7ArX-fjUnfLwTqrXnsMM3tbT-IgG85GqNiZ8zgdQOjCLljgJJkLpVnn6wWPQMVWrsbporynDwcijMyutGvFokVr2IIqjLCmMuJ6glnnQPYfrkOGjrMTHSnTDBnMEh5siwVXSZDE5jyUmUdw3HcJ5AuP1UHc3_iAjsRCAbSUZd6sPmub1Vyc63jZxMlvwN8Guk4D1xQC-G39EQuspGs8Cu8YnhzfjuPnSY8d7ha44efc5l0WcWibwWzTSWzN5XHagB8g1W8vNlzO2bEs2W53K-X7WWGzdi6fgINAVyUlNDQPagGZDvInEOKrKK-KYAtRXJk4RnfEEJZFUmNwfxT0T33p2DeGbRl_-joucB51SGoq40GPXff-H4Jt1zco7VLHCAaj71BklMBoTvNWv5Nq8jJK0BQMqfoKe764x9Z_eThaav3hsyS0K1xK06LqSTBctUN8uLWrBCuIuc62wMMvRc4sak4DFL1ZseyXuz-E43bzwjldULUXl4qn-EB3c4Vm7jGxsxx7Aop-_fPs26cU6Zg41db0Mk-uf7mpKX7dnJly1f9Ul5VCCvWDOOokIcImJmqp5HoZMi_Rq_Ep0j0DU-tQwK_b7__LVPRaUy4BOl6urvb6wgirbSLreIyfO_24dVnK5gA4Wt5kLACebM1EZLzsLvZiaVJ6POGpHBNkdc8w8BD_4splPGofRUTBC3r0b_SFkBBGOAFJAEP8dYnY2YdMklRuLpxD5X0nQ7XbnAmSxUedoRJb21DD-j7wzX9b7U8-JtwTFb4n1Im_jP2aV2QVfn8vqZmbuHHLKZs7k1-tF3IWU0Apq5DCO0XJKFnvtNCQdMTa2rptaD7WGueQBfvUq4KCAI0Nvl_Zij0WySJaCNI-e3GCuk7eFUgwcLfw9g7cW-V9SkryBa64o7HaNeb_2tTZF7apGz7ynSpAR-Dtr_5biETqmiy4Cw8XPv8PgMW1MmtCX2hKWncRxkPFsG0j7yhBgI0YJ92fAIwK0y5FM2r8d-G9eeiUmIk_fv5NersSzPEzUP9LWa4upwvRKiTNj5AMXeluNUwOU0C5nlMxnQQbhQtXofKblBCG97UqRtk8hp9_W6xD8reCNUxfj0QCB3JbEFQ30r9qoAs5ISX1hmWZVynstvLZ_1xgz7b2XoR6kKkHh1wxl6ODYzhgJVKZaz43w4ldSqXFL8xxQx8HUHEy5I4NrsejV7_wswyMyDRKUdZLJk35liQwxS59us_GkRyQdC8zm2mhLG6B8F7Jp2BOFxtU6_jz6CAFl-W2G-7X717Uh_hWeuVAkxGGBN9fFyu6c4H2sKhj8dHObH_2DeWeD_DAzbZEQdbmJ2LxPMHlgOZzkWR0SjdpAkGQ62KGPb-MwlVsapH8n9jZGnlyTP15Bm3BKvFax_OgZ97xO5CWyo3qy-RBM8UC10KhWxYSRA8kiSr-bxgMTxSqf8ht14-9Wus8XeQSAV4XuWgkzHlmMlulx3k7mFOxv1MpOCHQGCa4XzJVCCUwog54aXpfPiT-g3fh9z_G8HXqFmmCbMA72Vh9G3DtWRUpmPxO_xQhuwI8Ruszr28d0HIYv7G4mdq2vTu7hgk-SbxHTnVyG4lksBhdUZr57AhRGgy--wR9leFaNlrJBfQGSt76uha1vL5fkP0wvoWVKF22pOxiZeaOsnaolX22pxx10TFdMpgAtWnM_Znzr2cOqL7_HGeKdEOFU2i1eZivGSAHwjfUlWlqbI3hbDpXEBIQtJ3yDElPau8b1n1FdTM_rtVh1bYu5DBESAOlgqd7p2ys0p9ACN66Go12NXtzcdoHRROgfZqnjpa2ZOg7B9cugzYzr357nIAXykbIcJhTv-sO1uvfde10FbtVhyvfBhIiFH0U8_8AWmzO-2ZE8RCvSDgBnCcbUSnlu5X1DKuRbyJzoTX6iyFIPwM1TfsnMDe277idfYv_qD4adFWnyFgmc7_32RB8xgm6KM3C2KU68LyU-HNqWX9d_TDtHiGxo1Zj2a1yD4W7g15oMfSZUFrs6v6rG5fG9bBFx-RdkCJi9wLxEnn3-QxT2GOMXftAB9WBOMutYxr-t4_jfFT2qMoQ5IkOiSMtOpkHFnRHjWNtJlwbuuS9z8DxBLlj32a_DDEatMt6_OtNaZqFY-m8jfSQMDCT4PI__CKtW_QLR41I0qejHTUsMspLouepDXksoGoNO1NGTMH32BBzbevpXRilWAVmHhzEGE4zSLmgyWX5T-o3L83JvHoPcYMLo8EZ8D0oxgh-fR5o5TpKBZdpa1hpb0pXjOLwIRpImEgRc9kRu46YGeHld2aJMjuZ9nHWnrMgrNlv1f3w5IN8MPYTxj4je1HVO6TYBWcj9QRaWbyTwnOkKTujsJi3JUlRzxlGzaZFxvSbyIatWxufcoMNZIDCXza5Lf3ByuH_X2jnP7xI4bEdC8ITALowsIM8GHApRvI_ILqpShxogQE4Uz9FXXQeKyJG_lCyLIzy1E79frr4kK6H1m3sY5whrpJId_kKiBz9xOV7bIvC0GoRVQJd8FhVkx-0LK_zJACUpZEi6JSIMGA-UyAL_Lci2FLN4F4Gv0-eTEqySLtbeVgYZ2gNQKG_mh57y3pj8k6EltN-ygVESPxRw8yOI2Qu7D_zRo_vM2n-rAf_cssXkdKZE9ZBSEMsozSXXxPdosR-LHOKKsGiTrYLfFEsbowvgkgUVzuq_jyGaQKJ_kIlg_69uyYHDWeA88QcvyU2AHuPnxYcsvBLoV_yjxMWM44DEdHoFQ219J6bBrVr7cNAXacUWbpMW5CtGEihc0p0O_OOoQFgcXTbw2xG5iaIni1jQT2OSATqoJ2Os7Lcq70RDLf3FFBX8yPYJm1NrY5wtY5XMdwvTpK63T7-bfvN4IzLK-Vnu1a4bKOIHM7UeWvZju9UAdTyviptvlIPItFID6UZwNr0NTe1Bb2sqWruIvMXwSAqy3MHFHBT34ZIw3ZbUMU5wiIJPpuJOi3R7ChP_ghgwzmzBjg8xwbUzWb8sr5rEryavfQ40feyekdqcb4Ro_I03eiBpFdDwN9QMFQtdPpO0xCneI2DLvXm41jr5sfcebna_hoJZUoCxSX6TaxdNruYMGB1TZUxdYAUJoYz7jPR_4Uy3KjzVpRbgmWgWukD7t7cJgk_IM1qsos5dCf_nUC8Ss0mnlw9jZgVMuTMPBOdHGiRQK4URXLwZ1jyB3qYgao32OEXWjZE3zuWurulRw1wyaFztOVVCOu5BLdzL5p27B1r77Ci_Vhj_no5mNeSmxIArWYofudQNHhp0StsTKn3Ptg5GQQI2jpEP9mfylReX73ZblohDrpfGxYImWn769Xvt727V-Azg-bVT0hnStrwvAmuzZdZ-rww7uC3eP5JvuL_p9MvO7MqbuDJLQCmMm2jne1A6O25q9ibji6NwmPDGauFJhUYtsOGNQfChTCEzE6xz75wXh1tK-6KsLph-EFrMSPFXn6nyMRJC6gVgsf69CNTCfPYirkUyrhAzwfooamydGC-wX_EmdZqiZwra5RnuyY_QRFtDARKDgEUuooh_TpcSG65QosWduYGD9LODNVxcCyYdAys1PKI-KCghP2yWDE5L2Cnc59_MnZ4GysWRs0UAJFZWhCXZcB0qQhPP-MOO-5yEv1UmfQyBfnMP_8pFTxVS04KdSFu-JfUF5GNGFHvddl0fpg9itudH-rEpQocL82Dn-HSOSjx6DBWnaXZ3WXQ55BXavkXPsVUTQLBMK9Uh3-wJJu4MSq0hFsD6BZXi76u2-lTYJsQhjUsGX-TNGXjmKXffxBzrL-3RCFiplNjfk2wB3KthfpjIloAWePXL2eCRnzkI0wmdH-Yq0LEO7rwBIvhl_lTaWKqSZushA8Ygaw2PA8NWpx9pXmZVATpRWu_Dr8gfGJuwgDLXR4doMgYolTCAeIt0uyI3Aaz4M3rq5J9RCiG06c7JMa7Z7dV6OXzp04jXr2HLebabCOqDhWfmArEcxSfk_Cs1dkWSPlZLxwXVeBScoFvEQzoiTPk185XibAyC9jtw7GnfDDaTSyXRj0BA6arv_c5ZB6RfRVMuvBkTebiEJadA==",
+    "summary": []
+   },
+   {
+    "id": "msg_00e12261512458d3006afd673969ac87d088676d517716658e",
+    "type": "message",
+    "status": "completed",
+    "content": [
+     {
+      "type": "output_text",
+      "annotations": [
+       {
+        "type": "url_citation",
+        "end_index": 448,
+        "start_index": 366,
+        "title": "Video settings - Spotify",
+        "url": "https://support.spotify.com/gq-en/article/video-settings/"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 668,
+        "start_index": 586,
+        "title": "Video settings - Spotify",
+        "url": "https://support.spotify.com/gq-en/article/video-settings/"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 1024,
+        "start_index": 942,
+        "title": "Video settings - Spotify",
+        "url": "https://support.spotify.com/gq-en/article/video-settings/"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 1381,
+        "start_index": 1293,
+        "title": "Internet and data usage - Spotify",
+        "url": "https://support.spotify.com/us/article/internet-and-data-usage/"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 1704,
+        "start_index": 1622,
+        "title": "Video settings - Spotify",
+        "url": "https://support.spotify.com/gq-en/article/video-settings/"
+       }
+      ],
+      "logprobs": [],
+      "text": "Short answer — open Spotify’s video controls and enable video for podcasts in Settings.\n\nStep-by-step (mobile: iPhone / Android)\n- Open Spotify and tap your profile picture (top-right).  \n- Tap Settings and privacy → Content and display.  \n- Under Videos and Canvas, switch on the video options you want (this enables video podcasts / other videos on your account). ([support.spotify.com](https://support.spotify.com/gq-en/article/video-settings/))\n\nStep-by-step (web / desktop)\n- Web player: click your profile picture → Settings → under Videos and Canvas switch the video options on. ([support.spotify.com](https://support.spotify.com/gq-en/article/video-settings/))  \n- Desktop app: look in Settings (click your profile picture) / Display or Content & display for the same video toggles. Many desktop episodes also have a per‑episode “Show/Hide video” or “Switch to video” control in the Now Playing panel you can use to reveal the video. ([support.spotify.com](https://support.spotify.com/gq-en/article/video-settings/))\n\nNotes & troubleshooting\n- If you still only hear audio, check Data‑saving / Downloads & streaming for the “Audio‑only streaming (or downloads) for video podcasts” option — if that’s on, video will be suppressed when using mobile data (and downloads only save audio). ([support.spotify.com](https://support.spotify.com/us/article/internet-and-data-usage/))  \n- If videos aren’t appearing after you’ve enabled them: update the app, restart it, clear the Spotify cache or reinstall, and sign out/sign back in. If you’re on a Premium Family plan the plan manager can control members’ video settings. ([support.spotify.com](https://support.spotify.com/gq-en/article/video-settings/))\n\nIf you tell me whether you’re on iPhone, Android, Windows, or the web player I’ll give exact taps/clicks for your device and walk you through it."
+     }
+    ],
+    "role": "assistant"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "in_memory",
+  "reasoning": {
+   "context": "current_turn",
+   "effort": "medium",
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "store": true,
+  "temperature": 1.0,
+  "text": {
+   "format": {
+    "type": "text"
+   },
+   "verbosity": "medium"
+  },
+  "tool_choice": "required",
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "total_tokens": 0
+   },
+   "web_search": {
+    "num_requests": 2
+   }
+  },
+  "tools": [
+   {
+    "type": "web_search",
+    "return_token_budget": "default",
+    "search_content_types": [
+     "text"
+    ],
+    "search_context_size": "medium",
+    "user_location": {
+     "type": "approximate",
+     "city": null,
+     "country": "US",
+     "region": null,
+     "timezone": null
+    }
+   }
+  ],
+  "top_logprobs": 0,
+  "top_p": 1.0,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 21799,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    },
+    "cached_tokens": 3456
+   },
+   "output_tokens": 2038,
+   "output_tokens_details": {
+    "reasoning_tokens": 1472
+   },
+   "total_tokens": 23837
+  },
+  "user": null,
+  "metadata": {}
+ }
+}

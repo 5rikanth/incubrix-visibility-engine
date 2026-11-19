@@ -1,0 +1,293 @@
+{
+ "meta": {
+  "run_id": "day1",
+  "question_id": "q044",
+  "engine": "openai",
+  "market": "us",
+  "question": "How can I convert my voice into a video?",
+  "checked_at": "2026-11-18T08:51:03+00:00",
+  "prompt": "How can I convert my voice into a video?",
+  "location_setting": "user_location.country=US, tool_choice=required",
+  "model": "gpt-5-mini-2025-08-07"
+ },
+ "normalised": {
+  "location_setting": "user_location.country=US, tool_choice=required",
+  "model": "gpt-5-mini-2025-08-07",
+  "answer_text": "Calling a few reference sources to give concrete tool recommendations and steps. ([d-id.com](https://www.d-id.com/ai-video-generator/?utm_source=openai))\n\nShort answer — three common ways to convert a voice recording into a video (pick one depending on how “real” or fancy you want it):\n\n1) Simple narrated video (fast, best for podcasts, tutorials, social posts)\n- What it is: put your audio over slides, stock footage, images, waveforms or captions.  \n- Tools: Pictory, Descript, Canva, Premiere, iMovie. Pictory and Descript both let you upload an audio file and build visuals/subtitles around it automatically. ([pictory.ai](https://pictory.ai/academy/how-to-convert-audio-to-video-pictory-ai?utm_source=openai))\n- Basic steps:\n  1. Export your voice as WAV or MP3 (WAV 44.1–48 kHz preferred).\n  2. Create a new project in the tool, import the audio.\n  3. Let the tool transcribe and auto-generate scenes, or manually add slides/stock clips timed to the audio.\n  4. Add subtitles, background music, and export MP4.\n\n2) Talking-head / presenter video (AI avatar that lip-syncs to your voice)\n- What it is: realistic or stylized human avatars that speak your audio and produce a talking-head video. Great for courses, explainers, social content.  \n- Tools: D-ID and Synthesia let you upload audio or use TTS and generate lip‑synced avatar videos. D-ID’s Studio accepts audio uploads and will animate an avatar to speak it; Synthesia supports voice-to-video workflows and captions. ([d-id.com](https://www.d-id.com/ai-video-generator/?utm_source=openai))\n- Basic steps:\n  1. Choose an avatar (or upload a photo for a custom avatar if supported).\n  2. Upload your recorded audio (or paste text and use the service’s TTS).\n  3. Adjust scene, background, timing and captions, then render/export.\n\n3) Animated characters with automated lip‑sync (cartoon/2D/puppet)\n- What it is: animate a character puppet that moves and lip-syncs to your audio (more creative/cartoon style).  \n- Tool example: Adobe Character Animator can import an audio file and compute lip sync/visemes to animate a puppet. ([adobe.com](https://www.adobe.com/learn/adobe-character-animator/web/recording-editing-performances?utm_source=openai))\n- Basic steps:\n  1. Prepare or choose a puppet (artwork layered for mouth shapes).\n  2. Import your audio and use “Compute Lip Sync from Audio” to generate mouth animation.\n  3. Tweak puppet motion, record performance, export video.\n\nQuick tips\n- File formats: export audio as WAV for best quality; MP3 is OK for social. Video output is usually MP4 (H.264).  \n- Add captions — many platforms autoplay muted; captions improve engagement. Tools above can auto-generate them. ([descript.com](https://www.descript.com/tools/add-audio-video?utm_source=openai))\n- Legal/ethics: if you use a cloned voice or a real person’s likeness, check terms-of-service and consent/rights (many AI avatar services document these rules). ([d-id.com](https://www.d-id.com/wp-content/uploads/2024/07/DID-Terms-and-Conditions-20240718-Clean.pdf?utm_source=openai))\n\nIf you tell me:\n- Which style you want (slides, realistic avatar, cartoon), and\n- Whether you already have the audio (and what file type),\n\nI’ll give a step‑by‑step walkthrough for that option (including exact menu clicks for a chosen tool) or help prepare the audio/script. Which do you want to try?",
+  "citations": [
+   {
+    "url": "https://www.d-id.com/ai-video-generator/?utm_source=openai",
+    "title": "AI Video Generator with Realistic AI Avatars | D-ID",
+    "domain": "d-id.com"
+   },
+   {
+    "url": "https://pictory.ai/academy/how-to-convert-audio-to-video-pictory-ai?utm_source=openai",
+    "title": "How to Turn Audio into a Video with Pictory AI | Step-by-Step Tutorial",
+    "domain": "pictory.ai"
+   },
+   {
+    "url": "https://www.adobe.com/learn/adobe-character-animator/web/recording-editing-performances?utm_source=openai",
+    "title": "Adobe Learn - Learn Character Animator - Recording and editing performances",
+    "domain": "adobe.com"
+   },
+   {
+    "url": "https://www.descript.com/tools/add-audio-video?utm_source=openai",
+    "title": "Add Audio to Video | Add Music & Sound with Descript",
+    "domain": "descript.com"
+   },
+   {
+    "url": "https://www.d-id.com/wp-content/uploads/2024/07/DID-Terms-and-Conditions-20240718-Clean.pdf?utm_source=openai",
+    "title": "# D-ID Products Terms of Use",
+    "domain": "d-id.com"
+   }
+  ],
+  "web_search_used": true
+ },
+ "score": {
+  "mentioned": false,
+  "cited": false,
+  "google_position": null,
+  "first_mention_rank": null,
+  "competitors": [
+   "Adobe Premiere",
+   "Canva",
+   "Descript",
+   "Pictory",
+   "Synthesia"
+  ],
+  "competitors_in_order": [
+   "Pictory",
+   "Descript",
+   "Canva",
+   "Adobe Premiere",
+   "Synthesia"
+  ],
+  "competitor_domains": [
+   "Adobe Premiere",
+   "Descript",
+   "Pictory"
+  ],
+  "cited_domains": [
+   "adobe.com",
+   "d-id.com",
+   "descript.com",
+   "pictory.ai"
+  ],
+  "answer_box_present": false,
+  "answer_box_domain": null,
+  "aio_present": false,
+  "aio_source_domains": [],
+  "score": 0
+ },
+ "response": {
+  "id": "resp_0b24a3adb2932f48006afd66f818c487d096e350067881fc83",
+  "object": "response",
+  "created_at": 1794991864,
+  "status": "completed",
+  "access_programs": null,
+  "background": false,
+  "billing": {
+   "payer": "developer"
+  },
+  "completed_at": 1794991896,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "image": {
+   "context_compression": "disabled"
+  },
+  "incomplete_details": null,
+  "input_transformations": [],
+  "instructions": null,
+  "max_output_tokens": null,
+  "max_tool_calls": null,
+  "model": "gpt-5-mini-2025-08-07",
+  "moderation": null,
+  "output": [
+   {
+    "id": "rs_0b24a3adb2932f48006afd66f968ac87d08c80e73b03d3e98e",
+    "type": "reasoning",
+    "content": [],
+    "encrypted_content": "gAAAAABq_Wcb_jHaS1uV8HzWPUT1yn1Ym3M4C_feN5WNaV50rAnDict5iATfGWqC4ut2x4n9P0wKMkzsWhs5UJHO5SXrJjFm75xHDTqlTXF-1ZoL-3vYbL6pWwS9Dv7izA9cyfd7e2QY4Bv1x10bTk54HUHHlW47ngOvFq-PXh8Uad63aij6p24m31nFgCaxaxV3WPXIsWdYxb7wfgOotKXPj4R8hPHrFHbmwaUz3W2myQHoHvEf1vo3D7pPsGB-uS-f_RBH2PVp_NrUArj0mlytpf8zUbYqjf9vTzkxWt1B3duRTH-s94DPmNEhOZcGNXKe3VM8XO4dDtA_gT9bCD_V7JNtDuvazinugROsOWyxZMhn2qHi4GouOOfQ4fFs7SvmF59kPd0Gd272LQjuyGOlG5-_A5PVhLKqD8XyfGTCuA3at9PHBJC-1TdpNzlYg6g62bEzFq-vfpV1tq4zpU51i_Ml8SuF7Z0F1wBFz1cqPvxKNTLJ4ECTXwlVEjCXfnI02He1agiZs-XJN8mse6pc4p00CBs-EEnUjlezMxaEJQq4BmTgSUINGOcN7ab4l0qRTbvYKbu9ZpHnm1fMZKyPIHfd5DGqVaj2IaY6t9NOI1AVxPn3_6a0CcnsCI4af1UNBHiGGIwyYXb-sDjpQYTnU95R-I6y1PKCt1FdLnwhf6VgBr8D_Md8a1o32XJ46wwp1-EHD8zZ5zCoUEk64gF2LPs6JQ2dEXYp-R73iqlPRRlW27u1VsebJrXFW6UVAJCrb6FEirjO-yj6SQfbHpRXPHb7wiykaprzLAsXo_AE_6Fhi5G1lueHpjNwfMCn11nGSahg2EHsURtkqyjvTVmu41kbWt8_WlLsy5lV-qEOqAvsXkYz2ocDWR1xm3SEebHkj4jnlLXU428aLtA5C24lLNvzw-T_oEQmc4536lAWzvOBjrkCM8x4wlV_nRzTx2-xwOLqyJ3o1vtGl_YjnaDDCmtiqtU16TAez_4SsXtnJxlW-92cuD0ptlIz1WPeyxVa8SprL_GnfK--M4pQM-12JAhDOkP6FafaN8YEPhyxz7bFz1LxVfQP1eGTq8Rwy9FwSyH3At5R9pblazGJ3TC4wwbAELAShm-rsKzpBW7_GPPBr0_MFYmxZFHC7vZntn0eJBtfj0b2wv2g7ndfV0VCQQWyCB4qkR2-eEN4mNMup4yoxiOJPysC6kFb58Ps4ljDNAyGXgt-mXoyO62XH0R5PiJAZttRwwIOKnkUrzutY28W1E79Ph1yQS3DXzvO2wRKEkwDX7BNw1Lli9ZUtR7oXTlUT6ekg6_2UN6-TQiL1qWL0tkJBMsOKGN2DcjU4K9nD8czQWDiHNCqOBnEK5n_nl7QnO_FPxaWSweD8Pd9XVZ4EXaZIxc7FkI9KyMNtGijK6aJDShgJrTjbzQA_yiEUHn5lEev4hbUbT0RUdjTtao-E2elTSQka0YWj-fyOTbCFj02i-7CJfp2TPaOML1TBC7J-9wHXvbMKadU8TOx04uD94KuJRKxHn9X-ndRuIyVh1E5W4liOucbNAXrPN4p_kiz1PriQ9X1wsiTAHzz9mRXVCUGi9MhVzw3r16_29dEQhJjwUuyrdsGXmeOx-Vca8byAWCTGR7AyOSmxdSzKhvGDqm7bGTzlgVGFNEhlz7_1CK74Jeiymd7i-7SaV6zJsfbHUs_rkqgDm3BPC5HEr6Sn468vesNemWDjXu7_qdC8Hrs1vZUWRfH-QDff4cZOWkxn7kCed3Areb2dI9fJ9CLFrma1MrVCY6RVwtPTHHwJCR-bweqbkK6LQdpgFytN4ydupOP1cTlXN1--atA_-lQB1mr3tv9Wb_XQ6HAVd-nm8YhYr2Bpvb-sBwfac3r5EQcE2dXgKfuZj9ZG6fFtbGrCOvPK1wNBw4tIR6UBfsBa-TsWhBkCurx2ChDK4mrXZ6oj1W25YviFcs31jDKDimFEptZ7ity52nnTL4xMcMJhBvDp3x7rtdjrhjLzKigdoBVYTshyefbR_PPvGRR5Dy_mFV0OHDr2t3XTVcRcoKqpVdGbRNxdAkR27_9V7ZyA-MnKKsFkrKmRHDDeCv1MGmYnBXcqr4K2F72wZgSo04-b81H9I3YlkJhXCrS_ZMr885BjWdQzF78d5dcjyzXH14r1gfH9j4t9tlLzsUSMx9Q31GcS6fyI4dIHJWBOJY_v-Lp9p8h6x57F_55ZfmdOPVffQ5VVKmUGLPDa3kqHYvp54xHLk5RevnQhcgyv8x8Wcg41ALFaNOI7TmEfvnA__nWgYzeCiNJibdPZNAnzDWIjRisDW62_e0fHeNV6o6ciu3fQexX3abS8issPJuNuhZ-OtZBli1RW6jEM49BG2GLJCVs8BBTNyRM9e3-jixEOaTJVhX3B2gALPI1NjnKmc9ezVB61b73cFwjzhdMwMVAZRjTpRLP9pyheGqBt7_hgig_WpM6PmKW98-FB4ZEBKVbDNmn-vHb_aogF4XFnDK74V5LLYOCIQ_XL7PasrYsXMWC7l3KiY2wFn5gvAdshBdomwIR8qUrLsSxGC7f0BwvZuMO-JZbiITFCqnZ545ECEk0D1i1i6y0eocQUiuX6Oo1SVMp44_3y7guS1k-Ue03OBaiKC5tPI6rtnn0XqpnX2HhGKwd_2kVA06xtmfGWs_pu_n4GnhRPN9qifuT6ExRzNk7ufYrcULz8Qdw1mWKhNCkc2BhgcDIV53iEGZlhroaT5EwayMGV0SnnRswZ9Hgc-e5CUy6ZWEMcCgov2YehKCQynv3-nYy56KoFARlm44NjZTqoisF3rBORSjTlTVLNl4LJx8JFFJ4x4pQJQTDphn-XrDCDd7Iw1MMwt5y3OUeoj_oEPcPAP-_H70KQKm6Wy5ezTjRyVPX9JhJTbb7TSezXK1hcHpq-mRpkxr1M639f2s8yXXTf98bSNDiQvaF0OXri2lYtC4D7oRy5xQxSQOUVQzghXb8S53h0-pk_INz3KtquUeB9MbEui5QlfcU0nmYNIAWvRal2eSHC4KGPVEnCw1iTPeT4ymz00Ui9GUcJ7PQGwg1oQU9BDCuP358_R9yjAv66CINCV0seExEOjV1vIWdqUHcsvle-5-JBD_rjh6tzAA8qiSYRxy5Gq9dgGHa6HnuGUQ_vlM48qrgnTTw1dCqz7YE38r0jl06C5Dxtpg5dN_7VznhXbIiq886WnQkzhtz0IBHGEClH16d_w0GZ8ECzE9n75z-rvnZhbFeGxe3l66pEp-w975FibFsa80jsA27iot96CRG8mIw_eIGGkS0k2ccjFRfyzUF0QkWP4uFQW6M-uoPreRWBWwSER4sdl7tIS3VM0cv_z_KqG-r8nuqGpRjaiVGIBMQje1FusuSl5xGWJuAib7cRAkOa09pF2VX36HtW3EwtvEZrCvObYSAz0D3xbJiaXbmq4QiNXvXSyby3MuOD0rbi3FT8r4KaxSjghQj9IhgPwY3oJkq2ZYi5KcSdbSmFVm9-8eKf8eHu-XNRI4XtlZpXBh-SXay04CVcMCg11cqcRiZpYZOlBQjeqbnMGRjx9mGAe_2XDiylsij9oX4NeB22vXNo7NvCSMXZb9EU5HoO9pYE6Yds_AknJYRyys_81ZRGgHrZs96MepikwNR8kPmtMzRipqCHKV00UQ_WkGxje9aif2XnePzy_qHEBghVLVps4sWADHtfBaQdaCXKppG-4KEOyaLxmvXssP3PxWZ0E_y8M5EbcoszUZ1jRKQv3hIPl1hhLmg1ZBv9y4L6WAJgUExB4oYlfj2AI96B--XEyBcabtlB4_Ej2QQReZU6i2Xg1CeUpdh9jSpOat0RGaeqHHDyp2w_3szOFofv56vPrbfB6yfKZ3Zi2yr6Ho8qnR7bR5iyOwK83dIFFoc1weyHmZNARDcFJmbH0MsTL3aD-g9te3X8nWtjxuZ3dH7x7cTa7sxuFCmDLkJ1D7_evXM8-upsbwan8NgnePACSZEpYDNN7Qv2TRL9xdUSREkm1zwGgfa5AhtSsqVAMwnDR3Ty0u_FgAAec8cN3ZuSdKYUsHDLhDfGTD_CPGceGFjJr1URlHEumvwn7KrxQkMXtr5qK0GEHF-nLl2ns-mTzwM7yNIfzPNdw0LCRycGo6AMKNSn5srjsBE9jSqTDq1MrM9CJdIgfluN4nSw9vHF_9U2U_tLgBB4sxAI3SFxguEuuGhIuc-InhKPR47teDMGUI4PPkNo_Lmcdat0OyF492g7mNaF5CuQb7C6G8hPYpodCeUHn8GXRAa-K76GCMLseJtHORgT2atMJoy6kj-q8gEq3ZmJASzXTpEQG0zBC1ECjhlDksxZXxouCPTIDXa8ylmV1UaYJ2h2gzGPhcX6IGfa1XK14VkQ2Mq47edcFNl6OMvtj8qd15uOZ1R8iaZ9N2UTVunpfabYHF0kU5j_r8D5uIS1ZregWG8hcPpqR_PQpv7Ew4C4byUhxcZFBDzqVeBIZg1NJsInqUgekBWvAq7fk4_yGRCkyR2UyKM-jpMTtBe48dxs9vGhofiZcOE39MpQCYd2VYY_SuJ7f97kv4K2VCb0Ihk7V0jiW-pYaXfKSYTF28Qt_XJAt15Av91T5ute44q5QiDcW4txt129g4ZLRPH0ZQbzVv6pbIavOModMs7aXeE_NFtuY6QXnxjmb0h89swKQC1x-hz1ozT3dUtgCoW6JebQPiLWsbkLarL7J7IrfAKjK-o9Tq0QgbpMNupD98u7tsTWiDNcXMwPP7zwt4SaLg4QE-kDgqzsL9CTT9W4FW3Gb7jwtI00H3yI5gMNT9eKfn-NIELBHf3gcQxhcX56rX0QuhjzyWkLoHuo9UciA_ze2GgGpG2vCusYclFpvR4TkTZUye90OQNuXRYUIFQVwFOdUnnVjCzqP7FPuzou_dAJzgKT8OrVpyhptYOgQcFPLGWBoDC6EL5c-AFOWFtrOKy3k7I_S-JflYAqbi0gGAMG5Ryo-xtNdvZn9D9rCOvi45fmUvLaqMljFP6Ye6UUM8B-b8g2BIWoWqZpqULpUDb9KcZgJpX9IvJ7CviKFyzi7pRnnByKdwEFcnH44HvzWpie3j4Kg0-vbMmHer_MIAw_8sT_wbQKcYb-0HTCAdatdwQTb9NLyvK_-kVVtuCHpjA6AmDcbVwqikPFrRnTU17ytL_VpIq1A4wkwq3dprs34MB-U-5TdelFItBwDhB99UGaNOK57Sv8DooL5WdgcAOIVDy-ySg1guAAlNY8A9Z9fb-rJp9SQb7NqNpmz5y69dY_fm5lZ9pR5jTogb0KbDFb1QSBEU2ttLg0kUpfaUF6dFAvVs9eVooDENFdZdS-U0NnidmXMdgL8R_eROYYQQLxBXHOLtkM1QxESv7DJDx3ScTT58OrYPopvET17x4MESNMfz8APCprmF6fTjP1_SupFASluTgoSMVbt3frQ_0X2iasxPEBMOT77QiQVkZn1TaxBCvo-d3sADPDTX-c2ARnOk4eJg6BSiPnSTFlgGN1lYIMJc1CXY2yIYwoiU9bgeYOrnlv0z9vSCK-yERMfsrfnI19XM8tBwi0QL8tzsACvQECraky4Ng31ncE6JWHu4nD4xM4t3QQhqwAUlN69p_TNOkUkimznQoRTqrv_6sfXb5LTb-g3txVD_LXHnS3nt2s5QFo6yKCZXeqMlCKNQMvhzags3rvk7MhGTQ4bzwHcJOdGp_iMrSM2XUuk6dg75mgWIiaEqpCUgJSC0XPl6bhKO0KiUDuTG2YkG2pCRHejVRx7kZniD7s1H8oU16FW_tyjTRT7QFzRHDi1NFG1FTPTc_JaXTVT6IEuZCSVw3YWw-wx049dmgk4cDONoDMsOFMQTLZJGKr1I1HdvokkWnNtF02n2Xe-D4nUM8cOPijTzkX-KAhFkQNZeY-T0mKMkdyF_byqip1LoXxsNV800jaLczLKp3odiOab3t4WAjBRjU5K_ql3MkQTlGcmsm67o8QmWoKrmTnOM60SePBohIKypRNuo2BLSEfQ2N3OeyFLsV4ZMKMhffJZxkL_UNNgU_42rCf4vn-MlY947hBmF2WXU6EKJSlYXswkSdtCj2Sx7P3jR_e6Z69qVrKT-vvX_jIqqiO6lf2iJNJqupO9uCqlRpVK1YKf0ax1m_ONjtbszMfKVYW0nIlx2FY5aeNWRBn2DK9-tTr_8h9yXVGYyajVbl7Jh_NyOkkV2WfdqDxLxZ5IunGFQxeCI0C9GaBfdWnXhLmPrFDSCHjiXUAHaki3UG8QxZk8SIIM0u2NkGiAnOaZZocFDJ3l_hTd7lkdY2j_7Wn0_2G4FstZUrDrJLLyh7Aljywo8A0m5aF8FucJIcfJu0Fo3Auww6JGtifNFHRQNFhMQnbfKvewy-CD4dYA1DDcE2RheP60JLc_7LS-vavsEeDHB_reEOJuE_NnTwbRvLeMNpBC5YLASN-F5kdA3jjT8bIsncsHwEQgYCW2hv_2YvB4SZxPzSOfO3ahAfnkf7udndhHC5E7xVPioQ040ZPNjm9kys5rgQhAjtTHFEETZUlow6bIRb9Sj-ohnVtUpAZUCZvZdIsMEDcsu_ggZAtIfuvbeqbANBAhPuBuMkLaeL7XLdSjnhTprau8-cGDycyfmTCbwzAwDPLHHMUZeoCrTqpSxsSzkc9QsB_GpBTuYUggub9sDW9Uwvk-wD-RPlCauEvRPM_EcTFSrd4uYfLCJb_x2QsCjnvNcLSMZuKtcMApUG8w5tc0jMWM4We23IcuPhJcKDtZhiC_Jgx1SnjyKEpSWw2GAEf6VkcX2dL0aOUjotOuleSmBph2156RZOCpfvb_is3aRYgS1zmaFCEp1vweuLJMVRYmKzIUguUNRu80wH01ZJ_Nfsb7LJJ5ectc_gl55adBTQsDpCIBVqAKP2bQN46V0_EfayDylt2uQKCccNFcsCp9Uih8mVdlkLuPr_OksVrTmsz1KUe3WuhjhgshT7bEB46gjxy0xBC1VNBSWMZYY-3i-76uUnUQMEs6LlcZFPEV5jJyoaL--lBHwbbK3Q7ew3zq33neAtvm5WETnlo6V3r7rZUF0Ld34yEGJPG5DEb_tzfFCLL0wVNTr6Z15ler_PfDLvjsaca5ZSRwHlB8czIW-zGQDf5U5TSPuEYf4irhJWirFYhMU06JH-EICl2z4jzYA11o6ZmzRh-4eLSys0nA9Kj2QweEhRtx8IZlgI_RZVRNNcmtgLFLm0bgiw9hHby7wNUJfsfnircrUaHEsDgSsShmDG4y1YfKoVXjNjNqsG5_AawdFz0k1PPAi6A4OWxTf6kp-4imNCgJ_lXjVh5upi9-4KKAl43FL7GDDqlBEL5JOkx9IEhPaimMsI03dOFtsd4lzeBK6-OvStRocJYlLj4l3LJfokghBsje4xpw0L-RZvKRnVbr1VE4Rh4qm0jndRM8qJFbLY0kPq8nUIrzqw5kyfWRHkJHQWpBwusika40c7k9wv995nXJSOTVAAjoAGL9Cs1GwZ7i2UqUM-vQJ8yIsDtY3UIuPtw4499rWfemU4xf5d_RGwn9tz-pL-lO1Ma-rkOFZtUQyTxcTsiMDh7035UvXpUJDn0O3Xn612mIUG2vxes4AFwJ6FM5Xsfdv0g4NnBvAy48Uotbq0GDBsg0bRsQ0A3laPVMyFemDGwdSgXkmSM-2qq3k13dn4YtMqTqtD4MpBeYku2wkmIwkjZ_7cA9IrmHTzAK7Dzp5lxF1mNObL5VUnSveR2yLjfuWyMd8ti4TUFvsu42QPwrmpw5CxWeaa47TSDwjpUCZsFM89xO7ebrvPW3FWlQmN8JX7teptJlYtYFBn1ctJzpYTM03V9iPDYWX4oa0b1lT2v14HpkNFa9L9nGVNRMStSbT-h8t969iVvIxtraVnSBqiU1ekoercQJ9TAN9yO-g4CuaFLv57dkm6kY_gHNaAjLNattWprVZGaykMwsK_CAAJA9_klQlg5E8rbiyISqabqoGLItTMDiJYpdy_eci2Wi_9CEMt6isJCU1Kk5IUTjCfakYsBupCjQ64SWkjcc2JHLmTx4_fxjM9LxvNVumozIVebjDnDlOMpRUb9pts3ekvIm9W1kcOUpZ5rL-P9CxG7vpA9S0-QeHgTW17T8B0r6cQtw3Wl-Lh_Z9HtoSIpaaoXRJPxpyRSUIOwj12R0gQBORcvVvFocVl4AjtY5-GRxEU7Lf2FLcUSft_QbHgGCo5ii1vGfGlsWsIEFghJf_hEU-9na_jrfxMcJNaCK6R601T6NguSUxxyNRqn6KhSj8mK7GW4dmnwfSzBp7-6XC4yccQltwoZPZH4RoPqXRFBJEYKo_SOlJ4cZARlIL3iJwa9dgP5tbpbycUrnhJOZ8yexn-yoOhAzqJJc76U-rNHUeaIM5B67aPh_nWvss0Gkj1zTPUF6eNa-weyFS28_Yl-WTubKvWfKLcSkR4Z_zNxa1sqhPy9srpe59AG1YtLzW291YebgENjycjKVV9sMuSGZBjtY86S95Rzc69cZ-OKxOzXA0x_QIROPpgFgmIx5IV3Boza8BCC0oA8LaiAVLjCmABVsVdUbi0pppuNeFNBOuYIog-p8lieIeNCtqqdVoT7oIMxVBt35NgnKFw5zau5aFNG_k6Dbsp6_o-p9Jq79_gBbbeIGs794N5D4Mf38RJ-_iXKp6QGpkJt06pusYW40H_bzRBDwwgziZw73DXijQVsB-Dg7QO",
+    "summary": []
+   },
+   {
+    "id": "ws_0b24a3adb2932f48006afd66fdd42487d0982b0efa4e7b28df",
+    "type": "web_search_call",
+    "status": "completed",
+    "action": {
+     "type": "search",
+     "queries": [
+      "D-ID talking head create video from audio",
+      "Synthesia create video from audio",
+      "Descript overdub and convert audio to video",
+      "convert audio to video Murf Pictory tutorial"
+     ],
+     "query": "D-ID talking head create video from audio"
+    }
+   },
+   {
+    "id": "rs_0b24a3adb2932f48006afd66ff8c3087d08c0c4ff82a17a60e",
+    "type": "reasoning",
+    "content": [],
+    "encrypted_content": "gAAAAABq_WcbvtnU-KlBHN2ntMksPCKe5uWlLL6U2SvO6I-X2PQ29oNiAcG7kYjYzs0OsSDZjyTF2oA0iYBFIhM-LlXYdA3ialTmEUh_1MqFtPe6Wcm1sANSWtK6TWYDe-IKnO_kqFuwdEuAVbBaIJTGcLMuvzS5xMGcL3JdgDWhPdxj14CvGirF13zcT-dvbAKvx3x1iNjAPHFXeXuA8E5jMj3eHDY4bTpDHARXCc1C5xeVHSMCWJmFfuknwSVLhzyfErhotPnZjJAF2b5lXUQ3zZUw5xZEKEgpHvD-w-GKUGN1slJTg6zheS5t7HzBmIcRFuoyYVDEqE_gOhaeQrjTlHgNLSyq1SFeUXqOTqCPmqNZjIivoP38N0zh1uQY5qrP0o2ABnbFa6dDZUX4cSKfW7lISxC2IMZT1ZdkFUF-rrFJHxnAh7lqmIYkAv7ulavhoylNPThMRjl3no2yzoH21m0Haeg0UbNSwdsUVGr53swHhrt5St2UtJiUR7Lo_GGDKRR-L_DoJNaBWI8xxWfW0_MV-3RQcHW6UKiWmya9EWC7Tz_FI18zK1e12VFO3oSdmerA-pMUxfozn4kyd3xnhsYa4F_Ofut2pUdsnT0vuCCTPNZoWqKwnDLtn2b_qKUgVuEXRkDjves7TpY0KttUj-DNgtTVRSav5sikegweZHA_hIBbMFSErXeDN3n8mGxnR1zfkDzDcJyrgP7Q0TUwYQlO07052Iq1BgZQAcwNhdPmmq0eUtUScDtEG_Y-ItbZpehKLlErU_vW-k5MraOGIVHqpCGKtQ4SVyrQjWNSn3CY8-Y0NUeYFtPjKutdEcqCAtSiAOzP3pDbZjoxcTJPb-oNvbCLDTK4ZIBF7k6t5QGalDoIBDPTQm5WZdhomuObMI9KXAC0tozNHWcSNuqAWZMeIWh-PLwYBJ54GGlub81eb1lVsj9U4opNpUXV_6_hGCHcwmPlljkWGKXLUJ7PZSHw-ZZMF_t10fUKqc8LMXNm4UF9wONquXkYG-BznUNBHOyviUbrN74ez2r-M5-FR31CsyH-EGejnBCA8hHRau8uSUsAYs6BObVoa4dZE6eyVjH5G0ervRRs5CDKgz5OrpUqTJhF8ZzTQbWJAlUhntQjcLe2E2DZ7e3wIa7qWqne9GZnRpU0AYxyPM1kqDzEgllIVc0qdkXoYCi1WhnsVXf6P43v7GOamGXg_XktYlsgNKotKdGrz9Bd_AaXFxFaPmzOLIK3G2Z7qronQMDx28e55Oi05ezuVbDrtOl9ytI3NwIwCTLB8H55wP9U48DrGXlKYKw-pjHOTbGaVTWwG_cKznRiXD4xo-9EiYyz0tBJJpebl1wJhX3jSEMLiilNBBKMgp88C4_9RlY0rZvxUOUEm8SQMcSwFVcJ68NHKgGUBCC8YA-_JkjSfWfuO4mmUOmZDmo7E3d0tKXS6MZuASkHbbM3pzpz-EkbOJryaaaVEns8etRzURgpZwxH1iVjicU1tR5df7znIfavB3vY2GZ1n0-XAQBuRXHKLqx7ycgFg2wNxMOvNS2LvkvkoYPN54o4AVDDnu8oc3T5kIw5aikDwkei9BSB5c0r7fTg4BP1cB3uJq2KIod9TwOTa-NxAhZ82EGdcaH7-JwXXkwM6hjkCKT6N-C5jZHt01yCqPzOdlVHjlOgzrwiBgOUmg5UAqTAdB7CJZhsakfoEyzMCUkXlv16uggzF50RYLJa5eqaT-T2POaanUZlKySJYDZOM0w4ONlFlrRooXqsBe3Bxt7ROBsclkC6HXIQ2rHWxr78dg2bj-Tgf8tVXhOl2vrT6pymSUVwjtEIbEUc6iW__sm4E7uMee_Vcf5t6aoQAxZKJbqzSrfN7f7vMthDAqLYTbjPcYd-YCnmAGdpaaseiGbPNBHM_iL0GvqmArVGRS0nxHBKmDjarz-Cf-U9znvnIc23CjGQT-c624FXqrTWDxEEhdJ-ICQscm4K0p_R1wBbl17_tIZYkkjDc1HBr0fzRSZqbid1WgcVmJSt_nftVmywLFYGGjv6sNXlwY_DeaJ8x2NeMWC8wkUHm3ULWRaVde0hlq50pLE1rZUsFBRhLhcVgYg7ToUT0hlk5GPpQAIwpVShHvuxC893msteeHll7MDe0p-50qWBq5_l1izodLXZ5IzBaqYJU7GHklZSPXBU8MoQ26tqbse6tPqnJZPMFGFSUBkt4YmWfVpDptT4vigKXu8OLj_eNPovSAgVyEMJnxSDRGtDQhHJl5ZCQ5wv1DFekSf2tstFR5WFGPbvWoh0voIg_cldJd0nguitAtkdWLDbjQOld3eR12xAwB6_vAK4F7iQCWUS_HuQDKgR0Q8vmVCUXNambpENeBmJw4rJyPNGGH4J-IdTvgLSArNmLTbJQf3p9xMPNyMecUorY0FyDwKKuZL9Yh_Nyli19VViw6-liKaWqgDN9WEOcj0bGgAq1hg2lcIqCamt3cQfCfgntaz6cMOUqA7OYyhLuhJLNGq0qrWF2nDMEbuq-wZ6bcQDz7BqPJHPFgICLjiMlEmUTC6Z9znbYOIx_AfLRons6Mgb2EmEbM8LtQzJZu1D5SotxOXaR7gmKT9D-clHVUWCeBfIoNVPVIPGlHPxWky_V5dRT0rDJ0818ziS4fkpDFSnaDzGgnmhy3kqL-PM2CV1jHEaKO_ZFMZnixjiC0tALrVfkpwpWyeawuAQHT78_wDXeJbRrgvJYd3R9pHChlVE7V4jruvmt19FFl5egK2rgZgYTfujPP7EJ07b8YFfwQUF1F_6P3XF78c3OpNdGnsxN2EYr5tHeTnkm8Qy8XaYF4dwFjck-mMCFNbZM_eSfCTgXeEi1X8_aiW1lvi26ufEpTZsNii3EPBQ3vQJw0KB8NXOkjOwFRUndyhy2e9cQM88w9jiOcj0YOvl5jayS8uboWbF2oX963TpHOFAEutketYeYghsS8qY7khFCOVz4H_LMMEm3kTDLeJVXdibL11rGHuuOpxtYmjnmJuU2mkx9iY6qWu7f79Mec6O5F9QPvgLG0lwa7Ezg-bpNbS59nJ0sEBGMrPx3MaETFHPD0bSCskP8fT3bYGxp3baAa7j5SjhwaNBNGx0D6F5dLlLXNcqIsrsTMSA7Hmsh58w2zdNnA4049q9v4unaSmqB7bD16VhKgnBRoh-t2FQOUS5rmwx81jgJPPRuMhoZjwDfBJDSw7Ith5EozLyXUWDHWd6vJBYJKcTw93jPVkRaRZjdsHsfk1LMN8VUS0BTSckEFPHT01XdAW9M6mVo_sfQEbfALARnMKFkdxoGbHiv6FzxSPpACt7NTof666mF6mUXMTixSMPiigyINsQbtZuQoUudWCiJbuR-ND4bfdrf2SYOH9-4U5os_V890zCEh9WMh5gsxaOGbc0oncthY28viPQlPsuemLZNSuTI7QXObo42Sjwu0v3aTBIDFRpt49AG3-cc6xjmZPFk3CFgldRmfCiJgb2L_KCmFF41RxL1WIZ8YS7uNm4YKBGElix4NcC5jwq7M7GWeOEHhxQAmb0PulCJc7va7W_kMxeEW3kts_fwoj5TjI0c_7K1v-be8PNRDTnl_W8g5ySk2zegfnYI4v98oA7V4VlNO_KoU34DcKa6Y9Atn32G86D5Jjq3k_1Dg3zqo7brgHR3_0sEtkcA8B9b7zGb5vIp-lPZf12IT-GycU1_Qud5zBmMlGt7zZFsndwB2IqS5NejIl4NzP1Hly4MOUmYm5sY28XuSsthdwAUXOe-1hGd2ltm2bEZ5j9uNYpXSZnUuuRSKVX6XZlJAcvDCpRUbH8WLmc1PceiTuKVexNUwmNQgKrTByMQWlKfROW882zlFJgUb471P1K3Lta477r5hybJU3a1jiNw7TtrGOtvcTCZPkgweLlE4ePjN-TzGmt5ODe-m3qjPmVTUjmgwDTxQRW3TpuWW1hD_Q2JV9DoOMOMkvpKUkpWzp0IF0yFmJU_qU8j0cOHe38XewG_lGsOJsTBEgtxI81JuS0NK1UDxQj40-sSfDF3c1IMa8XJm0ZzyqPa2BHYXKeKaIqTyk-dpN7d30diZqFQxMwcn-miEMJcgtd7XRiit-wd1AEG8ZBKPrnLBqJfrUrGBzBC3rytpeau36UBzfu4kx3j7rNmWQpDvIgOIdLWwmXV66UE-0QUFEbCtvH1_T5I9Snv_VQnfBzSCz_yoxUSVltK9359rEze9VjuvVWHzkz-6IOtYb1a339Dy8OMdy47CJSbZQS3NvTPIMEyyNvmSxtvzryPeZjg1g2_QDQWb05iM9MRkSdKSbcTzk-nNyVVSqe4r5s6RIukyhsTSFnAOsRFEAcAsgKCCNXlkOnsdBKLK9ttjOm1uWpMp7_R37vJYFtgco7875cjx-h_RDLYXsR5DS9-B2eP-_QrutktwTzfIzZ4FCx6hHrXhSD4n_I75BMt1gt9SGwdGitEWRbGRhrd6a09DqqAFPeJrtRFAWR4jhCq7ZFRitYOXWnEknie5B6_3fzvOXHCr8sLtlTSqFkRE2bAnQ6zKFRCRMy1RP9qmw9xoOy87MjXk8nDpGBnE6tePvWojJoZY1cTVl8wz0RSycxsxmgHSsmHdT29CivA3Ihg163yzAF",
+    "summary": []
+   },
+   {
+    "id": "ws_0b24a3adb2932f48006afd670171a087d09558fb6983d42fc4",
+    "type": "web_search_call",
+    "status": "completed",
+    "action": {
+     "type": "search",
+     "queries": [
+      "Adobe Character Animator lip sync audio",
+      "Adobe Character Animator import audio lip sync tutorial",
+      "Adobe Character Animator automated lip sync from audio"
+     ],
+     "query": "Adobe Character Animator lip sync audio"
+    }
+   },
+   {
+    "id": "rs_0b24a3adb2932f48006afd6703840087d0b008549bb4560606",
+    "type": "reasoning",
+    "content": [],
+    "encrypted_content": "gAAAAABq_Wcb7mZlGb1HS5PZDvG3Rkz5eyd-ZJlztKpZ1rrYys_CHLYgWH5Qe1Fp7LI5m8FGdH3xUzlLhSBoozYvqCliU77lkponrkf7LA87cz24HD7h0036IhoEjhiuln3M4op0ER87C7AVPLPzTWW63nGRHbEQLSB77Qmxa5j4Om5F78bMX3zOtlCwFg_wi-kFspXr8S06LMX7QIY_0YIfO3pYuMhd5SfRgETW99HIVqbEiU1M80x2jXlKtT_Ooi8f94oLM2XgrKXrlUe8wAr6kR7sGA8gpCpvb3bwpz8S252YfH6H4dOJY8OEYHOoFiCR-EzVLtEwMR5psWJzBCHPgCQyftEJ0qdnnO3RyYD6VsWFP3WBxPAyAkJuJKa_dze-CdezsQTZktD6_y7E7e9QertBhIHPy5Lb-029Tobs7xVh0QZrKRDDW-dm4b8qqYCKntPFluj5Zy6-Uu2uy4NMgewYmUatbgXTBBzn2G1im4lt0Mn2oyItRgaybUKRLF1Dl61HW7ccSpfgO2gExZ0izUOY_4HWqhseb9j7ncnUcrnRmtGojXFxAqQePdZJMCu68hZIVHC4WC_T62T2iDKpEP68l2uZufC0pfgrHh7hwM7tM6r-BIaMKCRXAFknQI_vd5Z7ZxwemVIDyMSe1Ut7Dip6glBBtp2gtBqpVgXTDx16vcuTQhT2SklE_y78qBFbAGxodA9opXYWLkx3Cp4Tcq3fX9FXyOQxcnLndu87DNF_FLfvjoiDy-UHdX2rk4ZDv7LKMUiVsXvqk-TmKIyr4IDiNXy9b57Wd_v_CaM0oupXPd5C1sLck7hjfNEY_Gcmm2JEWTBAL-3sMyRKvvBcslzTIjTSQkcfScbGD1A7E9fTXu4ozVScs_orPTOf1ZaYFJ1madfLE2pAE7Jvw3gePl4kRqgPbJb0R2lgPVopJJtAGSPhQqFuj85NElHuD0-kXBtvhEthBXv-MliPhQ5kodXVDvyRC-5yUB58x4NvGHKoQcbG8ytWA_HlY0m-q5WtEQep0G913OSsr7C0nKV9TE1LJb3vbY7Jls6_n2xGZxXyEgNPDEMxA2Xtqfgd3Q8TVQXn7XRgicAkY0NmWLRBdmTPo5dkSImDtiHBrCNOpfpCtwskPcjUTgYaTZUy1O4Opd79UnSsnxtAxXSfbNMtDvAZNK4SAHGzyyihsEeReV7rP0tFBHN3kQhlz5zJzZv7o-nUdJKZFzuaMBklk-8KsrY67MH3DgOKPfP6GK887fadjQ56iQNNICcXhwFG29QvBASxaaX8qY1eFX14_7TN0TzQz1VjhmBA1PzPUWuYGhXjV02IbbUQNLBdWFMunKAZqdMCfWvMvW3aQvUDlwjBhn1XZcnbwqBOOdQQQIRQNnPnCclr5gc3hBoIxjAvBQWPSAhvEP1JsnesfaJT1b4A_FAA3s5D0rCaL_xUtOneMmNTnO10jEoWYZYz728Aq7TSeNlyiiyj8DjwaDLoz04v_NPNU37RiTSbcj4wmkVPpr7hrJmNtMqH_5ayDPPSwOQ0y9TJryV75rOQddfU0fktEx_dzXyLEFTLWuGKbpd8DJolTMG5Ltqf9rpHbHYxZZ8R9rw4zo-Bm3LMt-HeX2geRveAFJgJwCb63hlQ0xwjSk3M-Z411txBRl2IsgDXqOMcU0MNfrm5aH1y8zeKdusOadflkFaWuDX-UNohpYFQzcinuwwfpW91Oh21FLl5b7-oaPYycWQWpUGACK2Vm6S1PhU_rNQOpRVsjGKbh9uiT6uB9Ia6uoQsZ8rLlf1vwEGtODeuZDaJNItbsZrQ3dycKEKJ5HToi2Tgai-AbBQjryAtLg-du5d6DlsIDRdkubtiWeW0XjcAXLK5fWwO7zxr4lHKYcUlAv2iq4AMD1KFUZaswMpfpQRoRwqd_nL1DHXn1jpG7mIG-IZ2dBnQfhGvvR7TvekuWKw1pxoQD5OcUAi1mnmYj9ZuRWOZvSw3xePg1ns54qTgvT3a1U97AK5srTQKYIfY3XUtwyZxT5W6eBFMDWAe_f7i7_hKMVoQW5L8nzhaFn7dYmNniYUnAPt3m6lJx6_T8ULkLA5rBaz6DPavLssqLSpgF7b3oZAQfDom7djcojL9KiMJ2dv5WiABDMWFem5OHElCfNGrNBXxdoZmN9Nc2otxIDvujIaLbh-_RcK44ZJFxJVomC-rek89W4IluH2pRW20huz-hTP7WIsRwkOiOXVZGiH2bMHZ4UoEDstfa7yaMG00haWivxB9Y-eJAd3DnPP9sKl1Zv4whdYSEqRGlJtoFbi8gdqwKgIybGrOcVXJVQ-F2pxcJaNu9uNd15NsIwlJXVuf-NLW7YXe-qAWiZsTI4jWguoJBBRa7SiTayXINrXTYyoDND344qtdt2T_ahZA8Twd2WB3ctx6jDutVGSHA8r6wxX8jHJxxNzFDgTQbMURsurhsmTOA5fbek_gbjz2zLIlCArcwcfWFtDkBUWjtc0zMk24I11OfuFQ1WULbgSa6NFpMEvwEvMfP0Vbx0OsEFQI6ckE6Ku7qJdFnds9q0unSP-DcoCVuGXzGmYhTtrBcbJ5VqVm0d1jsuID-dSi356aMd0jMJRfBl6ozYwUlKtelvnwIfJ7mA58lhPUyL8Q_ILlKOVuBiFfjIrsyf-X1TnFmuTMapwNBjg8258-UzZbbEeylYqYZi0_MDZWtRS6Gqlzo9g5Gx8ZEITolm32LKHBZCMlz-H7_WaXoXf7OWSUQCQy1-UBmztVgzYy-kirZ89yH3IRkl2o5obxkt4kPuwPhASLbu-T_PIWI9QuN54NEMVKWZgLjkXjaQ4p6-Gcv1ccWbW7Rp12yTm-NM5xaQhGG8ofEY74d7kcfv5oIQARoJ3iu96EdvZ2EB42SzQ_cFpu02r-fXjsTezY92oj_oI8FLD2L8a034NySiSUm99cPB6_7JoEOcn0_eCXXvcDrWrFBDcaicnplXaD4Na-qEWNqX8IyN7An1DksT7yYevQlyLnE_I1JYnFRdxq-Y4Xw3jVNEGIJX8J_FIU0QhJzCKuym1zFJ4Rhi2qHT4V06RhzdS8wCf5BO7NXC0ubbtGtM7Ja5I-XcPR2DGy6uMGEtW5e-HBt2UgaV5lknXo78wlvemlacZfOhb43RtQ_rNSCEMZnzgoYA8dfoiAzJHYl-yYIKpCg19f6zu9xIeBtBGaKRZxRVEvjBl-qnGRVrrKiDv42TJT3Nt4OxP1svClb940bdwxCkwfq-RTOV5qpXyTliZEoVlzg7fAw5RoVo1x4_NiSAuuvysgQpT1g9qng5oOtxySk-EZR7JRJQNU2_p5CQvDWiPXxtqki6dufEQgvR-GrpwbcF8XmCYSx0LCyT-ydFqlwZ7-CqaYOXpccKtGOAOj_TODFIOA_YtKmYSSNe0rw6YYxs0u-vExtnFS5JFGRqtfaYydtSHbVqIwzndvPxe7ZICHJQ-zuFDAM73KOHenoNzdjUQAnD5kN4i1JNXZ8K4LY-1eFuf7Ii1jL9PbCWHkp4m9c-p8QmtQu62JxCRe3Q7RZ4r6SuqOpD9ZsVaEnxDml1ZW4jSNttsw2IwQIaXcDidC_jdz3J6tGtuBfPj_TFmGlgeI68oKKeIgELZ1qC-ePvNPJ3MpP53MgT55hNwtDmxGCEavMHk3V7t2u_8QgUOSgB9c9fW1wm8eCRd2lAe1gfWblx5syZItUfqqLR5bPmil0_kzvELdHCzWXdH23qOgyXCvcbdLLF2uyLxe2Mvn16nSX8t-QWlNkHm3yVuQ3AOiQF37wmXxT_roXgD1csLFxYdGCQRPt0J714UqEVXWPOYH5Hrd7Ug00z_SMzLuxOwIwEEM0tQjWT2oAAObSHoAV0dYDBAWRAfoer7eLjijXS4XadwmbelNncwZrKaVACHB3VTdeZRS8bbNirPTK_4utdi7lWqe3fIbjRkVTmgUHSKnekVyazv46clNv92gYZwSOccL5vg4QnZ06pT111vF_Wk-YmjqCxkX7xshu6Si-9HUIHn7eAHZgYUwX4HZredHGYr4RcJAw8jJunVdmmS9FIzAUt6gDS1jf5gjPYNu8Jh8hG8SagMmcQyf9NgzJqN_YhutvhjOQWXZ6XBFr9y8hIFEjX1xAE3_gDK_pNhgFODrqXroOkwQBpKyWDd9944d_HFUnVZfy2hzAlhppUzTXB2dYkB1wVyZkV2Z0dNSIAHwC6p7T3p0K7-v2onzuJhjSJfujkDVXFpb9bNuFdKfjO1WOdqhvcYKFUnpji-Jn8-uKSfk0umiiq5pS3gUlh3SxujPMGGyo4b60yztkfzwXd_fejOlmYBbJ-y9YAG0oWzPMZYp6trSR-3Txu6dcZumDCLsOivPl02aqWuu0Gt0UOPr_HzntvX54iYOZPB9wV9KarrmJxfCokv1BFwP4Tj4-ywk_otEPuIPVuX35aGncab_lVOGd0k8Xg25axTGLqp_YXqi0mzpCNWne9Q3dsV9O-KCFN4Si-XvRlW1jFSMqGZL4TMKjvnWIoY-6y_Dm3ZEPzQ99vDgJQnECyMXSNoCgpshlUkQsi448IIZ1FqzLH0g3O6LJafDSKLT8OOdUnWVld3-4nBCF4b6MI4sEhx5V4OBlF-p48rBLJOWreTB5a-kJajm0zTDipboTnTEqwmcsPt7otxipkKfsx-osAv92x0km8OJ9prY-jEyDM8wbX-6t05jGoNoV9arn_T5kWD7t3Vt7oMixzgxI-mkrAWCFwVvlFVrBQYJofiz1euNKLY4Kx4ua19K-Mv-htcYWjLJUdEFWZTUG5zo8DTS7M-2krQrR7JH0L0jzA9s-3weBwrlC-0ltm8gLC4Xhm4MlUZ77Hf-s_hqTh047rJmghqb-72LqqbJ23-6aKTVAlJOmCqI8Jw7oo9jp89CEuASzWDlEWMieFsRPQA5kvuRECPemLNVC2NPZjBfjolHLmtvHuzCB_zPY7QMZD-0hP1_lf_q3RhTeRh5Kp_4fkeKKYp-SMNXmKMAPFi8hUuRAQjuTh8TGdwss94WhmionobRwgmftBfAYZ7dww6w9DepOnru8O0pIUbLn_b6ZAK-YI7YIWpoevWC1CXWcn6c5SGZZ68Fw1pBYObMP1EbnluCv5S2h9X2_7dnBpmUzIRms1HhFu5GYRpfuiStSnGG3Nw9OWv0Rbt2gXBvLuGZb0Czkld4LXL9hNw-5ONWs_bTQjEuHtrVwKqWa9fVNI28WVN7nnszSFbxuYe7zjBobd5l9_5bL8cQTjqyKnSZ2HqTT1-7zmkpPom4Ki6MXtUCrPw_WSOgOv_W8pgn1bVb6Rj3LTS5Ni9TnnwYIBTooHhQTPdEhZjo3KspmCM4VSBxYMQE-mjg8BtfYJQ_9u-8pyggJQ_coY2k0JercLGqYIRJf5ej-AU7l1GXTfHPEWfEfHLP4N1tyL5r35lWLdyIwB1ixH_gWgKRWDW3Sx75wXQALcLz0msNUr7hr-PDkfM-vwt2FfTEHEZaMoM5VS3x9cNWkRXBDBCgj2wDHFyZXhBjhQaA_9aEYXc7yuJKtiRmfeTyqTuZpbQOxGjHBshAZ0t7Ej8_VQdK7D2IEd3KUfZhPgQh3Dx8qyUj8pvdQNre_3R4qCoD6XC0jbe7CBa7_zPROPBqgpkvvZT9Do1kKqhGmKIEPuQX6-tNmc32kuA-hY3vZlH5PG1Ffu1XeD5p-P6m19CePy7fte5mkfm_6JDpB1sEui_73uK_XWJfHB3uJzWlJKstBT13o3j8Qbye9miRFB2kmpDNdFkjwOzEvEa4dKaSB2mryToEvv15sqXJcvPx2USVU4QwlUcDtEWthQb2HcvARFmPskzxJNPpPBcNTa6_40I1DAGT9NB9AbX3oQJaDJQ5T8OhcsRjfs-yk70s5fC7bTMq_AbUPmlNSKg40XXBoTVHIcowkvrKy3xrLiAFYSd-ov5IQxHfRRuoD2aIpvm4hFmynMaXIlIh7wZwSSJwTsFCbnyaKFEQZnWrQVqPGj7KoZrQrO9UhJK2MHXgxxrvzGh3sVUbgYW3beV1iBH_UYUIplmRBXQAI3dVyPT6enyoK4qRJT95MdUhxK6LRHCw-jUJkfHTD_RCvn7f4BpBjmbcP-d0KuUS3TNXx3zvoI-n4YjF1-F1k25VI_WRpTSCOouYHc0IopCd23FL9LJX6l8SqXE6-vfKO-zXLk48MC91UJyio8Fpid9k4h_qtC0tx7omemzGuQaqYYEFhK74hlwsfWFPvMfLG0gKi7asGCIau2Dba-Tc6ufHctRJUpjXhE9C5pcOOtla4vdDXlyOSsNvsBR6PLqr9jPrZdDnQO0ELS_FkJbTf6XBEafchJACsb8BIvTDglulHQZDprX2b5GvwNDmvaf5zbUAo2TFMdchS1JBNdJ013cRLHSON6weC6DtUcsgNbY8PJiJjDcp7CJagPwPi5553MNP7YukS2v5hgAP8cDoyO5HtvQ0TiysVsUSikxv5Spt6CbHIvY_PKGIIS9z5eDd9iuJsx-XrFZEf30y8hTsgZvpJdAxenHbmy0eypoRXnSpp6t_gX90uOtvdqVU8ErgT2IQ1Gdt52w2I5znDXgg43W_PyMkhjj0FMOj-iC1-EZDo8D0uLjjUIrZVys5MzEJveyDP2gD0cJ86ohVoCdkGfwdhmxTdK-yxsPMUpjq5xoBxgic2jcWkReftjpwf4I2DoXX7z1xoJi5Oh-EkpU4bffU2HYeEp6zNunIVmsa33DmpuOro-EjGFi8piMoe6VQh7i5wOWrlOzeVgG-FK6Iy__L2aQu4X71dcepn-5__q7z6Ba-VKkMEMR6RTEE-3KDoMw5LzBbEkHKbkl5boxUsSqCXcGkBJhE-ZUcfSQgpGq5aUA06z-v021JiGDDFhOBRJpYntQle-SknsRoiX-pv_-WIOdf7U4Z0dsp-Fv6HxKBRCDQN8uMJCbHSZdZBzC0HOGxEycfvP6m-DiWbF_H77KgIetQPFhYUuXPAcMkNNDnJO_CG54qjv5hWnHD01rPVnEcux2gBmvwSRT80juQng5WjqITYHSHfB96I2KAkmakGDTmVQL_5Q-c-4FLQLo6yXXZD8LJOLYLRmMypy3M3c1XR1ONp4UtwAePx4RjKhuW1v5STXth72TY3IOe31ABV8zYrLMr-4M3HQheS1soSMEgm0WI_GVQ8AOhipDc5LJcG5YdpalD1YEdf4fygPkzxz981P7Aiti66iuQzvc4breZlzA4xE7dgIHGBohV20WgWiNUUhz0rTIFek02IHcCr5BAfUViSQVix4Nb6dBPAyRw1K-FAehgcomAHoR4IjPxHuW-GEeqXu0WUH98pP0gq9qIMJG8fc2QD8B__8wRYBU8nIt28QHf3_mDBQ_fA4cxA4P7pcSmW4Fpi2xq6cfNhCK5Ytmo9AcOdZFV2Zxkzz1Jx8C1GOJQ7SbWPYb_xODzhYAU1xDSAGxVgFtFSbJ_TwGxypm2aSzXHUOdmuMrMtUFQ1nFGyGsRnGSZUN-Tp1-uTTPcb_EmOt2WNBEusjZpOwqAi8tri2CdBOUeGLjI_TVTLW2IKPpZD5p-Fn1-Df5hawv513j7poOSMQnUkco_c1KfDproVolBlcQZWcaStHjx8w-5UqpKCYm7PVrEIGMsGl0ZRkXBWtLHeC8cyv3EMnaNk8thTsyRAx0YgTmbYbutf0eKFv4fWQWnGj38DcagX7ZOI58USUIoPow1Rse7k2EU9XfBbC7mo90Liz5-S248cmByawHtv93qrEnE9THmIarHelfZfBY9InNPHubl9stMGpKqiQTyjleG2ZmODSJvANJqja7KwNuk5SzfMCr8pkmkmtJlRsuoMF8lhUIymozE9N3Swz6gp3tP78fAuRQPWwmTUoKp66NG-Vjzrf0IJLSobkwsmH0Gf4kB8U_-jszEKTdIEH4Kvhwis01ZoeR1xJJZqLGMwccWUeG9n-EthHhIcR23kGIuPDUXUFs6k_LtmxJwPzSnTCCJjjkdRijImXfIu6dU-5OIVruTOOMHBOmzipnSvqQTYe8rc6l7Gba_syfMOSMjnkuTN5elSnAJM76fewDiVVR08Kd9J8tjFEjKk2NIunGrfkRLzyKR2d6hUJYftdXaP3_j9GXScPB5Ev7_vuAreMJDh-8ms4yBs2VlL0ckEZC_1B7v9qXCpS64Prt3-avjQB3C_Mc_jDV2Hf647blFQ7u64NV1X9rwA4DuXhaoCbrEIuzj5rFGIAdgB0qbNsatlNrEf-9yys04r_UgeHNVkLMZiLRGLMS1ssL7bue-T4JsmJ4PQxM5YeUOCpmkxp71wImT6EMEZsR1f3vRMlYnRRErNvv3CeKFSgxRg2OZ2Ij18Ywa222af0hbAk0DPbbVa6i7fSGzvzfxX-ldugZH58WwZ-j98wLo1A_f36W2s3zjW2vf5JcxFME4oVvs69grkZZZaeMK4uVfeDJJzZJhz9C5rhwmnkuyrDPbgx3Yq-nNUCL3mhpNklNzL5fCK9JS1FHtmx_OV4Fcw2pGUwmTv_JH8YlmS_NDpIkg8ayEH8kjzT8oGCsE4rHgHgGVlNJr16VRjlKM9VLqSSbQSrFC0J4OXk0XvIhcLcttdbTNUdTsfLqKKYlUngZggZkrKy-9yy9pvuzk0qABkl9IrNo0ge0sUIcdnZKdQt9f_a0K5M84Pm1KH9ATPjh-uP_xZygVJumwjPqIaP5lAhPzRKaiqCeiWyhZOiQk-sO4svU0amwbtuqXYd9WPu4b0Mdr3oHqUr-7h632S-j7MeaHtYid2DNPTvUC1OUCih9mgHGURx42e-TbtzrD01suVYef2WCk-jhiWKjVgl2kGMG7_ETvmzJCVGW5q9TvwUBWQrvRIjYOtQ2sPRrLcQK9Vsh0Dz5P8rOxIwKQMh9vf70oI9qFqzvDDLr-s1VjKOzNq1WniRzDLOketjSOBRcNQDnAHg5k6_7SpSJryZIK6ahIVrAOL7nxPnYHJDbpgGvunB0L0N0tjBXodZD8qexVrrrjdSwxEbVIH-dUGM3_kHxzDqLXbUEA7A8K7qzwU0_ZWMezaguCMT5Pak6A751dhEI9AQVyadLU_kf2dP-rLenNiNpccEksbpcDb_VEerR9Sufk2rpsCXq7YgQALV4DLSys0FJfjRfxaW7LYwRBB0YZwGQSc9Y3O-n0yOohN_4sMKN4h_v5x90R0uQaHVpkur5rPe_wF1ih_w4Plxgl9wM_69q9VS0l4aUcnICd_sDk_FgPWENJgN8jlYZ4PHVAbSleHuuLHL83JtLSTVgDlNAeH03eGqG43d9kLmBYKL7LYv0Cf2wCGpJULxI55mT5pNB8I5-IjbiZXqCDAzJtmDtBkd4QGdXvYbHFCgWVa3RN8PBMUQJAV_h8QaqrSvCc_i8BkG0hdU7ssUmLEb5zR01rLeGIHw3l-KyKsf9AIJeZbmo0HZFV9aiU_dqE63uHV-Y8ZAyYmQMNWm1NKsizBvQJX9iYZagEtzmbmEUkwfnWNLC82rpsDgk5muuu8Ae9FRitgd26t4RhSdVgXlpy9xAdaH39Mxlq9sWAMUSuiSTBwKKCq3hVzmOO19ycqUm9ZULR4ISUzahivawZWFtcUL3swvn62dgh_Q8JucfzXaoDnNOH9Q_p2YDaEpJ_iZKVcjhhLlHAhKqpa7mdWj1yVixzSLCZMexlif2kOLTHYgaqJ8zIuBriHwzdd-MEsx61J0SY50UJa8KHzG-g1aTY05wceAm75EyCfxMBtfiQWjw9DOTXcQwQw6yeoLWo0_Kmwh4I0n4-fmsLFv6riIka60JfhVuJy5Jb4PPqOFBwBu-8o31PkfhO_MAEzLL3wLjW-hgrRfs0bvZg7KfcDDAeLkyIM5KB8TIXZRbyMWsNyPrJHHIOTX98cRvITYZ-YJ8YpX9189C_AuhlW3llalW-ngxw_sOBH2lEXzSVVrzefJqCMq-8ADIHkgt4um1yzThhduOA8XUy9MMiVIe_1NaTHyHV6iBlBozfp3hcQu2p11f92OU-axx6oo8c5NlGA1btl5qzu3F2HCm_5r5W6veFs-yvm_d46ewz_VeHqermgQG1DMwhzXLZplyoUcNskZ6JvvrRCn13avI0GlL8SkdK1dmaRLX17RqDYv3GFxpIXa_DYlvOz7sYo7cDajbHTt1A9zz0PKEL95hmuOJOeN9_hWGP24XlXCOwEhnKB3rBwC6r6UvtnphIP0F3a1ODg7bKQ1ElXFGHdhQOyE_90SY4bDRgBQ6Aqj7bgT4P4y3HaVczJTaL4qwkxlhbjamNNpVAGSVF12UnQSQcJT_1qLbftYbhmc1OdtRrfpMEtr3epdLPX_gF8AsuqT_KwArmbs_gxUiYQf78drclkxbC4WCsRM5qSs-id4EQYZwtHZjIleJCcJ7Ye1vqxNOxri1kZ_zAgWKYvcDN-Tc2JjOJfxrsUB_c6AsNL6Z68OJUG8FaQT2yHcQjV_JI-d6ZaBR1ATGsFCWZ1yrlSygL1QqLK8pBIGEbvsekGj5e7_-u7IQTZlsJq8WR8OnoRMDRQo7Qw44Nr0XVNPgeo19dc51wdzFE1IpXunWZ3CCq5o2ZUoTPcOh_dLDzwzCaigHK77AuzlQgZqfH84cenZs21kaXXa0zq6QCun2aPegSDCfq_xxRy9Rmp2kJIbMygKE4UCoVAgke-kaYC5dRnG416-XmE_xYD1bcOSn4wBsnUlT0gag157od6WKqpzS7hhTyPaDl_qqPSiil0thCULFBGQmhBaCSlnPwSjMmA2TXSWphXF0lUQRldArCKRASU9-Q5Ucafiwf5SSW24LXh7kMlPkAlVmT0ZFQh6aAoYsp0-1x8UX-SrjNGTb2Js_rk5FKedUJGIifNbn_gpArFs_IyIX5OQB-Ys6KLIJXQlQD4kHUkEY7BMqxl6IyHl_ustc52M5iuwgoTirgDsKsHM2YKXsnHDGJm9DRDygofNqxhzfXKIwt8H9pkHPKPMPqxBX80zhQSxb8xEAns7Zt6ewU5notnBSESptsD9dF198glNqWNi0GJD4Mtp5hzwjKLHXPGx_N71fm1YDSv0_bZflvsk3uViCUC4vhuuh3eyMyYsHFLozE1mChr_-4a6P71E9ehrLzrcmy97rU8hk7LEFnY4IQD3glM-DDNnMk5EXOJb_i64QdHr2kvlcgeCnP_cCl0C67scmswOikATbZyL8Bl8dYwHI0zuypPVHjwGuFrruCepJ87VPrV574Z42feJolQHqzDCjEVWp6WY-GMWRgS1SlFCXrTiOPOGK30gmqu-c0iRSy9jOFFXe-xxAmQ0nHJ2P0xJK-b47lRsC5mMpSMl-32fl3oP4NwKbrp32m4tsKGKIwceR5orCSfx21pCBOEYvRkwAnRg6xpFEaT0Sre5kUEJaAhx4p37g_DRqlmDYCuWOXu3SPNL3w-1SaiOryGZvLE9pYKrMYmBsP3aSCSolH6omw9_aL4vDVZnVNuSRGpJrNmd4EdjnvsyPaDJZjBIcfKK6RoxMdwhUwjk-z8T3PoOlvvOCoaXRxbqFKUCA8lc1fg553F2v2QOCHeGgogv7CaiRCet2DoOUKMLFTxPdIEGwYGZSn3ZQRXBns4jArRQtO5kUSQuD-GytydD52j_LGcq3vSJDRmbsgZjx4WhParl6bNZgTxLhgik91fodCs7aJHOKJrQ0uS7TEwHVKPE00m5CIXOOq0lb2MnnTMpcBm2CGF5NeNz1VMpSpRG_RftMwcBQ5BL5cdZVeG_hoKTKgtgPsp9LpJKct45dQU_RPBJLrThAWd4FDD3pnY5bzMte_HWu0PMVsweZjDk0-ZymlR9y2hXi5lVZBVtANx7EQ8Fs0fElAGyZvY38nwaQ_g1neO23cTO-7eJa1N_AOsqTxQKMgsYCORAe3zMshn0iPE7wjAtsjCG45WM7BEfIMlyn1HVZp7o_0z9DbPAO8-yEGr5V3Lisee_Bni0kFjwUv_1wasoBDwZEDDPARQSrTJAHBLt6PlArePtNt8W4juaVhpg8zKOa-Nsb3QGjGa7a7oPwvECfOTR4lLsHSv9B3OKECY6heEuTyIXKbVdi7VRBhsYW1AE2RDM4JP62Oe0qdIbmmhSxBVBWvJlps9qL-n2sei_HnDfDFy23vWWQ3KopOxNtkq9M3wlrjuuFmqg3tXfj7M-Zl4mVfz0fsjrFN3Gkp-c2RDG0_fQNXjWRIU2Ahi5GCHcLc_D2W2GJE_RMtiQ9WQin39jgEGW-xQbedZt-mxaF-8MRiu2ydzHUHgqkKCV-samlCbFalyUUfz-llm6JQgXCZuIieNsT-xC81fcWplcT5Ab-bqSFKzl0o5d_FE47c8gO1jfREopNVZ6bc_b7ydUEooDgF_s_wec9tEQFh84k4BBcNT4As0Geo82MZ3gy7QE0Yayt0VLOYsEWgSboSmL9Wy1yHErGDdNY",
+    "summary": []
+   },
+   {
+    "id": "msg_0b24a3adb2932f48006afd670e78a887d0ab159b4d56a4573c",
+    "type": "message",
+    "status": "completed",
+    "content": [
+     {
+      "type": "output_text",
+      "annotations": [
+       {
+        "type": "url_citation",
+        "end_index": 153,
+        "start_index": 81,
+        "title": "AI Video Generator with Realistic AI Avatars | D-ID",
+        "url": "https://www.d-id.com/ai-video-generator/?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 716,
+        "start_index": 615,
+        "title": "How to Turn Audio into a Video with Pictory AI | Step-by-Step Tutorial",
+        "url": "https://pictory.ai/academy/how-to-convert-audio-to-video-pictory-ai?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 1555,
+        "start_index": 1483,
+        "title": "AI Video Generator with Realistic AI Avatars | D-ID",
+        "url": "https://www.d-id.com/ai-video-generator/?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 2211,
+        "start_index": 2091,
+        "title": "Adobe Learn - Learn Character Animator - Recording and editing performances",
+        "url": "https://www.adobe.com/learn/adobe-character-animator/web/recording-editing-performances?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 2767,
+        "start_index": 2685,
+        "title": "Add Audio to Video | Add Music & Sound with Descript",
+        "url": "https://www.descript.com/tools/add-audio-video?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 3052,
+        "start_index": 2929,
+        "title": "# D-ID Products Terms of Use",
+        "url": "https://www.d-id.com/wp-content/uploads/2024/07/DID-Terms-and-Conditions-20240718-Clean.pdf?utm_source=openai"
+       }
+      ],
+      "logprobs": [],
+      "text": "Calling a few reference sources to give concrete tool recommendations and steps. ([d-id.com](https://www.d-id.com/ai-video-generator/?utm_source=openai))\n\nShort answer — three common ways to convert a voice recording into a video (pick one depending on how “real” or fancy you want it):\n\n1) Simple narrated video (fast, best for podcasts, tutorials, social posts)\n- What it is: put your audio over slides, stock footage, images, waveforms or captions.  \n- Tools: Pictory, Descript, Canva, Premiere, iMovie. Pictory and Descript both let you upload an audio file and build visuals/subtitles around it automatically. ([pictory.ai](https://pictory.ai/academy/how-to-convert-audio-to-video-pictory-ai?utm_source=openai))\n- Basic steps:\n  1. Export your voice as WAV or MP3 (WAV 44.1–48 kHz preferred).\n  2. Create a new project in the tool, import the audio.\n  3. Let the tool transcribe and auto-generate scenes, or manually add slides/stock clips timed to the audio.\n  4. Add subtitles, background music, and export MP4.\n\n2) Talking-head / presenter video (AI avatar that lip-syncs to your voice)\n- What it is: realistic or stylized human avatars that speak your audio and produce a talking-head video. Great for courses, explainers, social content.  \n- Tools: D-ID and Synthesia let you upload audio or use TTS and generate lip‑synced avatar videos. D-ID’s Studio accepts audio uploads and will animate an avatar to speak it; Synthesia supports voice-to-video workflows and captions. ([d-id.com](https://www.d-id.com/ai-video-generator/?utm_source=openai))\n- Basic steps:\n  1. Choose an avatar (or upload a photo for a custom avatar if supported).\n  2. Upload your recorded audio (or paste text and use the service’s TTS).\n  3. Adjust scene, background, timing and captions, then render/export.\n\n3) Animated characters with automated lip‑sync (cartoon/2D/puppet)\n- What it is: animate a character puppet that moves and lip-syncs to your audio (more creative/cartoon style).  \n- Tool example: Adobe Character Animator can import an audio file and compute lip sync/visemes to animate a puppet. ([adobe.com](https://www.adobe.com/learn/adobe-character-animator/web/recording-editing-performances?utm_source=openai))\n- Basic steps:\n  1. Prepare or choose a puppet (artwork layered for mouth shapes).\n  2. Import your audio and use “Compute Lip Sync from Audio” to generate mouth animation.\n  3. Tweak puppet motion, record performance, export video.\n\nQuick tips\n- File formats: export audio as WAV for best quality; MP3 is OK for social. Video output is usually MP4 (H.264).  \n- Add captions — many platforms autoplay muted; captions improve engagement. Tools above can auto-generate them. ([descript.com](https://www.descript.com/tools/add-audio-video?utm_source=openai))\n- Legal/ethics: if you use a cloned voice or a real person’s likeness, check terms-of-service and consent/rights (many AI avatar services document these rules). ([d-id.com](https://www.d-id.com/wp-content/uploads/2024/07/DID-Terms-and-Conditions-20240718-Clean.pdf?utm_source=openai))\n\nIf you tell me:\n- Which style you want (slides, realistic avatar, cartoon), and\n- Whether you already have the audio (and what file type),\n\nI’ll give a step‑by‑step walkthrough for that option (including exact menu clicks for a chosen tool) or help prepare the audio/script. Which do you want to try?"
+     }
+    ],
+    "role": "assistant"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "in_memory",
+  "reasoning": {
+   "context": "current_turn",
+   "effort": "medium",
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "store": true,
+  "temperature": 1.0,
+  "text": {
+   "format": {
+    "type": "text"
+   },
+   "verbosity": "medium"
+  },
+  "tool_choice": "required",
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "total_tokens": 0
+   },
+   "web_search": {
+    "num_requests": 2
+   }
+  },
+  "tools": [
+   {
+    "type": "web_search",
+    "return_token_budget": "default",
+    "search_content_types": [
+     "text"
+    ],
+    "search_context_size": "medium",
+    "user_location": {
+     "type": "approximate",
+     "city": null,
+     "country": "US",
+     "region": null,
+     "timezone": null
+    }
+   }
+  ],
+  "top_logprobs": 0,
+  "top_p": 1.0,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 13866,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    },
+    "cached_tokens": 3456
+   },
+   "output_tokens": 2573,
+   "output_tokens_details": {
+    "reasoning_tokens": 1600
+   },
+   "total_tokens": 16439
+  },
+  "user": null,
+  "metadata": {}
+ }
+}

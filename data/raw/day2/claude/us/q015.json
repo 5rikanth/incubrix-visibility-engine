@@ -1,0 +1,355 @@
+{
+ "meta": {
+  "run_id": "day2",
+  "question_id": "q015",
+  "engine": "claude",
+  "market": "us",
+  "question": "How to convert a long YouTube video to Shorts?",
+  "checked_at": "2026-11-19T02:43:58+00:00",
+  "prompt": "How to convert a long YouTube video to Shorts?",
+  "location_setting": "user_location.country=US, tool_choice=any (search required)",
+  "model": "claude-haiku-5-5"
+ },
+ "normalised": {
+  "location_setting": "user_location.country=US, tool_choice=any (search required)",
+  "model": "claude-haiku-5-5",
+  "answer_text": "There are two main routes: YouTube's own tools, which only work on videos you uploaded, and third-party AI clippers, which work on any video.\n\n**Option 1: YouTube's built-in tools (your own videos)**\n- On a computer, go to YouTube Studio, open the video, and choose Clips and Shorts. From there you can build a Short from the transcript or the timeline. In YouTube Studio on a computer, open the video, choose Clips and Shorts, and build a Short from the transcript or the timeline.\n- Limits: Private and unlisted videos cannot be used, and neither can videos with third-party copyright claims.\n- Once you make the Short, YouTube links it to the original video.\n\n**Option 2: AI clipping tools (any YouTube link)**\n- Tools such as OpusClip, OpenShorts, and FlexClip work by pasting the YouTube URL. OpusClip picks the strongest moments, reframes them to 9:16, adds AI captions and gives each clip a Virality Score from 0 to 99.\n- OpenShorts describes its process as transcribing the video and picking the 3 to 15 strongest moments of 15 to 60 seconds, then reframing each one for vertical video with captions.\n- Export the clips you like and upload them to YouTube as Shorts. OpusClip notes that clips from your existing YouTube videos can go back to YouTube as Shorts and out to TikTok, Instagram Reels, LinkedIn and other platforms.\n- Pricing varies. OpenShorts, for example, offers a hosted free tier: 20 minutes of source video a month, watermarked, no credit card. Check each tool's current limits before you commit.\n\n**Tips for good Shorts**\n- Shorts work best when they stand alone. One guide suggests that a horizontal long-form video has to become a self-contained 15 to 60 second vertical clip.\n- Open with a strong hook in the first second, since the long video's title and thumbnail won't carry over.\n- One long video can yield several Shorts, so you can return to the same source for additional clips.",
+  "citations": [
+   {
+    "url": "https://capsai.co/blogs/turn-a-youtube-video-into-a-short",
+    "title": "How to Turn a YouTube Video into a Short (and When to Cut Clips)",
+    "domain": "capsai.co"
+   },
+   {
+    "url": "https://www.opus.pro/tools/create-shorts-from-youtube-video",
+    "title": "Create Shorts From YouTube Video - Free AI Tool - OpusClip",
+    "domain": "opus.pro"
+   },
+   {
+    "url": "https://www.openshorts.app/youtube-to-shorts-converter",
+    "title": "YouTube to Shorts Converter: Paste the Link",
+    "domain": "openshorts.app"
+   },
+   {
+    "url": "https://echowave.io/tools/youtube-to-shorts/",
+    "title": "YouTube to Shorts: Cut Long Videos Into Vertical Clips",
+    "domain": "echowave.io"
+   }
+  ],
+  "sources_consulted": [
+   {
+    "url": "https://www.heygen.com/tool/long-video-to-short-video",
+    "title": "Long Video to Short Video AI Converter",
+    "domain": "heygen.com"
+   },
+   {
+    "url": "https://www.flexclip.com/tools/ai-long-video-to-short-video/",
+    "title": "Convert Long Videos to Short Videos - AI Clipper by FlexClip",
+    "domain": "flexclip.com"
+   },
+   {
+    "url": "https://klap.app/tools/youtube-to-shorts",
+    "title": "YouTube to Shorts Converter — Paste a URL, Get Up to 30 Shorts",
+    "domain": "klap.app"
+   },
+   {
+    "url": "https://www.opus.pro/tools/create-shorts-from-youtube-video",
+    "title": "Create Shorts From YouTube Video - Free AI Tool - OpusClip",
+    "domain": "opus.pro"
+   },
+   {
+    "url": "https://wayin.ai/tools/long-video-to-short-video/",
+    "title": "Free Long to Short Video Converter",
+    "domain": "wayin.ai"
+   },
+   {
+    "url": "https://echowave.io/tools/youtube-to-shorts/",
+    "title": "YouTube to Shorts: Cut Long Videos Into Vertical Clips",
+    "domain": "echowave.io"
+   },
+   {
+    "url": "https://quickreel.io/",
+    "title": "QuickReel: #1 AI video clipping & editing tool",
+    "domain": "quickreel.io"
+   },
+   {
+    "url": "https://capsai.co/blogs/turn-a-youtube-video-into-a-short",
+    "title": "How to Turn a YouTube Video into a Short (and When to Cut Clips)",
+    "domain": "capsai.co"
+   },
+   {
+    "url": "https://www.openshorts.app/youtube-to-shorts-converter",
+    "title": "YouTube to Shorts Converter: Paste the Link",
+    "domain": "openshorts.app"
+   }
+  ],
+  "web_search_used": true
+ },
+ "score": {
+  "mentioned": false,
+  "cited": false,
+  "google_position": null,
+  "first_mention_rank": null,
+  "competitors": [
+   "OpusClip"
+  ],
+  "competitors_in_order": [
+   "OpusClip"
+  ],
+  "competitor_domains": [
+   "OpusClip"
+  ],
+  "cited_domains": [
+   "capsai.co",
+   "echowave.io",
+   "openshorts.app",
+   "opus.pro"
+  ],
+  "answer_box_present": false,
+  "answer_box_domain": null,
+  "aio_present": false,
+  "aio_source_domains": [],
+  "score": 0
+ },
+ "response": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011ChBX2P7er8fcwXsSddUHV",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "server_tool_use",
+    "id": "srvtoolu_01K51BbzGQPoUZmUti6zFick",
+    "name": "web_search",
+    "input": {
+     "query": "convert long YouTube video to Shorts"
+    }
+   },
+   {
+    "type": "web_search_tool_result",
+    "tool_use_id": "srvtoolu_01K51BbzGQPoUZmUti6zFick",
+    "content": [
+     {
+      "type": "web_search_result",
+      "title": "Long Video to Short Video AI Converter",
+      "url": "https://www.heygen.com/tool/long-video-to-short-video",
+      "encrypted_content": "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",
+      "page_age": "364 days ago"
+     },
+     {
+      "type": "web_search_result",
+      "title": "Convert Long Videos to Short Videos - AI Clipper by FlexClip",
+      "url": "https://www.flexclip.com/tools/ai-long-video-to-short-video/",
+      "encrypted_content": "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",
+      "page_age": null
+     },
+     {
+      "type": "web_search_result",
+      "title": "YouTube to Shorts Converter — Paste a URL, Get Up to 30 Shorts",
+      "url": "https://klap.app/tools/youtube-to-shorts",
+      "encrypted_content": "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",
+      "page_age": null
+     },
+     {
+      "type": "web_search_result",
+      "title": "Create Shorts From YouTube Video - Free AI Tool - OpusClip",
+      "url": "https://www.opus.pro/tools/create-shorts-from-youtube-video",
+      "encrypted_content": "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",
+      "page_age": "7 days ago"
+     },
+     {
+      "type": "web_search_result",
+      "title": "Free Long to Short Video Converter",
+      "url": "https://wayin.ai/tools/long-video-to-short-video/",
+      "encrypted_content": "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",
+      "page_age": "174 days ago"
+     },
+     {
+      "type": "web_search_result",
+      "title": "YouTube to Shorts: Cut Long Videos Into Vertical Clips",
+      "url": "https://echowave.io/tools/youtube-to-shorts/",
+      "encrypted_content": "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",
+      "page_age": null
+     },
+     {
+      "type": "web_search_result",
+      "title": "QuickReel: #1 AI video clipping & editing tool",
+      "url": "https://quickreel.io/",
+      "encrypted_content": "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",
+      "page_age": "173 days ago"
+     },
+     {
+      "type": "web_search_result",
+      "title": "How to Turn a YouTube Video into a Short (and When to Cut Clips)",
+      "url": "https://capsai.co/blogs/turn-a-youtube-video-into-a-short",
+      "encrypted_content": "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",
+      "page_age": "30 days ago"
+     },
+     {
+      "type": "web_search_result",
+      "title": "YouTube to Shorts Converter: Paste the Link",
+      "url": "https://www.openshorts.app/youtube-to-shorts-converter",
+      "encrypted_content": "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",
+      "page_age": "20 days ago"
+     }
+    ],
+    "caller": {
+     "type": "direct"
+    }
+   },
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQSpAoKEAgUGAI4AUIIdGhpbmtpbmcSDCDSrdxO+RKqa7SG0RoMqkQ9OAOq/9jabuPRIjA2zVCivYilJr+Q2VlmqMEApMGrvNPZRJdkI+QmlOAoSxwkksyH++LL+/Xde6oB/OQqwQnT/FqN5zmyzmeB4ohJQ+1CPPssjRj8oO4CZP0N6bzFBWTCKsu4gxnU23wrBnsLtdAhX74dmZGo0lHL6dj23gj60Ilvw1MuP3x9TRifvBP4vOsAxMSham3Z6kFAtRxBeBHqBcCt0h53yg4jdOEElCj7hyQwVv/qgbquNHmqdeXocy3n3BHRnuhThUbOsLntGHse24eyPXTzYeggIxxvr9pOlarLhBj66QlaEqwfBxmcBdMZFRVkFwhmGFFPlnuq6mh9B/L3qLMF0ORyziYrIfNwWscoP7+GJ7mcXuNi3gUwfolbqvp2kjrZtu++fsjVkqFVRaZspFq1KbJ0pO5peragAnYvBxSGE1A58jRk2t2oPDrDwoXsdopmywAh8WE89cqFTHqI/MT+LMXqyvM3Fcg7ZLEBru/9rYQ9iz9BoS/4AVrYRp1FGYvndRJOIpzTIUIWa4EShX+N0XUdoNY1fqcoVwTVOcJUstyMGpZOff43KNFfGPXDHY7hXMHg0aTsBUebVOyq/AaLciWvbSyXIAaTzxpcaJbjN4oPfa6JCSKVF1oOM339W+XEXnWQvmHuUweWD6YNqYg+8aKS5nA0JkjB7o2GBWR7WFi2xY5P9m7w9sGvTv8we0xYlKo6tMDLZNgYMm78+e9HyGldFnUBw9t7JmX/2NyWYZWfs6qUzA6n3QzqioOVogG0WQ5E2dM/bTjPWzW8BvXj8XPri7U10gmBC41yIIlRbF6jaiKGCxzWH8ocbuGp2zjoxdATknWz006fJ0YcRM4JhA//19CoWh6w7uReGjCypHycaP+RerKT6F6aBdwWBRJNv+R2C38y1qkJmEl5uwn5MzjTMmwQViqpZuL9zjmlznQhPDvXMgTjotjCLppgs+eoLSeH3RV5yp0cSn9VaBnw78H6x0n/QyEt9j6jqwTPEcrZJST5CKSyEkRvfk6pxcRsym5OU7Q5SRNNYDR+tn31HfMc9rfE2VelG/jr6sAUDZsEzRljBJAfl1sM9jGqWg2lCpTdVa27w3bq9+5BqPoe91EXgszJrrwUcPTIz1o0/4kN4lTC2pqqrbkjpWkTbnxdIKNl8X07ximf3J2cdIrRDw5kID+fNV/Ke2RwRAPuEvgPWGKHsf3K/UHJp+FU4kUA6ofwHYzKHIcuLa68DFXdoO6HPxaewd2lKKbVDvpdV0EYHsY0mxlX7DKGTayEr2N28JjGyvEzL/39zGa6KXpOT+ZDiTzBCdV0YYoWYMz8wzTQK6e53yhX4xfYvVhVkIwsilD7900tQyPUO1BT7aG4WvgWffMwaHK/fcHR7PBFphqf6f+v2Q7BzIF/rgBrXjD1Nfy64b7A4CBXTheBttA4VGgzK4QQAijbrviEyTq5Uqusalgv1Z0MKtvvQdR0k0fQRGvcuuY3b0oGrXaDN+bocXKutfjJkh7qqIEKJaVlm0IWOxBB70L8E/LYG7ey+hD2gAaTDNVhjDMxrDVXkrEkcXuGz8iMy/leKlHVA7cDLCuYKrOlInDbRh/VvdYj+aWIzRnGIkpn7sjTb2hzN0HlumhllwiEPr/WDEb339VexDEHH2qH1CVSHUjUz9NBHqxlNJRYtQu0SVfdjjTdqa5Dh7ulDuVf4XfFKBgB"
+   },
+   {
+    "type": "text",
+    "text": "There are two main routes: YouTube's own tools, which only work on videos you uploaded, and third-party AI clippers, which work on any video.\n\n**Option 1: YouTube's built-in tools (your own videos)**\n- On a computer, go to YouTube Studio, open the video, and choose Clips and Shorts. From there you can build a Short from the transcript or the timeline. "
+   },
+   {
+    "citations": [
+     {
+      "type": "web_search_result_location",
+      "cited_text": "In YouTube Studio on a computer, open the video, choose Clips and Shorts, and build a Short from the transcript or the timeline.\n\n",
+      "url": "https://capsai.co/blogs/turn-a-youtube-video-into-a-short",
+      "title": "How to Turn a YouTube Video into a Short (and When to Cut Clips)",
+      "encrypted_index": "Eo8BCioIFhgCIiRiMjZiZmU3NS1iZTU5LTQxZDctYTE0Yi1lNDNhMzAwNWM2MTkSDKQTczVrzUgNYqrLgxoMcR2pW8IPX+QRXZ3mIjBx3Pv8Bjacstbw1+xldDduynYp+ggSsSVxLBlSHnP84sKTQfLU2ZPx5CFYzBbVg/wqE0vDYewu+3Obw6sF5p/XQt8wM3cYBA=="
+     }
+    ],
+    "type": "text",
+    "text": "In YouTube Studio on a computer, open the video, choose Clips and Shorts, and build a Short from the transcript or the timeline."
+   },
+   {
+    "type": "text",
+    "text": "\n- Limits: "
+   },
+   {
+    "citations": [
+     {
+      "type": "web_search_result_location",
+      "cited_text": "Private and unlisted videos cannot be used, and neither can videos with third-party copyright claims.\n\n",
+      "url": "https://capsai.co/blogs/turn-a-youtube-video-into-a-short",
+      "title": "How to Turn a YouTube Video into a Short (and When to Cut Clips)",
+      "encrypted_index": "Eo8BCioIFhgCIiRiMjZiZmU3NS1iZTU5LTQxZDctYTE0Yi1lNDNhMzAwNWM2MTkSDJsnAHk/EKCT3vs/4xoMN6L9tlOTbWm+H5cDIjCboR9UL7CD4xKfYY+3p6bf38cZP8BkDk+SuUj12XGTuh+mLkokwmddKn1pjroviMMqE6eSlzbQ/HD8TmBCHuVllnj6BcwYBA=="
+     }
+    ],
+    "type": "text",
+    "text": "Private and unlisted videos cannot be used, and neither can videos with third-party copyright claims."
+   },
+   {
+    "type": "text",
+    "text": "\n- Once you make the Short, YouTube links it to the original video.\n\n**Option 2: AI clipping tools (any YouTube link)**\n- Tools such as OpusClip, OpenShorts, and FlexClip work by pasting the YouTube URL. "
+   },
+   {
+    "citations": [
+     {
+      "type": "web_search_result_location",
+      "cited_text": "OpusClip picks the strongest moments, reframes them to 9:16, adds AI captions and gives each clip a Virality Score from 0 to 99.\n\n",
+      "url": "https://www.opus.pro/tools/create-shorts-from-youtube-video",
+      "title": "Create Shorts From YouTube Video - Free AI Tool - OpusClip",
+      "encrypted_index": "Eo8BCioIFhgCIiRiMjZiZmU3NS1iZTU5LTQxZDctYTE0Yi1lNDNhMzAwNWM2MTkSDDZhI8QFLIFLVQRcOxoM+JOEdQv+CTmxEictIjDWTgogk748O1zgN8zuUNs6/DBZM1qTcI2h/0DfAeQrLcsTRtrdh9HX9MW6eCJwEHAqE0PjZVvIJjdSjcNexAPFKsyw/oEYBA=="
+     }
+    ],
+    "type": "text",
+    "text": "OpusClip picks the strongest moments, reframes them to 9:16, adds AI captions and gives each clip a Virality Score from 0 to 99."
+   },
+   {
+    "type": "text",
+    "text": "\n- OpenShorts describes its process as transcribing the video and "
+   },
+   {
+    "citations": [
+     {
+      "type": "web_search_result_location",
+      "cited_text": "# A YouTube to Shorts converter that starts from the link\nOpenShorts is an AI YouTube to Shorts converter: paste a YouTube link and it picks the 3 to ...",
+      "url": "https://www.openshorts.app/youtube-to-shorts-converter",
+      "title": "YouTube to Shorts Converter: Paste the Link",
+      "encrypted_index": "Eo8BCioIFhgCIiRiMjZiZmU3NS1iZTU5LTQxZDctYTE0Yi1lNDNhMzAwNWM2MTkSDL0u/o7bsNPVSJnI0hoMe3wPGdRuiLs91CZgIjATb2lInznkLrWeeV7h3XvfkMHX8OSv3J/UdgET7M+qFaK5r+3mVgc0JDASWGiquKUqE0vVqLnSuzoYUqtVVstKOpLQiw8YBA=="
+     }
+    ],
+    "type": "text",
+    "text": "picking the 3 to 15 strongest moments of 15 to 60 seconds"
+   },
+   {
+    "type": "text",
+    "text": ", then reframing each one for vertical video with captions.\n- Export the clips you like and upload them to YouTube as Shorts. OpusClip notes that "
+   },
+   {
+    "citations": [
+     {
+      "type": "web_search_result_location",
+      "cited_text": "### Enhanced Reach\nClips from your existing YouTube videos can go back to YouTube as Shorts and out to TikTok, Instagram Reels, LinkedIn and other pla...",
+      "url": "https://www.opus.pro/tools/create-shorts-from-youtube-video",
+      "title": "Create Shorts From YouTube Video - Free AI Tool - OpusClip",
+      "encrypted_index": "Eo8BCioIFhgCIiRiMjZiZmU3NS1iZTU5LTQxZDctYTE0Yi1lNDNhMzAwNWM2MTkSDPOONOW1MJeJTiazuhoMtCscH/L2LYBJxhWnIjBjbUqtxRKZa8B4vsbz5GP7Xkny+LCoxtVxkbybFsTJmRppKlotCmkrXEgYGo+DokYqE3QAQA0ROgQKqp5WRatdS27GDdIYBA=="
+     }
+    ],
+    "type": "text",
+    "text": "clips from your existing YouTube videos can go back to YouTube as Shorts and out to TikTok, Instagram Reels, LinkedIn and other platforms."
+   },
+   {
+    "type": "text",
+    "text": "\n- Pricing varies. OpenShorts, for example, offers a "
+   },
+   {
+    "citations": [
+     {
+      "type": "web_search_result_location",
+      "cited_text": "Or use the hosted free tier: 20 minutes of source video a month, watermarked, no credit card.\n\n",
+      "url": "https://www.openshorts.app/youtube-to-shorts-converter",
+      "title": "YouTube to Shorts Converter: Paste the Link",
+      "encrypted_index": "EpABCioIFhgCIiRiMjZiZmU3NS1iZTU5LTQxZDctYTE0Yi1lNDNhMzAwNWM2MTkSDGafupGHz7gyd7aHXBoMB87Rgzl4F4nmuGH7IjCx6ASyMuazkyCWrKUcwLwUTOFy0fqjdBCmjChy4UNHBre+TBCArV5ew7IWr8r3gjwqFF1mxYIRKrqpUKObX1/m9nN6d+dDGAQ="
+     }
+    ],
+    "type": "text",
+    "text": "hosted free tier: 20 minutes of source video a month, watermarked, no credit card."
+   },
+   {
+    "type": "text",
+    "text": " Check each tool's current limits before you commit.\n\n**Tips for good Shorts**\n- Shorts work best when they stand alone. One guide suggests that "
+   },
+   {
+    "citations": [
+     {
+      "type": "web_search_result_location",
+      "cited_text": "Hero - Turn long YouTube videos into Shorts\n\n## Your long videos are already full of Shorts\nGoing from YouTube to Shorts is a re-edit, not a re-upload...",
+      "url": "https://echowave.io/tools/youtube-to-shorts/",
+      "title": "YouTube to Shorts: Cut Long Videos Into Vertical Clips",
+      "encrypted_index": "Eo8BCioIFhgCIiRiMjZiZmU3NS1iZTU5LTQxZDctYTE0Yi1lNDNhMzAwNWM2MTkSDGQtQu1gCFmzs8t9CxoMKCoN9zs0se8Y9dinIjAGGqQbI/1ZHlivSGlfVId1OjKBwmV+qDT/gl/Ossu6XFylJP57vS7TOta1cNHnG4gqE/oEGGexY9qwhzu8Mo/VWCDx6cEYBA=="
+     }
+    ],
+    "type": "text",
+    "text": "a horizontal long-form video has to become a self-contained 15 to 60 second vertical clip."
+   },
+   {
+    "type": "text",
+    "text": "\n- Open with a strong hook in the first second, since the long video's title and thumbnail won't carry over.\n- One long video can yield several Shorts, so you can return to the same source for additional clips."
+   }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 14487,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 1105,
+   "output_tokens_details": {
+    "thinking_tokens": 249
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard",
+   "server_tool_use": {
+    "web_search_requests": 1,
+    "web_fetch_requests": 0
+   }
+  },
+  "diagnostics": null
+ }
+}

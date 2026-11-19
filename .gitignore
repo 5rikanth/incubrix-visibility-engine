@@ -3,6 +3,7 @@ __pycache__/
 *.pyc
 .venv/
 .pytest_cache/
-data/visibility.sqlite
-data/raw/
-data/logs/
+# third-party page snapshots: kept locally (hashes in the citation plan), not republished
+data/raw/target_pages/
+data/raw/smoke-*/
+raw_pack.zip

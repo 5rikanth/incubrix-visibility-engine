@@ -1,0 +1,69 @@
+{
+ "meta": {
+  "run_id": "day1",
+  "question_id": "q046",
+  "engine": "groq",
+  "market": "us",
+  "question": "Does YouTube detect AI scripts?",
+  "checked_at": "2026-11-18T09:44:29+00:00",
+  "prompt": "Does YouTube detect AI scripts?",
+  "location_setting": "none (no web access; model knowledge only; max_tokens=800)",
+  "model": "qwen/qwen3.8-27b"
+ },
+ "normalised": {
+  "location_setting": "none (no web access; model knowledge only; max_tokens=800)",
+  "model": "qwen/qwen3.8-27b",
+  "answer_text": "The short answer is **no, YouTube does not have a specific \"AI script detector\"** that automatically flags or demonetizes videos solely because the script was written by an AI. However, YouTube *does* detect and penalize **mass-produced, repetitive, or low-value content** that is often associated with AI generation.\n\nHere’s a breakdown of how YouTube’s systems and policies actually work:\n\n### 1. YouTube’s Policy: \"Mass-Produced or Repetitious Content\"\nIn October 2022, YouTube updated its Terms of Service to explicitly state that they may remove or demonetize:\n> *\"...content that is mass-produced or repetitious... simply to generate ad revenue without providing substantive value to viewers.\"*\n\nThis policy targets **low-effort, spammy content**, not AI itself. If an AI script is:\n- **Hyper-realistic but empty** (e.g., generic life hacks with no unique insight),\n- **Repetitive** (e.g., the same video format with minor tweaks),\n- **Misleading** (e.g., fake news, deceptive claims),\n\n...then it is likely to be flagged by YouTube’s automated systems or manual reviewers.\n\n### 2. How YouTube Detects Problematic Content\nYouTube uses a combination of:\n- **Automated Systems**: ML models that detect spam, duplicate content, misleading metadata, and low-quality signals (e.g., high churn rate, low watch time).\n- **Human Review**: For borderline cases, human reviewers assess whether the content violates guidelines.\n- **Viewer Signaling**: High \"not interested\" clicks, low retention, and negative feedback can trigger a review.\n\nAI-generated scripts *themselves* are not detected by a specific \"AI word detector.\" Instead, YouTube detects **patterns of behavior** that signal low value or spam.\n\n### 3. What YouTube Wants from Creators Using AI\nYouTube has been clear that **AI is allowed** if it adds value. They encourage creators to:\n- **Disclose unrealistic AI content**: If you use AI to generate realistic but fake events, people, or places, you must label it.\n- **Provide Substance**: AI can be a tool (e.g., for outlining, brainstorming, or editing), but the final content must offer unique value, entertainment, or information.\n- **Avoid Spun Content**: Doing a find-and-replace on AI output without adding your own voice, expertise, or creativity is a red flag.\n\n### 4. Real-World Consequences\n- **Demonetization**: Videos perceived as low-value mass-produced content are often manually checked and can be removed from the Partner Programme.\n- **Reduced Reach**: The algorithm favors high-retention, high-engagement content. AI scripts that fail to engage viewers naturally will get less distribution.\n- **Community Guidelines Strikes**: For deceptive, spammy, or harmful AI-generated content, channels can receive warnings or termination.\n\n### Best Practices for Creators Using AI\n1. **Add Your Unique Voice**: Use AI for ideation or structure, but rewrite and personalize the script with your own insights, anecdotes, and tone.\n2. **Focus on Quality**: Prioritize depth, accuracy, and entertainment value over volume.\n3. **Disclose When Necessary**: Use YouTube’s \"altered or synthetic content\" label if your AI content is realistic but fictional.\n4. **Monitor Performance**: If your AI-assisted videos have low retention or high churn, reassess your approach.\n\n### Bottom Line\nYouTube doesn’t ban \"AI scripts,\" but it *does* ban **low-value, spammy, or deceptive content**. If your AI-assisted content delivers genuine value to viewers, it is safe. If it’s designed to be a thin, mass-produced wrapper for ad revenue, it’s at high risk of being demon",
+  "citations": [],
+  "web_search_used": false,
+  "truncated": true
+ },
+ "score": {
+  "mentioned": false,
+  "cited": false,
+  "google_position": null,
+  "first_mention_rank": null,
+  "competitors": [],
+  "competitors_in_order": [],
+  "competitor_domains": [],
+  "cited_domains": [],
+  "answer_box_present": false,
+  "answer_box_domain": null,
+  "aio_present": false,
+  "aio_source_domains": [],
+  "score": 0
+ },
+ "response": {
+  "id": "chatcmpl-6958d0ec-e7d2-4ece-bd63-abbd7792af57",
+  "object": "chat.completion",
+  "created": 1794995073,
+  "model": "qwen/qwen3.8-27b",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "The short answer is **no, YouTube does not have a specific \"AI script detector\"** that automatically flags or demonetizes videos solely because the script was written by an AI. However, YouTube *does* detect and penalize **mass-produced, repetitive, or low-value content** that is often associated with AI generation.\n\nHere’s a breakdown of how YouTube’s systems and policies actually work:\n\n### 1. YouTube’s Policy: \"Mass-Produced or Repetitious Content\"\nIn October 2022, YouTube updated its Terms of Service to explicitly state that they may remove or demonetize:\n> *\"...content that is mass-produced or repetitious... simply to generate ad revenue without providing substantive value to viewers.\"*\n\nThis policy targets **low-effort, spammy content**, not AI itself. If an AI script is:\n- **Hyper-realistic but empty** (e.g., generic life hacks with no unique insight),\n- **Repetitive** (e.g., the same video format with minor tweaks),\n- **Misleading** (e.g., fake news, deceptive claims),\n\n...then it is likely to be flagged by YouTube’s automated systems or manual reviewers.\n\n### 2. How YouTube Detects Problematic Content\nYouTube uses a combination of:\n- **Automated Systems**: ML models that detect spam, duplicate content, misleading metadata, and low-quality signals (e.g., high churn rate, low watch time).\n- **Human Review**: For borderline cases, human reviewers assess whether the content violates guidelines.\n- **Viewer Signaling**: High \"not interested\" clicks, low retention, and negative feedback can trigger a review.\n\nAI-generated scripts *themselves* are not detected by a specific \"AI word detector.\" Instead, YouTube detects **patterns of behavior** that signal low value or spam.\n\n### 3. What YouTube Wants from Creators Using AI\nYouTube has been clear that **AI is allowed** if it adds value. They encourage creators to:\n- **Disclose unrealistic AI content**: If you use AI to generate realistic but fake events, people, or places, you must label it.\n- **Provide Substance**: AI can be a tool (e.g., for outlining, brainstorming, or editing), but the final content must offer unique value, entertainment, or information.\n- **Avoid Spun Content**: Doing a find-and-replace on AI output without adding your own voice, expertise, or creativity is a red flag.\n\n### 4. Real-World Consequences\n- **Demonetization**: Videos perceived as low-value mass-produced content are often manually checked and can be removed from the Partner Programme.\n- **Reduced Reach**: The algorithm favors high-retention, high-engagement content. AI scripts that fail to engage viewers naturally will get less distribution.\n- **Community Guidelines Strikes**: For deceptive, spammy, or harmful AI-generated content, channels can receive warnings or termination.\n\n### Best Practices for Creators Using AI\n1. **Add Your Unique Voice**: Use AI for ideation or structure, but rewrite and personalize the script with your own insights, anecdotes, and tone.\n2. **Focus on Quality**: Prioritize depth, accuracy, and entertainment value over volume.\n3. **Disclose When Necessary**: Use YouTube’s \"altered or synthetic content\" label if your AI content is realistic but fictional.\n4. **Monitor Performance**: If your AI-assisted videos have low retention or high churn, reassess your approach.\n\n### Bottom Line\nYouTube doesn’t ban \"AI scripts,\" but it *does* ban **low-value, spammy, or deceptive content**. If your AI-assisted content delivers genuine value to viewers, it is safe. If it’s designed to be a thin, mass-produced wrapper for ad revenue, it’s at high risk of being demon"
+    },
+    "logprobs": null,
+    "finish_reason": "length"
+   }
+  ],
+  "usage": {
+   "queue_time": 1.192545529,
+   "prompt_tokens": 18,
+   "prompt_time": 0.000322039,
+   "completion_tokens": 800,
+   "completion_time": 1.902030308,
+   "total_tokens": 818,
+   "total_time": 1.9023523469999999
+  },
+  "usage_breakdown": null,
+  "system_fingerprint": "fp_2473ed55dd",
+  "x_groq": {
+   "id": "req_01m7q0p9mtewz9zm1gffj1g16t",
+   "seed": 798907088
+  },
+  "service_tier": "on_demand"
+ }
+}

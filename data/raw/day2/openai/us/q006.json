@@ -1,0 +1,297 @@
+{
+ "meta": {
+  "run_id": "day2",
+  "question_id": "q006",
+  "engine": "openai",
+  "market": "us",
+  "question": "Can AI edit videos well?",
+  "checked_at": "2026-11-19T02:41:20+00:00",
+  "prompt": "Can AI edit videos well?",
+  "location_setting": "user_location.country=US, tool_choice=required",
+  "model": "gpt-5-mini-2025-08-07"
+ },
+ "normalised": {
+  "location_setting": "user_location.country=US, tool_choice=required",
+  "model": "gpt-5-mini-2025-08-07",
+  "answer_text": "Short answer: Yes — AI can edit videos very well for many real-world tasks, but it isn’t a full replacement for a skilled human editor yet. Here’s a concise breakdown.\n\nWhat AI does well\n- Repetitive, mechanical work: transcription, speech-to-text, automatic captions, footage indexing, multicam switching, and fast rough-cut assemblies. ([try.wideframe.com](https://try.wideframe.com/blog/can-ai-edit-video-automatically/?utm_source=openai))  \n- Speeding up edits and small fixes: automatic scene detection, auto-framing, object/background removal, basic color suggestions, noise reduction, and upscaling/restoration. ([itechguides.com](https://www.itechguides.com/ai-video-editing-features-explained-what-they-can-do-and-where-they-stop/?utm_source=openai))  \n- Generative and specialized tasks: prompt-driven shot generation, fill/extend frames, and fast short-form cutdowns are now practical with tools built for those jobs. ([toolchase.com](https://toolchase.com/blog/ai-video-editing-tools-2026/?utm_source=openai))\n\nWhat AI struggles with / limits\n- Storytelling, taste and creative judgment (pacing, emotional beats, complex multi-camera cutting) still need human direction. ([itechguides.com](https://www.itechguides.com/ai-video-editing-features-explained-what-they-can-do-and-where-they-stop/?utm_source=openai))  \n- Artifacts, factual or lip-sync errors, and inconsistencies can appear in generative edits — outputs need careful review. ([geekchamp.com](https://geekchamp.com/ai-video-editing-tools-what-they-can-do-and-where-they-fall-short/?utm_source=openai))  \n- Legal/ethical risks (deepfakes, voice cloning, copyright) require clear consent, attribution, and sometimes technical detection. Research on detecting AI-generated video is active because of these risks. ([aclanthology.org](https://aclanthology.org/2026.findings-acl.1613.pdf?utm_source=openai))\n\nPractical workflow recommendation\n- Use AI to automate indexing, transcription, captions, and a first-pass rough cut. ([try.wideframe.com](https://try.wideframe.com/blog/can-ai-edit-video-automatically/?utm_source=openai))  \n- Human-in-the-loop: a human editor refines pacing, continuity, color grade, audio mix, and final approvals. ([itechguides.com](https://www.itechguides.com/ai-video-editing-features-explained-what-they-can-do-and-where-they-stop/?utm_source=openai))  \n- Quality checks: watch for artifacts, re-run heavy generative changes at higher quality or locally, verify rights/consent for any synthetic content, and keep original source files.\n\nQuick tool guide (what people use today)\n- Descript — transcript-first editing and fast talking-head workflows.  \n- Runway — leading for generative video and visual edits.  \n- Adobe Premiere Pro / DaVinci Resolve — pro finishing with many AI-assisted features.  \n- OpusClip / CapCut / VEED — quick short-form repurposing and social cutdowns.  \n(These categories and tool strengths are widely noted in recent tool comparisons and reviews.) ([techsifted.com](https://techsifted.com/roundups/best-ai-video-editing-tools-2026/?utm_source=openai))\n\nIf you want, tell me:\n- the kind of video (talking head, documentary, short-form social, cinematic), and whether you prefer speed or polish — I’ll recommend a concrete AI+human workflow and specific tools/settings.",
+  "citations": [
+   {
+    "url": "https://try.wideframe.com/blog/can-ai-edit-video-automatically/?utm_source=openai",
+    "title": "Can AI Edit Video Automatically? What's Real in 2026 | Wideframe",
+    "domain": "try.wideframe.com"
+   },
+   {
+    "url": "https://www.itechguides.com/ai-video-editing-features-explained-what-they-can-do-and-where-they-stop/?utm_source=openai",
+    "title": "AI Video Editing Features: Capabilities, Limits and Review Tips",
+    "domain": "itechguides.com"
+   },
+   {
+    "url": "https://toolchase.com/blog/ai-video-editing-tools-2026/?utm_source=openai",
+    "title": "Best AI Video Editing Tools in 2026 | ToolChase",
+    "domain": "toolchase.com"
+   },
+   {
+    "url": "https://geekchamp.com/ai-video-editing-tools-what-they-can-do-and-where-they-fall-short/?utm_source=openai",
+    "title": "What AI Video Editing Features Can Do—and Their Limits",
+    "domain": "geekchamp.com"
+   },
+   {
+    "url": "https://aclanthology.org/2026.findings-acl.1613.pdf?utm_source=openai",
+    "title": "Detecting AI-Generated Video: A Vision-Language Dual-View Survey",
+    "domain": "aclanthology.org"
+   },
+   {
+    "url": "https://techsifted.com/roundups/best-ai-video-editing-tools-2026/?utm_source=openai",
+    "title": "Best AI Video Editing Tools 2026: 6 Tools Compared | TechSifted",
+    "domain": "techsifted.com"
+   }
+  ],
+  "web_search_used": true
+ },
+ "score": {
+  "mentioned": false,
+  "cited": false,
+  "google_position": null,
+  "first_mention_rank": null,
+  "competitors": [
+   "Adobe Premiere",
+   "CapCut",
+   "DaVinci Resolve",
+   "Descript",
+   "OpusClip",
+   "VEED"
+  ],
+  "competitors_in_order": [
+   "Descript",
+   "Adobe Premiere",
+   "DaVinci Resolve",
+   "OpusClip",
+   "CapCut",
+   "VEED"
+  ],
+  "competitor_domains": [],
+  "cited_domains": [
+   "aclanthology.org",
+   "geekchamp.com",
+   "itechguides.com",
+   "techsifted.com",
+   "toolchase.com",
+   "try.wideframe.com"
+  ],
+  "answer_box_present": false,
+  "answer_box_domain": null,
+  "aio_present": false,
+  "aio_source_domains": [],
+  "score": 0
+ },
+ "response": {
+  "id": "resp_0fa94eeeeee8d6f4006afe61d1e3b087d091790f6eb90ae19a",
+  "object": "response",
+  "created_at": 1795056081,
+  "status": "completed",
+  "access_programs": null,
+  "background": false,
+  "billing": {
+   "payer": "developer"
+  },
+  "completed_at": 1795056108,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "image": {
+   "context_compression": "disabled"
+  },
+  "incomplete_details": null,
+  "input_transformations": [],
+  "instructions": null,
+  "max_output_tokens": null,
+  "max_tool_calls": null,
+  "model": "gpt-5-mini-2025-08-07",
+  "moderation": null,
+  "output": [
+   {
+    "id": "rs_0fa94eeeeee8d6f4006afe61d256d487d0969b2760560ad10f",
+    "type": "reasoning",
+    "content": [],
+    "encrypted_content": "gAAAAABq_mHtwOLBirj5xxQ9adbCmoJS6n_h5AbcYkjsVNuefmkM0MERGmjIaApBUWVldlUUnRtWC-TdWaQRXc2eDkoer5W5M1WRhOjCBpr6xMP-HpRR5aO_t8FuKASH1u6c13_G1837anjiBmlMe1VIZlpHUcLtJivG-izTyUi1qRBgIEZL-xG9K2J25JCa_KdH0aJXpiWexhHRq0e1g9_-Rqw15EC_SdzBztN4y-LWmifJZYsmYpCNLfWq9BdQcfmP85GE4EoFZzaYe31o14bEWrOt7Gtt84Igl5I7eAtAw7UWKfYtoZBau183wd-qbpcuDWgm0azEkOxFdN_sEHPcEd9cmTxJX8lItgoh1G0VZhNnK5dV25pbbjwYKYXBpqdKxHg-muhidqhWMB5GpValrSPEvD3y4KrvggOvNNtWVha3QmdQ0MekowgpnEkJlWg3KIFI6KwPgdPB-4MNadMdUvRw0tJ4QShPvHXJvPiRDMNJWnpAAuJv_mYSdn-zRPkg9xfOXkJnGosADw2gspcYJlUmBpmpbXgOFZWruDzRfG0WOMDpQY_RCFMNJKMPrzCQs17sF8Zz_xShvJ-p9iMGSjjAgoFlqROfFqtt1WCd0JiVGuThuvZS1UiAQX76LfhMoSHSZ7e7mC4SiWmhVihRnn95SKLBIImQU_NiQXV1xecQZqBMzS7UvLYmQaAbqEsCOlOXWs8dghzmqIARpFK2vPh0VAquapxKRRvfW8i0WNKc6LF_DbD6YFbdxTYX3ECNPMNq5NjIVXWORP5HsIcvyKtbcj3K1UilD73w0zrnPVdvKj6vyr2-GyXW_wlxfkhTgt8yZVEmHJrNkm9vxjE_hU1D5tUxuwvm11D7HiU7eS7KavoyF2OVzky8yP0Fz_1bVKUVit8ml02kgV3EHs6fGq_wEeHQcY4rgD2P1xh4U3bSBCGTas72wet_rvXK3Lk5IZYp_Z0mxfFeVk3_DdFwy-zwZFjWxpm3m3IUQ-ufwRiUwYv4Csek0cWCWHI_JkT_KTsQ5tSrqMZh7CZyDrKTrPCfuzexLz1sQnZGm9CFPZdE3abOqS1qtH18gIgU-V0FqlnlCIRIM-sxCtIgwfIhA8eJK-kxQJn48ItJ2ABOEqk0Dds-YTQbsTFIKRncJ1kBm9wLiXukdEfZoVSzO1tIoyHRHEV7RiL6B7a00ApunQJicJvB1YOZDQ2gQIU2L8tYadwVavL0kDqGXn8gCmt_IZZVh7AdrHowK_vNyfp8F_bLvBuviGaHUCkVsWghXnMv9yajmKTXabHKNf9EHB8RtnaDZ0D-SBdKJ0WzugDjxQ1qPahDZGCUdAdWMUa7Y4Cxzr1PJDyMePTOSweV98LBgmjY2WEBsIvqHka6VBbd_QNRUStzJSBGok5Xl3kT6Jw8C0qaUkIv7OYN2QjzZZNbBS1QDZBhr7PyHjG_80XlzjcJKzYkSaLa4jI3AGURupJ5IFC_qfqKG_6fBCK9C7ITGsaaFBi4Qr49U1bbLuAotb8INbxyAp_FczTMM1FJ-fW0eeRCOZWYmAKVy470BzL_hMcA8iv4my2OxJl-0vpNm7dVGcuSZfEUwoKeHP9ZO0dC-BM7DJZL-8ynFQNE9xOjtiR7xMKttxJw_hcz4_eIWD-lPGZWD3_XAiVUjcromvsKZUc1uSTSwCRkeYQqS1jvOX3AbB_LvTpRCcdE8e1lcbNuF5cRxM5dZuF-CYcPAVoKraQrxaPexJP_GLDQjZYDldpDQv02upAK0c7RHC4FPUVkLAEeAQmd6KA549mJ6bK0HHQeHaQccWzp95m0cKCGOI-eRpQxpi5K62p-UHRT2Q7dCgLMrjAIj_AdhPc-7d0_7JT594ASC0904W3Y7mlV8LCWaSEX3rPfz2VlApNnKr_sEJdSH5lYXjvP-ywhK51Jp69ePqkWQeOMLO4bLQTfh2TEbTWmWMozfbRCNO7cjCWR_OZw5yfp8PEnzFIxEEwtHq8XOx5aW1djxy4WUL67EriQnuzY8s7li6a0sUNEquur6juZoPcQevA8ysVaOKvLls-CS5839IVyHsRxDE2p8zBid1U3396OCI2ETAgkGYC8SzbdK0s3xvCZqmjQTsYa0D7V0Ek3AJoX5c70StJFu4J0SnEdZGOG-yvrn5D6mApfVNdu1aog13cdFaxjQi1ydLhvMRDJnGqGOswkFuJ3UTnfyow1q8R5BSm5MPHmaE7pd6SBmUNeJLtN4x7zhh8wEsCqwCv5ihyiQz8P3jdeW0gqK_f2Cn5vEm4aC2winwwcsczAb8h0mkFDmImVZ2TxuGknc0SLyB2dTqAUY9A_kQrsCFQ1Uxpb4pU4wEs1rZiYJ0jhq_KSMJ6KHSj5gIabZOeiSi4lPlXDDSJHeifhSrkKkgyomf9wMoMFdHrMA-WcTZRHkdwnsB2hL3tYtsRNsG-Op773NIeh4kihEclbxQEwifmpjP3MJ7WC54CdRdnYamyuqRup_yc5XAooACaYx9SiU_dH09ZsO1RGAkPZHtWCo0I8QfP1MU253VZ7uHAqK6Oxnw0yfv32Ni4m56-xfVYSsK7Ae-1zgtdzOGKqGODnd6xfV-uBsKofnag9wZ8rcR_7b4VJFaK_WjLLA1RCrhDLZIMPou2OFoKQPiV1XotGqfrMOSpHOQVyEVK7ZuqcDvuoAnHthIUvvxqtMvZW5e_Uyvd7h2iIDviFQ2T0npaniaKyocrr9foTEW7M8sa6u2CdnaxqGN8K5VRyKw6dhLl9ZDdBWzvUOoI3LTiKuIxbngdXxjJ-h7Fu7kLSDRqN9m1Mc1BM6lhC35byPSjX7LV2JfkKFfRBTEZTG7t-9sU30McZhK1VnIVVOD6-eXR5jgGFLp-eky-kghKH7LaovBNDiVXNm54-QfBv-1JSk1UW6kqKVnOumJlxdLQINYB98rAhq_-I5XMMuxw4rdaUIKU_r3V0LetPM1IN4s4Ser49Ntk0z-Kcy4ggGoruqXPdpsluOVvI83kqCghRvqsMyOZp0AieEwr307CNBmDvZilAkwbDBJdfT4qTRTs_OfMM90WNWTbWGk-rNI6ShHK6FEIffkvvT1257hFB-OfeRS3kyEBi7fv0AsSdVL7rArsjM3EuGz0wXS3CTR8UPmRzEumMGaihlHJcGSm77PGLPuDHirSy51AFARuIlKudLxF_u343JBQLHeCPAZ0kU4qG7fifRwDZP3LuJvan6gln33eNSlig8kJlPzGHedul3u3w4QGgGxkrp3LS5KAC9jNLeG9Igt5jv51uncC00_bIj9NzyrSt_w6LEHBVxWLhWumoelbtL2vWzvRES15Ud5GhzPbcZ3Iqx-mcySJUUmPQIRx3TYQc8944ZuuDeTz1i1UPXNOo0ESDjPNSLYOmRd9dnd-xtpkVLzFjUfnqrWJt9rKhhD_It_LKe3PVSzbgeMV-GOAXOmBIsxC5LsGH31j9lPBe_yFRcyrR6bVffWHlgNAOgiPT82lvotSVOYSGtRrOv-SQAslbKHvKbrRgt0d9lSWKfjG7p7IvmA2mewOYlpv5ChiIOsXUOBy8IJtSXdaO7xaeQnrWYW93-cq0H0YmSlzXfnMZopMBkA_g944RQ7fJbTzjO50yNym7HnnSA3ei2ac9uXJ8UvQxuqQz2z6LSiC9VC3cCTlYldgcAiWqb9LJBHLM5ZU0alAWG3Lw33e42NQSkZg2qAi1ogJeLhNHl_2A6BuydBBFAYwLtkhk90jT2vn6ZvjuFqgIU7Be6g6NZSgeTWG9uLGF_3qoJ7_K1qZMMCIrym6UAN4tWQ74FteKVSWbxA==",
+    "summary": []
+   },
+   {
+    "id": "ws_0fa94eeeeee8d6f4006afe61d4517487d0aa0d4bce4a0b06e3",
+    "type": "web_search_call",
+    "status": "completed",
+    "action": {
+     "type": "search",
+     "queries": [
+      "AI video editing capabilities 2026 overview",
+      "best AI video editing tools 2026 Runway Descript Adobe Premiere Pro AI features",
+      "limitations of AI video editing deepfakes accuracy color grading audio sync 2025 2026"
+     ],
+     "query": "AI video editing capabilities 2026 overview"
+    }
+   },
+   {
+    "id": "rs_0fa94eeeeee8d6f4006afe61d6865487d0a48a56011aa9bd3f",
+    "type": "reasoning",
+    "content": [],
+    "encrypted_content": "gAAAAABq_mHt4qMGg42q_NGwe9E2pGplP66vBmUjOUXGL7Nwhe3QERgZhpJdPsuv3W81Bb4MU-o6TafgjOxD-nnWZQDB97s4hTlCL56iTpdAzxArq1HLfb1gHkZ0nHI73WNt4Bn66jUYVxlADe_jm73MtmwFebogq2fRc6qBmbDCDT4va3S8QDKmeTgs34G7VYPbDaIQe56tfF_bzzOZbJEVsjHlMwVbAMjfS-jEa7oGb_DH1afvZTZ3yrd739K7TesNVS_y6vHQEliitz6bX6i9lj8J5ds5bKv92CdiuqL8E39T5kTM77vObJ04eiyZek9xE5RhWUGyZRIR4J5mpsi6INFQZGhrFO9QFA2QMvWer4eQVC09iRdPsni_CdbY9tLNKC3QRdisTV1KBkddlpLxQXZgNjlxCq3Q-x2GShJ7-pL2faXvMNCObgyejajZCa2pn7Dr8zATbzMXhX2-6pwdTIciKkNGKo_NmRaSlbFAE0Ah11hZ6QhgDROk4tCbsBaFXNlo0cPMmj-8tcBcaXDkiKD4V1lVN2HhP2kjNhHcdP-bWuRnjDEoU1qyFQj3Z5zkhrRo_bd1oI9952TrpjC8ERz5E3NG3w3sismQR52r7T1DvSBDwCx9yL-u1TMrHKRSM_ULkdyW19takiF72jIK0--LkdwXeIkYk94TQDiqVg-vW4drjUDmJUaq8v3qqa7ipWqdpwl4F_Rpf2FOwNTesqOWCPGF2fWPk8Luyv4yfHxIPgO1awMm1grzg3mPDS86D5zlrhbAD-GYPN5sS9A631LMPltG71YaG-1rGi6Qf2B8Yc6WFrRH9wd2hRTnXQFWGiBHSSiUdiBHt33_C3ktfzRhqtYFxCHOhkDO9I90fUOzVdRxIRuN941kdVbkncR-DH89XTzGDj1IYRilAiNdnxKBhrvIFWuIyQswnq2aKVNIACaPQRw63EHJBJEEAuOvsJKjnM-PTEdeSAYmGozNL9LA8ar8YC1wwx71aCjKRoLYmOUMTjn2wm6P7lFI4Bw5j2jFgYiG-ZmA7nXsPtGxFUoHHa5Wvyqa_rE-wwq1EKhOQODst2U6u8LAlJt-0yyWMLxISXQKxCqfCuLberNnazCYinDMlsbmZ3AXmqZCvHq2paMslcaHduBp8utf-uGqy7gzq2xLFMT8fxeuDtVQFGcjWN2wjMiAM3rgpZeyFUGy2XZj42QfDTyesJgkAJJPB5nmvn1Foqb7o_Y_VlVLcMXednDwvmRi6wYGZIaDjK2-KlNgymqJkGpXbti1QWKavsw0xHGcFobYF33FFrsbH_J1RSORRQRGGrciwX6HweD5teV3ocn357kEg3zHRdxLo9dllFqD320D47W46ZkUqZlEaN-lPKrkNh0r6e1prjvXT7G2hC2GwHzi6HsQI3NvcF4TeF3-TpNvAE4zI2T-Q_3K219q6QPHRvWdLUPIlgMqCrRmzOY5ymKPr8zpuoQH8JLbMPrIZmEdTJgv7gC6edAeGlSJAekkIO1EQeqeg1_MHss_wddelydba7gzYMYnZ5maAzHMWOJVed7lW-ILJGrnYC6ouKg4N1Gef6BGIgRfN331tGU5_4DQFnhWRUuDFgqjn3BHMnqan64WWLz2wZbVzO8c8aC90YqX7NM12s2fXW2XgfOvqKU_YXKFBGrjYDMEEfQN2pTYw5lvM7q-pYzXwdIhmKoD6aJAIXb8VOPUAzuxiYFkIuN3f2tuIeDbgTmDZeXnhhFpZxMqbE2pOZCABNUWCNuu4hvW7hBzcL5EiQQXzELtTaj_mvAkoFItIkSohkgRnfJfKbrMabM_HRNLRM-mkwvBkKkwSO0jaBB7IHOnL88DpHzEFbqAEELYheITz4zl5_fyxtZNuZh-Lp3BiCd_v5mZvtV8X4e2tQo7MFBfpu4ZlYNsgY65Vhvt8BP9nPivG1SdZPnUzhkiwYN5EvQf4w5AL--FX4HOnmCTaxsds5AdCZ5H1b823NxW01GbufcOXeS7XEoi8cs2jfHouJqLqTVguaymPZIkeXokkMgqimZmkmNYoFdbfIMd3Z4SuMwA5e8ljrP9T7sFx-eTdj6D7zEl23dGmcsANXZSGQbdbw5IfvosTKUWXi-RSI8KUTWbIwxWYDfhTForrkaBZzOWMpRyUYRKY8giE6J7C3U-wPggy52zZAWZpat_d0WIJRsLizgEDkdflV9dhpwdxwLhF0AQIHWtDlTQAXLUUk4xJmQvHfkTfizt_BNHPcCHnolUkApTcytkz-2Qo_9-1Qy9teZ_OONv_3FpxfGKp-Yl834sBqNdUfIx0rF_IiykprIUSso_dq34_WefCo8LFLaQo7CG-zQTBqe_VG1CAazV7T5YYToE7TZuyoQsxMT6U5h0AwMZrBMBHmQpr1fmRd4BICvxwX7d0wwErDrZ0s9Neex1PjcXJCIsnovuapSKYaUSEFqMb-RytrGsuNPmMsoETQ8HaYCYPh2UldDQxSA4dvi1pu8VHKwEOb_c8CNg6kBl6v_m_clhjbbHY6Ic_41236rIY6HRspePP03flJIuFkpWyj8mD74B4ay-i3dpihhn-hxQXZL8LBISnXxPzCL62Bs9m9Uk50So6Y0942umvj_i5lvGkSiEGc1nmfRfU5owXbDr3eKzxPcmNMQNZ2JU1Ou9DyFjffqprIdkKWV9S-MaD3CWeszNWUMy-Smg7AkWR8ZoD5j1zYUgkT-5H7DKGoTqN-ChrJXBRad7NxL2AWwolLoCi5uUA57pzdtODmyVr9apLLjRXFFK4LWeGXQLF3tcXoZEFO6unmyUx24OUf2CM4J7pkAVQiDf0a0MRauWxisuk-F-Qn1RuVlF7dj2rSfbhg0O_YVrbD1YpMCU1Zp450o1lL8V_OFB3CPJh92xETfHYP3kN1KnJkwLlw0JumZqCESAHrTYJlu1gpuZTmTThs7z57_sk21aWklqi_5ZJN6YLuS03pekxZzgS43n6a7E1qF4ZbAQQt9ABpKlPd2OfYZRaTM9GTC_HwKwDQ3KSANXimjt16SGhWxKs352NJCM9PpNnnj7aabvckLinKV9qiiaHUwfoS7dhtvtFLEiq5mQ7NdMVUuYrKmrNeBCMZzxVQpfHK3qPVdcWnKAFIWFwlczOl9ubmJ3AWXkqQ4c_4E1ypxLjsKoW1tlpWfCZtvJ7OqIXVODtTqjnfY9DbckVpyN7-UE1afn0n5fTD10qEjp3K1TEO3JvTRvdW2rDAu7sm7Gx9Z9E6G8sslg7toRKfH5qIPgsWQfQ0JGt9_dp_ex_3w-SId_k8_KEJ0ObB2AY2B-l1RZYCLHxzK9KThYeio4rdPM_paTbcXfBKHKxJJy-WqusgGckn1uJVynWctUCgvF_F8FBxvbOJBEL0hLMVAzHZb4HceCnbk_8eUSK6ocoRgU6IgLnz38wjk5WMeOC-wXB0AIWw2LZ58jlXHavnA0ZeMfz7yforLKWxG6qGE6MPnBbcP-6QXOmqOIQxrJeMsIlNKklJa5HDK8Cw6tgyCYbncRu6gcNE6mbifBcjE0T2w1CKQdYupehGOmdwDa_RlDHWCdzwvgs-1_ziFAXYhL3Gi3BZUg5mxF4tRIk_MkowVVBJENIziN1Ky-s2wH-TgK-mX5SKwrF4jRCzvbnMrJ4LQBRzm1xDjHWyxBmaAaZva7xnEWR5b-7FCfmyQNyxSGvKdAXoR3M1B0QvEfRmOr3jYhiDHq6AHcS7-9NQLb3ga5J91J_CogyDrJc_pO5DvUXV2X-HXzAC0O9oESpA99ar_QSo3AW6kZyJpJba3L-KwuGf4PKErX4QE4N-krIGKRwt4xOBlKWDU4y1AwVdX0d5NjwW29vDc5Pdx8O8_tLN6YPXHj7PoTXYcJAH2Rspr0_aoAQr6gNqoPSEQwo_zz39PM_h61s7WSdcpMik7_pzDtZxINyxO-j1cVfvVxsDXBznm2i1CL02JFIew9QAE-2_ldoedx43B41M7ZDopxCWdXXM4IXdMimJAd7Xmxf5VmJDRe6w3PuNBor3fHAa9iWPfv7HM_Cz0af9bL_JKHsIOkKn7LBREue-ny0aTMrpqbHN8YOI5nHwGW8CLrUCIo20EltorarBm1maeoToOO_UZzKmPT1uwcTZZVVpkNY15aSJsaknCdawxPnK2Y3TUjvzyj1UdIUNfdvSnHbmF9jvHU2KERYb8L9dYsd3dZweW87Ih9XBT2oNWHYN87xvtfnI9jp7HHjsRtFSqlXemkURvBP3GHUQS_fD6mSF_sh0fJGhJm9wmVmu64kNIC30i_huv4Vr0-ZrRAIvbsrlaImX6zxNovTtsCodbY8FQnLO9bDvSwn0TMT9Vb50soOz51eVwJuN9oCyDJk9GHRXmXHHe2GIzSRvIceqJD8x1vEOY8w4GU-rGmk5mJzmLTF3hbCIKP_RbVl4bG3X7_AJb4ady5J2PFachdgMtIymq7Bx0x7y27_Weusrnx7uyDOiwMbYMsWDQ0suabZv4vG2K8veHcGsokqDjZyJQp4iUPGa8HB5GBpPlk2d2oGkB5oVswg1VqwcdXPdbWLmkal_XbRir6j9pVsu2DehS0ve7wXhdZ1R0b4eXxG-8hEOTMAJOITdW1yEg8Z-vTj4WUx4eAQiLox8FFf56E_2s7O4mCslrJfnIeWG-PnekE20niMBvgoYC9zPI9PUYIVe7sRiZ9tH4dVcOh1oRboGMYoPvnTZAec8S5uiDWILlPglrCbQj1PUI73JQsygRo9xjyy7s4tnhZWjvLP8fTY-MTnizZxLlUgUDDs4_gUkIBZhRpFgEkHmVc0OP9PD2pLtiOuzK6AbnRdkOr2Cw03qnLkA7hSFex1p-aWJuvm1hT3y0yfbFUt5BcdcJ9eSbBMb21s2rBYs5Pb3FD7_sbhsjvn-4AhRA7n_DgcFMMRlBH8hVJiuYe9vWfasSd3bR4fwQ6smVwqj9Y-9ULMj3q330iB9Lwu7ADHqP3cocfvQHaKkmzRjX_W0TjCIRv86M4Epfi_29a9wwZBxvCn4Y_Cjt3pINj7D6OcsLmdUxDx_5SDGIUr-vQKoAuJXmqBK2ALpsb3ol8PnqZK7JJFdhVl-OtimTOqw96fZl5Fsn1WMwBeRuei848IHZtESaZBRMGc8ymsf5KQtEzsC1_D3aX6VRJvToEWSEtjyZzHtSaGqSUEmVeSRkqjrpxfHLM_k4dr8Yk4ZE2aP4l1UznTswf3gqp62IgOb4c-h7ZFl1tSnaLwVEZnT_uBpIgjcKz9z1yJd7CLIgG7tjLCtymsUl1Xt9wXob_kGCX4MzypvO95fSwpUbebhozHnOoa7KwMRBf9rcHXowxEjzqfNyzISZJAVRiy_tNWhEEkBWydUrZ8iu7x5HKeG8C_XFZ9nXXrnO23rMjr8KiXzixV-Qc46FbpUOG-2s2bBjZ_m-GDcK9BeXlSvox3hQboGUMTTi1C9NUrMC3yr5tCOEpy3OD1mZlRLUxU7rp8xEUnUwQnNloquRe9WxsgKofXdRPjXdoBnlBJ3l_SG9KKkwqW8aj5AYLFBiOAwyDX8ZuytxuMFeeBMzqcK2KnYpJGJBaoWrCcdVFrMffyrC6r5MpXCGYCMZTwqUH6WmQwH1BYXV8v0syOaJ4QvImSUgntaBhq2dOkRMsi8LJJidLfLMqpVUM1lOJHsuYBykAOrMSmnEQlhRsSWcFLQtVbbNJXTLa9xhj0RQtIRdhKCkBa-CpIvIw4YBZjtKXO3eClasvT7CBMoTg1PtOurAJFfmtDs3rgLdSZ2arqcS4sj3Zo0anm_VuebWF53XIT40to33YeHGGMbYHr3gl3R7DUdikzzv8mhPqXPJF-F0-tq3KQ_jAIt5aTBLIYLX_4t7abjkfj9xgT0X6Or0dq4KRpwd6pP7w2ETHGiejy6-wAY8Jvy5pl8qVfsqyMNe6yhk2V7I80tqkpADADSacL0MbgTKUxhBChZXrHWYKKRk0SQjNj7JdpeuD6cVMIRCEFvItZO-DBC24PQ1giPy7WUGBF_vwsyqNLsedfj1g6SS2WpAqDftyTO33P0UgN3sAsFjsRg78kimsoZOW6h8xieTkJUQMwVjQ2JYL7ZzplL0N6uiGKESNh48qzFTw34DA1b2421D4xttv-kyFkU6p8jqlL6DFKEjGI2M0iOoj1fcFfNXwqFpiQyqGLeACWMWYZGmlv2bXZfvsumITYlF2W4wUPzvHt-9ikPwdR4liy-D4FcjX4IBupbT7ujs0suRx7J7OxkUs57DXFC2R5AO8WSjyJLRtIxjm6dQGUC1EnO5OCe9bA9ia8TdT21iMOcAeRSeXyqBsqyD7xVUZ_hOcbjld1eAmmjC-eiRd1E2IZhnifroIOpdfe-3mLfGn_3Je2LQBcGPPAs5Lt-_dHSQD_sJrlqdloVExpsMAdQQdDasK5OznlNCYyQ3KvuHMXvrYjyeY6xm6y5e3VO28Rv6zEdiY0j7SsWzW_xCXLzQ44q1Ron2eTeLsZa1AixvNz4QRk6evu96r60Qc0mSc7q31yj8Dg_vKd2_QBAIiGypBqn3kM-Xr0t4pBWXEPTfzKH4nHAqGAUBTDBdhyj_XSt_nd3LSEvZ1CqMp6nfqWmjgKN6I2xZS_T3kGTqQkyVtVYljHBnlyktRRtI8kkQSjxMJjucWe7RyRLLaci3EKy7FcowK8o-Xq9khDmLsJEWNE4Ds514RwYyL0fpyNdA7pNjdPYtRT0aXBtJRR0dTCFUVDLDKxtU6BlY3Ukd8xoZeDDmdS5ZP4F_EjodGAcJnbdXQJVLVhXYM3eqxpbxq-hThDHIP_hbDerXplNjYXA2e5VANntjJxUy6EiSl_gJjdxSs1mt2rzOhEQRqHAdlo4gk6wLDLpPK2l1NFsj4e8JrQevRB-WOny1eW-5BSszodSoxx_XQYCtpaTHdFh-plE4pqd4y8Sfdk40Ad7wT19XuE4BVAkdaA8IX---biRPV77jMP-efMlNpYi-Gvs6P6aGIQQhEfN35IMCS4im7Cpo5PfydPpTSxK3HaBU59-kTmZxtxKQKN3Injb3js88aTTcLB6zQ-0WZSMe1SZnEN-GJqYDAwkyOf9pOqC-dPls7huxNLGSwwios-izzJRR2wnIL-1Y_VZFVip8C--6XIQ5g15RzLW53Uw6QofAIrXxkBXHFsU8XKhSy_aM4O8MxHrXUQS9_H_O36ewPQKY_In2gZxSwv-y4eXSwo96m7mgfvyxym84vNdv9n31GZlx0bNjLv4pV-aKPesyiJDdY1n6keOFVr1KLg-K6Rq7b-Un54myyOvhhXHBBaZOVJUrxyyj2XcEqPFewJyw5R8pnEjKKNVUFkejgX05cvCToFl3U96GR9o2SFC_FKiI5O17c7hLRRROnAVUvrlek51qMc_nEaEha20qtez7N8o8oB6iELIGaVDT2xJDHklMIJBk9347FeNtIsTCOdxpWu7_Cgl2YYuYELKGnaePm0BFcsW08Vp1WYU4IasrJDXANFR-jg_kO9YTT26TsxJZ9ojnc8BWIZr5yaVk9T2yJTGYSU4H-nA2qeIPkeRgX43CtVdcIuMXcxjEZ9StBZSFDBWVR0CTmQNAcHuo56kOuETN1hB6jTeFrl6yXP0O-mGLOF-gJHTU29MmeeI_ZveXuQgdkh6Qdc7Zsw2iXAecrTbkwNIRe4EQTHVtKzOQU6YCCe_JqlrTTl8Yojm6BlMn5uo79itZ-627oRDIEVAjSD75bnET0FQ6b7h-VOmCLT7safVQMALU-S2so8ukuPaQ0UOQOmqFmOQCrLp8eGbq91zoAchfSXmE0ur94kY8vxURKwxxJcx-7zp1WN6E62wRM_ySRUd2GFhppxxZliUwpAQlyZ8W2t7aJrOoLnrWwDUxVp2mAfySLLAjVaap2JO92C-ENkYJjPaUcFSh9Tn5k0XLKPEmVje3MEVzx9Kx83VACMsY2rKQ3NZnMmnHwz4tTC_E2X21dmPVFWL9nbrmsoHJnMVy_Yj5NMl7uov9puDRAV9xjhoJixZsDxjUv012hN1Q9JbzwAvuWdUDePJTJTy4MxX5nrbJozuXfNp-jOQmHzLHFbbMnQp0cDXKCfcwtHfDMIBpJepj-kWFk71lA0b6E3i17C-MBRWWBW2GgF6tnx0zSatuYFEpA5prLvt_zegpMzspau9x9PkKFCqtkpWVepmsGgFNhOWc3yVyqxY93qvIm__uG3itQ_-_EIXqonG6oSD7z-yXMuW0Qy5XpEoFMof3wbRtDf94QVjaW_9GQ40uNcI9YPK4E5GJshMpZaMumRTr30OIvpTRvoGUqNzsWm-K6A4ih7sCH90A8nEGb_zBlLquPW3IFgJTTy-DjD4Wn9pONiRu22ZLgOwQZcP_EONR4Teog_70jC6xk946A9nChPgRGDnE-SxgxbMJ7HnkQndZBYDEBTyIJptwx11j3_uhDZXLDZAYXsXFJHLkC4idZSSfnp3fvCRlIU9ZF-Jw8-tFCVgXZOmkE1pS06Chn1rvyuxYEK_WO0wttWxPJbCTwmfhbdF44bPRjmyqlFj2EcFKaleIoLB8GkIG_I-P5f73Z7DnZ4X9Pz2vg7DEWamzPmJgutM9glO_sgDWlp9b8hhGZaEmsplR8AQa7rzvzLz7iHKC0VF3q8rcr-qhpp-RdZbPPMAZI1cQUEOvqRwRHXzJFvac5WJFokbNHPLXMU4Xq0CRs2i_7acMNBuHAh21Jrca8-CiWWihEEvPVbe_Z2d4Myeo-K-rfOwPOJPS17GGuINIiGjXSi8YstiO0xg1Y-mDwFr1hGwKPDehT6WsO9X7qpV5cdfoP71ZPH1Hv4MfC4urMk0PRFH6AV-meySo4LrqgIY_Fy2wVhMCrdm3h9PSl1OYqohZK6e0oV9SeT81RjKVSSzbfUs8qc2RLdk9OMndmcPAu6bgb1COMRnUg39wnzuFeKIIvNjWxZstcBbuThitj4rRMKydQOJP8Z9hq7JXuhg0GdI6B0EV9j7R5lfarS2Lr3dS3psu9VsPXM7LDSV_jVyLGNkGS-rvMAZZKJa4ftZhuE-w5dCk60sJjOYQ2JuepJEAi5v0mnv-Bm48v-EzgDlhrpKzO_kEUEeQABcBYHvmUS0Xxxxxo42j00-UdQFDPxr42_gnttZ5CYLOm22OLSGptYvytZZ9WKwDW0WioC6cGmV2fIwQwtmYg5QSK-MCOJB2gYV2pdOdV84P89EK9cttqwHk4qlfk-85S9-r1Zdp7ppjZ37nOjipFkkqEMCvX5KrsqavfXnbkvUHdsa7gdnFcyjm1kiCFMNUFERXZSYbwDzyc0WfhzWEHlNDtpx7dZlMwgtqGY5l0VFRyRprm1tI6Nl47KaLLu7PAFkCw63dA6GwtFZSnyt0pHFNLTSyMHo4jKf83MPXjGQiwHvXyw-xvsQXJOh3Ncf3h69Unean2FucQBknbu7NIbX5JxaaPoQK8BkNS2pIlKjwQuvPUXmL1rMksrBm4VjkR6wlQGxWPZY2U1S9HVj1bYnehk7HF5kLjfuLWWhJpDOhvk7qMwtcQjUvZLLS7C4FWj2JXrd6eZmWb92Lx8mfZUvWY9hkf_VfPEBulrzRvjzZsxZGmAwdmQyM17pbiXeRpHybPNEZ7iO6qtbYwaNB0hTtNet5xo4unzQdOd-ExQ_ig-MkvEokq87uipRZrO6V-GFpTAyr4H6-7P7-WVH2fownVXZe0GCtnOMdwwwvwDkhdh2vQyIdsbyupmQ4KcUdMb-9tqF46EvGKiMxBf258J_JXspZXfLmkJUV7Lyn1XGmI0LU_bUghKo60aBi2rA2IYSV0tObOOsgUQW7b6j8hdo1OggP4HWijc8dXfkZ_hbL4S3u6DWc6LRA5NTPbYUQD03IE5EYUJVg44aUYC2ZrCqZhuipYQcwjrmbvuItkRLRzRl_DZ-j_6RkI48L5-J2NwaW1xpuhRTIVrYUmFeXoWKRod07E0SamEIyPq7XgYtcFtPUTSf2Vlsi8m1XLl2OmVlxIOTPltlv9mGVQT8vqAsxvtOhGrH-mUqaOvvaVkxTTPKUG6SCwb6ZpJNMRW9GVgpPKMrZ1FoHyicsW-6G3fmn0LBSDeVzqJVukB8rSAuPcZUuiAd9083YEfQgwAc73j8ERAZg0iVprTX16KW8WKUZBdba7jUex0K0rz4Nuz2FfDhCBz4QpJrgJgiuwmKIZOq9HOt17e_57JhTwLOgUSlU1HP3dlhHJvxyQj--54WjF3_P1blb37A2gv5lUtQxv_ZOh__ekBsosKduylWYbqDaP3K2Avr_wFVad7oOuaUJurYMA0SC2EJmKN2PclOVPImjNdEij1_-by_MkXV9rSOBLSONrOIoir0do6yy54PkeEexMnfCCDqCPfrw9newrYn4_XctOuxceofJ3H0pck3TbU6VZOp5ZrFi8xNexSzAzZHOzHT3rVHq30vMeMEVK5OaAIeu8xU2XlDX6HCYMtWHJ2JbZdioMlgI5DG94OxdMO9VmtZjo63bMbNdlFeHPXLbIREdw9DZei60tS-qqz1sKUdZHliPhoVm8IteoqZk_Nde-a-Vt65UmkDTxKi44VFSgAU1RAUz5_FbFcaSPu-fKdEGV8Zg3wCFHt_eX_WLlXntlsMWbNUonehoeksTECPapB5CKuEbvW5PBXpz1uSHTtSL5OtdTqtOKcljFw-oQFFZ6Lx6Vb3mQOgcxpHII8Py_OhI_Yjv4ZKuAzCXaUCzjhzgfxocgWVF0LDkAM-8ekqWpeuguXd19_CMZCtr8Ex3V3vW0Rfqsp-AoHQkISc5MgwHp5gTN7RP1bPhuaCIhQyqkTd452IhGdq0BwvVLAsuTPkXPs1vMqwDFVnGvIshIa9gNkrd_XpinsLAQhDA5mcKsFTF-uXGOLSCtu0YBG-7x_DiR4rA8kjidL1B2uQsTJSMM5cRTHcoF6i3FtYegunmaELoSSxkvtOw-qbQImo6k7IKl02GYHP_q0HT8keXSNSj_ayiTiceA4sibmhmohUk-zkH0aVcvScewuHbEF0_LK1XEDA9R4iSKJHTXIIUug6sjx9NCrXNyisWFwnvgs2Vu6VeMnMR4K-08WDaI6WRJhuLaetGXrF0hF9glMLX-l8PdUK5gh_QGsdMimZVgkjckuVy7qVSJI5xaa8YCjMZoY22trR24V7Ah9shJVSSTTr82Ee5iIQoZrXz3VUZqaZ8S599V0Nh1gZ9HCK-MTIhkvWHutuo5d7CZYhP4LEEa4Qr4EK4mhpMKxYULxNJ6E_pdqEsJerij2HIDvXoJyRI8SigW2L6a0IzV2XUsiRRALE3ciGGnH3b9EmP6m98by02ib1LPHJHSjLrazLXkjD5RV1yJ_1UKPCdjwB9K6FFVpIRvIsorGvY7z2q9VF32FKfb8Z1bxEXMOjfBav3pk_GotsZc1x4Ti5WJOLCFFLFN4G0mh1iy-X3QSwX_LwfQiaoN9lR_xMaoucXQiKWqImXGBbOhVzgixJNw8BcjbFvMRsfPTs4dEqwrsjU-9ckmszhu2se37Ly951fTMm2I0Erh3mIYEK-l-q-9se_MeOStljcaVWPD_EC0W172QDsboZbWFuLi2-2OSaezUanVa21hUKENuAOT6nj-WSeb_nxzawSjxCcsAuEO5x6vincGHvcee3abDOOvvk2f4mIrZUnSIdwz5gXgfpzvDlYx5-ALo4LSSfYmLTKHLd3uSMYwo-LXhtu7vMgqFZhN5Rnr-tcOHqQyTiSDqIJ3Q7xqjZDdeyr_HDAEPc3W5YNmwnY5KahLzmE9DYqg-VGXecOlCce226WCMzecoOHF683YgteUQ8nZJWJEkos8e4hrnIJDAr7E5t3FNTStp1VEs05TCfOQeKb7GdekdtEDxcaqQuW9GOvAkus7SM5mxfq0_33bmUdvnvB9Dn_HZTeFveNTZfsD2n94a5EM8stid9aQfestQw1JcXAMxVgEvVg86lzshBbpXW-q9u9lWF9cjXpCx_sC2REHcIbK-j7x6wZ3tqRJws7Jlf3LMWHbKU_ylB-lphDsBk_0outRkuP7St-KUOl5tF5xemR7GkJRk67uf5AyfpJ-gIg0TrcVSSXv09C_gh415k9IY4e36xfRd_60D90fO_U7gsnGhEHHFYZFKcPgnBktpuem6qz7P4gRF_m3BNC6eKIw5m4Kaium0B8klQXZ6KdS5QIPGrfMT9c6xZghno9f1OTM5fhUdMAnvWHOPw9q7CnhUssmJqvHSK5vmLSeAbaGQedaB6AkPQAbQR7Ru8Ea-MmHP4M14_CqknXzadqgw6a7qiBumZM0mWThJi77diw6hR46o1_TooYIMgr4u8DMQxjrUiZF4yYNiPfWGIrZtfYzHFSH9tjN_g8jxSBujtlk3qPgT7ctQkjPpdEnpjNuQf5Hgq1o85TMrX-VgD19SbkK6aP4ovdaAtQRADzqpJHJzLS0UNmRMJRpCxOzq0k4-Db05G-6rw5-fybO9RRBf6xDw2w3VF0rx-FWSvQw6ekgF5h_-pWfk69F_DLjfUz3SzBC7VH_Pd74EvfCUam9gyrqGk4vUcTzWsbS_MoKlCIu03l9kgARimrdK4FdK7LYZEhcxjZ7CS8WqTQkdkJp3JTBaM3NptPr0OIIAof7XFMKqdG0qLMWaAtyInhWSDnOmUl92uW7-EADc3-tGTahf2mHM0gxBzfm3I3ibRFZ9GHt4OiFpfv-9364njFpOEeLiWaWmWS9QZPI8BrPVl38LKTTUR5Mibob7hhCrutYVPrIDPzbpnrzM1KJMNfKy--fa42U00eBsrECYVoKbL5s3TkbANCiNgYAOzZ6FObmE2Ds69JzFaw5U8M_rtVE-VT5LnWn6sjR1wMeoIGJOT4B1trKBed8HBkNMuXqxQVoXzNNaqDGLNp9tmYe_yImTCdGoDobmGC3ZaynzKd7RAeJvpXmWW-Vp3u3IgJdMR7DW_rPqsIsx9JDZ87EMXgQi6k8GvAt27dwO2FQuK4URImfdR_Rbq_s_ko0v6RXE_jUlPcZzR-AtPXiVKfJztOYRCfHjVCTxTcYa_k_C-jAtP16AjTktOAzoABiTqlfzgJOq0BiXJxewTBX0eF8TWT-2D89Ri7Ffo9V6Pxu8Jr8LfdK_yfbJuZKpHK-O4W68Cu0Jm4cb5RSpR3N4Cu7r0kFG8zsRLyfvS25kojMs-J005LSX0cGLtlepmVjIg5cog7ihTQ63IjhNFYIoP5FfWiIFmuje0LfCIdbb8fc6Z2Qg3XDuIc73p3_7I3HdfBW-aLhwPQ7DQjDba_55wz2pG46BHfzrQM7x7SUj-gIS-MfEFbzJWEdUZjxGVdJDp7G_OylcT7SKywjtikVmr3s0xJPSJMxP_XdP_PRlxwynv8fgp5Cee7eWcL8XMfPW4DMqoKsiXOhsIgkFnzXH2-L9TjyAXgVH265pAppgKlPvI4bos1zhK1lRGBfYq9gkhEfYXN3N-v8P8_Ni8Pjg4U4VZyvhpghi8ixvzFqaS9bJ7He2FJGnwixsqeb9HeVYTwIReVoPnPYBlaInAId8OhqfflhGG07JEKtAXhhZBYp5STEEiHthBGgVH8zo6fsP78fkfa_dTuNj041sF7c0b36_mxZzKdhhDf5zl5VRCqngfGBDoAwuJMJkKH9wU9TjNriM33Z54bcwxz1yQD9Yns8cmQSs2-3ABsVGHee7zF1_V_cUVilT0valqYg7QpeHqqP28ep1dCsNSgzsPO0AZx3-kRLqRpixYx1HdIESF3G2uKRTAyLFelVnMf45POZy7p9t4lUXYiuBUrZnUZiwfRVIVMnwoNKt-vDsxpCYcWJj6VR4smdWQbDU3pd1ED0m-Z847DuRhS-DY3Zt6XE1e6Fz9mfcq4sPjXGxFx2TvdURxy4TT6gDRgAMrhrSNp3n6KacrQpmcIAWP2BrXrv7mrjdbIJIQSNVE4KXL-Wk4ARzdWXoq2NW64saPUiqajbsIPUUwyV4KP8lSLLNuoX5Syd6vM5SbBISl0a8NXKSihoEqYp0Cq_0xkf0aqKC6DIVE93MKIB_47fi5bl2fsOJDdMQhMWyalUgzyw3qkf0m5bii91JXOyPBHCdjO6F3bODW9wQ4hbMJHxQJj0sLZmgvi6UpGuzqel5oylc1ZLDU0mfq4sT0dv8iVozX2pdCkxo1SgaCw4QpQ9f54b7MgFdCVXbhxrTtejrdg9DfQ6GgY4YsjFxK2wqOvJFMvuMpvmPYm7IOv-uqOOO1LmvLzM8Qi-e5SsJpKwTwLY-6p8eL3UsXn6zJFk_1E777oEWix-DT3H9fsPlODKuEy55YEtkLnaYaQX1J5bCW-cniczKsQu5ekWLsB9GTT2Jfq0O2DR_QwgmFOZSirdd_DTCLt0RSSAP7-5BRkNbMoPALF9x4HeZxX0HVr-Z3dsAezZ7jyX-JZxflnXp0eqY7RNulQcN2Z6tKJGnme-xsrKG_4NbCl94beI_90Ga_QWrqVV6w4KnMWAZ3Y9vskg8HoogRBikM0wvy-JdoYQGSbnpcys46C2OwzWfJItWXUMEmQDIH7tnbKPjBfYH2nxgCoTu-8kgv6hV842DZ1KjxkuJ_UArA9YzmHav_GXle3mwCp5fcqrDxT9iox1VnrkBrt82UvsoWtkAf4rTXeyU7RAYiy2K8ykE308vlXqS1fN6j5Vi3z1MzaYeloYxIlV6pE17nQvqFUX3MvMECqL0dia_FQeQ4VPsmqM9NGfeek8mbHY_MiLTUAiA38bMD42Av_m7y-axEHCmIT0DSsWi9eb44mGt_DWr_HIkWdsQcswsXlGR6Co8R5Bzex-oL9q7_y-ZvR9V0vAGW7HlamhDZGc01T8jdicP7hzdOP2J0h8f_8PTwWENg5BL-RJSnLJcehU3U-7FQFGZ15nGQaN3P8uPZq0D6zWdndBZIaKoY009mMUeVcCVX-PDmqW1WayhXWdvU-aEegTPe0URqwf_DH5iA9x4MnBMm-zVX2P1G-iC_pUpv2Oo-HpO5FvfYkRcWTnlrWfrwFqJ3hmYfgw2bkqSLoD0jME0nqI_ucO0MBEseFoVc5VfDVFkLRXg5RvseuPPyWXjo-03q-LurrZL1jZWmWz5VRR0-ZRZblUMcn0T6ux8JdAwfzUS5mwH1jLSqXDa5G5KGsVTDLKwmzx0eNHRbJV_ClHiC90m3T_s8owI-6DexwCKuP7Gy4Ncmu-dbQaelkYk1whR4FRpMgzQJwLBFORvumatmy7RkxHwLwG0Ikh27TYGOENGYiY30x04cbNv-SZZo71ohFg9nMPB_BIZ_5n0OpSchHZNz6fUYb-tmPmKetYx3UROkETiMhcxVft4nbHTcR9sjG9ERecdgpep0ET82unhezWit0HmPRLSK3wnQNkaSkJP_KAjnDffCK7eQxzQINRI_2h-i8d2JQkW3niU0TRsLR_FRDm1bUvaIBrRzUYNrOyxFtA736mGUlK3ZbvhZTR9NYdFBfPQmxsP5DEThsIOQDI17OyLChFH8Upo9alHNGlYgid6Hmx4MzkT0cvML4ynO2-nTZ6DFFayh5k3_KsO16H-R8TiiTqexzS85CzgNcbAZnzL7yn4IvR1mnURTV_bU3anumhywfr58hPcC4CUL_MqK90Cdz8iCKdL_XxZFO-q5uaX3e9SQouOylCYmM253HbFwEkL_IoGH2KsN_7vrAiYlJ-ELWxyyl3BkfhimBVKIVnjRuXGqzlEd-z_XkQckHMb_5p2Yozan0QeqpWFhUBd85yNKNIkP2IBHn4glFzOwQ_38lGALMduangF22QTEuyi8PWO6OttnCb1ZLN3BCWCZkpUcNeHpeW25l-3HwITpWjhcZ5U8z1UtKtB1XxmGzIVWzNwa2s0hDO91XixhCOqKg7jChn4oGrEaGS12ReVO3f7P5SnjPMIcTPzG2vOo3sNl43b09eqD2w83qOolMbDL0e-SRenMj_KWp-zzPGoHp8rjbDGqH9GVE5ZpI1MMHXdPSI7-359efSF1JBkWXpmu9Ako03WUrNZIbujMsatUqtR1fwEs2PtMIHdAmovt7fEGbzsACymTKJSwcX3ZunZKBIBDsk1mhNIVFd4T_HylS0lH1Ud1KEPbEaV21tl_mi9Nr9Yu9lxru2h2KsozR68OapSD1H8kutNBPzHGDtE6vGt7j2ko9Xm1CngYyq5-gKe2kGlQ==",
+    "summary": []
+   },
+   {
+    "id": "msg_0fa94eeeeee8d6f4006afe61e480d887d0bc587b93adb6b7cd",
+    "type": "message",
+    "status": "completed",
+    "content": [
+     {
+      "type": "output_text",
+      "annotations": [
+       {
+        "type": "url_citation",
+        "end_index": 442,
+        "start_index": 338,
+        "title": "Can AI Edit Video Automatically? What's Real in 2026 | Wideframe",
+        "url": "https://try.wideframe.com/blog/can-ai-edit-video-automatically/?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 759,
+        "start_index": 619,
+        "title": "AI Video Editing Features: Capabilities, Limits and Review Tips",
+        "url": "https://www.itechguides.com/ai-video-editing-features-explained-what-they-can-do-and-where-they-stop/?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 1021,
+        "start_index": 929,
+        "title": "Best AI Video Editing Tools in 2026 | ToolChase",
+        "url": "https://toolchase.com/blog/ai-video-editing-tools-2026/?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 1323,
+        "start_index": 1183,
+        "title": "AI Video Editing Features: Capabilities, Limits and Review Tips",
+        "url": "https://www.itechguides.com/ai-video-editing-features-explained-what-they-can-do-and-where-they-stop/?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 1574,
+        "start_index": 1449,
+        "title": "What AI Video Editing Features Can Do—and Their Limits",
+        "url": "https://geekchamp.com/ai-video-editing-tools-what-they-can-do-and-where-they-fall-short/?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 1874,
+        "start_index": 1783,
+        "title": "Detecting AI-Generated Video: A Vision-Language Dual-View Survey",
+        "url": "https://aclanthology.org/2026.findings-acl.1613.pdf?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 2098,
+        "start_index": 1994,
+        "title": "Can AI Edit Video Automatically? What's Real in 2026 | Wideframe",
+        "url": "https://try.wideframe.com/blog/can-ai-edit-video-automatically/?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 2350,
+        "start_index": 2210,
+        "title": "AI Video Editing Features: Capabilities, Limits and Review Tips",
+        "url": "https://www.itechguides.com/ai-video-editing-features-explained-what-they-can-do-and-where-they-stop/?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 3078,
+        "start_index": 2975,
+        "title": "Best AI Video Editing Tools 2026: 6 Tools Compared | TechSifted",
+        "url": "https://techsifted.com/roundups/best-ai-video-editing-tools-2026/?utm_source=openai"
+       }
+      ],
+      "logprobs": [],
+      "text": "Short answer: Yes — AI can edit videos very well for many real-world tasks, but it isn’t a full replacement for a skilled human editor yet. Here’s a concise breakdown.\n\nWhat AI does well\n- Repetitive, mechanical work: transcription, speech-to-text, automatic captions, footage indexing, multicam switching, and fast rough-cut assemblies. ([try.wideframe.com](https://try.wideframe.com/blog/can-ai-edit-video-automatically/?utm_source=openai))  \n- Speeding up edits and small fixes: automatic scene detection, auto-framing, object/background removal, basic color suggestions, noise reduction, and upscaling/restoration. ([itechguides.com](https://www.itechguides.com/ai-video-editing-features-explained-what-they-can-do-and-where-they-stop/?utm_source=openai))  \n- Generative and specialized tasks: prompt-driven shot generation, fill/extend frames, and fast short-form cutdowns are now practical with tools built for those jobs. ([toolchase.com](https://toolchase.com/blog/ai-video-editing-tools-2026/?utm_source=openai))\n\nWhat AI struggles with / limits\n- Storytelling, taste and creative judgment (pacing, emotional beats, complex multi-camera cutting) still need human direction. ([itechguides.com](https://www.itechguides.com/ai-video-editing-features-explained-what-they-can-do-and-where-they-stop/?utm_source=openai))  \n- Artifacts, factual or lip-sync errors, and inconsistencies can appear in generative edits — outputs need careful review. ([geekchamp.com](https://geekchamp.com/ai-video-editing-tools-what-they-can-do-and-where-they-fall-short/?utm_source=openai))  \n- Legal/ethical risks (deepfakes, voice cloning, copyright) require clear consent, attribution, and sometimes technical detection. Research on detecting AI-generated video is active because of these risks. ([aclanthology.org](https://aclanthology.org/2026.findings-acl.1613.pdf?utm_source=openai))\n\nPractical workflow recommendation\n- Use AI to automate indexing, transcription, captions, and a first-pass rough cut. ([try.wideframe.com](https://try.wideframe.com/blog/can-ai-edit-video-automatically/?utm_source=openai))  \n- Human-in-the-loop: a human editor refines pacing, continuity, color grade, audio mix, and final approvals. ([itechguides.com](https://www.itechguides.com/ai-video-editing-features-explained-what-they-can-do-and-where-they-stop/?utm_source=openai))  \n- Quality checks: watch for artifacts, re-run heavy generative changes at higher quality or locally, verify rights/consent for any synthetic content, and keep original source files.\n\nQuick tool guide (what people use today)\n- Descript — transcript-first editing and fast talking-head workflows.  \n- Runway — leading for generative video and visual edits.  \n- Adobe Premiere Pro / DaVinci Resolve — pro finishing with many AI-assisted features.  \n- OpusClip / CapCut / VEED — quick short-form repurposing and social cutdowns.  \n(These categories and tool strengths are widely noted in recent tool comparisons and reviews.) ([techsifted.com](https://techsifted.com/roundups/best-ai-video-editing-tools-2026/?utm_source=openai))\n\nIf you want, tell me:\n- the kind of video (talking head, documentary, short-form social, cinematic), and whether you prefer speed or polish — I’ll recommend a concrete AI+human workflow and specific tools/settings."
+     }
+    ],
+    "role": "assistant"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "in_memory",
+  "reasoning": {
+   "context": "current_turn",
+   "effort": "medium",
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "store": true,
+  "temperature": 1.0,
+  "text": {
+   "format": {
+    "type": "text"
+   },
+   "verbosity": "medium"
+  },
+  "tool_choice": "required",
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "total_tokens": 0
+   },
+   "web_search": {
+    "num_requests": 1
+   }
+  },
+  "tools": [
+   {
+    "type": "web_search",
+    "return_token_budget": "default",
+    "search_content_types": [
+     "text"
+    ],
+    "search_context_size": "medium",
+    "user_location": {
+     "type": "approximate",
+     "city": null,
+     "country": "US",
+     "region": null,
+     "timezone": null
+    }
+   }
+  ],
+  "top_logprobs": 0,
+  "top_p": 1.0,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 8850,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    },
+    "cached_tokens": 3456
+   },
+   "output_tokens": 2084,
+   "output_tokens_details": {
+    "reasoning_tokens": 1344
+   },
+   "total_tokens": 10934
+  },
+  "user": null,
+  "metadata": {}
+ }
+}

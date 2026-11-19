@@ -1,0 +1,379 @@
+{
+ "meta": {
+  "run_id": "day1",
+  "question_id": "q049",
+  "engine": "claude",
+  "market": "us",
+  "question": "How to generate auto subtitles for free?",
+  "checked_at": "2026-11-18T08:53:50+00:00",
+  "prompt": "How to generate auto subtitles for free?",
+  "location_setting": "user_location.country=US, tool_choice=any (search required)",
+  "model": "claude-haiku-5-5"
+ },
+ "normalised": {
+  "location_setting": "user_location.country=US, tool_choice=any (search required)",
+  "model": "claude-haiku-5-5",
+  "answer_text": "Several web tools can generate subtitles for free, and one open-source option is fully free.\n\n**Browser-based tools (no install)**\n- **VEED:** Upload your video, pick a language, and use the \"Auto Subtitle\" option. The auto subtitle generator is free to start.\n- **Vizard:** You can generate, style, and export subtitles for free, with 60 minutes of free video upload time every month.\n- **Animaker:** Upload a video and click 'Auto Subtitle.' Generation is free, but translating the subtitles and downloading the generated subtitle files can be done with a premium subscription.\n- **Descript:** Its free plan includes auto subtitle generation, but with a limited transcription minutes cap. To get an SRT or VTT file, go to Publish > Export > Subtitles.\n- **Clideo:** Import your video, choose the spoken language, and generate. Free use has limits: the free version is limited in terms of file size and the number of generated subtitles.\n- **Caption Maker:** You can upload, generate, edit, and export without paying, and the tool says it has no card and no trial clock.\n- **Media.io:** Upload your video, choose a target language, and start the auto-subtitle process. Output has no watermark.\n\n**Free open-source option**\n- **autosrt (Python):** This is a command-line tool that takes a video or an audio file as input, performs voice activity detection to find speech regions, then produces subtitles. It uses Google's Web Speech API, can translate the text, and outputs SRT files. You'll need to install Python and FFmpeg first, and it requires an internet connection.\n\n**Tips**\n- For a fully free and unlimited workflow, use the open-source route or a tool that doesn't cap minutes. Check each tool's free limits before you commit to a long video.\n- Always review the auto-generated text. Accuracy varies, often around 90–95% according to these vendors, so timing and names may need fixing.\n- Save the result as an SRT file so you can upload it to YouTube or edit it in any text editor.",
+  "citations": [
+   {
+    "url": "https://www.veed.io/tools/auto-subtitle-generator-online",
+    "title": "Auto Subtitle Generator - Free to Start, 99.9% Accurate - VEED",
+    "domain": "veed.io"
+   },
+   {
+    "url": "https://vizard.ai/tools/auto-subtitle-generator-online",
+    "title": "Auto Subtitle Generator: Free AI Subtitles with 99% Accuracy",
+    "domain": "vizard.ai"
+   },
+   {
+    "url": "https://www.animaker.com/subtitle-generator",
+    "title": "#1 Auto Subtitle Generator",
+    "domain": "animaker.com"
+   },
+   {
+    "url": "https://www.descript.com/tools/subtitles-generator",
+    "title": "Subtitle Generator: Free Audio to Subtitles",
+    "domain": "descript.com"
+   },
+   {
+    "url": "https://clideo.com/auto-subtitle-generator",
+    "title": "Auto Subtitle Generator Online — Clideo",
+    "domain": "clideo.com"
+   },
+   {
+    "url": "https://www.captionmaker.app/auto-subtitle-generator",
+    "title": "Auto Subtitle Generator — Free Automatic Subtitles, No Watermark",
+    "domain": "captionmaker.app"
+   },
+   {
+    "url": "https://pypi.org/project/autosrt/0.0.2/",
+    "title": "pypi.org",
+    "domain": "pypi.org"
+   }
+  ],
+  "sources_consulted": [
+   {
+    "url": "https://www.veed.io/tools/auto-subtitle-generator-online",
+    "title": "Auto Subtitle Generator - Free to Start, 99.9% Accurate - VEED",
+    "domain": "veed.io"
+   },
+   {
+    "url": "https://vizard.ai/tools/auto-subtitle-generator-online",
+    "title": "Auto Subtitle Generator: Free AI Subtitles with 99% Accuracy",
+    "domain": "vizard.ai"
+   },
+   {
+    "url": "https://www.animaker.com/subtitle-generator",
+    "title": "#1 Auto Subtitle Generator",
+    "domain": "animaker.com"
+   },
+   {
+    "url": "https://www.descript.com/tools/subtitles-generator",
+    "title": "Subtitle Generator: Free Audio to Subtitles",
+    "domain": "descript.com"
+   },
+   {
+    "url": "https://clideo.com/auto-subtitle-generator",
+    "title": "Auto Subtitle Generator Online — Clideo",
+    "domain": "clideo.com"
+   },
+   {
+    "url": "https://www.media.io/online-auto-subtitle-generator.html",
+    "title": "Auto Subtitle & Caption Generator Online Free",
+    "domain": "media.io"
+   },
+   {
+    "url": "https://www.captionmaker.app/auto-subtitle-generator",
+    "title": "Auto Subtitle Generator — Free Automatic Subtitles, No Watermark",
+    "domain": "captionmaker.app"
+   },
+   {
+    "url": "https://caption-x.com/studio",
+    "title": "Free Auto Caption Generator",
+    "domain": "caption-x.com"
+   },
+   {
+    "url": "https://pypi.org/project/autosrt/0.0.2/",
+    "title": "pypi.org",
+    "domain": "pypi.org"
+   }
+  ],
+  "web_search_used": true
+ },
+ "score": {
+  "mentioned": false,
+  "cited": false,
+  "google_position": null,
+  "first_mention_rank": null,
+  "competitors": [
+   "Descript",
+   "VEED",
+   "Vizard"
+  ],
+  "competitors_in_order": [
+   "VEED",
+   "Vizard",
+   "Descript"
+  ],
+  "competitor_domains": [
+   "Descript",
+   "VEED",
+   "Vizard"
+  ],
+  "cited_domains": [
+   "animaker.com",
+   "captionmaker.app",
+   "clideo.com",
+   "descript.com",
+   "pypi.org",
+   "veed.io",
+   "vizard.ai"
+  ],
+  "answer_box_present": false,
+  "answer_box_domain": null,
+  "aio_present": false,
+  "aio_source_domains": [],
+  "score": 0
+ },
+ "response": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011ChA7RHpk26MUnbGMUpTzX",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "server_tool_use",
+    "id": "srvtoolu_016VnATcV4tmBddf3BzRXFjo",
+    "name": "web_search",
+    "input": {
+     "query": "how to generate auto subtitles for free"
+    }
+   },
+   {
+    "type": "web_search_tool_result",
+    "tool_use_id": "srvtoolu_016VnATcV4tmBddf3BzRXFjo",
+    "content": [
+     {
+      "type": "web_search_result",
+      "title": "Auto Subtitle Generator - Free to Start, 99.9% Accurate - VEED",
+      "url": "https://www.veed.io/tools/auto-subtitle-generator-online",
+      "encrypted_content": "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",
+      "page_age": "7 days ago"
+     },
+     {
+      "type": "web_search_result",
+      "title": "Auto Subtitle Generator: Free AI Subtitles with 99% Accuracy",
+      "url": "https://vizard.ai/tools/auto-subtitle-generator-online",
+      "encrypted_content": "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",
+      "page_age": "1279 days ago"
+     },
+     {
+      "type": "web_search_result",
+      "title": "#1 Auto Subtitle Generator",
+      "url": "https://www.animaker.com/subtitle-generator",
+      "encrypted_content": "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",
+      "page_age": "1387 days ago"
+     },
+     {
+      "type": "web_search_result",
+      "title": "Subtitle Generator: Free Audio to Subtitles",
+      "url": "https://www.descript.com/tools/subtitles-generator",
+      "encrypted_content": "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",
+      "page_age": "868 days ago"
+     },
+     {
+      "type": "web_search_result",
+      "title": "Auto Subtitle Generator Online — Clideo",
+      "url": "https://clideo.com/auto-subtitle-generator",
+      "encrypted_content": "Es0LCioIFRgCIiRiMjZiZmU3NS1iZTU5LTQxZDctYTE0Yi1lNDNhMzAwNWM2MTkSDDywOoiSZ2jGIPVouxoMRV8AnursO3XcIAZsIjCDjnAyRmnXypvu36zjbR6zA5sXBR1pLzFV9OJhLsXnDbftoO5Vv2zjXm3ktQ8/4d8q0AqQwz4KihKGKk4/dIXAjPmwbDhMu5Tx+vYjXtptgOxsZtHKACRDUFOhK680tyL5IjyfJa6KFBsAXXibSuAQDySNM0T7/2dhtw6eoB0oKZvHbCth7SoX8JDYjuBJ4ZRSypzBwkiv+V1CE7oZ1i67GvMYBjreb+jJLWJHnFiJ+2gl5WVdRLzmJVmMbCe/vSNqfx55XnQIyGAkBjBlaPNxMbwRgQ/dSZSt0z41tmxW7yOqr+rgwrwXXlX12g+ohNQAYd4Ikn989nATPlZAJZUXM/NWTADrhQDnEEga8RVJChzRCRPvAJxS30/sDdUzfAj0TPPdU4vpPxdVhyX3/MXnAj5bAUlU7ThMssRth6O719DAJa7I9MAnLIsUdS1+PP+uZUkQQhOsQOYm7OODJgKpeimVy5b1zQYxzku72Hg0+MToVYf/0IbgmvimT98CY0+nLLbMki3uXlttyba9o3W5QVF9TgNpuvDyaWnnZNCBhoaMQYHfjDFyt5NL4h+0GOZcsFLcm0+uhHgVwuoiUO1WaUpEXE1jIzvdwcat1G9WDE3foetaSsNMoJRqcoA4TGcn3LD6vOpqHaarO0ttq7i/jNupwkzgOhtgFkauOV49/XWfTG/qYgp6UDX4zN3PisZvdBhlaH7EP5DQsiKCh/g2V7aEy0iVjLXmpm5U6Q76jn4qjID60fgzaJQbx1EVTggLCuLhSSr1lpLG6/IMc5ORFdGWLMaelFTY8spScqHrSEz1HawA7BOxV3dvMmSCMrWdk7JwT9ufbav1tkh9MkHMX6zKqlvi+1gFRq90A0Toxxl1ts9kAoaaTeXwmQ7SJpdLzoHJrh2sC8JEsFnnd5opSnonlPqqrA3IYvgu6KL9sLHMHRddaqWI/zQCvUhne1rjItUGdsE53PFDFMrMFBXFF4nsATB/tEsgQ4JSCd0flBriTZxcBk9zOJ6jIS6BzZf/3sBFZTGVzRsoQLxnvZqgOAylooovyASTVQcFSoP/xWZsc+rOU28F7vti2FWMWw1/6/RIfBkJpOIYRdY/kyt1GzpoyAIUEtr+dNudjRmhEqmv8htXMTRGB/qeem3AW3NLeIis5ECZI1rUyh9oDWEb+szlm/0l2Rscdk+JAPxdEjsjGtxbx1GovB/Njm1Xdxrz6rjxEpmWHogNMp9jPW1rxfCtuRdI07gTI1zRJF1tCV+V1bfQJv6EVAslDi5FDF/xB6UhxioFUMDPrhiGX7KzyXOkgDnCwozNI82wN/mkMvONg396tcHwJcAaxgTvHOAKJ5YnjQQjzoFrenPd4DfAhjJQ3Wjdcdqj+2q4d4CDpJPernqS942Lz0vI8LeHE2Lj6LUvG03NOP9l5WXyyeuGeWcJ4On0zCIb0bHA9bJvD9FhNzjTQkrpn0M4mBVFiDjFzW6P2sMZT9OKUZqV5M/fXWbJwIcwj6fjzzx3s6ZEeuJA2K1sLEXVZQvHqRnQ5vZTliZxiztD4QZCi3eKknxwhc8FoGpr7uvmujIhKB84msfTbBe5qND/KHDP8PW077Gyhr++RUrHN63VbuWUaiqkYpYklWImr4mmAbv7ULTzJoa3rPk4d7tM8QBRbPiAVHWrNbRcs286eVzUoXVzqLrnhjeMARI88KlJgOmBOkQjlPICqJAmbimyzci+p8ElUkEnDVrCaPGzimH9NQNUZiZ05MfaYBOoqxPcKyGDn0bMkcC+/dhx2UNcMWu3NaINXPquoT8mAyaifLA4l8T3SdKvoMSGHssWQTvcF2SYtqdGNtRJkNe0u/hoVHR26JyWsXChkLGCD/Nb9kp+sNvuhVoSbtRSGAM=",
+      "page_age": null
+     },
+     {
+      "type": "web_search_result",
+      "title": "Auto Subtitle & Caption Generator Online Free",
+      "url": "https://www.media.io/online-auto-subtitle-generator.html",
+      "encrypted_content": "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",
+      "page_age": "1584 days ago"
+     },
+     {
+      "type": "web_search_result",
+      "title": "Auto Subtitle Generator — Free Automatic Subtitles, No Watermark",
+      "url": "https://www.captionmaker.app/auto-subtitle-generator",
+      "encrypted_content": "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",
+      "page_age": null
+     },
+     {
+      "type": "web_search_result",
+      "title": "Free Auto Caption Generator",
+      "url": "https://caption-x.com/studio",
+      "encrypted_content": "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",
+      "page_age": null
+     },
+     {
+      "type": "web_search_result",
+      "title": "pypi.org",
+      "url": "https://pypi.org/project/autosrt/0.0.2/",
+      "encrypted_content": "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",
+      "page_age": null
+     }
+    ],
+    "caller": {
+     "type": "direct"
+    }
+   },
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQSvgkKEAgTGAI4AUIIdGhpbmtpbmcSDL/YxQfnS+tLvmdc5BoMy11N+tYOgdYHPoSmIjB9Roxw76eB0iN2Ze9melTYu7srN9EOog27CRFX8YYWazVCjeeBIB2US9V2Sc559HMq2wgH1QiMnYMUPBWSDqxf/qp9gxOA0SqlYqgg8VPKTrSdoFiWCBe1QRVsuHsvjEwVkyOW1K0wH3wRFHo+W436/T5+Nrn8NRrwm3sf4nO0eBpcXWvSRtGM5xA1rTP9VecZBYo5lqFTQOMm7c7jgotBvHGw7Elu6XF5+bjdYlLk9u8a2VhGysEf9QF1NiO+dVBHcLI8aSQJ9ttqcYSs6VLGGlFT3DBODeU2K5Pj7VsBevmgKGjAol+pZYVv9q65bLXNCuTU9OZPs9WcLgBwPbzzY0U1NUEVTd0drNDGvjMQci2dhzaS4yTTzFk5PTPGP5H95tLhie+iJwiPBfRBhJuWMAJErvWT9jzkNBdPK8r0pEIKUWXAupnECpb3YdQjtmkdMGxdldwT6AqIgYyhm7ogtLy9X14MY6YSwM+6E4Q6yKbfdq6cZsmIjDxk8ZVNcSGU0dC9oiNyaRqVyx5PnqPBHbVc3HUru4QivFldMYmA9ln+HOZdZiO+I+JHeyks7Akle6BwZ58KPiJKUZXgR57Ogt7ozW+hhkEVSVv33JRp3CYZiSdUtnXJbuEk3s4+5kYaX73IG4yA/1twV6+NwtkiF5BYZOVq5vfbweLyu/uAUqO8BcbYMm0cuSXX9IPWF8c1WbV8geW+EExMuhJAKL7DiYRg7LHHcDE8swJr0HR6pLZsOHgzNvpoxiNwJlxIcyxPpA0okguEaLm5St3kjs5Cyad6mdJap0rfPHNoNPezbEWL3gGVreTMaJIKWF8pho18RbTEsVdrW1H2MBHqQ8ZDF0yRouSaroUG+g53qqGS6FkiYLReMaymf5NcjvOZYMF9+rFTRvvNwQ35mCFKo5EQngfJQS0padunFL1+icjf1qCqdHfxpFtQKq0G7mZbyDxvy9IRY2oAt4LiW8sbvNL2jYwGi0ES0KYYYfxOdz/z8jh4VrQpYeG/D5bFmnRizDzIa9xHL80k5j051DLPmz1dXYO1630SnEhGRJWbAB+yB/dK7V3OQ74M4Eg3JG2y7zzr84/H/VgaxXyLEL4okHEIOVgE11J1AAuQZEHLx0Tf3oSmlaWbD+Qdrr7zfCzPxoR/yDWBr9SR+oFxZMc/hIc7nif4gTSUfVWjpBoA03OU82260p2W+TVQpqXTuTNj/j3+9/fgSLa6afyPhpfRXKWK6/bE38Hlq/OfdUR/ADIrUw4Zr7M3dwXxRQ1Nm8+M8TEuzdP7WnpZ967GWUCB6i3PCwn7oEF4Pv66fdYoTazdkll2KVFLkaU2pNSaKzcUmxFpiZhmzKbmobKYfXKSCRzl9w+rmbd/YA4LmxjoOk1eMXRxeAJNM/UaPdgWhkEjGMH7zDR3KnnTgB0aLqPuu6bUaZgnv0zm6B4vTW4aPKppKilvhJMIAY9F8tPW4r1QI0Kbdrgj46MYVkwkzNqqa9UKm8IaBrXpwX+0WTJj3XTEuRnRoU37SA0Ar3H0v1Z9pkX9tYm+eel334FHhFLU3BgB"
+   },
+   {
+    "type": "text",
+    "text": "Several web tools can generate subtitles for free, and one open-source option is fully free.\n\n**Browser-based tools (no install)**\n- **VEED:** Upload your video, pick a language, and use the \"Auto Subtitle\" option. "
+   },
+   {
+    "citations": [
+     {
+      "type": "web_search_result_location",
+      "cited_text": "- The auto subtitle generator is free to start.\n\n",
+      "url": "https://www.veed.io/tools/auto-subtitle-generator-online",
+      "title": "Auto Subtitle Generator - Free to Start, 99.9% Accurate - VEED",
+      "encrypted_index": "Eo8BCioIFRgCIiRiMjZiZmU3NS1iZTU5LTQxZDctYTE0Yi1lNDNhMzAwNWM2MTkSDIKOv7hqaxZRup68wBoMxrXd4/Z6ZgTG/LzxIjAvRH3NVgKTqVKSS9d+23QBrHkJoR8V0OAVmKWDKz74zlkQOKD7GJ8+d7AUwQcwfv8qE8ITlcuLivU57i/NDQ5g8qTZUREYBA=="
+     }
+    ],
+    "type": "text",
+    "text": "The auto subtitle generator is free to start."
+   },
+   {
+    "type": "text",
+    "text": "\n- **Vizard:** You can "
+   },
+   {
+    "citations": [
+     {
+      "type": "web_search_result_location",
+      "cited_text": "You can generate, style, and export subtitles for free, with 60 minutes of free video upload time every month.\n\n",
+      "url": "https://vizard.ai/tools/auto-subtitle-generator-online",
+      "title": "Auto Subtitle Generator: Free AI Subtitles with 99% Accuracy",
+      "encrypted_index": "Eo8BCioIFRgCIiRiMjZiZmU3NS1iZTU5LTQxZDctYTE0Yi1lNDNhMzAwNWM2MTkSDMTCJ090XK5GArIP+hoM2lY/bKXzV0AAgbMLIjAwhGzuZqsllHclIZ8BWZkoB9IJORvCIdtYfklsJskIX5fnDSI0d4ofznjTTGN9WmUqE9oYl1hx7TT8jPqqvZz4jxAle7kYBA=="
+     }
+    ],
+    "type": "text",
+    "text": "generate, style, and export subtitles for free, with 60 minutes of free video upload time every month."
+   },
+   {
+    "type": "text",
+    "text": "\n- **Animaker:** Upload a video and click 'Auto Subtitle.' Generation is free, but "
+   },
+   {
+    "citations": [
+     {
+      "type": "web_search_result_location",
+      "cited_text": "Translating the subtitles and downloading the generated subtitle files can be done with a premium subscription.\n\n",
+      "url": "https://www.animaker.com/subtitle-generator",
+      "title": "#1 Auto Subtitle Generator",
+      "encrypted_index": "Eo8BCioIFRgCIiRiMjZiZmU3NS1iZTU5LTQxZDctYTE0Yi1lNDNhMzAwNWM2MTkSDPnGEO4LnDpiSyVaEBoM3UkVQRucazoUd4Y/IjD9vBQRRHa8edSQO5Suq6tqJRnWL9pdXTMbL6oq5zZXfXHRQNwSTW6ZMJiygkZA8O8qEw6+76+idrrBp6JxkKkk7rsRyrkYBA=="
+     }
+    ],
+    "type": "text",
+    "text": "translating the subtitles and downloading the generated subtitle files can be done with a premium subscription."
+   },
+   {
+    "type": "text",
+    "text": "\n- **Descript:** Its free plan includes auto subtitle generation, but with a "
+   },
+   {
+    "citations": [
+     {
+      "type": "web_search_result_location",
+      "cited_text": "Descript’s Free plan includes auto subtitle generation with limited transcription minutes.\n\n",
+      "url": "https://www.descript.com/tools/subtitles-generator",
+      "title": "Subtitle Generator: Free Audio to Subtitles",
+      "encrypted_index": "Eo8BCioIFRgCIiRiMjZiZmU3NS1iZTU5LTQxZDctYTE0Yi1lNDNhMzAwNWM2MTkSDHEJVrq0+RYnJBcwFhoMi8fcv7r8pZtNjA2AIjBvuekUh6j55Af4u0rGVO5I43IVg6T/p7gXOAYjrSjPp0gn/1GHET5RB1oU7cL8CekqE27AmQB4cAXMP64QgkYZxv/nrUUYBA=="
+     }
+    ],
+    "type": "text",
+    "text": "limited transcription minutes"
+   },
+   {
+    "type": "text",
+    "text": " cap. To get an SRT or VTT file, go to Publish > Export > Subtitles.\n- **Clideo:** Import your video, choose the spoken language, and generate. Free use has limits: "
+   },
+   {
+    "citations": [
+     {
+      "type": "web_search_result_location",
+      "cited_text": "Free version is limited in terms of file size and the number of generated subtitles.",
+      "url": "https://clideo.com/auto-subtitle-generator",
+      "title": "Auto Subtitle Generator Online — Clideo",
+      "encrypted_index": "EpABCioIFRgCIiRiMjZiZmU3NS1iZTU5LTQxZDctYTE0Yi1lNDNhMzAwNWM2MTkSDLUBP8oL5w5Uajb+mhoMuS2ZW1trHoSpFIYqIjA5XJ/ZeJ5sY1Q98aemQjE0SHLkvn+nl+jBTLKIYOopLAkuhPH9if9PxqVithFPk8sqFC3joKknYm8fZ15nfUTTBconXnpJGAQ="
+     }
+    ],
+    "type": "text",
+    "text": "the free version is limited in terms of file size and the number of generated subtitles."
+   },
+   {
+    "type": "text",
+    "text": "\n- **Caption Maker:** You can upload, generate, edit, and export without paying, and the tool says it has "
+   },
+   {
+    "citations": [
+     {
+      "type": "web_search_result_location",
+      "cited_text": "Upload a video, generate the subtitles, edit them and export — all free, with no card and no trial clock.\n\n",
+      "url": "https://www.captionmaker.app/auto-subtitle-generator",
+      "title": "Auto Subtitle Generator — Free Automatic Subtitles, No Watermark",
+      "encrypted_index": "Eo8BCioIFRgCIiRiMjZiZmU3NS1iZTU5LTQxZDctYTE0Yi1lNDNhMzAwNWM2MTkSDF+TdrIxiPcJ/5u+VRoMhK7n51wNk84/pIsaIjB1ftbU0ZjbYw0pbWzfqwUC44gnZ6BgiQ4KL8KLQv3f5ilHGGpnCuZd5q/MAiWO7GYqE1gtnOk30wgnykXjwRcgStQgsOkYBA=="
+     }
+    ],
+    "type": "text",
+    "text": "no card and no trial clock."
+   },
+   {
+    "type": "text",
+    "text": "\n- **Media.io:** Upload your video, choose a target language, and start the auto-subtitle process. Output has no watermark.\n\n**Free open-source option**\n- **autosrt (Python):** This is a command-line tool that "
+   },
+   {
+    "citations": [
+     {
+      "type": "web_search_result_location",
+      "cited_text": "It takes a video or an audio file as input, performs voice activity detection to find speech regions, makes parallel requests to Google Web Speech API...",
+      "url": "https://pypi.org/project/autosrt/0.0.2/",
+      "title": "pypi.org",
+      "encrypted_index": "Eo8BCioIFRgCIiRiMjZiZmU3NS1iZTU5LTQxZDctYTE0Yi1lNDNhMzAwNWM2MTkSDCGWmWberk082zvqKxoMx3yHt7JQAUQ/cDPWIjBWlk+ltOyr3tHBs/LynCzRbrkuGwwB6r8cMspHkEOVxTWGDH3+xVGgIju2NGPvMRkqE8oWpnFBowvOMuYJZTD+wIwRBxIYBA=="
+     }
+    ],
+    "type": "text",
+    "text": "takes a video or an audio file as input, performs voice activity detection to find speech regions"
+   },
+   {
+    "type": "text",
+    "text": ", then produces subtitles. It uses Google's Web Speech API, can translate the text, and outputs SRT files. You'll need to install Python and FFmpeg first, and it requires an internet connection.\n\n**Tips**\n- For a fully free and unlimited workflow, use the open-source route or a tool that doesn't cap minutes. Check each tool's free limits before you commit to a long video.\n- Always review the auto-generated text. Accuracy varies, often around 90–95% according to these vendors, so timing and names may need fixing.\n- Save the result as an SRT file so you can upload it to YouTube or edit it in any text editor."
+   }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 13950,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 1058,
+   "output_tokens_details": {
+    "thinking_tokens": 215
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard",
+   "server_tool_use": {
+    "web_search_requests": 1,
+    "web_fetch_requests": 0
+   }
+  },
+  "diagnostics": null
+ }
+}

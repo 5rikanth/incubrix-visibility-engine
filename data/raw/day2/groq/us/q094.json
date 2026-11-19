@@ -1,0 +1,81 @@
+{
+ "meta": {
+  "run_id": "day2",
+  "question_id": "q094",
+  "engine": "groq",
+  "market": "us",
+  "question": "opus clip alternative free no watermark",
+  "checked_at": "2026-11-19T04:12:36+00:00",
+  "prompt": "opus clip alternative free no watermark",
+  "location_setting": "none (no web access; model knowledge only; max_tokens=800)",
+  "model": "qwen/qwen3.8-27b"
+ },
+ "normalised": {
+  "location_setting": "none (no web access; model knowledge only; max_tokens=800)",
+  "model": "qwen/qwen3.8-27b",
+  "answer_text": "Finding a truly **100% free** tool that is a direct alternative to Opus Clip with **zero watermark** is extremely difficult, as these tools require significant AI processing power (which costs money).\n\nHowever, here are the closest **free no-watermark** alternatives, categorized by how they work:\n\n### 🏆 Best Overall Free Option:\n#### **DaVinci Resolve (with Color Grading & Editing)**\n*   **Why it’s good:** Not an AI auto-clipper, but if you’re willing to do semi-manual work, it’s the most professional free editor available.\n*   **No Watermark:** ✅ Yes (Free version has no watermark).\n*   **AI Features:** Has basic speech-to-text transcription for finding timestamps.\n*   **Best for:** Users willing to learn a steeper learning curve for high-quality, long-term use.\n\n---\n\n### 🚀 Best AI Auto-Clipper (Free Tier with Limited Watermark or No Watermark on Export):\n\n#### 1. **CapCut (Desktop & Web)**\n*   **Watermark:** ✅ **No watermark** on export if you don’t add a dedicated CapCut outro/title.\n*   **AI Features:** \"Auto Captions,\" \"Auto Reframe\" (portrait mode), and basic AI script generation. You can manually cut clips faster than Opus.\n*   **Limitation:** Not fully automatic like Opus (you still need to pick scenes), but very fast.\n*   **Best for:** Short, punchy edits without paying.\n\n#### 2. **Vizard.ai (Free Plan)**\n*   **Watermark:** ⚠️ **Has a watermark** on video export, **BUT** you can remove it if you:\n    *   Delete the watermark track in their online editor before exporting.\n    *   Or, export **without** the watermark if you upload via certain browser extensions (varies by update).\n*   **Free Allowance:** 60 minutes of upload per month, up to 5 videos.\n*   **Best for:** Quick testing; may require slight editing to remove watermark if not removed in-editor.\n\n#### 3. **Gling.ai**\n*   **Watermark:** ✅ **No watermark** on free plan.\n*   **How it works:** Designed for podcasters/YouTube. You upload a long video, and it detects silences/bad takes and cuts them automatically. It does **not** do \"viral clip\" detection like Opus, but it’s great for creating short segments from long-form content.\n*   **Best for:** Podcasters who want clean cuts, not necessarily viral hooks.\n\n#### 4. **UpClip (Free Tier)**\n*   **Watermark:** ✅ **No watermark** on free clips (up to 3 per month).\n*   **AI Features:** Very similar to Opus Clip. It detects moments, adds captions, and reframes for vertical video.\n*   **Limitation:** Only 3 free clips per month.\n*   **Best for:** Low-volume users who need high-quality AI clips occasionally.\n\n---\n\n### 🛠️ Free Open-Source / Manual AI Tools:\n\n#### 5. **Local AI (Advanced Users)**\n*   **Tool:** **ComfyUI + AnimateDiff** or **Whisper.cpp** + **FFmpeg**\n*   **How it works:**\n    1. Use **Whisper.cpp** (open-source speech-to-text) to transcribe your video locally.\n    2. Use a simple Python script to detect silence (via `ffmpeg` or `audiomentations`).\n    3. Use **FFmpeg** to cut the video at timestamp segments.\n*   **Watermark:** ✅ None",
+  "citations": [],
+  "web_search_used": false,
+  "truncated": true
+ },
+ "score": {
+  "mentioned": false,
+  "cited": false,
+  "google_position": null,
+  "first_mention_rank": null,
+  "competitors": [
+   "CapCut",
+   "DaVinci Resolve",
+   "Gling",
+   "OpusClip",
+   "Vizard"
+  ],
+  "competitors_in_order": [
+   "OpusClip",
+   "DaVinci Resolve",
+   "CapCut",
+   "Vizard",
+   "Gling"
+  ],
+  "competitor_domains": [],
+  "cited_domains": [],
+  "answer_box_present": false,
+  "answer_box_domain": null,
+  "aio_present": false,
+  "aio_source_domains": [],
+  "score": 0
+ },
+ "response": {
+  "id": "chatcmpl-c5074bc7-80fb-4c03-a438-bbd9d1ef36a2",
+  "object": "chat.completion",
+  "created": 1795061559,
+  "model": "qwen/qwen3.8-27b",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "Finding a truly **100% free** tool that is a direct alternative to Opus Clip with **zero watermark** is extremely difficult, as these tools require significant AI processing power (which costs money).\n\nHowever, here are the closest **free no-watermark** alternatives, categorized by how they work:\n\n### 🏆 Best Overall Free Option:\n#### **DaVinci Resolve (with Color Grading & Editing)**\n*   **Why it’s good:** Not an AI auto-clipper, but if you’re willing to do semi-manual work, it’s the most professional free editor available.\n*   **No Watermark:** ✅ Yes (Free version has no watermark).\n*   **AI Features:** Has basic speech-to-text transcription for finding timestamps.\n*   **Best for:** Users willing to learn a steeper learning curve for high-quality, long-term use.\n\n---\n\n### 🚀 Best AI Auto-Clipper (Free Tier with Limited Watermark or No Watermark on Export):\n\n#### 1. **CapCut (Desktop & Web)**\n*   **Watermark:** ✅ **No watermark** on export if you don’t add a dedicated CapCut outro/title.\n*   **AI Features:** \"Auto Captions,\" \"Auto Reframe\" (portrait mode), and basic AI script generation. You can manually cut clips faster than Opus.\n*   **Limitation:** Not fully automatic like Opus (you still need to pick scenes), but very fast.\n*   **Best for:** Short, punchy edits without paying.\n\n#### 2. **Vizard.ai (Free Plan)**\n*   **Watermark:** ⚠️ **Has a watermark** on video export, **BUT** you can remove it if you:\n    *   Delete the watermark track in their online editor before exporting.\n    *   Or, export **without** the watermark if you upload via certain browser extensions (varies by update).\n*   **Free Allowance:** 60 minutes of upload per month, up to 5 videos.\n*   **Best for:** Quick testing; may require slight editing to remove watermark if not removed in-editor.\n\n#### 3. **Gling.ai**\n*   **Watermark:** ✅ **No watermark** on free plan.\n*   **How it works:** Designed for podcasters/YouTube. You upload a long video, and it detects silences/bad takes and cuts them automatically. It does **not** do \"viral clip\" detection like Opus, but it’s great for creating short segments from long-form content.\n*   **Best for:** Podcasters who want clean cuts, not necessarily viral hooks.\n\n#### 4. **UpClip (Free Tier)**\n*   **Watermark:** ✅ **No watermark** on free clips (up to 3 per month).\n*   **AI Features:** Very similar to Opus Clip. It detects moments, adds captions, and reframes for vertical video.\n*   **Limitation:** Only 3 free clips per month.\n*   **Best for:** Low-volume users who need high-quality AI clips occasionally.\n\n---\n\n### 🛠️ Free Open-Source / Manual AI Tools:\n\n#### 5. **Local AI (Advanced Users)**\n*   **Tool:** **ComfyUI + AnimateDiff** or **Whisper.cpp** + **FFmpeg**\n*   **How it works:**\n    1. Use **Whisper.cpp** (open-source speech-to-text) to transcribe your video locally.\n    2. Use a simple Python script to detect silence (via `ffmpeg` or `audiomentations`).\n    3. Use **FFmpeg** to cut the video at timestamp segments.\n*   **Watermark:** ✅ None"
+    },
+    "logprobs": null,
+    "finish_reason": "length"
+   }
+  ],
+  "usage": {
+   "queue_time": 0.052955257,
+   "prompt_tokens": 18,
+   "prompt_time": 0.001115832,
+   "completion_tokens": 800,
+   "completion_time": 1.6013243350000002,
+   "total_tokens": 818,
+   "total_time": 1.6024401670000001
+  },
+  "usage_breakdown": null,
+  "system_fingerprint": "fp_4560dae850",
+  "x_groq": {
+   "id": "req_01m7s03arpe748g2xbzhk05an2",
+   "seed": 1175422416
+  },
+  "service_tier": "on_demand"
+ }
+}

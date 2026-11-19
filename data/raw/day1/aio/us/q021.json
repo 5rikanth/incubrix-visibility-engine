@@ -1,0 +1,912 @@
+{
+ "meta": {
+  "run_id": "day1",
+  "question_id": "q021",
+  "engine": "aio",
+  "market": "us",
+  "question": "How do I clip audio from a podcast?",
+  "checked_at": "2026-11-18T08:49:09+00:00",
+  "prompt": "How do I clip audio from a podcast?",
+  "location_setting": "serpapi gl=us hl=en location=United States",
+  "model": "google-ai-overview"
+ },
+ "normalised": {
+  "location_setting": "serpapi gl=us hl=en location=United States",
+  "model": "google-ai-overview",
+  "aio": {
+   "present": true,
+   "text": "You can clip audio from a podcast using built-in app features to save/share moments, web tools like Listen Notes _jGb9apToIpaUwbkPpIy26QE_27 to generate clips from start and end times, or audio/text editors like Descript or Adobe Podcast to export custom audio files.\n1. Clip Directly in a Podcast App\n-  : Tap the scissor icon in the Now Playing view while listening, trim the segment, and save or share it (or pick clip from the share menu).\n-  : Most users on Reddit _jGb9apToIpaUwbkPpIy26QE_33 agree that offers a straightforward way to snip sections of episodes, though exported audio files can be large .\n-  Overcast: Use its built-in clip-sharing controls to grab and share short excerpts.\n2. Create a Clip From a Web Directory\n-  Open the episode on Listen Notes _jGb9apToIpaUwbkPpIy26QE_35 .\n-  Select the ... MORE menu and choose the clip option.\n-  Set your start and end times to generate a shareable clip or download the clip file .\n3. Trim and Export an Audio File in an Editor\n-  Text-based editors: Upload the episode to Descript _jGb9apToIpaUwbkPpIy26QE_36 or Adobe Podcast, highlight the section you want in the transcript, and export just that selection as an audio file (such as MP3 or WAV).\n-  Audio editors: Load the audio track into an editor (such as Adobe Audition or GarageBand), cut or trim to your start and end points, add fades if needed, and export the selection.\nThis walkthrough demonstrates trimming, cutting, and exporting audio segments in a podcast editor:\nShare your raw input data (such as an audio file, transcript text, or episode details) or describe its exact structure, and I can generate the precise steps, editing workflow, or template for your setup.",
+   "sources": [
+    {
+     "url": "https://podcast.adobe.com/guides/export-clip-selection",
+     "title": "Adobe Podcast | AI audio recording and editing, all on the web",
+     "domain": "podcast.adobe.com",
+     "source_name": "Adobe Podcast"
+    },
+    {
+     "url": "https://www.listennotes.help/article/70-how-to-create-a-podcast-clip-for-free",
+     "title": "How to create a podcast clip for free? - Listen Notes Help Center",
+     "domain": "listennotes.help",
+     "source_name": "www.listennotes.help"
+    },
+    {
+     "url": "https://www.google.com/goto?url=CAEScwHEIkXX2wCJxX5tUtIXNNq1LFHJnSe8spz8CZSead7mpzOMGYNpruEicyGgPp985bHQxcBH28z8NpY3yCtjO7AHiM32jJL6oO5LLjfq9ZAZLPfpMgmwCftOEZ6A1fsYMcJt95haycTXAU6TkhkhUdju9To",
+     "title": "Generate Podcast Clips Using Descript's AI",
+     "domain": "descript.com",
+     "source_name": "Descript"
+    },
+    {
+     "url": "https://www.google.com/goto?url=CAESrwEBxCJF173q2kWECEpVdsUZEtbyptDm3OIm7fdmta42rySTlZJdPF_RSAIFx1gdZHvCVDdpeQBLrv0as-Z-lO6a6Fj7CGaulvCwNiq9Zt5n3TW1ifR5dETs8pTvCHKyKQ4sKUn885k6iCyQM1dRr98vU8KNuzG1n7W6IcCk8V1NPdtu8UCZmPokX_dW0QyDcB-caU9Ka8aQq9zxzwdw5OSX_6bSysFvWRo0uieR1GYX",
+     "title": "For a closer listen: 4 methods for sharing audio clips from podcasts | by Wendy Huot | Medium",
+     "domain": "medium.com",
+     "source_name": "Medium"
+    },
+    {
+     "url": "https://www.google.com/goto?url=CAEShgEBxCJF17suZTscOERaFZfYqdqUxUfbrGWWg0EwR3j6NerxLg2wlgwP3vJlPLXfhn04pGn3Shjm5J9OjY6-0saSikv2CnFFi6vYSG8aZGJrw2lTtrf15-NFE7VTe2_rFw4hN6gqyEN0xeHOny0AYeG4nBuHIXkR8efHjtCsyUZXHvUaYmxb0Q",
+     "title": "Podcast Clips Make Your Favorite Moments Easier to Save and Share — Spotify",
+     "domain": "newsroom.spotify.com",
+     "source_name": "Spotify"
+    },
+    {
+     "url": "https://www.reddit.com/r/podcasts/comments/14tz50v/way_to_snip_short_podcast_audio_clips/",
+     "title": "Way to snip short podcast audio clips? - Reddit",
+     "domain": "reddit.com",
+     "source_name": "Reddit"
+    },
+    {
+     "url": "https://www.google.com/goto?url=CAESaAHEIkXXhjpWz6-CrQN69E9nBFApAFElxyosilUosW_BXTfF_mJ1iDTwdpwsWdsPnt-X0_owSrEbSbAG4DGx1lYuW6jFDelAO0X6ghyCUVvUHaZJPeULAUht1R18rQQzyfFy8Dn2Buad",
+     "title": "Podcaster Playbook: Editing Basics - Cut, Trim, & Fade",
+     "domain": "google.com",
+     "source_name": "YouTube"
+    },
+    {
+     "url": "https://www.google.com/goto?url=CAESbQHEIkXXJciWGfBiu556D6gWNCZn41zxGlsz923_wGB0QW7BDkYughifS044Lri4Eq4voGHNcycw-OAPjLyQ7nsvQ52-zlaZZFjLueq8GyMYZ9wjNEcFqhUFzMp4pAwgv90K_D1SivToit6UYfo",
+     "title": "Podcaster Playbook: Save & Export Your Episode | Part 15/18",
+     "domain": "google.com",
+     "source_name": "YouTube"
+    }
+   ],
+   "followup_call": true
+  },
+  "answer_box": {
+   "present": false
+  },
+  "answer_text": "You can clip audio from a podcast using built-in app features to save/share moments, web tools like Listen Notes _jGb9apToIpaUwbkPpIy26QE_27 to generate clips from start and end times, or audio/text editors like Descript or Adobe Podcast to export custom audio files.\n1. Clip Directly in a Podcast App\n-  : Tap the scissor icon in the Now Playing view while listening, trim the segment, and save or share it (or pick clip from the share menu).\n-  : Most users on Reddit _jGb9apToIpaUwbkPpIy26QE_33 agree that offers a straightforward way to snip sections of episodes, though exported audio files can be large .\n-  Overcast: Use its built-in clip-sharing controls to grab and share short excerpts.\n2. Create a Clip From a Web Directory\n-  Open the episode on Listen Notes _jGb9apToIpaUwbkPpIy26QE_35 .\n-  Select the ... MORE menu and choose the clip option.\n-  Set your start and end times to generate a shareable clip or download the clip file .\n3. Trim and Export an Audio File in an Editor\n-  Text-based editors: Upload the episode to Descript _jGb9apToIpaUwbkPpIy26QE_36 or Adobe Podcast, highlight the section you want in the transcript, and export just that selection as an audio file (such as MP3 or WAV).\n-  Audio editors: Load the audio track into an editor (such as Adobe Audition or GarageBand), cut or trim to your start and end points, add fades if needed, and export the selection.\nThis walkthrough demonstrates trimming, cutting, and exporting audio segments in a podcast editor:\nShare your raw input data (such as an audio file, transcript text, or episode details) or describe its exact structure, and I can generate the precise steps, editing workflow, or template for your setup.",
+  "citations": [
+   {
+    "url": "https://podcast.adobe.com/guides/export-clip-selection",
+    "title": "Adobe Podcast | AI audio recording and editing, all on the web",
+    "domain": "podcast.adobe.com",
+    "source_name": "Adobe Podcast"
+   },
+   {
+    "url": "https://www.listennotes.help/article/70-how-to-create-a-podcast-clip-for-free",
+    "title": "How to create a podcast clip for free? - Listen Notes Help Center",
+    "domain": "listennotes.help",
+    "source_name": "www.listennotes.help"
+   },
+   {
+    "url": "https://www.google.com/goto?url=CAEScwHEIkXX2wCJxX5tUtIXNNq1LFHJnSe8spz8CZSead7mpzOMGYNpruEicyGgPp985bHQxcBH28z8NpY3yCtjO7AHiM32jJL6oO5LLjfq9ZAZLPfpMgmwCftOEZ6A1fsYMcJt95haycTXAU6TkhkhUdju9To",
+    "title": "Generate Podcast Clips Using Descript's AI",
+    "domain": "descript.com",
+    "source_name": "Descript"
+   },
+   {
+    "url": "https://www.google.com/goto?url=CAESrwEBxCJF173q2kWECEpVdsUZEtbyptDm3OIm7fdmta42rySTlZJdPF_RSAIFx1gdZHvCVDdpeQBLrv0as-Z-lO6a6Fj7CGaulvCwNiq9Zt5n3TW1ifR5dETs8pTvCHKyKQ4sKUn885k6iCyQM1dRr98vU8KNuzG1n7W6IcCk8V1NPdtu8UCZmPokX_dW0QyDcB-caU9Ka8aQq9zxzwdw5OSX_6bSysFvWRo0uieR1GYX",
+    "title": "For a closer listen: 4 methods for sharing audio clips from podcasts | by Wendy Huot | Medium",
+    "domain": "medium.com",
+    "source_name": "Medium"
+   },
+   {
+    "url": "https://www.google.com/goto?url=CAEShgEBxCJF17suZTscOERaFZfYqdqUxUfbrGWWg0EwR3j6NerxLg2wlgwP3vJlPLXfhn04pGn3Shjm5J9OjY6-0saSikv2CnFFi6vYSG8aZGJrw2lTtrf15-NFE7VTe2_rFw4hN6gqyEN0xeHOny0AYeG4nBuHIXkR8efHjtCsyUZXHvUaYmxb0Q",
+    "title": "Podcast Clips Make Your Favorite Moments Easier to Save and Share — Spotify",
+    "domain": "newsroom.spotify.com",
+    "source_name": "Spotify"
+   },
+   {
+    "url": "https://www.reddit.com/r/podcasts/comments/14tz50v/way_to_snip_short_podcast_audio_clips/",
+    "title": "Way to snip short podcast audio clips? - Reddit",
+    "domain": "reddit.com",
+    "source_name": "Reddit"
+   },
+   {
+    "url": "https://www.google.com/goto?url=CAESaAHEIkXXhjpWz6-CrQN69E9nBFApAFElxyosilUosW_BXTfF_mJ1iDTwdpwsWdsPnt-X0_owSrEbSbAG4DGx1lYuW6jFDelAO0X6ghyCUVvUHaZJPeULAUht1R18rQQzyfFy8Dn2Buad",
+    "title": "Podcaster Playbook: Editing Basics - Cut, Trim, & Fade",
+    "domain": "google.com",
+    "source_name": "YouTube"
+   },
+   {
+    "url": "https://www.google.com/goto?url=CAESbQHEIkXXJciWGfBiu556D6gWNCZn41zxGlsz923_wGB0QW7BDkYughifS044Lri4Eq4voGHNcycw-OAPjLyQ7nsvQ52-zlaZZFjLueq8GyMYZ9wjNEcFqhUFzMp4pAwgv90K_D1SivToit6UYfo",
+    "title": "Podcaster Playbook: Save & Export Your Episode | Part 15/18",
+    "domain": "google.com",
+    "source_name": "YouTube"
+   }
+  ],
+  "extra_calls": 0
+ },
+ "score": {
+  "mentioned": false,
+  "cited": false,
+  "google_position": null,
+  "first_mention_rank": null,
+  "competitors": [
+   "Descript"
+  ],
+  "competitors_in_order": [
+   "Descript"
+  ],
+  "competitor_domains": [
+   "Adobe Premiere",
+   "Descript"
+  ],
+  "cited_domains": [
+   "descript.com",
+   "google.com",
+   "listennotes.help",
+   "medium.com",
+   "newsroom.spotify.com",
+   "podcast.adobe.com",
+   "reddit.com"
+  ],
+  "answer_box_present": false,
+  "answer_box_domain": null,
+  "aio_present": true,
+  "aio_source_domains": [
+   "descript.com",
+   "google.com",
+   "listennotes.help",
+   "medium.com",
+   "newsroom.spotify.com",
+   "podcast.adobe.com",
+   "reddit.com"
+  ],
+  "score": 0
+ },
+ "response": {
+  "search": {
+   "search_metadata": {
+    "id": "6afd668676f9c326f2363923",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/ZOFR8hTlhua-jZAoHXVd2eIKS35IP2xpdthBKstbFZk/6afd668676f9c326f2363923.json",
+    "markdown_endpoint": "https://serpapi.com/searches/ZOFR8hTlhua-jZAoHXVd2eIKS35IP2xpdthBKstbFZk/6afd668676f9c326f2363923.md",
+    "pixel_position_endpoint": "https://serpapi.com/searches/ZOFR8hTlhua-jZAoHXVd2eIKS35IP2xpdthBKstbFZk/6afd668676f9c326f2363923.json_with_pixel_position",
+    "created_at": "2026-11-18 08:49:10 UTC",
+    "processed_at": "2026-11-18 08:49:10 UTC",
+    "google_url": "https://www.google.com/search?q=How+do+I+clip+audio+from+a+podcast%3F&oq=How+do+I+clip+audio+from+a+podcast%3F&hl=en&gl=us&sourceid=chrome&ie=UTF-8&uule=w+CAIQICINVW5pdGVkIFN0YXRlcw",
+    "raw_html_file": "https://serpapi.com/searches/ZOFR8hTlhua-jZAoHXVd2eIKS35IP2xpdthBKstbFZk/6afd668676f9c326f2363923.html",
+    "total_time_taken": 0.82
+   },
+   "search_parameters": {
+    "engine": "google",
+    "q": "How do I clip audio from a podcast?",
+    "location_requested": "United States",
+    "location_used": "United States",
+    "google_domain": "google.com",
+    "hl": "en",
+    "gl": "us",
+    "device": "desktop"
+   },
+   "search_information": {
+    "query_displayed": "How do I clip audio from a podcast?",
+    "total_results": 108,
+    "time_taken_displayed": 0.18,
+    "organic_results_state": "Results for exact spelling"
+   },
+   "inline_videos": [
+    {
+     "position": 1,
+     "title": "Podcast Recording and Editing for Beginners (Full Walkthrough)",
+     "link": "https://www.google.com/goto?url=CAESaAHEIkXX3QzKoBylv9F3HiULh406dvnL40jvWYTLqXQVCRnuRQJNqkknw5dq6WeKBAyWvfR5cI6uCD02ajrM6XU8jLTMxPSBWDy6rILUufTGA39QfDIFhtYoc1FlpD11ju4HQ6WEx-Wp&gsessionid=J3x_iaT0yLDa9YAWQ51CP3qUaAMJDYt2TN5wRomTCofoG_dl1A0yiw",
+     "thumbnail": "https://serpapi.com/searches/6afd668676f9c326f2363923/images/td6jscNMO7UtaBPqik2L9BXTEvdbHlofKHido6P_QrQ.jpg",
+     "channel": "Mike Russell",
+     "duration": "14:03",
+     "platform": "YouTube",
+     "date": "4 weeks ago",
+     "short_clip": "https://encrypted-vtbn0.gstatic.com/video?q=tbn:ANd9GcQ6jxvW0XuGA8YLeZ_AfkXN3AvPXObuMWsDIw",
+     "key_moments": [
+      {
+       "time": "00:00",
+       "title": "Video start",
+       "link": "https://www.google.com/goto?url=CAESbAHEIkXXwDLAAiAV1ej2ZoET3mbqJjvaWP2MENQO0OydU5Ba80ddTsUHfPsh4f48FRJz-lLzNBWNlXRawm0QtT62PsdhXQBDLvIBn2-QxvFg6UORRoOWVMgNh8AsZA5eLmwOFc2Wi-0V4tN_dw&gsessionid=J3x_iaT0yLDa9YAWQ51CP3qUaAMJDYt2TN5wRomTCofoG_dl1A0yiw"
+      },
+      {
+       "time": "00:31",
+       "title": "Why beginners quit",
+       "link": "https://www.google.com/goto?url=CAESbQHEIkXXI02AAqx2FNpaXHAiRKJMGyvSOWUP4IBxK5SkjgsYgeK7NBBbqJ4aZ9PKzNCmFNGwqPLAsXE3I9JLLgI-AM-lK33Qsk0UhNx9gmJyeNAQr-tu9hXFXGThm-PQYha7KYkv99y1H6u9pnU&gsessionid=J3x_iaT0yLDa9YAWQ51CP3qUaAMJDYt2TN5wRomTCofoG_dl1A0yiw"
+      },
+      {
+       "time": "01:16",
+       "title": "Step 1: Plan (three decisions and the only gear you need)",
+       "link": "https://www.google.com/goto?url=CAESbQHEIkXXA8wFDeCUcVudZ1zDN039iji9Y7zdI0qnz-90PGHumWu5PwmaEF_-CfKfheAhylhlZpVhsn5FQzcn3J8WdFbWCITgX9BudQ9l__paNzzm2jDt5CkkyyQEHuVh4zJ_6imumRD6PLclFdA&gsessionid=J3x_iaT0yLDa9YAWQ51CP3qUaAMJDYt2TN5wRomTCofoG_dl1A0yiw"
+      },
+      {
+       "time": "02:50",
+       "title": "Step 2: Record (solo, and with a remote guest)",
+       "link": "https://www.google.com/goto?url=CAESbgHEIkXXm4EaFOA9Il1xv7hVXarlpD88vDMD28x-iW4xXKlVP2b0Pv3-7qiN_OV_4R-6h_qwyQGz0q-O0u6ebTGItVAyMWOq1-Qu9RDY6Ca6_cGmUo37nmBqdKnk_ApmrJF1oAOvukU7br7I3zvp&gsessionid=J3x_iaT0yLDa9YAWQ51CP3qUaAMJDYt2TN5wRomTCofoG_dl1A0yiw"
+      },
+      {
+       "time": "03:50",
+       "title": "Riverside - and why it's a good option",
+       "link": "https://www.google.com/goto?url=CAESbgHEIkXXFNWHKMUuHu5U8CkaTc4CP5IezOQt7n6pPzjvREJ_1ljWVzHl7Ktb08W05dgUJqTB9DoUFTKz2esA2DW4KT6dgb4sadtPC0fL1Bc1amgDiy-E44Sqt9OgoYy3VATHcxldyuZ6ftKjKWic&gsessionid=J3x_iaT0yLDa9YAWQ51CP3qUaAMJDYt2TN5wRomTCofoG_dl1A0yiw"
+      },
+      {
+       "time": "05:10",
+       "title": "The bit I told the editor not to cut",
+       "link": "https://www.google.com/goto?url=CAESbgHEIkXXO3nuGVMr0L29O4qYAPiQGNXkB8LtSSk2UtKbIQ9UdJLpOhfKT4ciQdjstVBx_v6SsYmOXI4jk_7o3lEEMBjy7VDXLT-UMDPqHpHa12gi0QC9YsppYks20ZUdlJsxyezLg3GaPC29Dbuj&gsessionid=J3x_iaT0yLDa9YAWQ51CP3qUaAMJDYt2TN5wRomTCofoG_dl1A0yiw"
+      },
+      {
+       "time": "05:40",
+       "title": "Step 3: Edit (text-based editing, silences, filler words)",
+       "link": "https://www.google.com/goto?url=CAESbgHEIkXXPyeHB1IB3V5picGhSS43pFq0JXft_jTWFSsOeIaW_A4_rjEo9RXZFB95TmtLcPfqlsncqGeqAyYsmr4qY2hVY77M7XklrEaYYIZpmWhSq_6ShXzycPeHqK9T9i7-EeL0BLfB24ap-9G0&gsessionid=J3x_iaT0yLDa9YAWQ51CP3qUaAMJDYt2TN5wRomTCofoG_dl1A0yiw"
+      },
+      {
+       "time": "08:29",
+       "title": "Magic Audio, before and after",
+       "link": "https://www.google.com/goto?url=CAESbgHEIkXXqi7s3eYyG0mfy3PKUzHBrhzQD1ibkbMtcn4NPV4BYdkJ-TjU3Pq6wV1V19GzV_LF3QbYVss5Iqp-3c4l0ryOkHiP1nrwU1cZjluLUtm3JlTUUC_SvHclCMtOIPjWTokAaKQRIE-ieUDG&gsessionid=J3x_iaT0yLDa9YAWQ51CP3qUaAMJDYt2TN5wRomTCofoG_dl1A0yiw"
+      },
+      {
+       "time": "09:30",
+       "title": "Alternatives: Adobe Audition",
+       "link": "https://www.google.com/goto?url=CAESbgHEIkXXa1klgP2DnWE6y4FVoO_C-FafUorgM98nabLEU1X575RXMkyuQCbOzIfA46vos3ZCGkgkVMErKqBbgId_rM5Y0MYYddGQTyGw_lL7o23yEsQUM7dhzq9JTY805HuslRP474xrfbb-HjWi&gsessionid=J3x_iaT0yLDa9YAWQ51CP3qUaAMJDYt2TN5wRomTCofoG_dl1A0yiw"
+      },
+      {
+       "time": "10:01",
+       "title": "Music, layouts and captions",
+       "link": "https://www.google.com/goto?url=CAESbgHEIkXXYWKn-kXJ-szj3GF2U3ObwPy1oWaO0sm9IXhUVnEDI1A8A4k0vEmqE9haGmzMsoMeHg4611x7JfQeNarfkdZan5l4XcsxIftpK8rfFHcxf6-yu0TMu_wnmKKTO_AU4rExCJ8jYGCB0J_4&gsessionid=J3x_iaT0yLDa9YAWQ51CP3qUaAMJDYt2TN5wRomTCofoG_dl1A0yiw"
+      },
+      {
+       "time": "11:15",
+       "title": "Three things this workflow won’t do",
+       "link": "https://www.google.com/goto?url=CAESbgHEIkXXStC7WSClq9HnySzCr0c6W5YNqnkVKq2kg4Sqn7JjxcIXzF9uNhtfHb9UkNF9WRExT4qu-LOSYTF2WZXNucjY1AA_X-TFSV0ZA-dqWyyPUmxckPe8judydUPGIv98_4eoIE2Elked7jLs&gsessionid=J3x_iaT0yLDa9YAWQ51CP3qUaAMJDYt2TN5wRomTCofoG_dl1A0yiw"
+      },
+      {
+       "time": "11:49",
+       "title": "Step 4: Publish (hosting, RSS, directories)",
+       "link": "https://www.google.com/goto?url=CAESbgHEIkXX5_ofeJ4j4Hw2SyEYezQnA7CRMJoFjOwhtFKlQUc-YXQtqi62NFEJic-RUWfMFksKgvbBr_uYFC7NfrKBxiUbBLQbkLSyNYoaSCRqvXQ2vEe8lj3KeiSFBaN-1OGpZP6Tyrg5NWwAMLQJ&gsessionid=J3x_iaT0yLDa9YAWQ51CP3qUaAMJDYt2TN5wRomTCofoG_dl1A0yiw"
+      },
+      {
+       "time": "12:51",
+       "title": "One recording, five pieces of content",
+       "link": "https://www.google.com/goto?url=CAESbgHEIkXXRFWvw9ujtT9yfb1FXK5RVgghHRp3VF_seks0hx987f3Nz40Y0V3J51ccxiglJqJDVz8oj1LxRzyFSVEO98A3GyHJHh0xZVAVHihb0yRZGSKQH1GMBnbke63fRbncPRKJCLToaPWTTYDX&gsessionid=J3x_iaT0yLDa9YAWQ51CP3qUaAMJDYt2TN5wRomTCofoG_dl1A0yiw"
+      }
+     ]
+    },
+    {
+     "position": 2,
+     "title": "Podcaster Playbook: Editing Basics - Cut, Trim, & Fade",
+     "link": "https://www.google.com/goto?url=CAESaAHEIkXXt0NSX9VDGTxKNcyncWgj0gKdBtgYgVqxAAe4I4C8gaUlqrnzqmVSEyAj8boqjQR3ZI_j5D2ryjjvjI8d4He8f3waDv7tM_HSaybg5YS8_EQ9Q3fsawtLlPzO0cl_YPupAL1n&gsessionid=J3x_iaT0yLDa9YAWQ51CP3qUaAMJDYt2TN5wRomTCofoG_dl1A0yiw",
+     "thumbnail": "https://serpapi.com/searches/6afd668676f9c326f2363923/images/hRY2hr82BUXXZtFd7It0ahF5EGnqovlhm4ZkrklZLOY.jpg",
+     "channel": "Tom Buck",
+     "duration": "7:32",
+     "platform": "YouTube",
+     "date": "Nov 14, 2025",
+     "short_clip": "https://encrypted-vtbn0.gstatic.com/video?q=tbn:ANd9GcQZx99vOtMdBbivLizaZDqv-Nf68mHxgxSVSQ"
+    },
+    {
+     "position": 3,
+     "title": "How to extract podcast clips",
+     "link": "https://www.google.com/goto?url=CAESZwHEIkXXVVlbCz9dLErMSOfDHe7yJAdCpkg1FEC_SwKUkZo7iYptSoDb9lu7nRpcPLCGLMC5kOOLds3PaPk5LI2GcTiRbaOTWmVhKgLDYGXenvK3Pk6u8ZEJvFuBQ1Bgc82LznRb8g8&gsessionid=J3x_iaT0yLDa9YAWQ51CP3qUaAMJDYt2TN5wRomTCofoG_dl1A0yiw",
+     "thumbnail": "https://serpapi.com/searches/6afd668676f9c326f2363923/images/MoxmUsGog8lcRREFo_3dNVMHXRraZGOkA-VGXaB3HaA.jpg",
+     "channel": "Influencia Digital",
+     "duration": "0:33",
+     "platform": "YouTube",
+     "date": "Oct 8, 2025",
+     "short_clip": "https://encrypted-vtbn0.gstatic.com/video?q=tbn:ANd9GcTaq-fdbRGMNpHmOOfj2X0fFrPLfHD6y-C-pg"
+    }
+   ],
+   "related_questions": [
+    {
+     "question": "How do I cut audio from a podcast?",
+     "type": "ai_overview",
+     "page_token": "NyMkSnicHdBdbpswAABg7TJ9bHBdsjVSNInWJKSJVxv_YL9UYBMIOECpG5I-7mEn2VMP0wPsLpMm7TvC9_O3O3Ttny-n2vvhdTGbTdN0XfV95cpr0x9n-eulMzOTO1fkpl3Mv87B971Zorckun9JIsIpUs46JbAgTD-KRuSi2zTpTRXS1lOe1Z6LYeJ8M9eQT8zVJ5s5UrTuTfAzFBl-1GhDlCPQPOjLzmlOpHiyCJ9k3EPlIpiu7KEAIpDdDnB0pxTbEAzoKFl0y9e6pW0CNQ9C2dAtCc5j6r5d6EMVmnsw55LCHNhRoyEpVypgjq6ZGFq7RmGJ4hvWaGiyGHOAE8biFCM_WhZTVNu-kEmosojkwa0X7-Js15gUTGw5qyN17g-E1z92iEP6HkkM9LDldy-5rHkBMEuPorMuRnhFprKtvZ2u9ua0hFf_P5fP-6NfDGNffZixzH1pn3P_2fzd__oHZQSKbQ",
+     "serpapi_ai_overview_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=NyMkSnicHdBdbpswAABg7TJ9bHBdsjVSNInWJKSJVxv_YL9UYBMIOECpG5I-7mEn2VMP0wPsLpMm7TvC9_O3O3Ttny-n2vvhdTGbTdN0XfV95cpr0x9n-eulMzOTO1fkpl3Mv87B971Zorckun9JIsIpUs46JbAgTD-KRuSi2zTpTRXS1lOe1Z6LYeJ8M9eQT8zVJ5s5UrTuTfAzFBl-1GhDlCPQPOjLzmlOpHiyCJ9k3EPlIpiu7KEAIpDdDnB0pxTbEAzoKFl0y9e6pW0CNQ9C2dAtCc5j6r5d6EMVmnsw55LCHNhRoyEpVypgjq6ZGFq7RmGJ4hvWaGiyGHOAE8biFCM_WhZTVNu-kEmosojkwa0X7-Js15gUTGw5qyN17g-E1z92iEP6HkkM9LDldy-5rHkBMEuPorMuRnhFprKtvZ2u9ua0hFf_P5fP-6NfDGNffZixzH1pn3P_2fzd__oHZQSKbQ",
+     "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWaFdXeEpjV2hhWVhCeE5GSXRZVWRhTFRocWMxUkxiRmxuVlZod2RFeFhkell6TWtGV1FuZzViWE5KYkdwMGNubHNabUphUWxkWGIzQjNNM0ZMTTFSQlFteGFhV3REYVZwZlFXTkNNbVJNZG5Nd09IVnlTVGg0ZUd0ZlFSSVhhRzFpT1dGd1VHdE9MVmMxY1hSelVHMDFTMUU0UVdNYUlrRklUakJGTjBkcWFtSkxUbHBUZEhseVVFeHRlRVpFTlV4T2NYSm1Nbmx2VEdjIiwiZmN2IjoiMyIsImVpIjoiaG1iOWFwUGtOLVc1cXRzUG01S1E4QWMiLCJxYyI6IkNpSm9iM2NnWkc4Z2FTQmpiR2x3SUdGMVpHbHZJR1p5YjIwZ1lTQndiMlJqWVhOMEVBQjk5UHdDUHciLCJxdWVzdGlvbiI6IkhvdyBkbyBJIGN1dCBhdWRpbyBmcm9tIGEgcG9kY2FzdD8iLCJsayI6IkdoOW9iM2NnZEc4Z1kzVjBJR0YxWkdsdklHWnliMjBnWVNCd2IyUmpZWE4wIiwiYnMiOiJjNDJQeVFyQ01CUkZjWnVWNjREME92MUFkTjlGRi1wQzhCZEMwdEtnelFzWmtQNjlyVm9IVUhUOXpqbVh4elpzdHFVek5HRUhsU0prMG9aUWVXb2c0VWdyR1dJdXBqeXJPeXJTVjRZVkRNX1F5VGc0NlNPb2VzMWtmREprUGhMc3lGYVBpQzhWZWQwZHItejdHc2lpYVdFT05ka3lGMnN1NnB0bV90SmNyN0U5V3hUU29xV0VGTXI3VjcwVllPeWdoRndzLVZ6OTVzYWpDdyIsImlkIjoiZmNfaG1iOWFwUGtOLVc1cXRzUG01S1E4QWNfNSJ9",
+     "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWaFdXeEpjV2hhWVhCeE5GSXRZVWRhTFRocWMxUkxiRmxuVlZod2RFeFhkell6TWtGV1FuZzViWE5KYkdwMGNubHNabUphUWxkWGIzQjNNM0ZMTTFSQlFteGFhV3REYVZwZlFXTkNNbVJNZG5Nd09IVnlTVGg0ZUd0ZlFSSVhhRzFpT1dGd1VHdE9MVmMxY1hSelVHMDFTMUU0UVdNYUlrRklUakJGTjBkcWFtSkxUbHBUZEhseVVFeHRlRVpFTlV4T2NYSm1Nbmx2VEdjIiwiZmN2IjoiMyIsImVpIjoiaG1iOWFwUGtOLVc1cXRzUG01S1E4QWMiLCJxYyI6IkNpSm9iM2NnWkc4Z2FTQmpiR2x3SUdGMVpHbHZJR1p5YjIwZ1lTQndiMlJqWVhOMEVBQjk5UHdDUHciLCJxdWVzdGlvbiI6IkhvdyBkbyBJIGN1dCBhdWRpbyBmcm9tIGEgcG9kY2FzdD8iLCJsayI6IkdoOW9iM2NnZEc4Z1kzVjBJR0YxWkdsdklHWnliMjBnWVNCd2IyUmpZWE4wIiwiYnMiOiJjNDJQeVFyQ01CUkZjWnVWNjREME92MUFkTjlGRi1wQzhCZEMwdEtnelFzWmtQNjlyVm9IVUhUOXpqbVh4elpzdHFVek5HRUhsU0prMG9aUWVXb2c0VWdyR1dJdXBqeXJPeXJTVjRZVkRNX1F5VGc0NlNPb2VzMWtmREprUGhMc3lGYVBpQzhWZWQwZHItejdHc2lpYVdFT05ka3lGMnN1NnB0bV90SmNyN0U5V3hUU29xV0VGTXI3VjcwVllPeWdoRndzLVZ6OTVzYWpDdyIsImlkIjoiZmNfaG1iOWFwUGtOLVc1cXRzUG01S1E4QWNfNSJ9"
+    },
+    {
+     "question": "How do I clip part of a podcast?",
+     "type": "ai_overview",
+     "page_token": "UUoMQnicHdBdTsIwAADgeBkeHR0_BhJinLQIcSPr1u7nhZS2W9m6n0BxY48-eBKfPIwH8C4mJn5H-N4_9akuf-5iZUx7WVpW13X3edPkWt7zprLY5VZzizOtj4yXy_nDHDxmfAUvnfPcdI5PMEy00AmZ7SRyb6TCMZ0Iw9d4wIUz80HruwBlbgi7aI1gQPVwtLezGLg9scFwLPut1CImdvpKy0WKAY3J4EUJaNfcBhUO8zGHuthTBdyyDcJQUB8kvRfiK4PbPgwA8Wzlkcowf6yUZzcmjeiU2Ys4mKSbI1C1rJ96SdOpS9GclzuXl-l1D7sA2cokhVYcOefwBGIvRmMOHOMRg_cQFZvTzgngtMOh2CaA0lRTxZA_k1Sfk0hsJPUKf0CJqNU-eBH1KONvq8nof2x1yCqzbM9N_sXPkhkpDsx8F7_Zxx_w7oCe",
+     "serpapi_ai_overview_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=UUoMQnicHdBdTsIwAADgeBkeHR0_BhJinLQIcSPr1u7nhZS2W9m6n0BxY48-eBKfPIwH8C4mJn5H-N4_9akuf-5iZUx7WVpW13X3edPkWt7zprLY5VZzizOtj4yXy_nDHDxmfAUvnfPcdI5PMEy00AmZ7SRyb6TCMZ0Iw9d4wIUz80HruwBlbgi7aI1gQPVwtLezGLg9scFwLPut1CImdvpKy0WKAY3J4EUJaNfcBhUO8zGHuthTBdyyDcJQUB8kvRfiK4PbPgwA8Wzlkcowf6yUZzcmjeiU2Ys4mKSbI1C1rJ96SdOpS9GclzuXl-l1D7sA2cokhVYcOefwBGIvRmMOHOMRg_cQFZvTzgngtMOh2CaA0lRTxZA_k1Sfk0hsJPUKf0CJqNU-eBH1KONvq8nof2x1yCqzbM9N_sXPkhkpDsx8F7_Zxx_w7oCe",
+     "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWaFdXeEpjV2hhWVhCeE5GSXRZVWRhTFRocWMxUkxiRmxuVlZod2RFeFhkell6TWtGV1FuZzViWE5KYkdwMGNubHNabUphUWxkWGIzQjNNM0ZMTTFSQlFteGFhV3REYVZwZlFXTkNNbVJNZG5Nd09IVnlTVGg0ZUd0ZlFSSVhhRzFpT1dGd1VHdE9MVmMxY1hSelVHMDFTMUU0UVdNYUlrRklUakJGTjBkcWFtSkxUbHBUZEhseVVFeHRlRVpFTlV4T2NYSm1Nbmx2VEdjIiwiZmN2IjoiMyIsImVpIjoiaG1iOWFwUGtOLVc1cXRzUG01S1E4QWMiLCJxYyI6IkNpSm9iM2NnWkc4Z2FTQmpiR2x3SUdGMVpHbHZJR1p5YjIwZ1lTQndiMlJqWVhOMEVBQjk5UHdDUHciLCJxdWVzdGlvbiI6IkhvdyBkbyBJIGNsaXAgcGFydCBvZiBhIHBvZGNhc3Q/IiwibGsiOiJHaDFvYjNjZ2RHOGdZMnhwY0NCd1lYSjBJRzltSUdFZ2NHOWtZMkZ6ZEEiLCJicyI6ImM0MlB5UXJDTUJSRmNadVY2NEQwT3YxQWROOUZGLXBDOEJkQzB0S2d6UXNaa1A2OXJWb0hVSFQ5emptWHh6WnN0cVV6TkdFSGxTSmswb1pRZVdvZzRVZ3JHV0l1cGp5ck95clNWNFlWRE1fUXlUZzQ2U09vZXMxa2ZESmtQaExzeUZhUGlDOFZlZDBkci16N0dzaWlhV0VPTmRreUYyc3U2cHRtX3RKY3I3RTlXeFRTb3FXRUZNcjdWNzBWWU95Z2hGd3MtVno5NXNhakN3IiwiaWQiOiJmY19obWI5YXBQa04tVzVxdHNQbTVLUThBY181In0=",
+     "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWaFdXeEpjV2hhWVhCeE5GSXRZVWRhTFRocWMxUkxiRmxuVlZod2RFeFhkell6TWtGV1FuZzViWE5KYkdwMGNubHNabUphUWxkWGIzQjNNM0ZMTTFSQlFteGFhV3REYVZwZlFXTkNNbVJNZG5Nd09IVnlTVGg0ZUd0ZlFSSVhhRzFpT1dGd1VHdE9MVmMxY1hSelVHMDFTMUU0UVdNYUlrRklUakJGTjBkcWFtSkxUbHBUZEhseVVFeHRlRVpFTlV4T2NYSm1Nbmx2VEdjIiwiZmN2IjoiMyIsImVpIjoiaG1iOWFwUGtOLVc1cXRzUG01S1E4QWMiLCJxYyI6IkNpSm9iM2NnWkc4Z2FTQmpiR2x3SUdGMVpHbHZJR1p5YjIwZ1lTQndiMlJqWVhOMEVBQjk5UHdDUHciLCJxdWVzdGlvbiI6IkhvdyBkbyBJIGNsaXAgcGFydCBvZiBhIHBvZGNhc3Q%2FIiwibGsiOiJHaDFvYjNjZ2RHOGdZMnhwY0NCd1lYSjBJRzltSUdFZ2NHOWtZMkZ6ZEEiLCJicyI6ImM0MlB5UXJDTUJSRmNadVY2NEQwT3YxQWROOUZGLXBDOEJkQzB0S2d6UXNaa1A2OXJWb0hVSFQ5emptWHh6WnN0cVV6TkdFSGxTSmswb1pRZVdvZzRVZ3JHV0l1cGp5ck95clNWNFlWRE1fUXlUZzQ2U09vZXMxa2ZESmtQaExzeUZhUGlDOFZlZDBkci16N0dzaWlhV0VPTmRreUYyc3U2cHRtX3RKY3I3RTlXeFRTb3FXRUZNcjdWNzBWWU95Z2hGd3MtVno5NXNhakN3IiwiaWQiOiJmY19obWI5YXBQa04tVzVxdHNQbTVLUThBY181In0%3D"
+    },
+    {
+     "question": "How do I record a clip from a podcast on my iPhone?",
+     "type": "ai_overview",
+     "page_token": "PrQGN3icHdDNbtowAABg7WV6LBhTtiKhaSkmpB1GTvyDc6n8E2LAISkYEnLcYU-yUx-mD7B3mbRp9-_0_fjld8fD709XF0Jzng4Gbdvel3Vd-uLe1NVAnW9HMzDKe63MYTr5PAFft2aGLkn09JZEhKVIeuvFoatMnL8V86TT_WJHRN4o4E4pWMFc_DM9BhLkkPdlx-C3IAW4ZlwCxlc3XT28EMhaTN2SbfI57t1T5j2nLFDtI0z5I-FVqET1eDEihWmfy5SZXsdB0D2CfBjECoF1jjBP52TMR83Lmn9p-dBhPHQjvHw-KuYuGERx6h3KhJdSkFFK5U2IppagHNORnejK3HRsz3y_OCJnay2SB7mJiBqOA-95Z5eYaMq_M-oi2dU7wtx6hRjMkE-yAwpE-KbYNADvyZjAJs6469fCSrWwz7a925rrDN79_5y9bqswbU51-W5OhQqFfVXhY_9n-_MvdiWL8w",
+     "serpapi_ai_overview_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=PrQGN3icHdDNbtowAABg7WV6LBhTtiKhaSkmpB1GTvyDc6n8E2LAISkYEnLcYU-yUx-mD7B3mbRp9-_0_fjld8fD709XF0Jzng4Gbdvel3Vd-uLe1NVAnW9HMzDKe63MYTr5PAFft2aGLkn09JZEhKVIeuvFoatMnL8V86TT_WJHRN4o4E4pWMFc_DM9BhLkkPdlx-C3IAW4ZlwCxlc3XT28EMhaTN2SbfI57t1T5j2nLFDtI0z5I-FVqET1eDEihWmfy5SZXsdB0D2CfBjECoF1jjBP52TMR83Lmn9p-dBhPHQjvHw-KuYuGERx6h3KhJdSkFFK5U2IppagHNORnejK3HRsz3y_OCJnay2SB7mJiBqOA-95Z5eYaMq_M-oi2dU7wtx6hRjMkE-yAwpE-KbYNADvyZjAJs6469fCSrWwz7a925rrDN79_5y9bqswbU51-W5OhQqFfVXhY_9n-_MvdiWL8w",
+     "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWaFdXeEpjV2hhWVhCeE5GSXRZVWRhTFRocWMxUkxiRmxuVlZod2RFeFhkell6TWtGV1FuZzViWE5KYkdwMGNubHNabUphUWxkWGIzQjNNM0ZMTTFSQlFteGFhV3REYVZwZlFXTkNNbVJNZG5Nd09IVnlTVGg0ZUd0ZlFSSVhhRzFpT1dGd1VHdE9MVmMxY1hSelVHMDFTMUU0UVdNYUlrRklUakJGTjBkcWFtSkxUbHBUZEhseVVFeHRlRVpFTlV4T2NYSm1Nbmx2VEdjIiwiZmN2IjoiMyIsImVpIjoiaG1iOWFwUGtOLVc1cXRzUG01S1E4QWMiLCJxYyI6IkNpSm9iM2NnWkc4Z2FTQmpiR2x3SUdGMVpHbHZJR1p5YjIwZ1lTQndiMlJqWVhOMEVBQjk5UHdDUHciLCJxdWVzdGlvbiI6IkhvdyBkbyBJIHJlY29yZCBhIGNsaXAgZnJvbSBhIHBvZGNhc3Qgb24gbXkgaVBob25lPyIsImxrIjoiR2pKb2IzY2daRzhnYVNCeVpXTnZjbVFnWVNCamJHbHdJR1p5YjIwZ1lTQndiMlJqWVhOMElHOXVJRzE1SUdsd2FHOXVaUSIsImJzIjoiYzQyUHlRckNNQlJGY1p1VjY0RDBPdjFBZE45RkYtcEM4QmRDMHRLZ3pRc1prUDY5clZvSFVIVDl6am1YeHpac3RxVXpOR0VIbFNKazBvWlFlV29nNFVnckdXSXVwanlyT3lyU1Y0WVZETV9ReVRnNDZTT29lczFrZkRKa1BoTHN5RmFQaUM4VmVkMGRyLXo3R3NpaWFXRU9OZGt5RjJzdTZwdG1fdEpjcjdFOVd4VFNvcVdFRk1yN1Y3MFZZT3lnaEZ3cy1Wejk1c2FqQ3ciLCJpZCI6ImZjX2htYjlhcFBrTi1XNXF0c1BtNUtROEFjXzUifQ==",
+     "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWaFdXeEpjV2hhWVhCeE5GSXRZVWRhTFRocWMxUkxiRmxuVlZod2RFeFhkell6TWtGV1FuZzViWE5KYkdwMGNubHNabUphUWxkWGIzQjNNM0ZMTTFSQlFteGFhV3REYVZwZlFXTkNNbVJNZG5Nd09IVnlTVGg0ZUd0ZlFSSVhhRzFpT1dGd1VHdE9MVmMxY1hSelVHMDFTMUU0UVdNYUlrRklUakJGTjBkcWFtSkxUbHBUZEhseVVFeHRlRVpFTlV4T2NYSm1Nbmx2VEdjIiwiZmN2IjoiMyIsImVpIjoiaG1iOWFwUGtOLVc1cXRzUG01S1E4QWMiLCJxYyI6IkNpSm9iM2NnWkc4Z2FTQmpiR2x3SUdGMVpHbHZJR1p5YjIwZ1lTQndiMlJqWVhOMEVBQjk5UHdDUHciLCJxdWVzdGlvbiI6IkhvdyBkbyBJIHJlY29yZCBhIGNsaXAgZnJvbSBhIHBvZGNhc3Qgb24gbXkgaVBob25lPyIsImxrIjoiR2pKb2IzY2daRzhnYVNCeVpXTnZjbVFnWVNCamJHbHdJR1p5YjIwZ1lTQndiMlJqWVhOMElHOXVJRzE1SUdsd2FHOXVaUSIsImJzIjoiYzQyUHlRckNNQlJGY1p1VjY0RDBPdjFBZE45RkYtcEM4QmRDMHRLZ3pRc1prUDY5clZvSFVIVDl6am1YeHpac3RxVXpOR0VIbFNKazBvWlFlV29nNFVnckdXSXVwanlyT3lyU1Y0WVZETV9ReVRnNDZTT29lczFrZkRKa1BoTHN5RmFQaUM4VmVkMGRyLXo3R3NpaWFXRU9OZGt5RjJzdTZwdG1fdEpjcjdFOVd4VFNvcVdFRk1yN1Y3MFZZT3lnaEZ3cy1Wejk1c2FqQ3ciLCJpZCI6ImZjX2htYjlhcFBrTi1XNXF0c1BtNUtROEFjXzUifQ%3D%3D"
+    },
+    {
+     "question": "Can you use audio clips in podcasts?",
+     "type": "ai_overview",
+     "page_token": "uKh753icHdBfbpswAIBx7TJ9bAyETI0UTWU2KSgQYWwDfqmMHSDB_GnqBJLHPewke-phdoDdZdKqXeDTT9-PX_rYt3--XBtjxvf1YjFN02M9DLU-PMqhW4j3Wy8XUmhdCtmuV19X1rdKbtAl8L6_BV5CMSq00oXGJwYSq4TqkqJ5V2o_4hBX-627jK2nLQPAkC6MqKVaAZuOaz1HNByjdjxHTK8w5Q22xzdl8wDbtRFZDbgd76O74sTWHnZiUgDLoqk15ndu7yG-ZDQ0KeStcmKotq7PXuI5tU3LYeMVverzG7glhF0l9CuVhX4Gn5eM4JnkWKfQZ0n_ae2RlUHeiBNDBFGTA-NK9IRRo4YyC9wi9xIBlobd2axe4qQkbEfJZ38ejglt9hGiTrr1o_QUHnOHj5T53o7g4ED1xBgfGfAvqnMrPj1U8rpxHv7_3LxWnVmP56H-kOeDMAf1Kszv09_q5z_AGooX",
+     "serpapi_ai_overview_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=uKh753icHdBfbpswAIBx7TJ9bAyETI0UTWU2KSgQYWwDfqmMHSDB_GnqBJLHPewke-phdoDdZdKqXeDTT9-PX_rYt3--XBtjxvf1YjFN02M9DLU-PMqhW4j3Wy8XUmhdCtmuV19X1rdKbtAl8L6_BV5CMSq00oXGJwYSq4TqkqJ5V2o_4hBX-627jK2nLQPAkC6MqKVaAZuOaz1HNByjdjxHTK8w5Q22xzdl8wDbtRFZDbgd76O74sTWHnZiUgDLoqk15ndu7yG-ZDQ0KeStcmKotq7PXuI5tU3LYeMVverzG7glhF0l9CuVhX4Gn5eM4JnkWKfQZ0n_ae2RlUHeiBNDBFGTA-NK9IRRo4YyC9wi9xIBlobd2axe4qQkbEfJZ38ejglt9hGiTrr1o_QUHnOHj5T53o7g4ED1xBgfGfAvqnMrPj1U8rpxHv7_3LxWnVmP56H-kOeDMAf1Kszv09_q5z_AGooX",
+     "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWaFdXeEpjV2hhWVhCeE5GSXRZVWRhTFRocWMxUkxiRmxuVlZod2RFeFhkell6TWtGV1FuZzViWE5KYkdwMGNubHNabUphUWxkWGIzQjNNM0ZMTTFSQlFteGFhV3REYVZwZlFXTkNNbVJNZG5Nd09IVnlTVGg0ZUd0ZlFSSVhhRzFpT1dGd1VHdE9MVmMxY1hSelVHMDFTMUU0UVdNYUlrRklUakJGTjBkcWFtSkxUbHBUZEhseVVFeHRlRVpFTlV4T2NYSm1Nbmx2VEdjIiwiZmN2IjoiMyIsImVpIjoiaG1iOWFwUGtOLVc1cXRzUG01S1E4QWMiLCJxYyI6IkNpSm9iM2NnWkc4Z2FTQmpiR2x3SUdGMVpHbHZJR1p5YjIwZ1lTQndiMlJqWVhOMEVBQjk5UHdDUHciLCJxdWVzdGlvbiI6IkNhbiB5b3UgdXNlIGF1ZGlvIGNsaXBzIGluIHBvZGNhc3RzPyIsImxrIjoiR2lOallXNGdlVzkxSUhWelpTQmhkV1JwYnlCamJHbHdjeUJwYmlCd2IyUmpZWE4wY3ciLCJicyI6ImM0MlB5UXJDTUJSRmNadVY2NEQwT3YxQWROOUZGLXBDOEJkQzB0S2d6UXNaa1A2OXJWb0hVSFQ5emptWHh6WnN0cVV6TkdFSGxTSmswb1pRZVdvZzRVZ3JHV0l1cGp5ck95clNWNFlWRE1fUXlUZzQ2U09vZXMxa2ZESmtQaExzeUZhUGlDOFZlZDBkci16N0dzaWlhV0VPTmRreUYyc3U2cHRtX3RKY3I3RTlXeFRTb3FXRUZNcjdWNzBWWU95Z2hGd3MtVno5NXNhakN3IiwiaWQiOiJmY19obWI5YXBQa04tVzVxdHNQbTVLUThBY181In0=",
+     "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWaFdXeEpjV2hhWVhCeE5GSXRZVWRhTFRocWMxUkxiRmxuVlZod2RFeFhkell6TWtGV1FuZzViWE5KYkdwMGNubHNabUphUWxkWGIzQjNNM0ZMTTFSQlFteGFhV3REYVZwZlFXTkNNbVJNZG5Nd09IVnlTVGg0ZUd0ZlFSSVhhRzFpT1dGd1VHdE9MVmMxY1hSelVHMDFTMUU0UVdNYUlrRklUakJGTjBkcWFtSkxUbHBUZEhseVVFeHRlRVpFTlV4T2NYSm1Nbmx2VEdjIiwiZmN2IjoiMyIsImVpIjoiaG1iOWFwUGtOLVc1cXRzUG01S1E4QWMiLCJxYyI6IkNpSm9iM2NnWkc4Z2FTQmpiR2x3SUdGMVpHbHZJR1p5YjIwZ1lTQndiMlJqWVhOMEVBQjk5UHdDUHciLCJxdWVzdGlvbiI6IkNhbiB5b3UgdXNlIGF1ZGlvIGNsaXBzIGluIHBvZGNhc3RzPyIsImxrIjoiR2lOallXNGdlVzkxSUhWelpTQmhkV1JwYnlCamJHbHdjeUJwYmlCd2IyUmpZWE4wY3ciLCJicyI6ImM0MlB5UXJDTUJSRmNadVY2NEQwT3YxQWROOUZGLXBDOEJkQzB0S2d6UXNaa1A2OXJWb0hVSFQ5emptWHh6WnN0cVV6TkdFSGxTSmswb1pRZVdvZzRVZ3JHV0l1cGp5ck95clNWNFlWRE1fUXlUZzQ2U09vZXMxa2ZESmtQaExzeUZhUGlDOFZlZDBkci16N0dzaWlhV0VPTmRreUYyc3U2cHRtX3RKY3I3RTlXeFRTb3FXRUZNcjdWNzBWWU95Z2hGd3MtVno5NXNhakN3IiwiaWQiOiJmY19obWI5YXBQa04tVzVxdHNQbTVLUThBY181In0%3D"
+    }
+   ],
+   "ai_overview": {
+    "page_token": "zEorQXiczZbNkqpGFIBfIK8RNo7iDzo6KWqqQRxRZxQcdXRD8WeDgq00is7yLvIkWeVh8gB5l1SlQVAwOveaTdKW0zSePn99vj7z7TfHXi3__OkXy_fX-ImmgyAoQISgYxZ05NIqPqx0eo4c7OnWs-Ww5orCaOvppm2wuuUh14zX8aqANAo67BZThx1boXTMFinTZi1Xa6jrwfItP6lufDxwq12pDnQq0s8qmorNBTG_X2Baocmf5c-VJlkUcMFcFVaz3bi-UxsDtV4oF8uVQp9WXSIA_sshiZxIJhG0vhQTAOB_UCEMtQnwYr9wnFNKpvGKh-AozEk3rcPIA458YKzkFSiLwfKFPL0lUrz1tWdiSj8Eo-M78bhVEkP19w0xnk9-i7ckE8FrL2FaA8im4IZCDrykl4hsy4f5SXYLF_J85pUQpTzScwD74PVVkG8mPuW4BZu2xIHhd0SPBlGNdzQQAJ42IKnwIq15ZCrRtm7p0YOHw8Ln3xtF1PaZSa3lv3RWvU9r1xoqqjzUOh-dVvs9oHWNyDlINUxDsZTic7QulUvVYqPyWH-IiNPxCTmcRk7tKD7DfOKhjQq9AldKeDvXoJgEdxokMZx8LSRSPNJ5Tya3yRgCcFH16aWcsdONZwF0IZCFi3MHIxOmhAC5IoIA7EQxpeNsODzbW7xdcZYcfhhDiNK56LP2hRfApTRmye9f0wx48VJQIHAld5vIJdqCyBp_pbRtMIXn9IrZcwkzJMpkH5kJLdyYIc-h0-3Tz2Q0CcZD8aQknQMxCTGbKCkVONcK_ZfAQiCBCM4eQFmIg4pSLMSYIsAffZNiE8I_iEs0TsOL9d57JTW-vpRPgwcJYBe8ZDjbukxxipn3sl7s5Y3KYcEtS7Vef7WYS9e5Qq52Ry_T_-fkxZ2uGyf1C_L4HyNPgsLdnY7c1SRsS7pJnhuRd73TDU4epDvdFfLE6Zk8C8adjomsXet095NHIvqSvHTdZshLdboMeV1wlbxjp0uTJ0edjmy-St6p0yXk_etO17q_00UAmscp2_a2C3iz_Qmq3OPGirYHPWW8k0bvNXc64ydT1Ai-3_7mrv_kqobzoNjGE1fu-AfjQSEv0JNpUBu2jYKcgXJiTnfsdU7dGjbKzcm_tzk1t0aGrmL_mXIdD7FFtTbyW6-bbb9m1e1A573tcAQqk17Dcod9e6fNvfyb0-XrG23cGgud4eceV6GweSt1W4uyG3j7gTkDPl52hrrqf_YfJa836VRG-8O8MfOkyfqD2ee7ujdbjEaTD2T3272P2evnuOko3qpp2PzLzDBX8gZLkT-YrbtKu5OfvHsbTJF4sMmWKNfTWXLAzBK8SWACgAq4AHQgR2jl5A2Ze-T4NMQBqT0FUhOSLyJFRWFdVUy8Y02jUWXqGlOtlxuGOX-kXOgf1ixTovDKY0u_656p-iTRqv_H4q_5r38DwSSASQ",
+    "serpapi_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=zEorQXiczZbNkqpGFIBfIK8RNo7iDzo6KWqqQRxRZxQcdXRD8WeDgq00is7yLvIkWeVh8gB5l1SlQVAwOveaTdKW0zSePn99vj7z7TfHXi3__OkXy_fX-ImmgyAoQISgYxZ05NIqPqx0eo4c7OnWs-Ww5orCaOvppm2wuuUh14zX8aqANAo67BZThx1boXTMFinTZi1Xa6jrwfItP6lufDxwq12pDnQq0s8qmorNBTG_X2Baocmf5c-VJlkUcMFcFVaz3bi-UxsDtV4oF8uVQp9WXSIA_sshiZxIJhG0vhQTAOB_UCEMtQnwYr9wnFNKpvGKh-AozEk3rcPIA458YKzkFSiLwfKFPL0lUrz1tWdiSj8Eo-M78bhVEkP19w0xnk9-i7ckE8FrL2FaA8im4IZCDrykl4hsy4f5SXYLF_J85pUQpTzScwD74PVVkG8mPuW4BZu2xIHhd0SPBlGNdzQQAJ42IKnwIq15ZCrRtm7p0YOHw8Ln3xtF1PaZSa3lv3RWvU9r1xoqqjzUOh-dVvs9oHWNyDlINUxDsZTic7QulUvVYqPyWH-IiNPxCTmcRk7tKD7DfOKhjQq9AldKeDvXoJgEdxokMZx8LSRSPNJ5Tya3yRgCcFH16aWcsdONZwF0IZCFi3MHIxOmhAC5IoIA7EQxpeNsODzbW7xdcZYcfhhDiNK56LP2hRfApTRmye9f0wx48VJQIHAld5vIJdqCyBp_pbRtMIXn9IrZcwkzJMpkH5kJLdyYIc-h0-3Tz2Q0CcZD8aQknQMxCTGbKCkVONcK_ZfAQiCBCM4eQFmIg4pSLMSYIsAffZNiE8I_iEs0TsOL9d57JTW-vpRPgwcJYBe8ZDjbukxxipn3sl7s5Y3KYcEtS7Vef7WYS9e5Qq52Ry_T_-fkxZ2uGyf1C_L4HyNPgsLdnY7c1SRsS7pJnhuRd73TDU4epDvdFfLE6Zk8C8adjomsXet095NHIvqSvHTdZshLdboMeV1wlbxjp0uTJ0edjmy-St6p0yXk_etO17q_00UAmscp2_a2C3iz_Qmq3OPGirYHPWW8k0bvNXc64ydT1Ai-3_7mrv_kqobzoNjGE1fu-AfjQSEv0JNpUBu2jYKcgXJiTnfsdU7dGjbKzcm_tzk1t0aGrmL_mXIdD7FFtTbyW6-bbb9m1e1A573tcAQqk17Dcod9e6fNvfyb0-XrG23cGgud4eceV6GweSt1W4uyG3j7gTkDPl52hrrqf_YfJa836VRG-8O8MfOkyfqD2ee7ujdbjEaTD2T3272P2evnuOko3qpp2PzLzDBX8gZLkT-YrbtKu5OfvHsbTJF4sMmWKNfTWXLAzBK8SWACgAq4AHQgR2jl5A2Ze-T4NMQBqT0FUhOSLyJFRWFdVUy8Y02jUWXqGlOtlxuGOX-kXOgf1ixTovDKY0u_656p-iTRqv_H4q_5r38DwSSASQ"
+   },
+   "organic_results": [
+    {
+     "position": 1,
+     "title": "Way to snip short podcast audio clips?",
+     "link": "https://www.reddit.com/r/podcasts/comments/14tz50v/way_to_snip_short_podcast_audio_clips/",
+     "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=CAESlgEBxCJF1xH20FPSrpA533bacdq8yR-DavT74tc3p-MiXlg8htqNnPiNMAGzbQ8xBTfQv-hJ-XzzOv9SrEexaoDjaEJw6dYrXRojK-T_WAhvfO6Q9dgjsiwNT_5fKKTmj3IrwtVd-oTQF_f5q1mwfwXpcr8-C_0r9FgBf8K4rfjNPxV8NZuBj7cb_lz_dD5MCXqzjlHA5LM&ved=2ahUKEwiTv8CtkZGYAxXlnGoFHRsJBH4QFnoECBoQAQ&uoh=1",
+     "displayed_link": "10+ comments",
+     "date": "3 years ago",
+     "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAqFBMVEVHcEz_RQD_RQD_RQD_RQD_RQD_RQD_RQD_RQD_RQD_RQD_RQD_PAD_____RQD_PAD_QAD_MQDS4Of_RAD_NwD6-vv4_v_K2N_z-fra5uzm7_H72NLq9vkCCAvweWDol4r_hm3-mYX9YTj-cFDW7PP45uP4qJjbUTNBR0rRtbD_wLO-MgW1vsHfzc_gFQDUqKf_WAb_UgAxODwAHilxLR1scnTHa13kHQCLRbHLAAAADHRSTlMA_kAZ4YjF7WQ0GH3klhKFAAABhUlEQVQokW2T53aDMAyFoSGQpMfyJmaEnb1X-_5vVttkkDT3BxJ8xyBdCce5a9j3A9cN_P7QedcggIeCwQvqeU8EhIA3erKvDgJa1ZTD10cmVghNxYOOugzWY4RQiQF6Fna_tz5fNigMDfRsnd1z5zleNs0Yc52bmh89ECzWF4FpllkGge5dB0wpxrQqV_vlqqyoMPf68dDp6-KLJCmLKbppWpRJUlCAvuODmKEPmgnwnYCTTwwhwgPHJXVocrlv3xtO98rGmriOyyFVEqE5zaR9-Fv96KtKgbu6E5w3UsrdAScGJvSwU6Fscqx78XW1M6XC-RHsSQnHeajUTFfrm1ZIlaZKJbItRCZKpWlFTCvGBMriOFWbxeJ0Wiw2YRrHEbUmGPtIFkVxHE-sdBI1GbH2WeNFzsYsYtfJ5KoDY7m4GW9HJrKxFosiZmJmmNcukBkBJvnWnGHRNifGdbitkakJOBZQF0UNoh3YfYm-bwPlRIu3-TvryOvd1_kf6iz1C3z9Hf4AClYvY_ay9KgAAAAASUVORK5CYII.png",
+     "snippet": "Hello! I was wondering if any of you were familiar with a way (maybe an app) of \"ripping\" short clips from podcast episodes so that I could send them to ...",
+     "sitelinks": {
+      "list": [
+       {
+        "title": "how do you download podcast into an editable audio file?",
+        "link": "https://www.google.com/goto?url=CAESnQEBxCJF1znz09PKX8KuMAdfIyOPUyRbSqzua32tkZld0osZ-y7mqyZDuhRE9sY1mRsY5rlCqaCchGH-lAl4fH0_1XzP7pD2pvzM1UCc7WcmrZl09GuEXs3E_-nCv_QBJZZPgiEOFuxEexhkgYy36FDV8GqWWkJrSX97PmytIqf1nMYtwtY9Oo0bREsl6Hhs4-NgxEZ5bVicmlZyCvvx&gsessionid=J3x_iaT0yLDa9YAWQ51CP3qUaAMJDYt2TN5wRomTCofoG_dl1A0yiw",
+        "answer_count": 6,
+        "date": "Feb 22, 2023"
+       },
+       {
+        "title": "Clipping segments from podcasts to save for later ...",
+        "link": "https://www.google.com/goto?url=CAESoQEBxCJF13Ch0htClevWRNxVKB6kALo3d7QXPbAk5bGvvBbeoaR6MOtkxCcu7jLv2t7LULyiw-2EtDJVIPycbijQMq-oMo3mlu0Pu1fzLznm10EW4TbGrJhPNPdvH_TrOUTUHf0pd256rFWBSJHmm-u0XsWWsXMDpdgH4LZDHvDiylrOruBeCYhRLA1f-PM8kj4zBgz4CLAcEI74eZEvT04C9Q&gsessionid=J3x_iaT0yLDa9YAWQ51CP3qUaAMJDYt2TN5wRomTCofoG_dl1A0yiw",
+        "answer_count": 9,
+        "date": "Nov 16, 2020"
+       }
+      ]
+     },
+     "about_this_result": {
+      "source": {
+       "description": "Hello! I was wondering if any of you were familiar with a way (maybe an app) of \"ripping\" short clips from podcast episodes so that I could send ...",
+       "source_info_link": "https://www.reddit.com/r/podcasts/comments/14tz50v/way_to_snip_short_podcast_audio_clips/",
+       "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAqFBMVEVHcEz_RQD_RQD_RQD_RQD_RQD_RQD_RQD_RQD_RQD_RQD_RQD_PAD_____RQD_PAD_QAD_MQDS4Of_RAD_NwD6-vv4_v_K2N_z-fra5uzm7_H72NLq9vkCCAvweWDol4r_hm3-mYX9YTj-cFDW7PP45uP4qJjbUTNBR0rRtbD_wLO-MgW1vsHfzc_gFQDUqKf_WAb_UgAxODwAHilxLR1scnTHa13kHQCLRbHLAAAADHRSTlMA_kAZ4YjF7WQ0GH3klhKFAAABhUlEQVQokW2T53aDMAyFoSGQpMfyJmaEnb1X-_5vVttkkDT3BxJ8xyBdCce5a9j3A9cN_P7QedcggIeCwQvqeU8EhIA3erKvDgJa1ZTD10cmVghNxYOOugzWY4RQiQF6Fna_tz5fNigMDfRsnd1z5zleNs0Yc52bmh89ECzWF4FpllkGge5dB0wpxrQqV_vlqqyoMPf68dDp6-KLJCmLKbppWpRJUlCAvuODmKEPmgnwnYCTTwwhwgPHJXVocrlv3xtO98rGmriOyyFVEqE5zaR9-Fv96KtKgbu6E5w3UsrdAScGJvSwU6Fscqx78XW1M6XC-RHsSQnHeajUTFfrm1ZIlaZKJbItRCZKpWlFTCvGBMriOFWbxeJ0Wiw2YRrHEbUmGPtIFkVxHE-sdBI1GbH2WeNFzsYsYtfJ5KoDY7m4GW9HJrKxFosiZmJmmNcukBkBJvnWnGHRNifGdbitkakJOBZQF0UNoh3YfYm-bwPlRIu3-TvryOvd1_kf6iz1C3z9Hf4AClYvY_ay9KgAAAAASUVORK5CYII.png"
+      },
+      "languages": [
+       "en"
+      ],
+      "regions": [
+       "US"
+      ]
+     },
+     "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CtkBL2dvdG8_dXJsPUNBRVNsZ0VCeENKRjEtRi1sYXBNSnJscXhkV1JLUUdiMExpRWNBa2dhTFVyRXhxV01NWG42d1k0Nk9yZUQ2cUhGUzdPNW54SGtQMWV5bWpWS3A2bWsyLV9VdDgzakRHOTlSQmVfTGhXMzFhb25EYWh0QVdVcEgxM3JMVGctbHA5b2FXbDJKSkFhdXFKTGRoSDJhODV4dUZwNzBfNV9EQmsxUEhXRVFfNHE1YzMwM0g3MVFubWNXODZsdXJsU1JidFlKYzNDaC1vTDZ3eHRvMBIEGgIIABqDBRIAGgAiACoAMgYIAxICdXM6AEIECAEQAEoAWgByAHoAgkDfBAgAEAAYACAAKgoKA2hvdxX1Yd0_KgkKAmRvFQAAAAAqCAoBaRUAAAAAKh0KBGNsaXAVl6CUPxoFY2xpcHMaA2N1dBoEdHJpbSoMCgVhdWRpbxXmDZBAKgsKBGZyb20VAAAAACoICgFhFQAAAAAqGAoHcG9kY2FzdBUUSadAGghwb2RjYXN0czLZAS9nb3RvP3VybD1DQUVTbGdFQnhDSkYxLUYtbGFwTUpybHF4ZFdSS1FHYjBMaUVjQWtnYUxVckV4cVdNTVhuNndZNDZPcmVENnFIRlM3TzVueEhrUDFleW1qVktwNm1rMi1fVXQ4M2pERzk5UkJlX0xoVzMxYW9uRGFodEFXVXBIMTNyTFRnLWxwOW9hV2wySkpBYXVxSkxkaEgyYTg1eHVGcDcwXzVfREJrMVBIV0VRXzRxNWMzMDNINzFRbm1jVzg2bHVybFNSYnRZSmMzQ2gtb0w2d3h0bzA6NldheSB0byBzbmlwIHNob3J0IDxiPnBvZGNhc3QgYXVkaW8gY2xpcHM8L2I-PyAtIFJlZGRpdEKxAUhlbGxvISBJIHdhcyB3b25kZXJpbmcgaWYgYW55IG9mIHlvdSB3ZXJlIGZhbWlsaWFyIHdpdGggYSB3YXkgKG1heWJlIGFuIGFwcCkgb2YgJnF1b3Q7cmlwcGluZyZxdW90OyBzaG9ydCA8Yj5jbGlwczwvYj4gZnJvbSA8Yj5wb2RjYXN0PC9iPiBlcGlzb2RlcyBzbyB0aGF0IEkgY291bGQgc2VuZCZuYnNwOy4uLkoEZnJvbUoCZG9KAWlKAWEiAhABSABYAGgA",
+     "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CtkBL2dvdG8_dXJsPUNBRVNsZ0VCeENKRjEtRi1sYXBNSnJscXhkV1JLUUdiMExpRWNBa2dhTFVyRXhxV01NWG42d1k0Nk9yZUQ2cUhGUzdPNW54SGtQMWV5bWpWS3A2bWsyLV9VdDgzakRHOTlSQmVfTGhXMzFhb25EYWh0QVdVcEgxM3JMVGctbHA5b2FXbDJKSkFhdXFKTGRoSDJhODV4dUZwNzBfNV9EQmsxUEhXRVFfNHE1YzMwM0g3MVFubWNXODZsdXJsU1JidFlKYzNDaC1vTDZ3eHRvMBIEGgIIABqDBRIAGgAiACoAMgYIAxICdXM6AEIECAEQAEoAWgByAHoAgkDfBAgAEAAYACAAKgoKA2hvdxX1Yd0_KgkKAmRvFQAAAAAqCAoBaRUAAAAAKh0KBGNsaXAVl6CUPxoFY2xpcHMaA2N1dBoEdHJpbSoMCgVhdWRpbxXmDZBAKgsKBGZyb20VAAAAACoICgFhFQAAAAAqGAoHcG9kY2FzdBUUSadAGghwb2RjYXN0czLZAS9nb3RvP3VybD1DQUVTbGdFQnhDSkYxLUYtbGFwTUpybHF4ZFdSS1FHYjBMaUVjQWtnYUxVckV4cVdNTVhuNndZNDZPcmVENnFIRlM3TzVueEhrUDFleW1qVktwNm1rMi1fVXQ4M2pERzk5UkJlX0xoVzMxYW9uRGFodEFXVXBIMTNyTFRnLWxwOW9hV2wySkpBYXVxSkxkaEgyYTg1eHVGcDcwXzVfREJrMVBIV0VRXzRxNWMzMDNINzFRbm1jVzg2bHVybFNSYnRZSmMzQ2gtb0w2d3h0bzA6NldheSB0byBzbmlwIHNob3J0IDxiPnBvZGNhc3QgYXVkaW8gY2xpcHM8L2I-PyAtIFJlZGRpdEKxAUhlbGxvISBJIHdhcyB3b25kZXJpbmcgaWYgYW55IG9mIHlvdSB3ZXJlIGZhbWlsaWFyIHdpdGggYSB3YXkgKG1heWJlIGFuIGFwcCkgb2YgJnF1b3Q7cmlwcGluZyZxdW90OyBzaG9ydCA8Yj5jbGlwczwvYj4gZnJvbSA8Yj5wb2RjYXN0PC9iPiBlcGlzb2RlcyBzbyB0aGF0IEkgY291bGQgc2VuZCZuYnNwOy4uLkoEZnJvbUoCZG9KAWlKAWEiAhABSABYAGgA",
+     "source": "Reddit · r/podcasts"
+    },
+    {
+     "position": 2,
+     "title": "4 methods for sharing audio clips from podcasts",
+     "link": "https://medium.com/@gwendolynhuot/for-a-closer-listen-4-methods-for-sharing-audio-clips-from-podcasts-d75e740f756c",
+     "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=CAESrwEBxCJF1zOwiwCpCFpvcqKksVGPJiTSqIDZPe0N2__LV56V3555_8ZEv7ycqBsrbkDTwsqIuugbv_K6c4zs5_PNBrcCNhZ2NznrZz8QegLPRZwb7ijgwI5OKG_RXg1mBHvPZQm8xJx_xmAUeyCTjl-cB_uNIzI9hZ5HvRDaZ9ztciJp997nMcjzqKDpFReyh30hc_E2DThQ77Jas-aj0AnF38FC_Jk7JmBzPKFE4koO&ved=2ahUKEwiTv8CtkZGYAxXlnGoFHRsJBH4QFnoECCsQAQ&uoh=1",
+     "displayed_link": "7 years ago",
+     "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAARVBMVEVHcEwAAAAAAAAAAAAAAAAAAABwcHCoqKifn58bGxt8fHzKysr___8rKyv5-fnW1tbp6emQkJCsrKxaWlq0tLTBwcE-Pj777dpoAAAABnRSTlMAS8D5_5mXKh4CAAAA3ElEQVR4AXzRUQ6EIAwEUNRZClgFQb3_UbfQEDUbd76qL5WMGGOGccJPpnEwkg9e8pE9vGYw4zuOZnrHyeBPFC055zw0wTkKN8TMzEHHZWWOuCMJJh03QXpgrlr0IzLmB-6L4KzHZ0Ub947-EF3q4rI3zByuzSLogDOiYeCICxGZVxmsYuR8x9DaJFQkL3UoX-iTvNg2xbPVvrB37ZgfeGr7_tl0Q_2HXjEjSe0HWnlWJGz1DEXEAsla2lyXcIj2K6O6Wvr1kQXCnL7DG9l4kwneBIY3aeJN1HizAwDOfRO3mlC3PQAAAABJRU5ErkJggg.png",
+     "snippet": "Use the audio editing application of your choice to trim/cut/crop the mp3. I used a free mp3 cutter app I found in the Android Store (I have a ...",
+     "snippet_highlighted_words": [
+      "Use the audio editing application of your choice"
+     ],
+     "sitelinks": {
+      "inline": [
+       {
+        "title": "Method 2: ListenNotes Clip...",
+        "link": "https://www.google.com/goto?url=CAEStAEBxCJF11L8DPkq0GPv2-JA0SYK6BJ9etR7naFlegwQ8gHN_R8d4HCDvrfHD5tCM8RO3O1zaqw6kmA0zxYsUc75WjVO6zl5tuA8tthHhb4KhRAlQGZlFD9DW8QoSoHdVVPpOPQOeqxAyCId-qmj7_ChWcFBy5XN2jM-eI9KZf4gKqCJjEw8gb5lSQnZIwhbq3fERvvySU8V2s108QWNgW5HQ6ZBU9XI4DakKHc01PXnUltv3y4&gsessionid=J3x_iaT0yLDa9YAWQ51CP3qUaAMJDYt2TN5wRomTCofoG_dl1A0yiw"
+       },
+       {
+        "title": "Method 3: Otter.ai Clip Sharing...",
+        "link": "https://www.google.com/goto?url=CAEStAEBxCJF1zDAMf3h8LD1g1eKpFMpdsV_RVuZnBzL4FfAI69QZbgwcLyqgNxTzJGNFitnVw9_U4SI-pWUxR_R8nJLTxs9KDO_C8ColqPYKkCXnxqum1nV4cN8fDuwhkp9XyF48tfUVdkVUS4HR5UMkHAfvv_jsN679FLw6DVMQTsBYuy_AEV4L-EC_bOeviFjkv6MERTBjalm4Ble5RaGVvHMjF1KaSzQvWqDdpoovDES5TH4U9w&gsessionid=J3x_iaT0yLDa9YAWQ51CP3qUaAMJDYt2TN5wRomTCofoG_dl1A0yiw"
+       }
+      ]
+     },
+     "about_this_result": {
+      "source": {
+       "description": "Use the audio editing application of your choice to trim/cut/crop the mp3. I used a free mp3 cutter app I found in the Android Store (I have a ...",
+       "source_info_link": "https://medium.com/@gwendolynhuot/for-a-closer-listen-4-methods-for-sharing-audio-clips-from-podcasts-d75e740f756c",
+       "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAARVBMVEVHcEwAAAAAAAAAAAAAAAAAAABwcHCoqKifn58bGxt8fHzKysr___8rKyv5-fnW1tbp6emQkJCsrKxaWlq0tLTBwcE-Pj777dpoAAAABnRSTlMAS8D5_5mXKh4CAAAA3ElEQVR4AXzRUQ6EIAwEUNRZClgFQb3_UbfQEDUbd76qL5WMGGOGccJPpnEwkg9e8pE9vGYw4zuOZnrHyeBPFC055zw0wTkKN8TMzEHHZWWOuCMJJh03QXpgrlr0IzLmB-6L4KzHZ0Ub947-EF3q4rI3zByuzSLogDOiYeCICxGZVxmsYuR8x9DaJFQkL3UoX-iTvNg2xbPVvrB37ZgfeGr7_tl0Q_2HXjEjSe0HWnlWJGz1DEXEAsla2lyXcIj2K6O6Wvr1kQXCnL7DG9l4kwneBIY3aeJN1HizAwDOfRO3mlC3PQAAAABJRU5ErkJggg.png"
+      },
+      "languages": [
+       "en"
+      ],
+      "regions": [
+       "US"
+      ]
+     },
+     "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CvoBL2dvdG8_dXJsPUNBRVNyd0VCeENKRjF6ZFpFb0d4Qkd4NU5WVDF4RHNzN0RsMGVJX2VUa3dZdTJ1bnVYUTZuU2VCMFAzbFV1VmJXQ2YzWGVFeVNVM3hLZjgwSjUzZ2wzbW1MTkJyODlnMUU5Tk11ZjFLV2dsR1AxZUNIMlh6dWhGYU9DaG9IRzM4ZTk3OS1sVjlpLWhTUVBjYVhRNm5WSGE3S3dZRW45Qkk5dmUxSE1kdm50bzVZUWZUNDBnb2NzY0t4UzhtVXVWdDFPS2pHaVBKeWxzdi02S1dWRFpkanB0ZzFtV2NCTUQwbGlZLW0tNU1rdkdnNjZ5cxIEGgIIABqhBRIAGgAiACoAMgYIAxICdXM6AEIECAEQAEoAWgByAHoAgkD9BAgAEAAYACAAKgoKA2hvdxXYOVk_KgkKAmRvFQAAAAAqCAoBaRUAAAAAKh0KBGNsaXAVl40PQBoFY2xpcHMaA2N1dBoEdHJpbSoMCgVhdWRpbxWTZTxAKgsKBGZyb20VAAAAACoICgFhFQAAAAAqGAoHcG9kY2FzdBUOlxJAGghwb2RjYXN0czL6AS9nb3RvP3VybD1DQUVTcndFQnhDSkYxemRaRW9HeEJHeDVOVlQxeERzczdEbDBlSV9lVGt3WXUydW51WFE2blNlQjBQM2xVdVZiV0NmM1hlRXlTVTN4S2Y4MEo1M2dsM21tTE5Ccjg5ZzFFOU5NdWYxS1dnbEdQMWVDSDJYenVoRmFPQ2hvSEczOGU5NzktbFY5aS1oU1FQY2FYUTZuVkhhN0t3WUVuOUJJOXZlMUhNZHZudG81WVFmVDQwZ29jc2NLeFM4bVV1VnQxT0tqR2lQSnlsc3YtNktXVkRaZGpwdGcxbVdjQk1EMGxpWS1tLTVNa3ZHZzY2eXM6RjQgbWV0aG9kcyBmb3Igc2hhcmluZyA8Yj5hdWRpbyBjbGlwczwvYj4gZnJvbSA8Yj5wb2RjYXN0czwvYj4gLSBNZWRpdW1CngE8Yj5Vc2UgdGhlIGF1ZGlvIGVkaXRpbmcgYXBwbGljYXRpb24gb2YgeW91ciBjaG9pY2U8L2I-IHRvIHRyaW0vY3V0L2Nyb3AgdGhlIG1wMy4gSSB1c2VkIGEgZnJlZSBtcDMgY3V0dGVyIGFwcCBJIGZvdW5kIGluIHRoZSBBbmRyb2lkIFN0b3JlIChJIGhhdmUgYSZuYnNwOy4uLkoBYUoBaUoCZG9KBGZyb20iAhABSABYAGgA",
+     "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CvoBL2dvdG8_dXJsPUNBRVNyd0VCeENKRjF6ZFpFb0d4Qkd4NU5WVDF4RHNzN0RsMGVJX2VUa3dZdTJ1bnVYUTZuU2VCMFAzbFV1VmJXQ2YzWGVFeVNVM3hLZjgwSjUzZ2wzbW1MTkJyODlnMUU5Tk11ZjFLV2dsR1AxZUNIMlh6dWhGYU9DaG9IRzM4ZTk3OS1sVjlpLWhTUVBjYVhRNm5WSGE3S3dZRW45Qkk5dmUxSE1kdm50bzVZUWZUNDBnb2NzY0t4UzhtVXVWdDFPS2pHaVBKeWxzdi02S1dWRFpkanB0ZzFtV2NCTUQwbGlZLW0tNU1rdkdnNjZ5cxIEGgIIABqhBRIAGgAiACoAMgYIAxICdXM6AEIECAEQAEoAWgByAHoAgkD9BAgAEAAYACAAKgoKA2hvdxXYOVk_KgkKAmRvFQAAAAAqCAoBaRUAAAAAKh0KBGNsaXAVl40PQBoFY2xpcHMaA2N1dBoEdHJpbSoMCgVhdWRpbxWTZTxAKgsKBGZyb20VAAAAACoICgFhFQAAAAAqGAoHcG9kY2FzdBUOlxJAGghwb2RjYXN0czL6AS9nb3RvP3VybD1DQUVTcndFQnhDSkYxemRaRW9HeEJHeDVOVlQxeERzczdEbDBlSV9lVGt3WXUydW51WFE2blNlQjBQM2xVdVZiV0NmM1hlRXlTVTN4S2Y4MEo1M2dsM21tTE5Ccjg5ZzFFOU5NdWYxS1dnbEdQMWVDSDJYenVoRmFPQ2hvSEczOGU5NzktbFY5aS1oU1FQY2FYUTZuVkhhN0t3WUVuOUJJOXZlMUhNZHZudG81WVFmVDQwZ29jc2NLeFM4bVV1VnQxT0tqR2lQSnlsc3YtNktXVkRaZGpwdGcxbVdjQk1EMGxpWS1tLTVNa3ZHZzY2eXM6RjQgbWV0aG9kcyBmb3Igc2hhcmluZyA8Yj5hdWRpbyBjbGlwczwvYj4gZnJvbSA8Yj5wb2RjYXN0czwvYj4gLSBNZWRpdW1CngE8Yj5Vc2UgdGhlIGF1ZGlvIGVkaXRpbmcgYXBwbGljYXRpb24gb2YgeW91ciBjaG9pY2U8L2I-IHRvIHRyaW0vY3V0L2Nyb3AgdGhlIG1wMy4gSSB1c2VkIGEgZnJlZSBtcDMgY3V0dGVyIGFwcCBJIGZvdW5kIGluIHRoZSBBbmRyb2lkIFN0b3JlIChJIGhhdmUgYSZuYnNwOy4uLkoBYUoBaUoCZG9KBGZyb20iAhABSABYAGgA",
+     "source": "Medium · Wendy Huot",
+     "read_more_link": "https://www.google.com/goto?url=CAESiAIBxCJF1wo7Ux955NzMDJNSvuBK_HukuDORZIsXdnLh46DGOW5-mTazFV6KbPf-SmoWY2fKYEMgZ8wiSQrRWNTUznYGZhQnHt5lWjvG4NoYz-rt1Fp_B3eCdfvvS3mi5yauWTVB9gwmDuJ4hWES7zvt6Qr6-05EfNK9qtbOGypPZ9p9KJEMNlYjqLZBHmJEeMWrXNOtBrCQNhEQA41B9vMqM2dxivxLRT2JKAMBQzG7mXSzY2O6v_HN1v_NqGtjSxWw4ebMICbTx-h20oeP3e0yHRezvB7hcx-gfjvajfFq9bPMIZC4yY4qqoZVWVE0R3Fvpk46shYHmXpIvf9DJcj5LNCKFSz6VhE&gsessionid=J3x_iaT0yLDa9YAWQ51CP3qUaAMJDYt2TN5wRomTCofoG_dl1A0yiw"
+    },
+    {
+     "position": 3,
+     "title": "Podcast Clips Make Your Favorite Moments Easier to Save ...",
+     "link": "https://newsroom.spotify.com/2026-05-27/podcast-clips-save-share-moments/",
+     "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=CAEShgEBxCJF18KBT82PUZUqwws8bTz62dYj2VDvnylvT7iRwWkWNyH3i8hlYzZ1KSHttaFdFnOL2kL1Yc4rYBdLTZ62OmstPHyBS6EaL-wcK9YTwsz4PHLIi7EmTdYWLaqPjZwiboTlwsi6RGLRJlqBgNxeJGkolOHQhGypILDFlFLH-TX5AFi9OQ&ved=2ahUKEwiTv8CtkZGYAxXlnGoFHRsJBH4QFnoECCUQAQ&uoh=1",
+     "displayed_link": "https://newsroom.spotify.com › podcast-clips-save-share-...",
+     "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAACk0lEQVR4Ac1XA7BcQRA8G7GtQuwUYqcY27Zt27ZVjI1ibBRi23bSHb5s3j3l8K6q_79b9MzO9szuWvR8XA5HroDX2y5ZKDQf2JkqadLDBL8Dc9nHMZZofqxWqwvEbWDodJrkyb9qAcdyDuf-l3GQ1ADZdZIaAeeSw8iqfcnD4eUkiQbIRU5Nxh12exJ4fpATowlyklt15aLxaDuhGIlohl1pOyIKjgPiAdr6J9VU1H47ZZIkB5HrG4HlEqwHdqP_PPBWT3b8laLMWWHQ_bDfP9LrdpeDcEIaM8eGIpTN5_HUSRIMzoaRiypRaPN7slhkYLhCNIqY2-ksAGdmgvO1XLH6XV7FTqyi2i8Su83mw5hC8LgO0AkYAgz_iV5ACzhcCWOyMApyjoAjCRyZDO7PUju0zfC3kwnRU-ztYuz7YXz_qENgz6HynUGfrxe3Q3QEnAuFbWjHxvmxUjsWsB_RqSJxYLW0nwcYG3cqqPUkQjcVnjbBikoAGYAkEuTAPpeioDBuLsafj-DIQUZGbKdtCvCw3CSEsZMR4VELyKB-4L2sIR0PR3QAq6r3U0AerLIExQYMgNdTgekwMh6_-wB1YDQPBOgQ05IcSo7QttIWvGXo-F-HADcigxoxc4TzRbYm0HasRPgUERoOR0KMTCRtUIRiGop4ilVtBdlYSb4XAQoAhfgb7a0gwOkwclzMc-Ah2q8qVMN2YiGS4rlQhrXcJdLB2T4welNLpGhbLMVSfMR-NoCXjbBCCm8r2s4Ct4GnwF3gPNo3M9yIRimG-9fhhizqhv73SvdGpcPIKG7DmUEsveRl7ms6jMTjOAp4CONrqQml49gEFxITXMlMcCk107XcFA8TUzzNTPM4VXiez43W8_wbsfYi68E-OToAAAAASUVORK5CYII.png",
+     "date": "May 27, 2026",
+     "snippet": "While listening, tap the scissor icon in the Now Playing view to capture the moment you want to keep. Trim it to fit, then hit Save or Share.",
+     "snippet_highlighted_words": [
+      "While listening, tap the scissor icon in the Now Playing view"
+     ],
+     "about_this_result": {
+      "source": {
+       "description": "While listening, tap the scissor icon in the Now Playing view to capture the moment you want to keep. Trim it to fit, then hit Save or Share.",
+       "source_info_link": "https://newsroom.spotify.com/2026-05-27/podcast-clips-save-share-moments/",
+       "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAACk0lEQVR4Ac1XA7BcQRA8G7GtQuwUYqcY27Zt27ZVjI1ibBRi23bSHb5s3j3l8K6q_79b9MzO9szuWvR8XA5HroDX2y5ZKDQf2JkqadLDBL8Dc9nHMZZofqxWqwvEbWDodJrkyb9qAcdyDuf-l3GQ1ADZdZIaAeeSw8iqfcnD4eUkiQbIRU5Nxh12exJ4fpATowlyklt15aLxaDuhGIlohl1pOyIKjgPiAdr6J9VU1H47ZZIkB5HrG4HlEqwHdqP_PPBWT3b8laLMWWHQ_bDfP9LrdpeDcEIaM8eGIpTN5_HUSRIMzoaRiypRaPN7slhkYLhCNIqY2-ksAGdmgvO1XLH6XV7FTqyi2i8Su83mw5hC8LgO0AkYAgz_iV5ACzhcCWOyMApyjoAjCRyZDO7PUju0zfC3kwnRU-ztYuz7YXz_qENgz6HynUGfrxe3Q3QEnAuFbWjHxvmxUjsWsB_RqSJxYLW0nwcYG3cqqPUkQjcVnjbBikoAGYAkEuTAPpeioDBuLsafj-DIQUZGbKdtCvCw3CSEsZMR4VELyKB-4L2sIR0PR3QAq6r3U0AerLIExQYMgNdTgekwMh6_-wB1YDQPBOgQ05IcSo7QttIWvGXo-F-HADcigxoxc4TzRbYm0HasRPgUERoOR0KMTCRtUIRiGop4ilVtBdlYSb4XAQoAhfgb7a0gwOkwclzMc-Ah2q8qVMN2YiGS4rlQhrXcJdLB2T4welNLpGhbLMVSfMR-NoCXjbBCCm8r2s4Ct4GnwF3gPNo3M9yIRimG-9fhhizqhv73SvdGpcPIKG7DmUEsveRl7ms6jMTjOAp4CONrqQml49gEFxITXMlMcCk107XcFA8TUzzNTPM4VXiez43W8_wbsfYi68E-OToAAAAASUVORK5CYII.png"
+      },
+      "languages": [
+       "en"
+      ],
+      "regions": [
+       "US"
+      ]
+     },
+     "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CsQBL2dvdG8_dXJsPUNBRVNoZ0VCeENKRjExeVlWUjZDNEF6ak5HaWNIZ2dDUGxaVmQxWWh2M29ZWXZHbmRKNXVZeko2MEVBblFGLVFzempaV2lHN0E2bUJHdE1KanVYUkRCOVhYcFpXd2xzVi1aZkJtR3lfYU9iaW5TM2pjQmJwRWU4bjJkb2lQSi0zdjkzekwxdl9qQVNaeHNFWC1fQTVWeXV5ZGthekJNX2NpNGhzTHlSazhZWHg3MmlYZExMWm91NktsdxIEGgIIABrfBBICCAEaACIAKgAyBggDEgJ1czoAQgQIARAASgBaAHIAegCCQLkECAAQABgAIAAqCgoDaG93FT7TCT8qCQoCZG8VAAAAACoICgFpFQAAAAAqHQoEY2xpcBXCAu0-GgVjbGlwcxoDY3V0GgR0cmltKgwKBWF1ZGlvFdnwoj0qCwoEZnJvbRUAAAAAKggKAWEVAAAAACoYCgdwb2RjYXN0FWiNYEAaCHBvZGNhc3RzMsQBL2dvdG8_dXJsPUNBRVNoZ0VCeENKRjExeVlWUjZDNEF6ak5HaWNIZ2dDUGxaVmQxWWh2M29ZWXZHbmRKNXVZeko2MEVBblFGLVFzempaV2lHN0E2bUJHdE1KanVYUkRCOVhYcFpXd2xzVi1aZkJtR3lfYU9iaW5TM2pjQmJwRWU4bjJkb2lQSi0zdjkzekwxdl9qQVNaeHNFWC1fQTVWeXV5ZGthekJNX2NpNGhzTHlSazhZWHg3MmlYZExMWm91NktsdzpCPGI-UG9kY2FzdCBDbGlwczwvYj4gTWFrZSBZb3VyIEZhdm9yaXRlIE1vbWVudHMgRWFzaWVyIHRvIFNhdmUgLi4uQpQBPGI-V2hpbGUgbGlzdGVuaW5nLCB0YXAgdGhlIHNjaXNzb3IgaWNvbiBpbiB0aGUgTm93IFBsYXlpbmcgdmlldzwvYj4gdG8gY2FwdHVyZSB0aGUgbW9tZW50IHlvdSB3YW50IHRvIGtlZXAuIFRyaW0gaXQgdG8gZml0LCB0aGVuIGhpdCBTYXZlIG9yIFNoYXJlLkoEZnJvbUoCZG9KAWlKAWEiAhABSABYAGgA",
+     "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CsQBL2dvdG8_dXJsPUNBRVNoZ0VCeENKRjExeVlWUjZDNEF6ak5HaWNIZ2dDUGxaVmQxWWh2M29ZWXZHbmRKNXVZeko2MEVBblFGLVFzempaV2lHN0E2bUJHdE1KanVYUkRCOVhYcFpXd2xzVi1aZkJtR3lfYU9iaW5TM2pjQmJwRWU4bjJkb2lQSi0zdjkzekwxdl9qQVNaeHNFWC1fQTVWeXV5ZGthekJNX2NpNGhzTHlSazhZWHg3MmlYZExMWm91NktsdxIEGgIIABrfBBICCAEaACIAKgAyBggDEgJ1czoAQgQIARAASgBaAHIAegCCQLkECAAQABgAIAAqCgoDaG93FT7TCT8qCQoCZG8VAAAAACoICgFpFQAAAAAqHQoEY2xpcBXCAu0-GgVjbGlwcxoDY3V0GgR0cmltKgwKBWF1ZGlvFdnwoj0qCwoEZnJvbRUAAAAAKggKAWEVAAAAACoYCgdwb2RjYXN0FWiNYEAaCHBvZGNhc3RzMsQBL2dvdG8_dXJsPUNBRVNoZ0VCeENKRjExeVlWUjZDNEF6ak5HaWNIZ2dDUGxaVmQxWWh2M29ZWXZHbmRKNXVZeko2MEVBblFGLVFzempaV2lHN0E2bUJHdE1KanVYUkRCOVhYcFpXd2xzVi1aZkJtR3lfYU9iaW5TM2pjQmJwRWU4bjJkb2lQSi0zdjkzekwxdl9qQVNaeHNFWC1fQTVWeXV5ZGthekJNX2NpNGhzTHlSazhZWHg3MmlYZExMWm91NktsdzpCPGI-UG9kY2FzdCBDbGlwczwvYj4gTWFrZSBZb3VyIEZhdm9yaXRlIE1vbWVudHMgRWFzaWVyIHRvIFNhdmUgLi4uQpQBPGI-V2hpbGUgbGlzdGVuaW5nLCB0YXAgdGhlIHNjaXNzb3IgaWNvbiBpbiB0aGUgTm93IFBsYXlpbmcgdmlldzwvYj4gdG8gY2FwdHVyZSB0aGUgbW9tZW50IHlvdSB3YW50IHRvIGtlZXAuIFRyaW0gaXQgdG8gZml0LCB0aGVuIGhpdCBTYXZlIG9yIFNoYXJlLkoEZnJvbUoCZG9KAWlKAWEiAhABSABYAGgA",
+     "source": "Spotify",
+     "read_more_link": "https://www.google.com/goto?url=CAES2gEBxCJF1z9L2sKxQyh3jUQME8ygIxd8Xq9OWjwC9nzT7_NJM2zg8vT9bRA9KNo1VAfekBWqhhhk4OXw-tFXqBoS80w8QzsvUqvnL0czHL46B5uutcWptbL4bVl5BiIUSUOqjAXBxmJcG20QUmV4_96K5qjJf66nvFjELD_VJ2xrXLx-oG58koPpCSv-_kLsdWmzybtkhke2iJfAoPlHn4rJaPP1lqJcHyB6SP9zt807aulGL3_d6BqCr66FHxAtQ9CMMavK8FzqTnypUsejN-NgjMtSG1kcT3XwcQ&gsessionid=J3x_iaT0yLDa9YAWQ51CP3qUaAMJDYt2TN5wRomTCofoG_dl1A0yiw"
+    },
+    {
+     "position": 4,
+     "title": "AI Podcast Clips Maker",
+     "link": "https://www.google.com/goto?url=CAESZwHEIkXX-UqyBinn0JbM0ohigIyYnCwkUYau1om6h602C2YfYz8ugkrDu0nC4rGNUdONwjmdSDq_kBMSjCJbRA6dLA8cQM3OpHzj5ll9CcgsQoQabggvG9oGdI_HtZ9bqW4-eXZq46Y",
+     "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=CAESZwHEIkXXrsq_YxoSiVKVUtqd9-Vi7N9GJ2ktsM17aZ_BBt0y4BByoW5ELPcu3QfV2TPIlW2hM6LDzYUh6JyWTDPg89TCdFCobV7QXvsy3TysNm3WvDjN04qgXDW1_B7DnzjnpuJgJJ8&ved=2ahUKEwiTv8CtkZGYAxXlnGoFHRsJBH4QFnoECCMQAQ&uoh=1",
+     "displayed_link": "https://podsqueeze.com › podcast-clip-maker",
+     "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAV1BMVEVHcExiN9ZjONpjOdpkOdtkOttjONdkOdtkOtpkOdtkOdpjON1eNN9sQdGWaqSDV7lkOdtcMcvsvy39yxf_zRL_1wCoepG5in3gsUviskLQn19YLuXCk3ZKMhzWAAAAEnRSTlMAHlOgvmo79__oh_______1AmP0JjbAAAA7ElEQVR4AXWSBRIDIRAEF_ec-_3_mxEWko11yUkjQzHwhHEhpRRKwxdcGmtsxikGFCYsxXHiNM4hiJf7VMQy-wuPUj7eQ6yEYnNqlV_TpdJElG13l22e2A-VsVpe0gQ7PeU0FykBfH6Jy7oV9hRQug6kRXtUcB5GctbStDQxhzJxXim4rUKJgQg5scJl61Eqaw7FQaJMF4p9OKPBk7SxUo-i0TXLsszp62LaHGgYx3FaDir1XXJM-5AnlbKDOyIve57n-7JYJOZKoBiIU38rREvE2k-H85DOW0r7UWwtXDGmVR180mnlhfCc1P0GG5Qbfdf-VloAAAAASUVORK5CYII.png",
+     "snippet": "Podsqueeze AI automatically transcribes your podcast and repurposes your audio/video into multiple content pieces including blog post, newsletter, tweets, quote ...",
+     "snippet_highlighted_words": [
+      "automatically transcribes your podcast"
+     ],
+     "about_this_result": {
+      "source": {
+       "description": "Podsqueeze AI automatically transcribes your podcast and repurposes your audio/video into multiple content pieces including blog post, newsletter, tweets, quote ...",
+       "source_info_link": "https://www.google.com/goto?url=CAESZwHEIkXX-UqyBinn0JbM0ohigIyYnCwkUYau1om6h602C2YfYz8ugkrDu0nC4rGNUdONwjmdSDq_kBMSjCJbRA6dLA8cQM3OpHzj5ll9CcgsQoQabggvG9oGdI_HtZ9bqW4-eXZq46Y",
+       "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAV1BMVEVHcExiN9ZjONpjOdpkOdtkOttjONdkOdtkOtpkOdtkOdpjON1eNN9sQdGWaqSDV7lkOdtcMcvsvy39yxf_zRL_1wCoepG5in3gsUviskLQn19YLuXCk3ZKMhzWAAAAEnRSTlMAHlOgvmo79__oh_______1AmP0JjbAAAA7ElEQVR4AXWSBRIDIRAEF_ec-_3_mxEWko11yUkjQzHwhHEhpRRKwxdcGmtsxikGFCYsxXHiNM4hiJf7VMQy-wuPUj7eQ6yEYnNqlV_TpdJElG13l22e2A-VsVpe0gQ7PeU0FykBfH6Jy7oV9hRQug6kRXtUcB5GctbStDQxhzJxXim4rUKJgQg5scJl61Eqaw7FQaJMF4p9OKPBk7SxUo-i0TXLsszp62LaHGgYx3FaDir1XXJM-5AnlbKDOyIve57n-7JYJOZKoBiIU38rREvE2k-H85DOW0r7UWwtXDGmVR180mnlhfCc1P0GG5Qbfdf-VloAAAAASUVORK5CYII.png"
+      },
+      "languages": [
+       "en"
+      ],
+      "regions": [
+       "US"
+      ]
+     },
+     "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CpkBL2dvdG8_dXJsPUNBRVNad0hFSWtYWC1VcXlCaW5uMEpiTTBvaGlnSXlZbkN3a1VZYXUxb202aDYwMkMyWWZZejh1Z2tyRHUwbkM0ckdOVWRPTndqbWRTRHFfa0JNU2pDSmJSQTZkTEE4Y1FNM09wSHpqNWxsOUNjZ3NRb1FhYmdndkc5b0dkSV9IdFo5YnFXNC1lWFpxNDZZEgQaAggAGrgEEgIIABoAIgAqADIGCAMSAnVzOgBCBAgBEABKAFoAcgB6AIJAkgQIABAAGAAgACoKCgNob3cVAFOdPyoJCgJkbxUAAAAAKggKAWkVAAAAACodCgRjbGlwFV0FFEAaBWNsaXBzGgNjdXQaBHRyaW0qDAoFYXVkaW8V9XYXQCoLCgRmcm9tFQAAAAAqCAoBYRUAAAAAKhgKB3BvZGNhc3QVh23PQBoIcG9kY2FzdHMymQEvZ290bz91cmw9Q0FFU1p3SEVJa1hYLVVxeUJpbm4wSmJNMG9oaWdJeVluQ3drVVlhdTFvbTZoNjAyQzJZZll6OHVna3JEdTBuQzRyR05VZE9Od2ptZFNEcV9rQk1TakNKYlJBNmRMQThjUU0zT3BIemo1bGw5Q2Nnc1FvUWFiZ2d2RzlvR2RJX0h0WjlicVc0LWVYWnE0Nlk6KkFJIDxiPlBvZGNhc3QgQ2xpcHM8L2I-IE1ha2VyIC0gUG9kc3F1ZWV6ZUKwAVBvZHNxdWVlemUgQUkgPGI-YXV0b21hdGljYWxseSB0cmFuc2NyaWJlcyB5b3VyIHBvZGNhc3Q8L2I-IGFuZCByZXB1cnBvc2VzIHlvdXIgYXVkaW8vdmlkZW8gaW50byBtdWx0aXBsZSBjb250ZW50IHBpZWNlcyBpbmNsdWRpbmcgYmxvZyBwb3N0LCBuZXdzbGV0dGVyLCB0d2VldHMsIHF1b3RlJm5ic3A7Li4uSgFhSgFpSgJkb0oEZnJvbSICEAFIAFgAaAA",
+     "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CpkBL2dvdG8_dXJsPUNBRVNad0hFSWtYWC1VcXlCaW5uMEpiTTBvaGlnSXlZbkN3a1VZYXUxb202aDYwMkMyWWZZejh1Z2tyRHUwbkM0ckdOVWRPTndqbWRTRHFfa0JNU2pDSmJSQTZkTEE4Y1FNM09wSHpqNWxsOUNjZ3NRb1FhYmdndkc5b0dkSV9IdFo5YnFXNC1lWFpxNDZZEgQaAggAGrgEEgIIABoAIgAqADIGCAMSAnVzOgBCBAgBEABKAFoAcgB6AIJAkgQIABAAGAAgACoKCgNob3cVAFOdPyoJCgJkbxUAAAAAKggKAWkVAAAAACodCgRjbGlwFV0FFEAaBWNsaXBzGgNjdXQaBHRyaW0qDAoFYXVkaW8V9XYXQCoLCgRmcm9tFQAAAAAqCAoBYRUAAAAAKhgKB3BvZGNhc3QVh23PQBoIcG9kY2FzdHMymQEvZ290bz91cmw9Q0FFU1p3SEVJa1hYLVVxeUJpbm4wSmJNMG9oaWdJeVluQ3drVVlhdTFvbTZoNjAyQzJZZll6OHVna3JEdTBuQzRyR05VZE9Od2ptZFNEcV9rQk1TakNKYlJBNmRMQThjUU0zT3BIemo1bGw5Q2Nnc1FvUWFiZ2d2RzlvR2RJX0h0WjlicVc0LWVYWnE0Nlk6KkFJIDxiPlBvZGNhc3QgQ2xpcHM8L2I-IE1ha2VyIC0gUG9kc3F1ZWV6ZUKwAVBvZHNxdWVlemUgQUkgPGI-YXV0b21hdGljYWxseSB0cmFuc2NyaWJlcyB5b3VyIHBvZGNhc3Q8L2I-IGFuZCByZXB1cnBvc2VzIHlvdXIgYXVkaW8vdmlkZW8gaW50byBtdWx0aXBsZSBjb250ZW50IHBpZWNlcyBpbmNsdWRpbmcgYmxvZyBwb3N0LCBuZXdzbGV0dGVyLCB0d2VldHMsIHF1b3RlJm5ic3A7Li4uSgFhSgFpSgJkb0oEZnJvbSICEAFIAFgAaAA",
+     "source": "Podsqueeze",
+     "read_more_link": "https://www.google.com/goto?url=CAES1AEBxCJF1y6ffNJ6RLXzcbXwNgpU9TV1trr0xo9GUINobxBZZMKSourt4gP8-E7-j69GCuLMteB9u-ktiGnwF-pmdP6sg-baSZqYWnpWn-aWtUy77g_aDXl033AMYx2rf-Yz9nWKmOvuaJp2Hm7IkKh5Uixk1aOs6pEJMPs0FlQ2rvjw7nEuCzybSeXG-enV7gRbd_d9aWaxSRdM_my6Se2eCamx1kCLwOLy5jW3590IXucgyr9mqeF9f7-fvA7cfWfenS0YCpgdfK7ubRuKlYJf0gslEg&gsessionid=J3x_iaT0yLDa9YAWQ51CP3qUaAMJDYt2TN5wRomTCofoG_dl1A0yiw"
+    },
+    {
+     "position": 5,
+     "title": "What's an easy way to strip audio from edited podcast ...",
+     "link": "https://www.google.com/goto?url=CAESgQEBxCJF13q24qGE-q-Q3qbMUYZ_XpgBgHYreruH_9M3od4NNq6EmpKDIZFzjlDCRwaPDvz2W-UCqiQtczIhgRkAKkPsY2hYG1UHTIstfheMbtaBN6phObFJnlQNYYxp8ENsdFwmKrvoceJoA9yxKv7em7H63a8YnZS007oI-90HY8c",
+     "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=CAESgQEBxCJF1-1NOKa2C40QPrdOEAmkHnzuzWddwiMFQ0uxzp61cmDIY49Aqg5z9oPUH6EQJFokIsuS-nBl1NYKKJC2zQfsIY0bGO4phdTkNNrf4ye7sn92xJJGE6Z97AEFaVNzllVRBhqwq9bYk8nL4lr6QTLDfytyqrG5Uqci8itJ9bY&ved=2ahUKEwiTv8CtkZGYAxXlnGoFHRsJBH4QFnoECDMQAQ&uoh=1",
+     "displayed_link": "10+ comments",
+     "date": "1 year ago",
+     "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAXVBMVEVHcEwHZv8HaP8IZ_8IZ_8IZv8IaP8IZ_8HZv8Haf8IZ_8IaP8IZ_8AXv8AV_8AYv-SqP_P1__m6__e5f9wlP____-tvP9jiv82c_8IZ_8Iaf-fsf________8AW_-wrobhAAAAH3RSTlMAM4bC6v1h7v8Z3UL_______7_________wRiFwenBhp_Z0gAAAOhJREFUeAFtk0UWwzAMBWWHFHOZe_9bBn9Nr7Mdg5AiQjZt17WNFFTTDxwZ-kKNigvUmJw2XGF0dByx1jlnPTPDjiYqDofj8XQ4L9bsL6vozpedq13_3eJk4G-XXPIac8zBHUs5EIl48Q4Tws3ziiAZ5f7j3Vq7O5b0iOGE1Z0cRxpqS3mwSbbU4VHndukW8GwHiQ_BzUO2KceIw7MIqJBHyIZk_WwKSv6KcD_frlsqt_P5joBELJ-3iNZD8YDC_82zz1pWS5U1u5bmmY1JLdMQmVoaOIxmIdVYDXWUxVAD8Xp_FvnN1mEG0f0e5ixC4ikAAAAASUVORK5CYII.png",
+     "snippet": "Is there an easy way (or app) that would take your edited podcast video, strip the audio from it to then put onto the audio podcast platforms in one ...",
+     "sitelinks": {
+      "list": [
+       {
+        "title": "Can you extract audio from a video for a podcast? - Facebook",
+        "link": "https://www.google.com/goto?url=CAESiAEBxCJF1zN-8TkwWGrcHUMZtHiIPuW03ep7kGeShuxCgHaWXs1xwae7mK_zEz27QSBBI0hUqjl12jIm14uR9jX6HvGp4IL3UpMYTwOvEmnUUgzRvMWlWX3biLeMOUvD9ISnbXOxQeg4RVgfjWnLSuqID_m4D5srfHPFY4_AXOkkRiANcG4l-PGy&gsessionid=J3x_iaT0yLDa9YAWQ51CP3qUaAMJDYt2TN5wRomTCofoG_dl1A0yiw",
+        "date": "Aug 30, 2020"
+       },
+       {
+        "title": "Easiest way to extract clips from Zoom podcast recordings?",
+        "link": "https://www.google.com/goto?url=CAESiAEBxCJF15_Q3zVCUi2gG1AZTe5GsiWycyRMVNGMtcKD7gPZPIhwk6vdv49IMbQRs1mT-QmwuWc-svLhGNMVUprXxny__l1uBuWR5eIprEVeYwf_YjsW9nomg8h4di5loK7s6AJnsWXPoxS08zAOmLvnWjJJB7rpoX9_zRe0k3vSosS1_uUONL7R&gsessionid=J3x_iaT0yLDa9YAWQ51CP3qUaAMJDYt2TN5wRomTCofoG_dl1A0yiw",
+        "date": "Jun 9, 2023"
+       }
+      ]
+     },
+     "about_this_result": {
+      "source": {
+       "description": "To separate audio from video for podcasting, you can use a video editor like Shotcut or Descript. One method is to hold down the option key, ...",
+       "source_info_link": "https://www.google.com/goto?url=CAESgQEBxCJF13q24qGE-q-Q3qbMUYZ_XpgBgHYreruH_9M3od4NNq6EmpKDIZFzjlDCRwaPDvz2W-UCqiQtczIhgRkAKkPsY2hYG1UHTIstfheMbtaBN6phObFJnlQNYYxp8ENsdFwmKrvoceJoA9yxKv7em7H63a8YnZS007oI-90HY8c",
+       "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAXVBMVEVHcEwHZv8HaP8IZ_8IZ_8IZv8IaP8IZ_8HZv8Haf8IZ_8IaP8IZ_8AXv8AV_8AYv-SqP_P1__m6__e5f9wlP____-tvP9jiv82c_8IZ_8Iaf-fsf________8AW_-wrobhAAAAH3RSTlMAM4bC6v1h7v8Z3UL_______7_________wRiFwenBhp_Z0gAAAOhJREFUeAFtk0UWwzAMBWWHFHOZe_9bBn9Nr7Mdg5AiQjZt17WNFFTTDxwZ-kKNigvUmJw2XGF0dByx1jlnPTPDjiYqDofj8XQ4L9bsL6vozpedq13_3eJk4G-XXPIac8zBHUs5EIl48Q4Tws3ziiAZ5f7j3Vq7O5b0iOGE1Z0cRxpqS3mwSbbU4VHndukW8GwHiQ_BzUO2KceIw7MIqJBHyIZk_WwKSv6KcD_frlsqt_P5joBELJ-3iNZD8YDC_82zz1pWS5U1u5bmmY1JLdMQmVoaOIxmIdVYDXWUxVAD8Xp_FvnN1mEG0f0e5ixC4ikAAAAASUVORK5CYII.png"
+      },
+      "languages": [
+       "en"
+      ],
+      "regions": [
+       "US"
+      ]
+     },
+     "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=Cr0BL2dvdG8_dXJsPUNBRVNnUUVCeENKRjEzcTI0cUdFLXEtUTNxYk1VWVpfWHBnQmdIWXJlcnVIXzlNM29kNE5OcTZFbXBLRElaRnpqbERDUndhUER2ejJXLVVDcWlRdGN6SWhnUmtBS2tQc1kyaFlHMVVIVElzdGZoZU1idGFCTjZwaE9iRkpubFFOWVl4cDhFTnNkRndtS3J2b2NlSm9BOXl4S3Y3ZW03SDYzYThZblpTMDA3b0ktOTBIWThjEgQaAggAGu4EEgAaACIAKgAyBggDEgJ1czoAQgQIARAASgBaAHIAegCCQMoECAAQABgAIAAqCgoDaG93FawWsD4qCQoCZG8VAAAAACoICgFpFQAAAAAqHQoEY2xpcBUAAAAAGgVjbGlwcxoDY3V0GgR0cmltKgwKBWF1ZGlvFYOQikAqCwoEZnJvbRUAAAAAKggKAWEVAAAAACoYCgdwb2RjYXN0FUhvg0AaCHBvZGNhc3RzMr0BL2dvdG8_dXJsPUNBRVNnUUVCeENKRjEzcTI0cUdFLXEtUTNxYk1VWVpfWHBnQmdIWXJlcnVIXzlNM29kNE5OcTZFbXBLRElaRnpqbERDUndhUER2ejJXLVVDcWlRdGN6SWhnUmtBS2tQc1kyaFlHMVVIVElzdGZoZU1idGFCTjZwaE9iRkpubFFOWVl4cDhFTnNkRndtS3J2b2NlSm9BOXl4S3Y3ZW03SDYzYThZblpTMDA3b0ktOTBIWThjOlJXaGF0JiMzOTtzIGFuIGVhc3kgd2F5IHRvIHN0cmlwIDxiPmF1ZGlvPC9iPiBmcm9tIGVkaXRlZCA8Yj5wb2RjYXN0PC9iPiB2aWRlb3MgLi4uQpwBVG8gc2VwYXJhdGUgYXVkaW8gZnJvbSB2aWRlbyBmb3IgcG9kY2FzdGluZywgPGI-eW91IGNhbiB1c2UgYSB2aWRlbyBlZGl0b3IgbGlrZSBTaG90Y3V0IG9yIERlc2NyaXB0PC9iPi4gT25lIG1ldGhvZCBpcyB0byBob2xkIGRvd24gdGhlIG9wdGlvbiBrZXksJm5ic3A7Li4uSgFpSgJkb0oEZnJvbUoBYSICEAFIAFgAaAA",
+     "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=Cr0BL2dvdG8_dXJsPUNBRVNnUUVCeENKRjEzcTI0cUdFLXEtUTNxYk1VWVpfWHBnQmdIWXJlcnVIXzlNM29kNE5OcTZFbXBLRElaRnpqbERDUndhUER2ejJXLVVDcWlRdGN6SWhnUmtBS2tQc1kyaFlHMVVIVElzdGZoZU1idGFCTjZwaE9iRkpubFFOWVl4cDhFTnNkRndtS3J2b2NlSm9BOXl4S3Y3ZW03SDYzYThZblpTMDA3b0ktOTBIWThjEgQaAggAGu4EEgAaACIAKgAyBggDEgJ1czoAQgQIARAASgBaAHIAegCCQMoECAAQABgAIAAqCgoDaG93FawWsD4qCQoCZG8VAAAAACoICgFpFQAAAAAqHQoEY2xpcBUAAAAAGgVjbGlwcxoDY3V0GgR0cmltKgwKBWF1ZGlvFYOQikAqCwoEZnJvbRUAAAAAKggKAWEVAAAAACoYCgdwb2RjYXN0FUhvg0AaCHBvZGNhc3RzMr0BL2dvdG8_dXJsPUNBRVNnUUVCeENKRjEzcTI0cUdFLXEtUTNxYk1VWVpfWHBnQmdIWXJlcnVIXzlNM29kNE5OcTZFbXBLRElaRnpqbERDUndhUER2ejJXLVVDcWlRdGN6SWhnUmtBS2tQc1kyaFlHMVVIVElzdGZoZU1idGFCTjZwaE9iRkpubFFOWVl4cDhFTnNkRndtS3J2b2NlSm9BOXl4S3Y3ZW03SDYzYThZblpTMDA3b0ktOTBIWThjOlJXaGF0JiMzOTtzIGFuIGVhc3kgd2F5IHRvIHN0cmlwIDxiPmF1ZGlvPC9iPiBmcm9tIGVkaXRlZCA8Yj5wb2RjYXN0PC9iPiB2aWRlb3MgLi4uQpwBVG8gc2VwYXJhdGUgYXVkaW8gZnJvbSB2aWRlbyBmb3IgcG9kY2FzdGluZywgPGI-eW91IGNhbiB1c2UgYSB2aWRlbyBlZGl0b3IgbGlrZSBTaG90Y3V0IG9yIERlc2NyaXB0PC9iPi4gT25lIG1ldGhvZCBpcyB0byBob2xkIGRvd24gdGhlIG9wdGlvbiBrZXksJm5ic3A7Li4uSgFpSgJkb0oEZnJvbUoBYSICEAFIAFgAaAA",
+     "source": "Facebook · Podcasters on Facebook"
+    },
+    {
+     "position": 6,
+     "title": "Export clip selection (audio or video)",
+     "link": "https://www.google.com/goto?url=CAEScwHEIkXXNqwm6k-gJxtNE4Ub6ij35AH9ZDXGmezKNFaeeWh2lIJ-bVXQDEQyxvkKo9TLaPwgkaL8pBViO9RUAkgyF1PPX8NtDzgWmijBli8LssI6Sd0_bkeOILnZey2OTlmkg3IzdDBXfLTfn_h0bAb_DGI",
+     "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=CAEScwHEIkXX9t65Ye5lqhcKf1dS6A4zeBIF_p1BOlIOf4aWR1CnmofeBDSeU0fn8_0d04JGj7joFactlhm9HODNoXfQETGYchFpn5g_Ixve8oeuGHhMhtRvvYcOB6avf47-iEh45UOIQ635Yw3PWypcui5fyig&ved=2ahUKEwiTv8CtkZGYAxXlnGoFHRsJBH4QFnoECCQQAQ&uoh=1",
+     "displayed_link": "https://podcast.adobe.com › guides › export-clip-selection",
+     "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAMAAABEpIrGAAAAY1BMVEX____z8_-vsfmRlfdyd_RobfSsr_nv8P7S0_xqb_TExvvLzPvP0Pz39_9wdfS5u_qPkvd_g_V2e_WlqPji4_2-wPrr7P6eofj7-__l5v17f_XCxPuIjPaZnffc3v20tvrX2PxfgovmAAAA7UlEQVR4AYXTRYKEMBQA0YLOx4K7M_e_5LhHqC0PiAIE4UOJmYpi3kuUOEozAC2ecihKH1AxlXiLqP2goZU_6e6f4N8Q-sELmqoYI-UG07wMeRE3LrCypSJlv6QOMLw_2QcOBzg3kTYBqrS2gmWQOgDY0kDZwQUfgNAKZpYv0FvAXsS1rD2wRIwmeJArEVEjAIkBmuL6_BAAhwG2p--hAJkYIP7exgyy1ATBF1jjubOt5Pn5i6OId7GBg0lEyo2kdGx3RXLpglD-RitfHUkR60b-dXdo27tjP1EoL1hurt7gv7yy8V4cNWKpmU7gBbTPGf8pKIgAAAAAAElFTkSuQmCC.png",
+     "date": "Jun 20, 2025",
+     "snippet": "Here's how to get started: · Open your project and select a clip · Export the audio clip · Finalize the export. Once you've selected the clip ...",
+     "snippet_highlighted_words": [
+      "clip",
+      "audio clip",
+      "clip"
+     ],
+     "about_this_result": {
+      "source": {
+       "description": "Here's how to get started: · Open your project and select a clip · Export the audio clip · Finalize the export. Once you've selected the clip ...",
+       "source_info_link": "https://www.google.com/goto?url=CAEScwHEIkXXNqwm6k-gJxtNE4Ub6ij35AH9ZDXGmezKNFaeeWh2lIJ-bVXQDEQyxvkKo9TLaPwgkaL8pBViO9RUAkgyF1PPX8NtDzgWmijBli8LssI6Sd0_bkeOILnZey2OTlmkg3IzdDBXfLTfn_h0bAb_DGI",
+       "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAMAAABEpIrGAAAAY1BMVEX____z8_-vsfmRlfdyd_RobfSsr_nv8P7S0_xqb_TExvvLzPvP0Pz39_9wdfS5u_qPkvd_g_V2e_WlqPji4_2-wPrr7P6eofj7-__l5v17f_XCxPuIjPaZnffc3v20tvrX2PxfgovmAAAA7UlEQVR4AYXTRYKEMBQA0YLOx4K7M_e_5LhHqC0PiAIE4UOJmYpi3kuUOEozAC2ecihKH1AxlXiLqP2goZU_6e6f4N8Q-sELmqoYI-UG07wMeRE3LrCypSJlv6QOMLw_2QcOBzg3kTYBqrS2gmWQOgDY0kDZwQUfgNAKZpYv0FvAXsS1rD2wRIwmeJArEVEjAIkBmuL6_BAAhwG2p--hAJkYIP7exgyy1ATBF1jjubOt5Pn5i6OId7GBg0lEyo2kdGx3RXLpglD-RitfHUkR60b-dXdo27tjP1EoL1hurt7gv7yy8V4cNWKpmU7gBbTPGf8pKIgAAAAAAElFTkSuQmCC.png"
+      },
+      "languages": [
+       "en"
+      ],
+      "regions": [
+       "US"
+      ]
+     },
+     "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CqkBL2dvdG8_dXJsPUNBRVNjd0hFSWtYWE5xd202ay1nSnh0TkU0VWI2aWozNUFIOVpEWEdtZXpLTkZhZWVXaDJsSUotYlZYUURFUXl4dmtLbzlUTGFQd2drYUw4cEJWaU85UlVBa2d5RjFQUFg4TnREemdXbWlqQmxpOExzc0k2U2QwX2JrZU9JTG5aZXkyT1RsbWtnM0l6ZERCWGZMVGZuX2gwYkFiX0RHSRIEGgIIABr4BBIAGgAiACoAMgYIAxICdXM6AEIECAEQAEoAWgByAHoAgkDUBAgAEAAYACAAKgoKA2hvdxU5RVI_KgkKAmRvFQAAAAAqCAoBaRUAAAAAKh0KBGNsaXAVIrJJQBoFY2xpcHMaA2N1dBoEdHJpbSoMCgVhdWRpbxViXWlAKgsKBGZyb20VAAAAACoICgFhFQAAAAAqGAoHcG9kY2FzdBWuYYNAGghwb2RjYXN0czKpAS9nb3RvP3VybD1DQUVTY3dIRUlrWFhOcXdtNmstZ0p4dE5FNFViNmlqMzVBSDlaRFhHbWV6S05GYWVlV2gybElKLWJWWFFERVF5eHZrS285VExhUHdna2FMOHBCVmlPOVJVQWtneUYxUFBYOE50RHpnV21pakJsaThMc3NJNlNkMF9ia2VPSUxuWmV5Mk9UbG1rZzNJemREQlhmTFRmbl9oMGJBYl9ER0k6REV4cG9ydCA8Yj5jbGlwPC9iPiBzZWxlY3Rpb24gKDxiPmF1ZGlvPC9iPiBvciB2aWRlbykgLSBBZG9iZSBQb2RjYXN0QsgBSGVyZSYjMzk7cyBob3cgdG8gZ2V0IHN0YXJ0ZWQ6ICZtaWRkb3Q7IE9wZW4geW91ciBwcm9qZWN0IGFuZCBzZWxlY3QgYSA8Yj5jbGlwPC9iPiAmbWlkZG90OyBFeHBvcnQgdGhlIDxiPmF1ZGlvIGNsaXA8L2I-ICZtaWRkb3Q7IEZpbmFsaXplIHRoZSBleHBvcnQuIE9uY2UgeW91JiMzOTt2ZSBzZWxlY3RlZCB0aGUgPGI-Y2xpcDwvYj4mbmJzcDsuLi5KAWFKAWlKAmRvSgRmcm9tIgIQAUgAWABoAA",
+     "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CqkBL2dvdG8_dXJsPUNBRVNjd0hFSWtYWE5xd202ay1nSnh0TkU0VWI2aWozNUFIOVpEWEdtZXpLTkZhZWVXaDJsSUotYlZYUURFUXl4dmtLbzlUTGFQd2drYUw4cEJWaU85UlVBa2d5RjFQUFg4TnREemdXbWlqQmxpOExzc0k2U2QwX2JrZU9JTG5aZXkyT1RsbWtnM0l6ZERCWGZMVGZuX2gwYkFiX0RHSRIEGgIIABr4BBIAGgAiACoAMgYIAxICdXM6AEIECAEQAEoAWgByAHoAgkDUBAgAEAAYACAAKgoKA2hvdxU5RVI_KgkKAmRvFQAAAAAqCAoBaRUAAAAAKh0KBGNsaXAVIrJJQBoFY2xpcHMaA2N1dBoEdHJpbSoMCgVhdWRpbxViXWlAKgsKBGZyb20VAAAAACoICgFhFQAAAAAqGAoHcG9kY2FzdBWuYYNAGghwb2RjYXN0czKpAS9nb3RvP3VybD1DQUVTY3dIRUlrWFhOcXdtNmstZ0p4dE5FNFViNmlqMzVBSDlaRFhHbWV6S05GYWVlV2gybElKLWJWWFFERVF5eHZrS285VExhUHdna2FMOHBCVmlPOVJVQWtneUYxUFBYOE50RHpnV21pakJsaThMc3NJNlNkMF9ia2VPSUxuWmV5Mk9UbG1rZzNJemREQlhmTFRmbl9oMGJBYl9ER0k6REV4cG9ydCA8Yj5jbGlwPC9iPiBzZWxlY3Rpb24gKDxiPmF1ZGlvPC9iPiBvciB2aWRlbykgLSBBZG9iZSBQb2RjYXN0QsgBSGVyZSYjMzk7cyBob3cgdG8gZ2V0IHN0YXJ0ZWQ6ICZtaWRkb3Q7IE9wZW4geW91ciBwcm9qZWN0IGFuZCBzZWxlY3QgYSA8Yj5jbGlwPC9iPiAmbWlkZG90OyBFeHBvcnQgdGhlIDxiPmF1ZGlvIGNsaXA8L2I-ICZtaWRkb3Q7IEZpbmFsaXplIHRoZSBleHBvcnQuIE9uY2UgeW91JiMzOTt2ZSBzZWxlY3RlZCB0aGUgPGI-Y2xpcDwvYj4mbmJzcDsuLi5KAWFKAWlKAmRvSgRmcm9tIgIQAUgAWABoAA",
+     "source": "Adobe Podcast",
+     "read_more_link": "https://www.google.com/goto?url=CAESvgIBxCJF10bQ9WrDHbyYRDgPQMOmMnyFU2dOq-gyCOgF1J1Itxfl_KTOTRvK3nscWV_YacgOXyHtwNH11vy1CMLrBFleyQ-a5NTWCfpUj4gGrGKM2xVxaMpMrYKcbkUFW3XZtVUZCA_hibgvbc3H6szrEbuWfVHGxc8MSPvnScpkMM3aSr82Xyxt-nqUTdIxUVnfdhwJvijdBwrRMnrU7mPLl523iTNOsDzyiVC7EZOO1CWBeZbnX9AKKo2Jsn2_dUHK7P10qCeBSQqx9teCt179ax6D76hDs6-j925X6ReZuKSrkBIRbrNhSINBczEELXTUPY-3eU8j5mqtQzntvaDaFWUErruqbDdDes7RYzRUl3iLBsGg2LhqZ2yutbt0uj7RMV_Zy2fdC0A2ISYiioLQLqJLCRk9RcnrE1onCms&gsessionid=J3x_iaT0yLDa9YAWQ51CP3qUaAMJDYt2TN5wRomTCofoG_dl1A0yiw"
+    },
+    {
+     "position": 7,
+     "title": "How To RECORD and EDIT A Podcast For Beginners!",
+     "link": "https://www.google.com/goto?url=CAEScQHEIkXX0cP60wbAikDTwQRaHu-nL5pRJcxvZFJutMxYkZmmlHAuNEDF-19CEhbK095LMPYHDOS_K1DZYkIJuiGhMKwgmPLN-CmJr87rQ8v69GECI9GZn024RXcA6WPbPMp68aFmaGslwn8KgpWI_mcb&gsessionid=J3x_iaT0yLDa9YAWQ51CP3qUaAMJDYt2TN5wRomTCofoG_dl1A0yiw",
+     "displayed_link": "22.2K+ views",
+     "date": "1 year ago",
+     "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQTkClD7BvLkmesDb7sc7Hfnzi-UjCyPec2xf6VHJzBUH9uMyDKAq_yQw&s",
+     "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8_9hAAAAhUlEQVR4AWNwL_ChCFPHgP8MxqxA7ArEKVBcCcUNIAznI-RdQXrABgAZpv8ZjP6Tg0F6QQbsosCAXSADHmGVVPIC0jKEDHgAMuAbmgRE445D___feYzXIJBeBigH04BVW_9DAcgwqEGYaik2gGIvUByIlEbjDooTEiwps5GRlNmolpkowgBVP9wMSzSKGAAAAABJRU5ErkJggg.png",
+     "snippet": "Want to start a podcast but have no idea where to begin? Here is a step-by-step guide to record, edit, and launch your first podcast!",
+     "duration": "14:54",
+     "key_moments": [
+      {
+       "time": "00:00",
+       "title": "How To Record and Edit A Podcast For Beginners",
+       "link": "https://www.google.com/goto?url=CAESdQHEIkXXpiwMyQ2AmMTUxOBAq_ET7QaOTuViRI3Dhoj8v5eQ-DYmr2s9JpS6TtEbK1v9ZKtPUvUAxwMKI8FR2m6eC8BanZDE_pLejrk5o8G0fsZ_5-kwqDkD38dt1-SibOMWxC1IYrxQkcPbwxsFHpuaSzwm_A&gsessionid=J3x_iaT0yLDa9YAWQ51CP3qUaAMJDYt2TN5wRomTCofoG_dl1A0yiw"
+      },
+      {
+       "time": "00:22",
+       "title": "How to Start a Remote Podcast",
+       "link": "https://www.google.com/goto?url=CAESdgHEIkXXQqqNnHIFiBJd1NEbUkxFrzPjz5trhDSsd34ZZqmZyRFZaQx6G6s-Qqhwr3shiJTNe2_xARkdTNFpoPusT5EEFtbSFf8haRgpb8pn8wooTXm1Clug8a46QWQCst2e-nYC7cphoiIptGa3HXt1mRGvhOQ&gsessionid=J3x_iaT0yLDa9YAWQ51CP3qUaAMJDYt2TN5wRomTCofoG_dl1A0yiw"
+      },
+      {
+       "time": "01:08",
+       "title": "Equipment Needed",
+       "link": "https://www.google.com/goto?url=CAESdgHEIkXXM28t-5gHgFX6DwCNpmdTKovQw2IyKQgIqXFwQRhogDydiF4Vtr7lutyf5XzLONP1b-f0cmAJvLm_ptuJX9auja2GqMD3Lj1bKF8sbS0pyOX9X7fBQVz83xn5iKwaQlGQwQCue8WvWkRdRSziQ8BJZWw&gsessionid=J3x_iaT0yLDa9YAWQ51CP3qUaAMJDYt2TN5wRomTCofoG_dl1A0yiw"
+      },
+      {
+       "time": "02:19",
+       "title": "Setting Up Your Podcast",
+       "link": "https://www.google.com/goto?url=CAESdwHEIkXXQjq9SHg3CKUaFwyR1y3gY8OBvk4ulMuvyf0hB3gN3RslR7kmTgnIuErzqJnNEmWZAMOQIr12hJySGo-PWrlib6sN94QsRKTtnEWbayrH9TSZUes9gnsmkLGQWtukWr_v3dD7BpM9jPbACDsanTR6idPX&gsessionid=J3x_iaT0yLDa9YAWQ51CP3qUaAMJDYt2TN5wRomTCofoG_dl1A0yiw"
+      },
+      {
+       "time": "04:07",
+       "title": "Tips for Recording Your Podcast",
+       "link": "https://www.google.com/goto?url=CAESdwHEIkXXn6-xm0AoEt8Ld82idhWbrbzIdbROZCPecxOQUGOxAUe-Y6KklSw8PCFMAvCh5UeBUDF2T1TnLeNTYi_yi13jMCR9DAvssb65FcTU_Uqvhh-_gh3H-ixK03ZzQw4QZWMzkfC_0-qiRWT4iEzaEuvNYxDN&gsessionid=J3x_iaT0yLDa9YAWQ51CP3qUaAMJDYt2TN5wRomTCofoG_dl1A0yiw"
+      },
+      {
+       "time": "05:30",
+       "title": "Editing Your Podcast",
+       "link": "https://www.google.com/goto?url=CAESdwHEIkXXHQengqpnNu_4NXLA6hzbLYRnLn-tgSEZ31ADcQCGrgskCh1T0QkbZkQ-zVgVTnlCd7yr42zMZMOc6cEvvomP_wMkJJ4CI2ugCbLQdromsugt6BebYgvLPxfF8BD94R7lHlsBwhdr-hYHgpAlGmcljizw&gsessionid=J3x_iaT0yLDa9YAWQ51CP3qUaAMJDYt2TN5wRomTCofoG_dl1A0yiw"
+      },
+      {
+       "time": "09:43",
+       "title": "Creating Social Media Clips (with Captions)",
+       "link": "https://www.google.com/goto?url=CAESdwHEIkXXmL4RrZ-7oBy2A8sjKs9SUQxyUnP4n5yPuD83-lYRs6gnVH7KAraIu4EE9uFu3ibJv-6kxE3EbeJnQqRFjJCrYA6nXjk9HDUSlaJM3iydQ_VAI8fEsO6xuM2Co5UVsUpQHaNtbYHSvDKoe2ECl7tbXLAE&gsessionid=J3x_iaT0yLDa9YAWQ51CP3qUaAMJDYt2TN5wRomTCofoG_dl1A0yiw"
+      },
+      {
+       "time": "12:43",
+       "title": "Exporting and Publishing",
+       "link": "https://www.google.com/goto?url=CAESdwHEIkXX0mM3IiouyHm6PiE9JTbr8IFBljzl6il2F0cxfKmwIOIPHYg6BVn-dNQyV9inwdUhSZtBUOlzGVS8uyXvO91Qa9wRT6i6x9E-WsYkA8OJXqr-anuhfG6ejOCaSZceUShKB2qkXNpTRGNBw6_mFud5qewk&gsessionid=J3x_iaT0yLDa9YAWQ51CP3qUaAMJDYt2TN5wRomTCofoG_dl1A0yiw"
+      }
+     ],
+     "about_this_result": {
+      "source": {
+       "description": "Want to start a podcast but have no idea where to begin? Here is a step-by-step guide to record, edit, and launch your first podcast!",
+       "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8_9hAAAAhUlEQVR4AWNwL_ChCFPHgP8MxqxA7ArEKVBcCcUNIAznI-RdQXrABgAZpv8ZjP6Tg0F6QQbsosCAXSADHmGVVPIC0jKEDHgAMuAbmgRE445D___feYzXIJBeBigH04BVW_9DAcgwqEGYaik2gGIvUByIlEbjDooTEiwps5GRlNmolpkowgBVP9wMSzSKGAAAAABJRU5ErkJggg.png"
+      }
+     },
+     "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CqYBL2dvdG8_dXJsPUNBRVNjUUhFSWtYWDBjUDYwd2JBaWtEVHdRUmFIdS1uTDVwUkpjeHZaRkp1dE14WWtabW1sSEF1TkVERi0xOUNFaGJLMDk1TE1QWUhET1NfSzFEWllrSUp1aUdoTUt3Z21QTE4tQ21Kcjg3clE4djY5R0VDSTlHWm4wMjRSWGNBNldQYlBNcDY4YUZtYUdzbHduOEtncFdJX21jYhIWChAKBAgwSAIKBAhISAIKAgg_GgIIABoWEgAaACIAKgAyADoAQgBKAFoAcgB6ACICEAFIAFgAaAA",
+     "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CqYBL2dvdG8_dXJsPUNBRVNjUUhFSWtYWDBjUDYwd2JBaWtEVHdRUmFIdS1uTDVwUkpjeHZaRkp1dE14WWtabW1sSEF1TkVERi0xOUNFaGJLMDk1TE1QWUhET1NfSzFEWllrSUp1aUdoTUt3Z21QTE4tQ21Kcjg3clE4djY5R0VDSTlHWm4wMjRSWGNBNldQYlBNcDY4YUZtYUdzbHduOEtncFdJX21jYhIWChAKBAgwSAIKBAhISAIKAgg_GgIIABoWEgAaACIAKgAyADoAQgBKAFoAcgB6ACICEAFIAFgAaAA",
+     "video_link": "https://encrypted-vtbn0.gstatic.com/video?q=tbn:ANd9GcRVkoVYahMK5lzYsfZhw4-_j0HbbjB08maYtw",
+     "source": "YouTube · Think Media"
+    },
+    {
+     "position": 8,
+     "title": "How to create a podcast clip for free? - Listen Notes Help Center",
+     "link": "https://www.google.com/goto?url=CAESigEBxCJF1y6a74PJgrnwo0k2qMXVMIHSnjI9Ice0qt41WHrN-k6D_vXO2hU-z2BRBQI32AMa_k4sUq0AjGJXu5NGRxIQXR67KhJ2aEReojPE-sSpHFGA_eqjRoHrypwWfdnOC-AiR4hxYCx62dDFH3wZXfj5lpB-b_ehnRuF36QuhtZF4uBt5_b-puw",
+     "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=CAESigEBxCJF1yHTx-Tj37kR2_PDriPFYfQpVb3zWx-uTe4Dma2EKJ-5rMm2ZCKPatn4B5H32wxOPKc-CbcOl4cFPdvb0eusffoQPhzQvvjxh5RYRxH4svGVHiKkDYT7EoInlf14RwMiXR7xeAOUKQg0T4g0Ak5ixKFkNVHCXahUdCid0DtVkK0VBJ_AKe8&ved=2ahUKEwiTv8CtkZGYAxXlnGoFHRsJBH4QFnoECCYQAQ&uoh=1",
+     "displayed_link": "https://www.listennotes.help › article › 70-how-to-creat...",
+     "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAgVBMVEVHcEy2GwC5IwC1FwC5JQC_LQC3HwC-MAC0EwDIMwC1FwC4IwD___8AAAD79vTZnpPGY1C1GQDq2NayBgDnwrvR0dHz6ufWlYlubm6lpaVNTU3RhXi8vLwhISH8_PxeXl44ODiSkpJ7e3vfraS8PByCh4jBUjvhs6vKbl0SEhK2IwCSc2gvAAAADHRSTlMAwYXo3F7sNv0V6YUPRP0tAAABX0lEQVQokY2TyXaDMAxFgRBwUskDNmYOU6b2_z-wnqBpFznVggO-lvT8ZKJoi_wjPhByiJM8-hvHTHKmikIxLrPjL3RKBaMQgjKRnn5YLviOHOZir52TKizuuCKBnoRjzYSIU7NR4Sun3HwUBszNPOCgPeWp0ymoY6VbKxE9pcJqzph5_USqnqvtqXHyqSwzaqRZakyefjyl3ddj71NlHiW2YzsArEzTa2c-cAxdkyi2u_EGoCrZwdcDoMZQN44OysIZoOv0vdMSYAlQnSNSWLiYHqukkl4VjIOHBfFwNJuvvGLd2jHAeoeurFV459QMResmnNiWdYKgxSL4Vm5irSB3FKCIztXLjOHNHcWZYGiL2NbmUQ_om1oTvH223jLhtJTWXSve2eeNf43e0D4Y70f2GiZ3CCMLwy7rsW3HuvSybiwMe7smFxNbMiP5fy7Y-6v5_lK72kl8JuT8-jt8A-trJdCVuAUgAAAAAElFTkSuQmCC.png",
+     "date": "Jan 9, 2024",
+     "snippet": "Listen Clips is a free tool provided by Listen Notes to create audio clips from any podcasts. After you find a podcast episode on ListenNotes.",
+     "snippet_highlighted_words": [
+      "Listen Clips is a free tool provided by Listen Notes"
+     ],
+     "about_this_result": {
+      "source": {
+       "description": "Listen Clips is a free tool provided by Listen Notes to create audio clips from any podcasts. After you find a podcast episode on ListenNotes.",
+       "source_info_link": "https://www.google.com/goto?url=CAESigEBxCJF1y6a74PJgrnwo0k2qMXVMIHSnjI9Ice0qt41WHrN-k6D_vXO2hU-z2BRBQI32AMa_k4sUq0AjGJXu5NGRxIQXR67KhJ2aEReojPE-sSpHFGA_eqjRoHrypwWfdnOC-AiR4hxYCx62dDFH3wZXfj5lpB-b_ehnRuF36QuhtZF4uBt5_b-puw",
+       "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAgVBMVEVHcEy2GwC5IwC1FwC5JQC_LQC3HwC-MAC0EwDIMwC1FwC4IwD___8AAAD79vTZnpPGY1C1GQDq2NayBgDnwrvR0dHz6ufWlYlubm6lpaVNTU3RhXi8vLwhISH8_PxeXl44ODiSkpJ7e3vfraS8PByCh4jBUjvhs6vKbl0SEhK2IwCSc2gvAAAADHRSTlMAwYXo3F7sNv0V6YUPRP0tAAABX0lEQVQokY2TyXaDMAxFgRBwUskDNmYOU6b2_z-wnqBpFznVggO-lvT8ZKJoi_wjPhByiJM8-hvHTHKmikIxLrPjL3RKBaMQgjKRnn5YLviOHOZir52TKizuuCKBnoRjzYSIU7NR4Sun3HwUBszNPOCgPeWp0ymoY6VbKxE9pcJqzph5_USqnqvtqXHyqSwzaqRZakyefjyl3ddj71NlHiW2YzsArEzTa2c-cAxdkyi2u_EGoCrZwdcDoMZQN44OysIZoOv0vdMSYAlQnSNSWLiYHqukkl4VjIOHBfFwNJuvvGLd2jHAeoeurFV459QMResmnNiWdYKgxSL4Vm5irSB3FKCIztXLjOHNHcWZYGiL2NbmUQ_om1oTvH223jLhtJTWXSve2eeNf43e0D4Y70f2GiZ3CCMLwy7rsW3HuvSybiwMe7smFxNbMiP5fy7Y-6v5_lK72kl8JuT8-jt8A-trJdCVuAUgAAAAAElFTkSuQmCC.png"
+      },
+      "languages": [
+       "en"
+      ],
+      "regions": [
+       "US"
+      ]
+     },
+     "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CskBL2dvdG8_dXJsPUNBRVNpZ0VCeENKRjF5NmE3NFBKZ3Jud28wazJxTVhWTUlIU25qSTlJY2UwcXQ0MVdIck4tazZEX3ZYTzJoVS16MkJSQlFJMzJBTWFfazRzVXEwQWpHSlh1NU5HUnhJUVhSNjdLaEoyYUVSZW9qUEUtc1NwSEZHQV9lcWpSb0hyeXB3V2Zkbk9DLUFpUjRoeFlDeDYyZERGSDN3WlhmajVscEItYl9laG5SdUYzNlF1aHRaRjR1QnQ1X2ItcHV3EgQaAggAGukEEgAaACIAKgAyBggDEgJ1czoAQgQIARAASgBaAHIAegCCQMUECAAQABgAIAAqCgoDaG93FeMmmUAqCQoCZG8VAAAAACoICgFpFQAAAAAqHQoEY2xpcBVgdp9AGgVjbGlwcxoDY3V0GgR0cmltKgwKBWF1ZGlvFYWh1j8qCwoEZnJvbRUAAAAAKggKAWEVAAAAACoYCgdwb2RjYXN0FVjIqUAaCHBvZGNhc3RzMskBL2dvdG8_dXJsPUNBRVNpZ0VCeENKRjF5NmE3NFBKZ3Jud28wazJxTVhWTUlIU25qSTlJY2UwcXQ0MVdIck4tazZEX3ZYTzJoVS16MkJSQlFJMzJBTWFfazRzVXEwQWpHSlh1NU5HUnhJUVhSNjdLaEoyYUVSZW9qUEUtc1NwSEZHQV9lcWpSb0hyeXB3V2Zkbk9DLUFpUjRoeFlDeDYyZERGSDN3WlhmajVscEItYl9laG5SdUYzNlF1aHRaRjR1QnQ1X2ItcHV3OkhIb3cgdG8gY3JlYXRlIGEgPGI-cG9kY2FzdCBjbGlwPC9iPiBmb3IgZnJlZT8gLSBMaXN0ZW4gTm90ZXMgSGVscCBDZW50ZXJClQE8Yj5MaXN0ZW4gQ2xpcHMgaXMgYSBmcmVlIHRvb2wgcHJvdmlkZWQgYnkgTGlzdGVuIE5vdGVzPC9iPiB0byBjcmVhdGUgYXVkaW8gY2xpcHMgZnJvbSBhbnkgcG9kY2FzdHMuIEFmdGVyIHlvdSBmaW5kIGEgcG9kY2FzdCBlcGlzb2RlIG9uIExpc3Rlbk5vdGVzLkoBYUoEZnJvbUoCZG9KAWkiAhABSABYAGgA",
+     "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CskBL2dvdG8_dXJsPUNBRVNpZ0VCeENKRjF5NmE3NFBKZ3Jud28wazJxTVhWTUlIU25qSTlJY2UwcXQ0MVdIck4tazZEX3ZYTzJoVS16MkJSQlFJMzJBTWFfazRzVXEwQWpHSlh1NU5HUnhJUVhSNjdLaEoyYUVSZW9qUEUtc1NwSEZHQV9lcWpSb0hyeXB3V2Zkbk9DLUFpUjRoeFlDeDYyZERGSDN3WlhmajVscEItYl9laG5SdUYzNlF1aHRaRjR1QnQ1X2ItcHV3EgQaAggAGukEEgAaACIAKgAyBggDEgJ1czoAQgQIARAASgBaAHIAegCCQMUECAAQABgAIAAqCgoDaG93FeMmmUAqCQoCZG8VAAAAACoICgFpFQAAAAAqHQoEY2xpcBVgdp9AGgVjbGlwcxoDY3V0GgR0cmltKgwKBWF1ZGlvFYWh1j8qCwoEZnJvbRUAAAAAKggKAWEVAAAAACoYCgdwb2RjYXN0FVjIqUAaCHBvZGNhc3RzMskBL2dvdG8_dXJsPUNBRVNpZ0VCeENKRjF5NmE3NFBKZ3Jud28wazJxTVhWTUlIU25qSTlJY2UwcXQ0MVdIck4tazZEX3ZYTzJoVS16MkJSQlFJMzJBTWFfazRzVXEwQWpHSlh1NU5HUnhJUVhSNjdLaEoyYUVSZW9qUEUtc1NwSEZHQV9lcWpSb0hyeXB3V2Zkbk9DLUFpUjRoeFlDeDYyZERGSDN3WlhmajVscEItYl9laG5SdUYzNlF1aHRaRjR1QnQ1X2ItcHV3OkhIb3cgdG8gY3JlYXRlIGEgPGI-cG9kY2FzdCBjbGlwPC9iPiBmb3IgZnJlZT8gLSBMaXN0ZW4gTm90ZXMgSGVscCBDZW50ZXJClQE8Yj5MaXN0ZW4gQ2xpcHMgaXMgYSBmcmVlIHRvb2wgcHJvdmlkZWQgYnkgTGlzdGVuIE5vdGVzPC9iPiB0byBjcmVhdGUgYXVkaW8gY2xpcHMgZnJvbSBhbnkgcG9kY2FzdHMuIEFmdGVyIHlvdSBmaW5kIGEgcG9kY2FzdCBlcGlzb2RlIG9uIExpc3Rlbk5vdGVzLkoBYUoEZnJvbUoCZG9KAWkiAhABSABYAGgA",
+     "source": "listennotes.help",
+     "read_more_link": "https://www.google.com/goto?url=CAES3gEBxCJF13tNe1gDd76CisJ2-8VkrF263E0SBCrLWvSovaIuuDe-7AINyuhyDagLdOl8IiXBQnT2AaVmxoc6zZmVnoS_LC50xls2CAGTO_Vad-Thsa6Mv9uK7JJB6qbZpGHlnh9zRRTX7M9lurPcmeo2olN76q2VRuraNf3U9gpDRvlEDwKOg53CACKBCc4wXeHDmzJtWlfADLf5A_68YZB0mn4RBM07kyrjXLW9BfGx5RUw9JYdy-4d6IjZkslvtUFpKL5q-qvDKV2TXMcWHqZNikzKEhOYmZbSQkcLk5M&gsessionid=J3x_iaT0yLDa9YAWQ51CP3qUaAMJDYt2TN5wRomTCofoG_dl1A0yiw"
+    }
+   ],
+   "related_searches": [
+    {
+     "block_position": 1,
+     "query": "How do i clip audio from a podcast on my phone",
+     "link": "https://www.google.com/search?sca_esv=ed9548b45829def7&hl=en&gl=us&sxsrf=AKL5yDhC23xbUd0VM59fpf0NKWdv2jfyUg:1794991750921&q=How+do+i+clip+audio+from+a+podcast+on+my+phone&sa=X&ved=2ahUKEwiTv8CtkZGYAxXlnGoFHRsJBH4Q1QJ6BAhGEAE",
+     "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=United+States&q=How+do+i+clip+audio+from+a+podcast+on+my+phone"
+    },
+    {
+     "block_position": 1,
+     "query": "How do i clip audio from a podcast on iphone",
+     "link": "https://www.google.com/search?sca_esv=ed9548b45829def7&hl=en&gl=us&sxsrf=AKL5yDhC23xbUd0VM59fpf0NKWdv2jfyUg:1794991750921&q=How+do+i+clip+audio+from+a+podcast+on+iphone&sa=X&ved=2ahUKEwiTv8CtkZGYAxXlnGoFHRsJBH4Q1QJ6BAhLEAE",
+     "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=United+States&q=How+do+i+clip+audio+from+a+podcast+on+iphone"
+    },
+    {
+     "block_position": 1,
+     "query": "How do i clip audio from a podcast on my iphone",
+     "link": "https://www.google.com/search?sca_esv=ed9548b45829def7&hl=en&gl=us&sxsrf=AKL5yDhC23xbUd0VM59fpf0NKWdv2jfyUg:1794991750921&q=How+do+i+clip+audio+from+a+podcast+on+my+iphone&sa=X&ved=2ahUKEwiTv8CtkZGYAxXlnGoFHRsJBH4Q1QJ6BAhKEAE",
+     "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=United+States&q=How+do+i+clip+audio+from+a+podcast+on+my+iphone"
+    },
+    {
+     "block_position": 1,
+     "query": "How do i clip audio from a podcast reddit",
+     "link": "https://www.google.com/search?sca_esv=ed9548b45829def7&hl=en&gl=us&sxsrf=AKL5yDhC23xbUd0VM59fpf0NKWdv2jfyUg:1794991750921&q=How+do+i+clip+audio+from+a+podcast+reddit&sa=X&ved=2ahUKEwiTv8CtkZGYAxXlnGoFHRsJBH4Q1QJ6BAhJEAE",
+     "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=United+States&q=How+do+i+clip+audio+from+a+podcast+reddit"
+    },
+    {
+     "block_position": 1,
+     "query": "How do i clip audio from a podcast on android",
+     "link": "https://www.google.com/search?sca_esv=ed9548b45829def7&hl=en&gl=us&sxsrf=AKL5yDhC23xbUd0VM59fpf0NKWdv2jfyUg:1794991750921&q=How+do+i+clip+audio+from+a+podcast+on+android&sa=X&ved=2ahUKEwiTv8CtkZGYAxXlnGoFHRsJBH4Q1QJ6BAhIEAE",
+     "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=United+States&q=How+do+i+clip+audio+from+a+podcast+on+android"
+    },
+    {
+     "block_position": 1,
+     "query": "How to record a clip from a podcast on iPhone",
+     "link": "https://www.google.com/search?sca_esv=ed9548b45829def7&hl=en&gl=us&sxsrf=AKL5yDhC23xbUd0VM59fpf0NKWdv2jfyUg:1794991750921&q=How+to+record+a+clip+from+a+podcast+on+iPhone&sa=X&ved=2ahUKEwiTv8CtkZGYAxXlnGoFHRsJBH4Q1QJ6BAhHEAE",
+     "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=United+States&q=How+to+record+a+clip+from+a+podcast+on+iPhone"
+    },
+    {
+     "block_position": 1,
+     "query": "Audacity",
+     "link": "https://www.google.com/search?sca_esv=ed9548b45829def7&hl=en&gl=us&sxsrf=AKL5yDhC23xbUd0VM59fpf0NKWdv2jfyUg:1794991750921&q=Audacity&sa=X&ved=2ahUKEwiTv8CtkZGYAxXlnGoFHRsJBH4Q1QJ6BAhEEAE",
+     "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=United+States&q=Audacity"
+    },
+    {
+     "block_position": 1,
+     "query": "How to clip a podcast on Spotify",
+     "link": "https://www.google.com/search?sca_esv=ed9548b45829def7&hl=en&gl=us&sxsrf=AKL5yDhC23xbUd0VM59fpf0NKWdv2jfyUg:1794991750921&q=How+to+clip+a+podcast+on+Spotify&sa=X&ved=2ahUKEwiTv8CtkZGYAxXlnGoFHRsJBH4Q1QJ6BAhFEAE",
+     "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=United+States&q=How+to+clip+a+podcast+on+Spotify"
+    }
+   ],
+   "pagination": {
+    "current": 1,
+    "next": "https://www.google.com/search?q=How+do+I+clip+audio+from+a+podcast?&sca_esv=ed9548b45829def7&hl=en&gl=us&sxsrf=AKL5yDhC23xbUd0VM59fpf0NKWdv2jfyUg:1794991750921&ei=hmb9apPkN-W5qtsPm5KQ8Ac&start=10&sa=N&sstk=AYl2yk_kV75raPRVXOUMxOXQVtpyxLMjnubpje_xV0xObIyztIf5sWQJqozZhM76lroNgSxB7TK8bNQO7q8HhsiwM_FhL32ryuuuGQ&ved=2ahUKEwiTv8CtkZGYAxXlnGoFHRsJBH4Q8NMDegQIQRAU",
+    "other_pages": {
+     "2": "https://www.google.com/search?q=How+do+I+clip+audio+from+a+podcast?&sca_esv=ed9548b45829def7&hl=en&gl=us&sxsrf=AKL5yDhC23xbUd0VM59fpf0NKWdv2jfyUg:1794991750921&ei=hmb9apPkN-W5qtsPm5KQ8Ac&start=10&sa=N&sstk=AYl2yk_kV75raPRVXOUMxOXQVtpyxLMjnubpje_xV0xObIyztIf5sWQJqozZhM76lroNgSxB7TK8bNQO7q8HhsiwM_FhL32ryuuuGQ&ved=2ahUKEwiTv8CtkZGYAxXlnGoFHRsJBH4Q8tMDegQIQRAE",
+     "3": "https://www.google.com/search?q=How+do+I+clip+audio+from+a+podcast?&sca_esv=ed9548b45829def7&hl=en&gl=us&sxsrf=AKL5yDhC23xbUd0VM59fpf0NKWdv2jfyUg:1794991750921&ei=hmb9apPkN-W5qtsPm5KQ8Ac&start=20&sa=N&sstk=AYl2yk_kV75raPRVXOUMxOXQVtpyxLMjnubpje_xV0xObIyztIf5sWQJqozZhM76lroNgSxB7TK8bNQO7q8HhsiwM_FhL32ryuuuGQ&ved=2ahUKEwiTv8CtkZGYAxXlnGoFHRsJBH4Q8tMDegQIQRAG",
+     "4": "https://www.google.com/search?q=How+do+I+clip+audio+from+a+podcast?&sca_esv=ed9548b45829def7&hl=en&gl=us&sxsrf=AKL5yDhC23xbUd0VM59fpf0NKWdv2jfyUg:1794991750921&ei=hmb9apPkN-W5qtsPm5KQ8Ac&start=30&sa=N&sstk=AYl2yk_kV75raPRVXOUMxOXQVtpyxLMjnubpje_xV0xObIyztIf5sWQJqozZhM76lroNgSxB7TK8bNQO7q8HhsiwM_FhL32ryuuuGQ&ved=2ahUKEwiTv8CtkZGYAxXlnGoFHRsJBH4Q8tMDegQIQRAI",
+     "5": "https://www.google.com/search?q=How+do+I+clip+audio+from+a+podcast?&sca_esv=ed9548b45829def7&hl=en&gl=us&sxsrf=AKL5yDhC23xbUd0VM59fpf0NKWdv2jfyUg:1794991750921&ei=hmb9apPkN-W5qtsPm5KQ8Ac&start=40&sa=N&sstk=AYl2yk_kV75raPRVXOUMxOXQVtpyxLMjnubpje_xV0xObIyztIf5sWQJqozZhM76lroNgSxB7TK8bNQO7q8HhsiwM_FhL32ryuuuGQ&ved=2ahUKEwiTv8CtkZGYAxXlnGoFHRsJBH4Q8tMDegQIQRAK",
+     "6": "https://www.google.com/search?q=How+do+I+clip+audio+from+a+podcast?&sca_esv=ed9548b45829def7&hl=en&gl=us&sxsrf=AKL5yDhC23xbUd0VM59fpf0NKWdv2jfyUg:1794991750921&ei=hmb9apPkN-W5qtsPm5KQ8Ac&start=50&sa=N&sstk=AYl2yk_kV75raPRVXOUMxOXQVtpyxLMjnubpje_xV0xObIyztIf5sWQJqozZhM76lroNgSxB7TK8bNQO7q8HhsiwM_FhL32ryuuuGQ&ved=2ahUKEwiTv8CtkZGYAxXlnGoFHRsJBH4Q8tMDegQIQRAM",
+     "7": "https://www.google.com/search?q=How+do+I+clip+audio+from+a+podcast?&sca_esv=ed9548b45829def7&hl=en&gl=us&sxsrf=AKL5yDhC23xbUd0VM59fpf0NKWdv2jfyUg:1794991750921&ei=hmb9apPkN-W5qtsPm5KQ8Ac&start=60&sa=N&sstk=AYl2yk_kV75raPRVXOUMxOXQVtpyxLMjnubpje_xV0xObIyztIf5sWQJqozZhM76lroNgSxB7TK8bNQO7q8HhsiwM_FhL32ryuuuGQ&ved=2ahUKEwiTv8CtkZGYAxXlnGoFHRsJBH4Q8tMDegQIQRAO",
+     "8": "https://www.google.com/search?q=How+do+I+clip+audio+from+a+podcast?&sca_esv=ed9548b45829def7&hl=en&gl=us&sxsrf=AKL5yDhC23xbUd0VM59fpf0NKWdv2jfyUg:1794991750921&ei=hmb9apPkN-W5qtsPm5KQ8Ac&start=70&sa=N&sstk=AYl2yk_kV75raPRVXOUMxOXQVtpyxLMjnubpje_xV0xObIyztIf5sWQJqozZhM76lroNgSxB7TK8bNQO7q8HhsiwM_FhL32ryuuuGQ&ved=2ahUKEwiTv8CtkZGYAxXlnGoFHRsJBH4Q8tMDegQIQRAQ",
+     "9": "https://www.google.com/search?q=How+do+I+clip+audio+from+a+podcast?&sca_esv=ed9548b45829def7&hl=en&gl=us&sxsrf=AKL5yDhC23xbUd0VM59fpf0NKWdv2jfyUg:1794991750921&ei=hmb9apPkN-W5qtsPm5KQ8Ac&start=80&sa=N&sstk=AYl2yk_kV75raPRVXOUMxOXQVtpyxLMjnubpje_xV0xObIyztIf5sWQJqozZhM76lroNgSxB7TK8bNQO7q8HhsiwM_FhL32ryuuuGQ&ved=2ahUKEwiTv8CtkZGYAxXlnGoFHRsJBH4Q8tMDegQIQRAS"
+    }
+   },
+   "serpapi_pagination": {
+    "current": 1,
+    "next_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=United+States&q=How+do+I+clip+audio+from+a+podcast%3F&start=10",
+    "next": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=United+States&q=How+do+I+clip+audio+from+a+podcast%3F&start=10",
+    "other_pages": {
+     "2": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=United+States&q=How+do+I+clip+audio+from+a+podcast%3F&start=10",
+     "3": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=United+States&q=How+do+I+clip+audio+from+a+podcast%3F&start=20",
+     "4": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=United+States&q=How+do+I+clip+audio+from+a+podcast%3F&start=30",
+     "5": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=United+States&q=How+do+I+clip+audio+from+a+podcast%3F&start=40",
+     "6": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=United+States&q=How+do+I+clip+audio+from+a+podcast%3F&start=50",
+     "7": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=United+States&q=How+do+I+clip+audio+from+a+podcast%3F&start=60",
+     "8": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=United+States&q=How+do+I+clip+audio+from+a+podcast%3F&start=70",
+     "9": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=United+States&q=How+do+I+clip+audio+from+a+podcast%3F&start=80"
+    }
+   }
+  },
+  "ai_overview_followup": {
+   "search_metadata": {
+    "id": "6afd66882560860a781ccad4",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/ofxnkLL-oDEzmYo4AL9TuptIG_TG--2ZjLD7r6fe9H0/6afd66882560860a781ccad4.json",
+    "markdown_endpoint": "https://serpapi.com/searches/ofxnkLL-oDEzmYo4AL9TuptIG_TG--2ZjLD7r6fe9H0/6afd66882560860a781ccad4.md",
+    "created_at": "2026-11-18 08:49:12 UTC",
+    "processed_at": "2026-11-18 08:49:12 UTC",
+    "google_ai_overview_url": "https://www.google.com/async/folsrch?hl=en&sourceid=chrome&source=chrome.ob&gl=us&yv=3&cs=0&ei=hmb9apPkN-W5qtsPm5KQ8Ac&async=_basejs:/xjs/_/js/k%3Dxjs.s.en.nZvV8va9Pa8.2023.O/am%3DAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQIBIAAAIAFAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEAACAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQgAAIAEgAAAAAAAAAAAAAAEEAAAAAACAAAAAAAAAAYAACAAAACgAgAAAAABQAAAAAAAAAAAAAAAAAAAAAAAAEgAAEAABABAgAAACAAAMA_jPkGAAANAAAAAAAAChAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAIQAAAAAAAAAAgAUAAAAAIIAAAAACQIAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAIAAAAAAABQAAAAAAAIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAAAAAAgAAABQAAAAAAAAQAAAAAAAAAAAAAIAAAAAAAAAAAAAAAAAAAAAABAGAAAAAAAAAAAAoAAQ-AEAAAQAAAAAAEAAAAAAAAAAAAAAACAAEAAAAAAAAAAEAACgAAAAAByAxwMMERQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABAAAhgDiQBASAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACo6ClbAwAC/dg%3D0/br%3D1/ichc%3D1/rs%3DACT90oHt4W6FtGJnLzhvFS_aRSbJXJFHTw/cb%3Dloaded_h_0?cb%3D121509378,_basecss:/xjs/_/ss/k%3Dxjs.s.aJ_t44zsSio.L.B1.O/am%3DCAAAAAAAAAIAAAABAAAAAAAAAAAAgAABRAAAAAAAAAAAAAAAAAAAAIQAQAAAAAIAAAAAAAAAAAAAACAAAAAAAAAASAAgAAAAAAAAAAAAAAgAAAAAAAAAAARBAAAAAAAAAAAAKAAAAAAAEAKgAREAQAAAAAAAAAAAAAAUegAAAKAAAAAAAADAAwwAvIIBAAAAAAAAAACAAAAAAAAAEAAAEgAAAAAAAAAAAAAAEEAAAAAAAAAAAAAAAAAAAACAAAACgAIAAABAgAIAABAAAAAAQAAAAAAAAAAAAAEGABEgAAAAAAAAACAAAAAAAAAAAAAOAAAAAAAAAAAAAAAAAAAAACIAAACAAAAAAAAAAAAEAIIDAAAAAAAIBgAAAAAAAwAAAAQCAIAAAAAAAAAAAAAAAAAiAYgAAIAAAAAAAIABAAAAAAAAAAAAEAQAIRQCAAQABQABV4QCAQAAAHAAAAAEAQAAAADQIASIAAIAAAAAAEAAAAAAAAAAAIAQAAAAAAgAAAAAAAAAAAAAQQAAAAAAAAAABFCAAAQAjEACAElxAgREAAACAAAEAAAEEBQAAAAAoACBAAAAAQAAEAAAAEAEAAAAAAAAAAAAAAAAAAAAAABYAIAFBAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAFAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACA/br%3D1/cb%3Dloaded_h_0/rs%3DACT90oHum40Ys4T2c0L-d3yjBk16LOnjfQ?cb%3D121509378,_basecomb:/xjs/_/js/k%3Dxjs.s.en.nZvV8va9Pa8.2023.O/ck%3Dxjs.s.aJ_t44zsSio.L.B1.O/am%3DCAAAAAAAAAIAAAABAAAAAAAAAAAAgAABRAAAAAAAAAAAAAAAAAAAAIQAQAAAAAIAAAAAAAAAAAAAACAAAAAAAAAASAAgAAAAAAAAAAAAAAgAAAAAAAAAAARBAAAAAQIBIAAAKAFAAAAAEAKgAREAQAAAAAAAAAAAAAAUegACAKAAAAAAAADAAwwAvIIBAAAAAAAAAACAAAAAAAQgEAIAEgAAAAAAAAAAAAAAEEAAAAAACAAAAAAAAAAYAACAAAACgAoAAABAhQIAABAAAAAAQAAAAAAAAAAAAAEmABEgABABAgAAACAAAMA_jPkGAAAPAAAAAAAAChAAAAAAAAAAACIAAACAAAAAAAAAAAAEIYIDAAAAAAAIhgUAAAAAI4AAAAQCQIAABAAAAAAAAAAAAAAiAYgAAIAAAAAAAIABAAAAAAAAAAAAEAQAIRQCAAQABQABV4QCAYAAAHAAAAAEAQAAAADQIASIAAIAAAAAAFAAAAAAAAAAAIAQAAAAAAgAAABQAAAAAAAAQQAAAAAAAAAABFKAAAQAjEACAElxAgREAAACABAGAAAEEBQAAAAAoACR-AEAAQQAEAAAAEAEAAAAAAAAAAAAACAAEAAAAABYAIAFBACgAAAAAByAxwMMERQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABAAAhgDiQFASAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACo6ClbAwAC/d%3D1/ed%3D1/dg%3D0/br%3D1/ujg%3D1/ichc%3D1/rs%3DACT90oEaRLBV_bxAL_VvQUT6mYZCWYo9ww/cb%3Dloaded_h_0?cb%3D121509378,_fmt:madl,_id:B2Jtyd,_mado:ed&q=How+do+I+clip+audio+from+a+podcast?&mlro=0a6UtFMquO6h8iwcCruSUA3WL9hmSOivbfr-NlKC8qbVFVEJSzxs5gEqN1KFj2mwrxPeZAtskJScatzO7QrLWJ3Uxyf9ZrQWpX4x-KcrZjUUWXoiOHLXZMzVDl_rnDdiCGZdenRqsQ&mlros=8m_HJ-WTrqs&madse=1&mrc=CAA4kANQAWAAaABwAJgBAKABRqgBALABAboBAQHYAQDgAQDoAQA&sca_esv=ed9548b45829def7&mgtyp=41&snr=1",
+    "raw_html_file": "https://serpapi.com/searches/ofxnkLL-oDEzmYo4AL9TuptIG_TG--2ZjLD7r6fe9H0/6afd66882560860a781ccad4.html",
+    "total_time_taken": 4.64
+   },
+   "search_parameters": {
+    "engine": "google_ai_overview",
+    "page_token": "zEorQXiczZbNkqpGFIBfIK8RNo7iDzo6KWqqQRxRZxQcdXRD8WeDgq00is7yLvIkWeVh8gB5l1SlQVAwOveaTdKW0zSePn99vj7z7TfHXi3__OkXy_fX-ImmgyAoQISgYxZ05NIqPqx0eo4c7OnWs-Ww5orCaOvppm2wuuUh14zX8aqANAo67BZThx1boXTMFinTZi1Xa6jrwfItP6lufDxwq12pDnQq0s8qmorNBTG_X2Baocmf5c-VJlkUcMFcFVaz3bi-UxsDtV4oF8uVQp9WXSIA_sshiZxIJhG0vhQTAOB_UCEMtQnwYr9wnFNKpvGKh-AozEk3rcPIA458YKzkFSiLwfKFPL0lUrz1tWdiSj8Eo-M78bhVEkP19w0xnk9-i7ckE8FrL2FaA8im4IZCDrykl4hsy4f5SXYLF_J85pUQpTzScwD74PVVkG8mPuW4BZu2xIHhd0SPBlGNdzQQAJ42IKnwIq15ZCrRtm7p0YOHw8Ln3xtF1PaZSa3lv3RWvU9r1xoqqjzUOh-dVvs9oHWNyDlINUxDsZTic7QulUvVYqPyWH-IiNPxCTmcRk7tKD7DfOKhjQq9AldKeDvXoJgEdxokMZx8LSRSPNJ5Tya3yRgCcFH16aWcsdONZwF0IZCFi3MHIxOmhAC5IoIA7EQxpeNsODzbW7xdcZYcfhhDiNK56LP2hRfApTRmye9f0wx48VJQIHAld5vIJdqCyBp_pbRtMIXn9IrZcwkzJMpkH5kJLdyYIc-h0-3Tz2Q0CcZD8aQknQMxCTGbKCkVONcK_ZfAQiCBCM4eQFmIg4pSLMSYIsAffZNiE8I_iEs0TsOL9d57JTW-vpRPgwcJYBe8ZDjbukxxipn3sl7s5Y3KYcEtS7Vef7WYS9e5Qq52Ry_T_-fkxZ2uGyf1C_L4HyNPgsLdnY7c1SRsS7pJnhuRd73TDU4epDvdFfLE6Zk8C8adjomsXet095NHIvqSvHTdZshLdboMeV1wlbxjp0uTJ0edjmy-St6p0yXk_etO17q_00UAmscp2_a2C3iz_Qmq3OPGirYHPWW8k0bvNXc64ydT1Ai-3_7mrv_kqobzoNjGE1fu-AfjQSEv0JNpUBu2jYKcgXJiTnfsdU7dGjbKzcm_tzk1t0aGrmL_mXIdD7FFtTbyW6-bbb9m1e1A573tcAQqk17Dcod9e6fNvfyb0-XrG23cGgud4eceV6GweSt1W4uyG3j7gTkDPl52hrrqf_YfJa836VRG-8O8MfOkyfqD2ee7ujdbjEaTD2T3272P2evnuOko3qpp2PzLzDBX8gZLkT-YrbtKu5OfvHsbTJF4sMmWKNfTWXLAzBK8SWACgAq4AHQgR2jl5A2Ze-T4NMQBqT0FUhOSLyJFRWFdVUy8Y02jUWXqGlOtlxuGOX-kXOgf1ixTovDKY0u_656p-iTRqv_H4q_5r38DwSSASQ"
+   },
+   "ai_overview": {
+    "text_blocks": [
+     {
+      "type": "paragraph",
+      "snippet": "You can clip audio from a podcast using built-in app features to save/share moments, web tools like Listen Notes _jGb9apToIpaUwbkPpIy26QE_27 to generate clips from start and end times, or audio/text editors like Descript or Adobe Podcast to export custom audio files.",
+      "snippet_highlighted_words": [
+       "using built-in app features to save/share moments, web tools like Listen Notes _jGb9apToIpaUwbkPpIy26QE_27 to generate clips from start and end times, or audio/text editors like Descript or Adobe Podcast to export custom audio files"
+      ],
+      "reference_indexes": [
+       0,
+       1,
+       2
+      ]
+     },
+     {
+      "type": "heading",
+      "snippet": "1. Clip Directly in a Podcast App"
+     },
+     {
+      "type": "list",
+      "list": [
+       {
+        "snippet": ": Tap the scissor icon in the Now Playing view while listening, trim the segment, and save or share it (or pick clip from the share menu)."
+       },
+       {
+        "snippet": ": Most users on Reddit _jGb9apToIpaUwbkPpIy26QE_33 agree that offers a straightforward way to snip sections of episodes, though exported audio files can be large .",
+        "snippet_links": [
+         {
+          "link": "https://www.reddit.com/r/podcasts/comments/14tz50v/way_to_snip_short_podcast_audio_clips/"
+         }
+        ]
+       },
+       {
+        "snippet": "Overcast: Use its built-in clip-sharing controls to grab and share short excerpts.",
+        "reference_indexes": [
+         3,
+         4,
+         5
+        ]
+       }
+      ]
+     },
+     {
+      "type": "heading",
+      "snippet": "2. Create a Clip From a Web Directory"
+     },
+     {
+      "type": "list",
+      "list": [
+       {
+        "snippet": "Open the episode on Listen Notes _jGb9apToIpaUwbkPpIy26QE_35 ."
+       },
+       {
+        "snippet": "Select the ... MORE menu and choose the clip option."
+       },
+       {
+        "snippet": "Set your start and end times to generate a shareable clip or download the clip file .",
+        "reference_indexes": [
+         1,
+         3
+        ]
+       }
+      ]
+     },
+     {
+      "type": "heading",
+      "snippet": "3. Trim and Export an Audio File in an Editor"
+     },
+     {
+      "type": "list",
+      "list": [
+       {
+        "snippet": "Text-based editors: Upload the episode to Descript _jGb9apToIpaUwbkPpIy26QE_36 or Adobe Podcast, highlight the section you want in the transcript, and export just that selection as an audio file (such as MP3 or WAV).",
+        "reference_indexes": [
+         0,
+         2
+        ]
+       },
+       {
+        "snippet": "Audio editors: Load the audio track into an editor (such as Adobe Audition or GarageBand), cut or trim to your start and end points, add fades if needed, and export the selection.",
+        "reference_indexes": [
+         6,
+         7
+        ]
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "snippet": "This walkthrough demonstrates trimming, cutting, and exporting audio segments in a podcast editor:"
+     },
+     {
+      "type": "paragraph",
+      "snippet": "Share your raw input data (such as an audio file, transcript text, or episode details) or describe its exact structure, and I can generate the precise steps, editing workflow, or template for your setup."
+     }
+    ],
+    "references": [
+     {
+      "index": 0,
+      "title": "Adobe Podcast | AI audio recording and editing, all on the web",
+      "link": "https://podcast.adobe.com/guides/export-clip-selection",
+      "snippet": "Feature: Adobe Podcast Studio Export Clip (streamlines audio and video editing by repurposing specific project segments). Workflow: Open project in Google Chrome o...",
+      "source": "Adobe Podcast",
+      "source_icon": "https://encrypted-tbn0.gstatic.com/faviconV2?url=https://podcast.adobe.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+      "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTERSUDh9oNZzkXVl-7SROIqHe3SZMxo8qUmZRDiTEOMdP4S7L9supKTmYqc1PjwW8jhGnu8jNHvPxNh3Kc8OTp2E-RMBdOA3cZk9nTbuMWJuNtfI0ra4PSV4AVMCt830fnlNAXMmBQe0zWhZpVQrstIWI"
+     },
+     {
+      "index": 1,
+      "title": "How to create a podcast clip for free? - Listen Notes Help Center",
+      "link": "https://www.listennotes.help/article/70-how-to-create-a-podcast-clip-for-free",
+      "snippet": "Listen Clips is a free tool provided by Listen Notes to create audio clips from any podcasts. After you find a podcast episode on ListenNotes.com, click on the ...",
+      "source": "www.listennotes.help",
+      "source_icon": "https://encrypted-tbn0.gstatic.com/faviconV2?url=https://www.listennotes.help&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTlxu1mrEH4B_6_-I8CxzPx1zMoGyrvCTV8qkTLPoUcaP5eDzkaI0ZeMfFplrpWg9wHqTO6jE7PtU0SBKWjGUxrsAnpWmP7XYOUWn9ZEbAGe6r4191wpWwREqv6IJIQpbWrkMXAJEiwe5hidhWPjK8o3QA"
+     },
+     {
+      "index": 2,
+      "title": "Generate Podcast Clips Using Descript's AI",
+      "link": "https://www.google.com/goto?url=CAEScwHEIkXX2wCJxX5tUtIXNNq1LFHJnSe8spz8CZSead7mpzOMGYNpruEicyGgPp985bHQxcBH28z8NpY3yCtjO7AHiM32jJL6oO5LLjfq9ZAZLPfpMgmwCftOEZ6A1fsYMcJt95haycTXAU6TkhkhUdju9To",
+      "snippet": "Generate Podcast Clips Using Descript's AI Generate Podcast Clips Descript is a Podcast Clips Generator that enables podcasters to effortlessly create engaging cli...",
+      "source": "Descript",
+      "source_icon": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://www.descript.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+      "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSrvcsX7khY4xRzj1QiEMN1e7HsFaJIDIlV4lOVWzTmZuJZCBfE7L5ZDV-vX-SOrtobrP0MvoZ4YS91ewrK8q8eT4Q7uICZ7n3pUzoHJhDnl6qn17ZEfqGSyjBAFLVQXrjNQ9pROoLbwwiAwrIC3Eh6mCs"
+     },
+     {
+      "index": 3,
+      "title": "For a closer listen: 4 methods for sharing audio clips from podcasts | by Wendy Huot | Medium",
+      "link": "https://www.google.com/goto?url=CAESrwEBxCJF173q2kWECEpVdsUZEtbyptDm3OIm7fdmta42rySTlZJdPF_RSAIFx1gdZHvCVDdpeQBLrv0as-Z-lO6a6Fj7CGaulvCwNiq9Zt5n3TW1ifR5dETs8pTvCHKyKQ4sKUn885k6iCyQM1dRr98vU8KNuzG1n7W6IcCk8V1NPdtu8UCZmPokX_dW0QyDcB-caU9Ka8aQq9zxzwdw5OSX_6bSysFvWRo0uieR1GYX",
+      "snippet": "Method 1: YouTube Conversion (download MP3 via direct link or RSS feed, optionally use Otter.ai for timestamps, trim using audio editor, convert MP3 to MP4 video u...",
+      "source": "Medium",
+      "source_icon": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://medium.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+      "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRnJyFzSAZEkdMN7r91lEEBuFJWvCjssKRq6sBUUOao2h7U8_t0FEYPZskTxLhZVqxls9rPx2v-Wb9e2O5zrERibQzmNDxyTFHF7V-TcXMikhwz3OIfi4cCx50GhSVQ0aKYipdtgfw4lDIL2OHCl43Is2E"
+     },
+     {
+      "index": 4,
+      "title": "Podcast Clips Make Your Favorite Moments Easier to Save and Share — Spotify",
+      "link": "https://www.google.com/goto?url=CAEShgEBxCJF17suZTscOERaFZfYqdqUxUfbrGWWg0EwR3j6NerxLg2wlgwP3vJlPLXfhn04pGn3Shjm5J9OjY6-0saSikv2CnFFi6vYSG8aZGJrw2lTtrf15-NFE7VTe2_rFw4hN6gqyEN0xeHOny0AYeG4nBuHIXkR8efHjtCsyUZXHvUaYmxb0Q",
+      "snippet": "# Podcast Clips Make Your Favorite Moments Easier to Save ...",
+      "source": "Spotify",
+      "source_icon": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://newsroom.spotify.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+      "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQM1cI8c6XedsDPs-b_ziaBCb_cXWvX7t1RFJmb8fCjzQ4lS-eGxcgaYqr7jfeBPQQRe8Jz1m-6RAzcTAf7ggmKINy7VFM1m1hj-9V7ykZLuCvS8dourGZJi08GrlqTGUWQsKVpZS8oRysbmiMKm37WDtc"
+     },
+     {
+      "index": 5,
+      "title": "Way to snip short podcast audio clips? - Reddit",
+      "link": "https://www.reddit.com/r/podcasts/comments/14tz50v/way_to_snip_short_podcast_audio_clips/",
+      "snippet": "Podcast Clipping with Castro: The Castro app offers native functionality for clipping sections of podcast episodes, which is easy to use, although the resulting au...",
+      "source": "Reddit",
+      "source_icon": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://www.reddit.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL"
+     },
+     {
+      "index": 6,
+      "title": "Podcaster Playbook: Editing Basics - Cut, Trim, & Fade",
+      "link": "https://www.google.com/goto?url=CAESaAHEIkXXhjpWz6-CrQN69E9nBFApAFElxyosilUosW_BXTfF_mJ1iDTwdpwsWdsPnt-X0_owSrEbSbAG4DGx1lYuW6jFDelAO0X6ghyCUVvUHaZJPeULAUht1R18rQQzyfFy8Dn2Buad",
+      "snippet": "Podcaster Playbook: Editing Basics - Cut, Trim, & Fade | Part 12/18 the most basic editing techniques that you'll need to know during the post-production. process",
+      "source": "YouTube",
+      "source_icon": "https://serpapi.com/searches/6afd66882560860a781ccad4/images/NVNF2L-hUvyWS39MAxzxKLs8Jb9EZLPCHRzyn0d69YALAa-MWgwhJzyw0Po407Rc.jpg",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT00iv03IYd2_H30PUUKh9T8uyrVAVobbmeiVLsgaXhgSfixeky269_CvIiRwBZ5M7ekaoWT4gC2-_8EoBL3iKzqHUqCZl42FZOEWwH5S2XU8OFKJsdNFIFymGsFWkSTU-98nGVNFMxhibvst7uemM2Ukdu"
+     },
+     {
+      "index": 7,
+      "title": "Podcaster Playbook: Save & Export Your Episode | Part 15/18",
+      "link": "https://www.google.com/goto?url=CAESbQHEIkXXJciWGfBiu556D6gWNCZn41zxGlsz923_wGB0QW7BDkYughifS044Lri4Eq4voGHNcycw-OAPjLyQ7nsvQ52-zlaZZFjLueq8GyMYZ9wjNEcFqhUFzMp4pAwgv90K_D1SivToit6UYfo",
+      "snippet": "Podcaster Playbook: Save & Export Your Episode | Part 15/18 file so even if I save this project file to my desktop. that's not an actual audio. file that's the pro",
+      "source": "YouTube",
+      "source_icon": "https://serpapi.com/searches/6afd66882560860a781ccad4/images/NVNF2L-hUvyWS39MAxzxKC9qel598oQH412RS5q5HQgndc4NNfYxeoDzbKw_tbzt.jpg",
+      "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSINRy0j4bZgzpUkUCeDsgj_WiTydauYI6Ju20sfNpDnYdzCBcn1GOAQh_HEMEPACR7KdXHQfbEXb6SNUNUT5Z7GsnPesu6z9WY0HI7KcO0O1gFxUifkRzFNjRF7x9d6Ta3L7fy_yV8oR0TzVpe3-unC2SE"
+     }
+    ]
+   }
+  }
+ }
+}

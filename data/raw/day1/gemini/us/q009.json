@@ -1,0 +1,77 @@
+{
+ "meta": {
+  "run_id": "day1",
+  "question_id": "q009",
+  "engine": "gemini",
+  "market": "us",
+  "question": "How can I add subtitles to a video?",
+  "checked_at": "2026-11-18T08:55:50+00:00",
+  "prompt": "How can I add subtitles to a video?",
+  "location_setting": "none (Search grounding off: model knowledge only)",
+  "model": "gemini-3.5-flash-lite"
+ },
+ "normalised": {
+  "location_setting": "none (Search grounding off: model knowledge only)",
+  "model": "gemini-3.5-flash-lite",
+  "answer_text": "Adding subtitles to a video depends on whether you want **\"open captions\"** (permanently burned into the video so they can’t be turned off, like on TikTok) or **\"closed captions\"** (separate files like `.srt` that viewers can turn on/off, like on YouTube or Netflix). \n\nHere are the three easiest ways to do it, depending on your needs.\n\n---\n\n### Method 1: The Easiest Way (Automatic & Free via CapCut or Canva)\nIf you want to edit on your phone or computer and want the software to **automatically listen** to your video and generate captions:\n\n1. Download **CapCut** (Free for PC, Mac, iOS, and Android) or go to **Canva.com**.\n2. Import your video and drag it to the timeline.\n3. Look for the **\"Text\"** or **\"Captions\"** tab.\n4. Click **\"Auto Captions\"** (or \"Auto-transcribe\") and select your language.\n5. The software will generate the subtitles. You can then change the font, color, size, and fix any spelling mistakes.\n6. Export the video.\n\n---\n\n### Method 2: For YouTube, Vimeo, or Professional Players (Using an SRT File)\nIf you are uploading to a platform that supports closed captions, you need to create a subtitle file (usually a `.srt` file) and upload it alongside your video.\n\n**Step A: Create the SRT file**\nYou can write one in Notepad (Windows) or TextEdit (Mac) using this exact format:\n```text\n1\n00:00:01,000 --> 00:00:04,000\nThis is what appears in the first second.\n\n2\n00:00:05,000 --> 00:00:08,000\nThis is what appears at five seconds.\n```\n*Tip: Even easier, use a free online tool like **Veed.io** or **Descript** to generate the video, and then download just the `.srt` subtitle file.*\n\n**Step B: Upload to the platform**\n1. Upload your video to YouTube.\n2. Go to YouTube Studio > Subtitles.\n3. Upload your `.srt` file, or let YouTube auto-generate them and edit them in their dashboard.\n\n---\n\n### Method 3: Burning Subtitles Permanently (Handbrake or VLC)\nIf you want to permanently embed an existing `.srt` file into an MP4/MKV file so it plays everywhere:\n\n1. Download **Handbrake** (Free, open-source video converter for PC and Mac).\n2. Drag and drop your video file into Handbrake.\n3. Go to the **Subtitles** tab.\n4. Click **\"Add External Subtitle Track\"** and select your `.srt` file.\n5. **Important:** Check the box that says **\"Burn-in\"** next to your subtitle track.\n6. Choose your destination folder at the bottom and click **\"Start Encode\"** at the top.\n\n---\n\n### Which method should you choose?\n* **For Social Media (TikTok, Reels, Shorts):** Use **CapCut** (Method 1).\n* **For YouTube / Professional streaming:** Upload the video and use an **SRT file** (Method 2).\n* **For offline viewing on a media player:** Use **Handbrake** (Method 3).",
+  "citations": [],
+  "web_search_used": false,
+  "search_queries": []
+ },
+ "score": {
+  "mentioned": false,
+  "cited": false,
+  "google_position": null,
+  "first_mention_rank": null,
+  "competitors": [
+   "Canva",
+   "CapCut",
+   "Descript",
+   "VEED"
+  ],
+  "competitors_in_order": [
+   "CapCut",
+   "Canva",
+   "VEED",
+   "Descript"
+  ],
+  "competitor_domains": [],
+  "cited_domains": [],
+  "answer_box_present": false,
+  "answer_box_domain": null,
+  "aio_present": false,
+  "aio_source_domains": [],
+  "score": 0
+ },
+ "response": {
+  "candidates": [
+   {
+    "content": {
+     "parts": [
+      {
+       "text": "Adding subtitles to a video depends on whether you want **\"open captions\"** (permanently burned into the video so they can’t be turned off, like on TikTok) or **\"closed captions\"** (separate files like `.srt` that viewers can turn on/off, like on YouTube or Netflix). \n\nHere are the three easiest ways to do it, depending on your needs.\n\n---\n\n### Method 1: The Easiest Way (Automatic & Free via CapCut or Canva)\nIf you want to edit on your phone or computer and want the software to **automatically listen** to your video and generate captions:\n\n1. Download **CapCut** (Free for PC, Mac, iOS, and Android) or go to **Canva.com**.\n2. Import your video and drag it to the timeline.\n3. Look for the **\"Text\"** or **\"Captions\"** tab.\n4. Click **\"Auto Captions\"** (or \"Auto-transcribe\") and select your language.\n5. The software will generate the subtitles. You can then change the font, color, size, and fix any spelling mistakes.\n6. Export the video.\n\n---\n\n### Method 2: For YouTube, Vimeo, or Professional Players (Using an SRT File)\nIf you are uploading to a platform that supports closed captions, you need to create a subtitle file (usually a `.srt` file) and upload it alongside your video.\n\n**Step A: Create the SRT file**\nYou can write one in Notepad (Windows) or TextEdit (Mac) using this exact format:\n```text\n1\n00:00:01,000 --> 00:00:04,000\nThis is what appears in the first second.\n\n2\n00:00:05,000 --> 00:00:08,000\nThis is what appears at five seconds.\n```\n*Tip: Even easier, use a free online tool like **Veed.io** or **Descript** to generate the video, and then download just the `.srt` subtitle file.*\n\n**Step B: Upload to the platform**\n1. Upload your video to YouTube.\n2. Go to YouTube Studio > Subtitles.\n3. Upload your `.srt` file, or let YouTube auto-generate them and edit them in their dashboard.\n\n---\n\n### Method 3: Burning Subtitles Permanently (Handbrake or VLC)\nIf you want to permanently embed an existing `.srt` file into an MP4/MKV file so it plays everywhere:\n\n1. Download **Handbrake** (Free, open-source video converter for PC and Mac).\n2. Drag and drop your video file into Handbrake.\n3. Go to the **Subtitles** tab.\n4. Click **\"Add External Subtitle Track\"** and select your `.srt` file.\n5. **Important:** Check the box that says **\"Burn-in\"** next to your subtitle track.\n6. Choose your destination folder at the bottom and click **\"Start Encode\"** at the top.\n\n---\n\n### Which method should you choose?\n* **For Social Media (TikTok, Reels, Shorts):** Use **CapCut** (Method 1).\n* **For YouTube / Professional streaming:** Upload the video and use an **SRT file** (Method 2).\n* **For offline viewing on a media player:** Use **Handbrake** (Method 3).",
+       "thoughtSignature": "EokBCoYBAWkUfROe0gKLwF2O/QOUzWkW5K6aNw2NOztPIJ2meoKyBKFkpjFk6C8xmYDAoJ4aDD1GvBrns7nLD32Ic41aEHl/g2K+Zvulj/A61f3otqHS5TO1xk5ka24N+iWch6DyvQpWGoIzPpOngzRCTfbRNkuiZfMdNKkeCw7/zv4rLuD7r2IyFn0="
+      }
+     ],
+     "role": "model"
+    },
+    "finishReason": "STOP",
+    "index": 0
+   }
+  ],
+  "usageMetadata": {
+   "promptTokenCount": 10,
+   "candidatesTokenCount": 753,
+   "totalTokenCount": 763,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 10
+    }
+   ],
+   "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.5-flash-lite",
+  "responseId": "F2j9avOWMZXq694PtpueiQM"
+ }
+}

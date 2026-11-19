@@ -1,0 +1,75 @@
+{
+ "meta": {
+  "run_id": "day2",
+  "question_id": "q057",
+  "engine": "groq",
+  "market": "us",
+  "question": "how to make ai video",
+  "checked_at": "2026-11-19T03:41:46+00:00",
+  "prompt": "how to make ai video",
+  "location_setting": "none (no web access; model knowledge only; max_tokens=800)",
+  "model": "qwen/qwen3.8-27b"
+ },
+ "normalised": {
+  "location_setting": "none (no web access; model knowledge only; max_tokens=800)",
+  "model": "qwen/qwen3.8-27b",
+  "answer_text": "Creating AI video has become much more accessible, but the \"best\" method depends on whether you want to transform existing footage, generate video from text, or create avatars.\n\nHere is a step-by-step guide to the most common methods, along with the best tools for each.\n\n### 1. Text-to-Video (Generate from Scratch)\nThis is the cutting-edge approach where you type a prompt (e.g., \"A futuristic city with flying cars at sunset\") and the AI generates a short clip.\n\n**Top Tools:**\n*   **Runway Gen-2:** Currently one of the most popular. It offers good control via \"Motion Brush\" and detailed text prompts.\n*   **Luma Dream Machine:** High-quality, physically accurate motion, good for realistic scenes.\n*   **Pika Art:** Great for stylized, anime, or artistic styles. User-friendly interface.\n*   **Kling AI:** New entrant with impressive realism and longer generation times.\n*   **Sora (by OpenAI):** Currently in limited access/waitlist, but expected to be the gold standard for consistency and length.\n\n**How to do it:**\n1.  Sign up for one of the platforms above.\n2.  Write a detailed prompt: Describe the **subject**, **action**, **environment**, **lighting**, and **camera movement**.\n    *   *Example:* \"Cinematic shot of a red sports car driving on a wet highway at night, raindrops on the windshield, neon lights reflecting, slow motion.\"\n3.  Generate multiple variations.\n4.  Pick the best one and download.\n\n---\n\n### 2. Image-to-Video (Animate a Static Image)\nThis is often more effective than pure text-to-video because you control the composition via the image.\n\n**Top Tools:**\n*   **Runway Gen-2:** Use the \"Image-to-Video\" tab. Upload an image and add a text prompt to describe the motion.\n*   **Luma Dream Machine:** Upload an image and specify what should move.\n*   **Kling AI:** Excellent at maintaining character consistency when animating images.\n\n**How to do it:**\n1.  Create or find a high-quality image (you can use Midjourney, DALL-E 3, or stable Diffusion to create the initial image).\n2.  Upload the image to the AI video tool.\n3.  Specify the motion direction (e.g., \"camera pans right,\" \"hair blows in the wind,\" \"water ripples\").\n4.  Generate and refine.\n\n---\n\n### 3. AI Avatars & Talking Heads\nIdeal for marketing, training videos, or explainer content where a person is speaking to the camera.\n\n**Top Tools:**\n*   **HeyGen:** Industry leader for realistic lip-syncing. You can upload a photo or use a stock avatar.\n*   **Synthesia:** Corporate-focused, very clean interface, great for multilingual support.\n*   **D-ID:** Good for animating static photos into talking heads.\n\n**How to do it:**\n1.  Write your script.\n2.  Upload it or use text-to-speech to generate the voice.\n3.  Select an avatar (stock or your own photo).\n4.  Generate the video. The AI will match lip movements to the audio.\n\n---\n\n### 4. Video-to-Video (Restyle or Enhance)\nUse this to change the style of existing video footage (e.g., turn a live-action video into an anime style) or upscale low-res video.\n\n**Top Tools:**\n*   **Runway Gen-1/Gen-2:** Can restyle video while maintaining motion.\n*   **Domos:** Specifically designed for video-to-video styling",
+  "citations": [],
+  "web_search_used": false,
+  "truncated": true
+ },
+ "score": {
+  "mentioned": false,
+  "cited": false,
+  "google_position": null,
+  "first_mention_rank": null,
+  "competitors": [
+   "HeyGen",
+   "Synthesia"
+  ],
+  "competitors_in_order": [
+   "HeyGen",
+   "Synthesia"
+  ],
+  "competitor_domains": [],
+  "cited_domains": [],
+  "answer_box_present": false,
+  "answer_box_domain": null,
+  "aio_present": false,
+  "aio_source_domains": [],
+  "score": 0
+ },
+ "response": {
+  "id": "chatcmpl-ba2709a3-0091-42a6-b2b9-338e4937b38f",
+  "object": "chat.completion",
+  "created": 1795059710,
+  "model": "qwen/qwen3.8-27b",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "Creating AI video has become much more accessible, but the \"best\" method depends on whether you want to transform existing footage, generate video from text, or create avatars.\n\nHere is a step-by-step guide to the most common methods, along with the best tools for each.\n\n### 1. Text-to-Video (Generate from Scratch)\nThis is the cutting-edge approach where you type a prompt (e.g., \"A futuristic city with flying cars at sunset\") and the AI generates a short clip.\n\n**Top Tools:**\n*   **Runway Gen-2:** Currently one of the most popular. It offers good control via \"Motion Brush\" and detailed text prompts.\n*   **Luma Dream Machine:** High-quality, physically accurate motion, good for realistic scenes.\n*   **Pika Art:** Great for stylized, anime, or artistic styles. User-friendly interface.\n*   **Kling AI:** New entrant with impressive realism and longer generation times.\n*   **Sora (by OpenAI):** Currently in limited access/waitlist, but expected to be the gold standard for consistency and length.\n\n**How to do it:**\n1.  Sign up for one of the platforms above.\n2.  Write a detailed prompt: Describe the **subject**, **action**, **environment**, **lighting**, and **camera movement**.\n    *   *Example:* \"Cinematic shot of a red sports car driving on a wet highway at night, raindrops on the windshield, neon lights reflecting, slow motion.\"\n3.  Generate multiple variations.\n4.  Pick the best one and download.\n\n---\n\n### 2. Image-to-Video (Animate a Static Image)\nThis is often more effective than pure text-to-video because you control the composition via the image.\n\n**Top Tools:**\n*   **Runway Gen-2:** Use the \"Image-to-Video\" tab. Upload an image and add a text prompt to describe the motion.\n*   **Luma Dream Machine:** Upload an image and specify what should move.\n*   **Kling AI:** Excellent at maintaining character consistency when animating images.\n\n**How to do it:**\n1.  Create or find a high-quality image (you can use Midjourney, DALL-E 3, or stable Diffusion to create the initial image).\n2.  Upload the image to the AI video tool.\n3.  Specify the motion direction (e.g., \"camera pans right,\" \"hair blows in the wind,\" \"water ripples\").\n4.  Generate and refine.\n\n---\n\n### 3. AI Avatars & Talking Heads\nIdeal for marketing, training videos, or explainer content where a person is speaking to the camera.\n\n**Top Tools:**\n*   **HeyGen:** Industry leader for realistic lip-syncing. You can upload a photo or use a stock avatar.\n*   **Synthesia:** Corporate-focused, very clean interface, great for multilingual support.\n*   **D-ID:** Good for animating static photos into talking heads.\n\n**How to do it:**\n1.  Write your script.\n2.  Upload it or use text-to-speech to generate the voice.\n3.  Select an avatar (stock or your own photo).\n4.  Generate the video. The AI will match lip movements to the audio.\n\n---\n\n### 4. Video-to-Video (Restyle or Enhance)\nUse this to change the style of existing video footage (e.g., turn a live-action video into an anime style) or upscale low-res video.\n\n**Top Tools:**\n*   **Runway Gen-1/Gen-2:** Can restyle video while maintaining motion.\n*   **Domos:** Specifically designed for video-to-video styling"
+    },
+    "logprobs": null,
+    "finish_reason": "length"
+   }
+  ],
+  "usage": {
+   "queue_time": 0.168545543,
+   "prompt_tokens": 17,
+   "prompt_time": 0.001092395,
+   "completion_tokens": 800,
+   "completion_time": 1.515801713,
+   "total_tokens": 817,
+   "total_time": 1.516894108
+  },
+  "usage_breakdown": null,
+  "system_fingerprint": "fp_21e59ac2de",
+  "x_groq": {
+   "id": "req_01m7ryawd8ecrbfdtj90vyxtj1",
+   "seed": 1201514342
+  },
+  "service_tier": "on_demand"
+ }
+}

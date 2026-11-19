@@ -1,0 +1,251 @@
+{
+ "meta": {
+  "run_id": "day2",
+  "question_id": "q070",
+  "engine": "openai",
+  "market": "us",
+  "question": "ai tool to cut videos into shorts",
+  "checked_at": "2026-11-19T02:42:49+00:00",
+  "prompt": "ai tool to cut videos into shorts",
+  "location_setting": "user_location.country=US, tool_choice=required",
+  "model": "gpt-5-mini-2025-08-07"
+ },
+ "normalised": {
+  "location_setting": "user_location.country=US, tool_choice=required",
+  "model": "gpt-5-mini-2025-08-07",
+  "answer_text": "Good — here are a few AI-first tools that creators use to automatically cut long videos into vertical shorts, with a quick note on what each does and a link source so you can read details:\n\n- Opus Clip — automatically finds highlight moments, reframes to vertical, adds dynamic captions and transitions so you get ready-to-post Shorts/Reels. ([opus.pro](https://www.opus.pro/?utm_source=openai))  \n- Descript — transcript‑based editor: easily find moments via the transcript, turn selections into clips, remove filler, and export platform‑formatted short videos. Good when talking‑head or podcast audio is the source. ([descript.com](https://www.descript.com/clips?utm_source=openai))  \n- CapCut (Auto Cut / AutoCreate) — mobile/desktop app with AI “Auto Cut” and templates that auto-trim to beats, reframe for vertical, and add captions/stickers for TikTok/Shorts. ([capcut.com](https://www.capcut.com/help/how-to-use-auto-cut?utm_source=openai))  \n- Munch — focused on repurposing/republishing: AI picks shareable moments, adds captions and platform‑ready formatting, and includes scheduling/repurposing workflows. ([munchstudio.com](https://www.munchstudio.com/features/video-repurposing?utm_source=openai))\n\nQuick, common workflow you can follow with any of these:\n1. Upload your long video (file or URL).  \n2. Let the AI scan the transcript/audio to propose highlight timestamps.  \n3. Review and adjust (trim, change hook, set clip length).  \n4. Reframe to vertical (9:16), enable captions, choose a style/preset.  \n5. Export and upload to TikTok/YouTube/Instagram.\n\nWhich do you want help with next?\n- I can recommend the best one for your workflow (YouTube uploads, local files, live captions, bulk batching).  \n- Or I can give step‑by‑step instructions for one tool (e.g., Opus Clip or Descript) using an example video.",
+  "citations": [
+   {
+    "url": "https://www.opus.pro/?utm_source=openai",
+    "title": "OpusClip: #1 AI video clipping and editing tool",
+    "domain": "opus.pro"
+   },
+   {
+    "url": "https://www.descript.com/clips?utm_source=openai",
+    "title": "Generate Short Clips From Any Video with AI | Descript",
+    "domain": "descript.com"
+   },
+   {
+    "url": "https://www.capcut.com/help/how-to-use-auto-cut?utm_source=openai",
+    "title": "How to Use Auto Cut?",
+    "domain": "capcut.com"
+   },
+   {
+    "url": "https://www.munchstudio.com/features/video-repurposing?utm_source=openai",
+    "title": "Clip and Schedule Videos in One Place | Munch Studio",
+    "domain": "munchstudio.com"
+   }
+  ],
+  "web_search_used": true
+ },
+ "score": {
+  "mentioned": false,
+  "cited": false,
+  "google_position": null,
+  "first_mention_rank": null,
+  "competitors": [
+   "CapCut",
+   "Descript",
+   "Munch",
+   "OpusClip"
+  ],
+  "competitors_in_order": [
+   "OpusClip",
+   "Descript",
+   "CapCut",
+   "Munch"
+  ],
+  "competitor_domains": [
+   "CapCut",
+   "Descript",
+   "OpusClip"
+  ],
+  "cited_domains": [
+   "capcut.com",
+   "descript.com",
+   "munchstudio.com",
+   "opus.pro"
+  ],
+  "answer_box_present": false,
+  "answer_box_domain": null,
+  "aio_present": false,
+  "aio_source_domains": [],
+  "score": 0
+ },
+ "response": {
+  "id": "resp_04b937eb7b72dd6b006afe622ac7a087d0aacd148d3cd1cd7c",
+  "object": "response",
+  "created_at": 1795056170,
+  "status": "completed",
+  "access_programs": null,
+  "background": false,
+  "billing": {
+   "payer": "developer"
+  },
+  "completed_at": 1795056194,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "image": {
+   "context_compression": "disabled"
+  },
+  "incomplete_details": null,
+  "input_transformations": [],
+  "instructions": null,
+  "max_output_tokens": null,
+  "max_tool_calls": null,
+  "model": "gpt-5-mini-2025-08-07",
+  "moderation": null,
+  "output": [
+   {
+    "id": "rs_04b937eb7b72dd6b006afe622b334887d0b6543bbbff65a8b3",
+    "type": "reasoning",
+    "content": [],
+    "encrypted_content": "gAAAAABq_mJEQPPtEP9E3NQwxQMHGfTxjsv_PvRBmHnuol0rPPCpoM8CgGBpL9MlVcXZEz0ephW9WR1wjyT4XlkP0rybx6zVdVJsW6oaudXBso7K_MHWLnzIpthliQC9_QioTUXfVv4xdf3sWV9fZA-tq4BSHsllcXLNrgGjics55kvsLLnKYJItA7GD8SZgdgTaBjqq80cbp0shSF0lNO-Fed8J65osyvlAHJVapY7PnB43oib9BuXn4Ku5mZGwHcjLtJrWK5xI3Zp5AB5T6fbDNWgmQx24BG_pSKGECHau6nv5QzbOAWgyVcq59_2Xlo8638QN5RTRaqq2zDX_75VGTykaACNYMqjDsRwAHKZ3HbPT6sKYtMjIQz1WFVJdJqkMwt6kYyNgajC7ivekleGydpEJl6PEfgWG9A-jMIo7kZ0YqiVOFC9RvmlHF1N5zm7igCkpdsO_ZI7TPVkrNDDLGRmTPMulOs1lNam-e6BGfwKx8qd608OhLXfT54yT7DUS7jYfo7YGgLgRy1XsWJg-tBvvxJuKrLLcrTq6FBbTGtT34wX8B8fE_Dh1bGxsS9FNFJOq6jOBlGNS1yKEY5yoZzk0QEXZ5rqwZ7nno7yIl1JPJQ5-uUbOcNLuqQ6BZlJEtPbeN5gZqYTMhxdPWndesSTItgaEevdZLFWW7NyKrMkjJ9yJNoi-Z9bGAM7Pg9Si_V5k8GYTQZSLLXowHpslBCd9SmA_t1pvxXtyCiYFFjW7eGq1cJLH1gPma_ggxxu2aamzl4tTLeTSjVJ8S79pIXHyMC3rsf9nOJvuugKtT_JZi3icPZUDXrIFINPZ6GV6-UCAd6JIDxL00GUtIpUbC-LbMMqqr0af_4sItwAvI03C4uwMk3-u4v2W0R5spPZwfzDazLMmtLY1jSTbx5y2oHMt7fhCh8IibjkxRuOPdZ68IbLyPhxyk9Meu-m3VvfZRDhZKfkk9D0VqawPvY5pvnAL5uD0Zf3ELSpuVDwpOHUJT1Yw3nzGylF5uIU-pLyKv_4o-YnELPsUfHvbX1UJ0mOCE3TUD8nWbRuqmSgfS_uVisVb-GsbzzaWt0p7FUbAO-i2zqotrAgi8qfBzcmCUxdUgKeSam_LFHRD05nTw1PasOB11zL8vNvDnvJ_uQDC31uF-SbD7ea7c0fWAzbdtg6-0U6YnUG5EYuXOA4Qo_Z7td7pPJwm45h-Q3nQ0RkEgygH91U9A2ibu0Rg2XVWx1xnH-MbW_WlGKBiUnd5vvfHcU-EkmXEkbgjK6x-KGP56XASMnbaqd95Vp5zjJDaKhW5Vhru2XeGStMN8BewDHLyWZLWKL0tReQWtfqkZCSJhM8pE_MwxMQZdhj1ToHJQVdmY3g9x5MEP7FOjmGMT-uCfcTjinWyJJeTxpcYHVl6bANNm5-TM8AZKed537OWEjLQ9SxerwEty_-Bcx-HBRupX-9UrarHYDARhkmRqYOoYqmLcpYAK5KtnR8IOHUtvafMsetWhZ-_xULjR9_O0-oI18xel-R8sAB8sjC4XLRP0Cz76NThKQkiuk6Dwm3hKz_Dect-tlC0I1rD-PfxKS9BZxCTc6Pkg7pV2K6yQEz-OcroTiIH96Fo6LUg3KgYkDxsEhp-swTkcZZoegLDJRXd1y4FMX4b26Lp3g2kd4YN3VoL5R779AhRlI2y0dfH_OxldOOlg-tWSA3uXqU3fGsNqJqSVP93poO2-bDj6F53Qqb4j7ScTzHPwhOvTUTxi4yVENe8WZe4AW_Zlo3gi6E0zvqxP1vJijXf2mNMj9Drmq0fVwgv8muNj0aZj2DxCwYvmVqeEB3QMDZNM_4f_xh9QrbVOnJeGEmRoQ-qid1KhuT469y1SYrxuE7z0lbL9Y1EtdYW-Xfz8SzeVOKlsRFIJ5CNdRO0YrspkSacfnn4lKyWO47zmOblnKcYh6R6s49PxF2imy_m_nQ247B8tG_Cm6H1oe7lQLHD72Ked45BfNO1tuTOIBtUe1sa3VNOv5X5ZKTqXSYqyKlmJ-PXpdHTTvREZh2vsQ-Rq9ZpefbS9kvCoe0x5r5Mu0vkUyXEBYKKE1pYUKtmj7LAUTQeOE4xDuV27dLObB_szmcMAJitZ8P3Kj2S10LOYPHOm5bglao2mDfKd10ZcHEqSRUy8vGrcJdkSEL91rYV46O19EvMZEerFXUUYFZ_PqgpM8weIHAK_PM1uNUtA9IKCkr5AOtluW-EoJiFx3xUgH4RDlcOYgmst8iXIdzqayfDYFnKSYk1V4bHN9he53L2SyI84Gg5LOq_d2GyZ7dXNc66iIsmg3aM2hk-c5b4C0in3EL1fAmLxNVUHxu0UZbvV9AiW1xsoptsXsubiCz4fGiDT_pYIUK4DCL83i87LYnFuupnammiZqzpmtFvGJuqcZoYtDOg6M77C1Waa_6Dw2OaDz7R-LgL3t4BhJTDcotttRoIp8eXqRFi1KiIFtxwWVkOLpOoJfMEDNUw3iO-BErGb9TFNsVlFNXrKYkrTjCHvvCfE3ETsTL-q4NWhAkiWFa3KksCB66LjPj6PDRvcsD3fqB_LThQrnYEEbXfcq9FIQ3e9zpQiiUQ90yz5FX-EUGC5s_zFDiBCPIFi_bhbS-HEJO9eauYyozuEdU0Jw6C8AknqA1u86F8rCOr5gi1ZSFtzhIcyiEJFsxgS7gZ6e3gs5PabzLpwmR96ZB9Qnf4FrN408hNvC6x5mNcwPypIZj9KAUmafOy21KYOWbSA68aPumVVFQI9Qiyu8qStnav5kVgKPk4966Pgv0olnSfGOpGINTA_iThVh_MbeBquC6wBFhoePXay7Gaog2080s4Pzrh5ehZoOmDBHvUijgaSWvt4L48YjWVne9ePCO2N2rpHu_mwHPFwgbRkNV-yv8Ss9pqJNX7z4DpfJnLYjv6oUiecVfcCBRim7UoYL6h5DD9-hdR3bqtsC6AnMch7jusEQHa9E81K6EYuGrUjpd13lvUoQsgXg0H3HD8wTnhi4EK_TyvPjJhyYVnMQtDEQtqcR_uAPH40V7t00pfAqukAb0RsN2jI-1IGWhIJREnEzY3G04PH4ckRr_QQq2c7qLU_Gy5eefn30rD7tVF6-W9uzGeKWcWlN1qW8U1iQpPluLgRjGxKwB6rmiKbYqLf7bK1QUH9vifq5e-zZpehdJQ0tpysrkC1cQSGgNUdvqrk3sZGyyeL46chf5QyEbD3Kv4QHPifvqqUqylU-IlOelW90k5bm8uCMzOIf2Pzj7RsmT0quUX7r5N3aRl1DHUYXhmvBQN2EdOWrz7fYaaImLg3976-U-vc9cVmI8Q7eWKo6GAE6YWp-c_hxYk1cd38w10XCohxv9LdU75kCbvYo9sj2GuOhmERMMGCDxUvxGk8DHbDyBEHIVnBD0iit1CDaDC-f_8W_sDNJybNW1JbjCYzgX3HPYXEP4q3_Owl1n0wgO_Pa7p1E6aCHPzO1cTBMA2kjFJ4B3D3ODXqu_a8Dh59s_JB-HbDVlBrOb0QMI9_RASudBjHXSEZ-RunyuO6Q5OyAgRh8pJwghBp_llt2BdrC6Q-T15SojaCmViff1v_P0D2eDNSY88vq6z2EeNADdtUHgHVoTL-OBV1LQ5UbThZvhBSPTt0u6mXItj3IVTMJN2V6axunDXDSV3aMSIqJlfwoRsasWTEGCzLYtFsWIQlVKkysADUNS8dvrgzcDBCLd6GjH-IHubKM6_n5bF_s2-WNxr6Nvx9RwvUZUCD0EQUwsEBuuL9qEbJt3v2FRKjXLql8ZaEvc1_8EgEO7t5AIP-lo9CBu06k8PhbLYx8BKU4UTYIW9D2VXb6L7ieBw-hOUR8WoKKFRZjkTdqMIhWKkjgiH3Y4Z3MNquOdo4E-9kuP_PKvqbCVOGqYd7yk1vmbU6_1RrLxfrePcduVFxhGq3ksaYUeXFwUSkRdes2m8H208WFHUNcal0jXEcjQj1vR-y4CkwSwn_uhmlN8IYS4umSmfwoU4bhc2Bk0B54GSVW1LZ39db1HP_fmkKR6IEZHkwQoXeUrSdukoQRIfN0MwGXyiAtrd-afFN7jA4bbN-q8qGQz4M4c2lrd0RdsvCc_ZN1OuXHJku4RU5aVwDJz92pc7Hi-J5xm-HlXhi8RL4EZQU7HrbHIUMeHJS8bol2SsV9leEwbK4kCOmNtKqQfsADCsy0HLFeY3cwQ3TgvlL8Cx9afA-MEbUOPy0NfdRXN06Nm8sQSyVidKG1tZWBf2RCUqpc6JdzG-DzAX9Eg_ZzJwmZYNxaD0h5Pn9R6VbSX_yGxx0oR3wBAQahZC7QuBl1JGhO1_znUpqGxXHciG4lJJQt2YtDLc31tYvmQVAeJviFzHPcwW5U0SUD1r1DB7mywMIEbQoa6daEr7LFRjnyYv_4G33pRKhDYkpN4A8FYUbREPjZrYqgO1agrleh_XL59eSNze4tBDuxLlc-qoCOfzWUDltqtTvJTnFL-IWHuHjfTD5djMZdH51ndjZcEyu1IlalXaJeiNnLnuqOonmvyj-1TY2BkGyXOl8YWUDJfPKLcZgXZyBnkYJvIK-GUdfy6eP4l7O3TWE0LkKmSuCKsztcSwGfT-MA96LhuikOdGeFWWicpct64gr9Lj7z5R7Glf4Dtn5hYw00ObRWsvOGBo6evmSmwVHJ2DDMtn7hk73suka_SKuLIdRnHKQfaicvn6hVC02sVMv8YsF4vIN74Q7-gi2hV07_zj0u23ba02X_8gppiZrH1O-6xGsXvMapXc-1y1xu-PxGHT9CnMSs9syFp0bA439SmfAAkSBzWuPZ_9MQAzECEf0TBkvawvpv03dY5fBWyKR8uY6yK8WwEc2x8icK9WVHSUT0gQeIfJI3nHel8Vz-DqXI4Kt9nFWsoiinco17WiIzQg8NJDyBdnFBGVCMng1CHo7hHRbozxuoufig83iQrS7n73DQfJyRDiLz279mhwAJO73g5VBfvejkGuNCQrfuaWRZOauMAXy7nUYNbPxFch52ONQJMfBD6db4xM_mpzQOID8iN4JH4wlJJPw1wcD1Ylpfpx84D3ZoprEYDEciuL-OU0aolbZ31c3MQjRLDYCvn768GjCUVLiwk9t3F4clrreHCPLNzyfApZwVZQ80oShjYgqwP7MOt9G9bKXz5fjdUO971PEOo-0WRXB-bQ-b8F85Q6FHaNN0cTaSSidQTRo4Hl-TitrVKcNvVV-VvupYfqE1bSNWMTI5rfBBgjkw3ONtES0zYUs5IP5P2W6CXtdZ9uHS9I1D95Uja7F3D6rbwLZr8IfQ6WEIDhxYhs-zozz0f5UkjRiNizHciQZZBYdeHb6OqZzNBZdw_VThjwYdfIF9gcdNPSCK87PeZN7_hyExEo4PdwPYAM8JLIH8xjMocgBLvS1mG3f3o3mzaIiRO7n80vuZEHJDB6BEsWXwb2PFPiCC_Dbynm9XEHmmG-3vxkRSJPfqnVZbCRcO5Sh55OEEWs_xCe1R7mCoSN6KoTQjr_RjV4Gyo4BiHA4fNUvX0tz5_sgppKRPEJlNGWf4rguhQZEggQZ1qXo-70hBj3GeioxRIIB01ElcUoemPUtJKUqY_LZAtXxDM75BEeP-Xtcpnze__v1fhJVF3xIgvXmICw6FE4EFDz3-qTvaj6Xkkrv-aC4TqNnSNCQeS5og1dqgMQdqczXrriYEUknULil56myALSuAAL3En08P6CxnXnWEvQGA5hxBzyG3rBSoCeaMhqhgipvXnfkM2Ghe07cLHP5Sdj-pPZMm1htdnFbdqIDxKzNHuBzpFZmPwCoZGGF3J3_aaS0zx8z7ClSBMG8Anhi_xbX4H-SysVnLPlRBS8KXndN5aqfEs8pkY8j69Pm00u1uizLgt3YhRotRPgrdO8ByF5FEFSObV2tV-kFr8IRaHbYebvia-MbOIVj5WwigbQuXTbeVXZKKp88_t45vmun0NE92UaHqMTLoyZ0-YGQQAM9e9mVKkgnvdecmD4j_9zEM__GuQYms7OIkinsbNKdo0MboSxgsNxDaBhKVRH0YLY2O9lTeCC2h44ATgnJy_S-0pQwl0-QmETqOBc8ZcfCCWztDodPUG-UHNnLWjW1dOQo7yhIqy39TPr15hWMlUUZaY7bpzcsObfdQSj0YZtHOS5Xpsfzwewl5I0BgO_pfJNYV6_bRKf_GWSFtUamutoWW6PT9ojQWDEG6BNVl3AGbXV5ygJQUW6I9gEITy3QVroU0hv7cA_dwIAqZ25oiXcaArLsHuFgwLTqrVAOpb6N2RTGswz1l-AHxGKI7p4CpKCzmkA80Pe45FQqOIffsJiXuNxwuMmWJZMgJNTX3dVK7bwz6LlQGdbgwga1qVRCj3hYOJD9VAtCuq_S7Y0_6Nale2pRfqU2n4uRWbUzoGXmHIcvSoHiuZa-mDVZ3V9fNw-ORQjAl-Fx3TLsEAnBFN69yhDm9QPa61WG8Qy_c7OlyEZcl6PAEML3D5o6RDFWh170hc2HDINPi06QymjaiF5_sJLG73SkfIYUHy6cCpGFGnW3Y6rYc9iaurwjpwQQZy99FeLA-le7nG49rAvt92hpLC3aJDlwUPXqN0UF9-04DO4t7g6pyh8FEmpf9cCDUJE-JWyAnWU6Y0jM4JxwxmCzP9HQ-9Ebg0hBpnXCp2BzSfTRwfACJzDA3Oq3Trc4hm2XZUnh87yNQfSjtEhSQwB8Ssn8jS_NQjOB03hooHQyvniqpu5JAFKdYiHX9U3sK1zRi9k9UiMBqunfJgyz-RP5UUZLfnYnRUOsL81c7XOkztCIdk1lTZ8aIe7bpVGXIYB3zGzXL5PJHQVuqUNfNhaxeorfTN8MuHI0csRvpr-JqCx8v9tdDMWdOQ3tauJGAtW0lM94BG2YOtG_w==",
+    "summary": []
+   },
+   {
+    "id": "ws_04b937eb7b72dd6b006afe623106a487d099404215d3cf11a5",
+    "type": "web_search_call",
+    "status": "completed",
+    "action": {
+     "type": "search",
+     "queries": [
+      "Opus Clip AI auto create shorts",
+      "Descript convert long video into short clips AI",
+      "CapCut auto cut AI create shorts",
+      "Munch AI create clips from long videos"
+     ],
+     "query": "Opus Clip AI auto create shorts"
+    }
+   },
+   {
+    "id": "rs_04b937eb7b72dd6b006afe6233751487d09cf3018007a7a0f0",
+    "type": "reasoning",
+    "content": [],
+    "encrypted_content": "gAAAAABq_mJEAyJv59LDqGA9yrH0nvf4iMyt9vtN7aPButHqG6eXEDHNZGogIGy8sIuCGWCL0SjN9bRYhz0ftAIY1h3SgmknC9eH9XR_xtp6KE3_1341ZhpCXtiC7tvO_GPFTVW1SywH17kw-AZYEMPkhTQwgEkhd1G3lWYe_MOkuk2Ka6cDAXjujiVRgnvomJO2VDaN5f9VUxERiFgo6fkjQzkeD7Khxd0tAfYh3Aza5rV0SOtMUIqC68y9DdUuLL17HGKxBhW4j-j1GSLnoi-qErUaVfT_oTqP-QmzBvZu326_N466zn-tFEYf0lSwk86AneXeSGYR7FuBhT2kRsQ1GI98E4Hx958RLbNVoFEhRLJzJ_4iDI2Rp1VPi6hHDZlM3uW45x5gswGlhYtQmE1O63Kxo2fbDBY425GO6x4G1PjInbludKdi8VwEoRl5sqMtW_Y_e_7POknH8UPsUqO7uDps_tbfpyPt4LHVk7priwDUcSgQnO54AVwvRf7uikm1pj7xFSMqVfKFT6JR1Ig6Rn94pbVwFEy_lw8RUvRkEPiMot-TQIPXRAgl1MRrS3Yk-wULmjJAbtHN9hp6m28xLx1UY2Tk7M2whcX8gcp7AEp23aIArprd7rdYWaIBroy53SvO21t6pmqrmY-p1vp_fsAhy9TnIP2pcudSPEapngW__OBmfikzV4f0_c1QZo2aOM_H49pf2fREseWDXkdUHb8uyvBf8uQ-EM8EVpvP2AQp6HmGhYXEDauKhkixd9GE4ar9p4nQZlF8gfVBmaKyXMKgLhGuLz4Af9cH1HXkYeJ355JMwijdVzileKa5rnPcgXXSGdRSeNIDtO8UAykc4O_QE3yIpo5z6_mmhNbPAIbnsw6HN38VpwGtDVEV9EL_obmoG9NKUDveFKRipccrqmedvz0AHYv_UBtfXpJ1cWsVgCS3LWe_WfOwhVWKoJz-0kjuN8Sb-OPaiXWhXH3pubLhCvzgV6z55iy6SjpnoC033tkVGA4WrKVa2YB6c4_lT-Ni9_S03Cp1dDDn_ROSYZ-jli9ouVNmuldhg0DAJ0gJVdQBEjKqpC8h0r4z2XqBiiOOm5RVAtwCcnwt5fZkjdcMo_3CrLBTF0br4ZE_DnMCysNYzeEuP4wgH0oV6aEXSYG9QDNkXRqWK69w0f2ogimHu0FkMwu6QZyuebCikL_jnIoqDReOioD9jFHggQvAk4c7FuC5Gkl_rJ02r6Sg-uzPrSzqpYs9WSRg0Bhzmgt-WjrvOYqtfLrhmeMEB9-VL4ViFvi-jGl6O3A3eU3PynGJz9gotbptMam0OvK1boM1WlW2CbxjWgwh5f7l5DaOWhgpPG8Phn6SAhmlW26CNJrJr378dQ1jPPUBnRwwUR59GsZGlAD4J9taSK8DIWDiuD_UC2wYDqu9Di-68rfzUrl4Pd-Agit3jemLv9Zbr0IJ1TXa7rop4hNwAb4LYqlD_jkVulwaf0lL1tUI8IsLgPJk-62ovoPEfAqY3_qsWnIDlVbDgsDf9GN54jFt-F7vKSPAdRI_MAizmaBYPdNoyUAd5GaAPDZyCZ3mOHalaM9YYkX4vidtRYJg2bD3wEdyraU-b6SNA_UW8ZtqQyWxwRHf6i57GDEyNEzhVnnYZYryzGKrRlfc5dbl4ko6SluynfIBevY4RGn8TSDvfYpYcE1iSaNnMdN0E6g-4ESb8HWN9aGhi_MJpe8SZImCm00yltf84d0fuSlRtizWtUliZs0jUM72RBxcp3Gjn7xXt9nzbSIaZR2Kp3cOp7Dvdx7N-6Jv-G458mAwKNs3c0B9N8o3iyLSNTxxNiDTKPTxkMp1Fy_MoB0JL0YOekEvzkTdtEGtiv9A8fCaETsn9Pg5roFq8rSfUcLzRvO6TqwvtGhCeNy5V_XZZQifzOOv_moWc9jyQDgtTcnLzhKLKAns9QDkihxI8fjAS415m0qN2swzGvIopt2m29ucEgzTlfCCVQVFAZy6qhHUpuqK2jzDVySx69UeAfRCu3S4msZkSUYprfemktEoSly1tGLl42tFSa8CS_IkMtj_LMjs-oWCfFmo_p-8wt9oR8fo9fp79aR-7_V31SWG8tBZuDPcq7VIv8TPs03nRy5zlCMAc8s8qdAaY7OWrUTSgJzDSwyNyPvnfWF16Fbq7pKpwc6qKVWoqlVdwXOcA_fwvv_kzbsEMMKk03noH-g_qkY3LVWQxx5scbzff6l7vX-ETs_sY_4jd0kRp3wJB3UQtBofNsuRSAYkHAs16Zlt3rH6VeCCd3UWZGhmDC6E25JUiNFphze16Vn1-GAKK-2ZHJcPskC1lw0-mFMT-N4FKe-fOJGqrojRogbOsQnZAPrD8OLGrX24UrNCQ-B72cnuoC3mxhNYKI9gPqsMYruvqgJhE-6jQkBx_OcRVOvkp_v5IZNg_rva6s4i6JXdw0kV7pLPHqWXswWufMHt8OPbDkWtY9hl5NPVBuU2pBKe_dR0V5vtvWmdF1eZakcNS3vpL1vcJtI_nQubZusASvNFfyB6TgXBmO5zrlZu5CBvjvgJZ_fR3wbyaAZsKcBfpTkHHPXgvDpnjTNeo2o_vuAqOrkLsmpkv3b1-stGDJPxYhR67MoXZaSY3pa9sjinq0kNLmxJINUSWSHO8JCDjXYy1q45uP-znULt5OFknddjsutVZrnZKw5q1QsNIsmmVfFYoAg59o3uSt4fGzRrv2UHh7gk4bzAhvwuZ4rlqbGh5tqmtxt1xCvM5B6mrx_uP1Gn4Yd4KwsTS1exr-lY15lSdnZRdm6ShUPnNQ8bcP933qMPI2mwVS6d0PmoD5lk8jckkZ4VB5PMvpwj-_kO8CUXmhG_EZUNmE50P9qY5CU6NsU8OfS1pYCgoOiZYmAZjjlnRRkwYmCfua4pP9n7qCGrjJPX-h4T7BtrvmzDCsjrvh4sDJD7yLyYSzUvA1mt86lMtlCzK2MpOqUBNkbjBaDs51VyQQXf6rGGPy_0MH0gunTIIQeY5cY7PSiWnlVRaSE3okuz7XhNtMQqD32TsjIbwBw292-6Hsz4PbCWS9FteoD5kuKQVCsWj_nRHwl6HBuQhZjh1RWm9UANoXfOs2gHzkHSuJVzIJDuO6Y965ElQtm7SX-vBIP7KlP5XTQ18XEmRYrrrNlh0QmSEUNXkgTghvY35j4MHKjFnYg0U-Qql6J7WTd0zWzUbEzeUfCqxUGipGBlo7O3Zy0jv5OLAFUhqiQuN9j_CyrxhbJWWAoZ7wexvfSTuWR3ASSjdVyDOYCUmhVRnJxu8RiljG2BYupA1Y5qLkSlPDZ1cl_WOuvtsBfl3MlMcUvxiwtFUNk3Xa8vzA2YR0zzzNIzenk7ym14VGHcVHyJT8Q0U_uI5Ls3VevtULgdQ1migHYprWXRwYDd-9-9jwKupc-ERZ8BRr50Bw1AUnC7B3hNrSaLJevZtAsHWxPWXVSaqrAbu0g1rIfwMMAgQPeg9bvlw3u3WgdKwl5RTZYa8oIlfnPOtAgevJSiZ4ohthT57qz5lfIgK0McVbttUUc64XsZml1PydmElnd5fdZQrTfeYwu6HPSjNMWmOE5Zm5mtIw8RlIqdLPoYvOaXNzf54vTFfvvEXjH-tAm5Vc95AXL6fYmKkvVliwOfz6DcRTZRgGRpBlT06Be5kB1Kct252r6wBabvLVlZ3YDxS2Hmtkumdut6r2WqV_VeW7V6b7oqy1O3_alVREFXbsOV3mcES5L_Ez6dLxMyW-pEAmwAaF8gsPEUyUCl70FldBhqB5WNozlA9woYiUY34BIIvEy7PdKI320rMKEzR2EJrbudq1D42KfHDC4Kf9rVwyJcMoZXezr_742PGVOsvG6M0UbgFdjLFjTtRq2Q5bgvtDzAUPX6cdqJCA_JZe3Ao9LSqIi-zz_SW5MGpgM2A2Lym8GPh7ietmenBXLUkR6Uv3U1ExpMZ8Kxb0ffKkYkwUZlrfzY4zgLCanaJTDj00MKmbPtXZT9HbkVxL_ngHV-h1EGzroGPstFu-hcCce0CnyKSfZWmXaHx2kf8fxoounr2gm6mEXmprYyUj5Mr773MR9EsZ71oPJCzqbfDPhMQKD_qgsSR6WIuYaPoaZg91sY-Ad_umhc5ZmPABZE383hpKglOdKicRToXej4GEudo_Hpwy2s0bAV7egVadGqVFd564cBdHpfXleOxsqeKg5DCSs9MeLJIspcxixvui14Hg4KeZphjeCVLpuSQCkWrOoKdVcxoVrkysy9NBPeLcqh1pwkGnXILPZnqLK568fhR-4ROx4gVj_ZzVcUlbOPDNxaJqxnA9aHMig-Xc_lDLuWkHaBsJJpv8OYPDOHpESiJjns6gaGDtCjx1CyB7RiS2JmEQzIgPnNB7qsOHt-xE8Wlw-KAyjyPRrfEjo2NtHaBFMQsPKw-gDjgJXfhqI8j6NBd4WahvH7C-4V77DmDgpFOSxRi5FDgU9TTUrUt0c3J_yxUMNa2H9b9bc-diOSFWSGNjlnhieQw0n_DVmnESo8zcIejYcI4HtMIkjH1rZCtsj1-PqjIF1eEnVyNjCtGNMa5LGswlWHkpB1ZshhOgn0PWy4QulxFKInvmddN6VEqMyMrunhM1N0i61hbdSXsvUavngtvkIVFk1Y6Hcu9YP54quHx6hUgHK99gwevOWQCMFCrVeX8luUJEMZV6pBcqo83AfuaiV5I3blZrBQSrN1U8OLimOWfrSuOO7iKYHXD2VCQON4duz90SdoTjq3MUsXuk87HvMG8t6ezxyaB9Df9cvhQxGuNAGbyMcGGD2z1yq7Wc3CI_o49n_hYu4reJLTz_RFTM8W53y6JBvZ1ii6LIRPSH9go9kk7Ae74TCOTc5NBXz1UniAOMxs1f-v-bMddXRnvw9cZTDa_HDnrzqofuWsa-uNX45gU-NkGy1KoGgSi_ZhuvxzRbHUGHF4t0ugw8feLVVv0eZx_qjFONZ4QOxj-Czkyj9l43hyote1H-fI8PMT2SC1Z3wuVdMwqfx4JMMkciiNHGy-DPo4oDQoMeJWmlObVs751O3C52Ydw8bWWDbrLXP2YpMEamJCJJxgfBC9BWduxLJRJ7IsS15HAqvBadsW2_k5J-HlxNFeD_vZM2Uk6TtyUQdKmuWjusexe1JjdOINp3OEtB3aremjusNHwwxQ0-bDJO0VKr2EgaAWfpZvhK5AYGnVclWY4HmtPzeStOozmp_xKSButi-ZhhqGoIGi5kcaF3wzmy5l26_DplcHjYfPKMyWlIYPhnRcZaLZTTaQosFMzxiZNtSAjJHRbTIEEyCAWmmrsj1ix9uL2oXe7HGpkwd4IE-ebAbXEtsHR6svdh3xmql_RtGd12_KC3yy5dnOEoWyi6gGQFd7LVPOIt3qoQ6EixiWp9V8THYkUFzl67003iNSKVfXup7BzJzj4mHLtZh_Mx9i9bqpvfc2Q1Wtrpkn4yKn_BzORPmPjnl4Hv2-T-Em4tI1YDHkgP6UUDgPXd45cUg5drz7x1sYx63aHP17Io3Dws3HrLeQhFKITtop8FDjJQ86G9R3tCx5UHwo6Lt9zhKTqZiQvF9h4_hgtT3lfzSvUPfVEkAUqFTULFQRR-zkDIA-atliHnzKq-8b3qndJH33sDkNSJjDrltjh4QIWgbpWCj7ujWday_rufnMV1ABH9g7pxFv6uK1YEWYQe_r1DuNjR6r2PVFYNAl8GmUGVMY1a7e82Tv9Hoxe1wFNaDqjZCpnvRX6zdHzpMA0ysKSHzi-CgUjAHTgZoZ-CDzmlJRUjJX9UqSiU5CrpsnCwV_xrMyDwtXzye-XAD-hrEnHPheN2VghvVG2Mi2Ay-2RrAa9Z3lGJIAxevlKp3eHbdgb30LYKFQTQD3jLV9xvwGv7US94gQnJ6TQwczUlcf56g6ZMyJnY_mBdZbrxLuFjHHkj2G9bYpME3EM21Q8URGuJYJpvUdHQSE7UHAZfG-vwDHRUnp9_3fXWbwHmaPx-emE4wcyYGSagWvwiYPOf-qO_3HMH7LX0rqgIsjtumItV0K04zjaSV9raB13bGbXRRp905Mlhpl5DYv7YRKjQ8zH3TPFQhoKzUkmb26Nz1i8fPiWvWQCJs6EKUdlCAEBoOgNaSxiU9ldahVjehS7320y4z0vXEiHoGgWer9hjtCG2RkhjHtKlZux4_hVUyX-EpKf0jFaFAih_2Y8MUgHHeel7V2JZARG40ZF1BwcecNooBZ5li-cnVlsZIPXph-7sV95XNereFh3FEUEVDpp5oJCKJDDfnv7iwHJSZgT7wmD02GmeEp26cdOmZU7cRthYpOwoSOwZpGHXEQENUd7GwkpF4y_Z_m5xy_fbNH4zS3sGEPT89PFwsRycFrxX5kOilFRnTbw2h4W_Kk46RlogbSfzp6dZAVby1NDXiDBJwmDqRrdCjTe74I9GEf1bH53FTMsau_zZmz50HUYh5fKKez61njpMCXgCLeCfpWT1IKxQ701YRwNIWw0jxefmNR2udvxVj44ZZCmWRPWqIKqq5zuO-qV77hrUfsJHe5EX2u4cV1XZ24rdhnJpRWcPstoEsWVpJn3FzrqMGvAdKodc8Ny-4G1cFqvvXPbwrR2oyI_vsddCsm_30Mxoys6LN5iCjLest9i31AEv3vNLNHKVkKOUe-U1QotIqHvh9ONsjwkpLJPGU_rZgVyNZgL41KudzHVLbqYLNgxQGpz1jFcr8fMUt4m-y46Ltc9_eA2cb5k40rXpRMNbIWfsWX-TwkLh5DovLqHUZ_wNXrkS7xNbR7lDtXvQlulUz3jtUQDpH5yhU6kkejuwRNOF3lgQULiTJ2LJXbNiWR-YcxNKmB0ehl-8XraXibEHHOfsylwpMAxZPvng6tSHXwaTPM0_lSYGgCNHqC0jAgyU5M_67bl7sQM4XzHHkOcm5xoOO62oRDqgLTzdt4auWcOp8NjfuFkN2n2kMn4vxp_2CliKUNSErWfV-da5_QJJDKvalxAYRBBs_UbiMTx2zScWa6N5MiPB22-Oe9LLt9CEWdkJIaW5pDdSdihqHKwPiEJQRWVkKUYcBJXv6nWr_ZjLnAWOYD4SraUAP9ZFzAPTiSpDOQCQCIzhFXs_HznHRCajvBdWPEPtrj_ZUR8aB2_RITo0-bJgx98KzgTFGTk2_4jaHercPvQGvtzVLP4Uk5RJNq-bvp5bw7foODubB1a5dYnOLqIH44qkJK-0KlnjinLgbeVfdHmfxySiZjCBPy09lR79SQEpsmpX_xVuPTIX5e9Do_lxfwlp-E77LK8070hi7-wWG16lBhUEKTcEdl7aPPUL1iKSlc3096ceUG5_CJnmf_0vEptVDscZ2BY2vbpvygCheK_JgKOddvQ1ARmPlmhVQ9MpzSTHYUg7_VoLTlcgpjgqBtNFbJMM4WyyEF-mOmU9P_xx0hNohe-B9UMURVlovSqQN04wxJqcqNUCZMRNcua1oB82XUAEk8zx-Yz6aAn3jZG50my9H8JCPoe6o5TszcWbTOM9rzE5ixqxzQ9GfH3PbXfhoyWvlCNFcGRGUhrXYei-E1gutDrkITA-cqBLSQbdowI-E4ZJAHkpAi6FIZU-s9z9wyd06jmDP703D87MzL2ipDTFbTbeJU50dG-hOvu61KQQXD0GPVyaF7Ule7cXvW1PdSdeGIhK-wlr6ZjWxrfgNXxXelLKxCdKrxBSh_3wWaobIvq6ZvAiHLFr3jrm2Q-zLyF55_RscbG8-0pQifqQwulQj7gqCBJSAMnpVxJack3s-ButNTJj52ogyKjC2V7IcmQ2ReIXB2f2HAdm3Bxcq5qBYfpS153tToq0d5K8v1gkLHkDh35H5dxfvgUNFrXrMQUGE_Xc2HwwFdGTe2oruXvgUB_p2KMD83dHX9JdxJclFgOTbEqhFxXj9kJptSTAh4bi7DEITB1HKLt6lMWFOzcz4GyeDgtIsTVkssaGu1aBbEiHSNqZN5uH05Z9FTfNJHxwE43iTjK4x3fMmijLORtbrntfjChEf3OVi39Mca0KtbK9raRI7ePk8TUcctWDzOBDb2QeWSAKEXTO3gMYBMU3zFY8T4yzQK9-dThYNpFmbeBVTTD0wzORWIbEZdu4lEllSEZMy_wrC6_sh69sseEeCe_7gTP55SRfm2fIufbjEfiumRFLMcbvN_UrzNQ7JKeUal9vK_VDz8ZzkFIqqMToWLLBHUXo8kcX-aWGLP87fPN95mgR5k_I97jCP_1hr29ym-AHA41LWkjg7MdpDZ5BLwBTY54KgcM-BlNekV5Q4m8Jhgzk1jfsoQrZlco1JCveo8n3ZsqOtNxk6EHPUexGrqU8B8Ul32YcxMcbz6Hfo3VvnYR1VQmaxHB2Or9CZ4Xx7PTqrT-uFah277uDLEiq11GF4-Uczk1d6hJgJ4wgLf2RXgzEvXHrTSrWvf6C5z5oHSFc9D0t4aqhr_aH3605Fo7ZZMlBaiqWkLq3UZh1FAxxTK9aPbrbEGd_SrzFjRJnSspUpP7xI0uGK5lcIxKa5UyMjG-vSA1aP86ZNAXAfeKqqh7bRBUPpPnpC4p-3OBB_Ou8IT7nQc0IGpqaqy_7uDkHM1Vgld6EJBKYlkjbDLGf-tspzFi62hJWLkAMQyT2lssnkMlaqSIIFpKQphVg2ufCKx9qcyB2ptpH7OhNy-tdb1LvyxnR9TlHgQ05MbsobdS0OIt6u8SVftygZdUo6MtXAAOwLfkPRVPTiR1KpZbqylZS9hxHXKcA5oVpOdQ226of6CLMADNvUa_3wMatEbNvp_tEq_tjzk66QJrq4kI5-OWo9Gyk0fyI2MKvl0S291ab8Lrg41zgWOJM3vg0hJmOI_W4HqGbt94wNzChktrTge-WqDCiUbuzrBapkYgBDsBLbSR3jb1jRUiH1uoNH-7pryR_ttxGcxbr8Z5U_TfTVikzVe4k2RRUWE9c-RvrWUkrNWiDTAEJYZp3I9Qp36KhCCzK8nCiAwnzyWuH_szmO-6RSpc7lxPnqXiS-3RG-Sa3shW2eA1b1pAca_vlDClNVmsr1tXiTYRhhvj6B3wVeS4gBQ_514x5g-TpUQG-r18SCsvI5sjS4rlh_YTj_P0-cCHbBkQfhmnpfAknsAnrR-12DrRH544Zq3O9u9-kuOq9i7UONSRgcIo2VPJHgHi6yoj3_yLy3N7WJYXZLenP7uieIdMvJa6_SK4RWlximh_yLKkshBrZ5mQy-8jxkI75SKxx1Dxcsf3rD2mPWuV92TisLaGCmWbrvPHpljcnlIwMV7qDnOu1btsnvup5v5WnWkDhAqwfne6l05gPNZf13YeM_0sCioUr1JFOTs2_MWzC4e60Cjq-BO62JT3ZQEygl0Hjl0V3D5CbB2tECQmdX_MHWBCNM5cH9EZ5KW-xrAdfbUY64zJ92HVwZeHmO-1uXfZYMs7koX-CAY9aAh389K0OMpvy4uHnaSlVjJOs98ASFXBqxNHyknGdZFhZ2LvOvmBZ5WLsW5cUaYnQyk_2HaxwnN9Y8Q3-9iNXw-TiAC1dQiIhRJo-Mhmm0QDsdsX9h3TN7q5JkJFBIhZHO-AG6KFAcNnixeaGU1Jtwgvw202vUmjvoAu8faaPBndURIuYWFXz3uEVMk39NOFmA3-l3oU2FAlD7G09Nn-o4HHTMNuY7GStQtWpwslTIAz0gi1F7fwdRmU598EcRkJP5s7a2-kAwbrE0AbeHWE7y3Tpyi5cTDD4q_uMfZCGPDQTmtVnjH8ktnerIkZtoamZenfKjEoDUUThpeJjftBwc7HB6VuHU6ygKEC5a3gtnbc-furnHvGu39VVwN0fJCpKjvBYjEKd4GiXMw0iAaoNqwwFRF5YQrthSPJc_q03gmygjg6P3OJaiqh2VPoORzigWMEdQbYDthuz9HkVG_nLQbfKJd4eiSx61HjEktwgfSzSabtKHrlqOVKH9rKs3B917vG08NA3xwJywKthllrb8Bd8WtAjNKV8zWVHo2-ZIxRIVhHWkx2Oubg254McK_FOdIHU5WXoxsvkePn5sy3zrQf7fcbp0yhFcc-agCl0KfTwHL1ko6faGaAg0-UoghgsT-_EDsuTwk3lzyhiIF4jtgxy6Vwfn_5G7oqtVCftt1UWt_-Q5CmDnQRKtnXuJQNHIHd0Ogmip2HREekfr-0XsIyGPk8_5FoSrFNiP7tY2ceqLAu1yJAegJyxHZOOIYT-UUUbCuRgTypkIFVKM4s_DSlsl6IDCYExp8CrFutdz5H8Ru58JFdw2UR9AnJBEHdbsgIkM_STfhhky-K2DAUU6RbnFLAJSs8OFLWkX-hKCOQDroF_gs-5i0fTrw9esGqkYMRTeAMRnUPkcl8f_ipKhGjqgWQ2Tow6a4y8FVEKULtjfvn6Ie-GOXn8vYkDKOrLseSOZ5O3sA_LFk4H1wyUVcaNzY7H3_HvMzsuXCsr9YOgsQu8eWwkD-jcswuHOtfEUjQ0TvMMeiHt8kimRzqe8CzUgjuxVfb_Yjc0prcvrspF5_cJggoK2lO_ubgg6x7J9FVc8BqFyzMc6ppJMEBZF4DKpGGxyEMoo2mvaHURVSfX10dm8xyEfixv2MygB6pP_CsnXhC6IIAarEjpsBsJU3sUpxzGloatxtFrvLZl7_29GElYj7r0P7lRPlgMiUHG1wKsGEqriuThbYbvsFjQb__BWmkplrvdYSYjYirrbZdX-reFfmD_5ubZjntpnFiVZqn1J5Ap6Y5DxVsmxsK5zfNt7KRgdUiTxLmwoIV4LYchvI-Or0HpiRNeVdG8_7-RTJt1DjSmDwK_esyMOiBaD84hw_sHvQOB8C0b9YhukkM3LpabgPgo2-ySUPxVFyz5_dh55lRmgEMNZITnzg4tY5LVkHiRg6OodQXDv1q-Mxsn3hjaAzoPrCvRWoSoAUz-oKU1vPiDDRJqGK8Q2p5psc3cPnF0IjBzMqcmBzStfldF5yLuZl87Htjb6eBF1LTYKrnGST1cVuG4PomzDp0UiuXXOBmfg_7Y4StVofdxW-NDIPrjpEJ4F8rMBosXlkIBLqtgzWU22WeDy1cUSpSCDXLw1I8W_TytC5-GgG2c1dhAAG07q1Ly-rWnqGNV-C5XPeGGTa59fzHnJNlnjtS87w5-Y99RaiQEo3qhuTyCe4hEUcfvvVnXpPB8eapo4sadaq2XXfHn-48yxbWFzqtzzJCP5tqPnvv9GmBL8g973B2UQTKJWBnsGl0jDI9sU9PZGpm1in3wTy8OKeq37zyW4_mcAL595Qlzq_sTuNIN5Nm4IumehYfzAEqTAeYzzuHgSfB0FeL0KPfGz5l4ND7rymmpm8CHEzFHucYbYJcYOZCjNkfoIKSdeb-vX1knfbZfMd_CzBxkoD_XTUGkHlJgEQJNih2X6HpvVlhFu9F9DmtRn5Ic_t0zPdiBCWX3cadymAvEzvKmcopH5sqMNPuu2iySRH3WhtDmtNZd0gN5oWUxdO2nB3L2us1edCQOrZp-hxQT-x0V2V-V4wTR6q6Nm2Ut6wJLlY2nDvocieXGf3nHhVHkTfIv3K0Gi-eOo3Bt38-s1syxr-umNLxrOwRQaoFMrEFfzQ5GIJg9CH2Q4jq5POckLgOI7qLYilz4pLXDyxqDhGxHgTsVh6vZRFc-in9WsHMvYwbtAduNW-wW3UcC43cE8HEtnBD-1G4NwIVF1vWVIYCPPxt8gCbWZCF8GG2qlwVPmeYHcFiA0j4iPSbELxMd4bzfTR0dvVNMggIu37ma0GYJ6OjWNCGG7hgMAuxvLy7VniZeZLZmRpEt-qjgPv3aQfjtLOEw0dphRNZuaSK5ZDPgKNYuNdpqfuN-buZ2BaD_bSvab5eZFa8ltVSgPKWRTCkjgoW2BkKlRqfZSvKUueXTEHEqsCGTWoD3_-hOFwpYLO6JjFwmG90QJKmXdu2Y6H7gOLEMQ67Hea0XHvAkxWtF3dg2yqfg==",
+    "summary": []
+   },
+   {
+    "id": "msg_04b937eb7b72dd6b006afe623d2ac487d0a7a60d99aa498126",
+    "type": "message",
+    "status": "completed",
+    "content": [
+     {
+      "type": "output_text",
+      "annotations": [
+       {
+        "type": "url_citation",
+        "end_index": 395,
+        "start_index": 342,
+        "title": "OpusClip: #1 AI video clipping and editing tool",
+        "url": "https://www.opus.pro/?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 684,
+        "start_index": 618,
+        "title": "Generate Short Clips From Any Video with AI | Descript",
+        "url": "https://www.descript.com/clips?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 947,
+        "start_index": 866,
+        "title": "How to Use Auto Cut?",
+        "url": "https://www.capcut.com/help/how-to-use-auto-cut?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 1210,
+        "start_index": 1117,
+        "title": "Clip and Schedule Videos in One Place | Munch Studio",
+        "url": "https://www.munchstudio.com/features/video-repurposing?utm_source=openai"
+       }
+      ],
+      "logprobs": [],
+      "text": "Good — here are a few AI-first tools that creators use to automatically cut long videos into vertical shorts, with a quick note on what each does and a link source so you can read details:\n\n- Opus Clip — automatically finds highlight moments, reframes to vertical, adds dynamic captions and transitions so you get ready-to-post Shorts/Reels. ([opus.pro](https://www.opus.pro/?utm_source=openai))  \n- Descript — transcript‑based editor: easily find moments via the transcript, turn selections into clips, remove filler, and export platform‑formatted short videos. Good when talking‑head or podcast audio is the source. ([descript.com](https://www.descript.com/clips?utm_source=openai))  \n- CapCut (Auto Cut / AutoCreate) — mobile/desktop app with AI “Auto Cut” and templates that auto-trim to beats, reframe for vertical, and add captions/stickers for TikTok/Shorts. ([capcut.com](https://www.capcut.com/help/how-to-use-auto-cut?utm_source=openai))  \n- Munch — focused on repurposing/republishing: AI picks shareable moments, adds captions and platform‑ready formatting, and includes scheduling/repurposing workflows. ([munchstudio.com](https://www.munchstudio.com/features/video-repurposing?utm_source=openai))\n\nQuick, common workflow you can follow with any of these:\n1. Upload your long video (file or URL).  \n2. Let the AI scan the transcript/audio to propose highlight timestamps.  \n3. Review and adjust (trim, change hook, set clip length).  \n4. Reframe to vertical (9:16), enable captions, choose a style/preset.  \n5. Export and upload to TikTok/YouTube/Instagram.\n\nWhich do you want help with next?\n- I can recommend the best one for your workflow (YouTube uploads, local files, live captions, bulk batching).  \n- Or I can give step‑by‑step instructions for one tool (e.g., Opus Clip or Descript) using an example video."
+     }
+    ],
+    "role": "assistant"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "in_memory",
+  "reasoning": {
+   "context": "current_turn",
+   "effort": "medium",
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "store": true,
+  "temperature": 1.0,
+  "text": {
+   "format": {
+    "type": "text"
+   },
+   "verbosity": "medium"
+  },
+  "tool_choice": "required",
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "total_tokens": 0
+   },
+   "web_search": {
+    "num_requests": 1
+   }
+  },
+  "tools": [
+   {
+    "type": "web_search",
+    "return_token_budget": "default",
+    "search_content_types": [
+     "text"
+    ],
+    "search_context_size": "medium",
+    "user_location": {
+     "type": "approximate",
+     "city": null,
+     "country": "US",
+     "region": null,
+     "timezone": null
+    }
+   }
+  ],
+  "top_logprobs": 0,
+  "top_p": 1.0,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 11286,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    },
+    "cached_tokens": 3456
+   },
+   "output_tokens": 1755,
+   "output_tokens_details": {
+    "reasoning_tokens": 1216
+   },
+   "total_tokens": 13041
+  },
+  "user": null,
+  "metadata": {}
+ }
+}

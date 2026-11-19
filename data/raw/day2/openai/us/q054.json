@@ -1,0 +1,283 @@
+{
+ "meta": {
+  "run_id": "day2",
+  "question_id": "q054",
+  "engine": "openai",
+  "market": "us",
+  "question": "How do I clone my voice from a video?",
+  "checked_at": "2026-11-19T02:42:28+00:00",
+  "prompt": "How do I clone my voice from a video?",
+  "location_setting": "user_location.country=US, tool_choice=required",
+  "model": "gpt-5-mini-2025-08-07"
+ },
+ "normalised": {
+  "location_setting": "user_location.country=US, tool_choice=required",
+  "model": "gpt-5-mini-2025-08-07",
+  "answer_text": "I can walk you through the practical steps, tools, and legal/ethical points for cloning a voice from a video. Quick summary first, then a short step‑by‑step with concrete commands and tool options.\n\nImportant legal/ethical note\n- Don’t clone anyone’s voice without their explicit consent. Laws and platform policies vary and responsible vendors require proof you own or have permission to use the voice. If you plan to publish or monetize, get written consent. ([innovation.consumerreports.org](https://innovation.consumerreports.org/AI-Voice-Cloning-Report-.pdf?utm_source=openai))\n\nOverview (what you’ll do)\n1. Extract the audio from the video.\n2. Isolate and clean the target speaker’s voice (remove music/noise, separate sources if needed).\n3. Transcribe/segment the audio to identify speech parts to use for training.\n4. Choose a cloning method: cloud commercial service (fast, polished) or open‑source/local model (more control, steeper setup).\n5. Provide the cleaned samples to the tool, create the clone, then generate new speech from text.\n\nStep‑by‑step (concrete)\n1) Extract audio from the video\n- Use ffmpeg. Example to produce a WAV suitable for editing:\n  ffmpeg -i input.mp4 -vn -acodec pcm_s16le -ar 44100 -ac 1 output.wav\n- (If you prefer keeping the original codec you can copy the audio stream instead.) ([ffmpeg.run](https://ffmpeg.run/posts/how-to-extract-audio-from-video-using-ffmpeg?utm_source=openai))\n\n2) Isolate and clean the voice\n- If the speaker is mixed with music/background, use source separation (Demucs, Spleeter, Open-Unmix) or speech enhancement tools to pull a cleaner voice stem. Then run noise reduction (Audacity, iZotope RX, or built‑in online editors). ([dspace.vut.cz](https://dspace.vut.cz/server/api/core/bitstreams/9b598d22-92bb-45b5-8610-3f332c56be0e/content?utm_source=openai))\n\n3) Transcribe and segment\n- Transcribe (Whisper, Google Speech-to-Text, etc.) so you can align text with audio segments and pick the best, noise‑free samples for cloning. Good sample selection (clear, varied phonemes, natural pacing) improves results.\n\n4) Choose a cloning approach\n- Commercial/cloud services: ElevenLabs, Descript (Overdub), Respeecher, Resemble, Fish Audio and others offer fast, high‑quality cloning and built‑in safety/consent flows. Many advertise “instant” clones from very short samples (some vendors claim ~10–30s for a basic clone, longer for best fidelity). These are the easiest route. ([theairankings.com](https://theairankings.com/best-ai-voice-clone/?utm_source=openai))\n- Open‑source / local: projects such as RVC and so‑vits‑svc (and older SV2TTS variants) let you run conversion locally and give more control/privacy, but require more setup and compute (GPU usually). These are good if you want offline processing or to avoid cloud uploads. ([aclanthology.org](https://aclanthology.org/2026.findings-acl.1785.pdf?utm_source=openai))\n\n5) Create the clone and generate audio\n- For cloud services: create an account, follow their “create voice” or “upload sample” flow, submit cleaned clips and any verification they require, then generate TTS from text or transform target recordings.\n- For local models: install the chosen WebUI or code, prepare training inputs (clean WAVs, transcripts), run the training/voice conversion pipeline, then synthesize. Expect an iterative workflow: try small samples, evaluate realism, and refine.\n\nPractical tips\n- Use multiple clean clips totaling as much clear speech as you can (most services improve with more/longer samples).\n- Remove or reduce breathing/music between phrases so models learn the voice not the background.\n- Keep a copy of the original file and document consent for safety.\n- Test short outputs first; some services watermark or tag generated audio to prevent misuse — check vendor policies. ([innovation.consumerreports.org](https://innovation.consumerreports.org/AI-Voice-Cloning-Report-.pdf?utm_source=openai))\n\nWhich option is best for you?\n- Want fastest, easiest, high quality and you have consent? Use a commercial service (ElevenLabs or Descript are frequently recommended). ([review-now.com](https://review-now.com/best/ai-voice-cloning-tools/?utm_source=openai))\n- Want privacy/offline control and are comfortable installing models? Try RVC/so‑vits‑svc locally. ([aclanthology.org](https://aclanthology.org/2026.findings-acl.1785.pdf?utm_source=openai))\n\nIf you want, I can:\n- Give an exact ffmpeg command tailored to your platform and desired audio format.\n- Recommend 2–3 vendor links and explain their sample‑length and consent requirements (I can fetch the latest vendor pages).\n- Walk you through using an open‑source WebUI (RVC) step by step on Windows/macOS/Linux.\n\nTell me: Do you own the video or have permission to use the voice? And do you prefer a cloud service (easy) or a local open‑source approach (more control)?",
+  "citations": [
+   {
+    "url": "https://innovation.consumerreports.org/AI-Voice-Cloning-Report-.pdf?utm_source=openai",
+    "title": "AI Voice Cloning Report",
+    "domain": "innovation.consumerreports.org"
+   },
+   {
+    "url": "https://ffmpeg.run/posts/how-to-extract-audio-from-video-using-ffmpeg?utm_source=openai",
+    "title": "How to Extract Audio from Video Using FFmpeg | FFmpeg.Run",
+    "domain": "ffmpeg.run"
+   },
+   {
+    "url": "https://dspace.vut.cz/server/api/core/bitstreams/9b598d22-92bb-45b5-8610-3f332c56be0e/content?utm_source=openai",
+    "title": "Voice and Music Separation Tool for Speech Transcription Support",
+    "domain": "dspace.vut.cz"
+   },
+   {
+    "url": "https://theairankings.com/best-ai-voice-clone/?utm_source=openai",
+    "title": "Best AI Voice Clone in 2026: Tools, Quality & Pricing Compared | The AI Rankings",
+    "domain": "theairankings.com"
+   },
+   {
+    "url": "https://aclanthology.org/2026.findings-acl.1785.pdf?utm_source=openai",
+    "title": "VocalRep: Structure-Aware Vocal Representations for Multimodal",
+    "domain": "aclanthology.org"
+   },
+   {
+    "url": "https://review-now.com/best/ai-voice-cloning-tools/?utm_source=openai",
+    "title": "Best AI voice cloning tools: Tested and Ranked | Reviews Now",
+    "domain": "review-now.com"
+   }
+  ],
+  "web_search_used": true
+ },
+ "score": {
+  "mentioned": false,
+  "cited": false,
+  "google_position": null,
+  "first_mention_rank": null,
+  "competitors": [
+   "Descript",
+   "ElevenLabs"
+  ],
+  "competitors_in_order": [
+   "ElevenLabs",
+   "Descript"
+  ],
+  "competitor_domains": [],
+  "cited_domains": [
+   "aclanthology.org",
+   "dspace.vut.cz",
+   "ffmpeg.run",
+   "innovation.consumerreports.org",
+   "review-now.com",
+   "theairankings.com"
+  ],
+  "answer_box_present": false,
+  "answer_box_domain": null,
+  "aio_present": false,
+  "aio_source_domains": [],
+  "score": 0
+ },
+ "response": {
+  "id": "resp_05abd5dcb2c21de5006afe62164b7087d08586da0a61c37f30",
+  "object": "response",
+  "created_at": 1795056150,
+  "status": "completed",
+  "access_programs": null,
+  "background": false,
+  "billing": {
+   "payer": "developer"
+  },
+  "completed_at": 1795056184,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "image": {
+   "context_compression": "disabled"
+  },
+  "incomplete_details": null,
+  "input_transformations": [],
+  "instructions": null,
+  "max_output_tokens": null,
+  "max_tool_calls": null,
+  "model": "gpt-5-mini-2025-08-07",
+  "moderation": null,
+  "output": [
+   {
+    "id": "rs_05abd5dcb2c21de5006afe6216b08487d0b6221a3461727a15",
+    "type": "reasoning",
+    "content": [],
+    "encrypted_content": "gAAAAABq_mI5N9TzudDWhGHgIKlg5cBr67DWcpHuc7Tef2Qkivh3qq-id6w-Q9iEcUQ0rfNLgZbkBrxsboklaesMlqig9rE9Bl8QcmBw2H3W5BQD1WW02_dW4EgOaF_aLYICOg027LPPEQGdtlXaLz_wou_Gor9Df2HOBCfBtUBuDwZrsK3cSz4tBX1WpLN9_t3wCcbZqbamcB-wurlT_xZuSy1EXE6-V_oRGCQf1I0Tk1O2R_3UQhLJGceeDaO9cReOD6qUnEEFb1uFOxhllToBZFBk14fZTmvJiIK8VkoKnxJ235cglHeDSv7bYB62kT4oQw6JMD1f8UrQxkm53B1FqY3HZgQijlEy41SdKztBZJ8-Jb6Qy3qWLt9GcWisoTsil5GrtR-6bFB7WScqRIuIuzL-4yKJIN8upB73LQyl39tnZt0JaL905_3i_auYo6wzqvZbahbIv_t_L5y0S3ntUIxByDAIWLDT5VnNn1hJ6AD3Ctm86O0eOX2HPxcHxFycu6GbaBQExfZFd761-9wjddu97gxiq7QYH7WhZShopCI2eBFH0u33O9qfkZc-pH4Wd_VlFQD5ubvPjkK50jzaxRVBTvwkneZUid7mdyXTuWKVMDatJMVpCIiCXtAD2x827BOkAnVbV15OP9xCpaWhaXLEaMnj50J-aBXJHdbOzhDMfmRLf_NQmsisaXxO7gSzv-zkpPbyqHdL6jrpyxIh_yoLkI4YHQvWochkaHO02ake80hki0P90louLoF0p1SELer12HCjqRv8BXsfRq3HB4g49IznEo6sXDr6iTJ53DIOUws5etOxcUsNnMx4pu-yHsuNqzM0fSMGh7_c26lZE1gYmEXiUlnXZrlJS7W9OARPvtnaHLEhCVTW7X8DMbO75fEF9sAKx_rO6R6q8wZevXeUjZhoEUZXoVZVNurE0vPjKnrUpFrAwkd1Pjn9WE5d4TVlvCXO26iSiWMShgtAIAnBmNYN8dNWCRXcR1-Va5wmP-3Mdi03iir_eM6A6NQjjiK9638NQkwfIfjCrILDoEMbnOG_7wPZV7KMELRb1QM7LgCcjyUIKGuIHM6Q4hBS2GmOpLUC8oKDP3emJ9_QwaLmnAhCR-S2C_eUyKkUE5URMRF1I3FU2R7IWNAIZFykyzEBZa-v1u7b-zynXM_1Nex4vjV0MnBSxYdKOXVUcP6glyF8ox-Ae_aYascvl06hWseVfVIsmK7l5Ub5u_jIyXlTyrvawR_bSzQpozXCN6_R9LGUW-s4KK3TmCzYNdQ8IVCrieTnklcFD7z6Xj78IBVVdSpVMGAHUJcyoireIHlg6yE39qSCUfkM4CoIRAIuLKNWPR46OfgVAMCPXCR4tT7vr6GXYv0Alj2PA4hDcpLqv-8-TF5yWuZZ6ASAfsRb0isxidCio3bp8YikFRynDQRzk17V9uEGN9PxFHS1CtAmy0unJF5L4_2sl4ofRZmx2uKA9OuT1UBtG4A5Ys84YEL739_DO9oWrJ5p91zsYMFZWrwxARASZJsJ2nRV9oIUAy_wKHGsjima33OtqbWUunTJ8XcntxW2t8BMDBxli_Z00jnUJ263jW4VeOhrihEa9TQ5iNVEzAxZqZFwQiGVVusd979P5hpJEsvSZD5wdEOc-FmrzDD5LdvnKSOABCpGmdwapBXdQeu63x7RMlkAOOOByfg3qsUm3nUi_6bIBk2nFFUczfAUzgbcOWCWYMoilKEftR9xAxl56IQoIrMSrX6zy0YYjT4oa_nQOkN1WMkkxKmPuaE3svfzmXcy5jAoS9iFg3xeE3KePYpzkHbm4mLPT_FL8-N6gowz-HyBoEwzg1gvu9qk9cDQSvDDRpIValO8YIR6Wydxf-Sy_2_JH9ObSMjlWwtUrYxr2HlCQRAyBpubZvz3B7fHixaGNl-Y7Oz7b3E5HTE80kb-PYUCuU7DF9T6UeyF7Bda-0UUz-Hv6pce4939QO8L_yscY3T96UvBzpKC6_MCOjJrFvbKlFIUBr68ZMA6YNyBRd9hPOOWIqv2lXC3YoSrEju6cOl5sb6w0LNr2znt5HybWhn9jZKnEb4rdDkMFrL4OPieXnta9DiOfG-vyM02-gq7Fc2zSPCP2EJdO8KquPWvCjO_bXfT4iUgJOLSAk1eHG8oENhIOh8KO5qeWmTaAcPwxRJkOenIb71LGZDmzcNR8-6qz6zcmSEqnTS6OPf6k-QB0uuO6FUV9bY5q9w8IRAANeYvwJwWwKUA84CJHAHZ7IeXhbu8FfXhS41dmhpf-TVlPcJNAA_HIa06WYsVGZ7NCUUlans6bxBhG2Tw7OK21kXSg9Pt-2WcIWoBNN55lgP78rOvDMgv29VB0nU4A0PT_qfEB4J3EZjRraYJYLnUJI9HFuSDAzFhi67dMHizNXnxPTqcb-qxo5cDzizB12yAa8gKp_sj6nBN7m1wodosUUz7p3-tIWE2OTKD4ozTYOng8dCrGR57pcpbmNVOKbS1GIh0OpvFCquwTl9FwGeSSYVwDmVuiZUt9Krv6CPUCYDb7cR-2-pQ80ik5tfeOGy7Jh1X88e-8jCT5Hsl0Q1xKmJe2z890yVthGSmra5We3FIRFPECuyilQ43r6895MRechTf40MeYOWeQPQPVs4osaIkVDvTMQwakdW87VgU6IOk40YXsqBzzm8Y-hJ699bQsLvXH12ebA3mfrCc8axEYgcG8j2jyu08Y1RwfAgE7F8SHa61CdDuNm7LvDYILAJVMKEMSw76GWmkk2uce4TUh3NKagy249hA07jpgtngt6stuSJZWe_4lDv7EIzxx5RJfglUmw7h_ulfeknvTuq8d1ba7mgk7oAmyetx3cWc3smYkOaA7YDruUjYlHc-Xz1q4w_z9zfMYlS6mBStcxALvG4ECp3b7iE5smnzpuGMQeYiSvdsFOvtQZcEHT2iSJAG5JAzUYE4gWGYvlF3GhyaocSdOr-OMuujhQu__4b3iPnLh-IZZ8qHlaOk6fosagtcsFZQMqdSeuJ1DR56YpDqJDwjBhirWv7U0hK0ByEsJBw2_quGKT2jk7DFF0q8EeUUn2RlKenhsvDgt5ii9QUiIJT12Gu2yj9dqLeOowpm2TedOxa5g76zWj1yWeh9oeKoL47NOMJnq6ahIn1_utCFSZOMC8KIzBKsUdXD9Qxp2hJ1bpkaOvjAE5CSm4fegrjvdgniqwF05ClhID5Gka1UC_JVWWETUcU1JB4iUJPG8pGtEJqktokm7_95RGLckzXvBST5JAbI2o6MrF7cmwJCkp1oqlRbqRripnABQstRDNP8OW5LyqJpATmi1dws5kCuT4XHzVrW3DOimYiezy_m4436bxDEuyPs_D9tyRtEPnU3m4y78f9V8p7Wgl-ocMhYmAKwCXP8nVWsZGHbkLV7S1Q2Yx_df8jgXPdIQhOKT4_KHlcxSge-JnNQcRKJo7YFiXYEV60vvCqq8cMa903UuVb5-7a1JwcDfh7Mn-mHrcgSKFmtu4JL3RvysagO-GXQi1rnoIANBhauHDJsaXH5MzqrzmyLp4QBpGCIHRuzdyxcGcxOx3LGagpf66g8VK0B4Mu6Pt9IrYks9Y8Ay1Jb_vJhqwXUdUiP2Htw3z4AI0BaiByJ6v5jfD7FHl9F1_NIeXaplt8VTNor_8bzCIFptZg2CZEIDNwFMoJgIe_vC5lJE4nYjXZxJLxq9H0f7xTyVEcFRaeKJ4ZJdRM_KHGzCui64j4E5eGxlm4Uunjvfg4beAjGVI4Ktitj0EWvO6mr66GP4CwxANZy3GZTPR1HMoOkb66dWtmrw_HUynSj9zphOFPS9m9MqLUltY4c7TBJZ7Z5bEQe1QzdkkgDCTj3T5C7EqC5xcYgrm8_H74lGTy5kbRwG2VJrj4F0l-a2MY-3ugpEVYlyqBXcpO5KC6sEWIdNiL_joadLzohHD7ETmAYngcmUWVzdeM77NlOLRmyWlvKTmtXmKuxm7TLAknmspHKsd_9OtMQta1SYf0fQf6ypVb9iYtYKvxUl_N2fRIkDPFyl9Xk80i8qCSYCGyXCcXNlx2zGKD_lGVnCma4As494J4LVkwW8zHVQtVCaGIQzpcicoL8rh8PDz3MjMqNXfv5EI4j552i1sIjwZxmfiJ1GFjjl2mGH8y0hXJXDG5ihPUiopKF7VfZCYbHxz_uo9bxVE4VV8NVScef4knQuyhDp0zg2wgOMJDhwGP4A7jS06jdwH_C6EolbZnhpXk0CzicRI-c-X8ZwXP3l0xUerfXYc12MdRetyVUfxr19ZqnVwKTr2MhmveoCxzQlS8w_44o3NsvW7Ega7JKV78GgOdZElbGB4oZs40MEPepu8wN2vj97Z7kS5oV0WX75eTA-xuA8BMbsEpvnYZ9pmq0uUs0JhlSd26cKiZbOGgGFmvciT3EOWWGM7h8e28mIP-M13WnLNMTzsJrBP63FSg1bTXCDc9I-ErQnSCpDsijwIh-kaOSRw4X3R_OXRbs2ybHqWwpZkcjdWUYPUnLuDkiZaRka3hR0NP_68XQ6XYD9tkCZqeuXtpkGksyvwOg3WIN9heiRv1K7Zlx0i9najyjlrU9_kdM_P08j-kcUpG-4cUBpEM7giMpXwTDq9pM5akYFP9eu36bq9UOE3PbRVdITtqp49x1FT9s4WBpb1P-4ns7ieQpPlUDQcD_xAfG_gIMlGIDLs6zBFlrfels6uqyPjr-_6Miv_I6RoheT1ITfEBQvmBVfbQCEGXHv_mjvJkhEvXv_EvsVEL6IOXviitG3t6LfJVoS402kisYQwJv9U5iuGyQFdwXaiOm83GonIKObpaCgLEDVdcSgoGO8yL8dczqkct6RUjfvC6urG2Vgy_TNzD63pU3Yhj2j76WkpT30RpWE82NU1MuNuixQTGfXhBkthXXC-tWlIDcUafmsRTiZlrhBAvUQn2xTtaIj0sBFIOUkXv1eD1YaHfkUxXl25b8yzgTSK9tZRjUjVLo6jUCXcrhPP5UoUtHw-9BIzKO84-0Pf2z7VPh6y74Gy8EeXmohX7CeAogKB_3dsJGrg5qP6saFzjFPpdNa_E0xhIZPx9NnlgYpHA317-MC50i7yPqOVwxkUOd3Ps1JeAT1JWzSRccduycSKuHcAxonWJSh5ZWdjhMQxGVdUn80Bly7aTMN5TRbezpK6jr1KTNa9Ykivpt3lbLbeNlsGG3iOADYYrRtpgbq7Ydpxy824bSCjJp0QUWZZmQsIEThcvWW-3LYqCQvfv6MuXcQzO6xR8PM9WYh2JDMVXdMRWYJUjWjgctOkqaA7LtP7d0GB_7E07bjIp1Ona1rXF3kFp4eanlEXYziVMi2yVVkgj2IMf7BcrxTSWpUBZvI4frpgLg4Yx-2Bfbqa5FIB5rMI3f5wB1l3wZ95HgCAZ12yOY62pEPNfRj85AnTjPzoaRFqbmvp2ubvg0AQV7-F8Aj3wGlk34EwbGBOLykie6WDfz0GwZbKanQAoISnGAS37ksKFml7OCy2dMPXImBNWNPIK8LrnADxgDeuyTq49K6ZmhoQhSBYu_QY7KOa91jhEuvrXN6VpOSipevzin7uSWz-qTDoN8jZ3dZY_pYfFNLA-MfcMlbptO9wMkl0q_N90B5h_yeDHzBg73RPSBYqEQcSEVmMOoGaTwDeuxHEDOLLNRYaWQNc5RsZS69tiSvI2lJQ_KsN-JHVKa9ph6bBsXt9SguMEI4yJAdS_M9JyTye-6joHf78cpu91p5bYoi_4TZYlUeflGmezG_qv337UUK4C6HFsHtYrBfD1G5eKI6IXJQVsRg3HspZrq9-CvazG5HYyxKbiSXKa2MDuQFc6GtwpCj_4GNmJqYUOuKeZPLbhqeDMotNOL-EaxImaOAW_0sKzapzox_gAHRAtkpftwai3HBuUdIHc4zVu3Bo5B9mLnnyACD_EDFeAuGVxF4RjTnpLmfnFrxLe62IEfdeairEjokP9WdAotDwCQUiL0yQSL_XiMst-V__P34TxMTrtokes5LQhPi6yuFq0Te7wL3RX6yKBGOiHP6WoReapq2KlipDf_y_3zZJMMgx3CmQiWhyEdtkXgf6f2o-DlKr34n4OPwBFXf7l2MoQM1SvJjXowDeJG1urM0QhufE90fpbjLohiiGaF6_dfh4dOvZB20EvawsszXs4vpJuv0DlYCavLfKBCjupu-ku4tMxIlTN341f_2excoeZFi2N8vEhSHacxv8trlyTjvGGVdLuu7xlAOvb8yqV93O10q3jpIsUZuJ_yiX45m3KfLq0WnbH24Ds6SHAHcTQT-2AADR63fFp1Q6AIQR17N3Eu78NVGZ_byDy4sD0fPxTU-xhcfD99KHqOiguCSyUQVy3qwBIGAPv9_JBe4z9cq0IRcGMWVP1_IWh1Dhvbb1yw6RHGzZNWvVjYhFT7R2elKguWS3OGQVGqn4X9vXeEhHCBI_qxbYwtz_cSqHVpUNMUl3BPrvTPrrLaPYWAHpGTZ7YxtA4EwufYtKDFIcelfDMDN87wlLJb9paSsrd0-Xwf8JolaBIz42iOHDeqB4We9v4-mewS_poXUJaj0d_Fuz_S6ImoGE4iiZ64Ajr5Wr5-RJKAAjNU9LFCbzrTrTM7JlAcvYS6iuXmxwehrSF9SOgrGailM14IQa8Cp-yB1EuZKU9WMe7dj-hI41BoRwUrVXu1PDao6izg7bdSrnhZD-rBfI1eEWOzHtgk9PjqhiLuQHMipnT_pgkKgvu06FMjlA5acphaag==",
+    "summary": []
+   },
+   {
+    "id": "ws_05abd5dcb2c21de5006afe621b93dc87d08853e0ad0bc56f68",
+    "type": "web_search_call",
+    "status": "completed",
+    "action": {
+     "type": "search",
+     "queries": [
+      "how to clone voice from a video step by step",
+      "best voice cloning tools 2026 ElevenLabs Descript Respeecher RVC so-vits-svc",
+      "extract audio from video ffmpeg command",
+      "isolate voice from background audio source separation Spleeter Demucs"
+     ],
+     "query": "how to clone voice from a video step by step"
+    }
+   },
+   {
+    "id": "rs_05abd5dcb2c21de5006afe621dfe3087d0b98410360d54d233",
+    "type": "reasoning",
+    "content": [],
+    "encrypted_content": "gAAAAABq_mI5nmxnj2_x-LAXfur5CjWQxYd9Ecfnp0cG1yw_bEv61PkV7JypFxwfZPynzX4IEQ5dhG4y0ihsjKF5RZ7o0edAUZJW0yMd-JUMvAlXamgvKaiBjyWXlEJA7vh638JHkLuUFOxw3r6MkFPylNpoGpMA7BaoQvxlznN8bpZWmOEwnUyvWRV3CDnA_U8zlzSCoqxCZntTPn4HliqD8wbmYlx2bJg76miPqn6QLir4rs_wIeYD99jwKrzo04oh0NR5A92EF1klS7hSgrqSumps4S1Pfhomw-0uD0x8smnmbeEv-20vmkJOXMEinkyo8aCruU5v5quMNYixtZWL1v095tn8d04xT-K_O4ugUb7xfkdmy6Kf3ukvAavxhrcvMpCUZoxQ5AxV4X1DtJAeMofdR4v0KnAd0kNm3wviUvc4q4Q-rX3gd6td7vHJy5P85vfDAN9JBwM97DlScwzgcwo3trNTPUwPkjnVbiTv7w2SB1hezocx4vBLkbhWCB5QRrbRrEf4vRLOQ_WcJjDKd0X2NyM3Q2jzRPVz7ia9Jok4JVWVMjakM00XeOqvByTjaOL6w0tcQn53vj2_VY4_JeoqKcZsSwwQIqfK40LHLdwJztX3LzdmxMRXgmkywU3TPnrHhOhIiLuc5tfxAVMBL3EL63wGONifQQNq7BcU5bMZjuf82q7eeuO770I4oT7E1KBYWFgIFSHS8djqLK3Bcd2_v2Wt8j_-we29kqknGaLy16dUukIf5zfBLw4CdGd93REUASmzacBb3BoTw1fzdgYgSAHX5qiI9mzth0Ew380ldegjQzso2DIgvksqhiYwFHhAykd5Ir89vrZWyRO44_0ZiIHicOxIyLIPLKCtRNBWcml2KPTK9HC05V3pSnLu9TYCTrnKhulRaN3Vl3WS7rORQwG581sGrtil9AZUvSgsgHgOD3-9iaO35rCi7pgmcENsn-1i3d9_TbiyiaT6hapWDxOisUQTicaIRt9ebV1-HgdwLR-dFJOurvvp2NTy9X5ngDC7Hd6kvC-WFql1fxi9E0CX2RFWHk6ee5CZnyQY9CZTochvOglKdzRLwADRmXn3W8DIFb1sl_BnIgnpbq8CRoiLMvsUxFSQCBFHa-4aNIM_5QIovEuUqgqJBBXt_q4KSTVibCrwhh78uyydXW_ApTql7bFcIV_l1_z5VeyWNZrbDEGLaGIBcQa4x_u5uy-EAydZPHj_0FA0WASqE6kCcZk17AvI7Mx9Sk7t8Bg2EyAMPjulEBf8txlleGUk7DjogPwhMRR5MwidPhjr5SiNoFF7GKgnmEKjun8IiTvFHCW-I0tGoYmt9bBSB32CxAPS41rLzCCMjph7AWqgyBkflgcwQE9Yq9gh7wEK5vajF8KvPA_QtqEcrGpgbeMm1IPvz-8do8fASpnHC73I9-9T3243LgC0aJS9gQAza1zSJTvtJEDWS4AJfi8KiVYVOG4S38JNhrVSQB4CKT_3jAKrv7WsThQQ1po6DmWp1f-tbUWLBrP5p1JOkXatD5E0_ikCiTHpo88cypsgm68qdprcIqvJtp0U9E74y8Ofx84bk0BQBBSZDKqqfJPZlGvcFx330EUcHw2AldoLljKNUkkpeFAaUVa_jneJbWgs71NMVxe9GgJlFp0w_i1cBqvizyMjj1-pQs3XrXmg7R_uYraSP1q6cQoETVfmPk-2fH5UuCkZz7PERrbjtdlPUjG1whU2i3B_lqyYSwLgyg1ryb5HRPthPBloDnIASSMRER_r0xk0PoR4AX0wd5QuxhYomqQnEb29awivLSSLqKVzf22z_t3zC9iw5isehBrr4qoRMcOt5hJAYrSzsruIqBvIV7YmF1syzieuCNXlvj7785JDmm3AE1dit1tQH5Z6iisMqLTv0a6ytMmKjutHHv70_1e7POvcj1bIOR24k-XiNa1G2_loFRBV83X9OVH7w51g-r5hVNwJW7ZHnhiFdh0gDhUTn5wMLShLFVDQzBhx8sG2zcZlSMrXGYeTKxCG8Q0xnIk-sVWjTcWC9b65ABH95y138JL0cobDbIsYw02hp9wsmRQtTqFLUJYfxjklhlJIW5275FiQ3yZLbO_HEs9ljjVJoyHeSwTFiZF5xjTJcFuVH_A0TO7SH55hRGRaZl9Pj_PAgkIslTqKYTXKu7IeVnsIMP81AwfdeqANKy6w35xrJJb5MWyERBNXNmWKv5hpsd0-KNmixqBluMjdgbOfiGnziJ6QVEL--SMQSpfozsS3iCj_CIJj4ralQgX9h_5ukzFBgqK0YQ5Twm53Qj3li_ujRcTktxiWRr0r0lRLty_7bUM8ojmSHAa8kDXLe-MteETedyTZO4aOJLaqXMxoORJuUDc_xW8x4SfAfNJW-c62H7RZJReFM49WfLg2qSUBP2CEMRuJiPX8IPYJfzvxRrxG0v-VhlFFba7VgfaP74RmK-IzfTm99CNBd2aMhVXX-hClUtHgVjy3Q-i7zsQ8pOhx84UvWgzNlA3SHlXX6baxl4Qkkz6Iz161_w9eCDmOo7mBFjd9LNx_PeamOm79tBt9fGeZfXyk_CDrR3nR572ZgsTWgq_SHhgI4pzlGU801S6ClPjSeGhAYzVcQeNA9KLT2Y2VqcTMkEk226cE4Xe3-wPUlmTWI9lfAMxG27Xg0exaUr7abLuAjWPMLhjrmJmTgzedjHaytCgFOrVI6tanED5gzWcohXNoe_xMoLfqa722fIBO_1cRDj8cKKu9HhqZIEGFZnVUqTsqiki258Sb7ol_Vf1MXfV28yacWqaTeyo6IIEwWl0Xzqh0O8zSCDzpzEuLzLCfkesLUEyPIRocRNyILhTXcsOLbhqBLBPiurFICBz9AiI0k6mDfCkcFNEEvqXsZqVz9uld2rRXs-zAVfu3EJllCkH0gfaMJ90G3zHb0v9GfEtTpYCrhToTrgMeAGVdb9ttNvZYn3BbR8YFptI3RXPqnA2XcFotFn-PE8yB-bLptn9sPdkaV0Zmbp5WCms6a9xRWFk7X4tX2UttzNY-hm5awqefFBW-5DLV_BEF70YamrCkqytZ3gVISiI8somZAKeZUjzGW-UifBSwrqD-Xedk3gzuTfOYLgZcrrmjUQ9vQt1cLgA5jJMvKjlveYPo1mtj1zg2VJqy5yARqo2iSkdoacK1Dd6pkOPYzZCw-Uy4A9RUfE1OfYOxlA_1p3kBdtjCyVsIzh34yrB6GX2rLtRNkTV8TEgBTytQ8cIcBj4KRy4VyBCXve00CvpMJPs5H4tqfUhB7YcxB7-0AUTfNQO9Ub3j3vjHNU40R22vgVUz02pukM4HkVTiAFp6aUwQkHqhl5WelwGeKq7eX7Ayi0DEC8_7b9rdh95L2Qf7dCjzJTKt2yiOJ6sHzdBOf70EUpYywjIpqZ9d55xZfuVM9qqNaaMSv-KmmhICua_b2mKrAX8UyJUV7X_0S86_ETXXNXe7Hme40trOjaK1udI59BCYJ0kMH9yTks7kx-PRwt19U--xGpOgYLc5oiB7-4kM3jAIfFWsPmByXVdwWK7tGa98fixSasV-wkLNXTPX05510L2uStOEfky5sxbXInwgnzEwLNFT7cSJITMprhEogh0XcDewEgz31n3tKODt41LCvZ4z8y33LYugIIkGdXTJ3MEr6yH30aYwHgSrPzPwX-kna2nJfLnN35CExcXLJ6Mw7cc7bGGB6E9KqiMcGo_PuqwrfhFeJdnet1PfxrpbHrRki607qCkS1fm1rqQdOM7_LX0ql7j6K88iWNDS1Hiq1KKx0QVqZbysQZTM_ThFWwabeu0D4Sq4xbBKhGwiy4wukttMLk9wN7hKiznWb1PGHf5-xx4ZkscdYSlYgOB_uigwJ3oXg8PFzgyYUmYkFTeSlKGGuZYbR7-rLsU67bSHFhekOnUv_aFG76dd9BiU-iGe16_U-cLm0thf7QSOXYvw4Lx-2HT5T5fo-oGis0p1WGvTxN7yzykimP2vk8sS-g40HjvOBNn1bgaWGwZBSclNJm3gcCv6O1AtJPnFjE3AD7MpXnrQ-n-s9mepbqbKL2JbuABp6mb14BdVlFPpJZisBi9lZ6crv3Jkc51PQIEM4adC4qALougHI1BYWcsNTIH2fgAFshYhEuZx_ZqexSe-AJ6nmHhPbE0ifPhO5aVoIAb2iw_TS8cZsHm2mz91dcw9yGTkJXhFoi08c8MLNX6OZFEzoEq-RNdMkVViO3N0oqu1qU6lMGFM9nZpQIlRHAhKvJXgXi3OVubVVhQgCwSb3VjIstyBeV7E2G2oVKauV5C7AfNd86s5334iAA4TFGNMQY5jR1EwEtZKHynSvrO4d9v6EZlicAQzsn2Ua1TWVy9GOMne9JyTlIj4J9RY0DJHaPSbIxEWZojg_mDHQYbqQMaLx1r0X1byLpcEBwrdmi8EJZhuyU6TmZgym9eEA0gcqi-jZnJeAW-E1IZwZXP3fD0fVDhnzmDvTDge1vNatmHHEgL8BmqqXPkyy7YgFOmOGN8CcFbUW9U2tFx3RG9Qq6b4rcBVQOU_vXejQOBoa9THLmX6DQnak0a7d_S1HyhE-PN5zpow9YCYedmSMmG8ZJHhBOOl7bmNj1ms4yaZUeP-qWKwlDoDfhzRKtm3YsxV2c_DUyvPZjn1A8xH29Ko4k-J3eGrxC6M6_sDrja_RZHCTVQg7QoEdpPWIVtL-hgpLn8Y65_cS0pjo_dd_Fmv0sLdqwemz_gBz1Nw7vAMHluliZ5Ky1QDueDrGEIVq_ZJoDoSwmcRxwU2-npxe5aXpxBFIybkRkRyhuq2IXNuYb8yJ4EeqNLRlbmQibGJypo1IvPUhn3CLrAIOthE18A_SJv_rVMNIXfa-ZxTy-piBwTnq6zjxbr1TFyFwj80YGy9q_kmB9JeV9NzpxVJ08UYjsEbFwWZySg1R-YOIT6ARPd2r6WndMxvs3q83tC3ePFnpNkjrvaYRoGMr8VYIrZdXwMzK4eBE37hmIgGgrm8pvg7SerIvj9m2GQojCgIn0EcE_BE0yPYe9Hs250nRaoLVdXNbCK7zLwEx7qMRQiNKhSrTlg2DC9RqVKD8qIWTJEXF2ETOKedihrOAKq2cSbLvwRPZFp--1bAMk6-2rKjklwsgOoI5mWsYV-Y7FBpkG3cHQVL9ZKrxLs6t7osCui9Jn3TMTchW5g3TTJ0lBnEjyNkfkRMRD0SvPCtcRlhu2bQvRW5NV67S0Q38fbph4N7tRtkTdhmpTjay5vz4QBDE5nKrZPK44Wc7u7ooMbmrAuvyFWVNYDeq2dT4zAJoFriBDRrGaMcnWW--ICpQgFXsBRUVGoEWjsXICo9orSaZpQpO3Y_erlHlKLLr4QyOiesk2LO9EgGCmHE_G0t3fEHuB1xdjo9BcsRaVb1HCI289dHOtj9rlJYaHGDvLczwcg71cTe4K29N3LQG1Ve877LK6NUze_yOiZGBAljkL1ybzz0Trm2HuXP7xRKSr_fsDkR9d_-rEe_4emN1MH_YOMNGpdR3VRCHMXagp5UgkPF3njEiFugYOkVFlHnCxGG1y4K465I8ZzdU631k_ejbPmpW8Hsfp4RFU3VZzT-0rJbfs_kuuHfpAcyoeahaKBqXApV8Jqc8tQPJi_4IQlbcLF70Th-7YGtbfnCEvBOczZ92YmHSiyWeKXTp6zy0vQHzso8aWab89m4glFtKSEzbBlsoa0FAwNQbt1BQ4US9CxYyAqGJ8RTOMFpDWtHMc3_ylw9j4Fl_IGtUxB4XbmTt-fKyWzBdoacrBP95MS-GVDrCt0i4oyhHSve0pvM9QCIkRECSTZ1cM0DJW2ZpYHzFwvqauLTvSAAPfqIb0IqtAYG4r0M3wHD7hHjE03_4Q0al7KaHppfgQnn974_pcSKDwL60FuotDQVbmJH2mrtfJ9YuPgBge1hn8Nn-NbzYFN7v3nWw3xdRlCqnZwCxoxW7dv37i4rnJurBcD0fNv-WxKqYtaAVrvfdwKY1PHXHmADghOB_17M7GN8mpSfX40zejUkxOlRQYdWPkfnhsy-q1v5P4jprkS-l__UhMaYVRxAUkq8440UaM3l_uRNBvMdWkhitP7jIsQct38BFaUwCreldmAmNaMDwV7wa2qU4McXfI2fF7fRCTiEOvJnhmamfZpcNPy2ZUMlMg6iukixYBSaDUj2PLxcowEf-VjLJ5f246ud5kzucPYDCTKvi8OEMyDFwgwFyeMYYN4L9w8obezg7E5BltkRHazNqq4sFJI3WWADzJuZQk3Ipc-Qtiud4iCE-FlbKCxmJARyhLyFLwIMKuXwMrYjp2s_G6zNx5HSwu6TPTEjkH3TUCYGfjFCjs8hAJ6YQkQ8hadkLdkEETw_8BqGKH5zxOFQbJfNyHQwphjJgfRsk1-NxI_VZ4dzmqRfb0C5XBOZ04gWuTRGr-L1myEVjuu0pN7x4DbxX6vaoRBkJ35TsDjqri-IGKiH7cLIzRD-du62-NrDIhbJIS19IQe-PUPZXliZ01recgZ4o8nJRuSTW5Qk1sNWxv7gEmq5i0IsIwnSy15wRv_RH1AYXN-xjLflPlqpNIi29TwTpuBfs5E9NtttDFfFklAjCee_QntQklEcGhhfhfAHOCATzO60Ev7oubyB-BgGux8sZCfnXCnNU3pAqg97MM1RlydBOUo1O8ogGe-592MuhiosDnhNECOFgSHfqDGdxon5TtmpH-WpGwUJHLqV6-08oWoXDu6ReetXvim9YYr4C7M0Dknd9FXwW_pcQKbILPCyr7EREK2mpDLvw3TIo7uMRqMoQS4dgcPa_TXT0I8HzbvA7nPXjkB1e2OhgsPu60Ji8HDgkkInxRyzhpK8dAr0Qa1gySiDtggg4LVh2qEK1PBFFSUxWjrDXwcCn8f91WbV-Um5QAIQyx7PU8Qbc4MemFK3LuJKcmMG6rHxhg0O24MbwKKHi6VMwLedQ6Z-HnkYJ9mJ9zqpne9A_ttcNGpdDannGQtjUWX9V7p-8Yu6oQvv0xGNCziBTmdO23o83VzOYfqjE6oSYpsjh_EK4cC_LoSC37idc8JQ6O_3fQzpNJwrPCoxfE1CV1qspnHjaEc0DS9B8D_UW9K1idqhg1VFMmWKS21n2dSkYDj1JkbHXJOlH1URjC4uUR7EaBTaL-RM5n3dKdcW1vC7lpCPsOx1JUvKlNqYQUa5krMbRPzpDOT2AzOuoXoB92BCZIlySLUDEmVQYRIUApXxso9a_RW5JsvUJrGUciFbV_A7dHJxOa7VlVr10j6sBbad-Nn4LL_Al8ZljOTe8vDx95cwIrZcyu4-qiigPs3j2c9Xn_XT-eTnHX2egqtwZ9kBclaMBznY_3NJnL3JYVOkZjJtRBusGVEdjIfjzmg9FWXN8cE3cmNdaMaQw5CoBX5u3qWi8xFu3yb_GsfwpvPou4jmP8F_cX3LV-EIJu5AZFR3yIQKmmUZBDy9xHQN-u6WN3wrR3_ou7WnPtSYeCtGlIaHSaF1uTtJRKqZ6R42ncl7IUy4kte9Sug7z-5sDFJCQn52XTa0axLkynGyWxZovrG49gobzPIqjnuy1Mky399qUBpXsW0iHVLFYBKnq7n4DiHfAlFdvU_aw4ktF9JJklhREGhpcTLlk-PnNvIIV6Hr5FVgkoEXYHvfh100e4meALrNtzG_qjeS8r34hF8BhD3Ri2LgecntY1eLdeMcDMGMLL5XgFSj2Hh1Dsi0gqLNzS2mebTxI7cUJYKIIeYgKOaI96HqyjJL5qeBap29P0OXBsOI7-i9KVJENSb_IpEZbfc0psA-pTledOHMOAksJt6YbB97REAjbi_MHIYPeI4gclGCAu3AP9yqpxCHJ4G-chsXjNxOQ3EAA2tqi0Z1LBv3t842OS9MZJMPo-6s66xnrVFYhZIR6cSp6Ng49YX8u8FLzi-bprpwxryymkdfxc1HQsWJsyUcVbeOeSpjJM2UbQIZ3WePt3ES1rY9Q9bDilYfyXrCzKgi66oOoCm9bWgLOTndM5b3MW_G0GWEkb7sn7DlOnanEdEY5Hd94v_wY3HWUfz-FcobsycOQwh11prq23Hm9odNtM0M7qdubDkOGxF33lVqihxjUIrMDO8nQQmo3EC7z8tcZ6QIERUUoaliq6xMj3phYJ9i1SIeObSPLMs561K9dnI72IezOdERtfBrFtRlrJZnhkkpk1oOPBhPImGbfa2pPXgBwxMVW_D_uByi_mYhB3pFyDUSKASWEHSCjtsnhfwh6Wl37LaEAZpN_AKauhB2aAsmnPOQVDNlIQB4jtwzrRnE4Zwn0o4Djpukgu3pCPUkd6QSv_Y72GYkwFQqA0NOKQnOf6PT_oLRQnc5KlPKZOdVhTFDc8xLxwDtj5Ij30DgCqxH45FWJGxeI0zCpRnBziesuS0YsxYHtz1TQ0aUVCQIbOHup8vP7mJwP6JrjtYwlLuBCc40B995HVgniIVCErLfu55nQD1p6ICEBcFZYEWogcBqUZ4MMr2hPPEcOMT9M8a4RH7IYB6MYqFiE-B5Gl-Uz_vF3VcwrNPPsUwuBRROQcF6ca3gATwHe97ohENZ9lS1EBeDsJFPnjCV68iEYgjVR2IKn7klOrpA8EW0MFwSXG2bUFv5r9MK0WAcmdnPsPZvQRFqvOe3LDGDuolNSkOLMG_c0Wf5vP_omg5KwUagVmGp0RshvjqsUMixuuoySNfIIk46J2fZ7T3m39fvMfiFkwGVi2ua7VRjJczo4fP3u3PscZ69Td8hKDCFPYrIRY71ahL3rYsGBVlCEWI8FcagV29geU8w9Xjpj9Yci8rlJtwvLq11Z1dHkVHZW6MUUgwuD03I43BVYiVDsqWrZ20Bb54yg0ZXLmbap-qA-y3IbixeE3iKUPYe9K0H3rDPOiIhchReVrWSiJpa6aGvbS7BgF2eDBjfwHjYRLSY57fYkId3omnKuFe2T_flR2TmZ95qUR1VE7veZ1XTkz6DHNg5dI4LLqsGOgQfe0s2k4PTmUBNqxtF58EFXCAhez9Twbwz_4LCvtLtG0xiqagqij6EA0rclNUGCdCixYJ4EQksaSDZCZw3u0oI94uNyZtwjpwhbVtRAHWn5y2s7Ndy4rdnK_W6GoSico1K49ZoSHpGMteuF17LmHQtoMAY-J5r5LeSeCXf6Dvy2zdvOFUX8Cw2u4sOgWWqwbUBvFeoLqVOZ_NaHiriPgagVx-woV-i5nd91mBRgo_BSIq-6zLxxSyi4lc1Lfop8ml40pEzgnyRkPA_zJpo1MbO1nmC99Bwxye1mqNSPPLZj8XcYjYsz-7R3jOt4czGXLGGKaaRRazns2NfiXJgBXveirMe07CzZFeBj2NnlEVqN4p8J1GKtJQ5_bkddDs_jMjkIPKqM4dPKMp1dubF7HPAA-Iei5BLCNC-RqGimLtbFW9bC5vHBsXudGGbTzse4O1r84oO6ALoDwiCVlrTZa3DNGCbi6cR5yUQs0apkm3qUDFmTif7sDNu_euY6xUj5vWgyqr-p5EssbsrcbV_khpEC8R85rc8ngGS9ZiE8DsO-BMjKThYpy9ptICtw75aFeOecBJZV1x-ZqFsU7rzFwBr6rZ3Zv2CEkkH4nM6_kluuDBHQEaNBuCf3TUvFnbtvuWbvh5_3KPk_f9upLJjNip6FwvwVGP7vh9s56BWEaZK_0lXdMb1NBTyH1fEgwxrvetYqAV80BuGAWQTVe47qpmOPThlMei4e2hhBvs_c01BWj9eePJpl5wyEW_aUi1b0Ta7uHvZZNfdpj767xNJCAWwu9F5D_u_tffYt5E48LBpx3wm9uvzQfu1EndR_8S5Xxsd-QVF-MSz7R2iFT5y8aEm8-EzMWMAI5GzUfmvZpgCqDewEZG03hfY5I6p2t9G0FfPnYbyzoLRP8AyNXoMwZbrSgHVYQtXsBN4f_3PLkrLXDFOAnmDdum8rMg8FruzEgaagYefxhu-fpc3LPj4FjCHMg8a-f7Ykagi69Cwp1QUx9XmblLGFlnte6YlyymIB1075ZMHyWrfnBN5wnCT_g1bpxgCGJxqm2Ko3MAMRK6BFTEYpUFIRK1Vw2i-rTGgg1bUeMriF0WzVqXzTdzvl1EvJqZRcKUqKWlTmGmLTj2-keEQaWdTmJp-vrl5QV1tv0IURJY57hX2pquA-PUYcYHRUttvEHiyHWptsj2Uz0fHgmoXiT2xTFO30h3YnZo-B2gZyKeGjuMvPVzfTbgS5pChkAk6rG8zH97zSMTRKpJByz2iqJkQadtqBFoSS9ee_p1gC99yBEmy7der8TLd5pCo6u0x_-it7oYZUmBMCdjSblCKYCSzN2D17SHmOu5srMiqQEnPgn4merE2U-ULUHur_R_F0EbjORC70iHjmbtyMlHrRjwRzQJB3I-pHepR2gLwoRSpfryP9Zok_cygcVOvISbRXs065Jk-mkTxDGgfHug_eSuy_oX6e36wNo6PPLsgzOt6JeuYPLLqxs93_QlPb9c0w6S_FQJ9hXufK-rATtBgvdpB1iz4NsXN86oF0QY-NEJnV5XJwphOf-g82BJeLhrRHFOUrv7LzWrOhJQZzf28AV1D07aNifleBplNjpK-u8MgKzAE6QlzwMoLonab61rSrD0DFKt8tb8HAK7mHYXwPXvNPVTffPiTmxtsXF7S3O8VZlovWVOQpfJMejjlqURXFVzaCnDT5VhSE-_QRBFYRSzfKss-PSUZMK6qt34q6nZPrFQ-TdmpWSqqtwLd55qvSvjVEBtFZjdLbVwu_jEQzEuVwYdy60dDF1-jolo7ZKGBJqD_RHwA5I9AhCeWA4ciphdN6pBhPVcvJu9u16-eDH7ZC4LAOBI2T03frQmn1VfDM0heHfY7b5VPqMt6nea3ql70QLQHKE1LUyneZTyVnZafLhzLgJWtSvQssf3FomU7NehmHHOF2leK-UmkYycoBHi8dFQdULJe6-t2KJPkrVCu7rt1RwSBtedDy5f9oF0dRSJdDKVO6TSmXAmtbn9dXZwQM61aDXVUF5CdNlyec2JV4jTYuc98xE9SD2hWekoPiJEeNjjTBp2kxSzDsTl50-LpnEpYYXPrN4F6YZ2s4iFk4m-Dr9kTrO8ZZ7lh4iwDMyEcaDUnD4S3ZNOfZ1WWS4sRErhj5mjyoP_q-En-lbQLQA08m9o_uFJ4NrqYGK2KmKPTluo7gZAUThkVXeLozN2JsvxAT-ENnKzwr9rag4oA0i8nwlMm_2Y5HXFPudGosVcVt2qB9CeguXSeMvG0a5n_nF1vO0r4iWxlqDX0GFeH7bngD1_4I2Pwmdss5M2jU-_R6IUG_svaCEktYuzlB57UoM2W1m5cYe77SlRu5mGkISzxnmjZ6n4y88GbZCPBar-rWL2qC05nkaDYLQehLK5NaqRabYcyGVDc5fFrzrijxQNtVLirPIk0gv0eOq_fLnkIqzFWDNO55pjwQLRpUeZGjGHRQzg8M2COm5oUbR3RnrQLf3wsl8lqqrKmtRHG4frR2n4a2MI5IdNbU6CEXx2njLtcQexpLuk_rGIIO-N41m49BJRLrx1Iom8feq0_BtY1TPaLvgQyLX2EjpCArPlEWvzio3Bi3mrOxyTL9b2S0ZVfjH4hBSHa639Zb7Vez3c6ZsNVmD28noHU-K5CsjqWg3X3Phkjcu2SMEk2Fxc6Ihlw73xMJhtRjLyTmQMyYdSA12wXInE2VBoqONO6GdFAY4F8fz6IyFa7HxM-_h-xC9zGjAnW9QtgM3jolfgqsAlZjQ8vUTA2lyZ0S6hni4Cebd-BhdIjYb0ooA5D11hklLRm8kzmew2hpQjgPAlvoC6wKRDC8B9jb4C_bVwx7Lm8bPbRcs4_zrcV3Pa44B4PWiUXkJrnncPJPTagMKatQL_1rQ4rbEFCXHYqMiwUin5hBC8sSSTKQ1hRZp1stKdJqEu6iJUrr0jZbaEBNgZSVlMcIiR8Exsvg_-THGl6CrtjXANom8jEXi8sXfCTTtu_yCBiOy0a75KYBa6jYX2HxoHte-NMRxDzQZ6AfrAiHe2-xRUwxl3dYDmYCLDqvZ5zde-dvgVNIISnZScLl2gmzRcqx7DVXmQ0_1OwNS9TxfRDTtp9IUuFj-fobz--MERXtzSNwahypDr89at_hkbTxbjDE8jaefsRNO1qAVy7Zy19LMnAWr1kBwYkK09Xe6sFiPIfqClyONNtbbH9VKT_HVN9vOj0SJ-85Z9n4c0kFBKUaKQ_ADR3TRuhh4YsGjH7XaN2IGzx5mBZsTs-JEFtW8YsjDh9wSCFqsvt24YRukLrxS94o8QYkpc-iXGHV0H8S7H660s7I2iZ1oVk8T--XKUBB-Q1lwnPKUKn22W5EYPV0FVeMpR-8jDZ9pEj--c9W_XiqX9YbKHtPaw8n9s8cnwL4JjlFmo_CxUlS410XwnIgunEqidZ_pRQojJnBVRbRPH4j0kZZkrqKkpKlkN9dAXmX1nyuMiRcXQI2qj0hwrVvEOG_tKNDpbfpLMPvOOJtTRmPTc4oJEf94pl5eQz_ZdYw0C_afNKjGmiAcNsdmiWKS9IQzqb8dIc4NQsk5oAp7AZM-h5J5NZxm8kgRLN3V7wQTmhfXru9I4sLWPgXco_bvPShZaz17PPHAfjCMa0",
+    "summary": []
+   },
+   {
+    "id": "msg_05abd5dcb2c21de5006afe62289ed887d0b2c0458d2393c348",
+    "type": "message",
+    "status": "completed",
+    "content": [
+     {
+      "type": "output_text",
+      "annotations": [
+       {
+        "type": "url_citation",
+        "end_index": 582,
+        "start_index": 461,
+        "title": "AI Voice Cloning Report",
+        "url": "https://innovation.consumerreports.org/AI-Voice-Cloning-Report-.pdf?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 1425,
+        "start_index": 1322,
+        "title": "How to Extract Audio from Video Using FFmpeg | FFmpeg.Run",
+        "url": "https://ffmpeg.run/posts/how-to-extract-audio-from-video-using-ffmpeg?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 1825,
+        "start_index": 1695,
+        "title": "Voice and Music Separation Tool for Speech Transcription Support",
+        "url": "https://dspace.vut.cz/server/api/core/bitstreams/9b598d22-92bb-45b5-8610-3f332c56be0e/content?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 2528,
+        "start_index": 2441,
+        "title": "Best AI Voice Clone in 2026: Tools, Quality & Pricing Compared | The AI Rankings",
+        "url": "https://theairankings.com/best-ai-voice-clone/?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 2893,
+        "start_index": 2802,
+        "title": "VocalRep: Structure-Aware Vocal Representations for Multimodal",
+        "url": "https://aclanthology.org/2026.findings-acl.1785.pdf?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 3927,
+        "start_index": 3806,
+        "title": "AI Voice Cloning Report",
+        "url": "https://innovation.consumerreports.org/AI-Voice-Cloning-Report-.pdf?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 4186,
+        "start_index": 4097,
+        "title": "Best AI voice cloning tools: Tested and Ranked | Reviews Now",
+        "url": "https://review-now.com/best/ai-voice-cloning-tools/?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 4377,
+        "start_index": 4286,
+        "title": "VocalRep: Structure-Aware Vocal Representations for Multimodal",
+        "url": "https://aclanthology.org/2026.findings-acl.1785.pdf?utm_source=openai"
+       }
+      ],
+      "logprobs": [],
+      "text": "I can walk you through the practical steps, tools, and legal/ethical points for cloning a voice from a video. Quick summary first, then a short step‑by‑step with concrete commands and tool options.\n\nImportant legal/ethical note\n- Don’t clone anyone’s voice without their explicit consent. Laws and platform policies vary and responsible vendors require proof you own or have permission to use the voice. If you plan to publish or monetize, get written consent. ([innovation.consumerreports.org](https://innovation.consumerreports.org/AI-Voice-Cloning-Report-.pdf?utm_source=openai))\n\nOverview (what you’ll do)\n1. Extract the audio from the video.\n2. Isolate and clean the target speaker’s voice (remove music/noise, separate sources if needed).\n3. Transcribe/segment the audio to identify speech parts to use for training.\n4. Choose a cloning method: cloud commercial service (fast, polished) or open‑source/local model (more control, steeper setup).\n5. Provide the cleaned samples to the tool, create the clone, then generate new speech from text.\n\nStep‑by‑step (concrete)\n1) Extract audio from the video\n- Use ffmpeg. Example to produce a WAV suitable for editing:\n  ffmpeg -i input.mp4 -vn -acodec pcm_s16le -ar 44100 -ac 1 output.wav\n- (If you prefer keeping the original codec you can copy the audio stream instead.) ([ffmpeg.run](https://ffmpeg.run/posts/how-to-extract-audio-from-video-using-ffmpeg?utm_source=openai))\n\n2) Isolate and clean the voice\n- If the speaker is mixed with music/background, use source separation (Demucs, Spleeter, Open-Unmix) or speech enhancement tools to pull a cleaner voice stem. Then run noise reduction (Audacity, iZotope RX, or built‑in online editors). ([dspace.vut.cz](https://dspace.vut.cz/server/api/core/bitstreams/9b598d22-92bb-45b5-8610-3f332c56be0e/content?utm_source=openai))\n\n3) Transcribe and segment\n- Transcribe (Whisper, Google Speech-to-Text, etc.) so you can align text with audio segments and pick the best, noise‑free samples for cloning. Good sample selection (clear, varied phonemes, natural pacing) improves results.\n\n4) Choose a cloning approach\n- Commercial/cloud services: ElevenLabs, Descript (Overdub), Respeecher, Resemble, Fish Audio and others offer fast, high‑quality cloning and built‑in safety/consent flows. Many advertise “instant” clones from very short samples (some vendors claim ~10–30s for a basic clone, longer for best fidelity). These are the easiest route. ([theairankings.com](https://theairankings.com/best-ai-voice-clone/?utm_source=openai))\n- Open‑source / local: projects such as RVC and so‑vits‑svc (and older SV2TTS variants) let you run conversion locally and give more control/privacy, but require more setup and compute (GPU usually). These are good if you want offline processing or to avoid cloud uploads. ([aclanthology.org](https://aclanthology.org/2026.findings-acl.1785.pdf?utm_source=openai))\n\n5) Create the clone and generate audio\n- For cloud services: create an account, follow their “create voice” or “upload sample” flow, submit cleaned clips and any verification they require, then generate TTS from text or transform target recordings.\n- For local models: install the chosen WebUI or code, prepare training inputs (clean WAVs, transcripts), run the training/voice conversion pipeline, then synthesize. Expect an iterative workflow: try small samples, evaluate realism, and refine.\n\nPractical tips\n- Use multiple clean clips totaling as much clear speech as you can (most services improve with more/longer samples).\n- Remove or reduce breathing/music between phrases so models learn the voice not the background.\n- Keep a copy of the original file and document consent for safety.\n- Test short outputs first; some services watermark or tag generated audio to prevent misuse — check vendor policies. ([innovation.consumerreports.org](https://innovation.consumerreports.org/AI-Voice-Cloning-Report-.pdf?utm_source=openai))\n\nWhich option is best for you?\n- Want fastest, easiest, high quality and you have consent? Use a commercial service (ElevenLabs or Descript are frequently recommended). ([review-now.com](https://review-now.com/best/ai-voice-cloning-tools/?utm_source=openai))\n- Want privacy/offline control and are comfortable installing models? Try RVC/so‑vits‑svc locally. ([aclanthology.org](https://aclanthology.org/2026.findings-acl.1785.pdf?utm_source=openai))\n\nIf you want, I can:\n- Give an exact ffmpeg command tailored to your platform and desired audio format.\n- Recommend 2–3 vendor links and explain their sample‑length and consent requirements (I can fetch the latest vendor pages).\n- Walk you through using an open‑source WebUI (RVC) step by step on Windows/macOS/Linux.\n\nTell me: Do you own the video or have permission to use the voice? And do you prefer a cloud service (easy) or a local open‑source approach (more control)?"
+     }
+    ],
+    "role": "assistant"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "in_memory",
+  "reasoning": {
+   "context": "current_turn",
+   "effort": "medium",
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "store": true,
+  "temperature": 1.0,
+  "text": {
+   "format": {
+    "type": "text"
+   },
+   "verbosity": "medium"
+  },
+  "tool_choice": "required",
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "total_tokens": 0
+   },
+   "web_search": {
+    "num_requests": 1
+   }
+  },
+  "tools": [
+   {
+    "type": "web_search",
+    "return_token_budget": "default",
+    "search_content_types": [
+     "text"
+    ],
+    "search_context_size": "medium",
+    "user_location": {
+     "type": "approximate",
+     "city": null,
+     "country": "US",
+     "region": null,
+     "timezone": null
+    }
+   }
+  ],
+  "top_logprobs": 0,
+  "top_p": 1.0,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 9052,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    },
+    "cached_tokens": 3456
+   },
+   "output_tokens": 2406,
+   "output_tokens_details": {
+    "reasoning_tokens": 1280
+   },
+   "total_tokens": 11458
+  },
+  "user": null,
+  "metadata": {}
+ }
+}

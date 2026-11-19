@@ -1,0 +1,267 @@
+{
+ "meta": {
+  "run_id": "day1",
+  "question_id": "q015",
+  "engine": "openai",
+  "market": "us",
+  "question": "How to convert a long YouTube video to Shorts?",
+  "checked_at": "2026-11-18T08:50:25+00:00",
+  "prompt": "How to convert a long YouTube video to Shorts?",
+  "location_setting": "user_location.country=US, tool_choice=required",
+  "model": "gpt-5-mini-2025-08-07"
+ },
+ "normalised": {
+  "location_setting": "user_location.country=US, tool_choice=required",
+  "model": "gpt-5-mini-2025-08-07",
+  "answer_text": "Calling a quick web lookup to pull the official steps and limits… ([support.google.com](https://support.google.com/youtube/answer/12836917?hl=en-See&utm_source=openai))\n\nHere’s how to turn a long YouTube video into a Short (3 quick methods + tips):\n\n1) Use YouTube’s built‑in “Edit into a Short” / Shorts tools (mobile)\n- Open the YouTube app (signed into the channel that owns the long video).  \n- Open the long video (or open the Shorts camera and choose from your library) and choose the Remix/Edit into a Short (or use the Shorts camera → bottom-left to pick that video).  \n- Trim/select the segment you want (YouTube lets you pick a short segment from your long video and finish editing in the Shorts editor), then add text/filters/music and publish.  \n- Note: this method will create a Short that links back to the original when created via the Remix/Shorts workflow. ([support.google.com](https://support.google.com/youtube/answer/12836917?hl=en-See&utm_source=openai))\n\n2) Use YouTube Studio (desktop) — Clips & Shorts tool\n- In YouTube Studio > Content, open the long video.  \n- Click “Clips and Shorts” (or “Create clip or Short”), choose “Short,” pick the segment from the timeline or transcript, preview and publish as a Short. ([support.google.com](https://support.google.com/youtube/answer/15824265?hl=en-195&utm_source=openai))\n\n3) Manual (if YouTube’s built‑in option isn’t available or you want more control)\n- Download the original master file (or export the section from your video editor), re-edit to vertical 9:16 (or crop to vertical), trim to the desired duration, add captions/graphics.  \n- Upload the new file as a Short (on mobile or via YouTube Studio’s upload → choose “Shorts”), making sure it’s vertical and within Shorts length limits. ([support.google.com](https://support.google.com/youtubecreatorstudio/answer/12779649?co=GENIE.Platform%3DDesktop&hl=en&utm_source=openai))\n\nImportant notes and troubleshooting\n- Sampling/remix opt‑in: If you don’t see “Edit into a Short” for your long video, check that remixing/sampling is enabled for that video in YouTube Studio (videos must allow sampling/remix to be editable this way). ([support.google.com](https://support.google.com/youtube/answer/12836917?hl=en-See&utm_source=openai))  \n- Length limits: YouTube’s Short length rules have changed over time — Shorts creation tools now support short-form segments (and YouTube has extended some Shorts/clip length capabilities). If length matters for your plan, follow the Studio/editor prompts; for most Shorts workflows you’ll pick segments up to 60s (or use the Shorts creator which may allow longer short-form lengths depending on current YouTube rules). For current precise limits check the Shorts upload/create help pages when you publish. ([support.google.com](https://support.google.com/youtube/answer/15260303?hl=en&utm_source=openai))\n- Re-uploaded Short vs. Remix: Creating a Short via Remix/Clips keeps a link/relationship to the original. If you manually re-edit and re‑upload, it becomes a separate video (you can still link to the full video in the description). ([youtube.com](https://www.youtube.com/watch?v=LKjlyxvK44M&utm_source=openai))\n\nQuick checklist before publishing\n- Vertical crop 9:16 (or at least tall/portrait)  \n- Short length per the editor prompts (trim aggressively to the hook)  \n- Captions (auto‑captions + manual fix)  \n- Thumbnail/title that works for Shorts (short, attention‑grabbing)  \n- Ensure remix/sampling setting is enabled if you want YouTube’s “edit into a Short” option. ([support.google.com](https://support.google.com/youtube/answer/12836917?hl=en-See&utm_source=openai))\n\nIf you want, tell me:\n- Are you on Android, iOS, or desktop?  \n- Do you already have the original source file, or is the video only uploaded to YouTube?  \n\nI can give exact step‑by‑step instructions for your device and walk you through the editor.",
+  "citations": [
+   {
+    "url": "https://support.google.com/youtube/answer/12836917?hl=en-See&utm_source=openai",
+    "title": "Create YouTube Shorts from your videos - Android phone & tablet - YouTube Help",
+    "domain": "support.google.com"
+   },
+   {
+    "url": "https://support.google.com/youtube/answer/15824265?hl=en-195&utm_source=openai",
+    "title": "Video Clips & Shorts in YouTube Studio - YouTube Help",
+    "domain": "support.google.com"
+   },
+   {
+    "url": "https://support.google.com/youtubecreatorstudio/answer/12779649?co=GENIE.Platform%3DDesktop&hl=en&utm_source=openai",
+    "title": "Upload YouTube Shorts - Computer - YouTube Studio App Help Center",
+    "domain": "support.google.com"
+   },
+   {
+    "url": "https://support.google.com/youtube/answer/15260303?hl=en&utm_source=openai",
+    "title": "Create content for Shorts using AI-generated features - YouTube Help",
+    "domain": "support.google.com"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=LKjlyxvK44M&utm_source=openai",
+    "title": "How to Turn a YouTube Video into a Short - YouTube",
+    "domain": "youtube.com"
+   }
+  ],
+  "web_search_used": true
+ },
+ "score": {
+  "mentioned": false,
+  "cited": false,
+  "google_position": null,
+  "first_mention_rank": null,
+  "competitors": [],
+  "competitors_in_order": [],
+  "competitor_domains": [],
+  "cited_domains": [
+   "support.google.com",
+   "youtube.com"
+  ],
+  "answer_box_present": false,
+  "answer_box_domain": null,
+  "aio_present": false,
+  "aio_source_domains": [],
+  "score": 0
+ },
+ "response": {
+  "id": "resp_0cefc6a8647356a0006afd66d2a81487d083d9589e2208b810",
+  "object": "response",
+  "created_at": 1794991826,
+  "status": "completed",
+  "access_programs": null,
+  "background": false,
+  "billing": {
+   "payer": "developer"
+  },
+  "completed_at": 1794991858,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "image": {
+   "context_compression": "disabled"
+  },
+  "incomplete_details": null,
+  "input_transformations": [],
+  "instructions": null,
+  "max_output_tokens": null,
+  "max_tool_calls": null,
+  "model": "gpt-5-mini-2025-08-07",
+  "moderation": null,
+  "output": [
+   {
+    "id": "rs_0cefc6a8647356a0006afd66d44f5c87d0b9e6011b64ce4bef",
+    "type": "reasoning",
+    "content": [],
+    "encrypted_content": "gAAAAABq_Wb0wtrHJ-zDQeOI5Qjv-TVepyqsnNdCk_roeeu88FM1JFXpi8FTjOrO_MYoqLLUegtUf4m6OidM5m1f0zzqLpbM63m5X-TLt_z6smsGd11DRputTrunQa5o5NO3duCOMsQGNIA3q5SaZtwcx-nvgmxLvXfkAzQaRP8nWH6L-P8V-YG1JhGn7ilTax8jtXYWLKSu9ogf2l5UTKblQGvEuralkezvnBy99DqmJDqy_wwBxwY9DVNbtnG6lS8Th6k6CgtfLl5BrEGRovtA-_VucLkvBtXOVsRsbradIPCcjQZoxbMECpgtLcq9w36PnCvhRnDZDAyzR7bfp3SK2c8sLkKUVdablMlEKnRknBZFelAu9OjE1Xbu524N2Xqy0OPyk8dGuzQBiyGOvV9xQ-UAH69XtxYtOcyh1PI26B8xKGr-pkGoBe3OPezA8nDF7Vp-PGKqc_s4QwAwkc7G2bc_5zqa05gR8vBFY-UXW9tGxq9el4YiO4ogW4eUXHc1Gu26cHEkVlLB0JBs7M0JhS92FMwavuUKXsVMtz_M5lDRqZjInpZ2rbHVQczYvs_Zmi0Ghc4G2Ss0TaHC_8Go3L2uasPR-b5w7fLH7k3tnxgni58sE_kOHlnGfzO2evd93htLtqXr_ZNU4jHU7_nmB2ShRlJVqaGFyQb-qVrhMeVZFMriMX7bFloDcb5WMNsTKeHLyMKog6dZpgCYUfdU2a_Aqq8_wi00QXkABAsmF05gMBpMIThrODzhREkOtY-9ezy5XroyBxFoVqpCq0x9O_EDrgJaJfBLhOECHb3Ysq77DujzKFRwPoRAfTspgKYmfUq3hswLBcJRyovsZe6bcFQfbK9IaNrN_bqmctGbaz326cBT3ggfYIou2-8xYKCTUidz_fMeczzTMAketYhlM-CbX04zaKDPtXTS-sFGwJ-BG-WQ2KkYYPLJ04T9deHyVfae7mV5hbDem_qN_E5VeXkUBglSdcubuu3sLZd7cKufOs4pBKtjY9gUkSA6OX85PIv2TZHkHkbG1l2wTvC9ni92FxmI4z9JqEjlomvYjVrWEtF44_RikUHxTbBtBr8Q6nf3vrO1xa0qTD7jYZYxr7Yx53HlteW_VyQOgE9WjTQ2zHkzSzZsWCmXLe2MalfswTFCDDkP4TuxBUuW-HIzp_-VznUia3VjBC2KId_uvYS0X84EeMLyKI7zxPqM4AF-8V3xHo7F_j3mSIi9DRL7TqfZpHK8wMVL-9Qv6E4rTuFpizpkogtiDpNtl9g-osgXWAHpyZitmlxAi2dUrH-aqgRNY0C-LSPgSxrAwBJsJjQsvHzfgiqJN-6z_inejZ5LOG9PrKXocha1dAzBC7LxRhvQKJnqD4C64p0qGqi4xoDOhXzxums0j8rOdKvy6CwMvjyNDY0PQNfFA7gA9iSIwUucJ6fAxrMUesIFNce5B0e7OGXOsM_xmjmuhxn9yJbaRPmJRHbwnmoN4mpM_jUPpr6V5WYnPBH1cATK-wTuBc0FsMzS6VBbG9I0hqkbmdFpW7oqo_JgS4dOEdQa20wJdknyb9y2EG5kgK-4LN51otOi0aT662oADddphZeCVcfDrI6dMH0hCNI0UIR29cAu1VnFtVABrE9k7KgKmX3xl_mELAe4UWPYtqzDYAay7GDTnFUuJIZfHOD8Q0aibeFvCgFJ0nqiOUUtlcJzNgDKF6-Wwosqd0GOXGBC5wCoE3TgZfsNDUjLtPxQuWpFPcOJwAUSamQ-qZ9fUY2JayVwuvTc1CF_mrhQKeYuH3mF6gPgD4Fmu9YvoHMW5WwgZbOTMejcH7ucYKj8j54Wxt2J34fK-vyVHqwOHr8J-EM-NB9cyBQQ86fdxhh3Z8ITISP8nKL8P9gdkmcqsNW8Zz93HnvfKxMKkiD78JhKk8l7w-_dQY3u7xqeZllGXdbR6b1z3QGYReObT2lfg_XZYWB7_p6a0Fbml96lh2Xmmie0jMzGFtLQEwgL3sid1oVt1PNGt_LQ99mlVXeBf6ezRk0RRNy0S0qk58Q0N962VJYcc4qtExTvuUzMOjIZ5lrQiAkjTaOrA_il0pYEPRlUlevSt_bkVTU3Wtlq_ErgFO4jRXINaf3WEyJXb7zVleeOni9AIqyJh1VGIFyO8tdFR1YEyXrl4x1FEQLBHz5RmkmarSeoMhwtqQgX7-JBZoln7deWHMybb2uBmcy7LWNSlpCdOc98NuleTB5p2Xc2kOm1YtMdTooTZAj_Hb-hQ_DYKR0UoegWCqe5IHjrOv1di7WuE-JH6OPNiUpaIn-z-Ku5cc6WiepbeK9dKrUVogCH3mh8gCkZrmfqbaXG49hmRZhiji1mOzPtExHPH6Rr93lVmZloU1WDs5Q_6Rd8eLvjr0V1A-yh3iPjCtJFNjOgV9hyfRQIRCRotaRUog3It7QZhSOXmsBpFL0BQi-5nlIjsnaeNi2kUy56mofCUim1tUVImKuspGdv5NicfzBi8SAdAN6JHD-uegjGnytjLU3I4FP21uOTrF2MvkNo9NCX4JNRzB36XaoMb9bllaxvnSpISVz3rljxImkxvB5-EJmgNXif7rUl8yP6Upw4JUmgUFsUZ2Xv_67G7ved5Pi3mBG6zkmndon6NP4tS_txOY70OH5lz3bKm2otnZ8mgKh4R6sPlvRI5eHuMFGHsoebgnRlsUysGBI6k3ZvX8PRV6ZkvkI_DkGIt2qC5g2pBtmG7kGNLyWxwNT2JMbauiMR67BzhjPexPqSfrzJXjb4mLhwbG6RLkBRELjdKXaXabYqYm38VoFpIUS4ZD_iUatwNLx7zelVorjilWvHosTmffO5vCpSvdjh7JhTxcSR9eJ2nwexv-3p_2XAGRfwwEags8huY_qDA71RfATNLXdwWGxCAqCacwrh7Yqfy4s1Cegtb-2f0HXe7o90AcPMLlFtuoTbfAUiOAmJ-RBYqhDBaa9IgPRYwODQKF3jo0pvfjeuzuFvXAcYAOTfERpmMFTvSUSITTJwP1YvbYf2W3GM515epegUgadrSd4mz-zVWHQ-1xcabcRXeteXsSrFvAHmUMVug-Ej6zPopLL5PI8y9YotJSskqBaQ63gqyXve3hmotcAk2RPTyeWKBDOvM_NLh07jiLUs_88RfsdQgkrAs2oPnZSfwzqyfn2CXynqWQmjRgMbpzvZbqBf2cOKIA2UcrQjL5kL3cKLvDrO__B-xvHNfCX6-4QAx68-0jzK3k2nLGKmt5Pp-49WzwkiHWLGud7-pIRWhNMksgsKFhAlMweQbdQy0UTXqP3Mt-LKKWY9qNaV2eeOuQKOJt986Te_iJkEvVlpRNgdIqpwC3EDG7Q3KV0cFjgH_Iq6ydr5zBFHIBSaCLdcB5ollW0HQwbVLM9XC65PqOEI3bYQNj0FRzvVoUPPUDnmzbD4utnxZ8WCgz3bipqnIgUKfRIbiZ3bU_QbLpdBSGnnZzFeUtkJvawZMBaECYRHi_XgZytyDniYxgMLQ_8bUWpTkrbHHW3KnKOla-T8CL7ADkaf0xVjHptkGmTGj8-WPa7wFzKmMDyYogP7-3Z89B-xTkCBRBSD1WB9YuNbzBG0502zkcU_n0ZGmuL5WOXoGp0f_MQTmqfu2kvYZOalLfHk1pH0R3QXfnRtmxpDzlzVkeA0WyoiEkWnNzHwcVwFvXhvnzqNdt_v8q3IgrZJKsCT7nukAvLz0jFtJdftmuhIPc0CYplUSmPqgWBMaxsnHzSowNJmAiVgoL5Ubz8O-UEq-R2RSdZ6EQ1P4sffYRA6HlNFEjpacB0ZCFcCITLVBrzNEqU1B5dWI_mXcy1ie2-UueUdh3J_1MU7T88Ka2M1YRqpxOVhw71PGOe_VFMxlQTKpm6QCSYrtpW7an63X13hKwCu4Hej588-6zc67fj4Lk9PWQKPc1Ym701l3HgwU0HDIBimk1OHgZCvC39jxqPtV_rUFx4k5PuzUtW8IBgOXIbtf3i9JPz3qYdmuMt5KbDeHvEU-e2qQThw6oeBoblXRyPawnnKxCL8VIfPFm2SVBNu5O99cEwOtz8EiHgAnthm2Hx4VUwfR73UcqhoZmFg9oiD63yom4g5uhnEtWtbOXFZ9gGLyMdF4sO44epNjryv48KUWlwLG3ksf8rphR6j7CAN7MoD0MKkTcic7zBN5llR7keEh6dG3fdDDyI2p2vWn4uSkTl-BeIhJ5TSKQkkPR4KPdhflXoQM552hgGgw0q6qJ-M6HP3idER4YNG9H2sMSHhn0Eb5gCWDrZbNxqlc9lH3Kde7FBbdizcLCreiCpQ8i89AwSA38cga07E_Z3PMfmPdj9ckWWho9XkEVfDSL-gVn3CopP7b-MDEgIIuCf4qkCRHNrEJyHUT9jMVE5pSrUwwRndkQUCc00uUb0kiP-R6YOi-WgqXKxIj5nU7hWdFl9XZTXi963I07ck0smq4jBK7zV2uYGvglFczcgPA0GIdJ_K5091vvMvLNZhouRhHN2wfys1A5huYEdxRu6xoWU6F1ioJ3ip0ZijCGHKnUylLWE7so9qGuj_ek26PQp68oAFUt6QCsYZ8TPoxD0kjrITZu-J3HUug6EqHyr3BfchWwib-bucwSbHpQRCMyQYgLu67QLQGMywZARep05Udrhzd42GighltL1GrP7lyK1M6FfQOq33HmtFIZiZIGstyn22q5HiHYrUR6cQZfZhYzinQocRBBNtr9Dxceftpr6D1tl3WMIa7VlL-Vnc6S9hYjKv8jI0qSRhh8FVajsutG3nO0KJPM2zk-2s0R_MIwS0DRpeUixhavX09XWuWsQstb2h3FGJjva1Tn5VGUNQgGCKEImUkRIXIZ_ooHxWRDp7At1jf9IjxJpRSGMTqaRx27zXj5uwD6I0-FENvz_mQpI5cOQb3UE6WAcbDX0jy-9Pe3r4-a2J_8o4oaFeFiPvLhRKUWuL1OZBX0u9WxjSZHd_eOHkp7--TC1FwxmjcwYSLgVP4IYo2Xs0WmI5AIXIsAVQ-1retFCGLLN3vxLZ8RGttwCKTUrDzccNjtGQBhuA9lds18XbmaFFxYTYt-NNfVXndq3Afpy7qBmsr3WWK-O4338avDIUh-ijO-1IkOpcmvjW-WDYfolHoNguNZIhSs7C7ReI9q65hbX-U15o3LfkXonDENsKiI2iLGWOyh5bUNWWiLxJBOJNijVTzE2O4OeisgHvLS8BJ4FOxMRCrtGkHF51xaNOElBZoDZzMioYkeZBlXy4aQ7mPrHDX3KEfXbqUdqlg-X4K7iVy7iYiNzR4-atlHaPk1T6sT4pUvdVr6eC7mqaDujAlzowxQ1iyFQynVWG_-c4PtYgTgf6bhMXeQYpXYUL4WdvdDpkQR7B8KGJBH-zRIrU0eqbLXOC8Jhf6OiLzTu2gximOJSaUiauqpMQYsXFvQkGYIREiPWd4VjFpUrTxf4YNi37fCMhEqq31r7_0EKjHN5nJigjFHR1cQnjuBRqPgHh3kfFHcdLxSWFm4x2WuSxlsTzNZnK0gold_FyeNm_fUE6ZXGYBEvgcOMzu66fSGshWiL0jRQM0td7pBbRJ7C2O2-Mq8Ce_jjejR_0x4LzE-cadOFOtynWuzRJHtE7pe0ZRXxvAlRIlqxN1wSYljx5yFCGvHepb_c5PyxbHywTSfYNzCKTefMEK4NdBSa-upKtIV6R5C5PEtCbL4sVgPnkB2M1yt_zW_doLu5ZY7mj_OTtzzEseQ==",
+    "summary": []
+   },
+   {
+    "id": "ws_0cefc6a8647356a0006afd66d7d6d087d0b937defcc2e23a25",
+    "type": "web_search_call",
+    "status": "completed",
+    "action": {
+     "type": "search",
+     "queries": [
+      "How to create a Short from an existing long YouTube video YouTube Help",
+      "convert long YouTube video to Shorts YouTube Studio create short from video",
+      "YouTube Shorts from existing video upload clip from long video YouTube support article"
+     ],
+     "query": "How to create a Short from an existing long YouTube video YouTube Help"
+    }
+   },
+   {
+    "id": "rs_0cefc6a8647356a0006afd66da5f1887d0bd5dc3321f10b1c0",
+    "type": "reasoning",
+    "content": [],
+    "encrypted_content": "gAAAAABq_Wb0OpNH_su25NuE3VKVZQgXVDotWfo4hPfgsKvitwt3NBc7ZxPtEVRUpSRqcwnPRC3M-ULMQIGFi7QMwFS-03GzRGbP2fjSG1357Pklvs5hSVKRdsWoHFY-TyzXCt_bBh5inQ2F_hiOBdmPm5PHFif115zzxiwlRgsBkEKaxaZAj1xIexJQg6IfqpzxOPOifIe-MtfVL07u5uCFkjRgtGyAzF-NB3nnllTOfAenXbS07d46z9RP9LxYLEQ0k6t78UlFdvl6PcX4FRDoyUvO3v4p_6gXj9VrdUOe1rxE_WaIJRKBrmo8c1w6aqHifCPcEL5SgdRpnCWPrs5utIhpWfqAJ7VyiAXIo-6Ar7YipW9rnTXCEXDFXnURqM3ixy9qAaF-mwcxwPtf4NOYKq6mG6YPWfbGt7jOJuXBbqauX4LzRTz4EeVvB65UKnJHXDiZgl4BSA5Z2JmF7DXnudb0U1KafmE-O7wNucA-P5ed9Svu4uxtQ5amv9bU2-wPCVDeSt_9q0cbTnJPRFZHqMcvhfO7JJXWG1ZBh08I4mbe-srt4ZQQqJAdSIOwbWqhsIT-bQIppWXQ9ctEt-qUODZkVoVmldZr1SRafYB7PQCv49Q8EZQ4xl1iDEzx4lvL0gaMVZCbAM6f6dTOnLYtkzCr4zZWOvrTnrYoAzw6lkYbtvH1RRffsNwX74JoIfUirksa44H9fiOibg75pq4otJzeSrwQzTEVHane4VaJayIygSsr2vEH6y9jeYXOQVrt8rorkbGTFRnsjxgjp05gAI4D5jBbBbS3EL7pvZ75-Xt_UktxqvhNdQwuELKi7YK6y7Z_qOb5xLxFeTpIaSYiZ8dgjpQthr9E4PibQ0JRl2cc747c_lTWRHVv3JSEJeZ3z9waSXeqeHR0-gOF2dWe-Nqv0-p-wlnB5qe4FZ_g0AMoTQ4KG4c9u7JbW5ZMW-F9BAMeA5BpB_Z3geaQhcLpHCd49HQ8YHo8qStZyKrdXqJQvs1B2Oj7ikcTvO__blc4vAZ_EKSIxSGXUUrUAdj5sMaxTB1U6VgNkHURwL4c8UZ3ZXa8iDZmmxH43JrKbIjhAYTUbRz5J82woQrw1qZ8DKusZ7Nl5E3AADvX02R1yX0eRl5a_uTBjinG-hP8-uN3z4qucjLfbJJX-BkH2iPI1j3gkNT5V5dTCZeWAeVn2IM9zowkNqZ8M3zsx_47t2I_1CFrhnYVZs4XMHQHpyavmTn1bSZQit4GBtnl-nDu6GOkSvf7dR8Y_AwVRf8lQH0QaPCChLh7jVS-xKJle4uvRWNC6zoQ_pWHj0mHriHwuQcyHEIWN1_mGUvya4bl2K_ykYsQLIgKGtAUZ2mgo7BMmYCETT-OqKageg0p2sgWUqf4nvxE1YN-pwVWiLtYc-kpK_37YDtZ5AbA7xy8pNcdUX6EdcvSIwlmNkDC-CMH_o9whmLqCLHvpoczDKqm9ZfwLe7_JT-EclxogkQUh346PqUMZa1Ho5pQRCC2iDq9mKnNiHyZHRX6tlZLfaR04_j5jRAugSpqaAD6bC2oRTebtBHN5bc_w2r5lhN5gDA6-XuFShrrPE8L2LlEYlIjJOp4gjVTqUOX2J6m6Ghhsvnrk5E3UYhUxUl80WsHL4xbK9q4Gv88-9AscchqhSBlEZsT6_NCFhevnxS8Q24DkYpvwanMW7MHHv9CoD9ovsjnQLkbZTM3rD7xEkOdncuqhLZlmNjVanRpq_ZXzT1tD8FSgB_wQY75s_CUVCtZNWJgo_Y4O13WrWAP55HMv5xWFJuO293A_nNGPcVmiNrQZVQJOKStlJEvEigyNLD_hUx0uvI3didkAPn_ZVtLNvUwGXpXGLjOxFu29RuL9sbqwHMYtsDQgdyvLFEcilLzL2-gTdsImDLDlpuev_urvS6NPKWB-hLP-O2bTFeyweCBjLrQc3EJbTjyO6E4us9Ys18nDbGhu4XTRvkUIqE79aXC1qz73nuYIFR10hb_oNA9_V7K9v4QhRJYdrDYIbUca0fXJ5Ux7prKi4BUcos8LV23X47e6OATuuAMtJQ-SQNvKaQfLOjsD1OAq552_ROhrSrQgrJ2--9IBnC3_kTwb02q4a7k34TVrchrWP507ZwHaxl7QytF9qgE8bEc1wyx_SmSTeoKz4FmPhC4ya5UBtJ1SjEYciFR-e722BfoAR5OzmOJnCksLRQw8MCZmwDPd1YP38tIimVGX7Jli3zcMI3-3Pdzm7sdoJWIzOAW4qQtPXBE3mdCUoHrU-lO2T4PwxbFfQYLFIR9l-Gs-f0YdHJ-wlC0kFZDkj42fwd-xTLot9QE0OaBmrojiKOvo8GFgpcqcuzMZVxS6koTlkahv4mSaIvd1b-7hgAwXR5ui88JBIvbbkgkX0lXLubeomCxL-DlaQ2QJavZS7nvDua-upu9yJ64GFb5hmR40mowbNnIzlQ-MwvE2hM5psZm_ec7G81QSViLWKUKQyddBsYLd5jhIW6hRIoanTJcXqqYxf1AQ_iW83oxQLLEydHQV4XIkq4jVAmkJHLjTkWDuh0kDnV1kBbzFs4Vv7dDOxwIPG2CQMbGeYuaJtgzMdQLiosF6jeiH4jSPmMc_vQGJlu9fJvLkEAHv5WyZXgq8nk48urde6dJJlNdlKhNdVsfqfaNOVueWA-wuTlUfQ-jE56Ng9mngG3a4BwbrM0kqo2N0ObojlJ-IXAoehC6aERGDUzzff5S78bkxpbniPj8E7QOmKjlQr_eG621KjM2RJ4IwutGKA81WFj3nOWVqe7vjWYoJ5KsbcBOFPT1QCf_E02AI-a5pLQV9Ng8YP39wiWcfBlMoc-WZyhv6msQt6sy5s0Vl0EfzYPLsQjOFSYjrs-KOiUEWfJAlP4JAm0mmIIyH5zUYSfpSZNScCwSBlSO2EBVlWAehGC7r7pKgx8qAwV1LlcrL5WszN1USXf3eq1yiwdYeucB4NRjAQsm0hSCXR74rtKPXdbh-zHk-RjFIx24FVyy0uel98_KSZThbfJO0CC2wUHVL-bzpLQJ7PLdxnm0U4A5zlD3BqEWB-GckHD5rAy0VgCEORozhmOu1ACS2yMGpr6odCmwzpJDIfkeF0TVPMVtxc6P3RVQSutNEltXX4RtuV0NOa-Sf8NdrmBhrVkyIit_GwvPOyWe0XK9H4rrtDX29yd4VltoacVg9qoAwng2FqY3zr2CFXFIuz35fBOZIHoixgw9IN8zfb3Mri8sK39HwJSmtZhJppcpdhRmpMOcoa3cZfs521Ri3JXJwJG4v6KM-Qnn13jsm2BvPmjGTvoHzAtXX2FBa5ooibWg-SdpGK_ZRC9bKkiBquC7STYl3hrl1K6rj5QR7I-S89pWhA5sFkWzvDs1neJ4yLI7pS_x4shKfL4voUUTxYeXAHD8NJOPckY0CU5klP8EfSxZX0bBHOlo4WMiP5fXYbjNXWmwj5Ewse8InFq8kZjetoAd-ze3R46eT229CR1dLr9gic8yR8WdAXYXz-H07BsTzYXXxQCYbeh8uXz138u180o8KXc5g8LjoPu0haDf2ZDnQgvXwGrLxjcRhdsUvlMwXG9TA9jSi1YTPkInGpKCAcGEXana90wtKJC7gTGZqYquX9bUIeAo7FzsIO-FekvtrqlV29YlWFm0SjrCHlMx_9X2fCl-qaQ-MeZun_Zw8GTtpSWTvGP9jPKrVR6RLbpY0Uj1XHPj1k0QGPdIeE5dUZLpZkZY7nuDK9OpdGk_pr25zapnH4j_SdUzWZZxtI67OzmYd8ozObCBkpMBFIFHyDvdDmtQSeBElvZxUxwuLSfxtZVAYwEU06OdRQAIOCH0zo1IPn41uGcEVdMZ-ZqarOKGd0WSpAr6YScCqnfOvk7mv8TT3TCLU712XvkvrlCjdZF2B0S-NhjVXP9zbsga4UZUXO1pyBYTHl0HYvQf2m1W_K_OQIPic-7M1k-TafRsRE1zwM8s0K76NVHD7posaGf_BBQR3IHUHSD18W-8mjSOkt1mD8lh61AOlzfauWNg-kmAVX4d07fxUZHwRrQ4G4jngg3yABqGkRqfmtmX9JtQURszoQRzwJUBcM67DEjGR_lf666rPpTqF0dA_bCuFeleQTk_vzENG3sZRkEXa72445KrtXWyKkw_QAapD3m_YC2nY5mjdzfKoMy4X0JhALMcwzx8p5o8NOc0frVKLwfoCPjqNVj2IuP-FlC2hruDjJsgIhOfhEmkEzG4HlgNNwgNF1PzdltELkv1Pmig_1oPUuBlJRk8TeovDYU8DtWJQ88VDAb10JpC-rqWU7ucXQrLSNalVqvQFDYURv-WepjD0VsJrzzuJTj-ZFFZy0uHcFOI6diDLTIiex00cpjlHBnQ7Mtsa3guO0_fqFNELjoz-bbvhLh9Y4bmV5OGG9uSNV0XjfrCFQb-mhTXVvILFPF2JIiSY3CbSVWeTy3MqD3HZUmPM3-baaByaDQ_VQwnCtUbgUBc3X4V96vXUkGt7FUuqbHLUhLdTubAU8kB22Y4g1CYmi_v7jSkCrxP7tIixb6joKlxvlr8rgwfy2FsvZlydKI3hbAIw8q3X1xZc81spNY_jcwQ68iDpb-DOloE9l9cnTM3AYgIJ_zBgRNaIAHVFXIAu2-FDP6yzYDCrs2KmqllxLYZ1VIgUfDKgbWVYAwHNW0clrM4mtFJY-XyFSEnSJtWSLsNE1aFwtZsD2IiW-vhsdy9RH6-AtPSDs2Yhk6tHW565sPrDWuqhTL9Uiom06NxW1ken8oN7-8tZTixDPzBcBzp0JgoIiRbUAD6FrzZiGotId6ajLrh2jCkcNMF8KLcdvDeYFtYED5Ladru30knBAnr-9448yRPjxhONWiKZusNXY-HsKYMldw37nWAgVFx5TtzBbF1HLqIqHQJJ65l9iQ_O7tZNeeOA3AZFN6T_qZDkWuv6Rx3Gwg-gQqNzeCPLlGym1tf2s0F4FehGn08QEeABMlsS69xWkeJ7LvmEi0qR9n4MboDRD-0JztahegGOs97RIVselJrTo-UtZzr2XBvDjsqNstDkkxmcIzdUbv4UDK3C4Ub9lT8OMBzND2ejNvvMnSSYm8V1CpUov-c91ejs32LGi7W2W4tWldSadfNhirMlpLOrsyjqVYV6-59XI9rPaZ5hGv-M0ysw2XxpUZG41CvWCcAV0G-2HOT6B462sPZmuQrZaOFsbvQE31olhdtLTb2ni9ZroUesMh0s75SrZ_aqR08F5lBgLwEcNeUfSHusQcZ368XqR4V3H-i7jHwNvB8Fey0CvEOaXWj4pETYn68aXtax7i612dHGwj1v75PSEPVrWWXpuMG3_BiIKVIjlArkU_g_n3kNVXH64ZXXFQegRNL0KirOhGk9oY-9D1zQV1qAMOsHJ0zW5fxb7BRHIfeHE6FKT4fVpq7_OBHESEyIgtMzGpIxpMSpcPODe9DQr53Lf_xl-6EZWpWAntzI4ZVJhRF2JuPMpyVE1DMygLtrcOXAJ9lZC4FWb-8ERa9WLimg9Uy0HAPkj3oRNltu2c16W7yhnrcYvCkmeD74Evs9EkUGTikZiMozspQVs9E1tbOBNjszlAtntCUxHcacO0Tu0VnF0RREPNkyVCLRuqkCWeN3ctgw4k_QovyZmfYXg-j4eIIGqxxRKTQajNF7eM7hYwaf-rdR3OE0ZJc-Z8eQyP6Ry3nvwZV4b7laHeDKmuhZEc4VTThnxdYodv38OQAZAfnwR53yB9UT_qEhtj-bIZM-DwBdPQoO6vhaVmFJTAB0UDlNdR17aJDmj01Pf-C6UpiOiWOGsCWioB-iYldplbVytJau39SJGzu94XRzVVOU8AQLzXa_e1-FbqNaAHJZeUvmjmR6uZF7PsvgglytPDpNG_oEycufjcXHbIfcKOiR7YRQu2N5QlUrlSOweog-44ZfvMFy62btb0U96k9m0eBbQQYoHLjwbJO9HM1XKQ_LAX7T0TTHKL4yCj2FXeIZ-1rhS_EDLWQJtuMMUykl9lBkp2wckfln4VdpYqr5ZO4tJCQFtxG0ajhWzjVR1N4JwO-GuTN3ZFAe3tNi-DSjsimvbtaweuwPbWKgzIx_RtK6f-utPKHsIBKGm3LmCoF0trGLvxorW7f6LeurWx6YwHIwsqXVYWjTrWWqiG5lw9siD-3i6BV6UVaoVXEDV-91y27PrIS7mQeRG5ePHcmgpKqxJHzColK2DY0JEFn3n5ZR-rBnl3BKUm4COuht3tgo6ZJ13GnZNk7MR12GV-wqkZjNl4exs1bi7iy6nBBkl_JGGG15ZoyH0XmwgGY3u0TNkcBy-kJgk5KagAhbTFD3UVQ3HI_NUSqxGkwVPOOZdowZOy0rV7jqwroUBBaUvs7KmnfVU8fGUu7_RXjdtlykvIUQMrN1Fx4vTNykp4A5O_JghElFam92Aaoo6qnBTsDQsnaeVbsD0x747kSrr70dQTq0AVonSGqwUqQzvIdwSw0CsgfFlg042dqreA5TlOS1A8YJG6HuOf5rPTRmL_-5xSADBXUxvFTnPDVGGOFaoRj7W5Fs8ootrcQQoI3__1vk2BLLeA_zc6jBLxCrhkHRDm-2s6lkoFyAyd6xyZikkzbzUBB1g369BiI9q7f0w0WBnJGfuwQ0RaFru1fyAeEn37t1HqxsXEek5TaezsZ9_koCM1Rb9lP7PSK-TijUHDZj_8n0jq4hqNOXxwpAWq3Fh0SuM0_MhJmI90UT-AhTJQ8hVbZdEMWXmMLKsAoGC4RkeoFNiRGrkCW1BkD1oukQ2JXYomY5ebbn-5rn9VaPSLw7PNumKiP5CGe-wq_IysVAM3U44qVAmHOBMYzZiRj2mAZCYQgCAKsnlTz3EvKYZY7QmJvbS7ToWlrylmuEjXaZKeJVc3g6HtOTiaJAVdJTgl1lgLLkmeepB-y5wM5nUZTV4ozbgP2cAeLHK68youMI1YA6W5jA3tR6Ks8KPXbyFJE3jFMn-vDV7QYHyVc_YYP4i7Gl2Jd2_3nYeRx0-98bASnydgxCBkmsqwEao1cK9NR6dNdM24LL-cOHRhBBzQSxrAOFgWAovhUbybP1evamYHsNXCotJAVTSzoTq1X4Gl9JXT55TJel66-CNHkzJs3K8IRrMXcFBKSt3MGgZz0K_QWNf0T0Z-w-4XaAppD9NqB8K4GFrLY7GzDWINSrJ6qUp30zU28GWbdAvUk-GAPur1XwaZ011oFtdF8q0ugFD32-L7Z7aQt9_Rdw4NWFqpYZ_J1u2BQmaKi7hagZuURAgW48lZ16IoCyMqMV-z_R-u2PeEHHL6ja4vJ60q94MINjeeKC6x6C_RhBnZjhEF3xGeW0BueFb1TvFteBG5vZyLRxF-MycQm17jIf-EjfWH6AJBNAefg0cIo6_QnZyjrvtGlY1kuPp8JLU-npgRQ_W8t3lGGKkdKjaCt6bP4D5zluNrta-BK3xGJHXVU8EgACNPFhUKIofhUPVwnDLrgsr_yO62PYa4Y3Q3FgqQwU5HBcNMxCTV-GcgtkOqt0AmOyKncIgCBlwH21Fc_OXhRfgtvGOWm9X5tsFbFibc8kEK-uKV1vYdCFyJ8hqxN0BStSvtfEuqq1o5NLGv7xHkPuAciVX7HHmrgo81m9DzMLDCk0KqQ-TeVmR7p2Zg8i5GMrptcS6hCdN9zF7JTp8bbWPmMWdgg5HVroNY4uFEbqG9BLbU8pOmF8q76GW_vIAn5QQB8HLAIN6eY9oKoeqVDdDJLMdbjwUN6GLzNo9aUBOypK0zSkkYeJQM3Xz7498AGD_78eYh_AceFSV-92bUo3m06FJKms0JFQhRKWGPDUz7GgfeTa91mP3HZlqwYSMioI0JbqIimgQnRY9PvwV6Y3q0FUWibGzLXIt2KIDXpXIdmIweqz3CZ1pnEyUiIYiY3V5cYTdkXhLZ_8K7dJPYOy5-0QshrMXWF2obiTsirWr5JQqN-HfvT4sg8C1DkfO6xNT973wkoKd7_Ajmn_fvFghU-0kUM3VNpFwHqpNylQx7h8XzQkHf0N-Uw9THLXnZFP5ZWtoDxGOx6klGgOY6NZuWICWAx4FVVTSDP4_WqSbaqh4l1Y4VinaWQ-D_Id_pyl6xRK2zfnBYaMC6UwA5AeTBu6Vjfk0iVn5ifgeghOSdHyevkxE7JnRXTWsgfzu8r6kaQQeqb9xQV0VAQKdQpO6A2A7e0qvskpO8GSV2s0uMJNqo0NuUWk3lr82neIMwIc2tyiO7aEBAfW8L3cnr1sxxpDoq4bc-wR1vilWHSuqzsz9gb1EIRngPI8CuX9TEF_3dYh52ypYOMU_cGm8rQhcn3YbqU07t2QT4KvmoBpfoFtFAQkR2hQYbWa-i_3RaGF20iaLQm2GLKNfk5-UsCw7N9Zp2GE91QiuMmcXOOxvP-HvRqEPWydl8-uG16ZC8fjtPRrqXfaHdNUevVp6tF1HNaUCBnVaL8kT9Y7n_8TgJf3ooz5rmeE_dSuItdYMKDi-Pmi3GCv-aW7CQC8pAs82Mp-SOPvF7ZumZKbjFhoc29_V2nsVgB7rmq-LY-CGB4Icms3ZqLw46tsHxxFhxWkRO4SJpOINoyEj8RdpLA_BsIGqqli5S0WSv3W9iAVKncrQ_EFl5m8l8RQ94d5wKDh_SDUotMoLkz0Xy7DcL_MJxWSRcvK6MP3AMom5ma2e_gxhiMZFlHya8eAK1V23-zBfi6MDcaUcMqIz-78uIvtxb1X35NBM-boE9M6c_N_K49y2HxQNYIfe3Dbm7q1GQUU0ZzHW4KSJz_vUx-JujAGP7NFtKhduPiOr2R1wA7knrYgItUuNnMW3DdefUzJTWVBK8NUhmyGx13Edn72RoPMYnscexrzrhkCfN4AwcdnWagw7rVF4eEMLsxfr3d7-mdlxwJMb6vB7GYBAwiZRewIaS17sM0X1vLAmS4C3qLS73IqGTCtego3zsx8ubS53FGc3N5pXQqZLOaxh2PPKS8M9XcKVwlfA6_adefwIOprC27cutufpWlfmi0vIz3lJzm08NIkOGLi96-2fvURTDcChBqc6gRFcuGKBA15v_6vip5qMFujPtTKqLXtouEiNS1A95xf5kWZxuGsHvdwnjHXoIbPff4Pk8vcAfq9dhQm1cpqFKN3b87eIs-485JEPeylLEOHQe5oCAt7KhMdJLJYBEXpRfYqOvjodDsDJ3R5EUwvc6i86xhpD-3mV-VPVErs7lYS-vIUFJh3WKCvympEWQi06BTVgMY2xqfPL7F9N2NDEel7xWDl0jVVQeX84mZvl8TEy0rZPlp4XMF1v9JxdIQD_5tRyQa6fmS0-1ePkTOL4jcUOMrFCBnJK-ZLvaNVNAEFgctljAo9AwbaiUw7fApoaEBm0iCQcLuhTW5oAQ9plNQ8bmyqpIvLISJyztXPATO1_Yz7q-0VTVUtiQ6Deb49pr3i9PRucCutsbfQh38UaPOvWRaagUmV5faTrtwntluxXE6XRJidF-21J5k5i9AZBoxELDI6KEvSSpG2Y_fLYDyPYjsgn2xu8e2MxMAPaYqRbcjc0EgUL4VN70SJhhHDOkffqSn4cIiTM7nhb5qXw6uwx4mTnn1v1SvG2rt-5h7YWn06zlNCsDu2XjeSsw1mvcyD0r5X5BJMMPXj9Ym56hgqNZb6FIJjsry4n0q7f4kkaBsIIWRPwVhQWnpjR0ffYQHsV-gtSlBiLImZ23WmhLMj3dskmjEmLhFTwV0-cw-ZPgsFrkTUvU2S5QlHx71L_BpEI0uIl21B8B_ngYQupj7K-8W5YWs5JVDvuYEIvVuWDbkJ0Wq021tFeMyeFNrw6mnU0OutC1h4RLpGGW5siFP4AZHlKDA7LoK5OPzmC1rgs_FUfyREkXjPGMsBgp5KMnD5rKOzVHPNAt7NyY-JyWIhT_ISZyDEc1t7Gd6XXD64o-RW1o9v3BwcbAYO-gaqAHKM3s8LI2jZEr60O9FK3ttizSNmdTA8DVunB63GQ8WQ_llBE4fIzwf0Ntt3uvupkjOVhe6zjt7JnHg4b-lNPZfWagYm1yOI7Yj-ad8y8wabPVpXCkSbj68Z-9tHQ_k31EtutpcfeS8O-JrnG11QaKd2IVAKRDz5TZo7almxWjK2mmm5Z-Mn_Xu5G-g0-9wcuZ910F3ErJ4eTt7P4l5sRz0N09Mc_aDXeaSWNbsV-FL-6WxGZh-qCGU90eqUniWAqv2BN7cA-WyFZxIVcLiS81SSjA2wSO3nPVqhd8RQiiqDnCodGBY0ZUxLhX2PNG99HUPZWNBO8Zi32G6b2cLuyGTw-WewLq5Yqqd0Lf19EB1TXillrmDzagxRXx51tdBwV2lbPIQgerYON6MwoxdofXtnsNKA-q6mEpHTv5DkuoyQVSfNBk3DYsuMu5VPgqGEs6-5XipMio6Onaur2gdhzh6xkJ1IP6NHhvsxRolDzo33864albD1JmVHI6DJlmjSuvCVl06dPu0HXLFYCqfd6AzkOFbbl3_lEPw83Tov6y2ii6Pag94XgGiqe2tCgQPs7eClKTTiyBH1DbBaRmpbh2Bu_FVgx9e_Z96jDOX-uDlCi6jOsy5DAJqNgru5gCSsnLiRER39WNOBXhR-64WbFJIjcqSX3Mc7qNfbJ8DZof08fwG8-XsnOJWwkfHmoGIRSo-veykLk9Jwoi4JEoz-vCpyBX9_99W5QaEdb4A_mZk9kjcagrt4sstNCXrBROQBBY61V69Xu1-7JVOPQ3HE9fzmIYh6eOrEO8v8gtpoSd65ckcpRBlXD4wCYbJ9pLTV44jjvDNabpumnC4gg5wwa9nCjE9CjrQec0K26lPDVca6d5d46xiP1SELjheiTFVcSyW4vkHfX1QvsThK9-pS11LKlIyi6PtJusjDlmADb90J5GT7Bho_4IRTesgfvgz0oq5VKe_dtoBGgkW8kQ-r0GpAV6S8fhZyYH67UX-nea8AWmLa8oLIGJMvKH0azXjX-xaHIkVTmEoPobV2T00AIzOcVAFrr1BHfaqhfclZ_vgv59EUFE-IUTr9Yfosl_S1W8kBhHxBPLaXTml4PzmH051l3hwJewt8sb1fH7Pe4AM88UaFDoUHTUi088YVze4EDs-dMe9hXdHDMehlr52WHURHyW6lp5jouUO-R8bIe8ZdlisUIaKJT6kbqHh3tmGGjtP-JQeHH7JdutcAWco5Qhp-dwLG7q17XSpd_oTdvQ378_Rqv85dW8z-jJuk2zggvwrk82TCC6VAYj8l2-ceZ_WCBTJ40r_UWsnBUSIAWz7e8DuQxx-5gzgUbfLPULsydwLyHe4fFjY9jP72qk3i6rX8ikntH1WKWMRB5U-mFBdLLWD9833GMkdiQEtHF5L1-KjsNp7B3hGbXu0myl80MLXVcZPzyPeLc1KmkyE8MhYFizzBoK9l1V6fJfnmgHCLhjAuHg6OXpOtdewn7mbyufj_P8Mww9VysIqjsgcdrPK-5arcYKlx6vy6Gk23TsFWHStLmiKMNjDSRkEltKozjCcmiBVvGVDoLUlWZQImE5rlepbtZc39O4rjIxKXgN9sB5nPMsC5SbgsDdEGLtwE5zksksfGbtgmvkxUADkrzlCDEA2wKzMky87uf0rG04-3_2IOYwzzUo3SRLTTbrA36W90qnAMwCImsevvlqydRhQejZduND1VuLx752knKEQS6eIRjbZ8zSVgyJsdjsDM_k3n2-shrycs6lwNXLeb0vOM1voQ-opQ3nvUhsAOA5G_VAM0Vwh-rUWFT2C1fD68uLx3IqvqpQtMkYxQthRc5YiMmpi1HjnbAP7Mc7nPTSJ-cl-9ePsKU73rhxOXw1LTIpUJovqV7rbcGPkJ3BF7AKp20l6lqoEAr-s9DowYJjB8OllgNQzo64KbLYNh3QlTvrnYmB7Unrep6fO2BtihD0O1vDJAQD0yXfWVx-jMSiU9cT7yWHJ-vnYMsfY4P7OAQailHpDHVoLFT41HnXpcSRRAnybj_KASe5peCsb1FsmjUiCa_zZBKeowePrNfXmVPodUVRiRmq2bvRMApkZr_vdnWnpadHqE2E4N2APe9ntA1GD-EGiGIa3RNACdkj_Tfk7Vo65RN-_2UUnFnfDIyufftjOJwaCdP2wTUG2-ikpPzE6mZIzC5hfA7-6YF1CSBjPrHhWzBNhQNv73CdUAVPWcfnxVYSZv-IgcJ76dXAQX-W_dUYcczvWd3KxzxtXaX2nZHjuhzGbRzDJev4qSngY37ckmDnUjm_9uF6gFq7hoU_XE2fLY2PtwssUbes_b2vLCNV-x_JALqWdk8zuMJys1q0cOAUZTOrt-8sX8XTFgOJiPnP-KQrzhNH7E4IhFbZii7zd7ls4QAAhPUm1grNK86BSaXR0fhPUOdVB3WL0X9L3dtLd3xwo2lK0ogjBBwwkHiACy5BYDu14rGXNQcvtRslG8K6Fgck-nU122MdSzPU8FJC6Oa-NgGX5HBLxbHJOPrLiN74Rz724Q8gKfml8Dxf1bughn0weOCNP9BG-BrhIy7KFzh02xfYQ_1WJNxHr4lhc-Iw3wkMl-W2lj2Uxf_Ulj25h6CgAptDmhnPepBLBtVYk3UwUzGwTshd-7FOnoUxwHPZ2bQP6dLrgxxUyHIxd6-zrf1BpCVEn-vM7beN8Kd9VsJpIk3tQoxEXT91wvoyHB38pTN1cwe6351oYK2kiZeZTXD45vwK4nhw11eujBLS6y28kgsJjQpdxJGv_hn34F1AG5Z2NMuNG62q7EWVdOR3qhQCkRL6trTVWHr3T7vPuJIDum1cNertfnFqEEnn6Y2cjJ9lI10XRmhu9d-nXlXNbs-RSER4lS9da1uCgv0LP12qBIBA4cfXsc-GGFOM2e598gKwOIedNDcRTo_q7QZuWHvYY6198EGbv-vzYT0817ngEpkYZFOdvcxxBFfIdF3zOAT5D-c9nFv5w4aByGavvJgDhSivYSJ4n83j1oerrIVE_xsy6HZ8v49v6bj62_9y8f7TpkRbdliwJKRMRD3C6X_iNVpOKejXseMdot-6D33M8svDYHUkKhtRdv-h9N_pQEOA0C7IPoAgyxY8nJ2Wxtur1HnNjp4x9Zd-vgj-U6di8IRKpEVnKG5KDVoUgrFW6M6QJTzbTWCqg9SUltKfPuKRngiY1plM3VrjUUlfTVH1rYZ_bvTjhdNhv0_19dO-1dRxjkxtrH31Yfz-xAgYQfxhtDopoWWEltvyLLui6G1rCYq6danCaPCOoVCKwxGRKoHkrZm_1-HCpZgErvnQeilTXdTCu_zbvBGSORcQoYo9GP6drUQ2Zu9mgPL-p-zZxmXYLJUnKHLzoShf_hGoyh5Owux0DnvXek7mKl4pAauLYKlLkDqSKs4jeq2Joc0e0D6HYtm83ruUqanH-HkzIPi2MUrcvBU5DpYSonghg300qoNrZvD10k2E9cHpsX32M8sYKZsqgRjihdwtpLG6oLV7HVIE-f70YasVzXQ_-glfvoqu-qJBBWXDzycdDM-FPk8CX_g24ooC-QCqm7RoujrwHCrxCbLFeh9mte9S__E3OakR5X9gOIsKFnH-hGoE-VgB34F5rDTgtoFHAtNDBrLHmhSwZ0u3APFBgFLmjmAWLW5hOeyIitnAiX1daBuQOJ7WFayGSt2wKM3Jnzr2ZxWM-3HXDsYD10ARNcx0fVXPrJsGUH-WUs7lTOFJOglKFqk2uFG-7Wdp_leWyCQkCCxo7NoQoxuPw5p5OuYZ6SKsRsvUCDZZRxUj979pjJddTI5vxchIYwa391o7-vogiRFPjrGU8AsNMGHyepHmficUDqXpPHBKQqGIK0MHDyymJ6UTPIYEvOzI_7BBWOJ1HcwcRm8H3yNwoXs9D19rAiUKCquMyMoeiW4l-vF9WRGYSjDRbuRqx27T-q65ahXkXuECMVzR7lJEqPQrYcImB6WyrJ2NYnLIJ9rIDX8g_0jhM6Yf9uqeJfoYwPyWItReMBMJn1Gbd7My_CELl4UCUUEtU1aa0H0ZqgiFEGxbqKmwFBLSxgZPZtcdmM1dAeH7E9J_tHX5kzVolb11tE8UIqTRd3W5T-DNy6tNzx03IMoHoOoCmluFNumug4O8gcwt8jt6uV623h6Epyg-qxfbkPPox-LIykMOzzEN8ODIMf71z7xWS7i25Pg9E3WSKbXikgGUUMm94uRGxR7Xy5rWMpQR6Y5wudIffbcwfqxCY3mGbVugO-pWocufK3tWECMBtUKAWZCWjPeQiSW6I51-1fwXOppkii-0erY21LS6xRfUT1juohHFV53zgLvsSHr-6kehlzh-8AqTYIMoWG_gipyBBNityU8xN-LU-nr4QDygo7ntNWabSc2jObAGlgNefVV7aYe7KXpFIqaZm6vRCU1TMB8_UMDid6c5cO--o6cm_F4fpJ5TY4ANvuCi5Qa6Rar8o-mIy1yVl7qQT1mLUsKQfP0865HB47KInZSJ7iW4DCk30vUkC3wL2TVIcj21FYlRmXawchkZY5cNE1wqFoBRFTqzXY2vFdzjwMQquq14oQVRXT9hEKZeq2q3v-hUtA9BedhshFy_FvNomTn9VEsLuq6gmIsHbisos7l02UarFu1V-0cdFpyANmn8on76H3a5siyE4fz8NqgMGmHY30vLxF433rpXkJsMXXKpYb9uNa_QPxr1Qen971RR-jWWyQJ4xBYpo3tUdFkAdp426OfK_RC0r_X2Mh2CT4UtIC-Q4AYIWsYXoF-x8lULAgjiE4rWXZXMnexBBeFlDEqEOSjzoRekEDlmySmVxYS72ZePAi_v3HqdgSmZNA9L4TAHkip1zoWldG5eoUDkpN1OJuuWwVxs03W3u1cKZuuu1EbKTSkabaCjJjiW_Ij4l_FzwgeSE8Up8pc1mNsIA10VBHPI9YKScH4mGUS7YKdek8DQd3hNdyqK_QwSwxmuuxOwHPPHj7jUKReX-5B8nwDTi_agx1PPfFO08jERmJIl7fHPpIM_zYktXCQ5Jk3EkVYX-qzpqfq60oj4MA288uKLGKkVIe89-tG8GL1csbeogiBbwCg93GnNfPCWtOgWgsHN7Swxh3ieju3RzYlDG9YGrXIyuVCvurpkSd1qPQ7HUbn8OMuKyW4azVI6og5-VdyV4r9h1IKORxitYDrKOL30QrpU3LaxHnVgSdZQmp8GdVv7yTPfdDTVBTgLOdSv28PQtHH_jwTiCQrFA_uJQk2e-_K3DNrRae8xdjWeSYLotx-d1Z3nigbASAVpKsGsJsXahrP7sYaMUUfF2KYfTShGK_GrDenXkB38m50gXAPxWGAbS2_68Iuf-Qei8zUwHxYwma4w8WbcAmOqmqF9Mck3-DID0oi7LjUpwg1LufamjEB05ekgM7ArkreFivBdV1Y5bBZ1rD07p9HMg5SpNAyKMorvP97tv4OSzQrZtueMZfdBOiBhpPZHIgesi7H29f2wOl38lYM2auY81cOMgO6xE-fJD6eJ6Bcppqq03ncM2GEwKtLxjHYWqTJbfXlnfenGGxwpiVp655PVKxQP0zh4wdLlyJD8zjX0pMBV5ul41pLA72we04tk_UhGDzhKbHm6rRFRBYZKMggPDTpHFbT130EiVPqXcnRf2bJhfxW3xLb6FZE5ivNzidyItjq3F49ofAtHflByaJFBGkmvo8a0Trf0oPwlzZTmvsb-XC43d5kgshoCBRX30knY9xsIna8HX04b0FSBeL_HHMJv8Lf9ujZlq7l8LFrE11ER7IflrrRnYZ6M3C4_Z8ignbDMhK9xnnKgle3BHnXLTOIGLTkj664idwY3ATkJqIaYFMq7lZSEnrDRzLYLuAtfJhPUYEp23E7xm3UPZK9HAfJuvM1on2kKITMEa_RxjIkiCAHsOzkbgQbpbVlhpDbjGIv3m8IZdDUuu7IAynh8T9_IbgkZKhLTuMaaYCkEfgYcuSjioQCyLyWQGhTaN6s462wY4iiapypTdkGF10L5s8e3HdDV3jrFIJ_i6E5c3Hc6Jn13c_Qt0DNnliHvrNBKHQlPv0p-XlHLhOGyUaIN8_A2XDwPRhTNAvemYsJVW0g==",
+    "summary": []
+   },
+   {
+    "id": "msg_0cefc6a8647356a0006afd66e8745887d0987ac3d9a79c85ba",
+    "type": "message",
+    "status": "completed",
+    "content": [
+     {
+      "type": "output_text",
+      "annotations": [
+       {
+        "type": "url_citation",
+        "end_index": 168,
+        "start_index": 66,
+        "title": "Create YouTube Shorts from your videos - Android phone & tablet - YouTube Help",
+        "url": "https://support.google.com/youtube/answer/12836917?hl=en-See&utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 976,
+        "start_index": 874,
+        "title": "Create YouTube Shorts from your videos - Android phone & tablet - YouTube Help",
+        "url": "https://support.google.com/youtube/answer/12836917?hl=en-See&utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 1342,
+        "start_index": 1240,
+        "title": "Video Clips & Shorts in YouTube Studio - YouTube Help",
+        "url": "https://support.google.com/youtube/answer/15824265?hl=en-195&utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 1906,
+        "start_index": 1767,
+        "title": "Upload YouTube Shorts - Computer - YouTube Studio App Help Center",
+        "url": "https://support.google.com/youtubecreatorstudio/answer/12779649?co=GENIE.Platform%3DDesktop&hl=en&utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 2262,
+        "start_index": 2160,
+        "title": "Create YouTube Shorts from your videos - Android phone & tablet - YouTube Help",
+        "url": "https://support.google.com/youtube/answer/12836917?hl=en-See&utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 2870,
+        "start_index": 2772,
+        "title": "Create content for Shorts using AI-generated features - YouTube Help",
+        "url": "https://support.google.com/youtube/answer/15260303?hl=en&utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 3182,
+        "start_index": 3104,
+        "title": "How to Turn a YouTube Video into a Short - YouTube",
+        "url": "https://www.youtube.com/watch?v=LKjlyxvK44M&utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 3648,
+        "start_index": 3546,
+        "title": "Create YouTube Shorts from your videos - Android phone & tablet - YouTube Help",
+        "url": "https://support.google.com/youtube/answer/12836917?hl=en-See&utm_source=openai"
+       }
+      ],
+      "logprobs": [],
+      "text": "Calling a quick web lookup to pull the official steps and limits… ([support.google.com](https://support.google.com/youtube/answer/12836917?hl=en-See&utm_source=openai))\n\nHere’s how to turn a long YouTube video into a Short (3 quick methods + tips):\n\n1) Use YouTube’s built‑in “Edit into a Short” / Shorts tools (mobile)\n- Open the YouTube app (signed into the channel that owns the long video).  \n- Open the long video (or open the Shorts camera and choose from your library) and choose the Remix/Edit into a Short (or use the Shorts camera → bottom-left to pick that video).  \n- Trim/select the segment you want (YouTube lets you pick a short segment from your long video and finish editing in the Shorts editor), then add text/filters/music and publish.  \n- Note: this method will create a Short that links back to the original when created via the Remix/Shorts workflow. ([support.google.com](https://support.google.com/youtube/answer/12836917?hl=en-See&utm_source=openai))\n\n2) Use YouTube Studio (desktop) — Clips & Shorts tool\n- In YouTube Studio > Content, open the long video.  \n- Click “Clips and Shorts” (or “Create clip or Short”), choose “Short,” pick the segment from the timeline or transcript, preview and publish as a Short. ([support.google.com](https://support.google.com/youtube/answer/15824265?hl=en-195&utm_source=openai))\n\n3) Manual (if YouTube’s built‑in option isn’t available or you want more control)\n- Download the original master file (or export the section from your video editor), re-edit to vertical 9:16 (or crop to vertical), trim to the desired duration, add captions/graphics.  \n- Upload the new file as a Short (on mobile or via YouTube Studio’s upload → choose “Shorts”), making sure it’s vertical and within Shorts length limits. ([support.google.com](https://support.google.com/youtubecreatorstudio/answer/12779649?co=GENIE.Platform%3DDesktop&hl=en&utm_source=openai))\n\nImportant notes and troubleshooting\n- Sampling/remix opt‑in: If you don’t see “Edit into a Short” for your long video, check that remixing/sampling is enabled for that video in YouTube Studio (videos must allow sampling/remix to be editable this way). ([support.google.com](https://support.google.com/youtube/answer/12836917?hl=en-See&utm_source=openai))  \n- Length limits: YouTube’s Short length rules have changed over time — Shorts creation tools now support short-form segments (and YouTube has extended some Shorts/clip length capabilities). If length matters for your plan, follow the Studio/editor prompts; for most Shorts workflows you’ll pick segments up to 60s (or use the Shorts creator which may allow longer short-form lengths depending on current YouTube rules). For current precise limits check the Shorts upload/create help pages when you publish. ([support.google.com](https://support.google.com/youtube/answer/15260303?hl=en&utm_source=openai))\n- Re-uploaded Short vs. Remix: Creating a Short via Remix/Clips keeps a link/relationship to the original. If you manually re-edit and re‑upload, it becomes a separate video (you can still link to the full video in the description). ([youtube.com](https://www.youtube.com/watch?v=LKjlyxvK44M&utm_source=openai))\n\nQuick checklist before publishing\n- Vertical crop 9:16 (or at least tall/portrait)  \n- Short length per the editor prompts (trim aggressively to the hook)  \n- Captions (auto‑captions + manual fix)  \n- Thumbnail/title that works for Shorts (short, attention‑grabbing)  \n- Ensure remix/sampling setting is enabled if you want YouTube’s “edit into a Short” option. ([support.google.com](https://support.google.com/youtube/answer/12836917?hl=en-See&utm_source=openai))\n\nIf you want, tell me:\n- Are you on Android, iOS, or desktop?  \n- Do you already have the original source file, or is the video only uploaded to YouTube?  \n\nI can give exact step‑by‑step instructions for your device and walk you through the editor."
+     }
+    ],
+    "role": "assistant"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "in_memory",
+  "reasoning": {
+   "context": "current_turn",
+   "effort": "medium",
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "store": true,
+  "temperature": 1.0,
+  "text": {
+   "format": {
+    "type": "text"
+   },
+   "verbosity": "medium"
+  },
+  "tool_choice": "required",
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "total_tokens": 0
+   },
+   "web_search": {
+    "num_requests": 1
+   }
+  },
+  "tools": [
+   {
+    "type": "web_search",
+    "return_token_budget": "default",
+    "search_content_types": [
+     "text"
+    ],
+    "search_context_size": "medium",
+    "user_location": {
+     "type": "approximate",
+     "city": null,
+     "country": "US",
+     "region": null,
+     "timezone": null
+    }
+   }
+  ],
+  "top_logprobs": 0,
+  "top_p": 1.0,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 8967,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    },
+    "cached_tokens": 3456
+   },
+   "output_tokens": 2376,
+   "output_tokens_details": {
+    "reasoning_tokens": 1408
+   },
+   "total_tokens": 11343
+  },
+  "user": null,
+  "metadata": {}
+ }
+}

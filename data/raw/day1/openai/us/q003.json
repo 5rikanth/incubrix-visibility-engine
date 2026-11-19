@@ -1,0 +1,233 @@
+{
+ "meta": {
+  "run_id": "day1",
+  "question_id": "q003",
+  "engine": "openai",
+  "market": "us",
+  "question": "Does TikTok have a schedule post feature?",
+  "checked_at": "2026-11-18T08:50:10+00:00",
+  "prompt": "Does TikTok have a schedule post feature?",
+  "location_setting": "user_location.country=US, tool_choice=required",
+  "model": "gpt-5-mini-2025-08-07"
+ },
+ "normalised": {
+  "location_setting": "user_location.country=US, tool_choice=required",
+  "model": "gpt-5-mini-2025-08-07",
+  "answer_text": "Short answer: Yes.\n\nDetails:\n- TikTok offers a native scheduling feature in TikTok Studio / the web upload page (tiktok.com/upload), but it’s limited to Creator and Business accounts. ([ads.tiktok.com](https://ads.tiktok.com/business/en-US/blog/introducing-video-scheduler-now-you-can-plan-tiktoks-in-advance?redirected=1&trk=article-ssr-frontend-pulse_little-text-block&utm_source=openai))  \n- The native scheduler lets you set a publish time from as little as 15 minutes up to 10 days in advance. ([ads.tiktok.com](https://ads.tiktok.com/business/en-US/blog/introducing-video-scheduler-now-you-can-plan-tiktoks-in-advance?redirected=1&trk=article-ssr-frontend-pulse_little-text-block&utm_source=openai))  \n- Notes/limits: scheduled posts generally cannot be edited (you’d need to delete and re-upload to change caption/video/time), and scheduled videos appear in your profile alongside drafts. ([buffer.com](https://buffer.com/resources/how-to-schedule-tiktok-posts/?utm_source=openai))  \n- If you want to schedule from your phone or plan farther ahead, third‑party schedulers (Buffer, Hootsuite, Later, Hopper HQ, etc.) offer TikTok publishing workflows (some publish directly via TikTok’s API). ([buffer.com](https://buffer.com/resources/how-to-schedule-tiktok-posts/?utm_source=openai))\n\nWould you like a quick step‑by‑step for scheduling on desktop (TikTok Studio) or recommendations for third‑party schedulers?",
+  "citations": [
+   {
+    "url": "https://ads.tiktok.com/business/en-US/blog/introducing-video-scheduler-now-you-can-plan-tiktoks-in-advance?redirected=1&trk=article-ssr-frontend-pulse_little-text-block&utm_source=openai",
+    "title": "Video Scheduler: Plan TikTok Videos In Advance! | TikTok For Business Blog",
+    "domain": "ads.tiktok.com"
+   },
+   {
+    "url": "https://buffer.com/resources/how-to-schedule-tiktok-posts/?utm_source=openai",
+    "title": "How to Schedule TikTok Posts on Desktop and Mobile (Free Guide)",
+    "domain": "buffer.com"
+   }
+  ],
+  "web_search_used": true
+ },
+ "score": {
+  "mentioned": false,
+  "cited": false,
+  "google_position": null,
+  "first_mention_rank": null,
+  "competitors": [
+   "Buffer",
+   "Hootsuite"
+  ],
+  "competitors_in_order": [
+   "Buffer",
+   "Hootsuite"
+  ],
+  "competitor_domains": [
+   "Buffer"
+  ],
+  "cited_domains": [
+   "ads.tiktok.com",
+   "buffer.com"
+  ],
+  "answer_box_present": false,
+  "answer_box_domain": null,
+  "aio_present": false,
+  "aio_source_domains": [],
+  "score": 0
+ },
+ "response": {
+  "id": "resp_0d56babe0770590f006afd66c3407887d0b60e648eed2cc83f",
+  "object": "response",
+  "created_at": 1794991811,
+  "status": "completed",
+  "access_programs": null,
+  "background": false,
+  "billing": {
+   "payer": "developer"
+  },
+  "completed_at": 1794991832,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "image": {
+   "context_compression": "disabled"
+  },
+  "incomplete_details": null,
+  "input_transformations": [],
+  "instructions": null,
+  "max_output_tokens": null,
+  "max_tool_calls": null,
+  "model": "gpt-5-mini-2025-08-07",
+  "moderation": null,
+  "output": [
+   {
+    "id": "rs_0d56babe0770590f006afd66c59a9887d08c187f4310dd9cbe",
+    "type": "reasoning",
+    "content": [],
+    "encrypted_content": "gAAAAABq_WbaTp3-v46gqJlWUppml0nAO86Wg7JNPe75mDptUK2-BHDljFDt24oRYYsbCTrEKZqRhlSGtytCnlUFrgu_1lBBxj3war-VWyjoU4vj07HkB1gAcb1EIMAy1D4NZFITJJG5M1RNqOiK9yuzYjr7WvMMkywgGLpNImc2LIPjowBlQj0u_2Il1KrdeUuNq7ZyMmBKUd5aRs5j80KQ3j_eHj-9q5ySUOMcCokM-gjkeSYlgbPRUr7GkkVHwXfZ1kfVPb_swU7X_0S_HXZyHzXKvLjNqJ716PRr99aXL6fqCmz4J8IeHFmyXEr73K3fQpXNM5BY7nq3dmiuBdvChYiq6eBgVJUOoz0ca7ZYLJsYhScpPQPBFFNve80WljpWaWNZ7or5pD5tqo1cLtHztV-4uyYwynTJOO80HjnSumbv6GHEXCVYgsbsw2MVpBi_x-hTp6r7wy-KOYx39z7ihyKZsN6xppp34nPhhR437sJhN9SBGiAjJyv2B7I_MFlIyoSyp4rB_LHWrJV0ArusrqEjdPJ9DSssxaxRVIep9Tke0DsTLRgOwBQ3CbB3zHvzhQECfGqQS8fBdpztW66nJw4P611z90t1WHMwNKGdS63w97cH-u4Xb3Rr2a1OhON_FvZj0F53nP7hS2JZZJ7ShGyOFuGsQBa4Mrus1pQhLIwz1dZihB7KrWi5xCZzExv2O3WamqdzJUs_HkVTToSnYgM5fBxPkgg5eNVbJXyHdHgnx9_Pew3wnw7Pg9-2DCRaGI4L7BmOi6_eUzpGL41ydUtKoh7cc65kevjbxFzqbv4BPf60cVbz_u34HIBtPfC6xr78KbJgVQdrncfD5mq64Hqhp7tgR8QOraIeEm3nIjiUgndDjsytTexIPh8y_zh87UuaL8lPdT93HRsM9M7Ejj9k-2cI_RjEmd17HNcziLqZAYkx_XZisg2DZOeVNCKNQ5PrgvZhjIkD8MSMyIRjKL832pw-eFrJnT5AjmXjozCI4SnpwqWAq4s_KVguFaHDYzgPPve8G_Gvg6Mg9i1U4FwYMpu5pNC5sDj1mX418XUdSXonSyNnbK4r9j1H9wr3wjfNtEJOIGICb7JAwqCnoXCEdiRCki-mP1YefpFVgBfa_VbWVByp8PsLvlFfoCV8s03GAxU2Z3z6OmnOnnofW4cyNwG9Q7tBsHaiAp8UJjtUiVEihQL5LZRNLZVCheOhHm0MA3k7UXsPe9Ja2XK4OYMh6yBOP70QFoNXZxku_vaxHBJSNnC1grft1dIn-HUe3rlsFJV2ckEeqaTyUq2LDMLrpV5V_-wytvwh2YLRUABoFiW5OVaVSacFTMkIwzr0aCj_3GFSVsww8yr7mUiLzjqs-TgStKD1VtKzbxuePyRqfeRXGKwiSSMHAKOVEiuDrxZtfFyCherr7gAGuPlMUVdKHGLVIbLZHTgbozp3E_HhdzKCVmU4410BpjixeDD8D1fPbPbqVXFSmeIZYuWVuOw39n-UDw0GyapLA9yRSKDZwIhzbFBYEVZXX9pbKdSnb1JxwKdzBTN0ofdjiaKaqMfCRGJXFDIRAK21V0fMX3pnnYXFcbQzrD7_gVc861j6-4_skobFqYn9VdAucsK7rtaZ5eHW2bYiy5r3LiwPSHvZsyyqTDBX7hdbDBM0olv1TiH3oCfPW90ILBNr2EChpqeHJrP-3J6kD3iFh2iRB9FgS_7-WKC5Y0InQy7DgyKz-1pSHA2vBktoq-8aFj4-q7MHrKfh6VVH7yk_yML3RA1QZuwM5DR0FwCapAxSax9RT4B_j1fOtvSU76esYzwZc9tZ-OiubB6ZkTTzaiLS_HTPwSRYoEqtI5zgRMV8d9DWohGxFRo2C7AmtCkCI9wLG6qx_o8ZbnRyutqTOcG94MdogyFTsqxUQ9E4pEu9V4aORWxxqw6Sze0U2UZ1Xni4JbjRjKpGYTE4O5ELcus1hoJTFDcgjkoIp0yHeGkEO9pYTn-QWWkv2JsEgdwwmPnPY5j2DAwCXKRfyqUfyJ_NuG_td39-6vShra9n7bT8gz8oNsge786nBbAYv14qMbaw977-A-h7mzIj1FMSkRIBTuZBgfPNDz1Pgc8T_8LFTDv0zVP2UqkAATxEvb3WRyqC8tIv0X_dfkZGkJDOkXEeBNUA_0AtR06_DJ8owjBkjRwu2t6sjB4sweyU0FlNF3VeZ_uJ9X_TM9JZI5cF-DMagzflnIbaKd74k2T5m-2v9V_63aKGFgpn4C0YyHklOJNddrtoYLGSEtH5NJLGzBvp7GwLdTv2Wo14h0KVWoXD8XqFmvQVp9UJrL5DyQ8dfxE5b_BpI-r-Tpwdl5NKjIayPrLTXwqO5mu6dFTFL9lzjcxXlxmkyWHoYgtgUHfweQEfFdA5suYYEh62-UnbQ0bISNTzBwfPcaqmuLoGCmboUNo84Iqs8DnTPAi1BhbZl5eTm7tZNKn5GayzkCWiDZI-n74lHCX6AgFV7hOq1BeY4rVI5ZFoU6h_uQoU8dc0ZO6vpJx_o0rPX5oB8UB9H6RGklWB7yv7G4PbhTi61L_3HV_-s2Jlq1MZoNBo1Uf8KYC3Dy1Thha0eWPowH-7ByMYA8cl-HKUTJ3A7S8xL5gdPLOCyDkWL5v9p9A7fQTN6xGzrlQgMHyb0ips5Cev2OxtWYb3tDNXzeWwUUn57tBnp_Bf9voRSfoI9_K8NSME07MUHEOMxkXJz8wt1lb105XvE5g2zyfj5k2w6N24RClCSPZmydBKfLmgjBVG7Y_X6vV_3-NTzkcVa5CIPqJuk9uYs6g0U6mM0KWmWlexKMk6gd41i26p6sWL8Nyl_a6y9QyefFuvbi1Md7RDPpf55a9O1qWfUF5AdCENB181yscDJRTilKLwUN12MOXhCErzzus7AHLtWV1AKPkY9_DKhCzW1nQJsPbrKmySVrPmWyRTBWobJ-wZyEdkI64d3gfPsL3kSfN51ZgumhcoPw_jNDdcO9l0z7cyTxf66YzjOe4WvvNGNEfQ5tE1x7duymaps0je8hnntha6J_ZNVR2_fZzAKPKbWODvTSNo5AS_Z4JC4Lm4wJrmI85DhYjfmzv9GKo7yvuMw9G3TOamliWHzQ64Syh63_Fgh0QDhOMfJzdARSfccXxXIXsJ4iySboJrXxH1aV4TyxwQmWE_JJrroMCEe233g6wRRrP8Kk75Kj5KJhQxN-bY8kZR0O6IGnc7M41yAd1nwViXgPmGza7QrjOwBDn_xiSKmwVMO8wHZejhO1YhakRNNHqaIzfR9XZysi-tschvCByHLygQHGh9sUhXfEnHdpOihiS0hJGynpQqp1SZeLFc7UoFl2z73SNbpTzsPx31tdBlLpQovbx07EFqpUcBlJ850WjwKx-72R0qJnStcXsX9V86JCkDDHNgxzETmydAFw2O587I7uTGiV1bmMJKqp_AkXMiKcX2ikLXIj3X-ZsiAqHCEYpCkSxzqvbJr0m0u7QFR5WiTP2MvGNJ70JWZ227HvMesdy4Db4gP84iioKoReP6FTMy6ukdMjxeKAgCRASEZliGTkOG5mihFUu2hh3-C9VQKNjHHEyWbR0P2R2LPtyG0QWp4-iOpbDX8qGkQYo0dPsFaaoTbNB42-aSw2whH_w3h8kjWlwWmuU-ond-zJn6qlbVHYrgMzARQXW9aBrGRDBvtNHhP5YO5UsGvN5or2N_RfwTLbSy8c76yB9UGsp3glbTsUwcL9LFHpvv_NDahndKgXUBcYTva19FyNEFptCYrzoVBgfd2rM4TVhk8SdaT6flj0aat9RABbQUXHJ_pDsP0ROFRWfvXjeBjO6XNrxln0Y7M8y0TGbUP1dTFL-7CDm_pjXEFFBEmexP3ppQ5SDaorge-iARFuH9slFgyHMxAq1DoytlzykI9CdXBlXtxi8N5N72I6OsS5h8gqRBiRhAFtXF-emU4bq8GsbyxKheVVE4gzAYeyNiluyBRu6aQza5k9lBNzRpmDJt_swnXLLFCJ6GtS51McRjb-aMvaJCBhYP6qFCFRBNnSyzOluz4sRCaOQtA4sY5ITF-R64tWGA8BPiAhn2zblAUiG48_WL4VGZYwM-SpzdgiidU62A6_K4Cv3Zt39rClgaBEq8VU5FjS-Fwy1fAvHs3k5UyAH58at7yd0apL7ooyklx9xuELFZ2MZAx0YOuM_iRnWkWNNr_hXXLQQCLmPzheqfifW-HubzjHHj6M7N-QpOEOBZXf-jf3tXe3ArLv4IHFf3yfMJrB2VgRHf2VHnI2NOgIUQLh5Du1H0HBXKL1PIMYk0BfXiY0QnMiZ-I1ApOlTbwkiVyP9PlpkVV9VL2-qlvGDpISbGiPGWYgrl6EWF-vX3EetzmXVPiBdkx7oecKpTLxrKCdKDhMIJRfIOXbJVPrXQ48EmZj-YObQ2MEjLnjSh1PVq_07josbuDNhytyCi4HyKt6FjLl5nlTQX7IsI6tYanwd0JpAwG9L_h_nZf_mF86cDBgMT5xggwy3oeViFEdJnQw3L8KhxyNTEpV8KzPQBxyPJh6PipVKazK4s2LvX0zyxm8kzUeBrAqliJJo1zwBRY0s9dEWPFeWIzUJHVT6e199lnE6nVcWjb6pWY-dPdwOKhzd2kDwwECFdXkq13EYXMbStueEb05KwU1s_H8vZEyqCKbbIrTGxQ6fRpcZ8ABR7D0X4zR2-TbYQ7N8XOF1dIze2KVWaW160PYTNEEEgrEq9Vs1oOxJlvQFgNZhYNy3slc_EiMuzXPq3aWZTYx5q9zspUmhUe8ShDR5bBOh2qPiH4s0_OH1BrDzKyplfY8h8BfxYkzxq4Z4fsOEhJQ==",
+    "summary": []
+   },
+   {
+    "id": "ws_0d56babe0770590f006afd66c7a33c87d0bbdd3596932be23d",
+    "type": "web_search_call",
+    "status": "completed",
+    "action": {
+     "type": "search",
+     "queries": [
+      "TikTok schedule post feature schedule posts 2026 TikTok native scheduling",
+      "How to schedule a TikTok post on desktop 2026 TikTok schedule posts Creator",
+      "Does TikTok have a scheduled posts feature TikTok Help Center schedule upload",
+      "Third-party scheduling TikTok Hootsuite Buffer Later 2026 TikTok API scheduling"
+     ],
+     "query": "TikTok schedule post feature schedule posts 2026 TikTok native scheduling"
+    }
+   },
+   {
+    "id": "rs_0d56babe0770590f006afd66c9f01c87d099b4fe320b5f08db",
+    "type": "reasoning",
+    "content": [],
+    "encrypted_content": "gAAAAABq_WbaZAJYKugTGyuvzM0K2saFUrKqkzIUoPLkxh-gFikTQGC5dID0EQPHCEwodagNoeUf9nWw8dzfBQsyQS5zMoRXw02C-jX_LIcud24x4ABcJQc8Gutzvh89HwCsOrgzpykBZ68GpEkSSwA2pyD4Lg8JamRCJ_NbvAbaKbQpRy1xTghwh3nAN_TXlfJ6kPNicTnRTo-xJGaSrS2W8GbTro6zYxRYEGdZbvVI4nk5nn6mJvBqmeMZx5p6gcZcstJjAyn1gHNslVdI-JX8oNbdgJtHGs1BLTSJOuhLkJ8wpskP00iYUdyRmeZ1nuNq0wNe32Q2dxjQQoLJlZtdbMbtUFhw2r0osoDCI1QC25dTEqRu5FMPrZMa213PxUOw6TpNJq3x0f4rtzRrMdGwn1qBRNfiSKxkEcs9Ugt36j4K0_jN1TXLDRBUzzxl-o5g533B6a15ygNGc0gjOP-GRuDcUHCwPYtcEwh1k8t8KRXm4tqU4qKLmg9gXE_uDJBJxkhZL9WomY9bT_G5w0cg1sI9Rwmguh4jHBlz72Mt8P1rlqLugW-ANuE4ReFlFTIbabou2dRiF74qeRXEdSL-wiwSxGISt2UWcdgUNu4HhHBdQb8nVDphrCFjsphtJ6Vf3cR0p120NRkAbzTYw15iE7CJJm1f4OLxiF1KffQBYRTQfFaizMLO_vXxxdgFMTgsBxfBchIdLX3NDTvhUfefIUv5uGBNdL9KxOrBTx0cLBwAWN3PY54GHW3FrqihIP5lZXatEf_7CNRvXIcbKW8U9zpLKpJQ4HJlcOu9buorES0QjHMqKT2JKbimT9PqDjxlI_8Zk77GzOjsSWr3_YURNTFih_4H3yMe99N9mDv3Q3mLDHyKlZgdb0qCvm1SpkF0UL6bDIwXE-DNtfC_rUXZdB5pPs0AGVcA8mUp4ME0o1slSXrBhm-ifJChxnJUL4XvkGb7Y1lU1HtNljR579i952pTJIHXlj-kNFs40MsdJBspNvxDy_rXAGZ-sn85SXUAJCrszSbi0-O3MjPp7o4C8M9skR60srZ9ezOSe0fAfHapwiKnFKaQi-LsomJEkBPgbomO4rWcUB-xkISy2Sv47Yf_o5Po_2RC2HwawHm9zAJu0M2A5H_-pYPa4S8IQL0QAsi4DwLsCfleeVu3_EF8pFFPSDJWwcO7wHJ9pe4C0UVIe1iUjnh9pBVL26BF4HbK1WvLCBGx4WRhMceIXNyEE2c7EKi2RQ6gf8-f3x7-P-NOOl2V3bI3oeeqNOgn3ecyhkMKh7AVyQYxtsdKlMDDvWv8ufcMDca_1w3BqHV9I8UorfB013ltVJqT7l6Cc3WJE6SUkfvJh3nsk-e59uOTJPriBwNqneFKV4mVDPgE4QKE4BDcJIr35Ku__c8bb8Ow2THxPcisu7Rx1-Y6bUHpO7G73NEb1Fd8tYK9mV7ZlacUcKRm-SQIZxZFuRVVpP5gR7soJYcdZ4nQuHKigdNJOPsPIFSzWgu00hawWLavbvvHzcPWc1g1NnWqLrkx58pC0Gyf5qtKSmQSoi33vRQOJ4VN82azySpF2h63qcTyhfbcu7s7eBFDmbpBVzVED_8uQXW0S4x23C2xNrI0JTLFCkcjqnh5Us16HIAgExRJeKIEovAJ74wjruMtsyHpicZQ-YG5Cn4wMPauU66Fck9Azu_gjqtus5hU4MmGiPJh-xNACw0g4a836mmQrOHt8BIx8avP7G5vwl530ExRH_7zjtQjyblV2XbkvS73H81SBR7jQnue7yCGfLmr8p6vlL0h-46xD9t9G9JkTLQeQXfc29rOfr0_bGKq6484NvLtRHJnDKiKDQxHZaCd0fDv8-Px5X087M_Hj9NFuuBeJNHsVj0ST1jk45AhWCc-tYB3jAEM5uBGQpFb4wqyuC6IQlzxihiyYZpFYLo8rRVfUGFpC-MHtzElwkZJifR_YDU145Dm_hUlt02vo-EKo6Hx7kGctBMChIC6ihuq7o-ZDve22IiP2iu12-b2kLXiapNNOnDSBUVwn2AjHhRiik9Hncb7PIg8UtUW_0KbwLXHSQknHJWwpLGj8006gl3ihm9NhMiA4vYq59y5wYWa5aH3BCLQSfjT3vP090yC5vqdRG2XLzFyZTRGNlTvdSkzcTWUmJK26sTLokZEVrumQdWjBNq2NAGtOz7Dr2ioM3tW4RbWhHHcc-spKyXDSxoBs0a0OE2XKiFJ0f4r-9xkZzhQvpC2DaXbTGG74WF2uSvymavis-i04CG3zNFHt9CG6q3TLaXhQkik0dkobbUOOxILJ2mAkMB3JWNauXL8VIDkpbxXMTVKkbf5rlFZvqUE9YUQy1-stAPLzHo4sRCW1GCigDlc_qOq-qxBjBbZZHPzDshkugFapWSOWAVjDc0D_LSFZaDjzi1-IVnGKSX4PsxfrownTk0Yeouzgpwys3UodoZ-MIJ0criK7RxUwFNIJW_yMbQ9PV8VSdrWaF6VYQpLIBYVFhdAbAkJMHa7kZ5TYPQNqSJJHzszGB6WLQSplakXPKu0Ch1OKfPsU-xu8JwUtxP7gKDRLH5jwqq0_6ULi26XxfZbxMe0xGiT57wbMvH-tejSekWiqmORQ56Qud6W_Hhh57hbZEiBCrcB0SOaA2qZ7Um66b7JEbW5a-cIRgwzH96WjiwslrhMXYdECceF4FtKQMVjotP_wZoMOzM-7dXwb5AhFb0tRYPHpNjp7vDLweOz1XGr-8trOEwGBXVjM-GM_yh1HKyriX85SvNXafs7EYZmi3U8PBNc0vHW-nU7XHOgmLfaH3kvpkFW_hdr09PQ-iNZcM598A8zr-RWKZMYPONus1ulYnasEM5mDqLMtGLyMA1cuLRYUrKgNgFKHhmLPxA4l6wXLSzC6vjpYTRTvwGyrQOtyf-1NdmFworSbNceArUhBXMs06D6pnXQ19Il2zLeP2HlSJEtwq2guW58ZM2QDnlCP_2Mpgmp4GEquHa6c2dwO28vYDHQ6-UfU6Xs3-ne4xx0qa0l_nSNn39YEi5D0VGZpD70XLt6xVHC0JP7QiBxSKmox2qFVtOsDzsPAVS4RQhsUdiw9hZAEgb7An943iFQgXC2sVef4AFbQcY-4FkaI3rd4PktFdDv4K_QKLK7Bc9_cDkrdoAvQ-a0n05HQSpTIXdbR5oaT2EalZjn3mA81G6TKlpXzNTnM_ERHJWtZSgMUFAlTBeKqrbN-MNeh5GgNlpJ7L00yYb8F6MhndDqRTgSg6ltjMzdZr81pBynypj_mH-FlqZdh6K6rTHIRs22WMuieuG6VQWwsPMmCZ4eJWTD2hVJfqoB9EC9d4R8HJwzNm6AlO8oQ0KmTesOK7uVdWsL7VrMzPLiBT9YbUrV67oxmfetfgJgeKbnJhTIJNFcQUTEupAqFTeKDLU_H7v54n1lWuylE-sWqdYlGY80Qsl52O4GhkBc6cE7MICABAYrnlsqdDdTvtBWNYVNcDn5yz2a5fzu9Vw1059W3D1UnhRWvJE7S9x-87JXN4hm3tjdF6PcAyMCiuZfO1CaRk_96zamHzUZ3ybV2PIQCHP6Q5KNCYVTiGk81pklNprpqMk2NK-nAF6E4vEJXAmr8ZqEGann66lMMMFt6OcWeRybKtKzGiSxOLC1jsD1HwJqgffzGS2uiL3RuU9_RrFc0OXiy-LUsw01hHqhMtPTxvW9nxlViRp5Gyj1welVUXhhNCpLrP5Z1yHmiOXP2EmJDdWOwV3C9l7Vwyb3vhvx9d4OQ6oPPlO0MWUuV_8T4BQEov9s9rH7UY1ixyEFIA3YgS8082nM3x5Mo9pqiDAeqJy_kfR41iQNa5Fds-Z53gzyoj1G79XA_Wd7xFFw8y4GSIDhtFbxWa0iMtIX92j0NMPLIy6NsFwh8S92pJCtN8PqzOj8aOfCNsCB9h6skh_7cGYRNX_dWaUUOvCKQF8q9P2XKwoWW9WQZUwJKq4TxmWVyp5yMwOhqdXcmA7A-EHxuv9LO4U5nLt156hn08YL6SsEuylGNj-_rin5G9eeZIhnEFlM99qxUtDHbZpiD1tyxpYlRdbu3AuzXVGrXh59m5Eap3xA3Y9CkV3hYSvAOttmspnOIOjTgh8hPem5TTG5seWuI3Nk2xlLkg53K6nma0J8WIdfq61QzX_V9WlwvXjjCcCt5W8R1fDC1fel8sfut9BtR_8EYVlKO8CLyc2IlHVhRuzhGzW5j8BGxx7ab1PBL92lIE4_7hzE_kKkd2nG9N_TbIRYwjm9shhdeQPP-cXM8QAAHGeG4QTzY-wHjAx3iuJQofWymLCMXh2K4UgdYCHB4Dg8IEcM7-m9V9zjqMMGBzwubrT5CLjQfGT5zSsVXynkfepJlh8EwMqpatrd01RCcq-3YvRzXZIjvv80ziyZC3gx5QMluqVHTjHBkW9MgNuutc_zgrGKMnWFoYkPi4MLQabE8HYB_xPGDkN6yvXrKOV1WL-AsPi8RV3TN6pYKUBQCAbHeRU8ETAODyDFH2ZR2aMb52qSIy_bxmsQh831b8MPcySiVxxTe5h3hlbtgXFajiioCRkupzYD5TbqPnCeEU7N0JTIczfQL8_bDRkTq5dd294nh2O7aht9P___2kwjXZKiMZy_ubrZlFOoxQ3IsFQ-PVjos9Ev5IGKqN13f47r2o_8DD7Ss0hCFSbQB4YT5U-AWx2uea8s1dzhEFq37p2QRbmTvD7F5mqm_FJ1NRuMUBgJDnsCUccE0Bfb8kkeqZ6tGHxPy8ncCgjBco6edpgoHa0lYGBIX8pgG4VRgUu_y5_ZPVJozjt22Ke_M6--FmAI9nwLBxKKFQedG7M4ze4Q195zQGItZK0KgCWRVBqMD6zBf3qxmhQgEDZ8DWPF0cSVwlmml67Fwu6babgjhmslb5RbTAhvqnPn5L5odynPr0JLvJDqgF4WixCcObr240hPQL1rrUp_EKN6jz2kEmcYARttsHd_el9ByB1L7SbM7xe4goaLytYTa7TVWi4Z7ERCMVcoGPbl7jtpmT4_cENSYFMKq9yTflAZIAMOShL4yefFELLRw7F4bQv3KYFmi31BQpQ3rTFNls_56YJ96m_Lus3hIsWnFYZx22BgnKs2PPq-zdX4uiueYVEYJ47Ee8b3vnx1Ym_o8mwLXIIxzHUSQWDusNKO2odyldCv8hUqMRkBpiN3DksIXzr0bC33qffglPrXmRXhqP25SuvLAk9nqFV0xtf-_BbTuX7xuEdoxurkI6XiCS9u9DCRaqiHgfEbH-cyU6mVd0kbJ-Ywz30wQaHTPGd1CqJY4L1Gq_lCrHXRhCnE1ApncCdK-iDZn49TiOm8Qu6pspsPhADRckRa9rwLJYcJwpDJc8gpAIbvtNN0R0yFXUo5yW8_43ZYPGGuOsf6Yc4h7BLoBWHJ-4KieMcOxZNRa8XyDVJga7zyGf77GNF3qpj0MYJV-1nK2gcm3wOZjgHQ9YH8odGDqgut1diL6lz4Ivfj8feRmP6ys_ETyd_69SmMwL-jLO_gImkVRN7kL8mOlDg1MU_RpWP9ejg_FUYvVuEFxp-RFkZFHYKtm3vT-OV9og_JbszfXG_hMIFjbRAEZh3dG-UXhCD0mBnuCT3FZOu4RgkL7HRXo5AkPAtH5bhd85W-UaVAZEARo3S108ULkdjdL11HpOnxfeOuE5rSE7gcPjOS5RiOQn6cH0OrOTqOwbNQm0ZkyEQe7xCOzBF3Oq0W0t8MMrcypRHNZLnPq4JxrM4xQaEz16eoTpSJ-R49sQaTO2qlk9VZI4RqGfBgc3CUF6FSbKjvcgByOOCgAuFl8p--r-D0M21B-7wHU6CXH2a-wbgvrpSNXQGd1qIXZ-KRkHTbxagcJfulNyqlwlRdkPAfQhKfO6iutAxQy-0ygKQEc5htXfx9jR9nV5DvLD5wFDOzZYl3hiaGeQJrIgEU0VWolkK1NuyySYZYOKqY7S4l8hssRbIgUlJRDz4-QbJ5K_OsUuz_3xsPbRIxVOSnP3VJMlqCxM510mRcc8XvpK03iF407yW6kGFhOq2dYQoh001fG6JvpdJ-GS4zBZWEp-ty4upaT8y72fSyBfmXfp7beivh9-UgaJiZBGqTv0QXdUPIVXNCKbcFThPNtWkNSyt1Chvk5pDZoglrkwuAdQ0hjm_OJRtS8KtkRGxM54lDyttZLTto60eo1igpXi7CMXbLULp0Unma4ISJ8Hv5bFoKIOMn-cTR5AWijglYGTgG1Uv1GzoxqvAwCEMxqdO-yTGIrkPdw4qCuBi3LEdBIERybVikgQ9EU94wFA-Aqg4rRlgQitnlF8_gl1mqo3vZr50xEJKqIEUH-ye7p-y1QJzwmnnUZ8fr9wfa-bDsnNpGZulBJMHY97wIODCG_YXXFUYbaMeZtOIed1UzEeKn9IRjUS-NclO4rvgMjCr6_w85hb9sOPpHEyT5W1sp-iMEtsSGC6V_vc1FNmU0twc-tSEj_IEvRVbHJGK1i-cECrc9dnvzu6MhCl7NQlWc0VqdQbXBANasfWmeRbD6QsUtDTYGZKiV0U08aIfwcvNrkOGtTeGahM6W3Z4CY77VMXsUHUl6gN0LwmAXPxp-qlHCumwtbPtlNvt7ZMZWwdStryFQ1ZrTr7eydb2KUzVX86WkCMQWH_wLTzODvuR0inwnqe-12shuzZPYumi1FjLgnRLkra3abOh8za-jNU-qSEYWb4vGLtgVTi36QFJ0HsfXfboIFsKVSYiUgcZ7IgLP7eL79Pns9qkgJYJGWBL3MUrEbRVTLZI_uX4k2sJhjdtdKx_6Nihv66gQDu66iUjjzMgHg-4mujYV-gDrW4pxV7lymZ1wH-FTUyHPGbNhX_iaDvnZK17Lv8l_y2dRB6V_upV2HiTE7T6bdHgrTNI3t3JBtRUKwLYw5Q0dyX1Q4wQ_Vl8ipxEMgwakBH-E59kdsIjk-B6f6PAmuM0-VymtuNNvpigInOlNgBEnME8EFXyg7fOOTMW8lnOu8EoJzYo3FBLdd0SoM_E2lSM4OphblRY7qPJFlMaQdArznIcc2cxj991FR0AAuvlaEeUf82a2xjr68L9whpa6Gn6_ahZ78rbKM86Jmq7AdF5rNzgOL3PwV9bkEhQQmjY6b1ExojfBuQyKlt6gB-2mJ230uQAaUXW8ADxlUIAa4y0dKejo-3qpVo0FfRQnq94IDAWt1nXzvFDDlVPHbImq35tNF0dfWu9K6zIhEr-YJwSjo-uDkPYQgCWTZZyJRt78eL767W2TB-0kbM7cDluYzzcKL9sR3SgbMU5Sc7Ez38165eeC3aR1A0fyviBdDcvyENuasL_3X5AQ5ejYWSxe9Xz3Lt7kAXH4WJoNez7xK6sg6tJR5NoR9o67NLOb-bTJqZVEOr8zz0Y4-LAYiSvRTCEun54NsK2mkT5M1WxYqkN65LJD8yHfArDBk3cbL3_4ZY7_DCyrHjGTicTQEAi1xs55MjRXA1TPpODWcPC10cEc7Tk3xqr8w16JzCTaXMXoX44W9ldN1IV6h5D50EveXmcM6klM6xpPmSIgqXY_pXWurMwiUUTm34PUSmKJ2OCuFDJaDMImfWi8O1muBmhcm6xI35OikCSIwQ8D_hjJB8QI3yalV6DEbQIF-AsgPsLh5C3K9eok3fjUMMJc9W8Eu9tVXFtAYYaG7DQClJ-m9PjvbFsv-ocA5D8WtjCapu_u2CUtysL3Ivu7BbBejJcQoYIZ_48lycdW8T2cZ8Qvm3xfzNntsMwW3kfqeiXRlmXuasM27X72Q1SKxFpX2VuXqu7xkI3t12Zjcv1N6Mt9q8SNgg3OSQ_0Xov1KS3YsMQMzn9V43ra_5ioesDZS0UcCN7yaLGPoHTLbpdck5QxnsHKh0nMGmbLti4QwbpJHz7rmTrUMJvX96O2F4-jPfmU6g2DKCWGY8-7qZmP9tMBEfvC1Gt6tPxqeacrULoo6qEb05Tj0ZskE2aX4MdBCgZ-KB8efzWPZJHhuhg3GXvD5sae8GuMImVALzEGrVwOO8WpSn_Sz-4jphXt1bbFQqj5Psdbt_tqM8AwqlDXaz-8hmoYEew2R38hTGb-lq52dLEI8tdemwfr7y9lNCl3GASs_p1hJhi_4ej8eEi9YWbuEk0T6C3QYSBIxlPsPiAxAHB695vNqUxuS8ET2bh8CjiZPboRu-A8vev4gETi_ZJBCAeN6ZaSj_ESD_MHoOcLlx6Gl3Iti1y8rIZmNGOhvGd0x1spaaxHOulG7DFtnz3SwfjYLBUuK3P7dS8P2lxahaZe1NZ4HsQ1xaD4KIAFBOQlBAZd2dmmSdWHW6o7ZZdXO3ZnLlfOVx5SVK3qjfSFy1ucUu-elcZTXNrkTeodxN8G4gYXEf5RtiDL5ArIpU_w8PwOionwRPvkM4fVJdX5JuA_AAHfe1PiQLdnC1uIcDmBqexMbm4deiG6QHuMJ3hxrRCjHArI4J8CQyu2vLuVAO71wP_megwkCJxHVIFLRXbV_8NdVr0uLPVFlF-KX34zkA0hnGjTaF3W94Ldo-xXi8iPnj6deYl8VlJrp0AhzcwLEvQu4o92hTnT3717cJBOT9AiQ-yh9yVZhUAiR99_4gvNcv7fx2RpyUQEmDejhMs3SN-JJVTltjokYdUXssmlnRcy3UtAhAVJW_5J6MStJVLgCrQqDBJ9AnlAQ9x7foVJAQDtO51_q_m_Ii_elGvRoPzsHffC_YTYR2icLnPWXIlK8mRVCkXsYlyeYq-ao8Al0n073wgfohZM1SQsBDQ8THiSsHb0NC3qm9YWu2iXNHJVf0iQ_6063Cd-ap9u4hQfbBA5m-J1dcF_JZVJk7yQ5ZR2NFKeuUKG37Dds7PML1zDBrcyHly3JHMS4Cn4YRM7Tp5RLNwvWrER4TQ5gQqO4BMYcl2A15AN3w90qbv0pwfCEbvaExv3traMlS3wkKdGLLpxP5OsjEBapCDmw7-gPM0BURHeyERTBFvrWXZA_kTVaCv2mq1mi20UdTXpQ7U7g-s02P5eg8Tjj_FFNMFjyr6JPqSvxwrWIhd5aPQCWd0p8utJ7KNEfW5iYfi6zumdwvRvfBxxP7qvGh2I4GEs086RkxOlRNu2y-89cqE9kIjf8-GAb1v9l15nPZcM94bFfrxLf41xCGYqC9ojQD7Vz9ssimDqEvV_7DlQCakz-nEDJkd8MoWcNfNK1q8EktkFPfwp2JlB1IvZ0EZELiqh_hA5cNwmSqhKyAmZ_qEAXjfBO_4EjdNshNZVjlEsOBEVOPyrhcqNOb7B_79aBp9MIyxwA75YI0-VnzfsZ6hD2bqCBrA90UPo8NSN4V0XyR2z_vndHueEB49KcdmfKuMpFs7OIm0dTgX3zNaL2cfnfJySVKjevEHjCpbkqvoiaCjf_oipKCxvmfxH2MbtxHsGYWgJiLhv7kVq12kp5vAzPUinlA6P6QppQ1ghhlAnTVGSDLO33Yjb__7TSwCGlXF1DpXajikOohAaNjNgFps9N8A59V8lGN7Bj99n7nsHObTmkPiJF73dR845RIplRS_8wky5XVxQEnnhxEFzxfs0GLr3m7xL7M5VhhwOEQvErbp9Rr_tC3ehLKS4xHKFFp-0VdJzUJmyfz6pVIFe9KO_VUd3hmaXUZGV6cwX7Q7wYIlXdjC9ty7eaLvIjQ7A_aQh7Iampyx4DX_75v4QwR3oFsR9u6TMyOf_vmJ-cdhTOTGmNuf8nh6CJteR6Ifpcp_w2MZepRdtZdftIMo36pfYK1F6P5Gog-lklxrw7aZqX3NpZfd0lQO_rf3t9DMkXfmY3RidryddOstvmOLMRr9Viubt-KexOFaKfT5UHbFBlXihpcw0cM__H4qtmLnfXKgPCwLxsasqQBGzTZuT5O2_hzSYy6EpdjmGJfMVdMG_sxHMds3i15Zg2pjj9NsnOLmNg5ZIN6mNeD3ZT6wbc3zJMBigaHOnhfrHFJRpBkiwKCZJbmXrzIeEfpCfUv2QXOZqHOSkhlCnaC7BJoZsjZck1hQ-M5d9W8A4uLZxmFnMCTbIRXt1qih-O6rU3hIqHz1qEaR0w1eIbntCJzSjVOXiLMS97Jd5BhrcD-E2ZWE9PwePrjfq3Kdoljcy0zELVN_PxtXcLw6df-YKn3cYa2Ock5Ubqk45vxayV5Av2-8Gt-1tnjUOrY7Xl_XTUXA7iLaiTQ0UjjXsg-HeImOxErO5P2xpk-TY5C_D4DzhEev1Vwq4wKzNa0gmEYSnh2c6blq_mK4icVui-p6oUiN1-_D94bbRPECnJbHxkuLaEWzkCx8DTzL7XUuIMLKwwW1k7p0q-i32_ibtkAye7U8kr4se4wH7YIwhlqCnN-4O0mvLh7ez_q_sScGv0ZFE8QW4N0YToVtTICKh6ZPwIMVj1vJt6_bb5vUQqBScZp4cIb9Uem6kPZGULmYC0pn0hhleRKC54XdI2KE7H5A4Js2FvsORqnYm6v9XPBPwZHGwa7TGaYyzOhGmFQKjvljx6AG28UE0SMU4Nizq8ooWEULwb2rXICduXmiMnZM6JG88k8KTNRDOAbsY2hA0Edr3pNCJWlwx4Esixd3YwYeEpQVcXv8FECH1_YXXcI32dnBB9Pz2vRzawTk2VFQig742G1tKl24dgT5aKfY9sdt8I-yRnZwAo7BYiDc1l3_XPTj3th_88dVUGmng_ThEOZY8Zps66vSB27BncZ_s4tO-EaONAG9ju4aGjqgXcwPvm6ztaRlNoHMvpFi59DYQLAtTxwQ9u42IIpmknRBmwNDnXgwq1WmoYWBtl_Xi2p88wtpC15uj8yS01U0nWKzeJJVA7gacvUZp6oevZ7xE6H73__AIJ9gxTZs7tNDDingcqt6KjRkV1vpl725J0UXP5PO-9jB_VreyHFhl3LHR0vcIrrcVzUfYBoetcnXV3LTXtFqBaXtUfCBbz25okAOJAecbPD7MF1pwNhP5TlhKilm3vIJ1TaPixUUFKMiOOAMFgE7rJ5F-pZu3NLiuc1Ay0P-tUV5Y7vOUH3aqGoCgza01ogPbl4bXaiVdqTLfpm7Zw-SDlTL3zkN9UO9ZEqomEnLW3mKbJ7CjhXCx_ULENdfFWsKzOlTinxji-4BDVju3sQOyIS60fgFnY6gY5LPjX-rcyjpf6bvfwoGRxXcYbwD1XrQ9FmOZ6WXp7lbD9_gmRnvDUJFSBjmOSSXb5hIlypc1Jttyq9PY3z04LzWy80kpy4zgfbVC2ySuNn4dVLAt0yUWzvhC3nLWaAbUwYAgwIxWA7bXbyb3Cbia5ntM9LGcm7DuRGS7-0hDpkHbjyfmK3DrCFetNpzsQQeghW1A7CSDkDchNQ76gvyA9lTTQRMDHG8hyvqFTekBbyAnBVflB4oGI7lgtPxeZuNtu26rapp9iOh9j_eT17NzdViiPlITP4y2-MaBzco4L284Z0quhKzzMrEm8DS_j3U1I_Vsg-R8jO2zmMZb7i7oP_zNKf8sK15eBC2sMVOfG74BMcPMEEEB_RIEXCO8afnQMsUL0QjUbRaMmIPIRUGMlwVqA-iFXGUpDFzh_KSbPA_hGBBprhJSSlfdwkyMiCJq3sXENzgyvqgKP2ZrE7LNJLjc5OT9KvhrbHyMmhKqiSb5mYqBDCgvAqltnoMiUVE6L0vgjIyOusIwJB9X98lRFhpwVF93wsY_p6ez9uz9qNRHOQzzDzieyyPh1Kwjc171xS9ExWU34cXLtXp6PpvK-k2r1Vs3yX05odiPv8hG23MyB20EZLOr3P2CBbQEwxIxGZP50yAYXLWqyZGzaAT6wdsv2rXnt8ni6PURiOXXUw7e_9hFCTl6TnvxSE4SjW1RFJxK7lVEG9mcqKqzmQYCXTZzh2XWR4alwR8AkocpwwZd0La59nlLrUMyuQMb9F6IFvOeZQKhmbdejLd4kGQ7mKLlDfLsT0fQLOQ6yU-4mylyleFKB-soCBOt685tOwmCeeTaGZXbaWclI4ukUFQstq7C5d5TpzSlas0ccWaPj3PNsTjGvVGqPIGJUMtHENx5Jq7iQPmi7mJWlkE08B8dzU-u4_vSvjxPY7WNSvWbrJIsEe4KkwYaPNhtfv4zmrw3sU5VBQQlw3JU832idQYIgXK5Iv8LHg8_dsjzclYVf9k8fwOcXAO3qRmEYk6m4EkC8FbipxESORLVTPgY4Xru1hD0nuPN_FIA3dLFEfjprihSAZTihSmts7--Re5YBwMaEqLXvnr81-9toVtKWrbpNqbc3aJT9-jRJ7emSUm-uANag5RpwwbDuSaOo3qoa5aP6kp6CMzDUiCTEdPf6ib0fZizNQ7mnvW8BpGVpjEhqFsI_-HblDL26sWiySmmgGVPmqiedx7P6AaO9w7QtKJSmRWtid_4RDP1WTCyfusDLDT02GSk0MoAajVwjYcYW-wDbBmBSuaq5mmdUyjx6bzHeLidE-O5PL_rlvsnAOWvhAdTwKASjf_1xGbWyjh4DA3z-CE5ZJnVTbvw9JC3Y_TBxUiFyQ28XIIQMzaPTjH_QCc4bx_UCdGecaUW2lckwg-MISdzcFw8vfw4ZbBJ-Gtj3n190HFCq11q2npwJx6qnraew6xHk6hZ8Z5KE2NJAyVUwLPDawXJPJwi0Tjmj9fOPoAGx8h_Uo5cZ9iZ9atbMGUNLIKa_QM7DpX7c6ecfbMoVddnOXJ_i300Eqo8ZDivb6IBHSgM9ui60Fw2SA9UOU9RX6eg8wcuFykdfGjwZGfkNpgza6iuYGBefF0y1SHSCWtU2Sbb1dMwwCpslP5bJCI4n16szCgn6clmnKvsgEuiyrtoIyGBdSHqZPWxlI7Uy7oIxVUUF7aIjisYSUVlTrXqkmT6jGn6iqY_-d3SUP0jU9F2LcYqSmtQUDSiWtKDBtrXKeYsAwL9-VYqXfAfwOR7Ssae-DvJ8CEnH9I7jr3vKCWffG4rx4b_RddLPEOMXoCJ3peXU-EfSuvO0cuq70ZSecbU4FMA4c6-gyXbKX0TnW096t9N9If-jpxI-8Rr-GpRNGta08StvHFoQ_wgHm-hGJoZqBkpDX0ywEDXN2UnxRrfPQHKHwBUVwQ94-N0TTSbzTct4REKzYzoFjZTAaBWUlbel8zurWeWeyHhVsBj85OS-SwGby3NarEIqcZb5OYI71NUylvoGYPM1cxSbKnWrwveSbVunNzNHjJosz4xN6lp93m7y1ml20XsExj2IocaFw8Ya2Kfw4_WHtAwlvD29JyR0qIqWbOzv8aXWLQA9Dn0__5qeOxtP-BPYO2epMbOnXaXiz0d0nw3aNJ2Bnzkb-MD3cnpOnnBzsEtOY4fJgkstSW5yCydn4Gk--imjYC3DWmn2doho07Djy7QC9-QM0OnQkdcgR2hjkZSedV12k8p5tHFpmDaP7aCYO-Qt21HGaHRovgzHx5DS6HEH2s-tcamM7PLga3kZL0cWwIzcp9H44UQfRJWysFwa7vB6EM7-xlZUGF9s3ZNZ5lDWbVC9ebOgpV0RNU5bgpuZxgRRbQ7bzA4_aanmWtrMpdMTvuz83YgpeFvZig75N5h_Q9NtSCxL9tqQIrTuYG47Msz7O4puQ6cHvugF4Nkp9GjdFDDVFfvWGwySIRr7HSS9BNpWgr_ZIP4WSkn4Dw2oONndpfKfpdgv5dKNgy9lR-CuNesOLLY7oyR9qh4H7Cnjlj45TWWVV1k_8BDb1ko83YG4Ql4oYiAisuwAY3qrB5D-W6_5Az8jE18Z4zgKdzsBKYVuAl9ql4FgsSWOUVZW6Op16-9WFwlLj0lPrz8aBbj3oBUty0NtxvyJcM3JlduByOXe7uIx3g2VULX1ZXquHwy3DptDc0FaqLPEeVJk5ukcmq_Ip7tLkjxd9hGr-NO5-mOFcIZ8Io1XNLpmVcpRi7luLzyTcVFZMRYJlULM5dZEMzqVAZJVtr0BwRwctWiHxOKqqhZ-8gRsBx919eo3yOjFtOSnpgOTXNBuRpyEbLQ6T-MBfTq0ns9D_aK1E9ZLq922VeYq2qb63Z7FX1MNBJfR4qcnTwm4BNdzO_7gSvaMnzIxKhy1iLQujsIfunzTpvNoK_Y7XvkOFMI0m7w5xotWHvIEjTLCxHWYcAY3PemVWMUaqf1rR9xXLnN_4W805AVTGkphL_49MGLvmuqKcCroYbqDX_8XihdE5T68NkSjXCz2y0lfMDvKQhIqBisDx-YMW5TL5MsS8BEfmzOuzna0OYEiYDPDLFpEfFyjl0dmqQ46G0fYTc8RN9f7q8yRhE4atgLFG7VWy2jiACi6Savd3Vmw6k4HDUiPzFPgvxdnYBecqVY3rOApUaAMwDc4bKZc7fHv_M9Un0Bk9PA6PDNzz6rrNLwW_VILgpEXKYLoEkhkPvmWNTx5hveDf-aOXf8nJ98Vir9wuTFzTeSAL2zicq7dgfrScUhsCFqzxKpm4eBLn2nWu1FRplfSCBt8R8bE3iAtLQRgswc2HDhJfoHon8YL7baZceeTy943aKlTCsxr2QsqQv-6Y1yaHvEiINP0xN0hta5GTrHIBa_C9ksyj02KeKNZ-lT_ICgbauANFhloDXuGEGAokYvoAIOumjmkc-slFoidLsOmCrXRsMQJPoMhGlAvFoI0gIStI19P-wVWO43gCmmDxPXr49HV3Y-6H8pbvUk2gEoDvT-GlFFqAIrJxw_NR3XYmqAxG5nyZlTFLotJ00QqMt23FmGezGG6Ul_KVN0pQ6MIgDa52SB7W0J7P17_wMr2ydzKjvhhroYE9uPl6k757ATyHjD3Pz9j9lC_MnkO1L9oT2a3yci7flCgf4gTlbYthkxb-J8XQ1g_FZmei8naBFkFyyWzmgcGrdPEIHP8Q3dOm6nhXKLkpkz081iDEJVkA0VSq7P9BPQIIVhZPyqtMpkAsRto5oRvHZi3355sigBPfV-RTT1BCK1SmsTJTIrMxyzHY0ZsAXRC1-Q8mZ8CjtoOFW-De9p3ea2gTWvFpkz4Scx1K-KdnrkKuECrQFdlxaH_UawRnOUO2lcmoH7LaL0heBAys3kue0an8GztoVQBu2uWBEyz0fE9PfPfy8oMAMmj7_bNdr2CGlUJyK5NTPLXqocS7FC62S47tzUKLy52wgj2gChMGNf7C_a3S6ettna_bDl2NI-3WtvP3wYlgf7jcv3cgotp5rd4A5UoJ6iRrHnAYXhNQhtRp4A3Ue4caWJIaI44u3-8eQ8tlnNYzoK9XhyOQsVRwg0IaxLO_a2gJBcSTPsavl1oHN9sIijPRQPbka1VKkuSvgTqHeVCef82lxbOiD0fhNbRUCCASKS8wmPRCzYyYVTuOSngpE1JO0=",
+    "summary": []
+   },
+   {
+    "id": "msg_0d56babe0770590f006afd66d50ea887d08ada844c7df6f52c",
+    "type": "message",
+    "status": "completed",
+    "content": [
+     {
+      "type": "output_text",
+      "annotations": [
+       {
+        "type": "url_citation",
+        "end_index": 390,
+        "start_index": 184,
+        "title": "Video Scheduler: Plan TikTok Videos In Advance! | TikTok For Business Blog",
+        "url": "https://ads.tiktok.com/business/en-US/blog/introducing-video-scheduler-now-you-can-plan-tiktoks-in-advance?redirected=1&trk=article-ssr-frontend-pulse_little-text-block&utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 705,
+        "start_index": 499,
+        "title": "Video Scheduler: Plan TikTok Videos In Advance! | TikTok For Business Blog",
+        "url": "https://ads.tiktok.com/business/en-US/blog/introducing-video-scheduler-now-you-can-plan-tiktoks-in-advance?redirected=1&trk=article-ssr-frontend-pulse_little-text-block&utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 988,
+        "start_index": 896,
+        "title": "How to Schedule TikTok Posts on Desktop and Mobile (Free Guide)",
+        "url": "https://buffer.com/resources/how-to-schedule-tiktok-posts/?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 1291,
+        "start_index": 1199,
+        "title": "How to Schedule TikTok Posts on Desktop and Mobile (Free Guide)",
+        "url": "https://buffer.com/resources/how-to-schedule-tiktok-posts/?utm_source=openai"
+       }
+      ],
+      "logprobs": [],
+      "text": "Short answer: Yes.\n\nDetails:\n- TikTok offers a native scheduling feature in TikTok Studio / the web upload page (tiktok.com/upload), but it’s limited to Creator and Business accounts. ([ads.tiktok.com](https://ads.tiktok.com/business/en-US/blog/introducing-video-scheduler-now-you-can-plan-tiktoks-in-advance?redirected=1&trk=article-ssr-frontend-pulse_little-text-block&utm_source=openai))  \n- The native scheduler lets you set a publish time from as little as 15 minutes up to 10 days in advance. ([ads.tiktok.com](https://ads.tiktok.com/business/en-US/blog/introducing-video-scheduler-now-you-can-plan-tiktoks-in-advance?redirected=1&trk=article-ssr-frontend-pulse_little-text-block&utm_source=openai))  \n- Notes/limits: scheduled posts generally cannot be edited (you’d need to delete and re-upload to change caption/video/time), and scheduled videos appear in your profile alongside drafts. ([buffer.com](https://buffer.com/resources/how-to-schedule-tiktok-posts/?utm_source=openai))  \n- If you want to schedule from your phone or plan farther ahead, third‑party schedulers (Buffer, Hootsuite, Later, Hopper HQ, etc.) offer TikTok publishing workflows (some publish directly via TikTok’s API). ([buffer.com](https://buffer.com/resources/how-to-schedule-tiktok-posts/?utm_source=openai))\n\nWould you like a quick step‑by‑step for scheduling on desktop (TikTok Studio) or recommendations for third‑party schedulers?"
+     }
+    ],
+    "role": "assistant"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "in_memory",
+  "reasoning": {
+   "context": "current_turn",
+   "effort": "medium",
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "store": true,
+  "temperature": 1.0,
+  "text": {
+   "format": {
+    "type": "text"
+   },
+   "verbosity": "medium"
+  },
+  "tool_choice": "required",
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "total_tokens": 0
+   },
+   "web_search": {
+    "num_requests": 1
+   }
+  },
+  "tools": [
+   {
+    "type": "web_search",
+    "return_token_budget": "default",
+    "search_content_types": [
+     "text"
+    ],
+    "search_context_size": "medium",
+    "user_location": {
+     "type": "approximate",
+     "city": null,
+     "country": "US",
+     "region": null,
+     "timezone": null
+    }
+   }
+  ],
+  "top_logprobs": 0,
+  "top_p": 1.0,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 8866,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    },
+    "cached_tokens": 3456
+   },
+   "output_tokens": 1690,
+   "output_tokens_details": {
+    "reasoning_tokens": 1344
+   },
+   "total_tokens": 10556
+  },
+  "user": null,
+  "metadata": {}
+ }
+}

@@ -1,0 +1,372 @@
+{
+ "meta": {
+  "run_id": "day2",
+  "question_id": "q019",
+  "engine": "claude",
+  "market": "us",
+  "question": "How do YouTubers add captions to their videos?",
+  "checked_at": "2026-11-19T02:44:06+00:00",
+  "prompt": "How do YouTubers add captions to their videos?",
+  "location_setting": "user_location.country=US, tool_choice=any (search required)",
+  "model": "claude-haiku-5-5"
+ },
+ "normalised": {
+  "location_setting": "user_location.country=US, tool_choice=any (search required)",
+  "model": "claude-haiku-5-5",
+  "answer_text": "YouTubers mostly use YouTube Studio's built-in subtitle tools, which offer a few routes:\n\n- **Upload a caption file:** Creators can send in a prepared file. One guide notes you can choose between With timing or Without timing, depending on whether the file already has timestamps.\n- **Auto-sync:** You type or paste the words, and YouTube aligns them with the video. The timing has to be synced with the video when using this option.\n- **Type manually:** You play the video and enter the text yourself. Adding notes like [applause] helps viewers follow sound effects.\n- **Edit automatic captions:** YouTube generates captions on its own, and you can fix them afterward. Selecting \"Duplicate & Edit\" lets you change the text or timestamps of generated subtitles.\n- **Auto-translate:** You can create captions in other languages from an existing set.\n\nTo start, go to YouTube Studio and select Subtitles from the left menu. You can also add captions during upload, since subtitles and captions can be added during the upload process.\n\nSome creators write their captions outside YouTube first. Third-party tools such as Descript export captions as SRT straight from the transcript, and if you use a captioning service, you upload your video to the service and they send you a file. You then upload that file to YouTube.",
+  "citations": [
+   {
+    "url": "https://support.google.com/youtube/answer/2734796?hl=en",
+    "title": "Add subtitles & captions - YouTube Help",
+    "domain": "support.google.com"
+   },
+   {
+    "url": "https://blog.youtube/news-and-events/caption-my-youtube-videos/",
+    "title": "How to add captions to YouTube videos for better accessibility - YouTube Blog",
+    "domain": "blog.youtube"
+   },
+   {
+    "url": "https://www.descript.com/blog/article/how-to-add-captions-to-youtube-videos",
+    "title": "How to add captions and subtitles to YouTube videos in 2026",
+    "domain": "descript.com"
+   },
+   {
+    "url": "https://idearocketanimation.com/15527-video-captions-guide/",
+    "title": "How To Add Captions To YouTube Video",
+    "domain": "idearocketanimation.com"
+   }
+  ],
+  "sources_consulted": [
+   {
+    "url": "https://blog.youtube/news-and-events/caption-my-youtube-videos/",
+    "title": "How to add captions to YouTube videos for better accessibility - YouTube Blog",
+    "domain": "blog.youtube"
+   },
+   {
+    "url": "https://blog.pope.tech/2024/05/24/a-complete-guide-for-adding-captions-to-youtube-videos/",
+    "title": "A complete guide for adding captions to YouTube videos - Pope Tech Resources",
+    "domain": "blog.pope.tech"
+   },
+   {
+    "url": "https://idearocketanimation.com/15527-video-captions-guide/",
+    "title": "How To Add Captions To YouTube Video",
+    "domain": "idearocketanimation.com"
+   },
+   {
+    "url": "https://rnid.org.uk/information-and-support/technology-and-products/how-to-use-video-captions-subtitles-social-media-accessibility/youtube/",
+    "title": "How to use video captions on YouTube - RNID",
+    "domain": "rnid.org.uk"
+   },
+   {
+    "url": "https://support.google.com/youtube/answer/2734796?hl=en",
+    "title": "Add subtitles & captions - YouTube Help",
+    "domain": "support.google.com"
+   },
+   {
+    "url": "https://www.descript.com/blog/article/how-to-add-captions-to-youtube-videos",
+    "title": "How to add captions and subtitles to YouTube videos in 2026",
+    "domain": "descript.com"
+   },
+   {
+    "url": "https://sendshort.ai/guides/add-captions-youtube/",
+    "title": "Ultimate Guide: How To Add Captions to YouTube Video",
+    "domain": "sendshort.ai"
+   },
+   {
+    "url": "https://views4you.com/blog/how-to-add-captions-to-youtube-videos/",
+    "title": "How to Add Captions to Your YouTube Videos Easily",
+    "domain": "views4you.com"
+   },
+   {
+    "url": "https://www.colorado.edu/digital-accessibility/node/621",
+    "title": "Tutorial: Adding Captions to YouTube Videos",
+    "domain": "colorado.edu"
+   }
+  ],
+  "web_search_used": true
+ },
+ "score": {
+  "mentioned": false,
+  "cited": false,
+  "google_position": null,
+  "first_mention_rank": null,
+  "competitors": [
+   "Descript"
+  ],
+  "competitors_in_order": [
+   "Descript"
+  ],
+  "competitor_domains": [
+   "Descript"
+  ],
+  "cited_domains": [
+   "blog.youtube",
+   "descript.com",
+   "idearocketanimation.com",
+   "support.google.com"
+  ],
+  "answer_box_present": false,
+  "answer_box_domain": null,
+  "aio_present": false,
+  "aio_source_domains": [],
+  "score": 0
+ },
+ "response": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011ChBX2yLSBWakqi9yMiwrv",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "server_tool_use",
+    "id": "srvtoolu_01BAQVf5xSGe2ymHfpks2NvC",
+    "name": "web_search",
+    "input": {
+     "query": "how to add captions to YouTube videos"
+    }
+   },
+   {
+    "type": "web_search_tool_result",
+    "tool_use_id": "srvtoolu_01BAQVf5xSGe2ymHfpks2NvC",
+    "content": [
+     {
+      "type": "web_search_result",
+      "title": "How to add captions to YouTube videos for better accessibility - YouTube Blog",
+      "url": "https://blog.youtube/news-and-events/caption-my-youtube-videos/",
+      "encrypted_content": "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",
+      "page_age": "842 days ago"
+     },
+     {
+      "type": "web_search_result",
+      "title": "A complete guide for adding captions to YouTube videos - Pope Tech Resources",
+      "url": "https://blog.pope.tech/2024/05/24/a-complete-guide-for-adding-captions-to-youtube-videos/",
+      "encrypted_content": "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",
+      "page_age": "385 days ago"
+     },
+     {
+      "type": "web_search_result",
+      "title": "How To Add Captions To YouTube Video",
+      "url": "https://idearocketanimation.com/15527-video-captions-guide/",
+      "encrypted_content": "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",
+      "page_age": "1085 days ago"
+     },
+     {
+      "type": "web_search_result",
+      "title": "How to use video captions on YouTube - RNID",
+      "url": "https://rnid.org.uk/information-and-support/technology-and-products/how-to-use-video-captions-subtitles-social-media-accessibility/youtube/",
+      "encrypted_content": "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",
+      "page_age": "380 days ago"
+     },
+     {
+      "type": "web_search_result",
+      "title": "Add subtitles & captions - YouTube Help",
+      "url": "https://support.google.com/youtube/answer/2734796?hl=en",
+      "encrypted_content": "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",
+      "page_age": "2023 days ago"
+     },
+     {
+      "type": "web_search_result",
+      "title": "How to add captions and subtitles to YouTube videos in 2026",
+      "url": "https://www.descript.com/blog/article/how-to-add-captions-to-youtube-videos",
+      "encrypted_content": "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",
+      "page_age": "113 days ago"
+     },
+     {
+      "type": "web_search_result",
+      "title": "Ultimate Guide: How To Add Captions to YouTube Video",
+      "url": "https://sendshort.ai/guides/add-captions-youtube/",
+      "encrypted_content": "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",
+      "page_age": "683 days ago"
+     },
+     {
+      "type": "web_search_result",
+      "title": "How to Add Captions to Your YouTube Videos Easily",
+      "url": "https://views4you.com/blog/how-to-add-captions-to-youtube-videos/",
+      "encrypted_content": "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",
+      "page_age": "399 days ago"
+     },
+     {
+      "type": "web_search_result",
+      "title": "Tutorial: Adding Captions to YouTube Videos",
+      "url": "https://www.colorado.edu/digital-accessibility/node/621",
+      "encrypted_content": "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",
+      "page_age": null
+     }
+    ],
+    "caller": {
+     "type": "direct"
+    }
+   },
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQS6QgKEAgUGAI4AUIIdGhpbmtpbmcSDJtUZi8c7M2Ysm7/dBoMiTsvbaaJgEiU6bOBIjD96ItJs3wIIMULpeeku2zBX+9vyAtDBdN969MMA3uX8cE9egbgNHxlb3a7w9jWGyEqhgidKpbgcKfi6L+Dmd77dSZbtPR/k/ISRmpWpwrmM/2svfUA6H4nUgD2jnO8yQBFDfYLzpx9Tf9kI8TIaS06ogPZBWCSSNY0WGUtXJUuoSs9RH8XV2+Fi9N49MCytZK4f8bHPpK/5p+NhmoalL+8DCGUVRcmgS4kgBA7rZkz9KVGmdJHMSF4hcYqrNNRoTQ9lNEnctoFXyaIABP9FTGETds252hj0VtRhekKpSTmcKe6nH+sFBATObfrWGlVuTL2UxtR91p70vOW1szCueAUtPspzhd2A1IojpU6McJ6jUUksXt++gJfwGUiraqiPpozaJ8HoWQA5jgHtNEudTmu1/3DRkRwApSNcgzrna7LtnHjvFSxwBk7X1gm4rtzg4/5ECjmWXCM9o1s0fVn7qA78pJzywUewRTD123q5QKsD6KGo6i0SyULcLH17blgIhh35pJOYT2nc+x3YxFabqZo4hWznCDdG3yJTAlXGyY8jZ2It0L7ebogBSSWeYQXZhruO7+5KiWMqzNnaYupp1RL8iwgf+GlZOTv4Inz394ztVDitY1tTl5M1bZakjYz0cdlxO2OmBfPujMqajZvVG7UuRhBs3Osvm+FDwtrlnBKDf1auCeabCKGd+yrEx4FSiJDf98T3lCXL+251ShY7V7/MVLbmg+wI/5LMlHowAR3p1WjzdmAKJr5Q3er8pjwC9+ynqGX0IMIuso5XNJ2YeU5Gqrb5WsZ7J6YiqApdOCImunQwJKBaVpsPRvzHYFgU8aC+S2LPHO87TsuPh+y9PHy6egS3n/lyLiJI7bmcP9UIHURt5sMKc/UJuQYe4/XHGHm6R2QLNJs2au5oWA4qBouJZmZ8VvYPSYDkNT9+onPvjjPZIc0WDj/ORBnJsdzGiixjdELTza/iMXidH5xrhWWYDAoinW6wYyGhCR9S6RA1U1YydvAIESUE6rTreT5+ENNAqTYq6QxccaB2B4nM2inY/zmFwKcgKmAcH2KxVqavPKyb/yyhxAxnUUqW2hQC3EH0Huap7r+5sK9MeyoJ4O3Pqlzvi04SVlO3MosybW0AWpSyIC83Snm3wiajn4RRHj3ViPLVPyQHC8SfnEosR8PlHVMQGL4H8v5i0UAB6uoWxFtg2YaNfYqkUh57yq9jaZ0sm5oepYjayCJcpo9vQE/JkaOZm5R7+jU84vho0LllePkLhTwyLJkUJHLO4HXEh6PveledYaPPMeFByRKndoPh1ZaPAvSs9543D2egQ5Qc4MWkQWlFSXNqGGumi+AXNACDZRmC6dY+KRAXotsmtjsJgyiEPcrfxulz7pJnhqulf0MQHufCC1utemcKYFNgHwmHM44NbfbbM/jVFb03g9YthiuiKYOERtDGAE="
+   },
+   {
+    "type": "text",
+    "text": "YouTubers mostly use YouTube Studio's built-in subtitle tools, which offer a few routes:\n\n- **Upload a caption file:** Creators can send in a prepared file. One guide notes "
+   },
+   {
+    "citations": [
+     {
+      "type": "web_search_result_location",
+      "cited_text": "Choose between **With timing** or **Without timing**, then select **Continue**.\n",
+      "url": "https://support.google.com/youtube/answer/2734796?hl=en",
+      "title": "Add subtitles & captions - YouTube Help",
+      "encrypted_index": "EpABCioIFhgCIiRiMjZiZmU3NS1iZTU5LTQxZDctYTE0Yi1lNDNhMzAwNWM2MTkSDDejMTmOvKqnjSdbxhoMZIhFzuhwPy1yURTMIjDlRMzhbcv8/PwrhSgfYQd3snQQBL/k5vDvLGfW7yyGULY2jxlf0e4d2MGc4GLrD/MqFDm7SwovqJW61MxXdMG61j/gh94XGAQ="
+     }
+    ],
+    "type": "text",
+    "text": "you can choose between With timing or Without timing"
+   },
+   {
+    "type": "text",
+    "text": ", depending on whether the file already has timestamps.\n- **Auto-sync:** You type or paste the words, and YouTube aligns them with the video. "
+   },
+   {
+    "citations": [
+     {
+      "type": "web_search_result_location",
+      "cited_text": "You must set the timing to sync with your video with this option.\n\n",
+      "url": "https://support.google.com/youtube/answer/2734796?hl=en",
+      "title": "Add subtitles & captions - YouTube Help",
+      "encrypted_index": "EpABCioIFhgCIiRiMjZiZmU3NS1iZTU5LTQxZDctYTE0Yi1lNDNhMzAwNWM2MTkSDENtazMUH4RT12v4rhoMMtfuDy745pNt35zIIjDRZrdQjmxu6SLcfzrlA916egUo/7SwMNMRUiPmJj+reqTCOeRtHcU37AnKE6drwbQqFMEgc1DSPSC5bqbCVG4QSI1o4/vGGAQ="
+     }
+    ],
+    "type": "text",
+    "text": "The timing has to be synced with the video when using this option."
+   },
+   {
+    "type": "text",
+    "text": "\n- **Type manually:** You play the video and enter the text yourself. "
+   },
+   {
+    "citations": [
+     {
+      "type": "web_search_result_location",
+      "cited_text": "Don't forget to add text like \\[applause\\] or \\[thunder\\], so that viewers know what's going on in the video.\n\n",
+      "url": "https://support.google.com/youtube/answer/2734796?hl=en",
+      "title": "Add subtitles & captions - YouTube Help",
+      "encrypted_index": "EpABCioIFhgCIiRiMjZiZmU3NS1iZTU5LTQxZDctYTE0Yi1lNDNhMzAwNWM2MTkSDO+BVqwUF8kvxdVdshoMPFrllIgskcDfv0W/IjBpdwxg/nPSzWlvmYJRzUgEaZ33NDsRpCWeT+uLgVL36ITx1Wm94/zlAaqDr+p1jcYqFId20udymeG+KmorDd6tIwUMC/XqGAQ="
+     }
+    ],
+    "type": "text",
+    "text": "Adding notes like [applause] helps viewers follow sound effects."
+   },
+   {
+    "type": "text",
+    "text": "\n- **Edit automatic captions:** YouTube generates captions on its own, and you can fix them afterward. "
+   },
+   {
+    "citations": [
+     {
+      "type": "web_search_result_location",
+      "cited_text": "The auto-translate feature in YouTube Studio\n\nYou can make changes to captions in YouTube Studio by selecting “Duplicate & Edit” next to the generated...",
+      "url": "https://blog.youtube/news-and-events/caption-my-youtube-videos/",
+      "title": "How to add captions to YouTube videos for better accessibility - YouTube Blog",
+      "encrypted_index": "EpABCioIFhgCIiRiMjZiZmU3NS1iZTU5LTQxZDctYTE0Yi1lNDNhMzAwNWM2MTkSDAc+dmmoY/aqNHNzkxoM7y243Xfy8Xmbyp3sIjBRGko+L/SQpMHvSG++7ECtJw4M4VNOmdMFBKiICF+PUwJHtQbjWSwi00jqZc6rpukqFMqq0dUIG68E9sTQt6QexsMGlissGAQ="
+     }
+    ],
+    "type": "text",
+    "text": "Selecting \"Duplicate & Edit\" lets you change the text or timestamps of generated subtitles."
+   },
+   {
+    "type": "text",
+    "text": "\n- **Auto-translate:** You can create captions in other languages from an existing set.\n\nTo start, "
+   },
+   {
+    "citations": [
+     {
+      "type": "web_search_result_location",
+      "cited_text": "After you upload your video to YouTube, **go to YouTube Studio and select Subtitles from the left menu**. ",
+      "url": "https://www.descript.com/blog/article/how-to-add-captions-to-youtube-videos",
+      "title": "How to add captions and subtitles to YouTube videos in 2026",
+      "encrypted_index": "Eo8BCioIFhgCIiRiMjZiZmU3NS1iZTU5LTQxZDctYTE0Yi1lNDNhMzAwNWM2MTkSDOTtFzs5a5FKuhjoYhoMSuIxwDdJ/EQZ/RzGIjDqr+QRekZ3WizwRgMhWbFWzgyFiJVjYoFFn4QEENDjlDmNcKCHAz46Xo3UKlmvDBwqE+2mPYBeupq+kkZrkZBNLFfFXfEYBA=="
+     }
+    ],
+    "type": "text",
+    "text": "go to YouTube Studio and select Subtitles from the left menu"
+   },
+   {
+    "type": "text",
+    "text": ". You can also add captions during upload, since "
+   },
+   {
+    "citations": [
+     {
+      "type": "web_search_result_location",
+      "cited_text": "Note: You can also add subtitles and captions during the upload process. ",
+      "url": "https://support.google.com/youtube/answer/2734796?hl=en",
+      "title": "Add subtitles & captions - YouTube Help",
+      "encrypted_index": "Eo8BCioIFhgCIiRiMjZiZmU3NS1iZTU5LTQxZDctYTE0Yi1lNDNhMzAwNWM2MTkSDL0yXpvgK/lXbOob8hoMFXVI44nIcSYgXiRJIjBIaEytqxXKrVJj6zjH5uFyizP797bBuYpk5wXGxQLilhbgNMBjCNuxBj5yDBiLJGkqE+fypcLP3UxhLgfwoNaEhhuCY1cYBA=="
+     }
+    ],
+    "type": "text",
+    "text": "subtitles and captions can be added during the upload process."
+   },
+   {
+    "type": "text",
+    "text": "\n\nSome creators write their captions outside YouTube first. Third-party tools such as Descript "
+   },
+   {
+    "citations": [
+     {
+      "type": "web_search_result_location",
+      "cited_text": "# How to add captions and subtitles to YouTube videos in 2026\n\nDescript exports captions as SRT straight from the transcript.\n\n",
+      "url": "https://www.descript.com/blog/article/how-to-add-captions-to-youtube-videos",
+      "title": "How to add captions and subtitles to YouTube videos in 2026",
+      "encrypted_index": "Eo8BCioIFhgCIiRiMjZiZmU3NS1iZTU5LTQxZDctYTE0Yi1lNDNhMzAwNWM2MTkSDBx1IyhmedTyoNI9rhoMB6aqoBrwE+JV9aAvIjDQ8sfTBBJmeGPL5+0i/vrnmmjr/RCJx5g4kuD4eIN2mJImLoLEQUWxn5yvGp3iSLAqE5d3kxXY3tON8B/xb+vYHcz4iScYBA=="
+     }
+    ],
+    "type": "text",
+    "text": "export captions as SRT straight from the transcript"
+   },
+   {
+    "type": "text",
+    "text": ", and "
+   },
+   {
+    "citations": [
+     {
+      "type": "web_search_result_location",
+      "cited_text": "If you use a captioning service, you simply upload your video to the service and they send you a file.\n\n",
+      "url": "https://idearocketanimation.com/15527-video-captions-guide/",
+      "title": "How To Add Captions To YouTube Video",
+      "encrypted_index": "EpABCioIFhgCIiRiMjZiZmU3NS1iZTU5LTQxZDctYTE0Yi1lNDNhMzAwNWM2MTkSDMj6NSvP/cWJmtL4HhoMT0vcV0oKpYb24M7VIjBo1+Uxdk1l8/zHECm43EI8whNf/xKt9SLirP8LBzAfTB11sNpIOkE5rd6Q1Vk3fMMqFE7C+yUS6nKQ+uRWqnBYJo1lpnUeGAQ="
+     }
+    ],
+    "type": "text",
+    "text": "if you use a captioning service, you upload your video to the service and they send you a file."
+   },
+   {
+    "type": "text",
+    "text": " You then upload that file to YouTube."
+   }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 14535,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 805,
+   "output_tokens_details": {
+    "thinking_tokens": 191
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard",
+   "server_tool_use": {
+    "web_search_requests": 1,
+    "web_fetch_requests": 0
+   }
+  },
+  "diagnostics": null
+ }
+}

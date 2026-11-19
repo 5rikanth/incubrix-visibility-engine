@@ -1,0 +1,260 @@
+{
+ "meta": {
+  "run_id": "day1",
+  "question_id": "q046",
+  "engine": "openai",
+  "market": "us",
+  "question": "Does YouTube detect AI scripts?",
+  "checked_at": "2026-11-18T08:51:05+00:00",
+  "prompt": "Does YouTube detect AI scripts?",
+  "location_setting": "user_location.country=US, tool_choice=required",
+  "model": "gpt-5-mini-2025-08-07"
+ },
+ "normalised": {
+  "location_setting": "user_location.country=US, tool_choice=required",
+  "model": "gpt-5-mini-2025-08-07",
+  "answer_text": "Short answer: Sometimes — but only for certain kinds of AI use. YouTube’s detection and labeling systems focus on synthetic or meaningfully AI‑altered audio/video (deepfakes, voice clones, AI‑generated faces, etc.), not on whether the text/script behind a video was written with an LLM. ([support.google.com](https://support.google.com/youtube/blog/424874071/updates-to-ai-content-disclosure-and-labels?hl=en&utm_source=openai))\n\nWhat YouTube does detect or label\n- Photorealistic or meaningfully AI‑altered video/audio (and “likeness” changes) — YouTube can flag and apply an “altered or synthetic” label automatically. ([hello.doclang.workers.dev](https://hello.doclang.workers.dev/host-https-blog.youtube/news-and-events/improving-ai-labels-viewers-creators?utm_source=openai))  \n- Altered content when there is C2PA/Content Credentials metadata or when its classifiers find signals of synthetic media; YouTube may also use human review. ([support.google.com](https://support.google.com/youtube/answer/15447836?hl=en-uk&utm_source=openai))\n\nWhat YouTube generally does not (and does not require creators to) detect or label\n- AI used purely for productivity (e.g., you used an LLM to draft a script or an outline) does not by itself require the “AI use” disclosure, and such text/script use is not something YouTube says it routinely detects. ([support.google.com](https://support.google.com/youtube/answer/14328491?co=GENIE.Platform%3DDesktop&hl=en_GB%3Banswer&utm_source=openai))\n\nImportant practical points\n- If your video uses an AI voice clone, a synthetic face, or other realistic alterations that could mislead viewers or impersonate someone, those are the things YouTube targets and may remove or label under its policies. ([support.google.com](https://support.google.com/youtube/answer/16440338?hl=en&utm_source=openai))  \n- Labels don’t necessarily affect monetization or recommendations by themselves, but content that violates Community Guidelines (including some synthetic manipulations) can be removed or penalized. ([searchenginejournal.com](https://www.searchenginejournal.com/youtube-now-auto-detects-ai-content-labels-it-for-viewers/576015/?utm_source=openai))\n\nIf you want specific advice, tell me which case you mean (e.g., “I used an LLM to write my voiceover,” “I used AI to clone someone’s voice,” or “I plan to post AI‑generated video”), and I’ll explain the likely detection risk and what YouTube recommends.",
+  "citations": [
+   {
+    "url": "https://support.google.com/youtube/blog/424874071/updates-to-ai-content-disclosure-and-labels?hl=en&utm_source=openai",
+    "title": "Updates to AI content disclosure and labels - YouTube Community",
+    "domain": "support.google.com"
+   },
+   {
+    "url": "https://hello.doclang.workers.dev/host-https-blog.youtube/news-and-events/improving-ai-labels-viewers-creators?utm_source=openai",
+    "title": "Improving AI labels for viewers and creators - YouTube Blog",
+    "domain": "hello.doclang.workers.dev"
+   },
+   {
+    "url": "https://support.google.com/youtube/answer/15447836?hl=en-uk&utm_source=openai",
+    "title": "Understanding 'How this content was made' disclosures on YouTube - YouTube Help",
+    "domain": "support.google.com"
+   },
+   {
+    "url": "https://support.google.com/youtube/answer/14328491?co=GENIE.Platform%3DDesktop&hl=en_GB%3Banswer&utm_source=openai",
+    "title": "Disclosing use of GenAI content - Computer - YouTube Help",
+    "domain": "support.google.com"
+   },
+   {
+    "url": "https://support.google.com/youtube/answer/16440338?hl=en&utm_source=openai",
+    "title": "Likeness detection on YouTube - YouTube Help",
+    "domain": "support.google.com"
+   },
+   {
+    "url": "https://www.searchenginejournal.com/youtube-now-auto-detects-ai-content-labels-it-for-viewers/576015/?utm_source=openai",
+    "title": "YouTube Adds Auto-Detection For AI-Generated Content",
+    "domain": "searchenginejournal.com"
+   }
+  ],
+  "web_search_used": true
+ },
+ "score": {
+  "mentioned": false,
+  "cited": false,
+  "google_position": null,
+  "first_mention_rank": null,
+  "competitors": [],
+  "competitors_in_order": [],
+  "competitor_domains": [],
+  "cited_domains": [
+   "hello.doclang.workers.dev",
+   "searchenginejournal.com",
+   "support.google.com"
+  ],
+  "answer_box_present": false,
+  "answer_box_domain": null,
+  "aio_present": false,
+  "aio_source_domains": [],
+  "score": 0
+ },
+ "response": {
+  "id": "resp_0533ec2fc07828a5006afd66fab0b087d0a8f9b3d918c17298",
+  "object": "response",
+  "created_at": 1794991866,
+  "status": "completed",
+  "access_programs": null,
+  "background": false,
+  "billing": {
+   "payer": "developer"
+  },
+  "completed_at": 1794991886,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "image": {
+   "context_compression": "disabled"
+  },
+  "incomplete_details": null,
+  "input_transformations": [],
+  "instructions": null,
+  "max_output_tokens": null,
+  "max_tool_calls": null,
+  "model": "gpt-5-mini-2025-08-07",
+  "moderation": null,
+  "output": [
+   {
+    "id": "rs_0533ec2fc07828a5006afd66fc7a6887d090547dd250047d40",
+    "type": "reasoning",
+    "content": [],
+    "encrypted_content": "gAAAAABq_WcQ62dN3Bn2y1ZuT_ZYhY9UU_7us250Qfman_P195UMXcvmx5JteggxiHYW-m5QAWFo6QAAcUqiV6WyMy3CaHK1w3n_h-VUw0xeZTmUNG89CLNH4ZAsvxJhFleeqY7BOefaHgJ6DJ_KjDKIUBgq1-CPyLmQnOMhcb1qtqFQE3oduKmjnu-mBUXnv_uJltw_OK96M1DOpclQ5sY2RbJvwO8vFXff97UBZyRA-PXgXgYcGRXBBMYsST56nNgnsTB44gddTEeQwVTWMPW9_C1p-c220CwiXJokwfnbU2qqEM9ussmJnIwWDVi3ahJyFNwl6XJa_1Cv8apwkLIpBXsLQkenNHEuht2Ot3MdJgkuQobhJ_o1RyLdHCocWwKXH0D6Bn01f3WYqsLaymW587mW-D7Wr1906AU-kc3tYg9GZNLBpNAfYNMxyve0hFa2HKcRoiRzVuuFkNmajDmnzfd4OUj6WscNRO1Jrk9WnlinKEgJhjZHHB0BRIzLUbqvwKMFwoLgywFWuU7rs21BhY4vPm-X5fHWauHGxkAxHYzZ_7Mw-6C1X8T58NKsLY7sWTB6dqRpakHTjJ3CuQBWcyU4P_KM7zuuo8SxL-JVcNMNLVCEchvOUt5n496hpL8IWfIstNKJx-8mRQK6MxRGl14q3wKYQUD9AqIQnWa0EVG0OSTqQvPWjf2qoK33PvduYV80oJVEuX3pCPxrU7TJL-VRmTOWEW8p74z5nm7U-E8hV0pbdmZYF3X5S7MsMl3Y-WifPcrspbJsIh3gUbxt3eHIFnWCTMOYWKpZOyK6kVIC0L3RmWb58lf9DRtUrFogXMtbV7t7hOymKOlL7HWbUnTuxwbU2U-ex4DNPv6Qi7IgCJ4x-kqDm51P25RWVCUfBTUaRZGA0OcXBlvUt0S9Pw7cI2aQbq9yrkUoMDmaz0gfV671C254tL9W5_07jH9GF01TDmPWk8fSoe8lTRYLuZbXa856mXUwKpw5w5v3JvzA-NjIlOEQPVMTK3YPQhT9aAAhIlf9TOaff4i2p7QMbZuT1Oi1HqGQpUBJIsE82RNX4ZnFIMAc-5ODLuHngR20R2vn5Mhv0A-NPeBfq09ACegrNTLomrpvpcdUF0C1Buet949GBcD2V4LzXhLu8yq7aHptjr7npILHxQ97NF73GI46mU72DLGQE1ccviEvOelr-ez6tGovwmOET3zXbjRyj8d_Ig4cNktXxZmY2tnXH9BswAuNyH8xecXEGFqqxB6zeGvgqPp08NoRb63oO43k2RHc96AQaWYXBQMRKh3XY1CJHskXK_mfnu8owSBAuPDmkSuB1_PPORx6IUzpt7X87jPLrxqiAZpuMzKWUvMNLggmhkr690bC_NkY2GvaWSBg25-YVGCYzMlt-SNTcf9N19GFE9yOQjlqoWXLleYxPpyXdsqzGPBOHenI2_9SqmNCeF50OVxDNOhzKGDLM2PppDPbNg-F69larNLBX2-8YRQ5wuMb6_wdEpVVZQ60CL9S4fENwaphzTBNbpWUYNypae-fSj2rAKs9NhX-TVMd54ykwRSyudQn5angOLpo27XBLY8RgMBu9KOAr4oXnZKrFEYnmKj2ZEI3JZGbGiiF3l9bDWfcjaxxpxDQpHdtBrVcRirQ6fYetzlCT2E2-YJVtKY4ZEJBbL3xj8OAo1PVbV2OrXQfvpjH7pQVv_FuHcaxW8q_xNq1Oq86ZreIMHNh0EqXCX08S7j3If7iql73XY5r0l42kLWHQ-Uca0hp0nZ3Mh3eAYbEYzwqRcc5fIDBBLyqexWw8Srba6WNa8O3YS71vgR2aIc1JcuLacgFgCzirg1BQ4JbwgHnlfoOF01dfiZdiQyCLqQjPTX1MekrL_grNxLvzmSgsnli6Ym5QmXgKCih2tCgg2Re-j6rSv8uv6dYnGdlI2P4MtpGRDUS859A8IFl6MCmuy1Ul7JNL_CyT0ddrvQs9RhwJrzHSb4_HJbWpc9AD6A2A5fCILGudRatR1PO8XT9LpgnrZrYG8SMZE7oqIFArO7b8RxgYoAZrmB0QiSigXresbSXsUXN-vuohFlUel7mEpctqXOBj80f3EW12qp0oAwMZMBmwii7Y_GJbZNmEa9fNRKx6-On7s48fpGkaEn8VhBNsdUcYK57yrme1x8Sz7YR3cRQsZcenTeNb8qXy-1yRINL8KyNEWhivm5dG_eCyO_TRdxZ35c9tfKsvIdV5GdP-Ea5mHPmWLA1rzgk-B5H2Bg8JG4788jP0HPhMAkS-rC7oEZKH60QKXWha3EMa8sozUtBODzJQZyMuFdE1_7haQHk5E8sCSHQdSNgFtLMmrpPq4-wiY-XnfUy7QV5Ko-4fS4aId0_LetMWXrxh0HcH1ip-xkOjqXGvHxD3xQDQmjfYHRsCTxJ3NxU4C2mDSlURIGE9IBdPB6mGp5nsiJs6gRc6eLTKD5Gjp4tDSz8iS_iaCxoofCuSWzyXtFW83y5sKULffWQA1Sd9uPvgcfamx2NV5mrV7seSt6Z6BZEGUbOOoa1_kHZZFfLe49djCX-NIIs154TQLKFowwyMcO_c04UFqRW4W6t5SZiB2SL1QfOmaesMDrnF6x7aS8rXPXaDZDcDhO5mFor-wVJOg7P_KgqhJxwbqgFoey6ynDhbirHNcWAiKheJubB_iWo2qY-CRnILJtLaRsLgDR9PW8BzPQ_R_n7gQjE7R38Y0qrFxmlg6bhtnT8pBFdcPFL7RwaIwOyagJG3cRuJMzEdxr9egUk2txjGufmg5N9w47Prhr9YYNb0dVCRLkZgIwMsGdFeJDZpCeVWQTlvIXh5Gk7h_NvePbN7CbdYc9hB-MnJFyZEd8ad8REBS_KSx7ZY6yWeczZ_8kAc20X8jncUMwIrIiLDYpOtJ3DsxoIEZveZyVkAA4ZoX6YMP3EqSwPaxFoMdd8dV6HDJcBho_OSwy1kKqEXM12xmkNDJleQC_xTgQYXgLlaAxcF5C4DquPFd7bld4FGYusmIS8JeZ5uifUhcnHQLikuxnM18VlzdDVQQ5k9SQ8l7jPZwFaNvyJ3AA5ekAn0TB3aECyAvRHN-iZiyRT-K5gDTwkp25-ASDiDcoT1MTuARskCeOZPDK2ObzHz-GH1E85DiUTBsdvlHNgebmyNSU2p8Xle-u8Wr-R5pGE2JWUFs_tqiN3Owav_Ik8xZKppHVL0_H2bAduQ0f6jfiduSLmINXr5rJb_LXJOWyYanXLc_ehvEhUjcmsQzcy6tZd1p-e7ugCAtsS8ptLSNZkqQpcwhzWWsKogT9a6PYnbLTnBNe5iSLOCqV82tzggXi9H_qSoBgxDaJbDfsvlLR7Uhfr8bVKoevR1y1g9OvybDGSvwaGeGIOIJlluZFRKUmWbgaRbe_Uk92FyL6LIfvk-S8AaUt41BgklBEMDIvDnlhR26piiYIIrGlCi4zlm0ggmo-9i4aA7DYB-FDQcOzS888DdWHt7RqCi7st5v7RwfjPR00iUWTv7sqfGz6wTkCYpL3R-UCXsPnjnON_FpJ0TvnqRR8Lov4olSvMfn23N2UNa34B8j3G4emOY6EODrWknHfOU3LpeY6QWOxPToap-ZX2cfBh_kIErV_XWAZCmsIKW6QRmoQvmPbLihH7mqzPJNnkD--VrfsaGAB4I6aFysNoowhqIU7hKcHtF9CQNKs0fcXGlfbHXSC0oAJmn-hYiUN40k4X_preph3L4bEdhUVvCtx4y_zVKogUBf3MhtcMZ6TAhZVyJhAxsjnlooJnQ5KLfmH6_0hW0qk4VwshZPuDfCVFdaYX1rFJCKTT6V4VSPFGdZP9txLy00apHMEu4IllpssXzIgZLs4oI5eLKKKfaUCegSblw8ojQwxb1_KdLHoiIMGQHNUj9nobrvUThObG8CCyOzrLECLQvKmmiKoZUa8LEfFx8wyehPLLdGES6Qj7UBm41Cz_bPWIFPGu73S47hkBOzlc_HGsCpvuoVzhaZubdq4U9n_0Gqd_fAp80K5LSuWL0ABHx6zdUnPi2FHPD25F-CdaGlGJL-OljbGPHASY0G0gcMlDtxk48gjnmrIm040KkVZg5ZkCPGicgVNPwIoCYirvjiJiFQSdXIWjm3z59KqonEg4VoDiAgIjUKMzhU5MAL76GanHnQ2HZCuTe5XoL6sWzrFRuqHHKJ4DOSFw7htYT4Jzz2FEMI3TD7eXtTSeP7aCjGYaVMvywVNVdX2QclbCrHfguFiH0TnOzyteRU1M0WOcL_mDP1wE0EtqeaHdsWHAqJC4taDudWg5SXLG4FhBzknwnh7T7eSF1pSTZkFfowdIgf5qYYjuWva5IuALUQ25ix2mxG6hjtaJuC4oHxs-w02gVpxL5GvEewXZWgTVtsiOha5ON6-55cLS-9oWw0UmY-NmUCB2ptm1bZI1PeH-1rFQ91PvuHPSze-ri4VbHaeYptJKxgxkepka--LXHDUYuMrhrOCr1Qzs3ayzn0dNymk1UhZx9xuMkk-Qmswd9COBR00sXxW_Z9zBo6quRcG2BimTK2H0lfZVe7-dRl54IWmQyKqvL1hEyu8Ixz4VIVow7SyC2mpIj6Wc-I2KvJKS2WJAscHPPscN3n12GXlmpaW4aKeDLBx8MxcxmSmBg7SluaFAxK5F8YyyWcl1Q7Tb2N-hOJZlPONlrs9nsx1sIdAZj3CSXxwWtEX0nY_eNMXHMzPqHdwMrImRm_4Nxan1GmGM-3_UtMyw2QkuqukGuog2EnyqLKniM-Ygnp8wF7zscHyG74xjCbgpb7MZ2PoFM6a6RUcJ_eD6PBjtO8w6MY6gSWogZ5Wwtnb8ClIPA1GgELK-QJ0VARhBBBI_36iyrS0xpVvqvqVOGUyVxQ6uq9DpoLGgHduwh-GcbKr1jtTejQBwpoN4R2LNp0VJZIk=",
+    "summary": []
+   },
+   {
+    "id": "ws_0533ec2fc07828a5006afd66fef34087d0be2f56e0fa7745fb",
+    "type": "web_search_call",
+    "status": "completed",
+    "action": {
+     "type": "search",
+     "queries": [
+      "YouTube policy synthetic or manipulated media AI-generated content detect",
+      "Does YouTube detect AI-generated scripts or captions",
+      "YouTube deepfake policy 2024 2025 2026",
+      "YouTube detection of AI-generated content enforcement examples"
+     ],
+     "query": "YouTube policy synthetic or manipulated media AI-generated content detect"
+    }
+   },
+   {
+    "id": "rs_0533ec2fc07828a5006afd6701205087d08241bac850c7ab76",
+    "type": "reasoning",
+    "content": [],
+    "encrypted_content": "gAAAAABq_WcQ7wpPyzIuT64QUjmhS3yebToJXp1xm6_EPmp6RpZW2Mcn43m774G-hGInsgT-wy366EOUK9zRUvN-mmYk39SiHx7HF3mEcigv6T8YWqaQ-9TVJ3YF8pyrhSjuEO58qCkVxhRJFUz8rlS2eNcNMPhHRD0d6au9Tzojl5_3Rtn3AP7SBU108KJIxwR-WLITvCsru3eksFD30oFhZjxQPNUZYi6qFsi5a3mwvlyLWX2RoBdnS30UpxNplZJ4C99bjNymI_n-6hZvWRWaXdbWInVqJEq-NKsm4awZUKP4y0rHCW7fUSkTSXkyChMooiqnwMy_6e-8Fizi0gAY1Eu_Q7Z4SVgwBsC48nX5CAWbvi-b7BBgJarZDTCCExLQL4D9-sxNMgdcT2s92iRYGdjy355EPF0WiA7X3OVu-sHmwxCCQZALA9kIdVgNKFQlu8tmXTIuR2ErvH8YJU1ep3NCOyLn1xgIcTUFcNRkFFhApbyjT5vcMC5o5QwkjqiF9z3TWk3bI5aDh-KaFWnTtyhpz04x6Zyil4BXxnIe36NsKQ8EwnsC5_Y-OCNAK8pwpJ4Bbr7POYrhkt-52fR2WCE1ZiPs6BRV5hHG4gF607AKx4YSFakpB_b6W-EFjPbTyWEMtdMXJK7FCLSnbRqEthQYJGz1_pqmMFkaC1jq5BMXifRfAjFGlmtIKzq0GD0yilmtJO_bgn8DYEMCExt6e2-qMoMiXhe3Fj65pbS0wam4PvrIZYlT_4GbVKOgY8lOJoalnEbluhtsGge0Eg0tAhveM4zQXSRR3f4BOrunxB5tmPayv-mVas5YkXxxClDJbyAamakEOq_Pd5N3VwHvEB5rJfGqLyUgAR-rq7SDszPVpKa-ONp1Sqdw-R8r_T4kc1JtRYwTAvnHvOa306vj30qut7640-d54NdVIsX67qNB-PzZKU-nZ1bW1YwsWmNUo97gdcropqrmZF0ymK5riR3SNcDzI1U-HbIrAnSwZzJ3zrXo3m1INiil7c_JlHQqfQRa6t5qYFEeVpNVdeXy_Xr1pwP9FgxxuLZ2M953jNoQmZsT62wAtRIeSCE5Q_1h8k64SA2IcKu-65kls7ggQZ8_wP4XJKP8MwrJmNpjn3EUT7Usyj3VuAXC59VVNCSgrnw-vQf-NoZpKBm0kysO-S18oN5cXwe1HfDKXSt2WQjeRD9qN4ifWIuRBZ5_cVL_GfUag8Mk3bqVW4FuvVu7JgOz26OwtPjOAZw_ZT_q7ckkJ596sSYuovovZw6GZF2444A6nJdhH0sTrPoVoHjxRcGEzq8Dl-K7h6vm2kM9irA0x5ZYiU8nRcbEDaSGj8K4-dyRHu-NoGKrY3FHkTaxjBy2Bdd1imPhmxTJgRp6d0P0WmP2UugJWuIxyLe-qt-obMfGK7k_blBN9WFrF4Nsdq22BbKDIvh7UIO01RcD3JJMgvCx5Y1l1zCa6vAeR9jPJl3Gl7yT7zkM0waIsIohsotM4wa8AGFpMZTsgzP_b3xgFrNw2kRM0G_KK3PjoUfgeM2qhU66fg96siFy_aQVPrUfkImgxlFRt-owAENsJPtTBhV1iwK3RDKleKMVlGbOR02apwMiOQO3c4onZLN7X-8ccyUc72iipKRcjKE8FgfB4-okYBizaRTcc3KX7CcgxGtHqPJEi0XUxBFUACzmOXX9PKr2jgL4u4udszVUQc5i4N3lSjdy5M9ewJ0atUPjQOsIM_ybTGLu8IHvD5d_yM58zk8Y9QV0cdR3ufmgBXXpDUD1fj_4rN5TXL_nQnDVXwroB4APgSrdmo5PvUwsP91esZstueIgd2YCklp7qISMcEp9QkAkaGjzCzvg_KZWNYGVnQF07s5vI0swe8G0FQ7KEbn03n5aqKNvrLDxnW8vD2XhkFoD8akvU69w5ktm36ndA7YK_XnUeWh_wn8GLxM-5Ml8GKowU3FE16lFGVphaQpy7REltsjwA1EehwESDtO-FisQCWtgLjPpO-HMf_aplK-Gd9vjAOTOMKcgfG8dZbGtKVbjMrFihI-qvPhTAMFL6iKKN4GzfmbqtAMCNLEyzngldie-6MvJb72rvTT_n5W5A1frjWVwQ3r3y5m4yYbVC8CmP2NsoOroGpJtKFLRdvc3orpYpEMh8-5UwkwuP1Y1GHm1UC6Jccq6PV-vW_PZaR66Q5RlWSV5EiLAoc9Sov2ozOUw4z7KSTRQ7-RCusfj9P25zWbzRO_fnxz2QVSeFwXojPvDF1_eyll7TyqGO-fVsUdVeglAXYiOxjjGyAx1QYp41yFFzpzgGS9Fp78k0Y8hBWwDTFtmuxvKFMyKjRq4ZfUGCj_NJk47EqWpf8OWdsM8j2UIrTp99vYdvUYnrqUzZ55nDAZ1zL_c0PicKGeHYoS3cMXa4iHPvYHIE8d0GNpDVKHMqBXlHSmFdMJhADG9EQl22JESCfLySxJftrNR6h_C7WRZSwj2N3sp-Zx3iEbCcJ_15chPHAtUUmFq04NGD_K5OrKrFU_6mrGtuZO4mm0eUZutobWJJ-20f2v0g_XXWapk8ZY9YrPntq15bqp1F5uUCChsU7UfB34CWDgZJOn024_gzEVjQbfq13Lz4YFo0SUHB9EOOtnxEW8fX25ZK4dtDG2XaSpzI0m8phqt-DB5IKHV4mvY6qCb0tXchVvhajcBxBoM6d63_8PwhcKlCwwVDYrgsKZZiVfKqjUO6zINoV7FeijRc5u4fmwT0vlZ-HGYT2PrzlUe-wCOX0B62fTDeYob7LIj8_8s1yFbZJaU9UaPEXu_w2cvjPwT-qf-GEvkfVKMaJe4DacWqgtmhBKw2tSoFhIt4W_KTI5kbXd6X8tQDqw23U0axfy252Q5BY84e6HDOwk4xT5DUfXOIeTUdiE--J5nPZZI0YPowXLKL4QqTpHjoxpIO6SMxGcYDLYdjm09rpCUHweXBeQhJm3fu68lhaLFO4ByxNTPkgtp2bSjyKFZ0vR-FgfxV8V0zT3Z9afwOupOolX59in2iLaC--43QkK_vAsU75Ko65DMiYOEKUtbb487oC0qgkhlZQOIFC4cxMLDTs3vuhY3HVVFqaTXRIGOYAiCP0zG4Isnx4luQLEA9slZG9o7xecMIWp5Q6o2FELxbdUJEviBq_KX3AUX7Pl-yB7E6Q6Bc_DOnbCUz83uFjXZTlwkonGDLKfjd9FBxq3lieZATytm93GcObg5JQ19q8uBy70y9w_3fozXB1_uXWo3vgfZrSnehMmTfeHj42_N4BvqjO13FWa6808tbsqOI1ZU9Dj0L0FTKOBkt5kBrIHIzKphm85lOjpKCQnaS_y1CH94z8TRy8kdoGNPy7kQZZLkhIwQDjxe7AA2y0-ptMH-N72VaWD7SViPbDTy5oSynukPkq8KLbDSU1c6iQ96ArhDP0kj2lySiUG_dwIrE4hKU24dC-SjPOyyjAOQ39WBWR3zYDZuyKJ9Kf4jXNd9aY-M8fxTCnplE3PMucQ3W7kbw1rC3sbJgb_9j2UwqrGRTr2_fmqF5ZJvsA7Ou_balwLRJePCGK_LJWZ7xtVHC_f58EnhWj4eofzLb9CSQVhz7_giQYLwJmqiWB_1xsfNIsJwvYPkNzlBuKYR54aSz9mNtWj4xEx0oHWp45zJ0gl2e7UOUC5QrOqIo8zkIVOWl1ivi_iR23MUyAPE69c1seoaNEqiHbvBPxet-S7tghnlrcR2myLDiKb42nZtMUKVHKG_RYP74lT1IuOxfGACDP66iN6rPFyFd7xzjM2pQ6XmLu8J6_yxKaU7zxWHFcV2jdV69A9PAGSyjxQGryTLyUnZ5UT8XWgjSaZkBV31DFInRnuIx1Uk3SUGQjIxE71T8E-fHRSMDBZiuWliEDLF1S1esIkKV0Ev67Z1Ic1pof3Ozz-D1tiqXKnjoptzvrOHnD8k2-Nmc7wngDO9rxh8Ioy-GneM4kZqicKKmPuw1QYij8w4-eGEF7nYcHqPRJI-zuyvmChfYTaq4PPF0bIfTDjy8qGbpHIKfqa-dGVbSvIXcLyOBoB7xAiLRazX3IQS9VvirR_h3F2gztat5ESQcQiiA3qEFy9lZ1Juf4cropOqry8glyDZ0b9RsQm7GG1bT-JPJauBZ6ZVBTf47O25cTE2N9lnLLRn3GmB4UrQhGS8k-oueliqmDwhlTnrviinaT9hGz-M8avHRNw0RPHD1Vio6QGi2fcXkLRe3E5wsLXMGHUxmTISgFIb3vFuLrGnRF06lvCsjmQ2bFkFcSc0QIkMBiaqzrvA7sE0iV_KCougJinqJh1R1VPkX5FWiO6mW4Tzl8JCwyOfzSlLRuUabo8W3TNIVum07ZakadfLL4Q5R5mYG9EreJXMBE2Eo9LSzgjYmLeU8dNryi-M6WJQd0H_hTEu9RKWQAn_77fk_HmEueByIEQijjJPcm3yhNak-K8h3i9uFfEbXVXlBxT-m_SutG0zSNuxX4N9xV6lCtQ8Lg9C4dVVWDHIiX6dUeZ6WnyOiLCUseAnZ48AAlGpXByROkJrseqv34gcdcoXuzw-PlWWsKUNFQk23KfW1YyWJwKfAfe1sTxVCd9fQzgofxCB1goVVfsX78NPZsAmaFEh6ibPiEoC64BZsGi8MBqSTJofHNvlfXne2cuJaks436qAgj2PCtDteWAA2i1obfNViDvrhX1_R82JJaxKzf_6hE9xJvpVDme9crpwlm9Bvkbu7SKO1gwC4uNHIC1_neZCmE2q_-tDGZQ0SfDrDDKd4CFN7a--zCv84YSONLk1exWydnpsF5agzgg2leioJLC6UCZUeuGv3yE88HmQ0FcLy4vxK5msLoa9pWW17OfqxANSelGa_-O5OLsSu7XPaMOLCtpDfib5ERBPpYWJtvngFjyolBp51bf6Z5MDkxgQEkLMNsTyDs-jMc9_DyoiBB7EZEyTsRzm3vnG2yfDms9z90VE9mWp2We8oQoXItACFqtgI-wTUjxTUfWHymIi4qHeE09s4OfmFEaG_Lbu4myS3cxUBhqXWg1zCJ9YgIfT-NkU3gI3zhcx6m97bopzsVHB4GHp0hiWp2Ih2CNktrucvl3yNViY1ByjWfufnn75cRaY7PaIhpymrVyv3NaBtZkmAEXVnv9Q8C189ezn38WiqjIxxLkKOLzjElLejqX7GhkfTj8bS3Ua7jrg-RrbalNf4ggAze4sTmXbMLbnYORrIPmkS4ok_s3LH6R4lXd87UYIltdjEh8KcK1IXKHqyPnXYQHk4tpAfhKJHPgnvjHJOllbhLonjaHHlYClu9zM2wCRvdy96_LScw4jfqiannHmouMSIHPQc9rU8tOv49a9MGsgW6YA61b1Hw3nxUhaPueKr2GzRLzbLD74sHbP4x5UWJAdyQNyRIxMAMWkXeOD91cuVVJ0eUVxL5IGh3zYRyDzAaTFsGH__bKTPD7cUGt2AcKqIKlqYtbsddJ9Sn_Y4wfaaCQBISpzFXfsjib4taolhLeApW8G24dxzUZwMvQOHOA0kZkxhGxaOhDqmB5oKm9ahbe72nsQp2mILhh-hej5wU0FXAS1IAACOnLChuk0dcVcXa0PsdRjegHH4wdG7NmmTfAKEGNJz6OmEeH8UJY7DOnOvQv0yY0ONwiYP7vhKPOnFAIw50hQ0Z7SL7ePuD5-Uz-SItmWMxO6GV-xDrSbN9sK9HfzmL80SoQmYRUC_A3_bNjK0TWUmbe5-OiYnG7RIj6hv8hhfjGuYoYE5_U7wzZ5QojveuPvlIqCF0hVrt5qu5pJsDjAfUlnWXmC336GJqcBzMrgdKGwDWR8PW6se44gIodp9PWj30V9FSR5EoukZ9AFBpWA5D39xL4vkDGnyL0TkqFFXvdocJcho4UXgC0FFVKt4GSYSsGgFLP8EcE2iRDX9s2tzw5LwUEhgKff0LAbYBbennTOLBq-9U4-dgcQchHKvbDZ8NeSk_C0RQ1QZwk6dwDoNr2rYWzbozA_O4bfjArsxR0bpa8qs-i4aTHqddL97-av6mQ2RJe0YCyhXhk_WXlSagYiH9tZvDezQZfKP52JnMmTGcrUMJjjvCHSyg9kfWLA7jKG0DhAuY0GfzephpTijT8-y2rY4-D6q92B_TSKPFLFRR5s6WzE8EL9gtGLG8Ty_TWncEbAjffigwAhbPSEvhI74_GqfXpflhsUgWKG6S2an2Z3tLnYKYEq33K0Hu_YwpTcv4bNogg3HsHBNFu5LWj68rhXhAFZmDlM2ZGZBHqfJ3WObdGycRMFkp1WBgvOaw0p5LXy7-Vh19oxubHXBInRM3qmH9-57nDyT2MqiPJL-SSMxQH0o9AuC3KnNYsi28KF5ZW2kxotz5hb0U1XUNZLDd7_Cc3U1pnobGVOZ9YRCm3IzZ90JGfZgFmYix_RZbyOXrV6NKRdZvNTo9QDVdn6yfgg1EQCCEGN1DIcgWWMKXBmlzInNURPsLMUds6_ZXSTCk3TLlcEmqLpTlRcfciVUW7zTqtdQrfq1RW2G1I4ccu39DduY37t9ULNU8XEUsIC3A7-PTOsboEp3EZ9kq2j7je-AvxsXt6B35mk4FjCdAfXWGrheXKCvEHd_mtITWdOMzmzq-98d0BKRkBxiGl-WDNWNiHNqkPzbik1fwO2yCTYcsg3P-jnqPoxyGsJNbIqLlpJb1y_Yd1fY-qAOhW3fdiy8MvHiGhFXObuQfNsrwbjpUm_kmdrAToHQXVbeF3VigS7vBh5g93LwIOfbz-jCXca_GeeS9jeqbz5acOaR30PFxJA7-8gsB06Yv80JzcdVgDEkGETQm-yXWrqLuyILLqQ0brdulnSwWznVUHMKsPzVIhbAmiN3gScLV0hUgPWL_yqVNeXNjAlb-Meo10gDxq7A6ay3_Z8WLgan5Xqq3FOe9hbOe-XKk8gPQVJtklX1um3_FU-k5ESC7tNUMZNedMme3TFyEOpA0ezPW3ArjNgP1dG6zq2lCpHsImFK7aMAlA94kktnDZDvmw1G7LgxcLLIsY0CcaIV8Mj0kIW3ofjvlVUoaTIYWXUf7ceW0B0MYV5TV7scSHwmUIKB8DHg2p7WTn8qG_OLkqdq_zQX-1qonuo2sQLKllOaO6IHkq1kng8uDCgAOPMy28h_QLOMO5ICAoJklzL46YztotyaGeSG791T-0-kFBhlIEoF7OTrmI3pF1aqgDYcgUvo0fJ3366G1Xn8G2iCTMFbUYHG6O5NYMni5Twpc1Zn8AbV2rCdtmU-wEr0_9af3eOY4YlFEpxuZ0ut6V_SiSWGeCWWBEaCuLJgRuXhsglJNEvmnJ1F4qUp7t5ZI3uKz4MsGsR7m_rNzPqgimP-I_aulSvKxlS1tQx5KUBhkcML5aETdfX93pRRlmFjMzNRbqSN8zEsm-4kKWgI2QR7bxvlynHWdkt8bKxPg9NDimGb2uoUOYKN__xeSiF_nyftpPEUgIDfO1tbbrq5Idk264sw_B_G8bq7QjOVfVjEETEwpwWEVYyiWUitYcl4dJQlUHjbyxUOcGdLJs-SGnKuw_bFabMW3DCyKGWPLpuRQiKdjfJt7utXRxweahM6emhowJe84v0Cpbi-JwHyggBajFxpGqCuSaPvl0tl2VhvwyRZd5a-qqNw3KSERqaAyPD1ekc_cQh0-gYP6fM7wf4xy1ii3SOsyM0k6Slp7ZXia3kLs6kOpP3vltRe0ach25sEN1_pojoWdYIdOejufp78bjXj85c5-oyC4tE57yUNR3HdvxA-V5Eb1BEkxk2iph57D-h53gLXhFb6yCgAfQwULFrkq5gBhaC7fbq_zjOIb10-Q_F6QMvV4z9Ep-nPqNRZjP0lqj4qiSNrCc0oAkVkt5xlKFBlvv3HyRCn-6FWFAnlxI2va-DunB9tkShCpYD3UcxeV82lAblSX6_Wz0N5YaT2btHvPVscXYgPEDctp-l2pElhZ8niqcyyJ5zFbxtc0IoOURKXWjNntEoafEYgm0_BrjYH8Enz10P73mFYT_lyVbJXIt-dGlIBh1HjzGM_yqYvHJfOtmYqThe-yFv_uOE1xEHoA94rg806xfs1WPl2oTr9CQkOstSa2eZgXS4jY6tBYIAlMhgETi7VpV8RAHrUQblbEeOVjEtiCpXTXYcrOKmI9UomAv9C6uFlV-ITr8jbCQqv27OBJ536niK-3NDUDE990iS4LBKq05a29jDQ9uihvO-BVn-XvZ1Z_-Uxqu1bosq4DwEUnjjw31MlYpTG8YvRo5Bh9gMfAcCSsVh5SD3NyVVrDPWld8PC7aW6filRUhpGVM2TNN21z73HoyTEIB8x_6mxRSgYh7UHYwctQLLlP-5f1huHHitXduLXq6hJ_YMOQLbhNvq3e1YRmf0jTqiFxxmNVbl3N2atUtJCmzKy-7NJPvFave_yxKEBOyJOBCtTL9oZ-GzT491KyrmSKxJduMyVT74HKrMzfuyt7v-FLOVhi9TWavDBqGJZkVWKIge82DD3PWpFz2IRTJib2_Zwsdshq4x-9bDtXN43o2Uht__tOx9dDpifuqTC816ZXW1yzhTcjnaTtmMv65lhSM50GAVM25WJSZbuxeAFJBl3fSPcnTyDoX-9qi2-Y4w6xyKjuynPG-Ae7hcchyvYIHIQ2XMklfPW1_NuMlJdE2-lPLxcrOqehHf5VAhTbdpLzb1scF0Fu48rrNCMn_K7upR9DtDFO2p0chuuMu_dfJ_B-ibAm9GNoPW0VBbdwHXqvuuKsHYaCNjSVW791t7HJgoS0XUtWzZ3UFimTd-dx1Aeeu1-uyV74T52RnLdBkqCNcD9Qy_L2Xf_kj-4xweTC9LsmU7snbzF2sp3pji4UX68I5RG1MEa7kt5QMuqfTXWvSG0D7WvIe_m4u_hmo7DjcLwBWJ9s5WCWoA4Pro8-YVTXCIZMqLHE3RNiWajCQBvsqSkt_FwCcm7odrk6QUtn0rTvPKWKlWSGSzRKKW-PT-yc6wEJJLE9QNRZO9S6G36UmDThPEtJ4_NfKWvdLXZcVDS6nBvTAKN6ouNRpnGc8cUY87BIpSJcEbm4eXELCNZiR-xq5CDDsYzHimI8XkPu3Na9guAbHg_gVd7zyp3fau8phmLaBTej1QAhQkhzA52_3whU-B7Ve5m0UljXIkGTGD6nLaPoIL2XlMjc-nq1b4fL25wdxw4lIVPPsRjj0HVo1N9b294NFYV2Oi2-McQmiFU8WRGTtnToQ3xF5GJ_oQBHxSAe7-twPd87v6Y2nLHar-90gFVAL05GkjhhGjIhADrniSWTWpuT7d91A6nUS7v1FqJU_ygTVH9swRAaQT9LlNfn2s7vnSRxKZO0yYlopw9i_J-_NgVjdG-6yiJGb-beuN99stcB8uk7kSHUvD2lrn_L9wgP_bvVwN-l5JgjKEHHR5bAbugTy7zioTOfjpFBk_eO5acD81ykrXCrWL5WamyG5e0gBngz7vmOWJOR7lBW_4sRyIQWfmWMIPLqCSJ2VEnbFlsi_Uy7KCafjewu2ePY_V_mvIl3Dt3OTRk5QCQiyYVTdoj9eQVDyoLaNK-JRqbMPnaHLpbm9kttKEkp5rJ6FLlPxJZrGmLetOx0RghN6HGfk-qkCUJLYp4hA6g2gPd4vhyFHnq63WpZn8s5C_dCZhJG_nVGdWY1TmyHbl5ICend42He6l0nvPzNeH72lQpqS7p3iPSEvVNxIadxvW_hpSSJPiiC_kBj1tlvHCNft4HiKw4A4WOMJtA3KW83EXqeJuKKWgnPZmnaDNjxVW_gRhw76rhMJqPwxIKhW4j2DQCsHmdoQlUD_mJKmEIsFNJcrQ3d2pfzEJNwOlKBfdQLPhhQ3yrsNJZw3zh-NEj8mF1r74RvyRT6BxLMC3hYx1sYrjL3nIgjVYLumlD8eNPG7VWPuF4UYCC_mdAtJqA9IvdesHpdJeqB0U0t_1krWHtMfLqFgFmUc2MlvTVlp5Scrvs65kdUL9ToRHAjxx9fi8bmR5M99JMCLQa828u95t-XCNMco51nBTtkGw1Ypd2AkfK7zIu-WXjxmT0vO6ubVZQL4-Sl5BztJwEur3m45X_-MkVKp2Z3myyLqa1OkM7fErQ4pfif5iXvtfUhdNnTlCCdA9FCSM9wH9xxAKAASOKwP4yU94cDBnb9vtdcWVjDJQV4bg9bktaAF-kSEC_KXrElmPVGMiQzRI7msMF8n03B0idRbmEyP1SP2YWALy1XrjtgY2XDRhJqQf1q9--V_sQaItZB1Ag20gLBb5KzlvDFpwcCU0ZEIMfyDSXZF2kE0Ip6cY8yQdE3yfFto_RFpGjdqz5DVHBXXBr-C6WzIPD2uXPwNFQKIDhDyqIbvgdtiQH3YyYwIweLQldTpHNaQxctcgSs21q4jnE_W42H78FlHMXkqvxcFLltoEdDgJ279_r6PYrZJqKd8FmVJMQ2cB0K3gBnLkQzgd-nVAyBiA3hv4aWjL1R-rmAHI8OHFrjHkgREy3gNeGaVpHPkPsDS7eDaTJ1aDpKvHScY-PkGiO2FLaxmiYilD24Iv2xyPFBpepYZeFsazSNc6DyCizMagAOlIFIOIe-HuX-lUWZWmUxAkHnayc0VgICRqUdM60V1dEhXJ-SRSHT5FJFBBw3fNmMXVwysN0wQS9-M_TuPkf7a6YjO09E64P96JYuG5mn9-wlj9KAyb8G8fkvIH-4Us1WCfuZTPLk8j5VpGHU6i8JrMB4a45tHl17ienLbN9kRsJIRws3eGE7QyXHC0BUMuNmjJ56IY-937VSJcPAh452JsIsiNZAbi2BRbikT7qQvtneG6TLC7jLDW8DxYaQhNMjoasAJo_J3z6HwSWejO3h_FSroIzgXyKOkXZY9RM4O7kCqUT7szcPNxPu8UAhBdrHM_ep-xdnZsQIRHPJfbzmZivJCR33ct2D4KwzMNCj59BIWRPsfxR30ADfPfFOT9h29wQb7EZYUYQwWo2E_FFn1IX2XV92rYZ3ga2n0ALVGdd1XdcHu1jsboALkZP0nxJZI45K_A0_hIQuG-yY9_rvkVKpktcuTpRnycCw1IH5PyeeQw9k7C-43K8AXZAHsweJQckxICg891X4XePdDqioOFhe1VBMHvGLQhiGugPIJ6cDp9LPfHRyNCXgd7vJexihyrrizDfP6MsA-LJRudYsfKvrhSLLi4PPcXXYs2eI8R07gT3L5sxQyQQpPNBafWbrVRibNM8JajIt1A8kxMgrt0VisrmcBqX2FzFncKImEditv8l5BRjTnaP_rM-ctR-fSuAfGDz4WOCtMM5V46iME2Cx9upArYzvFa6oe4gVnuSh4rLRw7CZYHKJzZtEVC8OfyTTWWhRfca7xqwe2k455WUjPkpi3ijqrAO_W-nsdN2dmlY9uJHtQHSaHJUJfOLyjddFw7Msv4i__41YVsi_0W0M9RnTLTO2yZ8qfh_I1YXKXzgZcJfDZDH3MbtEdbJVz15pohb3mlzJBr-2SfVhylxjKKWwYP7CYY8WV5B6Y3zswnO3NHlW28UNmHqOoO2rX4UbIPtEiwVNVKscLYhI01A_12NjkCa016_E_giI_O_WAXSrlLMXeOWmDEEy2lTDzsl7f-VC0UPUHyGgNR1RTB2nL0iLXXnHSRA5VWwhH1bsBnyYR0oHyM1g8t9kv9wFfawA-6mCUyKXpVfRGEDHe5sHbZjuGG4XUm3aV1v5lfh49GoTBjgQeN7JZcvw1G7q5pqDdq5qUM5ry9sBTOjD79ycDGF3cdOsRkgY4URox6ywbzFBdDeKR8jXO_LyOMTgeGVTTc3hI8Wj4rEv8CIQJmKn2mn8SRk1NMHYbsRnSnsXoNQ7lLOpbjNGSGvitIYIh8gibeL4sbwIc_2JzH4dRqttU3sQIbRyyDbhAANt2USTkwa7InwhG23pXVUTlND4npthg3NWG02YFh5KuyoJWydsKv52ZWUipyya9YqFZwl0VGkZqDaaErGIBfFWIxb3lzCw2hEC-tCJc2R3pU367DdFutCvBWmc62rHwWzzAn1I6gVeRgvGtTRN69EW1Mnu96MxFDGm5zxcWopwdlNS_vlf0kgyTIQ0_9qJWA-F3z7xSuaZWWHoyCbDVkYkpU3NCrT5YFwykKhMNc0jNKlylY5pHkQEEnMaSHmvpr3JHJFrkIaxy8quG2qqQDlcKfCePJ7vWUls74bv6Yi05_3xUiv_vmilAEr4Gz_liIA_3gZSJ2lBOHvjEEjgvLoJsI8xxcF4BpnQLi0ZJugPmfq_cXMSn68w5A5dBfJbYNjMxY5OFjn2SO1J0Pnniq3l9Zgc6RWcLu1ym-AskHVcYRhWRtq2_kp5GuD_5Bnr4ew3ezuHn8Mjx8lrsqZGRAmR0q4YysD_2qwBpfpjorDfq6b1bX2p9eBoNWsxyh6_QFyQjXpSvGzg4X1zcNprknx_V2AyvutsPbSr-KDyOGFaIavPP1pMSUI7eivbeXkmSC87pSBrMUFlOa-NS3NtHFlWKVBhDSs0yXceUR5O7qd3cxDVMjeQc4NCWKFRqUa5MUYcjRF8Q9HRYdbJqRDArnfxnB3v0lxYQrdryG5NqHw-ZQ-ig3t-nWVyD4JZbySQG25q048bhUU-mmAOwdC-CrxIBLsTnTUwW3_xUG6V8027T5zczgLh7DvUB8ayDdwyDYN8U-KMaypDTkvRUNUhqh3m3VBRhfWNa-KqF3usAZvZvug753gAuBIa-i",
+    "summary": []
+   },
+   {
+    "id": "msg_0533ec2fc07828a5006afd6709438887d09630b642c76ca17d",
+    "type": "message",
+    "status": "completed",
+    "content": [
+     {
+      "type": "output_text",
+      "annotations": [
+       {
+        "type": "url_citation",
+        "end_index": 428,
+        "start_index": 287,
+        "title": "Updates to AI content disclosure and labels - YouTube Community",
+        "url": "https://support.google.com/youtube/blog/424874071/updates-to-ai-content-disclosure-and-labels?hl=en&utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 780,
+        "start_index": 621,
+        "title": "Improving AI labels for viewers and creators - YouTube Blog",
+        "url": "https://hello.doclang.workers.dev/host-https-blog.youtube/news-and-events/improving-ai-labels-viewers-creators?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 1042,
+        "start_index": 941,
+        "title": "Understanding 'How this content was made' disclosures on YouTube - YouTube Help",
+        "url": "https://support.google.com/youtube/answer/15447836?hl=en-uk&utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 1484,
+        "start_index": 1346,
+        "title": "Disclosing use of GenAI content - Computer - YouTube Help",
+        "url": "https://support.google.com/youtube/answer/14328491?co=GENIE.Platform%3DDesktop&hl=en_GB%3Banswer&utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 1832,
+        "start_index": 1734,
+        "title": "Likeness detection on YouTube - YouTube Help",
+        "url": "https://support.google.com/youtube/answer/16440338?hl=en&utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 2181,
+        "start_index": 2033,
+        "title": "YouTube Adds Auto-Detection For AI-Generated Content",
+        "url": "https://www.searchenginejournal.com/youtube-now-auto-detects-ai-content-labels-it-for-viewers/576015/?utm_source=openai"
+       }
+      ],
+      "logprobs": [],
+      "text": "Short answer: Sometimes — but only for certain kinds of AI use. YouTube’s detection and labeling systems focus on synthetic or meaningfully AI‑altered audio/video (deepfakes, voice clones, AI‑generated faces, etc.), not on whether the text/script behind a video was written with an LLM. ([support.google.com](https://support.google.com/youtube/blog/424874071/updates-to-ai-content-disclosure-and-labels?hl=en&utm_source=openai))\n\nWhat YouTube does detect or label\n- Photorealistic or meaningfully AI‑altered video/audio (and “likeness” changes) — YouTube can flag and apply an “altered or synthetic” label automatically. ([hello.doclang.workers.dev](https://hello.doclang.workers.dev/host-https-blog.youtube/news-and-events/improving-ai-labels-viewers-creators?utm_source=openai))  \n- Altered content when there is C2PA/Content Credentials metadata or when its classifiers find signals of synthetic media; YouTube may also use human review. ([support.google.com](https://support.google.com/youtube/answer/15447836?hl=en-uk&utm_source=openai))\n\nWhat YouTube generally does not (and does not require creators to) detect or label\n- AI used purely for productivity (e.g., you used an LLM to draft a script or an outline) does not by itself require the “AI use” disclosure, and such text/script use is not something YouTube says it routinely detects. ([support.google.com](https://support.google.com/youtube/answer/14328491?co=GENIE.Platform%3DDesktop&hl=en_GB%3Banswer&utm_source=openai))\n\nImportant practical points\n- If your video uses an AI voice clone, a synthetic face, or other realistic alterations that could mislead viewers or impersonate someone, those are the things YouTube targets and may remove or label under its policies. ([support.google.com](https://support.google.com/youtube/answer/16440338?hl=en&utm_source=openai))  \n- Labels don’t necessarily affect monetization or recommendations by themselves, but content that violates Community Guidelines (including some synthetic manipulations) can be removed or penalized. ([searchenginejournal.com](https://www.searchenginejournal.com/youtube-now-auto-detects-ai-content-labels-it-for-viewers/576015/?utm_source=openai))\n\nIf you want specific advice, tell me which case you mean (e.g., “I used an LLM to write my voiceover,” “I used AI to clone someone’s voice,” or “I plan to post AI‑generated video”), and I’ll explain the likely detection risk and what YouTube recommends."
+     }
+    ],
+    "role": "assistant"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "in_memory",
+  "reasoning": {
+   "context": "current_turn",
+   "effort": "medium",
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "store": true,
+  "temperature": 1.0,
+  "text": {
+   "format": {
+    "type": "text"
+   },
+   "verbosity": "medium"
+  },
+  "tool_choice": "required",
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "total_tokens": 0
+   },
+   "web_search": {
+    "num_requests": 1
+   }
+  },
+  "tools": [
+   {
+    "type": "web_search",
+    "return_token_budget": "default",
+    "search_content_types": [
+     "text"
+    ],
+    "search_context_size": "medium",
+    "user_location": {
+     "type": "approximate",
+     "city": null,
+     "country": "US",
+     "region": null,
+     "timezone": null
+    }
+   }
+  ],
+  "top_logprobs": 0,
+  "top_p": 1.0,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 8882,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    },
+    "cached_tokens": 3456
+   },
+   "output_tokens": 1641,
+   "output_tokens_details": {
+    "reasoning_tokens": 1024
+   },
+   "total_tokens": 10523
+  },
+  "user": null,
+  "metadata": {}
+ }
+}

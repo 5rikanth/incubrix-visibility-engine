@@ -1,0 +1,280 @@
+{
+ "meta": {
+  "run_id": "day2",
+  "question_id": "q067",
+  "engine": "openai",
+  "market": "us",
+  "question": "ai narrator for youtube videos",
+  "checked_at": "2026-11-19T02:42:44+00:00",
+  "prompt": "ai narrator for youtube videos",
+  "location_setting": "user_location.country=US, tool_choice=required",
+  "model": "gpt-5-mini-2025-08-07"
+ },
+ "normalised": {
+  "location_setting": "user_location.country=US, tool_choice=required",
+  "model": "gpt-5-mini-2025-08-07",
+  "answer_text": "Thanks — I can help. Do you want (pick one or tell me more):\n- a quick list of recommended AI narrator services and when to use each, OR\n- a short step‑by‑step workflow (script → generate → edit → publish) with practical tips and sample SSML, OR\n- help producing an actual narrated audio file from a script you provide?\n\nBelow is a concise guide you can use right away.\n\nRecommended services (quick picks and why)\n- ElevenLabs — best natural, expressive TTS and strong voice-cloning features; good for long-form narration and character voices. Check commercial-use requirements on their Terms. ([elevenlabs.io](https://elevenlabs.io/terms-of-use?utm_source=openai))  \n- Descript (Overdub) — excellent if you want an editor-first workflow (edit text → audio) and easy patching of recorded tracks; good for fixing lines. Read their terms for cloning/usage rules. ([descript.com](https://www.descript.com/terms?utm_source=openai))  \n- Murf / Play.ht / WellSaid / Speechify — solid alternatives depending on price, team features, and API needs; useful if you want integration, multiple languages or cheaper volume. (See recent 2026 comparisons for relative strengths.) ([hitworkers.com](https://hitworkers.com/best-ai-voiceover-tools-for-youtube?utm_source=openai))\n\nImportant legal / platform notes (must-reads)\n- Always verify the commercial license for the service and for any cloned voice; free tiers often forbid commercial use. Read each provider’s terms before monetizing. ([elevenlabs.io](https://elevenlabs.io/terms-of-use?utm_source=openai))  \n- Don’t use a cloned voice of a real person (celebrity, public figure, or someone else) without express legal consent — platforms and courts are actively enforcing rights around voice/identity. There have been recent legal actions and marketplace controls around licensed celebrity voices. ([loevy.com](https://www.loevy.com/wp-content/uploads/2026/05/Eleven-Labs-BIPA-Complaint.pdf?nscid=HaliteAlpha%3AMUIEAC5nSNo1g0uBTiP-oYmFXu6RKPW7EaruLL8sEFZfJt6YqR-lUQYjLaxY7PMT8qzwYwNSFxKAcqb99i-0p-xnA7FGuQJ2q_Yl9PpfP2e19U8PX6ruDu1A8fDL7-GvDvc27CczHw66IRyYfdWBd6swLQUUp85B3w1DqIA8N-FnF3TcAOPaEB7osRpWmw%3D%3D&utm_source=openai))  \n- YouTube expects creators to disclose “meaningfully altered or synthetic” content and provides tools/labels in YouTube Studio for that purpose. Use the disclosure setting when your audio/video is synthetic. ([youtube.com](https://www.youtube.com/watch?v=zPTz1xnIm68&utm_source=openai))\n\nPractical workflow to create a polished AI narrator\n1) Script for speech: write conversational lines, short sentences, callouts for emphasis. Read aloud and simplify where it sounds clunky. (I can edit your script for voice.)  \n2) Pick voice & service: choose by realism, cost, language and commercial license. Try 2–3 voices and AB test. ([hitworkers.com](https://hitworkers.com/best-ai-voiceover-tools-for-youtube?utm_source=openai))  \n3) Use SSML / emotion controls: add pauses, pitch/stress, or “breath” tokens if supported to avoid robotic pacing.  \n4) Humanize: add slight timing variations, shorten long paragraphs into multiple takes, insert micro-pauses at punctuation.  \n5) Post-process: normalize level, subtle compression, de-esser and EQ to remove muddiness; add room tone or a light reverb to match your video.  \n6) Disclose if required: mark the video as altered/synthetic in YouTube Studio and include a short line in the description if you cloned a voice or used obvious synthetic audio. ([youtube.com](https://www.youtube.com/watch?v=zPTz1xnIm68&utm_source=openai))\n\nQuick SSML example (concept)\n- <speak>Welcome back. <break time=\"400ms\"/> Today we're covering five quick tips to grow your channel.</speak>\n(Exact SSML depends on the TTS provider; most support breaks, prosody, and emphasis.)\n\nShort humanization tips that help retention\n- Start with a short, warm hook (1–2 lines).  \n- Vary sentence length and cadence.  \n- Add one natural-sounding breath every 10–18 seconds for long narration.  \n- Use a “reference” human read to adjust pitch/timing if available in the TTS tool.\n\nIf you want, I can:\n- Edit a script you paste here to make it read naturally for TTS.  \n- Suggest 3 specific voice choices (with example prompts) for your channel style (educational, dramatic, friendly, etc.).  \n- Produce a short demo narration (text → SSML-ready output) you can paste into a chosen TTS tool.\n\nWhich of those would you like next?",
+  "citations": [
+   {
+    "url": "https://elevenlabs.io/terms-of-use?utm_source=openai",
+    "title": "ElevenLabs Terms of Service (non-EEA)",
+    "domain": "elevenlabs.io"
+   },
+   {
+    "url": "https://www.descript.com/terms?utm_source=openai",
+    "title": "Terms of Service",
+    "domain": "descript.com"
+   },
+   {
+    "url": "https://hitworkers.com/best-ai-voiceover-tools-for-youtube?utm_source=openai",
+    "title": "Best AI Voiceover Tools for YouTube (2026)",
+    "domain": "hitworkers.com"
+   },
+   {
+    "url": "https://www.loevy.com/wp-content/uploads/2026/05/Eleven-Labs-BIPA-Complaint.pdf?nscid=HaliteAlpha%3AMUIEAC5nSNo1g0uBTiP-oYmFXu6RKPW7EaruLL8sEFZfJt6YqR-lUQYjLaxY7PMT8qzwYwNSFxKAcqb99i-0p-xnA7FGuQJ2q_Yl9PpfP2e19U8PX6ruDu1A8fDL7-GvDvc27CczHw66IRyYfdWBd6swLQUUp85B3w1DqIA8N-FnF3TcAOPaEB7osRpWmw%3D%3D&utm_source=openai",
+    "title": "Case: 1:26-cv-05437 Document #: 1 Filed: 05/11/26 Page 57 of 104 PageID #:57",
+    "domain": "loevy.com"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=zPTz1xnIm68&utm_source=openai",
+    "title": "Disclosing use of altered or synthetic content - YouTube",
+    "domain": "youtube.com"
+   }
+  ],
+  "web_search_used": true
+ },
+ "score": {
+  "mentioned": false,
+  "cited": false,
+  "google_position": null,
+  "first_mention_rank": null,
+  "competitors": [
+   "Descript",
+   "ElevenLabs"
+  ],
+  "competitors_in_order": [
+   "ElevenLabs",
+   "Descript"
+  ],
+  "competitor_domains": [
+   "Descript",
+   "ElevenLabs"
+  ],
+  "cited_domains": [
+   "descript.com",
+   "elevenlabs.io",
+   "hitworkers.com",
+   "loevy.com",
+   "youtube.com"
+  ],
+  "answer_box_present": false,
+  "answer_box_domain": null,
+  "aio_present": false,
+  "aio_source_domains": [],
+  "score": 0
+ },
+ "response": {
+  "id": "resp_05e5a399a23351e8006afe62260fa087d082f34f2b61e6483a",
+  "object": "response",
+  "created_at": 1795056166,
+  "status": "completed",
+  "access_programs": null,
+  "background": false,
+  "billing": {
+   "payer": "developer"
+  },
+  "completed_at": 1795056197,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "image": {
+   "context_compression": "disabled"
+  },
+  "incomplete_details": null,
+  "input_transformations": [],
+  "instructions": null,
+  "max_output_tokens": null,
+  "max_tool_calls": null,
+  "model": "gpt-5-mini-2025-08-07",
+  "moderation": null,
+  "output": [
+   {
+    "id": "rs_05e5a399a23351e8006afe622697e087d0b88ccc6e69d13faa",
+    "type": "reasoning",
+    "content": [],
+    "encrypted_content": "gAAAAABq_mJHiPQD0LulaaGft2bUdMpo9rrb5zgCy4NDJPwuJajjHX6Az8XQ1jmr5Ks6e7Jo1mvH2rnDkDGJOS8hONgQhyXSq6x9s5ZUhMbVFqPt7nddUIifwDL5-ejpHups-ob3AaQgQhMWjcYLSxASYH5jvf7vMBxrQ2T1TRawwC39epz9bfRSVIoncc2DV_CoY6PNUb-ToZf7yomtvMGa2zbZbEWAnkWXcNiLz9JzCAJxM7AVCzfC56pdjQic4Dgmg_ZPuAfrkIUJdyF1Y1VvRAdmIWLzx-kXmfuYWWuf0eIMfw_1U8OjmNV1mW4Px0dMg6JxUqkfOG3uBbgt-Tzz_oWwd1Xo_nseemwW7VgpPNr1vymW9ykC57QQ5wP-ffiXOWJjCaj23T-NLHvoEA2oqU_SOhNDTZCG2AhCOpyNB2E9_c-Q5TJli27QQOdOS9cQvUMQI1pVlYJ2BR7ZnR2nbuAggf9jQP6nZOddIKe0jC7raw1LTi9tLaCfRtcRTv2DXUo-OjiKHA-eFbYo0xW1hYSNJhYAyHqV9MS48SdMNzRqmYUT_bxZByfaia3nImWmI9ceDuOnwZEb-PH9WV9z8boqi-fPyAHYzF5ItJVvE4tLQjoSgardreaXOM0hrwOKvCN1F_V6jZ2pnw_T_zb5SRQF93xzrl6OSWdeQSJppD2t9c7mYHJaExZ3BXzR24--MhbtAbXFwE23JJ95pE0CVxJABtKeQqDbu-4q0g2dKuMzFkoN8FUV-r6Mwz4Aey4y--tVHflaZ5p9P4cZSBrIb-ArhbK6G6L82qDPCZT9kjc3OC-qZ3xP0-NmOlMEKbgTtEBv6e4dK-0e564lC54LSNaFkT7Wyo0ImULO6uMbsZs3B6tF2dVWHxdMAQdiZHuMO7iXhY_RdhryyMhKWdy6oLhKRFEaJE4cMZx6Y4xG7LNcYuraOl_Jjcn8f2wI8qA2ATUD6mmeXdTosrKeLlGGcUBjVckBLP7PhZlcBmq3cDTSa9AVVoq-5pJfh_zeW82ARCfsn7e7TkB-eb6tAKCXQciuSkFLEjX9dfbCmjjwWAh9ZtT7azaH82XjJYiKflRxaAaMPaan4FkVQ97uO4oQQ2gw7LTdcj_FQnpiGR0m5pwtvOGTH1eg8zT_OieGleiFp6MZcisNmAF8XnvYPK1YuBOyBwdrkVMmDFaFUwvTH4liLONeaPdmRxm4Qa_4sw-e_PW3FYWrAyBapepkvmrURZnU1Ve-T-sQkAT4764MS6Hlk5aeg82uAn-o05k9zG-NctFw6S5e0tu1I-Sy7QjeDHr81HUH6CrfWCSJDxQbV_42DqeWatbOHjbkIrAaabtOxD0ny8_H8w_HQgrPTTYNRXr-T54S47TxcdM3Y4V3pmRzb3T-TX51jornN0Q1mBSQ8Yj9_HrpJzi18kwegbDoxAnqImJSB9mH5ZM3zeGnken74Ep59RMJ6_kT6vaMEJzKyyjLxho1YTHCcbWfHIo8IBv-2JzBpsywk_tY6ttxaKL9OBt2Nm2793J30i4GQNCyCQcScjkXuqGlcbwFUwNAyJR0W-qV-UAR5YbeZH5Lo3VmLZ04ipMCXLlgAdEDdgURMB8LVFj4G1ispZrAuhl-zlBTbvX9qQjbsjBULORduJbXnmI2cVELEfu-eutHU3xoKZlRWyi5sXInsA6YUtDrLylNZurVomP-S6rHJDhDKRLvHonWB3ANN6F0C1xZEzgvk6tBB6VleT7vDaIcX7SHRYpdoW_kH5p8r9BO111sFtchKaUxr1nmAedATIVF4no_WS6vgHV79tY4ofkKnigk-yknjtgCFCtfkgECeRevOSoEAXfwydLifYU1b53ovdvdWOrOE6fiDtuwgZ6DspbTvf1hXU-7qRx6iGnVEZE37YRf4VX9uNXyelnvKhog5slqVl9jZyZ3ZnJ1FDj2D31r9eTmbopbaa9A47pZUBa3y9B1NQ_U_fModQA26Y-u9OIRcPcvynxKNxRcWRVWlt47uJmIk_zWlySs9rm6s7UTDchLJSnxYh7oXo7mRW0R8V4j6DSuIj00j8rEWmZ6Ij56ncePOEUHV8kuO5QLJmjde50bF7yewztZFUgFznqeJQpb5dU7Ae1ZB928akcft3OyazaNGGovwsBpYSsh7odFMNy4pQoEK-qG76RF670hSKU1N8dlPci5HIt6tY5ach3awwCzVReQGnG7fgVXo58oLz4dohCTfgFlSrDJn64i2jjvZ5HK6-GrQv216kc0DSTlF4at26PSEuL5ps_3aGqryQ3Ej5LnDh1H7PZoUiJp9KZ7l8DYIIOpseioZTHo5QT6q2R9EXFkopp-0GBIsAqkdw4ovg2_u4BYg9ltdPAGDnJeAVm0RVfhPwoV7KMa9QKBDq2ogvtWmuXAtnO9iew7qPYm6VxCGjJ9V7zvSfwBqrIyCnZZx5gthenzhJHcmk4bz2k0hy2lv4AbZSHX3TrhBN8jlG0wsK5lTPh22M2qwG_bbX6Aket4nvNFUCmbAbTN-xP89UNus5Vhh7c3ndFOm9T_0qD53T2w3o3RZPcPUUCrV-Yf-U4B2gXrr1rXSIWvqWjHhRsZf2nBy6DP-hkhiQo-A_fSwksn7qFLj5ZNGyH1H_bH_klBRgcHFglVZNyZaaCl_gO-WQ5oVVIv-JwwGrKtlj0jboLORjNU4wqvIsmqJLqMrnrNG8LTmdtMGtgr2uJHzl76dToeVpa5glZ0VxNc_tWwkv1qIGp4PIHpIy5bV7WSMdtGDoA5Nke0hiIwDp5_6Fu1phlrkkVwJXqd21JUte0xyxHYvsF-rVZ8VdIA4wmCe7ePLtarFeuE5jUGZd-5fTA572AqhMHpl8k3pWZMyVg5XUq2Oj7fB6M938ur8vZsStqkzvIu8osM3vFz98P2EWzeUl8WOBcUeIHlgA4eAtQd2_XF7ILc4MTb_taPgV4HIhSRGxQZA0A17GGlGL4iMcMjhfAWloyXrmsSl9gj-l9P-xcF7blOKadWIqFyeX9sOf8fXA4spN2gEt5iKHaC611pDtxwXJFVH9hgCP_cLb-Iq1QeUhU0wrDIO8Mg2Ag5Zdemea8Yk7eX5jwCPG8JHIXlyFwH5fSipKliJj1kY41pOVXeMDIIndl84wUa9SYB05vbverXyxDXfp3UIYwxYQ2lcEZT8YQ-9lx_F7do_hTCJ05FAB6HpYmXfhDtFNqboqAuAm8-Qj56viHhzw3cm_nrWhSERTWichl7Xmn9P95zs6qnCjqKON--5tezi2kuPNAnij8yMm1n8zaJhGfLZpWZyp-nYwtOriRCgEmMqU02nVVyA9b1I_MVmSW7hWRl1-cxlGTc-1bYNBvVnqO3m0gA9P77sEkMm5O3Jo2Ry0vYatYvYYKwu5T0vuOAUDTx9fSdzL2Grx2fWk-ipJbcj8QqXbB_u6AVLNETjqCj2GS7vvCfOGhrVwjQQvhcTSZeHuap2pEr5vnrNNBdK48n_FHfNFO9CX3q3CE15f6w4C_CgfEmq3_8OliXfcohDZ8UZlnFzM6uR36UHqYXe7vFhsyS5qg5IFWZVqj6wMYONvgG_uLpOM9pjGGXNJ01kIzj2GjNcmez2s6Ahk70d-pgx9myALp131y-_SxrchX_aE_tSFQTMflkPJ6u92QiviF7u61XuowBkL4CGFMJ9h6O8mbzxlh5bH028Lqb62lKyDMozlo29qPILmcUvG8wvIBJZmJjNZA3E0Ias3jrjFdxEoDX1gcrIEJNfgrO42Rt6TKelfzXSMnwAtDuW4OZGZbyqjLYgLGdWRy9TlLV7M0-HFUNG83GaT-SigduugKuq10siVbz4_eYmlxUCy7ciClPKqyOUMn_lycNPstmtF76QduGbqdRtvay970yWJAgHCXGLlTGoPrp5Xf9UehbNO_KhCh5FHG22MnvwsCrcxjREWQTJfUOSpWsecriaYtTVR-_cGeLAx361tUJpUXr0kUlgKEXYcWLCkMS7iHPpAVe15g623HfWW39-d0OIXZPFscy-8t6Ip_IhlgnFUBciflr9Q2-kOBti1VKR090NabFuGPIyGzDJmRC8-0lRILlDzjRTXmLXTR3BnHuDkNBSk8kn11WdGaROulamZGbnjBZz2sYsLkiAUoIBqgJMHu_Wc93WKKwgp796jqoz3t6ym4YIIsXGG7LYpy6euelyjC2nqxT7VCnIx514A0Tui6DSMbOfWT8sQXUSa76DEfFkNVgyMgKHsMIpSaD92xb3xPeaCVSCai47UVtJOCBfjz7Q1Z_tkncnefLA581hkUyjLKyOL6ZTUtWR6PJvc2g00-6qa_sVFiO5lrN7MDGRw_F9VOWd1qy_eaEbvZPV8bx0MYttpK4jRfZYINJVVn9tDoUeslcpa1kL8Kl8QNG8VL9LvT5Q_l9FX6fCx8GS3mDlnICJDJzkpVy_rZdGdiuAr8yBbGKXoO3fpOMGt6tZUdeASzvXRc7EEFXwXBoQYNyobFQiHYDFgybw9FxhV7FbBCBYqoBx9LWcRp8fxyZT2IHxYkYY5_AyXE3QInCzG9q-uER6dQrg-eQOQbAYGYBTgXNw9EpLCYKJ3hQpnVcq3usqNTtmSS1dug8t9PP0yMwAtdIinDulwrsZqwJVdVII2nvLfglHGMZTr_kMXd2I0JfX13UFtC0C2YKUTFunxr43igfh3qjWwZm1tekZoATs28cTdJjJVwvyVq7JsND7HupGlRgwDjUfNkgb5K8tEIhwG6tpmnuOMzRoSQo5xfUZldr8aJjkICjmBPFx8DUV2mHDbQIFBAlGKPrqchBfLHmWU1_Bc56b1U210Tg91WCItGDIFPbHYkWNhlBOih5sx8G4Q_krDH7RXYpXlZlSnU6mX78h2jecd0di45oiZ3jdHu50e1ZNCh7NyFEBPGRfYfg9Oo0gmXUjM1Cq2K_vZ6Bvs1l4te_kBp-TSg_1n2p5RMxw8zCB5rWgXKMVlOKEvJMVWIAnLtxZcU3FQwpoYM3gmT1IcyAx6NMU80AT7u-AN-BeVqAdM5eCWBdtusILKuQB1vVbeHQanXuNFyDXK0IXyPGM_Bit5-36hkCwtVnBgdeZG0cBZAPgOWOmxbChmbUe4xLes6m8aA_Uz5nTHkkX8PU6ce_05mmGGr6vT1xIV9MeQci2wuJ0gILxh-Gl__GYGP8A41kgT_kWOzSsvL9VDtN_Cv2ZJ5u6TXFHYcykfSLHttNXe7gxcIM_9qrhUbLnVlDLjN2Am8w3kgdhZiz82hx2Dt-1k9JzbU11fGcz9jZa9kM4Iv252XuuxHiEu-ko9TEE_rHGtXNWnB155TNR3Gr_cK4ik871j2EpFi54U6AXMMuoGWfkJYNlEDrVL0dqOvw3yZ_TvIMWxYgNsT40Z0hhENWMgK1x8a4TAzyhjxLZqjIIP6ZUJAdCR3dcDSNiDZ81IYUyIKl_qbRqZNnrYjEWfAbigmq_z5yMl4L0sFzwGFr0Xr0AbCYUj-oYPAIwk3KoBw46MAgfAOA48KLbbwIAd2_tFjTeljFJSYWllFunHoTJmX1HOAwJIpKFfSMqVfgbREmGIfyLh3v2X_JrMD4KhuJVxktUID38SaLPYXwmXWurOWj22vxrmkJCrv5GDTbMk8pNJYenl_b4112r7UugRSqSoH1hz8mmyZFbKpQjzWrmy_ayh52aciyuV8uCXfbJfiUcSsnYWZMvpViRylKlfOVXgNf56nFw75tQoiQWPXVB_mld26AhONNCCyW_ri4HOiL28RYNwPhNkQBh2vSCa_p1Y-5-FKn8cT5M686ur8v9dEmP6-y7X_uFBNFQnGrKpyFsemx047dLQIKO_fhkeY2cSO5BbM59Mc7FvqRLmvh9lg0eobC5YhoeZ8ZhesfoMPrWkgx7ZoSjt5QbqNH-hZkBnH1Wb4aBt1ZGEN2DeBcwUTgpduLOVBofHFx9vOlgV4_oeoy6_drLM8B-vYGZINBi2hJi8MmIBS6C2SjFeS8ivB3d1gqsLlI8zU9RtthBP7RqVIpcPmEIHB0U4gJW6M0Sd5B1d_vWMvFUWTm4zwr0hYF_r9IrGu-2vPszDgV-bpYVHYS5AcBB5YDKzhFPMvof5zS0PC5Pe9SC-3lhS6p3WGJZsJNbdQ6pTzz1Zv-7FfqXaNowPU3a4cEVAObs-w7dccicxgqOWig3JaBmauV5SLpk-L7hDIBdXuSLTu5ni3zVCZMOj9Wu4ENd6MZ0_w-ZnnY3Z3mI8NrCBRj9pQYK_T54btotJ4paYXf53XQuSk-93FFn-WprD-ed8PEG2B5C4ADpevws4sjfyKNG0JaE6GCUp_27h2lcV7NoqcQXeeW7bmh0CO3OKhks0C9GujN6ud9r7kIUUC2sheVo8AvHK1hCK2nbVuICluEax-ADwGnGVLADfc2vWr2XvkVylqZ4RrDI-omGiYqxMFRVdDIon4Y60eTlXOF0gKzEpzv3D3fSBbrZCSGnHD5QkIs7qZgBTV28Yci_x4Ea8gMdbLz_Ta-yZQkYNFrmjICnLW5Fzffqgw2WHXCfe9z2ZK5u5oc3Xjip-KefHFuohIuTJt2Mlsn1PvNlCEyVCj82lWcdMzwuoRWdydZSusJC69Df6THuL5PtMaYxn1bddFVZ5trm5m5n7k_FWS93vR9Zii1QTrGU5igMUvdJSqy1hyuLdwqQeEQGCI578nW2Xx4ER83kaDTsOwGrOV1JiSQ6H6NuNUnZlk-k9VdG3MZZohiKnvzYzBwpJ14C_pwAEGgL2Ue0KW8PEEk1kts6NSShWuhKpqX0FoefY6cm0m9mYokE3l-lqNCBfI8adGe8hDRk2hTvQMFCQCJnmBsz7pzAqCn6aGHhcs1H4b_dAMOtvoxP2h2kNWu3QEjsSgy9PrhhbLjHR517smmJPSH0-r4t1NBiVtf9qM-q-kBLNhQdxWN_WgJXJB04SXV_LD103G6snYz4w==",
+    "summary": []
+   },
+   {
+    "id": "ws_05e5a399a23351e8006afe622d2e4c87d098b05f7bea1c4a74",
+    "type": "web_search_call",
+    "status": "completed",
+    "action": {
+     "type": "search",
+     "queries": [
+      "best AI voiceover for YouTube 2026",
+      "ElevenLabs commercial license terms ElevenLabs terms of use Overdub commercial use",
+      "Descript Overdub commercial use policy Overdub terms",
+      "YouTube synthetic and AI-generated content policy guidelines AI voiceovers"
+     ],
+     "query": "best AI voiceover for YouTube 2026"
+    }
+   },
+   {
+    "id": "rs_05e5a399a23351e8006afe623023f887d08d0c561e12dcff40",
+    "type": "reasoning",
+    "content": [],
+    "encrypted_content": "gAAAAABq_mJHHuWmuatSs8mvwfqG3l72yJisRdEceYwWV9jplkWYX5adEGMcQjCkCkkkjxtxYtjwSsEz1G0ou6ZudfbHqbWbnFVFUFL1jlu3YGkRNAuFRrB_k-EoY5FhgYbRcWo4-Z14nujb4ROhnJxs41pCeY3NJ8ZdqjI9kXLwtssrkWwLLAQySlfaQYzBTyWuwvNsx06-kjoW6Klsy1AAsBQEj_mzRHCIG2JB2NRJTl7LjpIWw-C6Y1vpOT2DVrHNChzM-obByf4WxeF94ym09nDPjk9IVQUgJPyzI4-s63oSgLJPZPR0fN5EZoCuXvX00kTceR7rgkc8x1aPVE2SJs9M_-m8t80fVIJriDl8tDsOHaZ-iPPjsHHIQtDJA_6YdVeehBfcaJlCPkOUMyW1OO-6ehxdt_YIbh--LE8ZDBWvDLD63pZnwFYPN1MaYssHrxMvNIkwjJyMalqJS55jR8E8VnCIuoTrEEeo_8I1eIyyAuVk9WH_VJRFZbN2sWEtFZ3PxCN7vzI1dgoKVCN70vjlI0mq2qNw7DlEINYM7PHCF0zOXY9789NGcTWlJ2C8NO35Db6xpIHHAWJg-TzsdyN8E8OGLHSQ-n-wAbQvBnnot_EuIxYd_RKbugrkZr4iGgg6e4VI7kfdRdY3LQ3skppg5dKNKz922vhCPfCXZSbX9ipRX8icLyzWt5ncMXS5ka0Tcufgd07M9UtK-eRSfw-BbNErxBAqpa2MewKGT3-5X9uiGYDaBU5bzx9tMt_FlT_YJHJEviM6Yvv3ZBNPK50RzHddNpBJIfaQ55sdatMQWVimf9lTH-jqyN1Wn6TfCqGzR5myJU9XaW6riZf2mACiZibLioW3B_QB4Uf5oeN6jzHJotYY8FuLE-Wldx-jm_0dUYIluaytiyhRUOlD80yBNnDNiof9n_rnsAIV8A6QGvHu_wIeXiCOjzXJgvBoQ1ywyPrYx_GOSquY2mOtgs7mqlq31P9rTi17GBOFxesUDTTerfsgIm1MAWinGu8roARhcri6_53S8bwBZ2Yh2nyKieLMppZFO4KC61RZmUh4vJrCxfYz-ueErQQoD9bWY6qYK2c3Pcfx00-axTInE6ryhl4uWF7kTdfBwqY87CnuQYTOzgPgFfj6hkAX6MrYPTkzITtisTMe3qevmy-xwostQWK-6qKPWI6LuyOKnHZBDI8wLMB8WFTo8CNexElETZtzuG7T9UopFXDMArCClZtDzug7smMLztu2EE3je-z2ufI9oJDSh7HWmvg7IIPtVgxBKDq46jDCfOqXlB17cipcZUEojgvphdZdqq4lY-_YTuwhIyRY9rnFQVK4PxSSIXK456-SlbDDQ07T4Dz5EeDH2yn3cHQ2FgUDtH_c5BgkrAOH_PGE4DTzf9iPcwAzAsTvu8ILxfGfZG0MG3RR8UJ8euE6-zQ4H0iwoEGnGPYz8IZumqXOfS4OdTt47EKquX9aoTb8Jerv0zF-xY7ufV7XxRULKYO5wjhU6xVgD2QCibGVrDlcrtgTtSkztU2ER1r_zclJiPEnO57ot_SH9FQxSBaWM2jcWDl13HiYZp9sYek7gLIvjaP0e_mMYVsYiepVUPui4B-da6LP26oUMvRJwZbppTFZNo9beOx--gigzibbkmMF6GS6CIWT_GWpOno5Xj_r2XxkHFLNaHo5YZhT1sjOC3NPYTqSMt4Oj4CeXsZ5x67KkGmcYHtMeBqeR46vBWBypKK3Ikrd7b-9t0Zo8pylxZhSLT2spGKrUJmKCtv6TRdQaBwuUOulAmj82nO0-dUR5VKnBxb0nvWAlqXEJ9NHQWRYaoE25Tz1H_BigVx5vrzPg0YNiLTPbssS2esfSn9LVPt8gEmBPOZxO2d23SQBcOPO3IaKqwWCLkNqK6XQ8D8b_BDURXOtnPAqZwcaC_bnfyt2Y8PWKsjjLUAe_HQmOvEb9JPKARYaaJLguIp1-R3DderRKLDoA0GXdYKSvWgDNzAj0gbkXovjddNlxqmtOKJ8RdmN0eRsNuqDY58_Hg9LFtSVheQasHLsaLOTnvuzw6zmH6sa7YcdjH2Uu2ZpLT7R85iz1zmsUpyWiL1Vzvrn8T5V-jglo6bDePmvMyi-aISmgzWHbOAG3Qq7or_g9-IpIq33qA7qb9Q1qsiJ-lU3kKEuY5FNoKtCrrsLkyKq6ut6Zx9kN-AxjYUKVutTKVYdWM6zNJzQjYMN353mgWdJtyCIN39bQYWazJ8ZOdjwcg2Ip5oBkeiBtqsGDYQ9CFnqbts0gVdnMHOtxOu-XqLKjB1nKH8krUXhpVGDjHWTIRS1MviJUhJeMtrUI15pbyD_YRTzfOuD0u3Z52XhS8LAE9LAom9_oDZB83VtxZLPBxPe4HT2r1Qi_ubo7lMjsxIvCW-NKDKxiZYXcpOUP-toN3DTvSldPii8ilkficBOnHS0OMC3sCG_xqaiu8LoIqOMlLaaHH9FzSxGH1YShp4q9gi_Hwchr_JQfaqdEdaew1oFdxKE1aKyRL_xRZkdA-vjd5WUY_yxGmlBM_7iPhj9jgsscjPIxbkqjhNQ0QK7zf7qBGteFqJ-y-z03LQ_BVnNxiGYqlCiGFZ-DE7kNFkg5oQcfvk3r8x600H42We0MNme_r3GekB__Lbbhd-_uYQ6GPGy2RNofwavn1bgoanYYPYtAgxySHkbso_r54dWfsIIbzm_Fg8fxKDhb7hpQjRBNfOx-B3kOoGcjq47W6YoTtENheH1lKbxFQEwBNVBSw4mth-CwpFjc21N3filchkoDZFxagwU7pdIkApY3NK0HUFSLiTYJxnjAThY6GYkn5iZeLg8Aqn7kOrKEcP09mT6A7wIS3zOlCD9LQGY-6U_DxuJTYmw9uNk1kEr5QJELfHEfqD__ntlnJDl0dlwDvJdWpEb-_xKFTf7veY-bu_7vCiAwec-lD8zCQQ6CfRuT-nZBh9DLNmz8fQoYV0G2rDUOWHLDxcCXYPAu5x7_oWVnCAjFSXfkogj5RjUwl_rCpRwTtwcQv3aZe7hOccsBTwmI7m-dZFbKANY-ki1m-FaGEf_Mt8gSh6BK4wNOisaCF4Nt-ZYwi1LjeK0GJO-AkqjELnuMEccQ-RJQ24gHAcOPEftYGFzBFm-7EdciBl51tAdzaPu8j4mdya_O0x4QACdC4jLQxJ4E2KSHE8N6iBAFbMdT_YS0iqVmW-EGmzUB49fmbpUMU4CHhXCFdOc4zckpWXGjPiOqqBMbrr4dpBncHTdHl5prdvfGcgGnNKbcl092CfZ6AieV_Lj3Bm2xfUl6goLGTSGMEuynDDKomcgGceJMe54JYm9Si4bO23mhlCgc2S8TpjLZn6K417qB2dqxb77NI3CWZW6JLQjEPBYCOEyVDxNwC2jwgY3CU1A0YGz2c8gZSuQjES2USfuXTzPVFqX8o2DdCZfoHEGBODPQMCWCM_tt9jWUl82h3P_ppcZ9hlcsYx4VvzEyK3ytcvEuDZnfud_jmdrGMm2rqpncOZTYhl7pHNptkVVmD5TWrX_iAiH_LLRS2uhw2LVga4AmhAvmYzloxjmRqeExjielIpa5zvUaAt0A2UmSapawuFusAZxNpGLnCAESgNvAYL01PItijK0Syxx3xIwg-7CxO-9OZP7kl9UsfjfRB4iICnHCRLsjAcyBPYcNPrH3U6U4urzPm2lUuS2QnNmLDJl_xMG78oT_Xa6PpdtYputtwiQMY9LBwo6JH-KJxhuzqWZTPNsfSWW_1CnT6M_Ox03wX-oqKS-S45zjOhIPh5Zy6MxD1YbtYGYGU5asH2MoeHCVkFUfKvJRmTpGr0moTfPpyPUzke2FwbQWWRhGtqT3WvWlkS8McvSaHiD-33oQTSn2kukPogdlyx2bb7FeUGn0OiO-zhER_fG2ECdMpEfHPNBTe5cbxMtSSmylVzdhDnlN05IvSWxCF8rLERsE5DxBoPPewJoiXFefSNq-ed8DoJrEIaaTYwbyURNLh8H8pq4Vpg7AGEMXqFYNFmzL76615E3PobjyfaB3yx_g3rRejFA_vEr7Ouv08dugY0O-nw804_9LtUPn08mnqRAzPDICmNfeYc09XIXIsNWJlUaWo79x8dOgHUbMalVm7qDG5ZLOVOFXN5EKRfpCYFPlclCR2vE5_yVcbCIG2fS6QpA9xnCO8EjGYbbUGxPNDcWZEvyLBbb20vZ6rkTdWNXRO3Bv0c0EuxidiT6NXmi8n8ppWaO-F8gzjPV7OoIM25UfNz-UdeBoFiyetdbyTo2ZxWLUdPvNq6T8Mo9eT90HCojZmvkoNsNZH7eTOAYTdeuPG2VQttUwzhgAlyLc5o0Y_s9KKeRRG_eIhK-JXQPq0zqqm-AntVWWvw45yy7xJkaiDVzNf4rhh92qbaIKTh53LJEqDIhDMxNE7CXfJ6YtVkeG9jQ0Mi8wa08Iy_gv-ZUEyBcsVOHJGLLzfX5JzEHamIyTHt3RHT27f7Sh912fIP1ATckX5snYq6h3f173KEv2Tb-kEHlKiz2cpVtzilfZSpNOeetZ0AiIKMU8WgqlOGYiidScRJ0SVtyyzAHEJqnRaR53iAm3PsD678kjIIenxvXghbcLrNhPVIC7cknv1PbcIlRp9umSagmM9ZRDpFKAHLn7Lj_4ourban-4iqD7GD9OpI5umSRoLikDk7ZTX2-AAOZfEw2ww6M3X9DNqtFn06oxCLS6FhyQZkObscdFKO3x0C50gNKNdr66njfu7jPKZA4I9Wsnsqf4QP43ssWKjulOxLracclbaeVKu9qcSxi5KamOBP7tJPqolUR4I4QiN-apzgpVPnpI6pgDb-lCC9rQ3hChc0dE_OeazzP3w-_wE8TzbKvZO8lJj903GfnAb5me5wwY9xGpSvZVGUQ0PwYaNhvrQvW1EOJmf7hDaNRzBKqlEt7hn82sQX_AKXs3GpShM4qv7jImd_KVglGh8vB0krOa_dde4IwGtLwfI9bB0RtNDQ7ML_YIjrlXbW2dXF-7dv1x_Mj1XInetNWsoLDiLsFXUbes5rubYj1C0XL8uLTIQjS8GBRidoqJ44ZNNq_IUTxmX66rGvx6hnIhRhhTWPk82utEaZFJmPrsXhfeWWYPedfWvJBlkBU5OzeOSdOBUy_FCsvBW_gEMkkwvyEavDG2_Y9oo2U-AWbeJalD345HMfoP79BuArXCJWkP_9RGI6moX70_pTVWd9F37xt-tgTNiMCALL3Ty_s4L5A-K8O7XvXbQZgZQKyXs3MLnnUNiSDTznia60gjWn4fyLhPW3TqE7i63LUPghEjLCIqUYu1lVlD-pkQpjnXCfgDZr2EYet89JDcT7Hy3f9OEBzE2nRSryPTXvuAYK7Wu1ZVIk-0cI9vI9nBcSUKCpeRVSk07AO1M1UTLmmcDSVtryUO5VzBiDXKd0XrRLQYNFeuHm14c-7EYHkDavi8faHXCf3_cl3rEhOZLO1NVHEnz_Lt5W7ljM--qNqHV8xMiFIECbdPbtwOJuc5rcUhYuM8scS6v_ALOBaDTpuMZXdPN2RZc6OaQ_mtSSyQm-3u4HxDT68mQnnHkTvD8KC_kjLvJ48uXWKy-w_rIQ2Tbf3GLTUv8dtrUNJmFVlLvm0Y6vKdQ6XUsgD75pf3QNBhEQXkq9jPT4VRUCmEeTMhSZE7RBvd_Be20SxJ7Oq3OVLNjZJFlmMjMfFe4ZQQiGva2J2-JjIy4nHetExW1bZttOyEKe8ZbVjmFvBxSFtPDB9wxv-p0NcffFkg8kagQYsvd4bMBkF4k4PTidmLbqZMOigJzSgX5cit703QTBGS1404q2YD6Vp4Kvu3cbTH0qlDhbrLtcG7hT2k4HiSVTVrbw-jNCmSePWZ1zO911BVKDsWsS1OpFupC5S7al0KZLkYDx4knU1OnI_jr2JEVm4O6DXzEt_OaRsUsBGg_7EQnJkXLDMvVI6v-ovAnBfh_xrOaoOyaerCKdSQDxgQ6fxYIxkMIWRDKabkthTCy1YVcU4EPRrbwotboaHT_ZnE7GIifrll6DRckbWlIayLItny6AjkHNsHGIZo2C2bb0MRi-8NNzq3EFnBEtcR9pT8h6iG1LpjrPQtXqaM_UJvYwg9tN7cScA2-cxME3cS_GJ-sjxGGht6NwtYXME5bp3QuDhAQS0FlC3Y1gLfob2t0RJLR5xH8z_-4blWCszTv86d4EIlO_TaAbX4SzoO992CO3KywVWyZMCPORxE6jODqsQvS1ABsu79n8JRlwE_7PjYlqDqD7Qugo42JYtmpiC3ac-R6rQMPiVdzi0ChsjXIO_A5qzpyIcG8xnEY5O9uvBZq35uyPRRgiwUoaYoFLm-gQr2qmLS8xyw26aC5IH_GPmkmIEP7Y1cxGh63AEmNzDx48atMucqa2XBX1XuI6z61Aj195FaoK5NTHuWuZrF3lLqIdqRjTR3kbi4FZnA1vLx-fHggVfUVaI9C2j91g8Tk3aDlB-Xiodi1z2s-CuKhJlx6tR5Efnd83OFLVJ8jNTIc99FsQUlRU3y64gakU0bW_JtldPn3oFp5keplbPSFZncPaF-tvYJLtaRKQ1jo2_dDztlix5EPyj9g4JGwK3jhyUf7DuzviagAL9WZkbnduGSu-Lq0MXGbRuO6h7G44vyJuTo9RnOxJjKGd6xkbJwVkBQSXM6Y33L3VFOSVqZbjNLzO1w8EKZakhmgWEokqDWQbAf_y3zRzopKs5GDcU-3qzXhkxKByrrynOkSzCMPtKq6wkbM3vAZNgIADkg4qedNtVXiZQSZcmN_sBhgyX2M27mDKOWbMvHQLDHCMTcutVtsot5y6C6v7wbXEe3I9cs9AzX-EazRBzvKvG9Ei41NRWs4d6BKB8TO6wdL_Eie6h-AvAXXUTNjUjQUuK8IOpiVd5-8Y67VIdIR1osxyysbVYkf3nWj4dBSlhj0txLZcK58lHkUrxgVfdgbaucWt1n1tpCHr9sf2uIyEnIrWN4j7rFHX-EqREqfb6ovzPhgkGHlr-XNF_Cvlec0L5x8j5fzemqV6f8zMfODmEAM4da6GRW71qYyI2wm5_P6_ULh27GuclkvbaUucGAZWQnh3q4Us1qy9YYmoK29QPbCtAtxbwh23nTvOvac3qvKy7lGVzlrEbOaiK75bse5i1kiTz0vYUaXrOxKlL5YuGkwwyfGCmAtmpNseDBsT7lCAI0Ea5-V7rAMjn83gNX4EN6INIDxHHYNW9_egg33sbm0jbRy5plC-Ks9roTKB27bMv0s_xguSG2oXFXnz0tHPOGcINGFtU_2m5tukYnInFUGLnbS4WEiyj-b6hEqIO1RCD0ZnSD01RGXKYYgUiUK7eFzMVu7ZldlpmY8Ha3UclyP5VroLMxIdO99nax8e9Dgp3_dOs1oqk0QcWEujZJmLKB1K0byWC6MfKBLOfQ5YgQre-_tu8yF6bjdzwGX9TwgrnIcQ9czjV8sia4HTnW3Jz5w-Kfg-xbZA8ApeGKCP65W7wY9rwpDUu3LB0khxggG25TFXpPg8GCCOYyCKpokQD3P10TgTzbwedNchsmGSzNZedm64vpK4Suuj5XBZ-LmQVbKYgDga4qbf8oa4IVsbUojvx_gkNpVTayzQB5GScn1VJN5t22f1z0wGPuW9ghtnAlbd7c-qXyUJrvIkEQs9jSXSCdb2YfZPp-aKLd_P0LWIqI_vbyFJRvpF5Z0icfvxdZrs7DljpaVB59LYFFSCN46-6MIm8dMM5IgF2TDUcDdcQ9fP9kiEUFUJkYN15GKG-VV9gMdnxVvQ9eLQLuJDF9FxVQ76UyU2sMa2jQgZE3pvKkGYVY1wypA8XtFSGx4yZmFG9BNA_sE_ihbB8RXmKmxVzXiPUKebvm-nA1XqlcLI7E9n8nW12XA-jxojTLbBGiq6dVLBagQ4OCj4Nww9L2pCf-XSBqotQyUrQ-O8N3U_VXogSZbXJRj2B7Jkjf-bHPZJ4dBsWPBdpHBJUpJW3UE2nvK5LefxZSmz3bwEnNVufWfVNpSW06ZXPFfhYMPhiQLbpgd7avBuD6z8OpOTRasB6lpxFsukdTawiasbEVGA8H5r_HKFAAR2ZrFd5jfzV4KVUPUC8SefMCGBEYCYknxHy810VyAkFATGcDhoVqmBME69EGW5N1Y8YAopvRup4ApSg7qgMC5zut0wUd49I0bMom0RMXRax9ASCKiI8mC5mjiCa25xiujF0-_InxVfqX49hngNCB6PK4o0YKeEPwZz4tdHoxgnZQ5gWnw5txG8iCe1Nd_N4BPJh5kOIvVediHt6CjVnzRfT3EgsmtIDrLtLTOll5bUTGWTpiNJlse5zu3C3kHEyy80ACijsZAbchUwzlpiXaJkMrO2cTwB0Ij6a0ZjD_RyEDM57LgTqeQAQf2XJGtt5olgD42gfj1IW523yuGTPOUsAm1GvXV7OIXsxNHUvYXHrog6EC6WDhN6hqTzod1GTd2unteqv4nlxihXQtVMUKR8ZVVEdbeJExTdI7URmBUPe9ZwTYL3a6183nKu3qhpZ2KSNuKBeutcIY2zANEyqJhFD7jC7NQqydjXOXmM6cKk1ZyNhC8Ikd9WdyizQPAXNPlZ7hKiPeth1mDLF09iRdvD1XL-a4Uj5BuyDDQlsQ73Fq6PZmQufYiiJLqLZ3EID4i61QWJumLGIKXdY0gHgE3cyrL38bOr98RiuCGkYwZBg5lsnaOIAMLhwHgt_y5ufrxeOEhphLa0c81qYuBalCpyxc2y_z5qdSkQmLktHqt3cYDmyD58aFPod-bLKTZIUl_vTrSJI4DDOHpoQk56nVAPCnEZ5HwEWSijygTATv26-fhj3uSb_Y4N3JgJD9sxcIHNxIs40VfHirNzdCM3XEDoYfAyO-qVefxrkahj5niT8Uh8kRvPjaghkNrkIr3HAyrp5aJCHTYolL73A5665JbijKUq3Zh7_FD6yun42z4pZvyKMb2rccHDmxMeOpoiC-SQLquhW-C5NbMhLSXwZ6BMqF9t03fTsBK9cWwlvBXGeD0Cura9IAR4C-SeFk3PX0wbcU4uRyaw0lY4lcwwYWUfx_YbNn2rnLBTcOymGnXXjOV7oV-mesVCFHpBwUlN2hfl7o6nMqfeg7Uw-4vrgWyYTuuWoJC5sUZ8NI7c32JkDRpYp7QZQ8qBuGXEoP0RXvgyrsngbbB6--tAOoFLzgcd-NkZlIsZEz2M-yM9OnsReU0TGltvmJpgTRqpA46C2B5cm-nTkpUGzpGFtlNaw7DYUem_NXiOjOPMPo0CvCFr6-EWUKU2OOiKnFepkulTshLtDXaYSiR6OR-_oPBm8kRbz7wZBVaKGtv94eX5Jq6cVyzIV9LMEvMzKt1g-ubFKylpxv3D7Z7ITXD5c_PF8KgbiCUkgKqndmh26BU6ti40NG5ADJDqP8UHmJjPEMbMA_VoVUQuGVGPdD0E3Gf0hPI8YvQxdbOoBKrROL1VaZJJ-xKhPV_8wELMzvHMsrgrO77le4ekcRHvHrI0QVJuVU2GcpXE_58SyOs_RhY0NgiWseslVxzUU4enAcFKS_jxGV0iq4jBACz17N4i9dd73Oi-dREJHTrBiSeM3nnzMxIjZBoPyqzgdzZmF3nLhfKcbSfX_lBFNMTCwmo2c7Gy5Zw-lEKbE6nHbK9DyiA2vhNsX7XLNb9ozEs32LGirIW3PJyvmMrPaujkGnOg8r1HmXRK-6a_jMkco6rTFTByV1oiLTEfKaPxyRjkWwUWn9iG2sTDbSGzrk3EkXemHehoCix-M1SUAYm769a4J9xf1UjyRy9uN1LrkyvjaNBuVVcSOJoZdr7HoVcnPjnx2nS47ETUuOqxoi_-7uGhzbh7wqB99Waz6GA70Y-QNruueZhGpNpa_ODCPYkrin85HyEg2nYF5akpZoFTf9u1kfnZPaq8Stz_Eh2maG6syxtNypOq3DPdUnCq88tzVsbXEKSexQiDwY2U-mICxSF0_SByOKnDm8pE_6VE0bYvMt5B02k38xtGyo3pWrQpbI_tCJmOTEUv1MdVYrz6K-U3AzopA5QeVeTQH-ZB7g0gmpwIOaw3f9BzOvsgeBecgqE5PJHHXMuamYga9wzFi2KqUch2JGg1n5zwVbkc0ZbajdF6_fwANTLI7kynZwMpSslRGXPh9N8stuOZ8upNOzr9fHgV53wUc8JGBGhieY7JXXwGrEzzOBzn6HpebOZkZWX2tz2CdzXSzfqy5BQHDqkv5wUgo_feNNMDKPZES6E-P4s5Bz3H9VwLbVuy3btC1Jna1ZNnppV0Df3zxbVcGgZG2GTbd9g1AVpMZfLoSi2PQ5UD4DQ48cG4hqJu_udk8az1MUmFLYHIxbkvcRXsw6G3aTfjRDeo3TTuuekkW3PaYgq4lIrWE4M-qPe2ZpC287JomvYhxVzTE1mklZI3J9weyZLkGEGzpQD5oCrx2Fva5DdQktCJO1nNPWgGUmO_N-2YPVH1MAdXl0iBd5CbspJH9iV6Nok67nmwb7_hclI2irtuStwUp31Je55uiy0gEIiibCqnoKR3HDAc5NlRqIDAveXoQH1sjZRARI2SbRneWF-Tm4K3g178Eh5u80oo4DJV45OaU8IUmMTTQmoIHxDE24NQknhOGezBqGGVq5c6Xwy3vaym0fn5StRftAfbxIrcHJ2iJ1X3Nmz8UmxMINpKdPJcVUuBNEbbWYzjEMZNJIzYPj2BBRMBSuy9_Ot_wYW4-zEzXVe88yqNjyqXEH6_jmQTdsfViPpDyYMsSUFxrDrFNfOTrdti8sv_xtjkAWeslo4xmLT364fdwEnX-kUGAktBOy8TRZPto-P-nJcI5tSPob7Z4c_NCh47Y6qI3yCY3g_NS7KrM3ZXOs0n7LJ7hznHICqry0wp7ll77uyDg4CQkzhciY4psL1YSjZfVBk2Bw7-HyCoJgcQaiEKQXKGAV-ysdD93qXFlJEyOL5KaJgbU6CY5IKtC8LuqiSI0sfueDFcOCnc-92G1UlSMDDK-I5-F68yzuVC1OQjWFajJ8CsB-v-IUQP9hMMATQkG7OcWbxPOlpPS-RUL3o7fu4gIrbB1737mXZP5XKtc85yJV99uE5dmXphaQyVYo63_cOcmq3ZI4O8M91iGEpSlSln5hJemA2sYTOXmZllsfb8Qd27NKUBsCokTpZR59uqFV6IX2uq1G8fgnF93w9XEIOSzQY4-m0KB4sToZYWVUNv-vI2AuWswCcsRiLgDEx7oi41uGf4pKtBBLX9Kb4ZvbFF7iAMGWjvs0GvJTsy8thIXU7jD1Z_6CVEVFNtzlLMJ3NWNeSqv4nHGFGEuvHulP-RwIa0e55vIB2EIkcVoPRMI_lC-hg3eb2s1LmSMbpICyIOArNxKJwoa7Kagn2kOjwE8Ll6ynK1YagBQ2baPmSF2RvNan4JMFi6p9G71XmFrlUocyg9sNPB23wBe78cG6FgAI-QzQ4SlryHA3n9u9vUXq05J-f-P6v7jgwJafi7L7FFF9GQROqFzCmgv2pVAJTblL_l7EGj3CjP5keP2WjLbjjWJrgVvmvjAJupz4uhlM-H5PFJ72J7onN6A5P-fLTew0q1q3Tvlw0Kbv-CrJr2o_iWDKHd6Zdq4FU4ctpX3P72wf5KSnZe76elsVdZ38wEnwsrdrojDEVZ0lDM_aT1-CGI1Yth9JEgJTcck5U1Apb4QxDO25cmRrOEBtpGUhrjScSn7djH5pHjD7ZLp14vHcmrCBZTJKM8i3fxr7xSVEO8t1qNEYQkp7Hy0nZaHZ0eqghyOYko1iNbTmYPVjC7bdpnXmgOTgCaLGHYSSQO5q185_1SkpUo57k0iZB1D2TeOr_Kh0N9HiBj9zrb5Xrn2juHYsuCb55QZ72es7_ae0LjeI9PMqsPnJ1HZat4YmI8VORHBjM8ZoUSg2GSerQ9tWa9qQMSjLyEWMhEx9IwcRiCQIaiyWZFf1R3lJZOPVfKIJHgV6Gg=",
+    "summary": []
+   },
+   {
+    "id": "msg_05e5a399a23351e8006afe623b1a4487d0a33440899f54f5e2",
+    "type": "message",
+    "status": "completed",
+    "content": [
+     {
+      "type": "output_text",
+      "annotations": [
+       {
+        "type": "url_citation",
+        "end_index": 665,
+        "start_index": 594,
+        "title": "ElevenLabs Terms of Service (non-EEA)",
+        "url": "https://elevenlabs.io/terms-of-use?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 927,
+        "start_index": 861,
+        "title": "Terms of Service",
+        "url": "https://www.descript.com/terms?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 1261,
+        "start_index": 1165,
+        "title": "Best AI Voiceover Tools for YouTube (2026)",
+        "url": "https://hitworkers.com/best-ai-voiceover-tools-for-youtube?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 1547,
+        "start_index": 1476,
+        "title": "ElevenLabs Terms of Service (non-EEA)",
+        "url": "https://elevenlabs.io/terms-of-use?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 2169,
+        "start_index": 1840,
+        "title": "Case: 1:26-cv-05437 Document #: 1 Filed: 05/11/26 Page 57 of 104 PageID #:57",
+        "url": "https://www.loevy.com/wp-content/uploads/2026/05/Eleven-Labs-BIPA-Complaint.pdf?nscid=HaliteAlpha%3AMUIEAC5nSNo1g0uBTiP-oYmFXu6RKPW7EaruLL8sEFZfJt6YqR-lUQYjLaxY7PMT8qzwYwNSFxKAcqb99i-0p-xnA7FGuQJ2q_Yl9PpfP2e19U8PX6ruDu1A8fDL7-GvDvc27CczHw66IRyYfdWBd6swLQUUp85B3w1DqIA8N-FnF3TcAOPaEB7osRpWmw%3D%3D&utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 2458,
+        "start_index": 2380,
+        "title": "Disclosing use of altered or synthetic content - YouTube",
+        "url": "https://www.youtube.com/watch?v=zPTz1xnIm68&utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 2895,
+        "start_index": 2799,
+        "title": "Best AI Voiceover Tools for YouTube (2026)",
+        "url": "https://hitworkers.com/best-ai-voiceover-tools-for-youtube?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 3543,
+        "start_index": 3465,
+        "title": "Disclosing use of altered or synthetic content - YouTube",
+        "url": "https://www.youtube.com/watch?v=zPTz1xnIm68&utm_source=openai"
+       }
+      ],
+      "logprobs": [],
+      "text": "Thanks — I can help. Do you want (pick one or tell me more):\n- a quick list of recommended AI narrator services and when to use each, OR\n- a short step‑by‑step workflow (script → generate → edit → publish) with practical tips and sample SSML, OR\n- help producing an actual narrated audio file from a script you provide?\n\nBelow is a concise guide you can use right away.\n\nRecommended services (quick picks and why)\n- ElevenLabs — best natural, expressive TTS and strong voice-cloning features; good for long-form narration and character voices. Check commercial-use requirements on their Terms. ([elevenlabs.io](https://elevenlabs.io/terms-of-use?utm_source=openai))  \n- Descript (Overdub) — excellent if you want an editor-first workflow (edit text → audio) and easy patching of recorded tracks; good for fixing lines. Read their terms for cloning/usage rules. ([descript.com](https://www.descript.com/terms?utm_source=openai))  \n- Murf / Play.ht / WellSaid / Speechify — solid alternatives depending on price, team features, and API needs; useful if you want integration, multiple languages or cheaper volume. (See recent 2026 comparisons for relative strengths.) ([hitworkers.com](https://hitworkers.com/best-ai-voiceover-tools-for-youtube?utm_source=openai))\n\nImportant legal / platform notes (must-reads)\n- Always verify the commercial license for the service and for any cloned voice; free tiers often forbid commercial use. Read each provider’s terms before monetizing. ([elevenlabs.io](https://elevenlabs.io/terms-of-use?utm_source=openai))  \n- Don’t use a cloned voice of a real person (celebrity, public figure, or someone else) without express legal consent — platforms and courts are actively enforcing rights around voice/identity. There have been recent legal actions and marketplace controls around licensed celebrity voices. ([loevy.com](https://www.loevy.com/wp-content/uploads/2026/05/Eleven-Labs-BIPA-Complaint.pdf?nscid=HaliteAlpha%3AMUIEAC5nSNo1g0uBTiP-oYmFXu6RKPW7EaruLL8sEFZfJt6YqR-lUQYjLaxY7PMT8qzwYwNSFxKAcqb99i-0p-xnA7FGuQJ2q_Yl9PpfP2e19U8PX6ruDu1A8fDL7-GvDvc27CczHw66IRyYfdWBd6swLQUUp85B3w1DqIA8N-FnF3TcAOPaEB7osRpWmw%3D%3D&utm_source=openai))  \n- YouTube expects creators to disclose “meaningfully altered or synthetic” content and provides tools/labels in YouTube Studio for that purpose. Use the disclosure setting when your audio/video is synthetic. ([youtube.com](https://www.youtube.com/watch?v=zPTz1xnIm68&utm_source=openai))\n\nPractical workflow to create a polished AI narrator\n1) Script for speech: write conversational lines, short sentences, callouts for emphasis. Read aloud and simplify where it sounds clunky. (I can edit your script for voice.)  \n2) Pick voice & service: choose by realism, cost, language and commercial license. Try 2–3 voices and AB test. ([hitworkers.com](https://hitworkers.com/best-ai-voiceover-tools-for-youtube?utm_source=openai))  \n3) Use SSML / emotion controls: add pauses, pitch/stress, or “breath” tokens if supported to avoid robotic pacing.  \n4) Humanize: add slight timing variations, shorten long paragraphs into multiple takes, insert micro-pauses at punctuation.  \n5) Post-process: normalize level, subtle compression, de-esser and EQ to remove muddiness; add room tone or a light reverb to match your video.  \n6) Disclose if required: mark the video as altered/synthetic in YouTube Studio and include a short line in the description if you cloned a voice or used obvious synthetic audio. ([youtube.com](https://www.youtube.com/watch?v=zPTz1xnIm68&utm_source=openai))\n\nQuick SSML example (concept)\n- <speak>Welcome back. <break time=\"400ms\"/> Today we're covering five quick tips to grow your channel.</speak>\n(Exact SSML depends on the TTS provider; most support breaks, prosody, and emphasis.)\n\nShort humanization tips that help retention\n- Start with a short, warm hook (1–2 lines).  \n- Vary sentence length and cadence.  \n- Add one natural-sounding breath every 10–18 seconds for long narration.  \n- Use a “reference” human read to adjust pitch/timing if available in the TTS tool.\n\nIf you want, I can:\n- Edit a script you paste here to make it read naturally for TTS.  \n- Suggest 3 specific voice choices (with example prompts) for your channel style (educational, dramatic, friendly, etc.).  \n- Produce a short demo narration (text → SSML-ready output) you can paste into a chosen TTS tool.\n\nWhich of those would you like next?"
+     }
+    ],
+    "role": "assistant"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "in_memory",
+  "reasoning": {
+   "context": "current_turn",
+   "effort": "medium",
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "store": true,
+  "temperature": 1.0,
+  "text": {
+   "format": {
+    "type": "text"
+   },
+   "verbosity": "medium"
+  },
+  "tool_choice": "required",
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "total_tokens": 0
+   },
+   "web_search": {
+    "num_requests": 1
+   }
+  },
+  "tools": [
+   {
+    "type": "web_search",
+    "return_token_budget": "default",
+    "search_content_types": [
+     "text"
+    ],
+    "search_context_size": "medium",
+    "user_location": {
+     "type": "approximate",
+     "city": null,
+     "country": "US",
+     "region": null,
+     "timezone": null
+    }
+   }
+  ],
+  "top_logprobs": 0,
+  "top_p": 1.0,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 9038,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    },
+    "cached_tokens": 3456
+   },
+   "output_tokens": 2205,
+   "output_tokens_details": {
+    "reasoning_tokens": 1216
+   },
+   "total_tokens": 11243
+  },
+  "user": null,
+  "metadata": {}
+ }
+}

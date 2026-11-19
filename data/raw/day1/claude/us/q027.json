@@ -1,0 +1,362 @@
+{
+ "meta": {
+  "run_id": "day1",
+  "question_id": "q027",
+  "engine": "claude",
+  "market": "us",
+  "question": "Can AI generate a video from text?",
+  "checked_at": "2026-11-18T08:53:06+00:00",
+  "prompt": "Can AI generate a video from text?",
+  "location_setting": "user_location.country=US, tool_choice=any (search required)",
+  "model": "claude-haiku-5-5"
+ },
+ "normalised": {
+  "location_setting": "user_location.country=US, tool_choice=any (search required)",
+  "model": "claude-haiku-5-5",
+  "answer_text": "Yes. Text-to-video generation is now mainstream, and several commercial and open-source models do it.\n\n**Current leaders:** The rankings shift quickly and sources disagree. One guide says Wan 3.0 and Seedance 2.5 lead for text-to-video as of October 2026. A newer leaderboard snapshot from November 2026 instead reports that Kling v3 by kling leads the text-to-video leaderboard with an arena score of 1934. Both are Chinese-developed models, and the top spot depends on which leaderboard you check.\n\n**Clip length:** Output length varies by model. Seedance 2.5 reportedly can generate 30 second native videos, while Wan2.2 is limited to 5-second videos at both 480P and 720P resolutions.\n\n**Open-source options:** You can run some models yourself. Sources list HunyuanVideo, Mochi, Wan2.2, CogVideoX, and LTX-Video as options for local control and lower ongoing costs. LTX-2 also generates synchronized dialogue, ambience, and motion alongside the video.\n\n**Hosted tools:** Kling, Google Veo, Runway, Luma, and Pika are available as online services. Sora 2 is no longer available: one source reports its App closed 26 April 2026; API closed 24 September 2026.\n\nFor most people, the simplest start is a hosted tool. You type a prompt, and the service returns a short clip.",
+  "citations": [
+   {
+    "url": "https://exemplary.ai/blog/ai-video-generation-models-2026",
+    "title": "The Best AI Video Generation Models in October 2026: What Changed and Which to Use",
+    "domain": "exemplary.ai"
+   },
+   {
+    "url": "https://llm-stats.com/leaderboards/best-ai-for-video-creation",
+    "title": "Best AI for Video Creation in 2026 — Ranked by Blind Human Votes",
+    "domain": "llm-stats.com"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Text-to-video_model",
+    "title": "Text-to-video model",
+    "domain": "en.wikipedia.org"
+   },
+   {
+    "url": "https://www.siliconflow.com/articles/best-open-source-text-to-video-models",
+    "title": "Top Open Source Text-to-Video Models for 2026 - SiliconFlow",
+    "domain": "siliconflow.com"
+   },
+   {
+    "url": "https://wink.ai/blog/text-to-video-ai-models",
+    "title": "Top Text to Video AI Models for Realistic Video Creation",
+    "domain": "wink.ai"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/LTX-2",
+    "title": "LTX-2",
+    "domain": "en.wikipedia.org"
+   }
+  ],
+  "sources_consulted": [
+   {
+    "url": "https://www.siliconflow.com/articles/best-open-source-text-to-video-models",
+    "title": "Top Open Source Text-to-Video Models for 2026 - SiliconFlow",
+    "domain": "siliconflow.com"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/LTX-2",
+    "title": "LTX-2",
+    "domain": "en.wikipedia.org"
+   },
+   {
+    "url": "https://exemplary.ai/blog/ai-video-generation-models-2026",
+    "title": "The Best AI Video Generation Models in October 2026: What Changed and Which to Use",
+    "domain": "exemplary.ai"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Text-to-video_model",
+    "title": "Text-to-video model",
+    "domain": "en.wikipedia.org"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Dream_Machine_(text-to-video_model)",
+    "title": "Dream Machine (text-to-video model)",
+    "domain": "en.wikipedia.org"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Flux_(text-to-image_model)",
+    "title": "Flux (text-to-image model)",
+    "domain": "en.wikipedia.org"
+   },
+   {
+    "url": "https://wink.ai/blog/text-to-video-ai-models",
+    "title": "Top Text to Video AI Models for Realistic Video Creation",
+    "domain": "wink.ai"
+   },
+   {
+    "url": "https://www.buildmvpfast.com/articles/best-llms-2026-guide/video-generation-ai",
+    "title": "Best Text-to-Video AI Generators September 2026: Top 10 Models Ranked",
+    "domain": "buildmvpfast.com"
+   },
+   {
+    "url": "https://llm-stats.com/leaderboards/best-ai-for-video-creation",
+    "title": "Best AI for Video Creation in 2026 — Ranked by Blind Human Votes",
+    "domain": "llm-stats.com"
+   }
+  ],
+  "web_search_used": true
+ },
+ "score": {
+  "mentioned": false,
+  "cited": false,
+  "google_position": null,
+  "first_mention_rank": null,
+  "competitors": [],
+  "competitors_in_order": [],
+  "competitor_domains": [
+   "Exemplary AI"
+  ],
+  "cited_domains": [
+   "en.wikipedia.org",
+   "exemplary.ai",
+   "llm-stats.com",
+   "siliconflow.com",
+   "wink.ai"
+  ],
+  "answer_box_present": false,
+  "answer_box_domain": null,
+  "aio_present": false,
+  "aio_source_domains": [],
+  "score": 0
+ },
+ "response": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011ChA7N3s2mAceZE91Rh6AT",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "server_tool_use",
+    "id": "srvtoolu_015WskxHpMai6g8Kg5cJjxWm",
+    "name": "web_search",
+    "input": {
+     "query": "text-to-video AI generation latest models 2026"
+    }
+   },
+   {
+    "type": "web_search_tool_result",
+    "tool_use_id": "srvtoolu_015WskxHpMai6g8Kg5cJjxWm",
+    "content": [
+     {
+      "type": "web_search_result",
+      "title": "Top Open Source Text-to-Video Models for 2026 - SiliconFlow",
+      "url": "https://www.siliconflow.com/articles/best-open-source-text-to-video-models",
+      "encrypted_content": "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",
+      "page_age": null
+     },
+     {
+      "type": "web_search_result",
+      "title": "LTX-2",
+      "url": "https://en.wikipedia.org/wiki/LTX-2",
+      "encrypted_content": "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",
+      "page_age": null
+     },
+     {
+      "type": "web_search_result",
+      "title": "The Best AI Video Generation Models in October 2026: What Changed and Which to Use",
+      "url": "https://exemplary.ai/blog/ai-video-generation-models-2026",
+      "encrypted_content": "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",
+      "page_age": "36 days ago"
+     },
+     {
+      "type": "web_search_result",
+      "title": "Text-to-video model",
+      "url": "https://en.wikipedia.org/wiki/Text-to-video_model",
+      "encrypted_content": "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",
+      "page_age": null
+     },
+     {
+      "type": "web_search_result",
+      "title": "Dream Machine (text-to-video model)",
+      "url": "https://en.wikipedia.org/wiki/Dream_Machine_(text-to-video_model)",
+      "encrypted_content": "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",
+      "page_age": null
+     },
+     {
+      "type": "web_search_result",
+      "title": "Flux (text-to-image model)",
+      "url": "https://en.wikipedia.org/wiki/Flux_(text-to-image_model)",
+      "encrypted_content": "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",
+      "page_age": null
+     },
+     {
+      "type": "web_search_result",
+      "title": "Top Text to Video AI Models for Realistic Video Creation",
+      "url": "https://wink.ai/blog/text-to-video-ai-models",
+      "encrypted_content": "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",
+      "page_age": "50 days ago"
+     },
+     {
+      "type": "web_search_result",
+      "title": "Best Text-to-Video AI Generators September 2026: Top 10 Models Ranked",
+      "url": "https://www.buildmvpfast.com/articles/best-llms-2026-guide/video-generation-ai",
+      "encrypted_content": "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",
+      "page_age": "67 days ago"
+     },
+     {
+      "type": "web_search_result",
+      "title": "Best AI for Video Creation in 2026 — Ranked by Blind Human Votes",
+      "url": "https://llm-stats.com/leaderboards/best-ai-for-video-creation",
+      "encrypted_content": "EvMHCioIFRgCIiRiMjZiZmU3NS1iZTU5LTQxZDctYTE0Yi1lNDNhMzAwNWM2MTkSDCmblXo2irB2tGPToBoMHwodC9QxrytFJyuXIjB1NlZLJwpA3qSjUQ0Ml7ko6KfHOSOk3ip/Yv/bnpIGjKJG+jSisoxFJ67Hhg62kRkq9gbHgvEL7uq6tghH2YJch2CAI/t8xupUM2RG3G22hTsvbWOYMvhT9580nGOoqUiFCWjX0CSiEPLs1Teevm7HfJYmqM2EpxcKaPI3RJ4cJrLsgIuRjjLJC7k7c/ADctKymhzNKDp6FZo1suvd5sSuZgs8rhdt6OuWBXlV7kpyiMbCA/WKG0vWq8u+DhePxEM/5qWLzrP8FoLQHjD+qKBX3H2lhhzL2kFWXZKXf0hFPxCxN1tj3wGXqH625Gql6/GZYLBJTWdg7+Tr8MsVjKl73WCONif42oYGAxSGIwiIix5G6K402+NfYroTw4FGszoWFGqUUYO8CEvMDgOk8ynM73YNw+jP1icuyM013tJQ/YDJ195govEOO9HB6dVYPxJhMw9AAGquialkInswDs6UHf8LfdMImYmdmr4DLZvg5bXENuSY3KOXj3sr+QDcauKDENMoWULCOMfX+wp+kNO4lJlaLBoq5NzIxdwUWm/8QqR8Lm6OJgwfEUCLtGFi4caNGDLxKMHEWc16ZmdzICr939N14XL3tQVeVPJIYthYdWx+Iiq9CsG4+P8qm13XTVQlA6QsmqVs511LI5Ee/d4y8u3rnssYIkYI2zUad640FmEiaY0gYcaBbGuyoI7h/Vd97ijpMxY4Wmgd3ZZHRwbAR0ZqctAEK/DVbi2LoaEgKXLpxZMCGHDr4NIuiBdPNr5m/pWq7ZNesArQMBIGtu85ZCTpRgbaCE21i7tIyweKNPRhV7yN+5FD3Lsg2dzxfdWM4yzcnDFmA19mifmFfiG4owShv4RtHNy4uXdjAmAvcWcSW0WIcr84grbR8PVHdCs/nNGACC+XVakuAjX4lPvSiuqxI2D3LTv6342IbZZA6/L+OoT0FHh5SVeF6nPhDaXeOZHPa75pOPw8DAJU/De/5mXJ2M4AZ/OCwg/ki4R5BrjIv3MV1kSzm63Yfg59ifSPsm1Z2uNXWegU8A+kD7lpD/kocNcwSKwlmVM+t+0bhuVuTpVOm8qIP3ESgZ5YXHYh7v3UEo1VnVZj8REq1uoID8lfCTHiKXIc/pjgxNWvn3EE2PyjGrMfRunKGClsLCMgZjHOqzHfg3dUNuShDk/bbve7q1TM4o6Sya8IMBVMa6JIwSv4ao/cEOZWVTgvGi3cK0VYe36ziQofhi6L3D6/xXOovnFo65kcGAM=",
+      "page_age": "1 days ago"
+     }
+    ],
+    "caller": {
+     "type": "direct"
+    }
+   },
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQSjggKEAgTGAI4AUIIdGhpbmtpbmcSDISl0fWS3Bbb0JbRlxoMXt+eJvVhhpOD6Pf3IjC6xU1R0uCjzlI29ph79c0Ld+G06CY1lUpfFZra9u/AIgZbczPMzlK1GwaoG6BRBMcqqwfkNlTHb45kk+mdgelA0V+9TvNCrV8FJmJ6eGzeMFwSECTcWqI4hqA5XLL4hqCO9eYKUbWW7RDgo9tpY9XQVJO63L8J1Ni5M/4ix8wbe6kp092TgujtOX3FMUxlcqgQKVdUxa35duz/rRY2+s5qYhTKjC+3Eivx1qRfs1GLt4+NmCH4M6wBc4IOSfoZ7rgcuEx2T8l5sx6ZtL+RRl9s/IvYN8DXaSEIXUkdtFDzGodAvkmd78baBXMSdcfuE967uXIMrtggaytM8bSRwhAad9dNr4xB4xcXIcI5aPCEa4Lnu5N0DI3tJZ1EJZgx5rs1nskn42M3R1FgnGJqXjhMGAX9GUBjiogp7i8TRep67Wgw62HDrC2yRRnawK6WWlsbczu6mk1vNZaWHv5mQdWp37PovN6zIu2QJjUpNgfkV0++8mgY3TfksCzAlG95/QHm6t31o/EehZFkuxUzMpImiqWS4ooxS2WHSZfWJA7DKn9R7MXbmXzVGtzHB8Y5I6zrv2QyrXigIHpDDpKrwbH3uCmr5TdBMGDRcPpHo+qjWk29BoNYVJHeJ24UooRwe4IWQLtN3AO6qn3oS7r4XLy2UF2XuUijMxb+xsNFV77FE1vVpf9anU1u7N8PAlCCmY8c9zFm1v+xklK0k+zLMF2cLGIS4xizMY/x+f9j95viQLKZnsqknS7yFiqw/70pZgW5YURX6Zm4XIGv8tCd7q5iqx+FfMyFUhHzdWyHmB1vDkJM2YE6d/1lHTh5JSZsadDniR4uBRH66VhqxftLb5Pr/t+S+85+n12fw1l1RitBvj341W1JTcDHGOczxWLDIp6LcfTyjO+uHc8DARjCH8OlG6IVVCOhBrvFzedUBNWHvtcH1rY8JO2FS0lPR+doXJyIYOVg/9U24hoswITeZPz95lMilhYDQfLRex2z4k1tVqbjtZSMKK/gnL+eA+bosvNtXuZ2bcuV/PI3trC9Pm0NsgOQEPJ9oVzy58cicUQRZmrYfV1m4IM/eaE7Za+cvU3IKMMUyDILH2HuXqsWreY+TvtR6ppeuU33QoduZDfUNfEc08NyrrWGhSP+9kjVw7ICI1Htb+C2g76CvZiFB0viDmEKxZMlbQ+gxH4B7oA3w7F0Oxk+6idOzeb4Q82OcyGCz7i0h2pYNKocRN0pifQJwGSopQqcHXu0++jjFR7Yt1O9sFcUXqamjOoojgXiTQWIBpKsQ3UkiLbT/Je32FBAx/MoL4IcNPf3ZOVYTAQYAQ=="
+   },
+   {
+    "type": "text",
+    "text": "Yes. Text-to-video generation is now mainstream, and several commercial and open-source models do it.\n\n**Current leaders:** The rankings shift quickly and sources disagree. One guide says "
+   },
+   {
+    "citations": [
+     {
+      "type": "web_search_result_location",
+      "cited_text": "On the public leaderboard, **Wan 3.0 and Seedance 2.5 lead for text-to-video as of October 2026**.\n\n",
+      "url": "https://exemplary.ai/blog/ai-video-generation-models-2026",
+      "title": "The Best AI Video Generation Models in October 2026: What Changed and Which to Use",
+      "encrypted_index": "Eo8BCioIFRgCIiRiMjZiZmU3NS1iZTU5LTQxZDctYTE0Yi1lNDNhMzAwNWM2MTkSDDLhpTWX8WBUWtCNUhoMaYcZvnx6Ad3teIjCIjCIrhvclbun8E1ZWzVOO3xsQEJN8b2peq1KqKapXQK3y32WvWMEMmyKt+OItVIOb0IqE2vtK8rmlOXXeklTlpm3LFKJETYYBA=="
+     }
+    ],
+    "type": "text",
+    "text": "Wan 3.0 and Seedance 2.5 lead for text-to-video as of October 2026"
+   },
+   {
+    "type": "text",
+    "text": ". A newer leaderboard snapshot from November 2026 instead reports that "
+   },
+   {
+    "citations": [
+     {
+      "type": "web_search_result_location",
+      "cited_text": "… As of November 2026, Kling v3 by kling leads the text-to-video leaderboard with an arena score of 1934, followed by Happy Horse 1.0 (1816) and Seeda...",
+      "url": "https://llm-stats.com/leaderboards/best-ai-for-video-creation",
+      "title": "Best AI for Video Creation in 2026 — Ranked by Blind Human Votes",
+      "encrypted_index": "Eo8BCioIFRgCIiRiMjZiZmU3NS1iZTU5LTQxZDctYTE0Yi1lNDNhMzAwNWM2MTkSDBrQNlL91YB1TE36GxoMg98iILfrG31+c9JJIjB3coylOiuk28QsJpMgeu6kxho69IsKvxUFXcm240rUu5XKGVtStxkPB+lqn6iTfx0qE69Ypha2HWqHJ2VurZUty50rvh0YBA=="
+     }
+    ],
+    "type": "text",
+    "text": "Kling v3 by kling leads the text-to-video leaderboard with an arena score of 1934"
+   },
+   {
+    "type": "text",
+    "text": ". Both are Chinese-developed models, and the top spot depends on which leaderboard you check.\n\n**Clip length:** Output length varies by model. Seedance 2.5 reportedly "
+   },
+   {
+    "citations": [
+     {
+      "type": "web_search_result_location",
+      "cited_text": "In February 2026,\n\nIn July 2026, ByteDance released Seedance 2.5, a new SOTA for text-to-video models, now being able to generate 30 second native vid...",
+      "url": "https://en.wikipedia.org/wiki/Text-to-video_model",
+      "title": "Text-to-video model",
+      "encrypted_index": "Eo8BCioIFRgCIiRiMjZiZmU3NS1iZTU5LTQxZDctYTE0Yi1lNDNhMzAwNWM2MTkSDAeN6r51oWrsWhBFZxoMXApHLhcePs+GCpaYIjDJZhiuak85I1e8dIbMOHkZAzMYrVJPDH4eXCYA7tAu2g2bOH3qYBgL90cIftGc3/IqE0ZGwDt2Vv4BuAevwvtzvTeV2TIYBA=="
+     }
+    ],
+    "type": "text",
+    "text": "can generate 30 second native videos"
+   },
+   {
+    "type": "text",
+    "text": ", while Wan2.2 is limited to "
+   },
+   {
+    "citations": [
+     {
+      "type": "web_search_result_location",
+      "cited_text": "This model focuses on text-to-video (T2V) generation, capable of producing 5-second videos at both 480P and 720P resolutions.\n\n",
+      "url": "https://www.siliconflow.com/articles/best-open-source-text-to-video-models",
+      "title": "Top Open Source Text-to-Video Models for 2026 - SiliconFlow",
+      "encrypted_index": "Eo8BCioIFRgCIiRiMjZiZmU3NS1iZTU5LTQxZDctYTE0Yi1lNDNhMzAwNWM2MTkSDNouE+GXZ0XU+7fvDhoMfmN95Ax7/zFmS2msIjDeWFdqf0eEBMZyDOKxf8d8TK2K7O6H9QZvYlgPGWjV+m0xrPNQrvDkuyQo/ClUDkEqE0ZhwMJR+tvXGEoIeWoN4FRlsBoYBA=="
+     }
+    ],
+    "type": "text",
+    "text": "5-second videos at both 480P and 720P resolutions"
+   },
+   {
+    "type": "text",
+    "text": ".\n\n**Open-source options:** You can run some models yourself. Sources list "
+   },
+   {
+    "citations": [
+     {
+      "type": "web_search_result_location",
+      "cited_text": "Models such as Kling, Google Veo, Runway, Luma, MiniMax, Seedance, and Pika deliver high-quality hosted results, while HunyuanVideo, Mochi, Wan2.2, Co...",
+      "url": "https://wink.ai/blog/text-to-video-ai-models",
+      "title": "Top Text to Video AI Models for Realistic Video Creation",
+      "encrypted_index": "Eo8BCioIFRgCIiRiMjZiZmU3NS1iZTU5LTQxZDctYTE0Yi1lNDNhMzAwNWM2MTkSDKJyTym7Z/kSMsMXmxoMVlIXkzBMJYDGTaIhIjDkRxLC5KbOCX3ye3v4uyksMh76cE72O0zm3ccjkbOsJT1lor5Bp2YKMX0A7yRU5MsqExE74lAXDEOPvflq8rmvWlR7lhMYBA=="
+     }
+    ],
+    "type": "text",
+    "text": "HunyuanVideo, Mochi, Wan2.2, CogVideoX, and LTX-Video"
+   },
+   {
+    "type": "text",
+    "text": " as options for local control and lower ongoing costs. LTX-2 also generates "
+   },
+   {
+    "citations": [
+     {
+      "type": "web_search_result_location",
+      "cited_text": "- Unified audio-video generation producing synchronized dialogue, ambience, and motion\n\n- Text-to-video generation\n- Image-to-video generation\n\nAI New...",
+      "url": "https://en.wikipedia.org/wiki/LTX-2",
+      "title": "LTX-2",
+      "encrypted_index": "Eo8BCioIFRgCIiRiMjZiZmU3NS1iZTU5LTQxZDctYTE0Yi1lNDNhMzAwNWM2MTkSDC6xZNorlMZE6QEXXhoMLrsc3kdlLubHE35bIjCKiavzx3o43WCf8pwce0eTv1PctPt4Ug0k8dBMnRuJJsTaDieYreZHdQGR8mNxBwcqE4j7OhyAXQRQGe7fVMYFtjeCD30YBA=="
+     }
+    ],
+    "type": "text",
+    "text": "synchronized dialogue, ambience, and motion"
+   },
+   {
+    "type": "text",
+    "text": " alongside the video.\n\n**Hosted tools:** Kling, Google Veo, Runway, Luma, and Pika are available as online services. Sora 2 is no longer available: one source reports its "
+   },
+   {
+    "citations": [
+     {
+      "type": "web_search_result_location",
+      "cited_text": "## October 2026 at a glance\n| Model | Best for | Max clip | Resolution | Price per second | Status, October 2026 |\n| --- | --- | --- | --- | --- | ---...",
+      "url": "https://exemplary.ai/blog/ai-video-generation-models-2026",
+      "title": "The Best AI Video Generation Models in October 2026: What Changed and Which to Use",
+      "encrypted_index": "Eo8BCioIFRgCIiRiMjZiZmU3NS1iZTU5LTQxZDctYTE0Yi1lNDNhMzAwNWM2MTkSDFdsHj6B29mAsBgSahoM8BbASYcyYEHP3P1gIjDUtcreeyZLYEuV5iEPJUhBdWKaV2jpUG3sbZDPU3e2yb8htClLkl3AfB7wsljD80sqE/ShFU3S6Q6e+DYlLy5MZLqgR3wYBA=="
+     }
+    ],
+    "type": "text",
+    "text": "App closed 26 April 2026; API closed 24 September 2026"
+   },
+   {
+    "type": "text",
+    "text": ".\n\nFor most people, the simplest start is a hosted tool. You type a prompt, and the service returns a short clip."
+   }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 13962,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 813,
+   "output_tokens_details": {
+    "thinking_tokens": 163
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard",
+   "server_tool_use": {
+    "web_search_requests": 1,
+    "web_fetch_requests": 0
+   }
+  },
+  "diagnostics": null
+ }
+}

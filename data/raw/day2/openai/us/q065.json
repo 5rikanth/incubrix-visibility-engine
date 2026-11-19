@@ -1,0 +1,340 @@
+{
+ "meta": {
+  "run_id": "day2",
+  "question_id": "q065",
+  "engine": "openai",
+  "market": "us",
+  "question": "How can I turn a podcast into a video?",
+  "checked_at": "2026-11-19T02:42:42+00:00",
+  "prompt": "How can I turn a podcast into a video?",
+  "location_setting": "user_location.country=US, tool_choice=required",
+  "model": "gpt-5-mini-2025-08-07"
+ },
+ "normalised": {
+  "location_setting": "user_location.country=US, tool_choice=required",
+  "model": "gpt-5-mini-2025-08-07",
+  "answer_text": "Good question — there are several easy ways to turn an audio podcast into a shareable video. Below is a practical, ordered workflow (plus tool recommendations) so you can pick the level of polish you want: a quick audiogram, captioned clips, or a full video episode.\n\nQuick overview (pick one):\n- Audiogram / waveform clip (fast social post) — static image + animated waveform + captions. Great for teasers.\n- Captioned long-form upload (YouTube full episode) — single image or simple motion background + full episode audio + captions/transcript and chapters.\n- Full video (higher effort) — recorded video of hosts/guests or animated/slide visuals, b-roll, lower-third graphics, and editing.\n\nStep-by-step workflow\n1) Choose target format(s)\n   - YouTube full episode (16:9), social clips (square 1:1 or vertical 9:16 for Reels/TikTok). Note: platforms impose different specs — you must convert audio to a video file before uploading (YouTube does not accept audio-only uploads). ([support.google.com](https://support.google.com/youtube/answer/57407?hl=en&utm_source=openai))\n\n2) Prepare and clean your audio\n   - Remove noise, trim dead space, normalize loudness (podcast target often around -16 LUFS but choose the target you normally use). Tools like Auphonic automate leveling, loudness normalization and basic noise reduction. ([us.auphonic.com](https://us.auphonic.com/features?utm_source=openai))\n\n3) Create or generate a transcript / captions\n   - Transcripts let you create captions (accessibility + SEO + engagement). Many editors produce auto-transcripts you can correct. Descript is a popular tool that edits audio/video via the transcript and makes captioning and clip creation straightforward. ([descript.com](https://www.descript.com/features?utm_source=openai))\n\n4) Build visuals\n   - Audiogram: add cover art + waveform visualizer + highlighted caption lines for 15–90s clips (fast to produce and share). Headliner is a dedicated audiogram/video-clip tool for podcasts and social clips. ([headliner.app](https://www.headliner.app/make-by-headliner/?utm_source=openai))\n   - Simple full-episode video: use your show artwork or a looping background, add waveform, captions, and timestamped chapters.\n   - Full video: edit recorded multi-camera footage or combine slides, animated text, B-roll.\n\n5) Edit and add captions/branding\n   - Use an editor (online tools like Kapwing or Headliner for quick jobs; Descript for transcript-driven edits; or Premiere/Final Cut/DaVinci Resolve for advanced editing).\n   - Ensure captions are accurate and visible (good for mute autoplay on social).\n\n6) Export with platform-appropriate specs\n   - Follow platform encoding/recommended upload settings (YouTube’s recommended upload encoding settings and resolutions are the authoritative guide when uploading). Use at least 1280×720 for 16:9 uploads; export H.264 MP4 for broad compatibility unless you need higher-end formats. ([support.google.com](https://support.google.com/youtube/answer/1722171?hl=en&utm_source=openai))\n\n7) Publish + repurpose\n   - Publish the full episode on YouTube and create multiple short clips (audiograms or short captioned excerpts) for Instagram, TikTok, Twitter/X, LinkedIn. Keep a repurposing plan so each episode yields many social assets.\n\nTools (quick list & what they’re good for)\n- Headliner — create audiograms, captioned clips, automated clipping for social and YouTube teasers. Good for fast, templated social videos. ([headliner.app](https://www.headliner.app/make-by-headliner/?utm_source=openai))\n- Descript — transcript-based audio/video editing, captions, multitrack editing and easy clip exports (strong for editing and producing captioned full-episode video). ([descript.com](https://www.descript.com/features?utm_source=openai))\n- Kapwing — online editor for adding captions, waveforms and simple video assembly. ([kapwing.com](https://www.kapwing.com/help/add-captions/?utm_source=openai))\n- Auphonic — automated leveling, loudness normalization, noise reduction and transcript helpers. Useful pre-export audio clean-up. ([us.auphonic.com](https://us.auphonic.com/features?utm_source=openai))\n- Advanced editors — Adobe Premiere Pro, Final Cut Pro, DaVinci Resolve for full control when producing multi-camera or animated videos.\n\nQuick checklist before upload\n- Audio cleaned & loudness-normalized.\n- Transcript/captions finished and burned or uploaded as a sidecar file.\n- Video resolution/aspect ratio matches platform.\n- Thumbnail, title, description, chapters and tags prepared.\n- Export with recommended encoder settings (H.264/MP4 commonly safe) and test playback.\n\nIf you want, I can:\n- Recommend a specific workflow based on what platforms you’ll publish to and whether you have video footage or only audio.\n- Walk you through making one short audiogram from a clip (tell me the clip length and preferred aspect ratio), or\n- Provide a short template for YouTube descriptions, chapter timestamps, and social captions.\n\nWhich option do you want to pursue — fast audiograms, captioned full-episode uploads, or full video production?",
+  "citations": [
+   {
+    "url": "https://support.google.com/youtube/answer/57407?hl=en&utm_source=openai",
+    "title": "Upload YouTube videos - Computer - YouTube Help",
+    "domain": "support.google.com"
+   },
+   {
+    "url": "https://us.auphonic.com/features?utm_source=openai",
+    "title": "Features | Auphonic",
+    "domain": "us.auphonic.com"
+   },
+   {
+    "url": "https://www.descript.com/features?utm_source=openai",
+    "title": "Descript Features: Record, Edit, Refine, Share, Multiply",
+    "domain": "descript.com"
+   },
+   {
+    "url": "https://www.headliner.app/make-by-headliner/?utm_source=openai",
+    "title": "Make by Headliner - Headliner",
+    "domain": "headliner.app"
+   },
+   {
+    "url": "https://support.google.com/youtube/answer/1722171?hl=en&utm_source=openai",
+    "title": "YouTube recommended upload encoding settings - YouTube Help",
+    "domain": "support.google.com"
+   },
+   {
+    "url": "https://www.kapwing.com/help/add-captions/?utm_source=openai",
+    "title": "How to Add Subtitles or Captions with Kapwing",
+    "domain": "kapwing.com"
+   }
+  ],
+  "web_search_used": true
+ },
+ "score": {
+  "mentioned": false,
+  "cited": false,
+  "google_position": null,
+  "first_mention_rank": null,
+  "competitors": [
+   "Adobe Premiere",
+   "DaVinci Resolve",
+   "Descript",
+   "Headliner",
+   "Kapwing"
+  ],
+  "competitors_in_order": [
+   "Descript",
+   "Headliner",
+   "Kapwing",
+   "Adobe Premiere",
+   "DaVinci Resolve"
+  ],
+  "competitor_domains": [
+   "Descript",
+   "Headliner",
+   "Kapwing"
+  ],
+  "cited_domains": [
+   "descript.com",
+   "headliner.app",
+   "kapwing.com",
+   "support.google.com",
+   "us.auphonic.com"
+  ],
+  "answer_box_present": false,
+  "answer_box_domain": null,
+  "aio_present": false,
+  "aio_source_domains": [],
+  "score": 0
+ },
+ "response": {
+  "id": "resp_006595987b261877006afe6224414887d0bce32f53070303a9",
+  "object": "response",
+  "created_at": 1795056164,
+  "status": "completed",
+  "access_programs": null,
+  "background": false,
+  "billing": {
+   "payer": "developer"
+  },
+  "completed_at": 1795056205,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "image": {
+   "context_compression": "disabled"
+  },
+  "incomplete_details": null,
+  "input_transformations": [],
+  "instructions": null,
+  "max_output_tokens": null,
+  "max_tool_calls": null,
+  "model": "gpt-5-mini-2025-08-07",
+  "moderation": null,
+  "output": [
+   {
+    "id": "rs_006595987b261877006afe6224a3b887d0835f5d4b08abfbf4",
+    "type": "reasoning",
+    "content": [],
+    "encrypted_content": "gAAAAABq_mJP3hdA27Pc7sHrIHaZGqtaZRfVQsIy4VgKkGRvAbP1HtNsU8uCeWkgkbD2yKUQ-hOpy5tzaQ0MwcwShQ_5ATj3XAnOKp1yDu0vZ2RS5cDeWp46PQBF-RAy5j26gSsyeBsH05hVlJyQJokrGcjQyKQN_lkDhjm-A6RqMN5pYUmriC1Fp1UJOVtxjFTQJespXhmmGXwgJ3z92crpbiqERdb-zvCagwp2V8ns7ff9Xmjv4yncQNC8JSTyoXCwkNtKXAX4vrIMh3gxiQ7XkeVYKdYDINKjsUnzgIP02nCaq3C8FhaKwK6RYyEbSeXqsNX9xoXjcxn0c7pwnuh0MdeasF3QOCgE5inyraYha3LFPFGUtuj5AaWgAAD8Uxluy8U6bRhVjttqnya7cBS1TLaoz9rQ6u0uHx6Un5UNkDzmeggOqpRROnpFZeznHDEP-sjqSd6Yn_N6haWxwvma8Bs7IYvLmi51Wn4KpOzWkLIGaLwjp2azG43tkn37Y0Vd79LryMuL-graWy4F1fm--kWGFP4A60GJhN-JXQtlr0TckH5ez_1AwJr_bVM79dnWmpxqpvKXlitSPmm5pL7p-T9GY4fvkjyOhal3rIN8tikE9RFDUUTU1ozQXB-SvmIJcbZHQXYklsD6AWRj6r0w7atOvxuZMFR7luqRoYQCbOHxRtd85FrMKagZjy5GpBRc5FfTP_bRxLir_EgE272tPTo9TNZV40q5aSHpkQSKgj-BRNU1-0nuNjPovtvNOjXKUynSz8BfGkBxkhQRnmmTM4cJGA45br8l0lmMxneXoC9D4L3o6C-IERbQhflVKOVn8NaLSs9WnF4PGap8nOhIeXnbqBspOJhCgUUmz7dlmq7D2CaVMc5vM7hY6XZ8HmbCYQIsIrnbhzLZzQGOXM9HAE1n5QsuZWKaHFfqJcWj4i1T8m7lhJSnh0QCRmLu4PPcijQgpFDJ__cm5mfCuMBYKHCDQR1W-d0epRNnRv5udBGkUE1Ayj89PliwpFYYrqsb1Tto37y5nGhwy03UHc462OrhvLS9DAnHe5iu6ActcUuTILbdEUEmVwc6o9C_rGCIce9k3yW8GzuQqzEwU2rr-niSqdrSxLBQQ9SKxy0T6oz1hLrwr4pG3FUVnNS7WPW5LNnogWJh4pC-0iUhxYkJlchrLkbsvjTpta9_OZW3KSVmHsm809zteYwpCgvKfVBwYUauJEgrGI1wHjrAKKmpI8tgDzObICX87W4T1kgCPFjrF_rWg8KHfb_fvRPGV7HQV7ufSOG4JIFUXe0kZODKd9JcF469u8RLctDXdhvNEvb3fOHzpK-vHJKtvlnk2AXI24bwsxl2W2oQAlLHJigPpkCqVQBRro0heKXsoL97PGTZqwOPE_MRR4G0uX9Dva2iwELkmQ26vWQKiXNBrB7DEOsm58L34UkvC1SNIU3sGl2rnhrUguwtmgUo4atBe-gItr17M8FdPL3G4-_MWcIXWREqX6cCkqPMreMtpUqiZ1ubSDLq7Am5w7ig3f60j_0_D_bC33ACIrlTyxXc_iquw3iSH7GQ1CvGwBSSPOTr0kpujBp30Vk9uKcDvJf2QmMl9bf_gmnYIK9hdBvA91bPZ6zhElMKc6158_lX7yyw7Ld0OQtOA0euyuQvf0Utp9dn-Fn02D4qOzTUhMYLXzMgTOP_ctgjSlGLnrLqiB3zeIa7KNzh4yi7Z6n3df5t6RXBGEKTi9HE1b55WwRKImsu7HhRB6oP5jLKcCy91pBLNZ_lzCeG21kKUEeZZF_I8fNmSg9MOEoge3GJpvduCBhdnfKIKU_M2NWD3l-pNd2n57HSTOGbAOehAdTEQzD-vcvgNoxOhagbD9U-poD3AtLjGX7lgNLbYsLGIj6hXSHfVTlZ2_WACIM2onMwETJyIntLxTVSqMD6SsrTax7g7uOG36oDme9HiPYULOCWbfVHAH7OvYnM_UP4TMUyJPSDhQh8Fub9eoxogCBx6c8dIbEEPiWEcIMrJ8lo_qlk8M0LmiQHsfl_TGTf3bxzbsCZQl_7xGbe_YhuFf1Xq7EvNusXZQcygyBXW5XlsNUcLP2BTrkBAORWR2M4w2w__rkje7gZP6opu11HjpRqqgqvBzj1LTI1ONg4ru2NP7W0kyMtInKk7Lx8Af8aBEqrvJN24czm0kkdhUOp94y6lGZeVx8kLcAkFQcu6ZCQegufh7ZWi63PG01rgbAyrPIdhwA_KJFo4Dqi23Ok52Sd1xX0Ta1C95HGyVkf75SfVHULA4azgWJdziAB8Y_INAqYuZ1Rqc-V5m1vw7Gmg_AjYKu4a-yhIKOk_4DgOvrJnk4iIOHL3XhiOA8KuCEK2ZpOBxmivWIfgOij85W2dTKJWJ3eYhY-zyfVpHHf27J_waSCR_1A4aZm6ATSRMqyXXgLBhBWuFhe1b1kh-zENFA3R7YkGOB3tnyQlQ_NwZ6rEMxYwfRh9v91fi8tExvo9oLZgw2qM4V1Jd1EqO291SY_SXm7KwozDB5v_2Q2h2ngk_74oeW0znjwugAXdfifEw9TSwOiDKWI3vY0Nqfm1xLLaXx6pAvVeBnhNqj-nVIQZq0_EdyC_9UeczAC6ckxLkXGnZfIpsXDcTY279wXi8sUkTDno3uWjGYySRnNRXf6mDbu_3lLUT2BECi7wTlBKnIbxLWcPnPAwaTPaaSLj0AfsLtQHlhT0GodMI0y44p1lTuKK0fP_SWTWoCszYM3i8Dj4Wjx3t--vIVneHJXOxh8hGPSwAH_8c-JJKkqpKbfR4YYuMuaT8n7Ec-tXXhSbBXKDtHzZQOQ4eBWqF6kGwKytstEesF0ZLJmg5qqsEMOnJOLm3_ZEgxsnDEeCQ4Jkg6qBdoLjwJqJ4-UrvCwr1NdhSaZ2xn9abCdcw5Q9VtckoSlbHCe4n1DQjsaCpukcvkKZgx8-vOdhLiNcsQGOuPc-A-nQf1rBv2dhan1xxGJ6n9zWmqgY_rtGjGZav6BZtbCC7Ir07G82cYQW5AiU0I0rafZcY67RcakIIxUUByJbaASQf9P9s9_lSAzkczk2ewhNTfj3QH6D3dqOo9r3Xg26K2qWtcCdV6FEGVz8-VEAJxYxtSGEgj1UbMmfcpMnzTEwtiR81k_USntS7PkR2hIh_oF5afBMO4CJ5MTbjmreKmy01qvPVkeKoqM9EkaJhyQD95NSAiiToo_TzArbZaNKK_D6K92NPtWytSW-cuv7wrkr1_ys3iMk5EJqXgoHYy6U0csZlaemhw-_NzlmXBPXMtRPkB94byIIsrSpd6NDkld3Qr4f_98yFOieGMZcl9sH3gCzbWxgiuIbsE8DeZbm7okCBYtX0GF_8jtBR1VgpFx5nJe4IwwtN7n7rLkLTf28Ux3VyqPqxAY_7-IiQq2hqS6SahvqAA9XLlckCN-1vdsf_b_fm6W0dpalWs2INdm57gob6Uv8rvnxn6rr7yYGj870TsCaBMvbdYmTMR9kmKgsiODfDb95brwnfM3D1Z1f76CyLmG_al4TWaMb6Fl5PHufuUDnpt17Sc94J8ijyaUI63tM-uMqeM0uWN-RAV98nyeXbEk-5FYZEq1b9YBcIoPxR_9iWVL4L0-AUybqEZh9vF_Lz3-Adn_1GPW7SuHuXDkQHZjkGA0yLxiA4k2OwMF9hzGbDhQwpd85fme69bwkEjpw1WZm3iB4xru4NDYktE6b-1EBA9U-_vv0BWcbJpf-DC8H-l9NFNbGQepT0v7CH1GbSdTMw7L5Hf7xwRuD1mmr4mw6-R9p6TA6I_-FApp_sfKRdNeLr5opycw2pnkNHPrNM5ncB42NT2vJipr7-qcdFpliQb9xT6Ev6TBg1KprWEJZpv1r2Y8qL7G_Gf9o8dXe1Ho-bYmRNO4ncEoPNL3vrpFsB18SjCIOwzgr625aDV0FSNf81GJZUTps-WNoucKdIy-CYxu9D8k5sa68P31gorOXCLoVOZzalxvxXXF0-FHRsOsmx2eWPH1YsrExS6yNBgGoCIHtaQM7H1m-bcV25CNHwUVi2TJ95i3ggyEk01ZM6gSjf0MR1g6ms-TrmlZS_auDsLKcT11ySGgx8orOepV3ca_a7-6T86tcK3n3ogKORfYRJsgO4fVam78RMdv1WSJjrjEP7ve3dZphv41yoajX7shFPtvsaTHwMcp4LBCHk6uic_CAVUsmFgYVob3xYP4d6oC8OAkhxk-Ik-OdeOzvx6AlCElb0-nXZxLPiTJWhwM8NhuLDf9ZM5MxrfmiSFfc9SPUJ3bYCXIrde5Y5-DfFaKmPx8PXg1dfCWUmu304_lYkM1JXuzZOZtjVRyso_P-h8pPpZ3wixuExpZAX5hU9N1TV6SWNudm60un9q8I_q4eHuwtEqG-i0m1nE10gXWSBDNWIx_0mvRvPRqvOiNFJCVv3Kb_AMfrry1JkEcTmuKvJdMw6yu1Jvax-qnunGgE-nfY4fOpJ-B4FUnvnTTDGq6If79ZhKdRC6FOIdVvYkTezXzZ9LmfWcARzHmUFMo7RNh1NyhkLf3TBmtrRIk0LfhZVbZgOtddD_CNkCocwfwLlkjgctZ7Z0V9JXDffe5NmoCExfFeaNA09pqOXRd0Mcz_TNAvgO5c74ElmLaYbwe7caOgssdqVPMCMyxGNX4oS6u7DB57oWqQ-fCjcIXfQS17AU3tjL7LQXc4Z-JJBHVUWEJeOgbghL6XiINuRgOJVFuqgExq-MvVy7Y64X5Hf7ldq8qVdcS8XBtDBIHi1ny9Nzn_3Jw6-oReN6pI2Ahwv8-1JQ8mw6pLB5Ns_63FReLDmbBaevBZPKWgUWCuuQM5xrYDx04OP9L5LzUprneDNalm_jadKCe1PJKxKcUSi-svNRKJnWZmWHLAZl4T0LGiDq_9f37fHV4vCA8biJdr4UZaP3lZoORdKxUvntbOvZfDG6nsBiR0Kc7gA_yxWcnPwgaQkMhWFFGsaeadwK70usi5HDd3cQNYM8B9LkDtLs3GOVBpi3YKKOOC89tkOJ1yJfeGrPTmWCWOopvRtQPVu_yTB1RcAEIuP_rqiSoUVQJH-jQk0z53xXEFnj-od1psD-Pncvl6EsHZ5o-Wksztv_YQ_UKD2T0yY1zXY50422SE_yMSe-9TZLQPwbV7P8QnP_tESD9RKfCP5pkGvDcIVlOw6TYFiRHWal6MJnZoyPRQT8Ka9dtRZ1NppDUwItyTD1XqoepgDHdaHPlZxNwkalr8y0VR4_t2XQCvmSzEa8KpJoX6RFOQtQ9qWn2Dp-RN3v9f-r9megaKlyff68wmbbAp_O7ZSgW2wN0DkOjuIxtoG3YniATQ5RpNoP2p7C8UE_38SOxsA9YLaVzTUCQ0EwwDrg49JBhtUqaVixCfR6MPxnPCvDVMFjH8-UdYZGm95pJsOdOVHdrYm1DddEty5PLteO67t9iw4KnQjyuc3qmw19Mejpb-SDqHwW2hQvmNSZLjZG6wDzFR41XziCz3k6-yK7GWgEPQLEDpxUMfImDRxnaUKjIT9vwiAeMrCHoqHuIpZCzBJcz1OC--ucMZN9ylZrD9mryuf-sr0iXFVO4v8oRy7gWPptaPvgrzyxlCKAICy7Iz0gOeUsqHG05uP41f_FNkXS4h_E5-kWu5ZCoYhRTPhuSSnE8N4aPSSCAd-nI-iP0k6aWB6mcDAoWc-oigfe00UpPH-v_NyuDao9TjIJj-CiiG94EMV5aNlZUHhM6ZndpsVHOJVhQYYwVet8GguP_-gz9pEyVX1uikO5jeotKlk78HmIxyjbKJYChk2qW0LARnZbq4RYmfr8G38eH4frlopwyu44hg7IwyoWWu3CtvO0pyL7xQWY2O01dHEJeEKU9ruSwElRrmAmLscmK6yN7EVxjtgfrUm8yErkTrRtNNmGChMRqaaaG94CXCWojQC-d_XZmR3tO6ND2TwhvkbT46mm63zRwmJdxy3zBSJNn7iRX4FqFL3DUhXVIthPa1DbPGCjBY3noqqwTap6vuxDL5pjUJA3XM4DiwSRX_LGo_S538XMCJsnuMd_159ISQa1C9m0VCmw-WMM-jh2askKID5rU8e7b4isImTWWoE_zEm4tozAgiuOukDrQsuxLdrXnX1HmRrG53zl2Os6SuxNmXTc0nVT_AqyN9tLG60wLHKxBSFjaemav1L3yt2PFpJQiHTdHJtVsRibe1fbKeHt_StR8rjo3MdmWjdlmTrqrCtasP7VyGJIYmnp8f2trPFUDC88hZWyS1roqOh8V7ajLIF10HxvesDfUDWpT0QeIt0wbhCEi_LRLjNvF_JhjTlOaek5U_PSifrBVxsypp97PkjMoogp5rNfPZZt4fYyUzr9wzpMIpq1P-dh-ft9KgoKXWi8UlY5OWhvYr86_6M3mz79PY58zVU273dG3finnD2Yv-gYTqeoqH3SRW8FaP5QwF_jhxeGt0n4glJOpOspB6VJNe2L6xGrTxW21zHl4aYcfaODqG-GICJuwcJAGRC8ulO6c7RKqa5X82Ns67Fq7PZmC6l88R_PgGA1oYfvhyilodFF8WeRrxRR4lFYkKa04oSZY239gBp9sff5C6cNO5Q9_8zr6v29A8Rv5HYjymvPkymj2KBkYq7L8oDe97XyemqGcrPlAFiyYKClpYP5XpytWUOHcmvpSKlcB3RCIutjISry9YHOk3oOTaRczPOunnueF-xwFs0LBxpOgIPczsx-gWrvPRE5fRZzUe9ELcu2lT0jSlPtl-0HHxrpb5-LPryh9lW8ZaIZwRqVYsop-Ig6z58F-UoxZEjnwNtgj6iKL0k_31OR4UhPKdqnT1S_eYsCauqNlTSOEY6F_933tnoyIOCBDDQKOXwXH0_f-9vkELj_TQlgwVNmz9I9Mwq_nSqxMAIjwDYzlWq5cHCAavRLbVAyRlJXUO8NsydxuVStdLQAY17r_Yb3YR2iv3RHeV7k700VxnigMbZLoIKKz4St7sRMrMZQbWN3tWKGON6_N6ldq4IgZzbsaetF2h7JU2jbJxA5kcxBL513YfGsDP4bs7YDWdqVyCd3RHty1sfGmOALm7KVa6OWqUVm-wwQp92QUKo7vVlzJdufe71HyzvKm7f1plkcbehDRewJOReZE04q6HKrtQg5IMVN0fudLR2ZC509404gWRBCIcw7CMqLQ4J_RFgkBJwxEeS8Ca0zmADx6tgOL569niK17UcGxq9pdfZe1DBLgQ-1QevultUBpg6NeoVr6E5nL_Abv2twYq8YNneIxx0S2ZUvVWu7zWMpt8DDOSYaUqn4Z53DtWDxPnL3s6kfqjHLkR-8BcZAuFHdEWviR3D_aulmPZHg9tNQsc2X0VoFSsIH9vS_H_nYeAK_02rL_WU78p9gOCB6QjGvGq2g_i2yxB_IbUgnlHTzn-uTbK0yRSgfej41OdesVlkxQmJugaHihkOnatSEFNLbjC-7pc7GwpJ2tZ4zuuO8NYeA5c5RsAk4S363T7m2B4O9ZaUhNQPxoQNeiYV-mRUfG0zCI3OzqhdyqWQODmOOjTnKwLivWfxd57QQ3jqKHdpPwEAaXGCYppp-53llLTiEwfmirgDn36KlseHpipHrWS-ZY5fQopSXfGHjgIilb6sEhyMXT-W8_NnSsu2u8fmyY3xNwrtMofeVjfIeJm2VBKOaf-Rbtkeh02hIl2PZw8arq1JYdA5u1btly7EF9OByWcQtR8J1MdFI3qvH5sdoSOhQJauSF5UeSFf9vrMBxd41BbpV2-o5vfbIKmccGNP0HMbMtOYzHDAO6I38llsIhCG3Oq3BYjWGLuI-dK2S-40sydoi7o81PPVAQa9hqIlWYUBDMatIXBiLO_OShgq6N77GBHqq9oS0GoKSTmjsuMT_JY89qZo7v1lk6IfOSHhPo369vkeI2nxjFWx7ZB0t6EMMsbaTRcC-3IW7Hc1Pkj_XvlVxsYrV86GIJWt_LR807gmOphQ30l0uS4i-m_E5Ul7OV_Jk8BkTnuUTNc8aZAK3EoXqRjFglilY79McjqMc9MMxoiHQ-kgF38Y20GrW9zk2T1XQtry52qNm0wlzluUZD__891S1jysc3FLBoUIlG82Qzxb5sulov7mewUT23BcC0FAw8HSWPqPeQOgxc_yiTU7huApjFXLdvG2TlRhjJFuiPSv7PRcEIoEgpeIR036eNKwzcsxl7FLtnMdEEp2IbDc_nPlCN0xySLus1Ol_XJXjlcikI09vLaoqDuCoJP1ZQp0w0mN7fLm8CBcF9RNg00miD0ceDhCk9NvM4Ve5IREbt-MWfAglz0B7dCxbE_q-ZhDz9jf1rMEuiHsh5MMSjNia2CziJGEH0jmwstt3bgRc703AZbCamyROxeHYse2JgfzV8T7qFkjNJYmoNyUt2dmcIF_sYkmA8nKaJUPFEZC3OO86ga_21tk-rbk6d1O285kXj2-xxyngN7GWEEb9jo5B_GNLq1Jgb_uClSp3wxe8Xmb6np7pLHPIj7z1ofi9e_vR9zyJIOHqRQAX82FrdZ4pJuZMkSIPR9HZf5gBQoB5Ap4iAvm0bwA3AhDZbv1duRFlNVGifNIy8vjV0v0CpyWALR9W2CD_8WYXlRsfUw5Q3wEOMERLWYe4X73kNEIGYvLJnovdpXdyTJTL8FGU72EML0GQ8xQO8MUTIbj31mjP6ZVlGqpmyciU7sXNxzeHvXLn_KYaesX2n5l_sdBDOdRm1nBX73tQA0SKip3zCChr9gSqaofLZ5Y5ECOGRR2SlpCZ8C63sovThNdb79FLSjogtSBd6aquzXG36N208E62IBEVbZ2odmCZSeg1YkgGWgjQc9PbhGIlwbKLdqp9ZvfD_BzNgQVeo4Nd0OsTDhaVThXm6mNd4YAYDgdJtEn2BFUnlqAqJnJhp-nf4GRseB4h8NG05ZNn1AJUxVRUmVOu8DSSmauPyDSbe_actAqDAgGbzIVllTrB8WA5btY3THzzDViti56TBNdjfxNx9H9z8k9_DjiSAAzSvG5PHkgY0Th4c9T9shz6cJHh7DiJH91S1xlD7SU8AtsS2p_3EcnU6dJ4qLpuQ2_IeE3cIWAA_3cPQdmYefEW5wu_9vZL44VYb9EQFx5t4xXMrXShEUSMZXLoew2YmceHZs6a1k-yrvR_PZBhce5XtumF_TIINf-15niPkXOCr12t-xbfXpvquu2KwY6hXR4MKTI3IQqyo-pe4Nm_hXtqPIiG1yo39tQPvxbAwTHS4_9YKLNTOTP_Z8TH2mqztL5XaR18ZXX1CPuwueznWTOOpT3gpkGZa7a8fLXEABTbJDxySVJYawxQLJpH0KCTa82ZilYfTYxwjZHz4Mjf0qX0d9aTaBtIJ4zlUQM9MdpcWDoAwEWsxZNrH8HBXZdL5bHiJxPB8LdeA-dALZPxNGw00aVrN7Y2dwXFk_3ngGs6OZQfTfjwwPXupXPbVfwuIt5_xsr_XFHWyTDbUSz4gTMYKRFYpyf39t43ojrP-nbtROVm0MDFF0mYfMo8qJH8xi9BAI4EYl_bCUzbACo5zR2R2nsCKvepjL-MN6poWTsIgC65D0GouJ--tRkBvR6lLU-WyjEmOJyR8BKtIK1z2N21eJJLgOKmktW9dT1W7xCEoSLoXckqncPstgEt0eHsVzYZ3qWREwHAd47HhkA7PKsLZHHQPLu-FbdO00LsVK8KHwEWW84Lu9Iz-yHC1g-JMrt8p-qfGAIIkrMvEgkhuybjaAtBHCvT2uNHFc0PJJH4WfAAIv8cTLT1-8XjxbJJHNorbTzS74Kag_vZFF34G5wnb6NtAuXwuwfk5DdANY7bOrZgNwhtQfx-SreEV50LCV3ij-hBVMLIielTCWrUON1H9pmIZIbfIi5NEht79-jpZwleskuqM3JFEdinwrtm5yOQsLkUziEaGymV8L1OE__maxLW-EAQIyXCdwSFMpKIoBV-QLGvM1DWC7LBnl-4nXbM1TcbdkCeEJ1vdVB5RaeUOn3qKCisw_P58Wxb6V8anmE9qeCPL_K_pqt3n_tlFVvtfBh3ZsGLUbF4aD4w40DHhFk5XHgVlXMVnlyQmpsiR",
+    "summary": []
+   },
+   {
+    "id": "ws_006595987b261877006afe622daba887d09f58fd90a23bdb28",
+    "type": "web_search_call",
+    "status": "completed",
+    "action": {
+     "type": "search",
+     "queries": [
+      "Descript podcast to video features transcript multitrack video maker",
+      "Headliner app create audiograms podcast video",
+      "YouTube recommended upload encoding settings podcast video 2026",
+      "Kapwing podcast to video convert audio to video audiogram"
+     ],
+     "query": "Descript podcast to video features transcript multitrack video maker"
+    }
+   },
+   {
+    "id": "rs_006595987b261877006afe623028cc87d0a8497c48510f4f8d",
+    "type": "reasoning",
+    "content": [],
+    "encrypted_content": "gAAAAABq_mJP-Q0gUnYOK68cuPxaId8mHImKy2lPHuJAbvWzcVOPtwv6DKs8045S--wDuEQp3T0D9dq3nXpmDSrZ4j-jooTrKlFpIStFiP7Kvttec4qEIqyWixiCYCKfJYy6-beHobA9EXSZmYDZlHLMGAK1HlWp0O8F4yf4h9jTNg2iS3rZ3vntCnMoKeHZEr8dFIBhJpJ9FeIZYuNu9q2LFYCzwXQSS9SP9fgLxydoE8GQMUHr64QQ80Yoes3Bry2NRuucB60I2J1ho90H2DIZyp-B_4hJ0Ql87hP8gAS3zQcggsmgKfWwLZxz7_jjxejRB8QcWPQC4mpSl7UnW3vUUf_MkUEMkYom4nUhxv0OVWdsVqPKRszPZ2w8CLS6mnzZ-XEbmaYEIxJ4dCm3_SANtMG_UblIkoKwZXTO55dWB4IMAl7HVmSPge6Cbn9WL5t9kEwvbYLU3E9E8n9XjXbPjnLcOTsWHYl--Zu0r7PMK5vSmNjp3YoFaWLxN02-9QFvH0Lqa32whvIOkv2wRysOVf2NydxCodi0YA0HV-G1MffGXELjqeQXS8baohUj4-K2pxbN4jRDg6EIA08hcC2DNO2K69s--M_hxqjVXkXtUWAQ9JNIUgnS9WWByHYrRX0M2QvReFKSHZGtS1NCwaYXXtLztSaX3AazquhwLP1ts10rU3c2yiCXa-Yapyz_XFnrP2P46UIVZB4In-OubaoJw86vHBHRs73NEyn5SxW9cUfxjRemi5FsxxxOmnnfuALItrKZAIzIOBzlJou9-K0xUMCfJGe3kb7t0tBDBxsHC2D9kN1F9LnhMKWYE8mRFficBL6lB06D60_o3Cpm4r3aihfMvfnJo51VamvBygq6840Kyua2-lInWf1Ye3EpFsXsvVTgElf0fzWUV4SIGR7fsJWRdsByZMj6uvfo8nELW5RlF8hEC8CF-hpV-ZZf60cgLts5MQLATjMKV1ZwebYxV0CiL_uTyiTEYdCYxT-AFH9aDziRUBAQzpQZ_I4cNlb839kFaNfzACZFqPQawNNkGaTgrGDZECq9ybbMD0On7zn4oXAfMCDue-rXHUGr1NCcfz1W42fZunmkns68oKDN9QyYLYaQICV-xrBG4K9Q07GPkRq0RHavgvVNJVUxl0RMQzZk0HdJ8KT8y6_g0_IZI4gu-EvdEY3CVDs37RRPDj9e2gS_FjZc_Bk4W03pNXo92W7F-uiRzZZkcmfwz_U9N3w5JwDBkLLzDmFf40a0sTm8OM_C6a9xiuPZUeUOh7E7mb6AGnp8lpIdU5RPh_fvkg-TQ15Ytw_8fSoN3pTo-OLQxVNvl7VhlLg20I_tm5potDFyy1VYBPwvRJiqvjmKUkRPXohkVSOzCMWAlA9H5-L0Jg5JJjEM2ugNEUUtM0P6i6mhbqp_v64_6irhefcoYwZKeNE_2o7iyi2w1BD5h7TxRkGSgBBuwhmzNyYblyE21DNb0pBr9ObflNLT0R11r5ZwMqTmPc8YUjrvQY6vGNR-gCDgpUKiJw2LiRgFe0KsSPAn40r4vYcDA08ukyu4EqoR7WYUSfNheG8z0-7ii03QlnkN8Wvx5YeL-d-XcZkcixBZ4xniMCscruJpxdGDrOmJduunxkKIqN13P8JYEjD4aOYuszLHTE7wBaTcFK6R7rxA66ASlUNjiuYrx_tz824rio8NMKkFd5GQ2YsUoOPfMDur0tgNt2XJJfv8pltGV43-Hod_tTn_66seVP4IX7c1zt2yWffoDWfItYRYZ0JNmErvU6cS0IL5kHIfHHykwaa2lx1NSW8AZmTc48IIjpq7QwmEbViNz-cfbBoW0s1_sdKSyNCIrg4eBoRhrnKMfGvtM7o_w_sJAYTxB6cwx5nH50oAz86r8R3L_My1ZWMl-xwJbOYvW6t9LcOSpvLC9ndk4gesRMCb7XxucZyvQi0m37NLq50tDBP5I_9v2-cS_xafHvbBJS1GycHaxUnUh90M-BaK09P6M_zOjltwI741ggRQP_PwqfbdbfQgKEAJ8-9CKTNY_kw-QyXtX5Bz6iLfKG7TJEhFtdyijC4xqg8I80RQkjWQMwJUkNpiBUv0Icbjwi53__0pn1a652anpuoAEa7RGqc-kyUq57F6wgn5bLiLvNFzaKceuWSK8NR4SgCesD1dpeUL78dxn75n6qGMKZOUcmmBpPwyu845NSNd1yKp7NhiopFxyXi_HHsjy6FQA8nH2qHddN87-7Z0p_2B1Sjlz-Rhi-WqhNwkhi2Q8hUcElbKdIEf-L9V2OGFsL9k3epUHIOopiTZFVLUFHv7F_iqDg9dorw5RQP_O0DGxumDjdF41LFa-oSy5OTQu7HwgmIpCqDWJFWGKtFqIbNF_HMZg1UQkvDwXNOhAycBjKDV1AYXYt0xv9smRkd-471EtgIO-WbkyP7JqIfmq0k4OlPrrlDxeTuL6Jrcaz5zNF8a26ucI1gpAXUqNbCjoCL6fnT7qmObRj9r5P758nvH7nFBZ_kuuRK5txsyq3eQC4VYswoJEDgSR-e-j2SUuTcXEar-OdXv4q9G4q_uNLqp_Vhjo28PAdG2NKKMEe5Fa4rWA73T9mTPhcQCsYuAiG8ExbJ-k2m7s96GhFi4Obn-kKxzjbv3cmix3zIs28GUR7WzSKS6uqfQDECwSfCc-SlFftCkOrKgWCy4RnSPIia9QUKiIKuRzNz1nJFVvfVQOBOoQd7RoWz572vlHPpeGXHudaCf9XtS_JF2JmCRODuVBF3afTDRBEvTJIBKsicBbkdioUnJSHOpgpJvDujGubyJNalu_zYhipMBeLIx8CszKb8yxaMV9cGH6qj68cH2eLtGTUHt_4tyjCfNQm8Z3QIxPOa6EQYOXR23qg4k5WtVU7qcOugTNe3imp-3ia6f4XoN-uy_jVT7X3_6qQvhCDggZmAG5Zdo7vTZzYbgKLms0TVht-3Hut9GiloLjSfI4ehb6-waqIwSIgjzenn-2XuJ9hd6Zf-prGYIB1zBKevbfgy8iiyrR5H1nDZpt4sugZLrXZ9tTy2iblUQqnUpQf25u872lgz22FuL9fsjLEZZ2sK5CFHq4todgNztkszk6Swn35eaj57RappNBBICOKSLzPmwDq1DVvo-hgTYENFMqe5sDvDYO7eDUkhwRrjAATV1qWhQ_0SF8R77pE7UWNB42x42-kPNIIbgQV1jgpP71zhsti3hOiuwDrOKphyQU5rhJx92oWp1NKHUVzN39-xH9QmlCJTkVOjqeDwqj8cjqkQIJsJtCjo1CYjbYTMaAcyRku2d1mKGWab8TxEYVWjI8VRLjPdq03HYRREVy71JwTNVcqFJEEp3rBfdrObwaM4x8Mhj-n_TX-e4a5aLeqcSUqeA5yLByPEdAuPfXXE1NenZVgH2PHzQNWBi07iwwnwe1MOmhMtrglVPN2351_rTZYkLqqol8WHxDSwGsye-SDHKVVa7DR0QA-pW2nC9kA9QlP5SPqGHZfc3thXA8bRhIseMCtuOqE_uWHaclusPdHOiJb6ClOKeDfmTabckr0WyRTPBFMWvrzG-eqpeFk8KAjQ8LOZdw4R06Z1rfmw_Se8imPLBZYfySHB24vot91WZ0tic6Cgw4OpgxNBXdOeOcoiBCFZIz_8D_Cb-_mPPEJ8t286GIRx6CA8ditW7V0GLugJuBF5zP1UO1BbXURmnXeuNzbQBvPk5WJh_JXOIjK_GpXOgYh8zcKMhTfMCPBtTodDXDpxb-AykB3Pwtw3TaIcCkhgGwWqQC1vzriAUPNYSsbnEm4hNfGB0NNID7Bo8bXxCIrVeyPAajzz8M32fkdLLJCZ2SKZpUz7hzZmZ0ObcKmzJVw_lUVrnYJpPKAeUi2Ehbkq1NiAjQWfWJn8rm_D88BPRMZV7Ws8488b_R1oh5H4MmOiMI6SVi7-11i8dQnHWMutEBHCsX9x66ypYNfPmiuIapUlV_JuaxLLTydiajzlx1FiTpD5pVVkIwXjexrHJJwiAQBc0RT78Pwsvlr5s0eI5DYL4TXqzcQNmcmm65XF9f_xUR5xgwVERfAZEncOrFCvRBE6NyqWCRJelg_UbUXlMioV-dwt9JNFViz9RT00DhN3zjWPzV-fdmA7GcdTYe4mpyxzrElVD0JvaLdRgfpsemI6X4pJIjtPXZdJD3NgwB4ffSNn5rZVgnqQHWJw4pTn5W1oIHFh_DyAIoNAED5zkJv2PL5vX-tQykXKxqBE7V4DfXSLnc40aJF0kbtFxmUpROtU4kc7GCsR0Vz_pd5r00_UiTI9ZOxJJ1H0cLcQL-n1rcQGoJYzLVvWvvCJzrh4K9eTR6-WbTumP6AGd8y_VKpf3NNIM20HpFnkyEJshT59zkKA1rLIo9--tp5Tto-xoJvTouWW1CuhszFTboIIW2FPtoZxXpEsR713XA9_IWFpC_6etFGMY3yDmxJZFUBkWaeJBYxNbm-JnsYwJIMqV_PnQu5KC7yBH7iBTxwhCm39cFPOprlNgsdUZOvmLsFU6NHJGQh3H_ieJbcuoqIe0N6ZkJ5pry5AbWO1A85pSLr7Yn2T3HINk-4jhCn-9Nj4X-SlqYQ8f5XjRsZsJB_OkwiKNEZ4GugB6O_kJLQ0YZtQoGc8mVETO2OcG-lJ7lGlzTIuRn3RzIMofj8yidydu-KxZXhDTgUcz8paz0dV3GeRgnAbeVpK9UmqK022XOxYdGfsTVW7tVM1vpAeUeZD-V-58HtnNZR4Ta05zt-M7eYJMG1jdeddLJND7IDC84gKw3LCZpAkgJYth6ZT9MSUMRcvIFMbGEApmESpprizb29MzkqaVh2dzVDc9ntsHXdAa-lIPI5l-eilROmwAGjQaj-7ivjup4rCidaO9XF0TYvYQXwAC14xTRFAj_Mh56FrmqODHnn8JSzfVFNES84l13MSXPzWsaKjbcVvk47r15cJ4btrdAj9RoPNit9YShTaFQQhyrqY8lSQ8ZhLqOL4Tqih7f8aFOsnbtsWj_MUdyJ_ysErPiXSuKO2DCV75I8wQiVSji2pJ8WGlFERKik1itX945Kh06ZDA3ZVH",
+    "summary": []
+   },
+   {
+    "id": "ws_006595987b261877006afe6233754c87d082eb264688a376da",
+    "type": "web_search_call",
+    "status": "completed",
+    "action": {
+     "type": "search",
+     "queries": [
+      "Kapwing convert audio to video audiogram captions",
+      "YouTube captions benefits transcripts SEO watch time support.google.com captions",
+      "Auphonic audio leveling podcast loudness normalization"
+     ],
+     "query": "Kapwing convert audio to video audiogram captions"
+    }
+   },
+   {
+    "id": "rs_006595987b261877006afe6235f1bc87d0a4a29f3c38f2b649",
+    "type": "reasoning",
+    "content": [],
+    "encrypted_content": "gAAAAABq_mJPsiQlodJu5Vt5Y2inBziUc_IGwijkXvflqWpYxTKzeoSDbON2vIMrqjRsOSaz669HkwriIqIqufF8LkeaCQjwy_KwCf1j7ZqlHrOpXw9hJw34pMAXeEgV7QvfpERWnMPJ2a38nsA_UjuGJ-pbhF6Cjz1ElEnvTVnLdQkcrwO_FufqEIev-QVZTZOorDHKuUbuHlVYl5m4P-zzrRqGITsdb0nSdvwitzUAtC_JNsNaUisnnnpUOPcdUTKdeXoFWTvkIEXMBlV0OgWEu3f8yix1BB4Zvov0b2VEyaT20r4iCZfC-_gYvG4eo3GaSSURLtHHlDXhUo8JMO3t7CFtdtD7P53NjTA4_aLYyHyDfXKIq0QB54RBnYmkit6G0CnhwCcB3NGL_WFGaVAckUoQlqH2usfXxCi2xl8Vuc4eb2IrFWNL_yTtnWm2d_w9Dql0mlXkqfSU0RAqxyVCG_bX7RiiVUg_nUYaMbkykgJ-YcaJ0hLqlJfnhgnilul4m_beRmEBczjaS40XAnCLKiMPMVI14h1TRy7Xnz1pRV_PHALIqq9xmdczPX3vCBhM4xIR-1Pyko0KnZyCFiQVRDizouzb8mu6Inxr3Bqz0B2o02Kya4V94MhGWQ5HGpuvWaefHXgopJgH24kkOMLxdrr8lA8acDAz7EKCilltYYl7tKMF4X4jGAIC6up8X4X4Mz7uoS4IbRBXP4lM74nToYFdRNLBxNUWBkksr-9ZZ2CSV0VM5WGLvdVjskDGTvCfnFWnKaKPY5fDyGPDk4xEaQVPWkDIKZk82rA6l4Al5W_H1eFWPJJ5aDCae51JG3KpL7QrarUkMdmh-TLzo9S1s3nqe5S4RkciesiVcxBxUHv0f9R82F92YjK7rgDVvq5P-rUeCVsWSwn_SueXZzcUrMlzPnoB9C8YkZBn4ZQH8Yz312o1K-vhBj0jreznByC8ZTpWvTGria4Hhk1PYNpwZp8fwoQwL6lineqnhgPxXZeB6nM3Zonrphjjqp3ORFiOW-E2WHoiRDBkVP9ojak3klFkLF2257Yw5uomeTXkgcEcSVeAEwd8A6oSJqaogQ49E5zsNotj3Qn7cYnxeJUiyKQPx3Ru80MLDfam4CDbI-jBiWUWZYw647lE1l2U-LzK7EAMyJ8-ZWRuOOGB8lB_ouEiRPP6PsTu1EL9z6xE1oLpScSr0GsslT3ObRAKvmYwkhANIpnVTIYAreY1XSnCbWaYTWTa4etmlAEXs-ejJjqDhsbxbfPlGdRpCyZoTwJ8jcSS2lkat4e0iZF06SQRov69bJ5usibuj3v4NdDk1OaFFme-l0tqSCpCNsANNNrkhJe6sgBDY_sLAv1FueGQ7t6stdii3O0fGzZjZZHi2SjXx1jDiXM4p8BUd46Yrpk3nY6MS9xz1sGLwWv3hp0KU9qBrrEcsA-COtfJDtsLE8pXa59WptY_WqhkcTrZBWanxfZazonIGxbjStQlZvb9IempRo-7lT0OS39bdV_ieDbseqUPW87rEq6jfqtJiUoxhcnuke2X3aqDXDiWQoSNoI_FsFOAD2KvGUjBxN7uphU4wZ5zIRJZaeQq7l7eNST8yYK5GvDyMyW9exl3Q6_p7gV3noVDI5aohlAGquEp6bxboQWtlCfGzO7vsSfQj3UUozf_DJjXtmvC7I3gonSbwlPBjr0_p3Udlcdv2RRp-Aw06Lsnv3MBJn44R17sVUgaRhEr1tRR0hHERvhODB1wtusfHSunj3nuFQZL8XK0pH7OTgciSFZNFxrdBq3T41Am6IaU9R4Q6pzOw-du7R-aQ6eTuLILDfDSOhUISMmiH-LPf_EpuiAhrBiKadebd_suknPLjlj7hyrMKv98KhRHX_UJ7OzIc3k4zEbply_hUj-T3xbvyK1S1wGj148QZtI3X9T_RexqpxxbyeV3z5cO-ZSqNHRkaiugS1stqQBfBgXMY7aAm9LgJym7i7JVem82XekNj9428rNbLI6uNlIcem4fTLarpk0hsHrRKE579ObeKE4z_CGKbzP75mBA5ujv0c6jsrt6KeGjdiFbFBcU2kYqts11Q2zQsFmVfW8GosLwxSd6EfgZRRdHixnNVtNizTaVFNk54xdldx29QOLErChHLmYnAkjWLTsF7a_PNOA_-X4DHcWdszwjr_mczq832kxIwnnwOGLPCrnjRa6QHn-C6fnpSa3bbzDaXVWn9TaoItNQno_5FMFG8CADsx2n3OyopS7161-xFTL8-HW-pWR7wKl4VEx1x7KS8AnRdADlXd0BrP7YHvlX2k9XZ-XwqqPt24vNSYOtJIFMlo9kGk7hkRwmx5FCZBQFKzR0AdAQc0lAxt5yK64Q7tkBO1u9Me91-8hULi-HQq7uPqcLXDudPIycrAIv5AGUQyx3jHfNeajjn27II7jr2C1XjdIVHB8XjfBsyKD3jyT8RyR5QXnNwiN9xL-3D28-qUXQOZZG9M-72TjPpeJqUJi0bVSpOyrgFuZujN72w9fXg960qFn-NeG833fhpK6hUbAMxRkntrJnNXlo_LIOE9gnYwoipilCXuX5yRlGcogWa3DatRlYtP-26CRTdBAMqce80ce89opjLwQ=",
+    "summary": []
+   },
+   {
+    "id": "ws_006595987b261877006afe6236fbd087d0a0dbad48585e4a6a",
+    "type": "web_search_call",
+    "status": "completed",
+    "action": {
+     "type": "search",
+     "queries": [
+      "YouTube recommended upload encoding settings support.google.com YouTube Help",
+      "YouTube video specs resolution bitrate recommended upload settings official"
+     ],
+     "query": "YouTube recommended upload encoding settings support.google.com YouTube Help"
+    }
+   },
+   {
+    "id": "rs_006595987b261877006afe6239a9d487d0a9b1340af8692b96",
+    "type": "reasoning",
+    "content": [],
+    "encrypted_content": "gAAAAABq_mJPKjQnCVXndXuttd9NlE24tsNUEr7gNHyHovZdAQehrY--MngpAYt64L-KZ8IOOLzn_Pexekn-VAXPfPpatJ-xXWeinM-c559Hip6lIIhXJC6N3tqmy-m1STr1_Iy4Q84YlOvRv1NcczkG1tHIjKGg8CQSBitR90PcAXkxXqswjvv7aYYop4F1dliSbhQx8DlHnsVcyZPWxLr-QCfZiO874T5oSITtTFbmjWjFR7jd5--TGWdeZbFd8E_f68mDq30uky-VqqDhDvomOuh1dkuP6QMxYR_Cd_9xUItL_mPq3QWN_5BPQm9hsRrD3rZ908LDLfPgZ334C8G5Pda6Qz9tHkkxuS5w5zFuhZZT4rLwFrnBKX7SSWx1mo7xhWBzG37-oSgdRLckqYUi1inNdSNtA9QFQNcUYIi7kCb01aK5tJbhceurqszNIVvFfNWZQSLu6Qre4Xj4b9VFpoT2hrqEh96DaGq--l5t30Yw7WC2aR26gypDexEevzLrxEPbccaXtW2AmfIRhi0_ENiJ6HYSnU3PV60LlhWj63yQoPPr-EfTZ4-hvCxSu_St9jV2ZSpSSqcWbYqtVK5zrFLJTwgBYJWbr69WXnKKeexF0DObdfHUKtwFfV7wfqHeZBhqv_gJkxGl49xka7HQxXY9mchFCxKbQfvsZJlXhs9i2Uj3mdMkS623tbL0lRNc0FOAF0sP2gd28EYhUeHRTRClrwIQvQp5-S60tQ3bssuWPuy1SjNpo3Wi1jiN4pT9sfkcsz2dyI5FUI3pnF4nT63y7LAtmzlUOiC4QRW2o4cFCTJhXgn2eZ091UDuYskfMszZkvsIBOwHSPW2E8Jrea2bc5fiklE5swxLEUz6Di6fZJhL8Ay02CkQ770YTfGs2L4HLNoTJKVKN4w7x82MifOAiwt-cpJRwYqWFVFwpinHxEgAu3s4NXE2mdfsM4TIsyBgAO1aQ3Kt_0q6Fi31ToX-RtqSlagqNJWKAAtLtW-m0JNN6K5K8b9YderT787sJo9fptMoNBK09bitICDrMQnVkL3nnhykG-r97kJsTH7r8ZzoM4utiFEvGzFla0w70qx-futXejsmCqO0kAlFOr9kX4uqDE3g22Z38roVofoJ5X-ZdHqzMTPEMRfnvykJXOjUHghaFUohbUvzS9PypzwbQmVlhESWSjMTZ8_pmzNeL9brED0jV1j8JcEvqqBxbORW38TRLCIV1u8KXi3YaqRe4wwA69_k9zpXOMgtHp4nAJVT7FEhHcn_LOPlKam7gty2uCp7vz-RhhcfBhIA2C0QFCfgTE7QbU3WOC3M3eQ-qrXbg2utm2nt_dahIMaxFiHUQYb8Qn8956rmMWtrbgcV9JJvEYxrKUhG5ydokFh7jWs1lHjln7ohxznk_CIRYHzYowWUHF5byNMXrbXWrZfYE-FwQs9-rzu5OH__UwZIa0tCTazAZc0QqDJev6H-1aH_aW7ZL48nIGjV58UMKNOVknZqKuhf9uMloYDR6ObUYd2wR8zgsrY85hyR9vFNG8Evqd20hBnPzLQNS_7FwjE4shn2ug41GmvatmiulWrU0YHisMHR_lFZ2v27CbRhAOXSKYd31rtL0AoLlnr8hVSUVZmDZFZqvHtnQDA2SA5-6P6dtuP-Ra_LNb7SZeGQDpItduWfWRJ82XrDaRxDa1VI-5h1bsMeUd9QASXucjQtt3Otbk1G6yftA6JtWkRltbCNv731arcAMaS1rUMek2CRkT0fWIOgGA3m4q8kgl2ovsPXGpGVTcrTJDXRpybVtZ-kColtbSL--io8JHKozZ0D9HGeOvijiimJyn_tPtMmk2wef2hMUn6eq-tJ-aESjq9GSqu3SvV0FZGQORIyqKij9QtpGOySRDGQyZewmb6ZHsw9PhJZ0YOBGoVkCdpKgEmwqfmlL34SA-05YxiOK-GvbPnMThsI5ElOUbkBkhMFXyXsZ_PM-libRAADNcmPzxN6jbcexBUGfD-QS94YH1eAdIpUlQL6EY7DHE0xMNiOiRwOBMn2AFd-ZoDqaDi306JMPoixhLMElXYOfmE3dhmBDTfRNJy5Hup0pcgylZ70ufPTvN7mseZGn4HG5feHJjRAfCt_-fV-XtWw6amd1nGGGlBpj6WCfjjYZ8vpiYdYTY-OhsszZUoYzsDclW9piUQFIgzoH8W3ukX2d39bS2pBX0GyvDsp1Y6aHD_B4XjfpWDH-jEONJnJ9_PzAGD_icqQOcQJhuHVZ9ieHVIE1Mj80WfOOodHGasgq5BpgJJ8QkBgHvW5gUZNbk5DQgWkcxT3xH23z6lCpaXi33xEG02TiEECB25z8wXTs7MnsHAkRJCcD5gWPnc8gkZJPi2KI79P_p_1wJ_24l338tdamwd4UzsQebO4PDtJzHnFuZ2A3tStc20toduKY9MR5WA1s47Q1jVOQQKdUPgZg4SiulqNZUa5mSadIcXx9A7_BivVRXhi_fccn1SBKDnn2Ps_aVT4LBhVfumEoS0ESC0_nyZuTkGHUBe_DKNCiVbcgDHPzzpQud-YpoJoAqd9XrPvqT6Nce3uWxYlNGTh4w_rMWAq6O35CPBIWyhxKpzTEz38DohutDrJWZvqoutu4jcZKc6bivGjV91mlKtzScfjl4AV7kAd0ff9ggPwguSMVDg77RDB16ITLWsZKftDiC5rhguzlAqi3_WZY33UJYdGhfkI0bhtNw_3cMl0POxTjhMYFyp0CiPlqSnaaMNX_7Xnn2Wgmpq82HFmaMx9Emff7I7e-gfXOMHTu2oBGX-_9cyT3R28r85ZzIx1mXVcd6pkgGFClopI8xOG4RwDeBLC7fWZ9tO86A5r_1HEVrrACs7vx0RUDa2gJcPFcALnCnu9M9aM5sOdxEN3ae1vQf185jfsx2UdIUK2BB7OYdqmH2GC4WUtpKbqfn-a6b6FjNa27z6UCxmKz-N3sUxNODVnmgOEPXT-57v3a34vAOWvrnG40jglZ388P_nkPpmk3-eZrBRiR4yFUFD6yhva3nPKDJPglyFvAiKDQnC59q4CrSdPleETzhJhmaB3P-J9TocxkGSDib8hPGtVTxwc2kMdfrJeWYaPlim3NRnlDEtruW1u4N5kDXBg4T1_ltTsInngolOa2PsuoErYI2k3f0jy-e-QbtiFo5I9mlrCzXLgiUifuVJCMmCTYpAjOgygiW6o83ECFxQ7uiV54-ly5R1tTVyhANKSMtUmiIeQAXu16yxnntZFNVYKMi21t3UvbgictrdOUhmOhO9DZFLX32ybZ3Eu-20xhg1KlVTsZ6cYDUl7HtSuWRHUqeW2pKbdTmQyVd61ER0UyoeM0t0sJQAFO_CQvEk_QIhsCWoesbI5BNKzStklnT1f0g2zmAjNojSOSu1-_-cdf4uWViaeA6piwPoq7yGAnDkxKapQUCc23h2aUB90qiZqG-akGWcheC54IOQF4B-fjrLoWJZ3xjEZVTpc6kiblrjW8Vist08QYv7IEs3ajM2nvLnYPr64Pgl5jUs2bUrjmAWFH5bvIu3a-tC-LHN_8J_ftiZ9avgWqYH8gREGfoUZezeKvx-2_vmT8CUrIYKWzxC7yEHuU5GnplRY8RVks_C-K-lCNrkLCj1FlC17GMj0hEwUFMqN7ytfBjfLYur2AzLsI-xrFfaqH42xKaCpcED0dIFE8gvc7bAeDzMEua6h0IRJjG9e_4GJUIrR3PT4KPyiK85I_aYF9CbFqPjAaQRYijV3sSj8NZe6AYX3-kz_XczQHTjUYM17jsKCRkLSi1Q8pGrCUPDN1tgD1584EPTrfGrceS6FM3aisM1dGqlwxw-rj7qmYggrF0-DCU0vLGl29HUyAhE4UTXtMXljnEND6tlYP4gbGylG7gVSyyzphaMMElkNBDCFc3PD5mR27CHkaKpWAOnN6gZyBmO3BVeN2m7_UAkAPobo3cyPatXx_f4jk8wMuXH-L7iHc_17VyamH8BIbTNIKdtwb1dFsWCxJ4YUatLDqNRaZ8C2gPPD1ZQddo9dl_meTQRKt_vhj26W0-BfC1FwZVswoyV2llYHDspAAyOcGSzPaCNBzpjjer8ezyPOLwJh8HWWNEcYikFNsRVbpZVRmvErKzoRmr1ypDGQJQ8syaC2vROWE8Ppq_9ut5CmtILdCSjdhwkCAXYJuJyw5n3OC5bAhJ4kVHFEb7AwOx-nza-6ADuLXw06q2vVRCfPLgjfVrYFgmzUcUvTUkK7B-WjTZdCDMCkFHZPBsw4GnGwFQ1RciAFSX8y7tSK52Xco6Y3ycbqF2A1Rxpv4NgO8fjZJQa62QRXtjqauqhF7teLVD36_olR6fygjkYnvqLcAHWBQSs5PgudxMek5GjD5148aHk00TOALgtpRQnyr_so8ckz5gHztZukllbEyPGHgMyhCMlabnu6DIBClDoFYhjh6opgybwh_trICIX_tFy08gbjs-E3qWXETOTZLWipf6kd6c0-ZIZIoYuFxJxfEBihWgsgVZ7buaqgikp47XNao1h2P36kxYz69oqy_eUn5Qz2jyvbunb8KfmNEPf0Hz14-H86MRqI6PsiVFZ8xVunHVAhySf7y6sM4UTYPdUZOcBUP5o554JzcJSRY8yxa8GG8PN6C9diqxz75qxU9fbrDk_bfulgjVVxsYy7-0h7VLUI4nbyYtdeokcdHKhuun3TWoyeTxMjlJ32WpBFi6m3FFNuXaDd8kgOsCtEvKkV0FKQjdGvnesoWjMNZZeUnIrdfDx_dlir-PXVDRyyFV1GfNsbmj72d4PWdaOitlU7hYiQSat646msVvMsyfWBb_RELLb6XrvIsZzzyRlqK3gPgCZmetpScli6pi619q-6E2Ugn4RKQSPBLyl5iKf_L9P1oUjg3ByOabSfRD5o6iAzfTD6DzyFMkMvVSiJnHrQUbML3Saa0gdA9ctq1dyAJcaANuvjgW-17LYe9PQktJS8Kuz47swkSKTe1rrcXuR14Vtt6kOzHZNt5fH0zrFmILRG2VcUBB3ao3pEdj5IXkO8oHnQnEVFXCkie95rPg1Ff-qt4IfcYjgbTUrMAX2PVLnJlPf9dibHbftd6vxpVA1DCPT57F6vTImDK8Y46DPyvSKdyl-JgItVOFe-QV2P8aAmYSNePfjPsLGTP-gWLmF-a5Pv3QgmcuJew3zFwJFeEPImZ9nlom5N3nKJ1KZokZM_n3N38gk1ZsVIzr9W6_Ayn9u6Tvlscbhxra9P5IpIvEi2DqBmXwIZmmYXkm8rvk3oxM85KBniz8IUrb4M0_21qIZDU_EZbLtYQjeFpPRKyDgvBN84Z9-p0zCRgG1HB6Nd80LTwC-a6yEXTNZKgqiBxdTb6xDzdlRyDgA8aO7j7uQqU8NGfH5_yGdfWarFErPx9_u-X1mU2sqOSd53D3bICv23r-H9dMuTh0IBxDGr-_I3jjUIh6nnfjBy5SBuqf-kKDRg3lKmQqjYJOzyR7BL3MhDcvBsL9j2zrvvn0UxMAYlyLvTWN2f5okL0Mp5iyMVSkKVReTVxdMyXAppqoctKrG91azfzlKRIoPEERLSk0uUOlPGku4jmn38XGNhYhdcqIg-2VtyF9U4qrPcIrRifGwmYdVvUQ5U_kUrkR0SjBO9gjyh4FJVbWC1-S5myG1iP_BybtpviaWvI_Tw2XHOFnje_8X3KyOt20h-9iC-nMuYkXFhRbbyxENM93-TLcwiaFVZGwr6Xt5IA44MdB4JlUC3LjLKc5dcL_FHlI5m7poE3G0Tu8n_zgzoCqs-k61YVjcNTsMk5CU4S_iXKm83j68d1oqLPX5TPgtHlvYiCnsctRD5KHdF0ULPXdlBfNRCnI6zNNLIWkEzoxPfewf6ReaxbvZUtwaGoKg4lXfI9Haw8YRmVymuu1222tEC0zh_vLmgbt-8NCFI43nky0G_rfsRFlmuKHvOha-mLKobtfmeqsn71UPDHzq_72cDugfdpWZpIU-NM3-9J46Bi5CN-GttvK8mCxDnW4Vt17FOuczES8bhIq3m5HEJWGwx15fZfIXWM7r2iFKRRU4_IxB7ETVLQhWt_KFbyJUlYJjYbE-GWtPUzRLWrDzEaC8MwfijecPm_zBHMeIzG9WTdrY_JdVXRmW04h8NMx2TX2b68lyVGSrQ3nIx2-0Ix0ZV0aUFjBk7fjX6fVAl3LgsrCkxFzrFoSE6WKndipfgm9XLvAVJdpRHvj2fTSoMF129ieTB_k2GH8EtrSesrlDmqQGwto2wApEfdjyFvgdkTH1AgZM9KUiBQf5hf2LBFYC8UVl1EGtRzD43Q8EnI6X80SmKiGeTP4qu7w9PWNUB_eO5xny-FpdppD7oQOnJko-OthSyoTcc2Z-pCCq68PLJo77IbxZiJlMSrOnb-dA9NEBVU3QaZKW9PMlJ7nVDUeBwuBwOtHWeLvzsMzk3KobwzAKiI9-5t9_URZcASrd3d4YzMIZ_GIl5eXKlQYEcytfz1JjDOSKaTbIlW2vaP1HWe8nVoy_qBkkTC0R9Kbmut0IeOeHatgpEFVy6lvaRvT5uCNfzns8YIo7oYs1L_7s88txmWSXUsJYdi3hR0V262eWkkjBSN4RUCTLBtJYnGplctyIheyCB63kzYGlY28I-4lVLtFFPteNXPAsII_5lRaKJmozk0prtUonUvUnFDw_K-OJPU8OjxLkrpgurHDFaFBwbmQOnKr06tI3SVGMp0t74_ac_4A8vK1IQoCMBX4Ydr_7nrCVi64R4VPDd-HGG2lXHvTIDd0l1yeQlyjmcIbFXRFrz1M2tagg9wv5lz4n2UtkVRWokylvfTdZmGNIJ79__coaFqFYb573Va_JJ96F61I0hqAHsCQLIHpUfPGtQBn70qmQSUKxtAXV_6lpupXd2nkMzGu1H4-wru1fEo4PaoSIXzPz2fcbqe4MRSfqLZDczhOTe_W2wEM0OpvFZgloLj_BL1ADSZwTV8sQeCu_WG8w_4jzL3lOTeMzJ-VHgXkPp7OMwV0DkGa7elkJ0jEeAHCNI06cC3VdZ7BkzJVIlRlSEv23l1Posf-RpwkFodi19paIPmTSr7UNw__5mBOCvMqLP-3WoQk4-ns9t2imjj8hvI2sNutm0v4mmS1O4OBQjlOOjd3C-jjA3AGvfIeZe11ynyD7qn3gLDpZmxjjomO9sLCwYpK-1vLqawsiVG4zqripVMgcaa7VHQJDdk2jPvmbnWv1BEpGAuVJtzvCTszQvNBQRy2huahRaYJMlSNjQ76cjVNVsV5iz2cxsXB1E-bEjfQOSKm8PP3fS_LXx1SirxYVxudvGPNfeEZCU3Q3sJeBsQfnPgXpcu3_Q-CX1Ubn_ALAsccZrEtDOIJBsG8FlzMYpX_lAxCLVDItTQB6D54v153Suq9RUmkyvSYRU_mxfn3DjIbaLOC5kTaPWLLVTJEY9nKp4zd4ZLfNsSizDpozxkdBqeUR6tgET2-PmN9OiZGO9s8hyn1vA9lZGwj7AeAy6vHt3F9GHzoeKjAOu1R8X93X9qN-M9QGal6-XCD3mU3HsxQqZvHRAZZcNfeqEf1R3aukAelge8hmRp2QyBU7cdr3Xa-ZFg6iL_jEMYcrOLSDJWWgVyMkvxL4XRMLdDjYOif-LvjrDDiodqJEXQiKQrUMSwKtoBSdhFVJMJlrU5zGUUPom2vz62WQ3BjatVqdn5qtC6jNBnx01xARbuGMDVk-h2wZ4JKBByS_UNMc6a-YbLdfqlvxZYwPzYTfQfbhT2m2gXujI5u3uzE70S5ClILRcnc8UEeRW5BaQJ1aeu0VZpbb-41X_k5MLl-x05hZYSNadN651f4ZeJb2AAEQdjLcit1bfzC1-VySYXrVcNUDdA9ZSTLZEzxmvDlC7NLwLUWUCGrb_IZLCZWiMrcNnF6F6U14cisD5VfF2IPe7SiXfhKquafn483ZCwdSKAYHVhZp3S9y6RNqq4AXMZgIUoVLAFCYur9IPU0mUrhkgjESgJDbiFsWY5guCFrXotM8l_GYZHO7pFhULZ0NhDUC2SO1_9A7cWm-KoqUxe4YwMHnxmFydfMuqdY_quk_ZKYUkGnoARapcWb8PfqGAxB5CdVIn68rqECNyi3fIbtSfzHk8dmJOxdPKDGuE3Ey5S46VwllO638Gju-Jcic3ccjAbjtwt7ospWxHy1ztlmrrSGePSqpnbO42gTHg0ZqPgodDcwVRM6MiELQ_2op5ELKnSDkAeEaMd1jlS0AX94twNdtPNHY6wSca6JHoVZKzv32mq4tE6yBhh7MKdqrVFBbp9-EwwWgCSRaPjjDUu1DRyFg4P1_qNZvmxozEl_kx5ZB9Wt2HjtMdEqWiiUQPd7zE6weTh8JGx2ILCAv6pskwE7lXkGCwpuIM8JKVDuwSRnRGM-3rJpbuMPM6uANTfpbUTYWzlqsjDXhJ-SvvccRZT6htO6TQPqTmLwyTac9l77RLl-iATBiw2UdSpoYVXjyFM5gx593H-iUJIUYFrf-0IyU-AczzcXnqAkxwcpR_Jir_sZx0en62eM2s6o2JQNFBrwSxFjd-RDRTmsevVNnnlpgEhoeVqVy9o_1CewtqM_WBf9Mq_fZL0rjlu94t0pShVLgBmGn6G9PuuflieksCt6w4uaRsCuoOfBmHSHA05Bs0X5Y-IT4MffvhSvu3ARxHmNuWgblHVAOc5a9mXR5jxWrZTZDuAsGTGa8vquNvkSK7mUDmzdRaykAhgTjT-7SZlVGiWqqces8Um3Ivj8y8gI3dKyUZpISX0HVtkJZ5oF4SKmgz9afNWb5sSKWsjiyiPc-lmKOugdzbln-JSLmA7IZp0J2w6vdobgD3u-10Bclqi2x5A4629tZZMfTz_yhwP1JQtbiBT11IEvtdNwLNgxoa8qeBD1o_CdbUgEO17i_wMUvdikDMFsHgAfkrHB1gjf1czIUZtBw0M7XcdjZNoR1Krf7Qwy7DbbMIl_MPhEQN1csZe5ziIuH96zW67qy_uD3EhH6ymNrDwgz4a2XKx2H59KEKM9kTYyeAiSAUkY-HOXBGXttTqzJ1TPDVFz1QcxK4i8f5o9JxGB7d1gc2Gtgo6ZZiR-O_RjRJmng2TfxNSu9_eRPFVXAILteUUIBwf28qBYF3Jo4_d0X90BuuwxezuOrvi7WSg7I-d-eqREMw4gh8EO8WzV8d2dOlQ7i1EZmELLIMecChu2m-GRtH1NF7av7OJB0930FeIRBT2lkDLP_I4jYAOz3Iqx9D82vdXfaK6wX_18InG2BxYWAjvnq6OpWSAjpZuj5ih8Z8xqQ056yQ99t9d_9AaDV7SflOSe2-MMHcCqBm8T1WVN5Ub_oqw4hbirFn3f1e8PiH9GTZMvQ22vYzsU0IaRRNY449dEcjyxXsqDQ087fSfZbD9qycOzQuaTanZmJBOFuvqEyQr8lIOkE64roBRv49EAMLEolw_7lX9PLIXAotDEzA5VK9BmNmlthZLWAJOYReN3HHk03ggjfbbbZefSlGqs2bagq6zApVcMIBwiMwCtCGisbsylz_f_Ziy07vGo91pTC8qm9lKnCDPiQy0UjrxjN9uUpkjqtWA1bvOe_5Kc1nqLxoqA7T-Etpjcizt3gGahtc_5qWeLjJ1pgmZ2NIAQNjfEw2HxDB59dXOpjkiFLOYWlnNi-Hzm7HPn9T06X9-uT7uf9CiyDcyPSu3wSmeAAM72KhArd2rExA6G5mQx7emC9o5XLgk1m1-BO-iuMljDDRvgeNcn1naZH_OFckJ3FTZKg0JwcPXi_2CvUPBhL69KRzb0X-F6pH2bSgXoy82ZKD7RoO2nfAYPdBbA-NLKXgIPm8k7T0arasjyqN_B8AUqnZpKug-bghODYuZSXR-8AmhfI-7pt4RY_vNEfJxWCQe-TZFdKELDDJaL_aKpM4PxGdb4eKHfjUtADRSpmWnpAffpVTDeYJVTLjlc_nh2CairTMEXyDB6TQShbx8djdxE86EClW6G7r4EfUB6VSkTMnQefdoVMLwXyOrUJBd926gKoqfojQGCTbdX8kzhTA5rk6lTwKWD76A3vCJ8Dyqu47JVZ23QZH0ZL8VsN2fNFbtWGMSGX5rIGlTmV2pGzsCvyiBAzUEMCVQgys7H8YCmxt-r3X029yNktFzKc09PDU6ozU-F8q_Z_h82BW6TWXxCDTlNURP98bbXqrCnZr7OXhZrRPj4GI1-HHNeNIlgt6KbFipN79SU_RtO2eey36EA7SZ1OtmGyqblAYUh4-F6VrjIvj1625H3lG-TAnhoccXHns8YG_Au_GFjxoQIuLhx6RNf0ie4j8Pt5DacdO9I-gLoHu0WgZ_RmC9-0PXctsxtr2CMaWFxh9sD1DhyclRmIXhtjaiel7UKOXAo_EJ0g7Ecpf3sxc0xKtTuiH4WZthkywYQbf7DqU9fY5nm3hHM5Uw0rWFjRJnGCVOgTogIXulDLaBvixO8n-rcGfBmNcUeJ9h_xYhEHNTQ6u9DvdBoEcvy8=",
+    "summary": []
+   },
+   {
+    "id": "msg_006595987b261877006afe624170b087d0b869aa71e997147c",
+    "type": "message",
+    "status": "completed",
+    "content": [
+     {
+      "type": "output_text",
+      "annotations": [
+       {
+        "type": "url_citation",
+        "end_index": 1075,
+        "start_index": 980,
+        "title": "Upload YouTube videos - Computer - YouTube Help",
+        "url": "https://support.google.com/youtube/answer/57407?hl=en&utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 1403,
+        "start_index": 1332,
+        "title": "Features | Auphonic",
+        "url": "https://us.auphonic.com/features?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 1777,
+        "start_index": 1708,
+        "title": "Descript Features: Record, Edit, Refine, Share, Multiply",
+        "url": "https://www.descript.com/features?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 2085,
+        "start_index": 2004,
+        "title": "Make by Headliner - Headliner",
+        "url": "https://www.headliner.app/make-by-headliner/?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 3024,
+        "start_index": 2927,
+        "title": "YouTube recommended upload encoding settings - YouTube Help",
+        "url": "https://support.google.com/youtube/answer/1722171?hl=en&utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 3540,
+        "start_index": 3459,
+        "title": "Make by Headliner - Headliner",
+        "url": "https://www.headliner.app/make-by-headliner/?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 3777,
+        "start_index": 3708,
+        "title": "Descript Features: Record, Edit, Refine, Share, Multiply",
+        "url": "https://www.descript.com/features?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 3939,
+        "start_index": 3862,
+        "title": "How to Add Subtitles or Captions with Kapwing",
+        "url": "https://www.kapwing.com/help/add-captions/?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 4142,
+        "start_index": 4071,
+        "title": "Features | Auphonic",
+        "url": "https://us.auphonic.com/features?utm_source=openai"
+       }
+      ],
+      "logprobs": [],
+      "text": "Good question — there are several easy ways to turn an audio podcast into a shareable video. Below is a practical, ordered workflow (plus tool recommendations) so you can pick the level of polish you want: a quick audiogram, captioned clips, or a full video episode.\n\nQuick overview (pick one):\n- Audiogram / waveform clip (fast social post) — static image + animated waveform + captions. Great for teasers.\n- Captioned long-form upload (YouTube full episode) — single image or simple motion background + full episode audio + captions/transcript and chapters.\n- Full video (higher effort) — recorded video of hosts/guests or animated/slide visuals, b-roll, lower-third graphics, and editing.\n\nStep-by-step workflow\n1) Choose target format(s)\n   - YouTube full episode (16:9), social clips (square 1:1 or vertical 9:16 for Reels/TikTok). Note: platforms impose different specs — you must convert audio to a video file before uploading (YouTube does not accept audio-only uploads). ([support.google.com](https://support.google.com/youtube/answer/57407?hl=en&utm_source=openai))\n\n2) Prepare and clean your audio\n   - Remove noise, trim dead space, normalize loudness (podcast target often around -16 LUFS but choose the target you normally use). Tools like Auphonic automate leveling, loudness normalization and basic noise reduction. ([us.auphonic.com](https://us.auphonic.com/features?utm_source=openai))\n\n3) Create or generate a transcript / captions\n   - Transcripts let you create captions (accessibility + SEO + engagement). Many editors produce auto-transcripts you can correct. Descript is a popular tool that edits audio/video via the transcript and makes captioning and clip creation straightforward. ([descript.com](https://www.descript.com/features?utm_source=openai))\n\n4) Build visuals\n   - Audiogram: add cover art + waveform visualizer + highlighted caption lines for 15–90s clips (fast to produce and share). Headliner is a dedicated audiogram/video-clip tool for podcasts and social clips. ([headliner.app](https://www.headliner.app/make-by-headliner/?utm_source=openai))\n   - Simple full-episode video: use your show artwork or a looping background, add waveform, captions, and timestamped chapters.\n   - Full video: edit recorded multi-camera footage or combine slides, animated text, B-roll.\n\n5) Edit and add captions/branding\n   - Use an editor (online tools like Kapwing or Headliner for quick jobs; Descript for transcript-driven edits; or Premiere/Final Cut/DaVinci Resolve for advanced editing).\n   - Ensure captions are accurate and visible (good for mute autoplay on social).\n\n6) Export with platform-appropriate specs\n   - Follow platform encoding/recommended upload settings (YouTube’s recommended upload encoding settings and resolutions are the authoritative guide when uploading). Use at least 1280×720 for 16:9 uploads; export H.264 MP4 for broad compatibility unless you need higher-end formats. ([support.google.com](https://support.google.com/youtube/answer/1722171?hl=en&utm_source=openai))\n\n7) Publish + repurpose\n   - Publish the full episode on YouTube and create multiple short clips (audiograms or short captioned excerpts) for Instagram, TikTok, Twitter/X, LinkedIn. Keep a repurposing plan so each episode yields many social assets.\n\nTools (quick list & what they’re good for)\n- Headliner — create audiograms, captioned clips, automated clipping for social and YouTube teasers. Good for fast, templated social videos. ([headliner.app](https://www.headliner.app/make-by-headliner/?utm_source=openai))\n- Descript — transcript-based audio/video editing, captions, multitrack editing and easy clip exports (strong for editing and producing captioned full-episode video). ([descript.com](https://www.descript.com/features?utm_source=openai))\n- Kapwing — online editor for adding captions, waveforms and simple video assembly. ([kapwing.com](https://www.kapwing.com/help/add-captions/?utm_source=openai))\n- Auphonic — automated leveling, loudness normalization, noise reduction and transcript helpers. Useful pre-export audio clean-up. ([us.auphonic.com](https://us.auphonic.com/features?utm_source=openai))\n- Advanced editors — Adobe Premiere Pro, Final Cut Pro, DaVinci Resolve for full control when producing multi-camera or animated videos.\n\nQuick checklist before upload\n- Audio cleaned & loudness-normalized.\n- Transcript/captions finished and burned or uploaded as a sidecar file.\n- Video resolution/aspect ratio matches platform.\n- Thumbnail, title, description, chapters and tags prepared.\n- Export with recommended encoder settings (H.264/MP4 commonly safe) and test playback.\n\nIf you want, I can:\n- Recommend a specific workflow based on what platforms you’ll publish to and whether you have video footage or only audio.\n- Walk you through making one short audiogram from a clip (tell me the clip length and preferred aspect ratio), or\n- Provide a short template for YouTube descriptions, chapter timestamps, and social captions.\n\nWhich option do you want to pursue — fast audiograms, captioned full-episode uploads, or full video production?"
+     }
+    ],
+    "role": "assistant"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "in_memory",
+  "reasoning": {
+   "context": "current_turn",
+   "effort": "medium",
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "store": true,
+  "temperature": 1.0,
+  "text": {
+   "format": {
+    "type": "text"
+   },
+   "verbosity": "medium"
+  },
+  "tool_choice": "required",
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "total_tokens": 0
+   },
+   "web_search": {
+    "num_requests": 3
+   }
+  },
+  "tools": [
+   {
+    "type": "web_search",
+    "return_token_budget": "default",
+    "search_content_types": [
+     "text"
+    ],
+    "search_context_size": "medium",
+    "user_location": {
+     "type": "approximate",
+     "city": null,
+     "country": "US",
+     "region": null,
+     "timezone": null
+    }
+   }
+  ],
+  "top_logprobs": 0,
+  "top_p": 1.0,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 18316,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    },
+    "cached_tokens": 3456
+   },
+   "output_tokens": 2891,
+   "output_tokens_details": {
+    "reasoning_tokens": 1664
+   },
+   "total_tokens": 21207
+  },
+  "user": null,
+  "metadata": {}
+ }
+}

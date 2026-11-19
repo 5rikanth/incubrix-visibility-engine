@@ -1,0 +1,358 @@
+{
+ "meta": {
+  "run_id": "day2",
+  "question_id": "q081",
+  "engine": "openai",
+  "market": "us",
+  "question": "app to post to all social media at once",
+  "checked_at": "2026-11-19T02:43:07+00:00",
+  "prompt": "app to post to all social media at once",
+  "location_setting": "user_location.country=US, tool_choice=required",
+  "model": "gpt-5-mini-2025-08-07"
+ },
+ "normalised": {
+  "location_setting": "user_location.country=US, tool_choice=required",
+  "model": "gpt-5-mini-2025-08-07",
+  "answer_text": "I can help — do you mean a tool that schedules and posts the same content to multiple networks at once (and optionally gives analytics/team workflow), or something simpler (one-click cross‑posting from your phone)? Which platforms do you need (Instagram, TikTok, Facebook, X/formerly Twitter, LinkedIn, Pinterest, YouTube, Threads, etc.) and what's your budget?\n\nQuick overview + recommendations\n- Hootsuite — broad platform coverage and enterprise/team features; good if you need many networks and collaborators. ([techsifted.com](https://www.techsifted.com/roundups/best-social-media-management-tools-2026/?utm_source=openai))  \n- Buffer — simple, easy scheduler for individuals/small teams; good if you want a clean UX and affordability. ([buffer.com](https://buffer.com/resources/best-social-media-management-tools/?utm_source=openai))  \n- Sprout Social — stronger reporting, CRM and team workflow for agencies/brands. ([sproutsocial.com](https://sproutsocial.com/insights/social-media-management-tools/?utm_source=openai))  \n- Later — visual planner that’s great for Instagram-first workflows (also supports TikTok, Facebook, LinkedIn). ([zapier.com](https://zapier.com/blog/best-social-media-management-tools/?facet1=marketing&utm_source=openai))  \n- If you need lower-cost multi‑network schedulers (and often TikTok/YouTube support), also consider tools like Zoho Social, Agorapulse, or niche schedulers — many roundups list these as solid options. ([zapier.com](https://zapier.com/blog/best-social-media-management-tools/?facet1=marketing&utm_source=openai))\n\nImportant platform limitations to know before you buy\n- Instagram: third‑party posting requires a Professional (Business or Creator) account and apps must use Meta’s Instagram Graph/Content Publishing API (app review + specific publish permissions). Some third‑party tools publish directly; others create drafts for you to finish in the native app. Expect media hosting, format limits and an app‑review process if you build your own integration. ([postman.com](https://www.postman.com/meta/instagram/documentation/6yqw8pt/instagram-api?entity=request-23987686-56730cef-8d38-4f1a-8cc3-54444b625e7c&utm_source=openai))  \n- TikTok: publishing from a tool requires TikTok’s Content Posting API and apps often need review/audit; there are posting caps and extra rules (e.g., no watermarks). Some tools must create drafts until the app is approved. ([developers.tiktok.com](https://developers.tiktok.com/docs/en/content-sharing-guidelines?enter_method=left_navigation&utm_source=openai))  \n- X (Twitter): since 2026 the official API uses pay‑per‑use pricing and developer access changes can affect third‑party posting costs/availability — expect extra costs for heavy posting via third‑party tools. ([status200uploads.com](https://status200uploads.com/platforms/x/api-guide?utm_source=openai))\n\nPractical tips\n- Match the tool to the platforms you actually use — “universal” coverage is rare and some tools omit newer networks or limit posting types (e.g., Reels/Stories). ([techsifted.com](https://www.techsifted.com/roundups/best-social-media-management-tools-2026/?utm_source=openai))  \n- If you need guaranteed direct publishing to Instagram Reels or TikTok, confirm the tool explicitly supports the Content Publishing APIs (and whether it requires a business account or additional approvals). ([ugcapi.dev](https://ugcapi.dev/guides/instagram-reels-publishing-api/?utm_source=openai))  \n- Try free trials and test media (aspect ratios, captions, tags) because cross‑posting often needs per‑network tweaks for best engagement. ([zapier.com](https://zapier.com/blog/best-social-media-management-tools/?facet1=marketing&utm_source=openai))\n\nIf you want, I can:\n- Recommend the top 2–3 tools for your exact platforms and budget (and show feature + pricing links), or  \n- Walk you through setting up cross‑posting for a specific pair of networks (example: Instagram + Facebook + X), including what account types and permissions you’ll need.\n\nWhich platforms and budget should I use to tailor recommendations?",
+  "citations": [
+   {
+    "url": "https://www.techsifted.com/roundups/best-social-media-management-tools-2026/?utm_source=openai",
+    "title": "Best Social Media Management Tools 2026: Tested for Real Teams | TechSifted",
+    "domain": "techsifted.com"
+   },
+   {
+    "url": "https://buffer.com/resources/best-social-media-management-tools/?utm_source=openai",
+    "title": "The 11 Best Social Media Management Tools in 2026 — Tried + Tested",
+    "domain": "buffer.com"
+   },
+   {
+    "url": "https://sproutsocial.com/insights/social-media-management-tools/?utm_source=openai",
+    "title": "Best Social Media Management Tools for Businesses in 2026 | Sprout Social",
+    "domain": "sproutsocial.com"
+   },
+   {
+    "url": "https://zapier.com/blog/best-social-media-management-tools/?facet1=marketing&utm_source=openai",
+    "title": "The 10 best social media management tools in 2026 | Zapier",
+    "domain": "zapier.com"
+   },
+   {
+    "url": "https://www.postman.com/meta/instagram/documentation/6yqw8pt/instagram-api?entity=request-23987686-56730cef-8d38-4f1a-8cc3-54444b625e7c&utm_source=openai",
+    "title": "Instagram API | Documentation | Postman API Network",
+    "domain": "postman.com"
+   },
+   {
+    "url": "https://developers.tiktok.com/docs/en/content-sharing-guidelines?enter_method=left_navigation&utm_source=openai",
+    "title": "Content Sharing Guidelines | TikTok for Developers",
+    "domain": "developers.tiktok.com"
+   },
+   {
+    "url": "https://status200uploads.com/platforms/x/api-guide?utm_source=openai",
+    "title": "X API Guide: Posting, Media, Pricing | Status 200 Uploads",
+    "domain": "status200uploads.com"
+   },
+   {
+    "url": "https://ugcapi.dev/guides/instagram-reels-publishing-api/?utm_source=openai",
+    "title": "Instagram Reels Publishing API: A Practical Guide | UGC API",
+    "domain": "ugcapi.dev"
+   }
+  ],
+  "web_search_used": true
+ },
+ "score": {
+  "mentioned": false,
+  "cited": false,
+  "google_position": null,
+  "first_mention_rank": null,
+  "competitors": [
+   "Buffer",
+   "Hootsuite"
+  ],
+  "competitors_in_order": [
+   "Hootsuite",
+   "Buffer"
+  ],
+  "competitor_domains": [
+   "Buffer"
+  ],
+  "cited_domains": [
+   "buffer.com",
+   "developers.tiktok.com",
+   "postman.com",
+   "sproutsocial.com",
+   "status200uploads.com",
+   "techsifted.com",
+   "ugcapi.dev",
+   "zapier.com"
+  ],
+  "answer_box_present": false,
+  "answer_box_domain": null,
+  "aio_present": false,
+  "aio_source_domains": [],
+  "score": 0
+ },
+ "response": {
+  "id": "resp_07621f60ce5df8cb006afe623d594487d091aa41aabb7fd37a",
+  "object": "response",
+  "created_at": 1795056189,
+  "status": "completed",
+  "access_programs": null,
+  "background": false,
+  "billing": {
+   "payer": "developer"
+  },
+  "completed_at": 1795056227,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "image": {
+   "context_compression": "disabled"
+  },
+  "incomplete_details": null,
+  "input_transformations": [],
+  "instructions": null,
+  "max_output_tokens": null,
+  "max_tool_calls": null,
+  "model": "gpt-5-mini-2025-08-07",
+  "moderation": null,
+  "output": [
+   {
+    "id": "rs_07621f60ce5df8cb006afe623dd0d087d0885f8a6bc6b2bd3c",
+    "type": "reasoning",
+    "content": [],
+    "encrypted_content": "gAAAAABq_mJlt96XW-6M8SdRRO-Ws6-LB6TC5gV1ydZ_boe4Yk8gkdqMtc4vw3TbCsx-mSrZJ6L25dRuwBQwiMwrgZMq3Ec2ZMKrooq7Wax5DmEiXMJCqXY2TjweMwgooSRZdCFjNMkooNxY56CBXCh6g0QwVUn3H9tsCuXUHvBwHTULeO_u1MUua7SjaTKLY92xpv8zJ2xM3bcPJJTtW7dRR5VSan9A7DUCaQA1CTWePMrxDiFOkun0d7wr8XLaY0-pjcj9aT2AlD476uOUlRvNtF1xnJ4D8OHocu4cyPCSJ3dAMgjj1OuiyWLSLKn6KzGQqrMfs4FFm4YRUVKv2bOQEasv6z1HrzZaxvGPOw_8d5dXObD0joKjSi9BW3JNjiX7KZeMS1IlWPB2WgVG9n4xaqAG9Pcg3kXx47cZpgfpFC7nW7MBmlyHZGV-N7I5CkKvYnDXf22GvetspO6vZxgwjOytQzRlBx9Up2xOZD_4t1iELhOVFUroaqv3KISE7_tKdruoBzRSDAgzTEuuY6zmZFVSCQ9tkN3d6yrIRE80y44kv9JdX6JmlorAQvRmSOxFk7yZLRgAa799y7scrMNjwmTTyMOcbHYSN2RJhuCv9IZI4EdbQ2_-HCWi9n9r3y71J94HP1QdiurX2k79S4ttvTRIWZhs74n0PRXlR17VHys5TdaR58y07MKDTZGclM9R9asoJfcpP-whAK8NBT7eUyMviV3xhA4N-RpAKMRZurSeIj7Q1Ji9seLsUz-8RIlOGSU9UQ-s1GNhk3iOpoFaQucYEys9hSQpLOwKD6Gf9zxXnj56QLV65H6n9duEGXsgvWSYiVHbRGZSZDFkzDuFbXZFFxZQsNbQHb-mawiiernJZcCFPNm9NUqYzP5amq69I3IiOkY3I42fyFYy4WSCX9ZckV3XlLHN9v6UhQ5JQXLVU8-oPywJDHtW7hGVt10rem7gI_UTnVO5EPQ1KUqahC5d6AwYg2n-quaZC7d8TIUdQKHEDXOHR9Y6znKAzOco0O5YMC0Z8yO3STvgtLWu6XOqiL2Nm6I_ybu80Y-SM-09UqNeI0uTx4i6eZUksmOTvPHmS3aJGolh9ZoLCZV9D5ZQdFe99UMaaPkJpG_-_RJgGDKvnMIFZQN6TtOXIFDzj0JQANyPDz_ftCy0nVNKq1L-EHapSqTvOKfFwKL7IWhoRb_rQTEREoTB3dbDMC5SNy7IZWTDx-5dkqpo-7f5DiIEBK1OLnzVfOHiX0vFclfacJ0gxhArjUC1v2VbVc9Uq53pwsistj1iqp6ZVtyJk_NnpmN2b8WfmPseLRPb3_uEMIUwMWx47bJDUBFSHmxhJY212q_0SUFKx9NwX_gnO-DITrKs1P93LuMs7hgLJGljPX5Z2kIYjtmdTFBLLcP66p1vp8MK5VkdMBz713lE9i5hsb0IS48fbuSces1aGaErM3OldZSLdGwdiVRdxcNt71_3Sy0bptg-monNMpkStN2Y8phRhA4qmXOxvldCGXJS00w-1IKACaoHEgXVNchriVjS4DeRiFX_Ym7o5kCaykFLeGzWeZOFx5OsIxAfgviUAW5P2DipClgyCj3S5WAIYZXZI84slBQH5S830AZHu0KcNZZicuVuMqRg_Q2eH85MGX_bgUx9nBnV-uOjkZJluWxtlFIX3ZJoKszvG3R5QhyIi8MPdXQt-OUf6lnZGE8Tmb6LfR5YibSq_mY-kRpLsh8B-NUr9yl_BoCXOazJOZGgafK1pUCEHj4neAQNHLLgiZpQ-OS7MQ6dHaxRLOSlziBW-OgUc7s9-ot6uNlmxXiZA99Gioj15sPPYxTzYlUjTu8BJBIzWqT3O3IrgWwmAXLNav2dC4wCbm8n9qqatvIZjfPioWmOARGbVvHB34aVZa5oIcZynUwJGS-W8Xvma0QvS1UMtRlJ3M_zKeUtZQfrFgiaza02_HVIGm_5TA3mPl02g2gY1k-aflRP8-3W7xUVRYc7KdkXRgzqDLKg3HnD4r32z7lwhi9JbyQRDW_sPI8dBsCl4Rn138TCyRQO_VyiDeeLoY-gXHR1KAVV5e_9pPgFbUmw5UMa8L4EovBXk0nmZnfY477mXkfwiobGm5D_t0aMzW72PMuI8Zd22JpVZXuc6z1Gu-DDNMLjbstCuVlAIC9bENoN0LUo-u95fIrLC9rWSTavI-8vFOlVb2bQdWChGkxc2OrMUI_Cb2XaxwoSEVHwP__b3buUN94J8ebYktylYXiVVWp1-LLSkDtkE_MMIMiBgmeCtqQgQ5mAytD3EBcO9PTzUiVMu-E76__f-tY806rcQ9dQy-R0a7LMCuCAg7PsA4AAHzAsQrLopP70-3P6GfvpW50FXsOqaLhlKiY427zcQYX3k2cAlYlq89mOYrQMb-CkEdAUz9Tg2taMsSJoQdgHpLKnT0vE4dih-b2M5fLM66bR7CTtMahXMq4db2j1uBebCD-5sImHHTHO1x7ixkMqkWcoHKc4P7SBvayZpgQw4E2GMNRHSp6RS67l19WXWaMvtqgaVbmN5YVuTB_BK8rsMo6KVt-6npsDy_XT56hHjDTeh8Ji_hE5HdWWw_0oGlfiq-4IRUw1tKR8U1gCOJY7R2nck_uNqsFn7ZV-qwpRg7FBiIKotVRiKXnt6RcZaw6-aZq9iCYfmYga6Yx-bGTIektztAEBALVjwGd7-oUQhkDCaLP2X1Xu8-g5q09PzmiFz-shLQ5VqSnEkkI_qi2s_Zz5jPclQTNFKaz4W65j2kKv-uOw41gRL1XOHs1COsHGW_kYC1WkK5bMV1o1Gc7RZTAu3lVTKTo35uJ4sF_DIBsTJ0-7JQ2zQDQxZVyYtSGOXzEurWCKcd2H_QX_J68tjpgHBPFe0uQ9JoxKGdpvPw5sW7J9lwleBLCgxOfzQ0iHBPiimAJgzXYSg3VIO9qe6ozd_fMhZfD2Fb6qTukIUlAg4VpWiMCh1EPqAOIl1W227obdHf1AFcd5WlyPBaxjg3_smmJOFh-MH74x9289tQQ85KDCWGOhrcHY9jh0GJEWrrXlnt7NmFjjsAQ2pnavtO-6JaGBvd131P2drp5j9-g2aFY2rGmg3HLUHc2jLqFrrmnOogBo9Wbt50tdm0AzofczGw3o8K_0GpiJvK_dZpqvHWcqLu0bJjrAR14etTk1QpEianOuPdV8vAyXUl__bxJ71G9iGsg1vrkhCIpEP3iN8OkdZonkGAEj2vtuem7VPyvCrOuFfyUllaVG53Am4F3cRtYodHwgZ1tFbb3IyYh-AygcOG7O0YisECGzze-9YV2Qmbdqlt8tfp98pG4tHRNeN2X-Pc7EqTPc8a5ZoDLN7IHKHYrmnOW-BFpgFo-1nCkRFKS1Gd_3_QRqJlOgbmb3OWj5k39cnrzrzt_W6Zr58O7WLcYGAyjqqN9Ham6zPbzIWDvy3hGFMW76ANhWXTqutSNYPAonRV_pbVqF46shSPx3rjmHyPwBrFyFsJ4PKpz-ah7Kp5WII7ChWIcgN6InczE1vsO2h9daqMP4zOX7tJhXg_2T0gttRhwdAuDwQddVntY3KeXOuf8M1i0j0EVH02DefquhJlyLSUOU-csbTKGVuLoTh_dZGsifiXUxSB92ummV3IrUlg8YuMemZt66_EaGKoW6tE7T1M3-Z82UhDlM71_o4X4E_OI3TIt9lsvq-q-NjLT_Yzcxd9DLRsKe_oj9ygURi1BWIiB6gXCSGIbjT9VVbiJlqyjFyS3eKXHrxefAZsE9pyFYGNJtXeS5E9lJm6rLacyVAum3a1FcyVVJMv70xg5cxemeEgm3g3GEoKSTNEjnMWP1hiIZB1vFVhx9S3CIkhspA2uUdBYluXKJa-jHREXF0xfhNnsM2ekvwELxpwuE3dlxxHJ8D8ywVXbr2NPr-Z24C_bVgO_mC1_Zk2HJ7gvSXFkoyE45ZRWJykHGw0KN2E5ZrmT3yzV1ApMAMHVMCtf0CIi31M1IXSAOEN1kjHNMBhErUwFUNAKPHxUw8r7LPOD3bSEyZpCGEN1P4EI-YfsTysB6eMFCHMe1430UiIe_yNgTZVnL25bfwrFN5pw4bchZ_552a-V-WKPbAHNtSbov1bo8pxFAUQGL3XaKURY2UQjGbw7V2ZhkZr4lvWr_ep0VaHwcXVzg4efIKRGmSR2PsLJqNfcOp2Ub2AKboTsepGjRhjhI_o4WfAMtZtqDjuz6Q-oYDUExR7wTrYll6yRcenoiwe7EfU4gju_YClpUB3ev_CCyH28RHvpQE9DfF6JhhdvVM7hjiOvqwczcLeZQOTxGWKRpG7sFXLjTySqolUQkm_LtGOO-W-pXu7AclCFMFoUAnhQXhfXkkSpVvg4D4UyDq8Hfzvtf2_vEkRaOZ0j73Ld6xglRnSvOUvU9UFe4uHoL_RL8_izPVfY5paaPCmn66gPNnW8avMyVE5tdnKINMiiMLfo-swl0QoZWBhUHlohcFlI6guDlSNC251B_WrJ7FE-n_WkcvqMPnhE3F3nVo4WOJma7kti2szToZbMRZ-r6gyApc4dO74Nf53dXtkoPR1vE1AjA8lL0Pj68NVULNQrOo2aBxHsHe9iWgW1LWeJvNngdYY0HDb_DC7p0TncMb2ZgurSseTly-hgM0dh8LEa2RvDheVvCfNgdVJgQgLhrcVPLnX2zmZ6-Y__7mpTfVmQeqDfHFfg1iyUQQwqPvzsNkU-D9-egYijmDqE8jlMOIR9oOAkszyg5zdWHIJKsp71Sc3gJl82cPsY3XxryZeqenbH7jeTjWZLVgEDOnMOqsGCvIOYDk07AUCVHnve6crAuz2OKmSXYuFPceIC01ecRgemqRjz77FTEPxdo21iX3W-WEMR0_8AThuLVlS02nXPBEBLg5D5oIxTNgNHu1LXFz-XaNg4brdCSMCyGLQlnOerml-ihfeb2B_AOT49jPSGTIOVJU36WtTLW4FAfotT5ccEkHB0yktLbLFYchYjQdJ4wFE4Cmlqeop1VGGBwm-JOE8adRRfVAZQ0qb8nPWynrOU99nuK99fc9cb4jL8mxW0moolA9Fa-22TQSU952MgIm3tkTqq5jDOSslxooLEsc_UDCKZOYb35-7BfLsFgZ9NYQ8sWSzuIum3CPoDhaBYujJp_2YsdmKrAQQ8S7RxLNzOPeUOesTbVtUftDNq3Tmbrf03i9pNE7KnagvEj3KYK8y5d9Lp_SCT1L9GPtzed4iCZd7nhFlNit1-z-gERvM-7n6zLT8K9HPGe2RUMLx5E6ZLiIEydayHv0OWYPC1hRv3YzowEHZX2Wwh8vPGXBxRRSl9nvenXchq7SNHoRya6JiVnwYqD1vcL2t3tMO95grbfHIx0owyojQk2NHfeT7lJlwJ0csGxeld-vPLfa8RFvLPDjuCBpWKcAImwk1FmpmF8IKpekV5PrPKU7hylkq0S3CFdSAnTf9xrQF2IIa_WtgbP-_iMYJVVEjOx4pNtdWS9iKis1-cu0MZKiMN8_6_Tl58BfqhW7IWpgmX4FR2tfYXVz9DRRoqdbwaMEMuBQc1lbm8PIputrusLLYqAWmCBp52sKMm01r6wWAFfRjgLoYJ258Uk0Sh5YVmKNSQoc3SnwZ5FsRUTrePPy1T5A5KTpiUJEMfU8qPIMNOAGCXzMHrvrT9EWi6jrY1zXR3R0PfcRy3wNZuVjAFGoYn9aC1__pUvtthTdmDmIeZLXhQBqJUixaFrk_YMSC1npbSmcVPnpaU7uXb4_3n41HM-SO58b9dcKjhPaSI5sKAX1IXd71UoSiE-6kxFwZrE69w7aABJzWzehcb83QX67x7yidRlXTq_j_41KwglzMFVqPlbnk9yAv1-vcfGWrxeF3NegcrTdVi_4AitoZHt0SrZWWiNCnIvSkwNSRE1u776j3OLZnbrFouAnseBrKwjSybxF6tJCZztKyhE4gH7N81UIX9jXashzKp-yVAW0-j7uf4y6hlJXC0-qk0ZNZ3jtfiuJOZelRS_ZkWHT9ZrdOxhQcU7LwhsLax3Dkj-DzvnIZtjRwALUqm9cWHmwatFdupArLBJz6DEeFcaciDpH6r2VBAvavJgqECmqYhha9UfnfFb7HWDrMSqTnrFwsp6vFq7MOMEnEb2knrZVUbbVFHlMPFJraYSwsImrfbgHWaso4LfhOv_stOXo-qyJRdRu5JIIOxhnV1s24ULyEedRPBJt4OU2gn5xST-z-4qwRZG8AdxmDiEJxkSMUu0ou1mzvkZly9Wf54HICOgyprR_7a0JQzWtEul85mHNTIKpDy4o82vropbbDMEWL1Te0Bkiv2NdL1c14UJCbkOfSpC7m8-dLfDy-WYzPdiH-uwi1y83ZNJtnep0pLXjO23deWaXUwUhXv3R4ZPnkfp0b903mpLcIFGHB4VFLhrMrwH-DZuFFsrmfeu8JgXl955kMC2avc3h6FoqYcnVFN4BmRfteHdmXu24QcXCBNla7MTfnlNmgIadwZMDdnbAgUS2tQ371PJTMSaxre9WeIaFyxTcjCZ55YxcwyTnrbK9gG1a8tx4_v2awoyxJSKhtC79erf3H7DGSl1PBmqcYr9uWgThfFIWffz8hJwrRiHAvwsw0lXMp0cqsKca9NYUP0Qa5wUg_Tu0X8kZ-gC5YuK1RYG-7ieWzIkpUByztp6HZDy9mk7NSlOCS9ShhmSo7wa5OhK-sWB-D7dfjTY3ZXnAxpf6_Y38PmRsc6WaDgcDCDSHGQ3og5XdREayp8qrmaueTr8SsWuSs9WwO6HeiyX4dtwFf7Y01gCt13p45vGLSCwSYTXUNniKx-DnoisrLQ71pe0IdpxxK458iUTE8DEF52SisRWXQap5eFJsWWfeBZxKneDcvJu4MAjiE3-RWKjJkPpntwsOwNCXAuqHIHcsB8Og7bfFA14BlDXgF9pGbLg6d9gbw3r2A6U9-DDWsHtf47N3KvO_7qvWpGgqnnLXVkyVE1wSEcfX64YVTlg-IMiqCI0NZ-3t5zrSlTLi0WtT50zlGuZTeMKd2wRaMZvWS-Jxb3J5tiDfbnGVonCsmu4fddIjNVPTK0XjkNHbUd9ugqR-egZTkQpxWDYqa2dMICI3PA337Pkxf_Q3BNkGnKap0ZN0DeqHGA9wHZa65IrzDXO_uZmwH1zKFI3odyUouGwau7K6x2sDXS-EOVUvNiXgV7I_aoJcDDhNvrr9hf-3H9UYzArsWgFPFC5di7q_jVdqx3OqNFPfHoKd_bpvSrI25fg-donmx976iujW8CWGN5riTsbGOhK5RJD9-hYk1G4ZJheq4b2Ktme3GYdLqxU86i0q5lc42pTM0nfcbKFzQkIPTx2wT_Ab8ZFsLx7Aj8nuL3dYsgVZv6WxQN4vFgh0pWE6YjYjfjXTtZhj9kfI6YyfOjfJ2d7alzMaJfnNV7-Spb15enWH3vr88_OoqjVsPFdu03ziz3ZarBkAlCEtXwWpVv48teomPbz2SsXPWXS_LfeDnjqC5FE6gdeQotN1OiWXktgKtnUjqxw93Vf-4XJDjUkKCk-AnCnUESvJ5J-skr1esYUNZtJEB-cz62701SXBtHgo3lXAakR15aS8jMFhkvtq9ehsylS-aBnFEwaznh1Frn19mXX7lBrstXECdXyqa6oB9QzUOpgBRG96T3zaYsqbblxjFHlytPUPJxmOQHnuxVFXCQdZfbH8aUMoK6Igxoic9La2YyrgbkG_gpNga2sKwnBkzhSotkbL9ChlCrUz0lEeXTG8LFLxsu_bGI70gtPYO4nBWVIrwl75QMWhPzeslC9Jk8BDQS0GBrFTZGW3sVt7x0vgIkMEDR5WuLfqKRZKV_r17hrGl5DsQp6_Pd70TrAbIzOBMHJ-J45uo92YCPehAUxeqsqQHPrk6SwPwpHH2rlUX7cPiUnCaJrKBCxSD4D6-XFD0hTSZQeXJg_1qFTmlysxu8c_9Cip9TMpskLoepfomE2BmGrCQRkbt37vb3VLKZQ3bh7uzrCw7njYjMo_sTr3f6xhhSf-8ravZ93c2voHv4-H0FwTL0y5dKtgTXLm1QUBaxTggVxt6yKowWpAawwV78s5hx5d07lwe8ysWpO8KMqZmo10qKyRsNc__a3T5vWGovcURsSCNdiv4mknSBeB2HhLngghr27XBqX5cEfjer5syW3uy6qq31W32xmywmfQ2KVs7NmuuRMC0Le1LhqMfiAPWwbkwdvK4n0OkbRF7EWgXn9XTjzs74QyIs6P70eF2KmCQ_lOkrAEhpjz0yJp7GrcRIF9O_aDZW0bwQ7lzE4YNUohTWXlGiITO5VVsKC8XXyJP30ONwT5iMYNExzvnhZBmeYo4ST2GgPjPLiyxP-QS4XxDPh17haTGyzl_A-r_2Vdwtn5WTpukdWt__0AppHySh_sNGb8FBx8o1PTSk-fQnLMlDWCQtGPdpda8OA-qVi5Ht0m7tAvGykFFnd_terNEEg",
+    "summary": []
+   },
+   {
+    "id": "ws_07621f60ce5df8cb006afe6243289887d0bf4164e925a2f2f9",
+    "type": "web_search_call",
+    "status": "completed",
+    "action": {
+     "type": "search",
+     "queries": [
+      "best social media management tools 2026",
+      "Can third-party apps post to Instagram 2026 API publish content",
+      "Can third-party apps post to TikTok 2026 API publish content",
+      "Hootsuite vs Buffer vs Sprout Social 2026 review"
+     ],
+     "query": "best social media management tools 2026"
+    }
+   },
+   {
+    "id": "rs_07621f60ce5df8cb006afe6245f25c87d08f39726475950627",
+    "type": "reasoning",
+    "content": [],
+    "encrypted_content": "gAAAAABq_mJlrRNP0FWqlgSAOlcBwxCY72jQhCAz_NTVLcsndlUhlLjkW29zc1oMtA3Qdh_jZxJx-nB2URgxPsAurfDZRhzbqNpjhxee-FW7jWHSU-3-loFQqZ1JHu_aScTEn1JrrJb-4zpcEfCD1QH7EP-rQgAMYHhxv9PeYE0uVtvfWPQnKnhAscLInT1uf4X3Kxqp9fgh_3dRjObI9yQFxwS5Y_IAT6dxuDrVpatUVXAbt-9xRED7v0oqbwEb0omP3_oStZayb3hmtuh6LwEdiX4TYIHc79QujQOvRWRp6Gno6yl8Mn4lGRiGx1EAs0ctZXgqifkV20SA1lxgkP4pRYJjOJYKfwORb4RgHKsbvbbAvYYNFRsr-Peq9EqZf4DH_tVU5O2od6WH9bZ-9GAsf40neNcBwQb1kJ5jKfyJNnagXU6Rb_hJxPBAYiPlrIpao1rdGZpnWh6YTJ7J1tM1sjhnTvkJ44n4zgWwtV1X94zF5cSZ8FFhxY0fYg6-j7wbSx0V1IKDNBqKvEXiynnAlLI1m8JmjMSB8_BwgkUThVsXWPIEAQPit1IdFNJUNOhVV8njaZKe66r3M_SFkKBFcInmS0rSW2X0P3wr0sWVKOAZMLfyrttWSPkJpBJizQREXaDqw4K4p3Yj4BgqAvaMW9v03R4piHthlvPPNeOE62p0BR0ForlLvkruNjTPuU8j3Eq4tSERfEzT_eZlLNfKO4TAOQ6GaEKSr1zlctMOevQuJOa-EBCvUAOGqXPvTDrjRWhzErbWwGtkjsItuo_H0AISPUzJWYPrd6F2_jnDMCnw64Kzwffp7_F3YxNGnGyrg1qEp0GuTZMvLCIWwxOIcZItvmOj3pEuYdg-w40lukxwyJkcgwz9Ewlq6Y0gtYCXMby1QK_DP4rFHBKqcOj9tSCm3zHOTgzftmdBgORXbkU1f5gQkUZX6WPy-lsYMP7BAgcJ2gdyyo_eVXcx9xFb5TyneVVTyGhe0_bdAW4wYcQ7kaDFlUaAPN_KMEJWSGosHsBcbumVfKoaxZjywVxYcX5KcbBwKJ3PxP5wYOAuDVgCQr0B53MBTgtUKWSM3K1-Kh7_1zmuqnb1AOIdFPMlN3FsFVzIf9genxi6DpVcKnFLEns5pwT4nNN4JkzOz-xE-Tqk4djRcb4E1VtKDb6MMvHEO2XRGTm45_B7oe37rTR2kEmA22VoB4HP8a-6PD03o50XGzA0ofOfTdDaZg-yGuDW_5bgknWIEg0vKWwZBCURJ9sEexsXDBXpJ-W052OMVWSjwGmVK1zKl5etFp5_zvModktTgOD9LZcd7ttI6__FRBYZoEuMEWmZLMciosWvwF-N9ZzCoj34gKxNq9egMnby1SbCIbGw-DNtcfGEr-LPzQRmMbIN-ZVU_DhYIG1rltG2u44ajVN7nz0c3N2QNDjogMlaohvJ2jHe7I8WK3Hg4xQJmWfkPR7NEsa8CR4hif5TB_vkUVe_pupMU2QfC5AjGDOGh390jqS0uboaejDw-0nyX_rHNYocx-RgZseUg4k3ePOAEoI5cnimX0lJX5XBy6dIsFVJTwy0TrUjbLaae36zAXD5zgNrAUnwAiowKD1UhQ_L75cLTRxaBqVcEW0KiKEV2RzN-qqs9pmrl8S-K_FjVVfMXBVmkOYVHi93PnR6YuT9WA_uC0XYf_aeEnw5JroBY5hWfD7v4kirXtqbqYostqFMIWlsKWghNdyRdo4pYeXCAbL7ntMDBxqvjmwhRZNwZNNsR81VgWMAapx2kci70y0Ms7Or4nfqvwqVNZGe7Yk3K4N3eaftP4f2294EqurhqBM7_O2yp-_VmIUYcvVjqnWCAB2qh9A9_z7Ng-etQRMTJ9swT3okdXhrAgYTIuoT6_zFOZRDOn55AhUVrVdpLZ6H3XOSlU5BFRuEytmCJm7VKVY-XnBeg1CmVbmzQH9jkLIMIEzcNB-1FHaeucQDtzMROU94cjiCVt2-34PuLQ40MIPPXsc0oC6TR2TdOuSimaKk07HNSuR-uT6cZiCaSA0OgJKP9uS4-2ykwGpRnh2KZuWb_LrdpQbloi-k8XsO6Ito-mO248I0D9xO7xwylatWRjP3Am1-5wIdSwZnLVm8_xZY1-V9Id3wKbKVIiRQun9itYKXf64xJc6mlb3XZ7B1tUuSHVBcRI6cGBfSars3pmFdJIia67fSkJesTofa39iZXudIg_NlFAKA50FzDsJH9m0NJc6pX6tuhgQzostsVBdBaGZ6czo4pTzhgHyIR5bAOnUuUNP1KK9UtoqDYLkJy1A-Sy87NBEZP2HtnxuMYNZKNQG8XY1p7oa2OuOGfiYlNs-U036XbMYFHxZYJLmgmYnzGVli4Vz39zXMa360-gVrA6e8KhdYzZaBietw9DZcJzBf6ScL4ieJKpYsoEjFTuNSbSX_Axd9AfwTKCBt2oKiVSCQULMmB8rxfAH-vOOxqrQi7lWM4tVRD3rk1_6wrigW0lUkOsHqEacH0CCvQ86DpbJ9Orsl1i_1bBAk1aDM20EpZQYIBUVlLpdvQY993_IPdLvGK9duarAcfmaucbd55cOeKO-eNtF38o-g8WmJrhXElxeP8n_hbcXh0CBRz2ECrR-uvMZ19GP9xFBhzVo-CwquerGEULR16zTz9WE0WFdvF3R2O2hiLV0dWDHmACr4-4nNhXP0x2RMXaXPC5CA-0QvhYW1lnfM9tISU2L8Ajy82NWtxIUWEhnd7RBE5A-K3v2AsbX5hNWS1tuX_stEfgN2pNdrKwqrkvypOrgqsIlk2ZE4gpdOhTY4mrghFDsSEPHEpjHOGdc4L9D5ChqaYsLJzaPigvjZ1ddKVbYcpR3M5AoTc9aphwKNZDa0jfezh_Pmn2iDfV1yJuxRo9uN8tbY2MQstqz05bf7e12md7aBKh-Xiu5mNwxritzKFEZqHmecvqyA6stWDkBCttP3VuJmTEoUW2v6u22G2-PXVx8JFaHN0PuFEqd1kAvWAnVbHG2x5eBagNgXp_fcyVBahvYpOa809AL_al-RqzhrMNiOO2pnCC08-A3nSzUYCZewdq1ntNxq9VINqsHxtr6YcygskJq6O15IE40vXxbSbv75pdTBgse9bZvFF9PYtMaX-oIF8RQsQhfpfSnzlFE6DgnlnTPlbLQFHLGZy0ixRndEGbQjfOQa5QQ1mcTb1YcvyXki8VAhdnp_oHtq5Sj28W2iBkbEuRPxlDNTLWSiFI1reEZyN6zn6AKQzXPLA-99w-yZIMRIZmlvg4r8KjOLDg8lJlHvOjxYTKz8U5ktwT-SJ1F6baPfr0PX9_OVK88taSuCg9YEXv_AB95voZ9INF2RxUw0A2kobw_eXV8XUznQQLjOhJPlBBRrAU_R-5vk57zLbmuCYnEEhz2kEKwZJarldy6G5_q9XMzVg6SWLJSKmUQIffDIr9Vwfwki7xFqHwEL0Dlqdh92IBzGf9kXral_K9I7qJ8-o08gqnlu3uNT0_iWx8Eezd5P49ZZL8PJDlLpC1BqvwXNFI743csWoNVIDBTGt-b5Bbdmo9K6_zdzUHI09r__6PWTS9w6YXMEWmSVUQSl9ZksShEUwphdCLR3rFVKoPWZBFshZM2df-sAoI0ydv1hP4Zhp3DMGbUE2_w90HH2C97Bll9HGRET1jQh_S4PY-Kwb3kzG65x1M_NNWJmlWrxhS7No5X2bKueGX-sGNsGogMyQ2CxjSzagMQaR5dajx-MBC_wzJbpGXheCEmrrh4j90OxgBiZx0B8u6pb2_M3UN8J1IOT-Njdiyd8EOVSKXs7jKDWOCn9wnU5QUY0YMVUU1_19ff6ehFLPisV0PBZjCWJ8szz",
+    "summary": []
+   },
+   {
+    "id": "ws_07621f60ce5df8cb006afe6247bf1887d0a83922ab4d8ae26d",
+    "type": "web_search_call",
+    "status": "completed",
+    "action": {
+     "type": "search",
+     "queries": [
+      "Instagram content publishing API instagram_content_publish Meta for Developers 2026",
+      "Can third-party apps publish to Instagram Reels 2026 Meta Graph API instagram_content_publish"
+     ],
+     "query": "Instagram content publishing API instagram_content_publish Meta for Developers 2026"
+    }
+   },
+   {
+    "id": "rs_07621f60ce5df8cb006afe624a4bd887d0982aee6197ad33f2",
+    "type": "reasoning",
+    "content": [],
+    "encrypted_content": "gAAAAABq_mJlX7SQLiM37j1z13bAgbxH22kiWtIpoCkUyvNtk-g69hCzWmqAyBQkFni5Tzhs5hP5TFZ6O-3ebl3mVJh957G3PHCvkAmw2ZzNtEUaG-y_fFS3Qw-frRkveXdMb7jXE91T4tL1lai8rVXvis8z09--jFsGirJgYI5htOxaSJNXC1_0T5u3Y5xkDUQHxG4IeZZN9pcYkMOhZUof0z9k8y0ez1wUqxheKHkRrT8GZWr3Ind9ePzm2I_JAIW-EJjoeLCi-plzvW3TvLYJE271pEF3aVA8uiCoUWIURUWH7r2dpkOSm8y70u8zktsuAtiE5U9sR9BCJW4GH8JGKSYHO3jSbQVcD6QTFgq7aaZQroZXAbVtqyMp0Qri7ebB6g9ewaVr9vjeA7TSWjtEAxGtoDTbTbi-ge7V0EzfTotQ8IWuqANfOilVU-k7LThGlwViNHhqSGi4c4zM9RmV2PL5sOvc9ikb91pVu-sXjQkcNdFONmLE_FAliRUqA7PO4LVFLjvYc-7s6cCBaXmHxuNWTTDSTqeXu77IBBHQQlAdX-IyfFoyHQjScLmff7vTqD_WMzk2yR8UoN4778GGDA_LMGd26uBbyMV5pUkO07WyJbmF06oxePxL8gbSp9eAFijieqHPRmXEWbMD7-DrlthdaZi_0SxIcWsV-DfwMQKdqExsYrakCfpQqPqDlUBbc64cv4EFLq6B73EHIeO8mFAxGIv2qiiGtG9ziGvnub5M3n1Yc6-6wfnHHSiw98r8QR7UzWFpQH-zJzmhpwETjiK_UR_s5GsY7s2pzFMwUC7Zv29sTHfoNNNM-gXl_cbB8xAyV_wGzRS0nd1hRSJ0P9QJ3molURcni1CuG8uwcW8SOVeJ4ushaJib7HeBHtbnWK7F-TIyEz2Bb27GgAtbVeAdvuLkBMVgFqbYiTaCBJj0_XzT46M4KftWvrtoxILg1Vi167vLtY1Zzd_EKq05Kz0hNnGmFePjBwr_49bj1H8J2IHIObJujZWPaUi0vJCklcIGB9pVvInzTVeejrJpdnQ0U4WtFNL-3ZxTBHWtIxs2DvpVjkKFZEk_LVEsar75xrrVp5IhjAUzb1wPj0c7mwEE-yCRDE5GHBLCwbdyMl5JLtomn5J8cTPY4ye07fyv1y_rGHeg0y6xMn3UysBoraWVFPI_k1A9mPaPK0SNDKnLzum1dFUbgigIAiWCEgshK3CPrwDOqGRI3OHeVVCBaI-ojh0GzZNu6SsK9EgjK7_0vcOiQqCR4udZlD5P3duJ-nsJB8eWUrop3bDtE9ciY9JsPmka8JPtVibKxylDNv6RHJQENk5FlKSITP7GzEEhEubkN8QsfRp_EDFZolnICcPnLn2FO6oFVQ3U-Yo8cQA473KwAzwMUO3JmFjroGYikL1E7h3-IU1yABx_SOTVwGkOMyaCbTq6wGtA7Xzco7QP0Bv8bsFTvZTZcmJy-UADiu7dZGyBV0UmaI6HQVmYohhvA-qb1xBzcEXin4DWn765-V8sxc4BbYnPjHP8HvrohkQCNlxBdHTs7mjWqRWseKVDq13YCI68JPm1V07BpQN6_M73O0OTM7BHd2ZM-EQrfDcZRU5E5Ajl7Vd-ybZT9fzuJ18HOCij_2KjNrEgv92n-Qx1h5iiguLcWSdOs9LJrtEnBzBkseD3eG-HzQQfF25H5ZhKc874XHqkNamA_TyOZBBCxBn9XGK4Lq4e1iyYqVhOvbQ5b5JkcUIcygYINvR_AOX8vleRmpGCSmMsmOrZYg1jSYWzJzw8ZDycXFxceWpAIwLiNx2jgJ8QAHZyLVxnp11PB-X9_-oA3rmmdluSh8SWeMQqtIKMS5ieqC6BsOs2Vj1Tc7MMJC9nty_kJLSCLDlmGVAONbtBYhMAOsgfcOPJV1sNBfxqT6mrOiIhLu0ylfQ-kHAIRAeO7K2m1WKIwObwbmd5wXN7X1otd9Tk0xGnLg5Bq6pq4phWegc0yLNfijj1wMBLY6OSr6QzF4tvXKuogcVkwjqopOZ5QoCh2w0d4tC9SLQnnwh1ncoRGISGsGNFXddIzEAo3cy-3ZiI2R3OSRdjzJ0L-DOJcBoKQbxoJbb9ruMFuFgml89pwybIlMB_wV6sdwL-OZpdXmmzlJO184zKcJFiVZtdyUl5QmlZuxg9zsW6DoLcwaU50tDC822Op3Dmg7ugk5-88m4rS5PQl6rVXime_DRynnqvhvQHuN0xNQF1gy0P5wVVeRvOf1BAeOC3a2oeTpeiwElAwFzyzyWMNVgNdn5nyvy19YbdMwDszoNM0K0dksbmKbELCyV6lgjvRx6yFuGFl8O2spHcOb1MNrtMmnzUyiKASo76Ky00T_TX2W7A-OveQIInEFwb47lqvLdt08GY4yFNpGHsC_PaLai1IkoGV_OQiBsb1MbzoBTLbJK7EwqNnB5_jGRVaaqlrGZ3aAfXVvbOFe4JYqO-FcKykJeDwyjjowGih_SFV4kcS_WyzbNEcAHI-Ka7TaYDmlQYKLPeGl8tsLWuAPE8LIME5EyTmV5Gb72Y3gB5ySj3f4yxczGqnLYbvX-o0cApBrG5KodSAH7mdTK-U0TySckpNv_2EyYQqD_nz-4qvTZZ-mMJCQYlJcEEl8czQ2AIMdpMMa-KRNGK--JHsLYdKxHVBGK5Dg8r_C7wQ5mvBRxXTxY6RW7eVmCohYkIM-toJysmpy3ipJtxEkHzOnTqTByUNbphtD0PXetxzrHDF4IJOXx0OCgKgzDtqVORmxNJhtA6hZGyaIiNn_2--i9BCeZQrFAYn_dS7t3e4gncIoPCafF1GeHCQQHCWYg58hKYP2tt9mvQ5bw9KRG2Y7ZdWpQKn3PqgnFqu1G7r42JgWO0RUsO6rGyZ3wsglfj5BXPAopTe30yGlb0uZhv3yEAC6dz4yU8eP8I7HLJQza6wTQpxEZnl2eBVFphTgkLc3K4nKlyLAsB-jO_pySv4_x-u3jILEggs6Y-XQdNI14hnvGa3D2QzWbB7es2Ou2fmAMBv_-p9Q4MRAFZtgVFC2QV7VRa2s4wkxeNVQIs1p1uIhgbm4uVKu5O8WRs-ar-3twyqelCaxiENm6SPZi6bH5Nw8IYSX6xxHooQ0pv7o4t_Dr8xTGGjVtrgF_LVjcwArV7JOg_8-x2uyFVUjE_DHrfl59siMfUdRei3HWyssMHv8BtZ4RSVzJ5_z7y0Cn7CGxa0tjU6yTQuleFM6PtfwV55X0m6LvViorwxv8IRmnFQqtuZD4oXfFztE2ghCU8MOmhoiY2tmuu2Lx9XA8PxxK-1d8u1DyfOP3CzoHULeZfMspYtapyuuDhyMYaZoNIKxPAf1SOgFBReGAYvRNiGmDay2XAYlVe27Sv1DX2Ptp7JkMbZLFQi5bZHEEQ2OKHaPsslfg449cCTeX_BzGB19Yax2YglnsnpomkDLnAVCe2T97C4UzspBIfnpbfEjXehtzlVfoscl94T2tqDRd8jqoR8mA-812HNiu8c5IJWp30QCxEjbQ2LxZk4JO1-2PmovuZOJwQhrtuuxsuiz3BtaHgMYmC86YJJ2sqFigipasS6IzY-oDSa7kYwzF0-BRvZpqfrk6gVmfiBTEvEKhwsiujlSmggNrPpw0Vo2jFK0C2EJKabNjKsyC_ESFnVR_-yFoBbStdayjR1ygHHorGCSxOi9w0iLp-bCPxt6RvHfdzcd_QQ4VP6jZdt8JFKhYYv-uGS_EpYxKGM7Rl6iPdQgrGCE19vJQOR7zd2SJk-7dtL0_nGmGgfqWiJzWL_UGsPsNv12UwufEE3SrQYBSiP1U11VABaIaUwSQL2Ul69KHvI02-otjaonvewzpBmPESR0kt5QFeP5kXZH27FxUBc2MQYM12O08o2ol0tbMKhuFO9Q-v7uzte7e4B41LAyqh-sWyRlYvVCTivGDZ6BcfdJjIhUbUG4Q8bnyZoNr4sCtcQGPX05TAmGOhRhbBKYro-fhIjeSdC92Fk-QjSw5PKeNbyINdqsf09VbxqE9TW7v4poPCl_a4-QQdGUeS7wHAZv3M8C2LrwrHAS26kE78gaeFSnYpNr11YbrUwn_ywT5uaiBWsc45bVnjuVXzerYWQyGLgjM1XSEohzdpaRo6WftBsp-j0HZwmYbo8iKff7Yjc1k0Ob4nfjCzfkoJd4VhR9mRE45K6yVdNrNvmxis90c-tZu_h-nW0V4qzs95JoDJclzWkhfTU3RlEyN9QbRs6Mt54JY3dkNfKYULWjsDJ8mJP7EW6VP9RPlTEbhEgS4qR3iNcilevfIkoD5--i39qaD-ThWvDiBA8jZZD8INHE9TI4l6K_hvNOYMEX97vqq4JUeJCUC3R-PpT9SawP9H-kq_pxYBz58f-NKNV6EbnlzLPhbF9Z398IUgYpxcFRKgg_0T5uNrT0ZkPYfsGF3FnGhHx6uVxdCZO09LLEW1hyfTDJhkYIFN1aq_O0GynqI2TTXpU5BZi7Y1RSZnh8l7EKrgQJlWsHw_sLXhtVbwDOoBI_S4HW4H7SSOZVDWvbxcZaM3c_IaAzZDIiLPaie3hzLKeE5oMneIRHjQ2iEmKMLLn4D16656Ms3XwtLfZm5h5xPJsARZULxxy6dKsxTfdgts2xyDs6JnuSd5KHQmvwXXKKBwZr0LMeT1OOTaBrmEOaXX0Q31blLTosN7-iiMfX_p8sCTCct0gkS9j88PrSnms4mWi3M56CRoIfBrMjDuPDbHK1bqfPyUGlVvcMKumu0vZso0oB8UYSNDZbBTPRMGWhX9ySibmtpdaAR4hwgcq_SXGz3bAmB2kdGjGKb57HVbj_xGt5zDN7-AvxYzTDOCTexllRBuf7Q8-HIfeCs93kDmKLAvfuVKanr_O1os-GVnse7Hd39VeEpzR1hFCd4o1AOfYbg11kt1nU9QF0VRGKm-dlZXRlwXbMFNY_wZvLnebqsCE5vN5uefdh161YZZ5w9i73IQ8Eo3rfc_HMNPIuhuj9bSui1s_gmeaezcpk1qUObP_xQ6qMMKIFOh45IYicydowNRgoXyVNKzt4wKgoqRHq4an-IOmNbCxOeUXEuDMaEFwneyl4dVLoMAwHB4HagER4GUrQIm2IbpW7h9BDCSoCJsaCu2rpbeZs7kKFaF3NEUwn0ifmfIIsLsly3w5K8EdlHc1wyc3NTFtR4UR0qCm8F1GIbxKEQoxCsAtzSDOhFVN7cNf1uYE7CD9YWLYGvRmAipCHXUSERQsOLJ1UNvZazm2czg3FxU0aW16JqpWRsuF7V-fyoxN9W_aSJgxUkVv5PfN-1xMUjBI0csKvFIMoZF_LNoxOq2MvyFxSftmIohX29Z_hNa6GGDQQ4PJpbXi5cTnOouEJhDtqHHIlcE2MpAF12UlLamI3ZYvqCKpJvF3veKcbBfESmYNYIffWdy6CFgsKJSD8D5zMDpvvNu4MMgs_DPAEz1Qy3kELo8pCOV0YKE4IGvXikjfK6Lk8Hgxuow7Cb6MP4s7oX-SmGh7zNIUJjLefyT-5WgfbDSptg5haPSwF3dtVVJCb0-mXcSbHoi6zoWb8fGwq8=",
+    "summary": []
+   },
+   {
+    "id": "ws_07621f60ce5df8cb006afe624e199887d0829e19d1790a8981",
+    "type": "web_search_call",
+    "status": "completed",
+    "action": {
+     "type": "search",
+     "queries": [
+      "X API posting third-party 2026 post tweets API access 2026",
+      "Twitter API third party posting 2026 changes 'X' 2026"
+     ],
+     "query": "X API posting third-party 2026 post tweets API access 2026"
+    }
+   },
+   {
+    "id": "rs_07621f60ce5df8cb006afe62512be087d08989d4ee4b07714c",
+    "type": "reasoning",
+    "content": [],
+    "encrypted_content": "gAAAAABq_mJl-1M-yiD4tcLHF0mJujLMq0taC6Q-MAps9eGZG9Ef_IycUdFZ0Liot6phkZy0xq2EcN5t_7XPx0RHpmkOoP_fPbNjsDaJKaPsFainzCGma18pvfY8D-Q2g-vKw87Ux6MIdUXo-bUvZs1FPmR3It97ZxlrO_0t2Uz7plYynDFUa3pnAngEC6Uidq6o1jdUUQnaDZT67IouzQNgsdfSh4NJ0P-l8i5i3SlpGkUU-nQR1m5yZGK_9gmXMzHKWtLBWa16RQs4_ToJ15I1xb8mNGA2114QrBJ11gCfIIi6Xy6_3I0hLOVVR-jBCxHP5_a-FM6CJYNumwql85sjlWq996DX1XjlvqsY9Wduxw3U2g7Ppe7bjJmvsyLpVu7h7OHb2aypd2u46rDnewD0rxBc3vy-mfb3dtwumQlUKGOxWyV0EpGRFjb5rlxu0bj9VE0S0ggtVF5f0O7XXXZrXm04NAtEnOhqPN3fojH6VE9eRDogJ3EG9UE397CPtglwLjuNZIC_aLIoYenEFWp3DhxyI3IseKVVJRGMlZxu5WfpUNsOPnHBnHsb_12PuVelCftR65DjownZhsh0X9yTRgaS1fcv4iZKr2gil9nj2hkRlo_bbqCKpI7BWwMB3n0I27_n_e9vjnQVHHO3ckFgLfYDzZFZU2WlaKWbgUqYYY_8kShaquHApPfaL0upbpK0huKpUhhvJ4Vcyr047555zIBuOKRJsenXHwsUL13DaSLc-36_Zmka4bCzJBpJ85Mx9HTS02gD8Z3QI1k36fboPPItHnfj_9rHxRdri9QgYOFl65QLSYQlqHYZGmlcSGB0c4FhRFaCS-Pq0fHKALmSVyRueW0vfq_d4MQ4dBU_j2YyjjZ6ifHOdPqpftsFFoXxrnekj7rRobWv55xXUooMls_oVu1MAa3mEi2w3Qy4dvSIrQG7R8B8cvSGVP-60VtfMt6QrZlmKi_F_V9JkofnHJ9bKnhmUH_3O5Ipzjw6AcNLWN5mKcgTfnQcEUciaRTNaUG6Tsf4WIhXp3z2M8h_UtVB9TSNydM6czY8sC9hT1n5Lwpj-n9BBo_pu3Zk0HvctqRIVaRpNNDrQ7TeRBbvFd2dC8nSlpxFhOmmXAMcXUYLAZqet9X14r-Xg30qrFwiFaCnj6Oi8SujIXWPfDkJx1oEKyI-Dk0zeKAuQPCYVzF9lFvjqIJfJc5ChcZo-meA2jGnk9Hz7AEA2pPDd5YZNOVC1ps6ZXheYbOLvsFkLOVGjRTApPrimhVEN271VVZzae__vzcnpsY6mNTYUc0QbP2fqJF7YRWrBZxikczoo760qAXBNSb-msoVDEYGQkXoaXwx5K7tTJeSGL2UTcB3NpqwQ08r5A15e5n0uMl_RLtmtFNGxX4tmBysmFsy6QvuEFfZu0PFhFo2bkmws03uswX6xZFErX-Vj845SzMKXbgY6A6YSrFhtVZUXz4rCvisRrE2bKQ1CBkxM4y0fH6Qz2EAGXG3wQnHa67vePVop2gNkSO_IMxOc0hVDQfosvxxYFu1j7mbb4DhVdx5SXCokJzXO3AIU12HFtpwVr7Y2gCsCuTODLzPZgN7TOCpvtXDxDDhzUB5vUcJLmYvJR4E8ZB10jIzI8qDK79O0mRs0OctwWFUG9U27HXO1ct8ITkad2WvDKim0uJy15HFFGYpDCaAaxDhTCj9y-PJ6L1T7UjvP2L2GCB3-mf3UG4CYxoRKs-hv2Avt1ZLYmgZRbOco-qqbnZlfk4rJNnAbAHdMRuZTpNITR1WxVvhwOEOSj9JhKiv2aWnpXiu3_1eOIQffOiSWDgfBcrcM0JCnv5DzINqrhJTxS7y6UdS49BcslGldhRwqUsoSN3YtGnTFyEWm1OF8mpPHzXB8PDJ4N4dJguZQeVdIfc8rJqvSMvSzAPK84JXrl-o1M3AxbvBQI7S-SIkijeDjcIhbRR5Yb6RmxBiBVfY0J8ExASnSGaXznH2eBwj7kz547zgjon_OJX3eAA9IXUN_hTvd3YOHGHPDELtKct443JWhR6HNWRLjY8-jpwbUvqOPJHZM35KfdBJvrtXP-T8SLYoEmVABZhLEIop6S3Y3wzC01eoyAwTJAYhMXKPZAehrJ7q9UisGrzW15_BAbK6CAADzr_oI3NSnVkMTpUzvFfjgatURjp8hMOVBZvKUy7OXLbt_Uv3UAtlb4xjGgVrT2gNHlK_5cS6YMPXA8u2CENS-HWu-5n-bHW1hIQi-NshdMYqSbYiRuu_yBo_SDlqTHZAJJV9RRNK7kpPim-DzAuwwX1-vLsEUIv17tWscz-Y69I8v5mBTZh8Qd0pULOvoWN2T841bL0nyDdoK2Mmw2heOBviwYSTuLW2Iz4TEaVkqmI5Ffu7Qoxq9dUT7Nt4p92iyEfXDCM4reNEj6Zu-EpO-RpBeRpJduxRhMhjhiZMG8D_Vw8EtSXA3EEK8SpLszdYi-esIYx2MYPZaTEd1ZmsvfRa9cWS1qbPqxj0rU0rVpuF2asHyQg0yW72TrtbWhUZlyg9hLGR6FKnK9N_4EAtZOJPymiLmF0bLEDF4ukX-PaVpWocJuS-E0ENtLqiLtP-7S3uhUImdXCdv4FneOPQvQNxQErRIQL43yfu5FlrhjtQ3yo5KHEqWKWyJ8D2TB-2R2rhZQHk8ggZDpDeUG8vdDUqBZd9TfyW4TMR005MGeRzs43rFyboEDwdmmLu0bFSYEcoFJgdEIuyHdlS7Uxp66okGCWTZ8OW6_p2jX3V0uDbOkzZNdoMsvR6X_wX4311DRmav7W-XrdtWIZ9biBQXwiGJC9ghvKJ1xnGxm3VDLvhs_3wS92aORyy7XCclE512yjXBSiSkYXgpQUdMLOs7hsuop2lMYW9s7Qk4eMrr7t8dzYCOjZMH-ZOd-5Qnb3-Ejcb_2-QFl8gu5sz1ClSjMb2YkoV3mWYiGrFw2S_fic5gDR974rnPHuPeUYzXafYhtu67AYXDE_iZNRUJakRnMnZAUi-ORqoaIBZCx4o6i3vim05zLGkscUFRQzsOaWYEg_w8A4ilL5DrSfNfthoydqRcalB7vo5PhL6ZItri5F72FabWKmH911rIRK6N0wPFTbvYT37O1qWRbBSZjMFhF2VeFHUouSK2WyOj708zPKylO4IcdTGQZEc4wV-sFr5YTyys8lyV45q2AMHxtQ_ysiwUXTuyXRqP7oS_ijCsrThS9PsefChrO7uu8MI9A3CDQm4LQL03AYMBjd8uHPuySUqKGiQBcy3iu8xdwzvCZBixC0yYzXsfyFJnB_zAAkv9uK4cyOb8gZhOiqux2Y_p-oMCJI5gYZvD3GghN70P7JVx3OmqyrZ9KSj4PbYgjANOZAQgLmprMU00fQiGQovxMFn-kIzukS74HzMii6_tk6YqwCi-xC5h2O5On8dP3gNAnwktclz7JoLbhxiAR2-1G-wvFxd0xHFQm3vqnqTF2ar8iy0WtdOq5WtdNVzVaulAe8ASoGd6SZsegiyAke2Cx6IdjGDC14szIajpcKzRZALQOtnM5bZLFrhe63wvHrTRQfSbKtW6t-LICkUWcEgeO-hOVIJ4rCqU0FVXrtTbM-0OEpZUqBZgU68Hqz8pvK_y_6GywcI734XsUM-F6KfH6nW8qmeKbmKdduGJ5UAhZXZ2QRZFy6ppMUmBRt1cfuhjN7DvP5_RvUOrNFVFBl86h5kB2YYHCLRm4HNfT-w35RYv1Rzr1lSTHhFQ_9ZH7ECo2MhLgGA89QMpfGdt0G3roX11RXEWYWYCWTMi-poov4chAsNrYAZ1yLBx1Hev45ylSIIXHC1WuPILrolQTZ_D-xTp7TjmV3jrfHgxIDXTGmiYD2dYJLlcdZstRaW1eG5B5zVcdI3hOqsC_11AYu5Jso7rxYo0CwhIJIkaiWpDnCU4HIT_bHAtdFYU_ircH8T32hVVLUmsidvkb7jlVVE67i1DtKUODmcxFaHL8ZLQvePEC9yp2WVmsMRfMHpZyOsICFmN_5ijRPLpX9-wmLWSYmsPZKflPQc5N170Q39k33gZ71QZJZywvnho5rMnAhNmKzSW-aaK6j3M4ENIZkQ5nko8kt6uHuAximV0aHJJjJaZie8yXjzO-ZJXAq7egEb9CrVldUxjQc2EuWaQZqcKmw_-7MHdZK4JlChjErmfQC8KldfPRCdqktoH00Ix7YpUy8QS7OwleIch6ernznuAwki0dwxLyrrMFiBldTNLwl0gJ7fj0spvqHWfoFlYQxVorKI9oJ2-pd--rVJH4t_QfnW9TFG1qiwTpFz8dhWWxFErE4jfkj2l_szTLH2gEIqwEl9DcXh2YSlhcGiRsPkNJ0xQIYCn-cctVrV_9rhwoMfNlsSA3zGjeVwQ3pt1PHRaU60v9OmjKrGW-GJuBbLhwgkm7mSVJTe-wzqHeg0RHIrQsQ3jLZSHwARuLQrTUf6dAIb3DH_3fNDhdqf5CgBlA3uyDjoGkQYud91qzqdR_G-iPikvQr2sOwaUNnzXShRcam3qPvCeeKGjF0f38zs50QPHzEO0wTpQjOW4bmOJ2ADbJPaHwnpvZUwLei_W2aLI325FdtPUJZb6Apg4Zb1sx862X7BOC6YMcD3_E2Eb4I-i2OzbwiTMHjTp3oqfqAhcd8XU7VBd2W1ymldk_IoD5HLs7mquhAXWJ8fgKq_lEY2w9bW2TicB7UuDy9JemsM2nWQm_EP3KdcxSn62WBPrjkVDXkuPLAz3ZRYynNQY16r2pDfsOY6MqZsY0xqJzp9TQyj8I8WY-_g-NkB717bC_aVe6zdA26yOaDrltKg5zAPvZlA7pG_QRr7ypevYFYlGMmwcMZvZKN2Za2RkO_U-5ikQVTAjYxMXM4Z45Hs8hxIyAUnm8XQWTaveoQbRiA6oQ1PKKZmhE45Gr5FrIkA9Sx_e9GAnDkhINCTPAxSv5dfQobM9f-YdwTpvpAWIEqiCoF6M1ToZ7SJA8gvbPurPW9bpI1RGbl-Iy_RUxi68eDqzCw3uNMccI9dRecrHyrStapXfzmA9YzmM75Q-1Y5qIgJDulAQvJCtSDzeTaMgm7SFgMjyOxzuYFoUzsAPbsDWGc3yU46zY7y26TErF0vUrrpg7HyEBfTR_HxsgIWZzk-RoyXO4Q4l58AuOnTIbBpTzCHotBc0IpeqYcP6bEZVYNs8RsAV8rr2Z7zSuGv0BcEzZljAf08fVIM_YD0tF7cvLEWstoESF_7_vD4lXGyu-JTfINPrNiz2Udp_NzInvKGf14-Fw6EUczkrUBI--VaUY6e7Jb6PeMOygFYpgjTAhFwvvt-tfrB-DMvPIMRzpFD628zeoiMTmn73QSyBEFZVHsdN8_0ljsaDZBaofe4oenCqgh5P_UNbwTGJHhySjdJI5i6VGjpjpCKYF6lruQYrBVT8EDxWXKHxClPRXzrruM6SIgbLz-rc_F4qIeLeimSZOGfSJuiU-Dw6ymW3XMZBg1rsOA0dg23oyfoZ3NKfYQbJCWJmqWscR61uP_xR8D31jf_pR0Mkr00xCUdEEYadUEpAxCVh9WLYYvgsrYxKtsM2Q0dET3kAMmnqDP0NcfJA7p-bsh2aN8FzBKkyWnvX4y6mu4ORjYsP-QjCRg1vXsi4izfNQ2k12cv4PPn2noCORV-8IFf2g92fEzKiT6D_djdd73JdBCFjVe0Ln-Bse_9sTlNFnGwDHuFO64nihmBmlzij2CCbvqvOGq1B0pGf_lJLp5lKRMPVXvvDX4EaVy45v9Dplv4XWgktuayMgFidt7_57ntfZq3N9FANzomhK5_ddwpPRBlRyX7rWU-xSU5_tjKHg7esLrl8rJREUu_kZHDo4oxXx2_BZqvMO_rqEaBBi_Qc1Z9gOdwL5McyWsn32alrT2KCArvtIaV6cf2HBcq6kHJz7t4AoMF14YgT7BLFigPJ28dZWiZVYORewUo1sDDG1NoY_R_uiXuZOmoHQLjdHW06_YcpBxpDkiedw2WO_zU5eqsNJO4LM3sM-ULzRumIFkvzNt_bwrv6uZKpIlEPMutTfnwR5FuMCGVp3iiDCxJxE6qpqCuB8BcLb9InkuQrLeYC66BXL7REGABJZewQgzsG4K5_4kDtKRlc251uRtYN8kzbtIQUWi9z_4Ze6nBjcK7H7Mfoo_BMwqcxeNX5T9j7jX0ovgW7CJU1K9POZux6x_DqeezgGwKKGf7IZjTpZ1MkjJaZVSN_aN6k2AUYLjGuJNptcZsZbYAJAYmWNcpMXLSYaUS53uz2QcrgX8RsEZbFi_nJdKh_IIdRpODaj6N04WuB6D8KU0fRRujfpM6jD2Ozs9LsjSUBw_WGWCkMGLNQWK9ujbrb1f-dQYXJ9GY7DW-b9T09-DR53n8FCWGSYvRSXHmNXlISm-sw21nI_WRFRB3O9bvdcw0e5Q2Ed94kAzYdfAM_4c1wuryHUEnMJ2hblFvOP_tDqF_Wi7U2OSEXpfp3DLwLL-byf89P9MNO6--XEuVP-KetNAIXe1t8OfdHCGWnzKL6lbd5pbsJbcNYPG-i5qtatvcPxYhgjQwp3WuOR4ZSIH3etkL4-akn_xlaSNbPzniLJ7fv3NzPiS1D6CJgHIeMvVbeAQLVzP0UUVI7t8UxdVzE17sKvWNZpowGwdt3f1EVp1dkS2n8MHA487GSJqU27mjyUrkFeE4lNNGBQyfXA==",
+    "summary": []
+   },
+   {
+    "id": "msg_07621f60ce5df8cb006afe62570ad487d0a4c9c46d92ca3f39",
+    "type": "message",
+    "status": "completed",
+    "content": [
+     {
+      "type": "output_text",
+      "annotations": [
+       {
+        "type": "url_citation",
+        "end_index": 628,
+        "start_index": 514,
+        "title": "Best Social Media Management Tools 2026: Tested for Real Teams | TechSifted",
+        "url": "https://www.techsifted.com/roundups/best-social-media-management-tools-2026/?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 839,
+        "start_index": 741,
+        "title": "The 11 Best Social Media Management Tools in 2026 — Tried + Tested",
+        "url": "https://buffer.com/resources/best-social-media-management-tools/?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 1027,
+        "start_index": 923,
+        "title": "Best Social Media Management Tools for Businesses in 2026 | Sprout Social",
+        "url": "https://sproutsocial.com/insights/social-media-management-tools/?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 1252,
+        "start_index": 1142,
+        "title": "The 10 best social media management tools in 2026 | Zapier",
+        "url": "https://zapier.com/blog/best-social-media-management-tools/?facet1=marketing&utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 1566,
+        "start_index": 1456,
+        "title": "The 10 best social media management tools in 2026 | Zapier",
+        "url": "https://zapier.com/blog/best-social-media-management-tools/?facet1=marketing&utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 2184,
+        "start_index": 2014,
+        "title": "Instagram API | Documentation | Postman API Network",
+        "url": "https://www.postman.com/meta/instagram/documentation/6yqw8pt/instagram-api?entity=request-23987686-56730cef-8d38-4f1a-8cc3-54444b625e7c&utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 2549,
+        "start_index": 2411,
+        "title": "Content Sharing Guidelines | TikTok for Developers",
+        "url": "https://developers.tiktok.com/docs/en/content-sharing-guidelines?enter_method=left_navigation&utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 2855,
+        "start_index": 2761,
+        "title": "X API Guide: Posting, Media, Pricing | Status 200 Uploads",
+        "url": "https://status200uploads.com/platforms/x/api-guide?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 3149,
+        "start_index": 3035,
+        "title": "Best Social Media Management Tools 2026: Tested for Real Teams | TechSifted",
+        "url": "https://www.techsifted.com/roundups/best-social-media-management-tools-2026/?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 3451,
+        "start_index": 3360,
+        "title": "Instagram Reels Publishing API: A Practical Guide | UGC API",
+        "url": "https://ugcapi.dev/guides/instagram-reels-publishing-api/?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 3703,
+        "start_index": 3593,
+        "title": "The 10 best social media management tools in 2026 | Zapier",
+        "url": "https://zapier.com/blog/best-social-media-management-tools/?facet1=marketing&utm_source=openai"
+       }
+      ],
+      "logprobs": [],
+      "text": "I can help — do you mean a tool that schedules and posts the same content to multiple networks at once (and optionally gives analytics/team workflow), or something simpler (one-click cross‑posting from your phone)? Which platforms do you need (Instagram, TikTok, Facebook, X/formerly Twitter, LinkedIn, Pinterest, YouTube, Threads, etc.) and what's your budget?\n\nQuick overview + recommendations\n- Hootsuite — broad platform coverage and enterprise/team features; good if you need many networks and collaborators. ([techsifted.com](https://www.techsifted.com/roundups/best-social-media-management-tools-2026/?utm_source=openai))  \n- Buffer — simple, easy scheduler for individuals/small teams; good if you want a clean UX and affordability. ([buffer.com](https://buffer.com/resources/best-social-media-management-tools/?utm_source=openai))  \n- Sprout Social — stronger reporting, CRM and team workflow for agencies/brands. ([sproutsocial.com](https://sproutsocial.com/insights/social-media-management-tools/?utm_source=openai))  \n- Later — visual planner that’s great for Instagram-first workflows (also supports TikTok, Facebook, LinkedIn). ([zapier.com](https://zapier.com/blog/best-social-media-management-tools/?facet1=marketing&utm_source=openai))  \n- If you need lower-cost multi‑network schedulers (and often TikTok/YouTube support), also consider tools like Zoho Social, Agorapulse, or niche schedulers — many roundups list these as solid options. ([zapier.com](https://zapier.com/blog/best-social-media-management-tools/?facet1=marketing&utm_source=openai))\n\nImportant platform limitations to know before you buy\n- Instagram: third‑party posting requires a Professional (Business or Creator) account and apps must use Meta’s Instagram Graph/Content Publishing API (app review + specific publish permissions). Some third‑party tools publish directly; others create drafts for you to finish in the native app. Expect media hosting, format limits and an app‑review process if you build your own integration. ([postman.com](https://www.postman.com/meta/instagram/documentation/6yqw8pt/instagram-api?entity=request-23987686-56730cef-8d38-4f1a-8cc3-54444b625e7c&utm_source=openai))  \n- TikTok: publishing from a tool requires TikTok’s Content Posting API and apps often need review/audit; there are posting caps and extra rules (e.g., no watermarks). Some tools must create drafts until the app is approved. ([developers.tiktok.com](https://developers.tiktok.com/docs/en/content-sharing-guidelines?enter_method=left_navigation&utm_source=openai))  \n- X (Twitter): since 2026 the official API uses pay‑per‑use pricing and developer access changes can affect third‑party posting costs/availability — expect extra costs for heavy posting via third‑party tools. ([status200uploads.com](https://status200uploads.com/platforms/x/api-guide?utm_source=openai))\n\nPractical tips\n- Match the tool to the platforms you actually use — “universal” coverage is rare and some tools omit newer networks or limit posting types (e.g., Reels/Stories). ([techsifted.com](https://www.techsifted.com/roundups/best-social-media-management-tools-2026/?utm_source=openai))  \n- If you need guaranteed direct publishing to Instagram Reels or TikTok, confirm the tool explicitly supports the Content Publishing APIs (and whether it requires a business account or additional approvals). ([ugcapi.dev](https://ugcapi.dev/guides/instagram-reels-publishing-api/?utm_source=openai))  \n- Try free trials and test media (aspect ratios, captions, tags) because cross‑posting often needs per‑network tweaks for best engagement. ([zapier.com](https://zapier.com/blog/best-social-media-management-tools/?facet1=marketing&utm_source=openai))\n\nIf you want, I can:\n- Recommend the top 2–3 tools for your exact platforms and budget (and show feature + pricing links), or  \n- Walk you through setting up cross‑posting for a specific pair of networks (example: Instagram + Facebook + X), including what account types and permissions you’ll need.\n\nWhich platforms and budget should I use to tailor recommendations?"
+     }
+    ],
+    "role": "assistant"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "in_memory",
+  "reasoning": {
+   "context": "current_turn",
+   "effort": "medium",
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "store": true,
+  "temperature": 1.0,
+  "text": {
+   "format": {
+    "type": "text"
+   },
+   "verbosity": "medium"
+  },
+  "tool_choice": "required",
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "total_tokens": 0
+   },
+   "web_search": {
+    "num_requests": 3
+   }
+  },
+  "tools": [
+   {
+    "type": "web_search",
+    "return_token_budget": "default",
+    "search_content_types": [
+     "text"
+    ],
+    "search_context_size": "medium",
+    "user_location": {
+     "type": "approximate",
+     "city": null,
+     "country": "US",
+     "region": null,
+     "timezone": null
+    }
+   }
+  ],
+  "top_logprobs": 0,
+  "top_p": 1.0,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 17885,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    },
+    "cached_tokens": 3456
+   },
+   "output_tokens": 2326,
+   "output_tokens_details": {
+    "reasoning_tokens": 1408
+   },
+   "total_tokens": 20211
+  },
+  "user": null,
+  "metadata": {}
+ }
+}

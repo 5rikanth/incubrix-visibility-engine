@@ -1,0 +1,73 @@
+{
+ "meta": {
+  "run_id": "day1",
+  "question_id": "q034",
+  "engine": "groq",
+  "market": "us",
+  "question": "How can I clone my own voice?",
+  "checked_at": "2026-11-18T09:34:29+00:00",
+  "prompt": "How can I clone my own voice?",
+  "location_setting": "none (no web access; model knowledge only; max_tokens=800)",
+  "model": "qwen/qwen3.8-27b"
+ },
+ "normalised": {
+  "location_setting": "none (no web access; model knowledge only; max_tokens=800)",
+  "model": "qwen/qwen3.8-27b",
+  "answer_text": "Cloning your own voice is now quite accessible thanks to advances in AI speech synthesis. Here’s a comprehensive guide on how to do it safely, legally, and effectively.\n\n### ⚠️ Important Legal & Ethical Considerations\n- **Consent**: Only clone your own voice or voices you have explicit, written permission to use. Cloning someone else’s voice without consent is illegal in many jurisdictions and can constitute fraud, defamation, or invasion of privacy.\n- **Deepfake Laws**: Check local laws regarding synthetic media and deepfakes.\n- **Use Clearly**: When using a cloned voice, be transparent that it is AI-generated where appropriate.\n\n---\n\n## Step-by-Step: How to Clone Your Voice\n\n### 1. **Record High-Quality Audio**\nQuality input = Quality output. Poor audio leads to robotic or distorted clones.\n\n- **Duration**: Most tools require **3 minutes to 1 hour** of clean audio.\n- **Content**: Speak naturally in various tones, pitches, and emotions. Include full sentences, questions, and exclamations.\n- **Environment**: Quiet room with minimal echo, noise, or background music.\n- **Microphone**: Use a good-quality microphone (USB mics like Blue Yeti, or smartphone in quiet settings).\n- **Format**: Record in WAV or high-bitrate MP3.\n\n### 2. **Choose a Voice Cloning Platform**\nHere are popular user-friendly options:\n\n#### ✅ **Free/Freemium Options**\n- **ElevenLabs**\n  - **Pros**: Industry-leading quality, easy UI, supports multiple languages, free tier for limited use.\n  - **Cons**: Free tier has character limits and may include a watermark or attribution requirement.\n  - **How-to**: Upload your audio → Create new voice → Generate speech.\n\n- **Play.ht**\n  - **Pros**: High-quality clones, multiple language support.\n  - **Cons**: Free tier is limited.\n\n#### ✅ **Paid/Professional Tools**\n- **Deepgram Aura-2**\n  - **Pros**: Very high fidelity, low-latency API for developers.\n  - **Cons**: More technical, requires API integration.\n\n- **Respeecher**\n  - **Pros**: Enterprise-grade, allows fine-tuning and training custom models.\n  - **Cons**: Expensive, aimed at professionals.\n\n- **Microsoft Azure Cognitive Services (Speech)**\n  - **Pros**: Integrated with Hugging Face, allows training custom neural voice models.\n  - **Cons**: Requires more technical setup.\n\n#### ✅ **DIY/Open-Source (For Tech-Savvy Users)**\n- **Tortoise TTS**\n  - Open-source, runs locally, high quality but slower.\n- **Bark (by Suno)**\n  - Generative model, can clone voices but less stable.\n- **Coqui TTS**\n  - Well-documented, good for training custom models on your own data.\n  - **Note**: Coqui shut down in 2023, but community forks exist.\n\n> 💡 **Recommendation for most users**: Try **ElevenLabs** first — it’s easy, fast, and produces impressive results with minimal setup.\n\n### 3. **Upload & Train the Model**\n- Log in to your chosen platform.\n- Upload your recorded audio files.\n- The system will analyze your voice, learn its spectral and temporal characteristics, and create a \"voice profile.\"\n- Some platforms allow you to label your audio (e.g., “happy,” “serious”) for better emotional control.\n\n### 4. **Generate & Test**\n- Type text and generate speech samples.\n- Test different emotions, pacing, and punctuation.\n- Compare outputs to your original voice for",
+  "citations": [],
+  "web_search_used": false,
+  "truncated": true
+ },
+ "score": {
+  "mentioned": false,
+  "cited": false,
+  "google_position": null,
+  "first_mention_rank": null,
+  "competitors": [
+   "ElevenLabs"
+  ],
+  "competitors_in_order": [
+   "ElevenLabs"
+  ],
+  "competitor_domains": [],
+  "cited_domains": [],
+  "answer_box_present": false,
+  "answer_box_domain": null,
+  "aio_present": false,
+  "aio_source_domains": [],
+  "score": 0
+ },
+ "response": {
+  "id": "chatcmpl-ed5e053b-0b23-4d15-98c2-72f4afe454b7",
+  "object": "chat.completion",
+  "created": 1794994472,
+  "model": "qwen/qwen3.8-27b",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "Cloning your own voice is now quite accessible thanks to advances in AI speech synthesis. Here’s a comprehensive guide on how to do it safely, legally, and effectively.\n\n### ⚠️ Important Legal & Ethical Considerations\n- **Consent**: Only clone your own voice or voices you have explicit, written permission to use. Cloning someone else’s voice without consent is illegal in many jurisdictions and can constitute fraud, defamation, or invasion of privacy.\n- **Deepfake Laws**: Check local laws regarding synthetic media and deepfakes.\n- **Use Clearly**: When using a cloned voice, be transparent that it is AI-generated where appropriate.\n\n---\n\n## Step-by-Step: How to Clone Your Voice\n\n### 1. **Record High-Quality Audio**\nQuality input = Quality output. Poor audio leads to robotic or distorted clones.\n\n- **Duration**: Most tools require **3 minutes to 1 hour** of clean audio.\n- **Content**: Speak naturally in various tones, pitches, and emotions. Include full sentences, questions, and exclamations.\n- **Environment**: Quiet room with minimal echo, noise, or background music.\n- **Microphone**: Use a good-quality microphone (USB mics like Blue Yeti, or smartphone in quiet settings).\n- **Format**: Record in WAV or high-bitrate MP3.\n\n### 2. **Choose a Voice Cloning Platform**\nHere are popular user-friendly options:\n\n#### ✅ **Free/Freemium Options**\n- **ElevenLabs**\n  - **Pros**: Industry-leading quality, easy UI, supports multiple languages, free tier for limited use.\n  - **Cons**: Free tier has character limits and may include a watermark or attribution requirement.\n  - **How-to**: Upload your audio → Create new voice → Generate speech.\n\n- **Play.ht**\n  - **Pros**: High-quality clones, multiple language support.\n  - **Cons**: Free tier is limited.\n\n#### ✅ **Paid/Professional Tools**\n- **Deepgram Aura-2**\n  - **Pros**: Very high fidelity, low-latency API for developers.\n  - **Cons**: More technical, requires API integration.\n\n- **Respeecher**\n  - **Pros**: Enterprise-grade, allows fine-tuning and training custom models.\n  - **Cons**: Expensive, aimed at professionals.\n\n- **Microsoft Azure Cognitive Services (Speech)**\n  - **Pros**: Integrated with Hugging Face, allows training custom neural voice models.\n  - **Cons**: Requires more technical setup.\n\n#### ✅ **DIY/Open-Source (For Tech-Savvy Users)**\n- **Tortoise TTS**\n  - Open-source, runs locally, high quality but slower.\n- **Bark (by Suno)**\n  - Generative model, can clone voices but less stable.\n- **Coqui TTS**\n  - Well-documented, good for training custom models on your own data.\n  - **Note**: Coqui shut down in 2023, but community forks exist.\n\n> 💡 **Recommendation for most users**: Try **ElevenLabs** first — it’s easy, fast, and produces impressive results with minimal setup.\n\n### 3. **Upload & Train the Model**\n- Log in to your chosen platform.\n- Upload your recorded audio files.\n- The system will analyze your voice, learn its spectral and temporal characteristics, and create a \"voice profile.\"\n- Some platforms allow you to label your audio (e.g., “happy,” “serious”) for better emotional control.\n\n### 4. **Generate & Test**\n- Type text and generate speech samples.\n- Test different emotions, pacing, and punctuation.\n- Compare outputs to your original voice for"
+    },
+    "logprobs": null,
+    "finish_reason": "length"
+   }
+  ],
+  "usage": {
+   "queue_time": 0.059428678,
+   "prompt_tokens": 20,
+   "prompt_time": 0.00149119,
+   "completion_tokens": 800,
+   "completion_time": 1.7546107,
+   "total_tokens": 820,
+   "total_time": 1.75610189
+  },
+  "usage_breakdown": null,
+  "system_fingerprint": "fp_21e59ac2de",
+  "x_groq": {
+   "id": "req_01m7q03znaen4v3appy93547c2",
+   "seed": 1944645720
+  },
+  "service_tier": "on_demand"
+ }
+}

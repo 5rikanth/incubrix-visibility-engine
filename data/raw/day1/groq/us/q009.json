@@ -1,0 +1,81 @@
+{
+ "meta": {
+  "run_id": "day1",
+  "question_id": "q009",
+  "engine": "groq",
+  "market": "us",
+  "question": "How can I add subtitles to a video?",
+  "checked_at": "2026-11-18T09:14:29+00:00",
+  "prompt": "How can I add subtitles to a video?",
+  "location_setting": "none (no web access; model knowledge only; max_tokens=800)",
+  "model": "qwen/qwen3.8-27b"
+ },
+ "normalised": {
+  "location_setting": "none (no web access; model knowledge only; max_tokens=800)",
+  "model": "qwen/qwen3.8-27b",
+  "answer_text": "Adding subtitles to a video can be done in several ways, depending on your technical skills, budget, and whether you want to edit the video file directly or just add an external subtitle file.\n\nHere are the most common methods:\n\n### 1. Use Built-in Editing Software (Easiest for Beginners)\nMost basic video editors allow you to add text directly. This “burns in” the subtitles into the video file, so they cannot be turned off later.\n\n- **Windows**: Use **Movies & TV** (legacy) or **Clipchamp** (pre-installed on Windows 11).\n- **Mac**: Use **iMovie**.\n  - *Tip*: In iMovie, click the \"Subtitle\" icon in the toolbar, choose an auto-dub or manual transcription, and then style the text as desired.\n- **Mobile**: Apps like **CapCut** or **InShot** have excellent auto-captioning features.\n\n### 2. Use Professional/Intermediate Editing Software (Most Control)\nIf you already use video editing software, you can add subtitles while editing.\n\n- **Adobe Premiere Pro**: Use the **Text** tool or **Captions** panel. You can auto-transcribe your audio and then edit the caption text in the timeline.\n- **Final Cut Pro**: Use the **Text** tool to add manual subtitles, or use the **Automatic Speech Recognition (ASR)** feature to generate captions.\n- **DaVinci Resolve**: Use the **Captions** tab under the Edit page to auto-generate or import subtitles.\n\n### 3. Use External Subtitle Files (Best for Streaming/YouTube)\nThis method does **not** modify the video file. Instead, you create a separate `.srt` (SubRip) or `.vtt` (WebVTT) file that players can load. This is ideal for YouTube, Netflix, or media players like VLC.\n\n#### Step 1: Generate a Subtitle File\n- **Auto-transcribe online**:\n  - **YouTube**: Upload your video as \"Private,\" let YouTube auto-generate captions, then download the `.srt` file.\n  - **Other tools**: Use **Subtitle Edit**, **Aegisub**, or online tools like **Happy Scribe** or **Rev** for more accurate transcription.\n- **Manual creation**:\n  - Write timestamps and text in a plain text editor using the SRT format:\n    ```\n    1\n    00:00:01,000 --> 00:00:04,000\n    Hello, how are you today?\n\n    2\n    00:00:05,000 --> 00:00:08,000\n    I'm doing well, thank you.\n    ```\n\n#### Step 2: Load the Subtitles\n- **In VLC Media Player**:\n  1. Open your video.\n  2. Go to **Subtitle > Add Subtitle File** and select your `.srt` file.\n- **In YouTube**:\n  1. Upload your video.\n  2. Go to **Subtitles & CC** in the YouTube Studio.\n  3. Upload your `.srt` file.\n- **In other players** (VLC, Windows Media Player, Smart TVs): Usually, place the `.srt` file in the **same folder** as the video file with the **same name**. Most players will auto-detect it.\n\n### 4. Use Online Tools (No Install Needed)\n- **Kapwing** or **VEED.io**: Upload your video, use auto-captioning, download the edited video.\n- **Clideo**: Similar online editing platform.\n\n### 5. Command",
+  "citations": [],
+  "web_search_used": false,
+  "truncated": true
+ },
+ "score": {
+  "mentioned": false,
+  "cited": false,
+  "google_position": null,
+  "first_mention_rank": null,
+  "competitors": [
+   "Adobe Premiere",
+   "CapCut",
+   "DaVinci Resolve",
+   "Kapwing",
+   "VEED"
+  ],
+  "competitors_in_order": [
+   "CapCut",
+   "Adobe Premiere",
+   "DaVinci Resolve",
+   "Kapwing",
+   "VEED"
+  ],
+  "competitor_domains": [],
+  "cited_domains": [],
+  "answer_box_present": false,
+  "answer_box_domain": null,
+  "aio_present": false,
+  "aio_source_domains": [],
+  "score": 0
+ },
+ "response": {
+  "id": "chatcmpl-6d14f27c-a413-434f-866b-f9c2f3ffda68",
+  "object": "chat.completion",
+  "created": 1794993272,
+  "model": "qwen/qwen3.8-27b",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "Adding subtitles to a video can be done in several ways, depending on your technical skills, budget, and whether you want to edit the video file directly or just add an external subtitle file.\n\nHere are the most common methods:\n\n### 1. Use Built-in Editing Software (Easiest for Beginners)\nMost basic video editors allow you to add text directly. This “burns in” the subtitles into the video file, so they cannot be turned off later.\n\n- **Windows**: Use **Movies & TV** (legacy) or **Clipchamp** (pre-installed on Windows 11).\n- **Mac**: Use **iMovie**.\n  - *Tip*: In iMovie, click the \"Subtitle\" icon in the toolbar, choose an auto-dub or manual transcription, and then style the text as desired.\n- **Mobile**: Apps like **CapCut** or **InShot** have excellent auto-captioning features.\n\n### 2. Use Professional/Intermediate Editing Software (Most Control)\nIf you already use video editing software, you can add subtitles while editing.\n\n- **Adobe Premiere Pro**: Use the **Text** tool or **Captions** panel. You can auto-transcribe your audio and then edit the caption text in the timeline.\n- **Final Cut Pro**: Use the **Text** tool to add manual subtitles, or use the **Automatic Speech Recognition (ASR)** feature to generate captions.\n- **DaVinci Resolve**: Use the **Captions** tab under the Edit page to auto-generate or import subtitles.\n\n### 3. Use External Subtitle Files (Best for Streaming/YouTube)\nThis method does **not** modify the video file. Instead, you create a separate `.srt` (SubRip) or `.vtt` (WebVTT) file that players can load. This is ideal for YouTube, Netflix, or media players like VLC.\n\n#### Step 1: Generate a Subtitle File\n- **Auto-transcribe online**:\n  - **YouTube**: Upload your video as \"Private,\" let YouTube auto-generate captions, then download the `.srt` file.\n  - **Other tools**: Use **Subtitle Edit**, **Aegisub**, or online tools like **Happy Scribe** or **Rev** for more accurate transcription.\n- **Manual creation**:\n  - Write timestamps and text in a plain text editor using the SRT format:\n    ```\n    1\n    00:00:01,000 --> 00:00:04,000\n    Hello, how are you today?\n\n    2\n    00:00:05,000 --> 00:00:08,000\n    I'm doing well, thank you.\n    ```\n\n#### Step 2: Load the Subtitles\n- **In VLC Media Player**:\n  1. Open your video.\n  2. Go to **Subtitle > Add Subtitle File** and select your `.srt` file.\n- **In YouTube**:\n  1. Upload your video.\n  2. Go to **Subtitles & CC** in the YouTube Studio.\n  3. Upload your `.srt` file.\n- **In other players** (VLC, Windows Media Player, Smart TVs): Usually, place the `.srt` file in the **same folder** as the video file with the **same name**. Most players will auto-detect it.\n\n### 4. Use Online Tools (No Install Needed)\n- **Kapwing** or **VEED.io**: Upload your video, use auto-captioning, download the edited video.\n- **Clideo**: Similar online editing platform.\n\n### 5. Command"
+    },
+    "logprobs": null,
+    "finish_reason": "length"
+   }
+  ],
+  "usage": {
+   "queue_time": 0.053567581,
+   "prompt_tokens": 21,
+   "prompt_time": 0.001332359,
+   "completion_tokens": 800,
+   "completion_time": 1.748092766,
+   "total_tokens": 821,
+   "total_time": 1.7494251250000001
+  },
+  "usage_breakdown": null,
+  "system_fingerprint": "fp_a1293f40b5",
+  "x_groq": {
+   "id": "req_01m7pyzbs7e6zbsqjdn7x6pxr3",
+   "seed": 1424584422
+  },
+  "service_tier": "on_demand"
+ }
+}

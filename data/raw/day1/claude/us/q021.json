@@ -1,0 +1,403 @@
+{
+ "meta": {
+  "run_id": "day1",
+  "question_id": "q021",
+  "engine": "claude",
+  "market": "us",
+  "question": "How do I clip audio from a podcast?",
+  "checked_at": "2026-11-18T08:52:54+00:00",
+  "prompt": "How do I clip audio from a podcast?",
+  "location_setting": "user_location.country=US, tool_choice=any (search required)",
+  "model": "claude-haiku-5-5"
+ },
+ "normalised": {
+  "location_setting": "user_location.country=US, tool_choice=any (search required)",
+  "model": "claude-haiku-5-5",
+  "answer_text": "The simplest route depends on whether you want a plain audio file or a social media clip. Here are the main options.\n\n**1. Free web tool (no software)**\nListen Notes has a free clip feature. After you find a podcast episode on ListenNotes.com, click on the ... MORE button to create a clip, then download the audio or video file. Another option is to use their \"Create a Clip\" feature (somewhat hidden on their interface behind three dots) to specify the start & end time of your clip.\n\n**2. Audacity (free desktop editor)**\nThis works with any MP3 you've downloaded. Import the file, zoom in so you can cut precisely, select the section you want, and export just that part. Zooming in helps because you can clip it more accurately. To save, use File > Export Selection, and you'll probably want to save it as an MP3.\n\n**3. Adobe Podcast Studio (if you have a transcript)**\nYou can select text in the transcript and export that section. All you have to do is highlight the section of your transcript you want to turn into a clip and click Export Clip in the toolbar.\n\n**4. Turning the clip into a social video**\nPlatforms like YouTube, Instagram, and TikTok generally won't take a bare audio file. For audio-only shows, an audiogram works well: an audiogram is the fastest option and doesn't require you to change how you record the podcast itself. AI tools such as Exemplary or Kapwing can build these for you. Upload the MP3, WAV or M4A file and the clips come out as audiograms: a waveform in one of 10 styles, captions, and a colour or image background.\n\n**Tips for a clean cut**\n- Make cuts in the pauses between words so the clip doesn't sound chopped. Make every cut in a gap between words, or the clip sounds edited and loses trust.\n- If you plan to post someone else's podcast, ask the show first.\n\nIf you tell me your operating system and whether you want audio only or a video for social media, I can recommend a specific method.",
+  "citations": [
+   {
+    "url": "https://www.listennotes.help/article/70-how-to-create-a-podcast-clip-for-free",
+    "title": "How to create a podcast clip for free? - Listen Notes Help Center",
+    "domain": "listennotes.help"
+   },
+   {
+    "url": "https://medium.com/@gwendolynhuot/for-a-closer-listen-4-methods-for-sharing-audio-clips-from-podcasts-d75e740f756c",
+    "title": "For a closer listen: 4 methods for sharing audio clips from podcasts",
+    "domain": "medium.com"
+   },
+   {
+    "url": "https://www.groovypost.com/howto/clip-specific-audio-segments-music-podcasts/",
+    "title": "How To Clip Segments of Audio Podcasts or Other MP3s",
+    "domain": "groovypost.com"
+   },
+   {
+    "url": "https://podcast.adobe.com/en/guides/mastering-audio-clip-selection",
+    "title": "All guides",
+    "domain": "podcast.adobe.com"
+   },
+   {
+    "url": "https://www.soundstripe.com/blogs/how-to-clip-a-podcast",
+    "title": "How to Clip a Podcast for Reels (and Everywhere Else)",
+    "domain": "soundstripe.com"
+   },
+   {
+    "url": "https://exemplary.ai/ai-podcast-clips-generator",
+    "title": "AI Podcast Clips Generator",
+    "domain": "exemplary.ai"
+   },
+   {
+    "url": "https://seenfold.com/blog/how-to-clip-a-podcast",
+    "title": "How to Clip a Podcast: 8 Steps for Shorts, Reels and TikTok",
+    "domain": "seenfold.com"
+   }
+  ],
+  "sources_consulted": [
+   {
+    "url": "https://www.soundstripe.com/blogs/how-to-clip-a-podcast",
+    "title": "How to Clip a Podcast for Reels (and Everywhere Else)",
+    "domain": "soundstripe.com"
+   },
+   {
+    "url": "https://www.kapwing.com/ai/clip-maker/podcast",
+    "title": "AI Podcast Clip Maker — Free",
+    "domain": "kapwing.com"
+   },
+   {
+    "url": "https://medium.com/@gwendolynhuot/for-a-closer-listen-4-methods-for-sharing-audio-clips-from-podcasts-d75e740f756c",
+    "title": "For a closer listen: 4 methods for sharing audio clips from podcasts",
+    "domain": "medium.com"
+   },
+   {
+    "url": "https://exemplary.ai/ai-podcast-clips-generator",
+    "title": "AI Podcast Clips Generator",
+    "domain": "exemplary.ai"
+   },
+   {
+    "url": "https://www.groovypost.com/howto/clip-specific-audio-segments-music-podcasts/",
+    "title": "How To Clip Segments of Audio Podcasts or Other MP3s",
+    "domain": "groovypost.com"
+   },
+   {
+    "url": "https://www.listennotes.help/article/70-how-to-create-a-podcast-clip-for-free",
+    "title": "How to create a podcast clip for free? - Listen Notes Help Center",
+    "domain": "listennotes.help"
+   },
+   {
+    "url": "https://seenfold.com/blog/how-to-clip-a-podcast",
+    "title": "How to Clip a Podcast: 8 Steps for Shorts, Reels and TikTok",
+    "domain": "seenfold.com"
+   },
+   {
+    "url": "https://futureisyours.adobe.com/content/microsites/edu-hub/en/blog/how-to-edit-podcast.html",
+    "title": "how to edit podcast",
+    "domain": "futureisyours.adobe.com"
+   },
+   {
+    "url": "https://podcast.adobe.com/en/guides/mastering-audio-clip-selection",
+    "title": "All guides",
+    "domain": "podcast.adobe.com"
+   },
+   {
+    "url": "https://github.com/Olyray/PodSnipsAPI",
+    "title": "github.com",
+    "domain": "github.com"
+   }
+  ],
+  "web_search_used": true
+ },
+ "score": {
+  "mentioned": false,
+  "cited": false,
+  "google_position": null,
+  "first_mention_rank": null,
+  "competitors": [
+   "Kapwing"
+  ],
+  "competitors_in_order": [
+   "Kapwing"
+  ],
+  "competitor_domains": [
+   "Adobe Premiere",
+   "Exemplary AI"
+  ],
+  "cited_domains": [
+   "exemplary.ai",
+   "groovypost.com",
+   "listennotes.help",
+   "medium.com",
+   "podcast.adobe.com",
+   "seenfold.com",
+   "soundstripe.com"
+  ],
+  "answer_box_present": false,
+  "answer_box_domain": null,
+  "aio_present": false,
+  "aio_source_domains": [],
+  "score": 0
+ },
+ "response": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011ChA7MAqwCeF9mDzYWoKV3",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "server_tool_use",
+    "id": "srvtoolu_01JhcQPzT4f2M9jEooXJmpNe",
+    "name": "web_search",
+    "input": {
+     "query": "how to clip audio from a podcast"
+    }
+   },
+   {
+    "type": "web_search_tool_result",
+    "tool_use_id": "srvtoolu_01JhcQPzT4f2M9jEooXJmpNe",
+    "content": [
+     {
+      "type": "web_search_result",
+      "title": "How to Clip a Podcast for Reels (and Everywhere Else)",
+      "url": "https://www.soundstripe.com/blogs/how-to-clip-a-podcast",
+      "encrypted_content": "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",
+      "page_age": "83 days ago"
+     },
+     {
+      "type": "web_search_result",
+      "title": "AI Podcast Clip Maker — Free",
+      "url": "https://www.kapwing.com/ai/clip-maker/podcast",
+      "encrypted_content": "EskKCioIFRgCIiRiMjZiZmU3NS1iZTU5LTQxZDctYTE0Yi1lNDNhMzAwNWM2MTkSDIpZg8SybCZfhG1OPhoMglGKAh8VEZ1UDo0vIjAwPPjWkf+BAB4jWBrCNE7AggjtpHE9A57tC10XQbK89pvdavVhDjA/wGRYhTT6vZQqzAn8HBHFqSk1yBroMLdZ3c+dL5WxJ6X3DyPvV9IWipjwoVbcKhpUFMu0hBz8VFpEPNt1zUHUzgQtFKEmmtOHdXm5TJVXP+P48F+CP/ukSTWDMAsc5cmVnwXqdqxsbq78FyaLwfUhMVLDHVZE/0/CUxf0oNJlO92yWBYERKP5KI6neqy31RykPkw9MW3Z4Di4t+8Cu+4YyUnXg+c0OqDhS0n4wO2+7V8tJP41LJKv8KY5M9Qjl3AVXQZSH2h9neN3GridC/RKJAuye15TNH4tyPtXC0I1w3+xQrTts+y5wjKS1T2i56dseJkVF5Ml+75dTRGtaFBGQe3T62pfXIEEZ1daWnV+Qj0nQm9ZKKlZIf+v3AbonozYS0GbxMwAw3fc8X5U0KOsSrpu066qMcWtMlp09q+Wz+k514lkTr7jChwdWZiNERmVxvEbsr/7uTQxjWcDA21SyOZE52VIXLKJ8z64sZH97RUqhqmkkGeMNLhuVUX/BMxhd9Zsr97SkWs1k+pd3d/vGnNG7ush+njUN7NJzpkQvKIFIcp5R6QjwxXj3tnsevORmduzcfgrNdKOQjSQ9XYEQiTvSnz1w8fYvChsFcgItwDfnCnSLBFLv0pwz1hIQnDZR+mhtUiXWtx/QJQRDiy6GqRbXzgYuPxz8Pi1ZtDFK0QZwtrXCTDTktz4mHQA77gOqe4AM/e4Mnpv1uHYqpvYeOGekenMbP88bug2Q753+A4FxC8IXX256Brkm4MhusKHVW5L6rEir5u8UDd8B4Lbnoy6rb7K963M1G5rReX1bsFwi19bnm51/4F1J5QqmVi1feXu0w1mFSTqWGeaLEGIkfwcgKWJFxF4GGtmoD3WcQG81mkPYH+eMBoa2xklU4Jxz8mkySjTsLrCVZjKWLj3FYp7x+/ltYK/wHeTPT9gUY1VVeXhfvvb2WQI1xSjnFtmBcUtEXFKy+jtGhYpBX1Tdh9kbg6QpKRghrpguX465Nhs3QvqR7A24CkRsQuS27jpmIDs6W+2dvtxhgEddIAqygKMp07AGHguoSWh+GsJHvlz4w0iwLOMzahDsmQxCWDggBtlzvO4hCHbExdh2B/8IVCR8fSR/Xp2kfuTM7sTTUhBsR7/eervh3ggxJgVrsSuoIxQ2dSdfW+saIV36NFF6vX1knPA3Q4vR066Uhp9HoegwHkvc/ZoHST/elb+jvIiq6Ngy7v9zx1GP1tLP1Twig1cknbvGOYCG5K9H/w5UntAG51IWTDITigqfcHlbQWX0QPDMh/h6dRLF0eHEEXoloWPch6Vh0HTblsM1JGl7YloCfarIIDslOhfomGjbsEM5x0SS8Op7hqrmz0siFg3sLCsEAnk9VY4qmOaXyRnlTzSaDzmlZntUvqvWUzbAWYmkK0+YhzGU+jS1v4iPqxY54kNzBBlZw/wujbm9HmKTs7eRfNsrXFfKPlnthDLz+4Uc9ls1LhJ09oy0d50FtnMsTnzhI+Grd9zUi3RnPEH/bkXAvTvPJnggz8yMqT0E0NpPVxKTtzI1fozFZEhz615NvfLi69BaLMcvX6qkLMruVhh+lE9UKs6eNpDJ9vJfqW0y1hGmmBtvUvxoos2z5KtX/FKkzmigVRqpIqHAujuaGcRHltP/O4MGAM=",
+      "page_age": null
+     },
+     {
+      "type": "web_search_result",
+      "title": "For a closer listen: 4 methods for sharing audio clips from podcasts",
+      "url": "https://medium.com/@gwendolynhuot/for-a-closer-listen-4-methods-for-sharing-audio-clips-from-podcasts-d75e740f756c",
+      "encrypted_content": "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",
+      "page_age": "2557 days ago"
+     },
+     {
+      "type": "web_search_result",
+      "title": "AI Podcast Clips Generator",
+      "url": "https://exemplary.ai/ai-podcast-clips-generator",
+      "encrypted_content": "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",
+      "page_age": "35 days ago"
+     },
+     {
+      "type": "web_search_result",
+      "title": "How To Clip Segments of Audio Podcasts or Other MP3s",
+      "url": "https://www.groovypost.com/howto/clip-specific-audio-segments-music-podcasts/",
+      "encrypted_content": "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",
+      "page_age": "1982 days ago"
+     },
+     {
+      "type": "web_search_result",
+      "title": "How to create a podcast clip for free? - Listen Notes Help Center",
+      "url": "https://www.listennotes.help/article/70-how-to-create-a-podcast-clip-for-free",
+      "encrypted_content": "Ev8FCioIFRgCIiRiMjZiZmU3NS1iZTU5LTQxZDctYTE0Yi1lNDNhMzAwNWM2MTkSDECMgSRkN2fZ8COwIhoMBwCB2wXU+jJ9O7HYIjAUZTilO5onr21Tu0Mg6R8X9DpAgrHPaPku8RCRRtq3UIg4RoYWxJiaenUrUla+RokqggXNoKHTV2tHvFdsDY2aNWWrvmVZVJj8CtPjg2j10JgS1N5HtPKJTntY9bJeC0qwyga48ZtOkEDkgBh97N3gbXDxYhwas9PrqLj79mSwLjz2wNGUWywQATsootFj0/FPMPW1TdXD757bgLYUhQYjTuhD4CftNZb9Th7HWqxBMomkZdIlgVinHqMQ0nTFn++M+VxghWIHm+YWngtNxCWrmKO7WgY4DGZzz1ZC/iH5IHmjtoXOgKGR/gqmXXc30QAi/C7RH7+Z9BU+rkR0zYi1hW9GB5AOlxI0GsrVWCsHZPvb8lVc+WHyA0ns2WeSAJqmJmGgFsOHtGCBKIVDT5oBxzLvW1hIarhhCyiTFuMewZSPyAv/mxzbeKh+Pps5VNF9efSHY2It4gvtHW6xvG3Qu7EIZv6e9ckR+jMQhY8cdJ4HwTGvByJc2lk7NfUKS7mrgl/9lAJwJsg0vHQSsLJW8R8XoC7/BZt9H52LQ8lU23qUcrQkIZr9xSSCyEb9Ez1FyS6vAUb4Ff3oTRKuk7l7COl56iY/F7g8bXfqTVOrDOGCL0HxJF68QCLbYG3KP/I8SAJWq91UrneIilqxBhLAyTjKlMOwK9DyMWJLK+GwHR2SnWhaWmRxwuGOIGiYgiL12DTGfLdtIGPrkVlsNfWlmO8RWgWr6SfZCGzhwP+26p0+LDUIshdcgRj7Y/dKhlfhuLkhBBE2sDmZrZfuWwj9QYwIVi3mKibcLLIgV2ycHBvy+gbZLCFvkcMItQrO4EleIujqmMxXSRCQB60uu6w50Dcj1zLBm/wcBCZsyIWblYDqYenkL8vZ8ZpsMaboI61rT+SNqD3/dVMTZuvOKWOr3CTT2UcYAw==",
+      "page_age": "1044 days ago"
+     },
+     {
+      "type": "web_search_result",
+      "title": "How to Clip a Podcast: 8 Steps for Shorts, Reels and TikTok",
+      "url": "https://seenfold.com/blog/how-to-clip-a-podcast",
+      "encrypted_content": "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",
+      "page_age": "44 days ago"
+     },
+     {
+      "type": "web_search_result",
+      "title": "how to edit podcast",
+      "url": "https://futureisyours.adobe.com/content/microsites/edu-hub/en/blog/how-to-edit-podcast.html",
+      "encrypted_content": "EpMNCioIFRgCIiRiMjZiZmU3NS1iZTU5LTQxZDctYTE0Yi1lNDNhMzAwNWM2MTkSDHylWlu5l0CgxuKT0xoMMVet7CVh6P51badSIjATTP0mqx7NO4QWRNg470mxv8a7pXZdz6wh7U8EdGDtnFZlWwSVXVP8YX4Bwfo6/tEqlgwwJskpb6C/Gp9Sux0IuUmm37aJxfXF1defftDuKyDpKiresm1V2RiPmaJpSaKp57hF9NlJdggIyjl+jsH8A/Y90UMiDU+0KjFR/w/xHPenOXJWw31oNMIGGHQ9yzinOYP6nPyBrLHSAUip1aDUSXto/iVAddV/JvpBzS6rFt8loXfgtgbbVS19VDG7HNJ6fkXgNx1YmA3M3WZ4cTz13D+KcdFjS7616tvluLAgBn9bAkt/fFG4/L8R/QyI43rmKc65c/eggLrktXJ/kEG1pwSe7NXT+lVgru5/TNVsYcC2uSMZVvQDwD0gbGs8Egso2R4rygGzwFlkyw1eT0zPLW1Azyi0AyFB8I3ICNxoimy3ewvNvvjxE//dr8ajVos3U+4++wU04aFuF+amYX1b+asKKboiqG7ZCSMfGyInVMo6u+OnmGEhLEABADhfg5YpXVSDpuSn1J26VdmFFrDPvhn7kGutSh/EHVUvrGw9I2EEkUXQOfI0BxMyux5z+R/4ASGFV8eDt8AlGEqQsiQ/qgAjx47i5apvphJOYZT4UPk7xVkj8U+JRl4k72ZmXdJ9SwCtMyTivQ41DkES27mDrbJlVyXqZrZYKkKR/+/QiWq61nFvFTQaQ+mDydhu+OFlph8Qoxb924Nj4opPyXVOFVocx+sD3MZqHUKrgo0Fdm9i+ZDoaUtr22qAJ7sZat4i53OvML9YZ63xW28QhXKGgJgTFHNrMZXQGtoqjiLNlHFrlR7F+vQqlhySQf/WIktsPCWUXzkeb5p45YzZQgYnBC6j+p28zUrufYbhHHZBF1fUfVTOHsEyhQhMqj8Ks135LTqL0DsIRYQFD5tfBkRPI+jRuMKagB+TeDtyOUdZD4+uNhIjU4bxsz+TgTlfMIqUEEnlxbCmHRk6EOqWBIJc8ULDjfYQ+K6YbWc4cpgkDKKW6tBY31q+cunRhrB18RoMIyMubH0oI5s0OX5VAgm+2m5epoex58OorIoDsYMs92FwKcMuMHa5fpWS35jb73lqZPVP4E/b1zXDi6MOstPWRdrjrm3T2mO8XZA9ztq5R3fETAUCIRwZEMosbpP/S6XnPYqO4/wWWUT62Do3nsVMB006z94wkpgHEWsDpwN0SzwUPoRtNk2OwGF9kuQ57NonQqvAM2PCcvtzcCBzCa5K9Owgc8hU/+q1Rx0dYJ60aLWwLUefxRIidAvxVDUo8qoUYeK85IsHdrxh73riZA5/7JJ+/JdF43+iQ47mmoVFrmmx7t97Wv45PbJhBrH8JkAxQr9qXEO5l4EfasShuQw9ODB/EZ+gRC9RCMzQnPJ8rBXiXFgW1WcQ5A0uQ/LpWVcRYI27jkSOiXvaish0U1cunEFOuaBnmhywSKjSrM5s3ZmmP/bUhH4B5CqJk2HD8AB4eZlVQYrRLrph8BuRJqQ2JNqWgz2XmZdDpp5D+JyE9ODhzlOjJtTtZ60OY5BpAAXRV96SpRjmyyFN1lQAZHz7rybXk1Ak4NfbGuWiNy+3ABJ9qS4gg0O3yHEIkF4tjSXiOSlDR3m0W3E8rZpHnjLwX4RJVCxMuww6LEB2sslZwsYYoipgjRUKPJ2CvSPU4WXsJtytebCq1Uyi+5qHblLvZ6ZN8LzWaD7n60er35J1Y3NZY7BN23PrIN77uHbteeFDO/6CARCsUmEogWMN++RzTtYeshKchkvS2Iowz/2KuEeTSnjv0RcYrQDbAgFoH9t7dbggEOzQOq9WK1Q0bUF0XZn6niUjvhYDODQot33uuYB7uIgcU6VhzebZr+Ixy0tsyg214T9vpTabYw7Y34RP6rHIBXa1/fK7AHXhVuKfjKaI1bzjh1qQ6ii2Bp/hMxRV0usN3HO+mTvHwqDmCdYQkBVHUZkoKOCuVMadzoM9N1SmMaicx3/SIVblM6Zg7oKxwk3W0q5ZXsPMS7CJMmHFIbVRVMvcqpHhOeJjtVGBEuhHnw4CtlO340U4+s9vQVemGOJCxxk9IupwUTiU27dE5MzmLvhGxqZOQm/x0qKzSfUk3NXLdvS/7c4XPLO71GV1R8G1JBk3Nb/7dP4zsXqR5rM82kclQtrVGAM=",
+      "page_age": null
+     },
+     {
+      "type": "web_search_result",
+      "title": "All guides",
+      "url": "https://podcast.adobe.com/en/guides/mastering-audio-clip-selection",
+      "encrypted_content": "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",
+      "page_age": null
+     },
+     {
+      "type": "web_search_result",
+      "title": "github.com",
+      "url": "https://github.com/Olyray/PodSnipsAPI",
+      "encrypted_content": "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",
+      "page_age": null
+     }
+    ],
+    "caller": {
+     "type": "direct"
+    }
+   },
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQSqAkKEAgTGAI4AUIIdGhpbmtpbmcSDFh3ZXq/EuWgjsDgdhoMUbxDE6pdVyvmSpm4IjDwbjSzkSRLjsFiGQmHw8htIUhw9/m8bRPcmnoUpQkwOnd5T9lWP2tbsIIhPLBmz2EqxQh6I+VIQACi4rP4QKVpVlWem8T3cWQtD2UUpDr3tg+MixClNVC2l6nRBaKo6yf5d1vAvsjSAoqv7Bn5HHa4sE1ZYEcLB/s+Zo8yThrp5A5INCtV9BI/0DdosdcXYBjBO+KCZPhBCnVL29Ib8nZg8Aoc10KoW8tft2kuwC7FeGHkkxhqayBSdM4e1EYprPDu46uKBxPlFSItzkYA7s4Bq4s2XpYsXtEt/B6fcCZoJz60ymtQGCVWIyqmee5asuzVyPFeehzHRhgw5YCZ6u40lOsQGmPBo30Mde8myuNpzYcX159Yj6oiyRS0IE5XfY1Z9MrHSfP/pzLVLMv05JDzQVNoPkgPc2VU2KA09vaQBQue6hwgosaFechnOkYBB9GjQKKeLlhQKSWMcML0mg8S22WnuHyVpfqKxLuTdqqseeMs0jPdpa2ftxxhIk9PseYeuWH5FGnEVmaouAe6GkzJxAr689nQwCSI64L9ZpCsNCtGF0+4vWQ3Gq3oC78VZDe5bvVrknCQE2RJ6ZWznDtSgu3jhwdxEDnsYZD0c4g7M/wo++n/DtwK2ccz/f4CMhVIf5c1epQSOs4tcfb1C/U7tkdPh0nqABfeuCUWe4Ll6GexNteMJ3kLr+Nz8lLCzsVdIGvC837ImSGfbIF5Io7HmpzaT7f+2+lLMyfaxtSZBHuj5H9gNYsWsf8vLPvVdQ7Ng6HEV4xRcFyPHtYRZdLR8aecUhHlqoZfS7Cli6g7btd/suXC5gn2lMjq40nO+v1tGsgsYpwAvD+ibiGWEFmjb9hTf4DmiRkpKCZqDExOFbU72njqNyiObmbwb4cMrQXNHBpEY+YiRw63/iCmjmjjTxVs7BCX41ORIrtGbzrDcJlTAuoOtWJ7SnOUhFXo51xwlhY6RZWp5/mAeqjKw3SRqSZvNWV/pMayW+aoM2N6Jlpx5/791lt97zRfby/p7prEBHPoP/LTssBa05BwnWb5xv9tgLRJHm0UPSoF8fU3OUFcvQcuGZ+24f/0TKidxcK6nXsYH2qK4K1Ka5vDHO30j9V4NByrB4XZikLtLEWMG2gTg9HN+9ic7/xSZvkViTqGus2LIxR4vVtHZCuIVQg2f2D0+zBtsplM+Vpd9Jib32GhvhXma3zucQDYe6fAJruUaXUHScEK2EXnvVnvbjlAWnpk0QmSPI3aGU9nwOr1FevDHMLInd0sq9QXcJDxn0/Dn4Msrkt6GTmJ0uMUMZMXVOjcAwYkYLuGsXx8iGLZxElcHSizhnYgmhXPXxOkDsYOJjYtsnEfy6bjoySw24gtjMr4DAbcjsIGCsb0yqSNZw2D3PiuxUFqD/pYO3/mCdAS8EaBFXayc01OmdOvxDJmaiPgRZhS9xRv6LhAjYfxbds44xIoByefqEpq9nncoO7FRUbMhsbdlbUBSV6Jkk5yN6ypECUGe9X0fadKJpyfXjxNT8ROXzSjGAE="
+   },
+   {
+    "type": "text",
+    "text": "The simplest route depends on whether you want a plain audio file or a social media clip. Here are the main options.\n\n**1. Free web tool (no software)**\nListen Notes has a free clip feature. "
+   },
+   {
+    "citations": [
+     {
+      "type": "web_search_result_location",
+      "cited_text": "After you find a podcast episode on ListenNotes.com, click on the **... MORE** button to create a clip:\n\nOn the clip page (Example), you can easily do...",
+      "url": "https://www.listennotes.help/article/70-how-to-create-a-podcast-clip-for-free",
+      "title": "How to create a podcast clip for free? - Listen Notes Help Center",
+      "encrypted_index": "Eo8BCioIFRgCIiRiMjZiZmU3NS1iZTU5LTQxZDctYTE0Yi1lNDNhMzAwNWM2MTkSDEHGBk0WF91IJadLjRoMaMWjoTm/9R6OFu2uIjCJ8ZAbiQk82XdstUD0JvJb4TjunZAOzFGm3EW8J5Fc4pmApm7SjYiUEmzt79WU/xoqE+NLLZtnR+0KCNDFw6f3/ig+G34YBA=="
+     }
+    ],
+    "type": "text",
+    "text": "After you find a podcast episode on ListenNotes.com, click on the ... MORE button to create a clip"
+   },
+   {
+    "type": "text",
+    "text": ", then download the audio or video file. Another option is to "
+   },
+   {
+    "citations": [
+     {
+      "type": "web_search_result_location",
+      "cited_text": "**\n\n**Use their “Create a Clip”** feature (somewhat hidden on their interface behind three dots)) to specify the start & end time of your clip.\n\n",
+      "url": "https://medium.com/@gwendolynhuot/for-a-closer-listen-4-methods-for-sharing-audio-clips-from-podcasts-d75e740f756c",
+      "title": "For a closer listen: 4 methods for sharing audio clips from podcasts",
+      "encrypted_index": "Eo8BCioIFRgCIiRiMjZiZmU3NS1iZTU5LTQxZDctYTE0Yi1lNDNhMzAwNWM2MTkSDGXPvyvGSEk6DLEWzRoMZ99kv7SkZggbutlLIjAy4X5W6eutXzxjlZYaZQ+zKLvziSa3ezXI24WykGH8Xv8iLIWpoYOuCSkbeHGgkhMqE10EuKk9JDGaa4kZk8A7BXEL9Q0YBA=="
+     }
+    ],
+    "type": "text",
+    "text": "use their \"Create a Clip\" feature (somewhat hidden on their interface behind three dots) to specify the start & end time of your clip."
+   },
+   {
+    "type": "text",
+    "text": "\n\n**2. Audacity (free desktop editor)**\nThis works with any MP3 you've downloaded. Import the file, zoom in so you can cut precisely, select the section you want, and export just that part. Zooming in helps because "
+   },
+   {
+    "citations": [
+     {
+      "type": "web_search_result_location",
+      "cited_text": "After the show is imported, I recommend using the Magnifying tool to zoom in on the audio track so you can clip it more accurately. ",
+      "url": "https://www.groovypost.com/howto/clip-specific-audio-segments-music-podcasts/",
+      "title": "How To Clip Segments of Audio Podcasts or Other MP3s",
+      "encrypted_index": "EpABCioIFRgCIiRiMjZiZmU3NS1iZTU5LTQxZDctYTE0Yi1lNDNhMzAwNWM2MTkSDCcHjUsNwDWaRjdX0hoM+QueGAnTKmaCbq4hIjBsOAmXfjYO5Z69bp/xSM8elZetgwC48Omc50CvO5J7FpJhKNz+jnlIaSMPenXBV20qFOE1qFI3L0dxYCPaCFHq1nMv1arLGAQ="
+     }
+    ],
+    "type": "text",
+    "text": "you can clip it more accurately."
+   },
+   {
+    "type": "text",
+    "text": " To save, use File > Export Selection, and "
+   },
+   {
+    "citations": [
+     {
+      "type": "web_search_result_location",
+      "cited_text": "In most cases, you’ll probably want to save it as an MP3.\n\n",
+      "url": "https://www.groovypost.com/howto/clip-specific-audio-segments-music-podcasts/",
+      "title": "How To Clip Segments of Audio Podcasts or Other MP3s",
+      "encrypted_index": "EpABCioIFRgCIiRiMjZiZmU3NS1iZTU5LTQxZDctYTE0Yi1lNDNhMzAwNWM2MTkSDLvWYsriAsi2WPymixoMrIgjC51XCGX5rlSjIjCX5H42PbyhjH1Zulxqq9uch3UtCl64EEQB7ub/HuGIIOM8Hvec8ERVtxODbrUsXx0qFE+ORvPbPP9lSC2sL7nv7ZXuu8XBGAQ="
+     }
+    ],
+    "type": "text",
+    "text": "you'll probably want to save it as an MP3."
+   },
+   {
+    "type": "text",
+    "text": "\n\n**3. Adobe Podcast Studio (if you have a transcript)**\nYou can select text in the transcript and export that section. "
+   },
+   {
+    "citations": [
+     {
+      "type": "web_search_result_location",
+      "cited_text": "All you have to do is highlight the section of your transcript you want to turn into a clip and click Export Clip in the toolbar.\n\n",
+      "url": "https://podcast.adobe.com/en/guides/mastering-audio-clip-selection",
+      "title": "All guides",
+      "encrypted_index": "Eo8BCioIFRgCIiRiMjZiZmU3NS1iZTU5LTQxZDctYTE0Yi1lNDNhMzAwNWM2MTkSDGqJjO9qHSjEqv6oEhoMPejjeIxPxNdKxWUgIjCXy4LBEiaoMeFvVQYXm7jZLyOvWZ3vw8r6p3lnGWGCwbV4O41k3L7GLHce609JIGsqEyXH5TqYNEEZ69Fgq6hQ/nlxRcUYBA=="
+     }
+    ],
+    "type": "text",
+    "text": "All you have to do is highlight the section of your transcript you want to turn into a clip and click Export Clip in the toolbar."
+   },
+   {
+    "type": "text",
+    "text": "\n\n**4. Turning the clip into a social video**\nPlatforms like YouTube, Instagram, and TikTok generally won't take a bare audio file. For audio-only shows, an audiogram works well: "
+   },
+   {
+    "citations": [
+     {
+      "type": "web_search_result_location",
+      "cited_text": "An audiogram is the fastest option and doesn't require you to change how you record the podcast itself.",
+      "url": "https://www.soundstripe.com/blogs/how-to-clip-a-podcast",
+      "title": "How to Clip a Podcast for Reels (and Everywhere Else)",
+      "encrypted_index": "EpABCioIFRgCIiRiMjZiZmU3NS1iZTU5LTQxZDctYTE0Yi1lNDNhMzAwNWM2MTkSDGs+nY9LxLGUlZWr/RoMlfgZ/8VIZeOETkrVIjBrrQ8En+8TqyapHoYrPM19WWz2mz28zZJNEKob+IdWTwcxKdG0mrqirknHAOJ+BlQqFPw54XaArkYLVfQqfJGS7kPzYDsuGAQ="
+     }
+    ],
+    "type": "text",
+    "text": "an audiogram is the fastest option and doesn't require you to change how you record the podcast itself."
+   },
+   {
+    "type": "text",
+    "text": " AI tools such as Exemplary or Kapwing can build these for you. "
+   },
+   {
+    "citations": [
+     {
+      "type": "web_search_result_location",
+      "cited_text": "… **Upload the MP3, WAV or M4A file and the clips come out as audiograms**: a waveform in one of 10 styles, captions, and a colour or image background...",
+      "url": "https://exemplary.ai/ai-podcast-clips-generator",
+      "title": "AI Podcast Clips Generator",
+      "encrypted_index": "Eo8BCioIFRgCIiRiMjZiZmU3NS1iZTU5LTQxZDctYTE0Yi1lNDNhMzAwNWM2MTkSDJx3C1PKwpNpu5YfyhoMNWG8Bh/TgeMshjgSIjAyJNWUY7z49JJ1f61ycbwhs+DT1PlcrgRPi/1SpakQUXfxuSUGYv91PhNIBC84du8qE5xqWfiQpZWrGk9a3b/TV8MRYbQYBA=="
+     }
+    ],
+    "type": "text",
+    "text": "Upload the MP3, WAV or M4A file and the clips come out as audiograms: a waveform in one of 10 styles, captions, and a colour or image background."
+   },
+   {
+    "type": "text",
+    "text": "\n\n**Tips for a clean cut**\n- Make cuts in the pauses between words so the clip doesn't sound chopped. "
+   },
+   {
+    "citations": [
+     {
+      "type": "web_search_result_location",
+      "cited_text": "** Make every cut in a gap between words, or the clip sounds edited and loses trust.\n\n",
+      "url": "https://seenfold.com/blog/how-to-clip-a-podcast",
+      "title": "How to Clip a Podcast: 8 Steps for Shorts, Reels and TikTok",
+      "encrypted_index": "EpABCioIFRgCIiRiMjZiZmU3NS1iZTU5LTQxZDctYTE0Yi1lNDNhMzAwNWM2MTkSDBVJSbLL/FhHRal2RxoMDuyQ5PbEzkqOlvPiIjA4smVlmEOry3ovDeKqAd1GwUywjmtJakQxgT6uvVedHrUe9kAfzdPyl5E1FouZ+68qFGSc5lfzoXIgEEKdhuLMtH/CAN+eGAQ="
+     }
+    ],
+    "type": "text",
+    "text": "Make every cut in a gap between words, or the clip sounds edited and loses trust."
+   },
+   {
+    "type": "text",
+    "text": "\n- If you plan to post someone else's podcast, ask the show first.\n\nIf you tell me your operating system and whether you want audio only or a video for social media, I can recommend a specific method."
+   }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 14563,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 1089,
+   "output_tokens_details": {
+    "thinking_tokens": 255
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard",
+   "server_tool_use": {
+    "web_search_requests": 1,
+    "web_fetch_requests": 0
+   }
+  },
+  "diagnostics": null
+ }
+}

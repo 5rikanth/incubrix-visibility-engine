@@ -1,0 +1,69 @@
+{
+ "meta": {
+  "run_id": "day1",
+  "question_id": "q084",
+  "engine": "groq",
+  "market": "us",
+  "question": "how to get an ai to write a script",
+  "checked_at": "2026-11-18T10:16:09+00:00",
+  "prompt": "how to get an ai to write a script",
+  "location_setting": "none (no web access; model knowledge only; max_tokens=800)",
+  "model": "qwen/qwen3.8-27b"
+ },
+ "normalised": {
+  "location_setting": "none (no web access; model knowledge only; max_tokens=800)",
+  "model": "qwen/qwen3.8-27b",
+  "answer_text": "Getting an AI to write a script effectively depends largely on what kind of \"script\" you need (e.g., a movie screenplay, a coding script like Python/Bash, a YouTube video script, or a presentation script).\n\nHowever, the universal principle is the same: **Provide context, define constraints, and iterate.**\n\nHere is a step-by-step guide with examples for both **video/screenplay scripts** and **programming scripts**.\n\n---\n\n### Part 1: Writing a Video, Podcast, or Screenplay Script\n\n#### Step 1: Define the Basics (The \"Brief\")\nBefore asking the AI to write, tell it:\n- **Audience:** Who is this for? (e.g., Gen Z, corporate executives, children)\n- **Tone:** Serious, humorous, fast-paced, emotional?\n- **Goal:** What should the viewer feel or do? (e.g., subscribe, buy a product, laugh)\n- **Length:** How many words or minutes?\n- **Format:** Specific structure? (e.g., 3-act structure, hook-body-CTA)\n\n#### Step 2: Prompt Examples\n\n**Example A: YouTube Video Script**\n> \"Write a 2-minute YouTube script for a tech channel about 'Why AI Won't Replace Jobs.'\n> - **Tone:** Energetic, optimistic, slightly humorous.\n> - **Structure:**\n>   1. **Hook (0-10s):** A surprising stat or question to grab attention.\n>   2. **Intro (10-30s):** Briefly introduce the topic and why it matters.\n>   3. **Main Body (30-1:30):** Three key arguments with brief examples.\n>   4. **CTA (1:30-2:00):** Ask viewers to comment with their biggest fear about AI and subscribe.\n> - Include [Visual Cues] in brackets, like [Show stock footage of coding] or [Zoom in on host].\"\n\n**Example B: Movie/Short Film Screenplay**\n> \"Write a short scene (1 page) in standard screenplay format.\n> - **Characters:** SARAH (30s, nervous) and DAVE (40s, overly confident).\n> - **Setting:** A crowded elevator.\n> - **Plot:** Sarah has to ask Dave for a large favor, but the elevator is stuck.\n> - **Tone:** Tense but comedic.\n> - Use proper dialogue formatting (character name above dialogue, parentheticals for action).\"\n\n#### Step 3: Refine & Iterate\n- Ask for changes: \"Make the opening hook more punchy.\"\n- Add specifics: \"Change Dave’s character to feel more like a strict boss.\"\n- Expand sections: \"Elaborate on the second point in the body with a real-world example.\"\n\n---\n\n### Part 2: Writing a Programming Script (Python, Bash, JavaScript, etc.)\n\n#### Step 1: Be Specific About the Task\nProgramming scripts require precision. Include:\n- **Language & Version:** (e.g., Python 3.11, Bash 5)\n- **Input/Output:** What data goes in? What should the script print or create?\n- **Constraints:** No external libraries? Must be under 50 lines? Handle errors?\n- **Edge Cases:** What if the file isn’t found? What if the input is empty?\n\n#### Step 2: Prompt Examples\n\n**Example A: Python Automation Script**\n> \"Write a Python script that:\n> 1. Creates a folder named 'Processed_Invoices' if it doesn’t exist.\n> 2. Moves all .pdf files from 'Inbox' to 'Processed_Invoices'.\n>",
+  "citations": [],
+  "web_search_used": false,
+  "truncated": true
+ },
+ "score": {
+  "mentioned": false,
+  "cited": false,
+  "google_position": null,
+  "first_mention_rank": null,
+  "competitors": [],
+  "competitors_in_order": [],
+  "competitor_domains": [],
+  "cited_domains": [],
+  "answer_box_present": false,
+  "answer_box_domain": null,
+  "aio_present": false,
+  "aio_source_domains": [],
+  "score": 0
+ },
+ "response": {
+  "id": "chatcmpl-d935617f-825c-4756-994d-4db4a4cfcb5f",
+  "object": "chat.completion",
+  "created": 1794996972,
+  "model": "qwen/qwen3.8-27b",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "Getting an AI to write a script effectively depends largely on what kind of \"script\" you need (e.g., a movie screenplay, a coding script like Python/Bash, a YouTube video script, or a presentation script).\n\nHowever, the universal principle is the same: **Provide context, define constraints, and iterate.**\n\nHere is a step-by-step guide with examples for both **video/screenplay scripts** and **programming scripts**.\n\n---\n\n### Part 1: Writing a Video, Podcast, or Screenplay Script\n\n#### Step 1: Define the Basics (The \"Brief\")\nBefore asking the AI to write, tell it:\n- **Audience:** Who is this for? (e.g., Gen Z, corporate executives, children)\n- **Tone:** Serious, humorous, fast-paced, emotional?\n- **Goal:** What should the viewer feel or do? (e.g., subscribe, buy a product, laugh)\n- **Length:** How many words or minutes?\n- **Format:** Specific structure? (e.g., 3-act structure, hook-body-CTA)\n\n#### Step 2: Prompt Examples\n\n**Example A: YouTube Video Script**\n> \"Write a 2-minute YouTube script for a tech channel about 'Why AI Won't Replace Jobs.'\n> - **Tone:** Energetic, optimistic, slightly humorous.\n> - **Structure:**\n>   1. **Hook (0-10s):** A surprising stat or question to grab attention.\n>   2. **Intro (10-30s):** Briefly introduce the topic and why it matters.\n>   3. **Main Body (30-1:30):** Three key arguments with brief examples.\n>   4. **CTA (1:30-2:00):** Ask viewers to comment with their biggest fear about AI and subscribe.\n> - Include [Visual Cues] in brackets, like [Show stock footage of coding] or [Zoom in on host].\"\n\n**Example B: Movie/Short Film Screenplay**\n> \"Write a short scene (1 page) in standard screenplay format.\n> - **Characters:** SARAH (30s, nervous) and DAVE (40s, overly confident).\n> - **Setting:** A crowded elevator.\n> - **Plot:** Sarah has to ask Dave for a large favor, but the elevator is stuck.\n> - **Tone:** Tense but comedic.\n> - Use proper dialogue formatting (character name above dialogue, parentheticals for action).\"\n\n#### Step 3: Refine & Iterate\n- Ask for changes: \"Make the opening hook more punchy.\"\n- Add specifics: \"Change Dave’s character to feel more like a strict boss.\"\n- Expand sections: \"Elaborate on the second point in the body with a real-world example.\"\n\n---\n\n### Part 2: Writing a Programming Script (Python, Bash, JavaScript, etc.)\n\n#### Step 1: Be Specific About the Task\nProgramming scripts require precision. Include:\n- **Language & Version:** (e.g., Python 3.11, Bash 5)\n- **Input/Output:** What data goes in? What should the script print or create?\n- **Constraints:** No external libraries? Must be under 50 lines? Handle errors?\n- **Edge Cases:** What if the file isn’t found? What if the input is empty?\n\n#### Step 2: Prompt Examples\n\n**Example A: Python Automation Script**\n> \"Write a Python script that:\n> 1. Creates a folder named 'Processed_Invoices' if it doesn’t exist.\n> 2. Moves all .pdf files from 'Inbox' to 'Processed_Invoices'.\n>"
+    },
+    "logprobs": null,
+    "finish_reason": "length"
+   }
+  ],
+  "usage": {
+   "queue_time": 0.217614303,
+   "prompt_tokens": 21,
+   "prompt_time": 0.001439386,
+   "completion_tokens": 800,
+   "completion_time": 1.6672694510000001,
+   "total_tokens": 821,
+   "total_time": 1.668708837
+  },
+  "usage_breakdown": null,
+  "system_fingerprint": "fp_424cb89518",
+  "x_groq": {
+   "id": "req_01m7q2g92pe87ayxk3kq7wdgs6",
+   "seed": 1343449384
+  },
+  "service_tier": "on_demand"
+ }
+}

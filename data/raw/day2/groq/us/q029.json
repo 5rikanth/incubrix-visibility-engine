@@ -1,0 +1,83 @@
+{
+ "meta": {
+  "run_id": "day2",
+  "question_id": "q029",
+  "engine": "groq",
+  "market": "us",
+  "question": "How do you add captions to a video?",
+  "checked_at": "2026-11-19T03:18:26+00:00",
+  "prompt": "How do you add captions to a video?",
+  "location_setting": "none (no web access; model knowledge only; max_tokens=800)",
+  "model": "qwen/qwen3.8-27b"
+ },
+ "normalised": {
+  "location_setting": "none (no web access; model knowledge only; max_tokens=800)",
+  "model": "qwen/qwen3.8-27b",
+  "answer_text": "Adding captions to a video can be done in several ways, depending on your tools, technical skill level, and whether you need manual control or automated speed. Here are the most common methods:\n\n### 1. **Manual Addition in Video Editing Software**\nBest for: High-quality control, styling, and synchronization.\n- **Software examples**: Adobe Premiere Pro, Final Cut Pro, DaVinci Resolve, Filmora, iMovie.\n- **Steps**:\n  1. Import your video into the editor.\n  2. Go to the **Text** or **Captions** tool.\n  3. Create text clips that appear at specific timecodes.\n  4. Edit the text to match the spoken audio.\n  5. Style the captions (font, size, background, position).\n  6. Export the video with the captions burned in.\n\n### 2. **Automated Transcription Tools**\nBest for: Speed and large volumes of content.\n- **Online Services**: Rev, Descript, Flixier, Veed.io, YouTube Studio.\n- **Steps**:\n  1. Upload your video to the platform.\n  2. Use their AI-powered speech-to-text engine to generate a draft transcript.\n  3. Review and correct any transcription errors (AI can struggle with accents, jargon, or background noise).\n  4. Apply caption styles.\n  5. Download the video or subtitles file (e.g., .srt, .vtt).\n\n### 3. **Add Subtitles File (SRT/VTT) to Video**\nBest for: Web videos, sharing on platforms that support side-loaded subtitles.\n- **Steps**:\n  1. Create or obtain a subtitle file (.srt or .vtt) with timestamps and text.\n  2. For web: Place the .srt file in the same folder as the video and link it using HTML5 `<video>` code or upload it via YouTube/Vimeo settings.\n  3. For desktop: Some media players (VLC, Windows Media Player) allow you to load an external subtitle file while playing the video.\n\n### 4. **Built-in Phone Apps**\nBest for: Quick, casual edits on mobile.\n- **iPhone/iPad**: Use **CapCut**, **InShot**, or **VN Video Editor**. These apps often have “Auto-Captions” features that transcribe speech automatically and let you tap to edit.\n- **Android**: Similar apps include **CapCut**, **Submagic**, or **Vivigo**.\n\n### 5. **YouTube and Social Media Platforms**\nBest for: Videos already hosted on the platform.\n- **YouTube**:\n  1. Upload your video.\n  2. Go to **Subtitles → Auto-dub or Auto-generated captions**.\n  3. Review and edit the transcript.\n  4. Save. Viewers can turn captions on/off with the CC button.\n- **TikTok/Instagram Reels**:\n  1. In the editor, tap **Text**.\n  2. Use the **Auto-Caption** feature (if available) to generate captions from audio.\n  3. Edit and style them. Note: These are usually burned into the video.\n\n### Tips for Effective Captions:\n- **Accuracy**: Always proofread! Even automated tools can make mistakes.\n- **Timing**: Captions should appear when the speaker starts talking and disappear when they finish. Don’t leave them up for too long.\n- **Readability**:\n  - Use a clean, bold font.\n  - Add a background or outline for contrast.\n  - Display 1–2 lines at a time (max 42 characters per line",
+  "citations": [],
+  "web_search_used": false,
+  "truncated": true
+ },
+ "score": {
+  "mentioned": false,
+  "cited": false,
+  "google_position": null,
+  "first_mention_rank": null,
+  "competitors": [
+   "Adobe Premiere",
+   "CapCut",
+   "DaVinci Resolve",
+   "Descript",
+   "Submagic",
+   "VEED"
+  ],
+  "competitors_in_order": [
+   "Adobe Premiere",
+   "DaVinci Resolve",
+   "Descript",
+   "VEED",
+   "CapCut",
+   "Submagic"
+  ],
+  "competitor_domains": [],
+  "cited_domains": [],
+  "answer_box_present": false,
+  "answer_box_domain": null,
+  "aio_present": false,
+  "aio_source_domains": [],
+  "score": 0
+ },
+ "response": {
+  "id": "chatcmpl-04e6e299-6e03-40d5-9650-f9a5565fd73e",
+  "object": "chat.completion",
+  "created": 1795058309,
+  "model": "qwen/qwen3.8-27b",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "Adding captions to a video can be done in several ways, depending on your tools, technical skill level, and whether you need manual control or automated speed. Here are the most common methods:\n\n### 1. **Manual Addition in Video Editing Software**\nBest for: High-quality control, styling, and synchronization.\n- **Software examples**: Adobe Premiere Pro, Final Cut Pro, DaVinci Resolve, Filmora, iMovie.\n- **Steps**:\n  1. Import your video into the editor.\n  2. Go to the **Text** or **Captions** tool.\n  3. Create text clips that appear at specific timecodes.\n  4. Edit the text to match the spoken audio.\n  5. Style the captions (font, size, background, position).\n  6. Export the video with the captions burned in.\n\n### 2. **Automated Transcription Tools**\nBest for: Speed and large volumes of content.\n- **Online Services**: Rev, Descript, Flixier, Veed.io, YouTube Studio.\n- **Steps**:\n  1. Upload your video to the platform.\n  2. Use their AI-powered speech-to-text engine to generate a draft transcript.\n  3. Review and correct any transcription errors (AI can struggle with accents, jargon, or background noise).\n  4. Apply caption styles.\n  5. Download the video or subtitles file (e.g., .srt, .vtt).\n\n### 3. **Add Subtitles File (SRT/VTT) to Video**\nBest for: Web videos, sharing on platforms that support side-loaded subtitles.\n- **Steps**:\n  1. Create or obtain a subtitle file (.srt or .vtt) with timestamps and text.\n  2. For web: Place the .srt file in the same folder as the video and link it using HTML5 `<video>` code or upload it via YouTube/Vimeo settings.\n  3. For desktop: Some media players (VLC, Windows Media Player) allow you to load an external subtitle file while playing the video.\n\n### 4. **Built-in Phone Apps**\nBest for: Quick, casual edits on mobile.\n- **iPhone/iPad**: Use **CapCut**, **InShot**, or **VN Video Editor**. These apps often have “Auto-Captions” features that transcribe speech automatically and let you tap to edit.\n- **Android**: Similar apps include **CapCut**, **Submagic**, or **Vivigo**.\n\n### 5. **YouTube and Social Media Platforms**\nBest for: Videos already hosted on the platform.\n- **YouTube**:\n  1. Upload your video.\n  2. Go to **Subtitles → Auto-dub or Auto-generated captions**.\n  3. Review and edit the transcript.\n  4. Save. Viewers can turn captions on/off with the CC button.\n- **TikTok/Instagram Reels**:\n  1. In the editor, tap **Text**.\n  2. Use the **Auto-Caption** feature (if available) to generate captions from audio.\n  3. Edit and style them. Note: These are usually burned into the video.\n\n### Tips for Effective Captions:\n- **Accuracy**: Always proofread! Even automated tools can make mistakes.\n- **Timing**: Captions should appear when the speaker starts talking and disappear when they finish. Don’t leave them up for too long.\n- **Readability**:\n  - Use a clean, bold font.\n  - Add a background or outline for contrast.\n  - Display 1–2 lines at a time (max 42 characters per line"
+    },
+    "logprobs": null,
+    "finish_reason": "length"
+   }
+  ],
+  "usage": {
+   "queue_time": 0.048264906,
+   "prompt_tokens": 21,
+   "prompt_time": 0.001152224,
+   "completion_tokens": 800,
+   "completion_time": 1.598157077,
+   "total_tokens": 821,
+   "total_time": 1.599309301
+  },
+  "usage_breakdown": null,
+  "system_fingerprint": "fp_21e59ac2de",
+  "x_groq": {
+   "id": "req_01m7rx054meypt4fxtzveweazq",
+   "seed": 1178373454
+  },
+  "service_tier": "on_demand"
+ }
+}

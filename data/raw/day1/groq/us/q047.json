@@ -1,0 +1,77 @@
+{
+ "meta": {
+  "run_id": "day1",
+  "question_id": "q047",
+  "engine": "groq",
+  "market": "us",
+  "question": "how to ai enhance video",
+  "checked_at": "2026-11-18T09:45:19+00:00",
+  "prompt": "how to ai enhance video",
+  "location_setting": "none (no web access; model knowledge only; max_tokens=800)",
+  "model": "qwen/qwen3.8-27b"
+ },
+ "normalised": {
+  "location_setting": "none (no web access; model knowledge only; max_tokens=800)",
+  "model": "qwen/qwen3.8-27b",
+  "answer_text": "Enhancing video with AI has become incredibly accessible, ranging from simple one-click tools to professional-grade software. The best method depends on your specific goal (e.g., fixing blur, increasing resolution, adding color, or stabilizing footage).\n\nHere’s a comprehensive guide on how to AI-enhance video, categorized by method and tool.\n\n### 1. Know What You Want to Enhance\nBefore choosing a tool, identify your primary issue:\n- **Upscaling**: Increasing resolution (e.g., 720p to 4K) and reducing pixelation.\n- **Deblurring/Sharpening**: Fixing minor motion blur or soft focus.\n- **Color Correction**: Fixing white balance, contrast, and saturation.\n- **Noise Reduction**: Removing grain from low-light footage.\n- **Stabilization**: Fixing shaky camera work.\n\n---\n\n### 2. Popular AI Video Enhancement Tools\n\n#### **A. For General Users (Easy & Fast)**\nThese tools often offer web-based interfaces or simple desktop apps.\n\n1. **Topaz Video AI** (Industry Standard)\n   - **Best for**: Upscaling, deblurring, frame interpolation, and colorization.\n   - **Pros**: Extremely powerful, works locally on your PC (no upload), includes specific \"models\" for different types of noise/blur.\n   - **Cons**: Requires a decent GPU (NVIDIA RTX recommended), one-time purchase (~$300).\n   - **How to use**: Open Topaz → Import Video → Choose a model (e.g., \"Proteus\" for general enhancement) → Export.\n\n2. **CapCut** (Free/Desktop & Mobile)\n   - **Best for**: Social media clips, quick fixes.\n   - **Features**: \"Enhance\" button often available, auto-color, and basic stabilization.\n   - **Pros**: Free, easy to learn, great for TikTok/Reels.\n   - **Cons**: Less control than professional tools.\n\n3. **Runway ML** (Web-based)\n   - **Best for**: Creative effects, background removal, and specific AI enhancements.\n   - **Pros**: Cloud-based (no heavy hardware needed), innovative AI features.\n   - **Cons**: Credit-based system (can get expensive), upload times.\n\n#### **B. For Professionals (High Control)**\n1. **Adobe Premiere Pro + After Effects**\n   - **Best for**: Integrated workflow with other Adobe apps.\n   - **AI Features**: \n     - **Optical Flow**: For smooth slow-motion.\n     - **Auto Color**: AI-driven color correction.\n     - **Speech-to-Text**: For subtitles.\n     - **Third-party Plugins**: Use **Topaz Video AI** as a plugin inside Premiere for best results.\n\n2. **DaVinci Resolve** (Free & Paid)\n   - **Best for**: Color grading and professional editing.\n   - **AI Features**: \n     - **Magic Mask**: Automatically select objects for color correction.\n     - **Face Refinement**: Enhance facial details.\n     - **Stabilization**: Highly effective AI-based stabilization.\n     - **Note**: DaVinci Resolve’s AI is powerful but more manual than Topaz.\n\n3. **NVIDIA Broadcast / NVIDIA Maxine**\n   - **Best for**: Real-time enhancement (streaming, video calls).\n   - **Pros**: Uses your GPU to enhance video in real-time.\n   - **Cons**: Real-time only, not for heavy post-production.\n\n---\n\n### 3. Step-by-Step Example (Using Topaz Video AI)\n\nHere’s how to enhance a blurry 1080p video to 4K:\n\n1. **Download & Install**: Get Topaz Video AI (requires",
+  "citations": [],
+  "web_search_used": false,
+  "truncated": true
+ },
+ "score": {
+  "mentioned": false,
+  "cited": false,
+  "google_position": null,
+  "first_mention_rank": null,
+  "competitors": [
+   "Adobe Premiere",
+   "CapCut",
+   "DaVinci Resolve"
+  ],
+  "competitors_in_order": [
+   "CapCut",
+   "Adobe Premiere",
+   "DaVinci Resolve"
+  ],
+  "competitor_domains": [],
+  "cited_domains": [],
+  "answer_box_present": false,
+  "answer_box_domain": null,
+  "aio_present": false,
+  "aio_source_domains": [],
+  "score": 0
+ },
+ "response": {
+  "id": "chatcmpl-1f3ff63a-c037-4d83-9c54-d4c6b8802243",
+  "object": "chat.completion",
+  "created": 1794995123,
+  "model": "qwen/qwen3.8-27b",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "Enhancing video with AI has become incredibly accessible, ranging from simple one-click tools to professional-grade software. The best method depends on your specific goal (e.g., fixing blur, increasing resolution, adding color, or stabilizing footage).\n\nHere’s a comprehensive guide on how to AI-enhance video, categorized by method and tool.\n\n### 1. Know What You Want to Enhance\nBefore choosing a tool, identify your primary issue:\n- **Upscaling**: Increasing resolution (e.g., 720p to 4K) and reducing pixelation.\n- **Deblurring/Sharpening**: Fixing minor motion blur or soft focus.\n- **Color Correction**: Fixing white balance, contrast, and saturation.\n- **Noise Reduction**: Removing grain from low-light footage.\n- **Stabilization**: Fixing shaky camera work.\n\n---\n\n### 2. Popular AI Video Enhancement Tools\n\n#### **A. For General Users (Easy & Fast)**\nThese tools often offer web-based interfaces or simple desktop apps.\n\n1. **Topaz Video AI** (Industry Standard)\n   - **Best for**: Upscaling, deblurring, frame interpolation, and colorization.\n   - **Pros**: Extremely powerful, works locally on your PC (no upload), includes specific \"models\" for different types of noise/blur.\n   - **Cons**: Requires a decent GPU (NVIDIA RTX recommended), one-time purchase (~$300).\n   - **How to use**: Open Topaz → Import Video → Choose a model (e.g., \"Proteus\" for general enhancement) → Export.\n\n2. **CapCut** (Free/Desktop & Mobile)\n   - **Best for**: Social media clips, quick fixes.\n   - **Features**: \"Enhance\" button often available, auto-color, and basic stabilization.\n   - **Pros**: Free, easy to learn, great for TikTok/Reels.\n   - **Cons**: Less control than professional tools.\n\n3. **Runway ML** (Web-based)\n   - **Best for**: Creative effects, background removal, and specific AI enhancements.\n   - **Pros**: Cloud-based (no heavy hardware needed), innovative AI features.\n   - **Cons**: Credit-based system (can get expensive), upload times.\n\n#### **B. For Professionals (High Control)**\n1. **Adobe Premiere Pro + After Effects**\n   - **Best for**: Integrated workflow with other Adobe apps.\n   - **AI Features**: \n     - **Optical Flow**: For smooth slow-motion.\n     - **Auto Color**: AI-driven color correction.\n     - **Speech-to-Text**: For subtitles.\n     - **Third-party Plugins**: Use **Topaz Video AI** as a plugin inside Premiere for best results.\n\n2. **DaVinci Resolve** (Free & Paid)\n   - **Best for**: Color grading and professional editing.\n   - **AI Features**: \n     - **Magic Mask**: Automatically select objects for color correction.\n     - **Face Refinement**: Enhance facial details.\n     - **Stabilization**: Highly effective AI-based stabilization.\n     - **Note**: DaVinci Resolve’s AI is powerful but more manual than Topaz.\n\n3. **NVIDIA Broadcast / NVIDIA Maxine**\n   - **Best for**: Real-time enhancement (streaming, video calls).\n   - **Pros**: Uses your GPU to enhance video in real-time.\n   - **Cons**: Real-time only, not for heavy post-production.\n\n---\n\n### 3. Step-by-Step Example (Using Topaz Video AI)\n\nHere’s how to enhance a blurry 1080p video to 4K:\n\n1. **Download & Install**: Get Topaz Video AI (requires"
+    },
+    "logprobs": null,
+    "finish_reason": "length"
+   }
+  ],
+  "usage": {
+   "queue_time": 0.335088307,
+   "prompt_tokens": 17,
+   "prompt_time": 0.00200049,
+   "completion_tokens": 800,
+   "completion_time": 3.006695578,
+   "total_tokens": 817,
+   "total_time": 3.008696068
+  },
+  "usage_breakdown": null,
+  "system_fingerprint": "fp_c17bd6bdd1",
+  "x_groq": {
+   "id": "req_01m7q0qtewe13sr9x4rp3me8sk",
+   "seed": 118434981
+  },
+  "service_tier": "on_demand"
+ }
+}

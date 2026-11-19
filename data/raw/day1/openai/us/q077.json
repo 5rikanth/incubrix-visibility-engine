@@ -1,0 +1,306 @@
+{
+ "meta": {
+  "run_id": "day1",
+  "question_id": "q077",
+  "engine": "openai",
+  "market": "us",
+  "question": "descript vs davinci resolve",
+  "checked_at": "2026-11-18T08:51:46+00:00",
+  "prompt": "descript vs davinci resolve",
+  "location_setting": "user_location.country=US, tool_choice=required",
+  "model": "gpt-5-mini-2025-08-07"
+ },
+ "normalised": {
+  "location_setting": "user_location.country=US, tool_choice=required",
+  "model": "gpt-5-mini-2025-08-07",
+  "answer_text": "Short answer — they solve different problems:\n\n- Descript = a transcript-first, AI‑powered audio/video editor made for podcasters, creators, and people who want fast edits by editing text (plus features like Overdub voice cloning and Studio Sound noise removal). ([descript.com](https://www.descript.com/features?trk=article-ssr-frontend-pulse_little-text-block&utm_source=openai))  \n- DaVinci Resolve = a full professional NLE (editing) with industry‑leading color grading, VFX (Fusion), and pro audio (Fairlight); it’s for editors, colorists, and post houses who need frame‑accurate control and high-end finishing. ([documents.blackmagicdesign.com](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21.1_Reference_Manual.pdf?_v=1788850811000&utm_source=openai))\n\nQuick comparison (high level)\n- Workflow\n  - Descript: text/transcript-driven editing — cut, rearrange, remove filler by editing text. Great for interview/talking‑head content and quick social clips. ([descript.com](https://www.descript.com/features?trk=article-ssr-frontend-pulse_little-text-block&utm_source=openai))\n  - Resolve: timeline/frame-based editing with dedicated pages for Cut/Edit/Fusion/Color/Fairlight — suited to complex multi‑track timelines, grading, VFX, and mastering. ([documents.blackmagicdesign.com](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21.1_Reference_Manual.pdf?_v=1788850811000&utm_source=openai))\n- AI & helpful features\n  - Descript: Overdub (voice cloning), Studio Sound (one‑click cleanup), auto‑transcripts, auto captions, clip generation. ([descript.com](https://www.descript.com/blog/article/new-in-descript-studio-sound-overdub-model-pro-audio-effects-and-more?utm_source=openai))\n  - Resolve: includes DaVinci Neural Engine (AI assist for things like speed warp, facial recognition, object tracking) — more about enhancement/automation inside a pro tool. ([blackmagicdesign.com](https://www.blackmagicdesign.com/products/davinciresolve/studio?sca_ref=10308913.6vjvYcWnAI&utm_source=openai))\n- Learning curve\n  - Descript: low — non editors can be productive quickly.\n  - Resolve: steeper — professional feature set that takes time to learn.\n- Platform & cost\n  - Descript: freemium with paid plans for higher limits and AI credits; exports and creator features depend on plan. ([descript.com](https://www.descript.com/pricing?utm_source=openai))\n  - Resolve: very capable free version; a paid Studio license unlocks advanced Resolve FX, stereo 3D, AI features and other pro tools. ([blackmagicdesign.com](https://www.blackmagicdesign.com/products/davinciresolve/studio?sca_ref=10308913.6vjvYcWnAI&utm_source=openai))\n- Best fit\n  - Choose Descript if your primary work is podcasts, interview/talking‑head videos, quick edits, captions, repurposing content, or if you want fast edits with minimal editing skills. ([descript.com](https://www.descript.com/features?trk=article-ssr-frontend-pulse_little-text-block&utm_source=openai))\n  - Choose DaVinci Resolve if you need advanced timeline editing, color grading, VFX, or professional audio post‑production and final mastering for broadcast/film. ([documents.blackmagicdesign.com](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21.1_Reference_Manual.pdf?_v=1788850811000&utm_source=openai))\n\nPractical note on workflows\n- Many creators use both: do rough cuts, transcript edits, and voice fixes in Descript (fast captions/Overdub/Studio Sound), then export clips or multitrack stems to Resolve (or Premiere/FCP) for detailed color grading, VFX, or long-form finishing. Descript supports export paths for further finishing. ([descript.com](https://www.descript.com/tour?utm_source=openai))\n\nIf you tell me what you make (podcasts? YouTube tutorials? short social clips? narrative films), your platform (Windows/macOS), and your skill level, I’ll recommend a specific workflow and the plan/tools that make the most sense.",
+  "citations": [
+   {
+    "url": "https://www.descript.com/features?trk=article-ssr-frontend-pulse_little-text-block&utm_source=openai",
+    "title": "Descript Features: Record, Edit, Refine, Share, Multiply",
+    "domain": "descript.com"
+   },
+   {
+    "url": "https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21.1_Reference_Manual.pdf?_v=1788850811000&utm_source=openai",
+    "title": "DaVinci Resolve 21.1 Reference Manual",
+    "domain": "documents.blackmagicdesign.com"
+   },
+   {
+    "url": "https://www.descript.com/blog/article/new-in-descript-studio-sound-overdub-model-pro-audio-effects-and-more?utm_source=openai",
+    "title": "Descript Studio Sound, New Overdub and Audio Effects",
+    "domain": "descript.com"
+   },
+   {
+    "url": "https://www.blackmagicdesign.com/products/davinciresolve/studio?sca_ref=10308913.6vjvYcWnAI&utm_source=openai",
+    "title": "DaVinci Resolve – Studio | Blackmagic Design",
+    "domain": "blackmagicdesign.com"
+   },
+   {
+    "url": "https://www.descript.com/pricing?utm_source=openai",
+    "title": "Descript Pricing | Plans for Every Creator, Free to Start",
+    "domain": "descript.com"
+   },
+   {
+    "url": "https://www.descript.com/tour?utm_source=openai",
+    "title": "Product Tour: Video Editing & Podcasting Features | Descript",
+    "domain": "descript.com"
+   }
+  ],
+  "web_search_used": true
+ },
+ "score": {
+  "mentioned": false,
+  "cited": false,
+  "google_position": null,
+  "first_mention_rank": null,
+  "competitors": [
+   "Adobe Premiere",
+   "DaVinci Resolve",
+   "Descript"
+  ],
+  "competitors_in_order": [
+   "Descript",
+   "DaVinci Resolve",
+   "Adobe Premiere"
+  ],
+  "competitor_domains": [
+   "DaVinci Resolve",
+   "Descript"
+  ],
+  "cited_domains": [
+   "blackmagicdesign.com",
+   "descript.com",
+   "documents.blackmagicdesign.com"
+  ],
+  "answer_box_present": false,
+  "answer_box_domain": null,
+  "aio_present": false,
+  "aio_source_domains": [],
+  "score": 0
+ },
+ "response": {
+  "id": "resp_0ede91c69e4d2825006afd6723a96487d0bc773ed95015bfbe",
+  "object": "response",
+  "created_at": 1794991907,
+  "status": "completed",
+  "access_programs": null,
+  "background": false,
+  "billing": {
+   "payer": "developer"
+  },
+  "completed_at": 1794991927,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "image": {
+   "context_compression": "disabled"
+  },
+  "incomplete_details": null,
+  "input_transformations": [],
+  "instructions": null,
+  "max_output_tokens": null,
+  "max_tool_calls": null,
+  "model": "gpt-5-mini-2025-08-07",
+  "moderation": null,
+  "output": [
+   {
+    "id": "rs_0ede91c69e4d2825006afd672474f487d0909fbe75ee6e2c6a",
+    "type": "reasoning",
+    "content": [],
+    "encrypted_content": "gAAAAABq_Wc5yaYr6_UZvFF3cguzFHXqDot_Y7HE_zh5yGYYkSSlb6Wj2-oW30zQGNIveprPR0ogWCbGYYzVHAezuBL7F6o-1kcFDA86oDsUVr0Wqz5lR4_EsxlkTlNmL-WJvYrPe7ZqCO6QONWy5aXlPuFjtXbM64hQr6LEK07e9zeyhJpD8EOFjoWqFcy9vdWH_nAfkN--4U6eWy8lBKNkwduXD0qZH1_hT_UPi0IcsotkOmaxmau7ni0vNpb7WSot9DhLLfsYZtUf8DHfSSUgs7CEAsHZlwNjjcAGhk_6H-hXIWptTBo0zixzYM7R-UjT3yg78AYYmXXm7CbiEQqAo3SxwLoXMyC9p481Ly295NRGlHyMBa-inIdQhllvsDjzGpvWSmopfMzG2ZsXANmQU0o5u1EyHgt1nkSvEkLYKkqUg7yxNlyMEiPTtivfoTcXWxAWwjaLWDDNpcg7jGRNn5VIuuzH-W3O4N-Lz2W4j63EsBq64zGpxCCopHKfi2cUoOXgkXwUhu5TbgqBL6RGzFrMJtqqSlqsS9B2P7Pyayqx1YBOGhLjeW5dvng48vg7o-_8ugHhOHgeQ3htVH1mYo59oX8-zr11JX3l6UiDg3t6_i0y9IWbSjrxCm3q8We68m9tYW_WyeZGE2SFiuMLz6sZ9W1eJTZUkRuIqVw3oonlFDhw1rJ19Yf048Dyau3C5DGKdqz-R8xDjKoPX1J_8e0ILZD8UjWcrVEV7N175q4p16UM7XOL_bjNF9WMg03gQIHQe6uVdKxh3WEffCEzoJWgJ-52GdIukj56nsb1qOZYNvBrbU04_fMNyELLtefDDKWtZ6QlHDsI4knCcNngAY3dHSut1Jy2DyxS2yXerBY7NCXGYNA17y7jx5kpmh4RdyAsyuCMQrWLmJBlmQr6Gp1pbFY9_1LRpE24GobjPlaZ1b2TDmOiLve1sFIFTsbaLj8VpBmsTpJyW5S6A-4Zgi024btgVqCL9SPBqSDyb1PWpTwo140McBE1Nqwyuk0Gx0JybWR3dkR7-pR9C58aKo3o4h0z6-lh4CnQ-Z1TOh-NJX1inzBJIESa0QsU-n17ULoW3zJU9zbkd9iZeLpx9DD_-kfxHT_S-toejrHCQBZO3MBwNes5R5gb_WSZxExz5ih_xlWXtIfpMIT9h7mOY_e-5NBoczyu69QI4bPvwGkrWWSIEvwbTGz9EpWNBE6kLNadS6IfQCdj7n_0vV_Cd_rg_HtvH8MNaX4a23gpcxipnzLnGcNlCEmmWcMm1dIgZkFJ_AKiHtJN-dH6fS3WjQh99MRsMNgJFAPQYUd_8YIAgsKSTsOOGIqQaBDrpQjBj_MQJPtt3H4yusfWYNEzVQcHDgL161m2YI2GpgAYlVVtuA57hRTbFkvFLqoflB5oroWNnQj1MRze9KK-31uL5Wr6seZ1X3LA8gqQljbBtyKyB3NkamLmWq8xr8QFqvX3kaOwzaPJ4Xj3F6hW9GzFsXjtAzqah621EEwhQA3zv_HmyY4PN_b1XmmEopqnYlZnBfS9lN0w8DEGvxitpGQ9vXIkutfgF6ZKQafQIcB3mnpkIdRkfLwCg83BQ7ABExqhogePdedQqmuKZ8h9ZwnMjyH7-Cn7A-_90HJ1ajnoLAFwLAAA6uZMGFMII2OXo6u1Cp65B7uLyKa99sCOLdX1jeq_d1hLsaXOekztbARmmos77xgRN7s7uSxZOsAGeSKJig7dhFodxbfEkp6f7jPjv0fHVGQJlcXNTVZvI0ACfM7rUkXaJFfP5_wCWkEEly3KU02pkAaG6DFFDo0gOJ5oIiAxn_QIvL_ZSRdQAjsT7defLoxOnt-UEUcFkS-ue7KZJf-DiRYIP7L1VTcolo2QArFiD6zMZMq_F5mrJWp2e_pDuehk4HoYTHKS6_ikL26BOuY6w9tCb9oPLCBvl5g1xakk7XFRPfNT4_PfRisswvj5Zw1Hrx4Ogg2HaGJHQvfnqyIK5fPYUYa96y4RJvTZJZGCEIWbBqCSfpb_-ASJOQMNRtmosu66kerl1QcpauwRMUIGWQlX7xV5hAT7qtXzd7th_S7pKENal5cpG3WEaMXEdxS9TfmN5QlXLp-pTnt_KJx396nf-AcJtyGJ7YfMg5fCdTRMUkLrLkbnMqhb5RJd7ZaPH2UCS4HVvEh5b_wZtQUV7sH81ulJRiQftOe73D4LmiRCf7L21e99lWcES5NNQ7k3kK08vAX3Z38dt_z1RAzEzPhTupmYqCGUm6e2NpZtFhce4PNzB1agl0Und_cz9K57POr7oqM6R_IWtZr9ZHA_CbDN3GUvxMxvClD2MoZRhza2oHW9wOMdK1QmL9K1wQF33jlrm-_qxvyxWdy1uVEgMwbhelNzXXlqO8tiiyGGMlLWLayE8cxkS1eBEC9peUWEKE6v8aPYEWnT6LeBA7PdXm5l4B9t60giy_vO5bHKLsIqwVa8NtX561L6XDd6mlODihALZhW-Xy2c8tEzif5vtfhgFIjtWkfAN8-8Kyx2sfxh6Tua2YHRn0tt5QV_wHFEVLNFOEt58BMuDgAaxBppwejLUqpSOqe6TQ7iGfzj4XVXlQHjGQQuV50eqkvyuMqHNRstqq3SlHufBvW38t6XL7m8nCCmGuJLEboXOO533Mi2o9y5IdgAsQrAxY9KTDleKc5nr05BHF0cHfmkUIbvXVxNieE_0f5U0Kh-E32gZq9g98zo6m-r6wNIX24ltORnnAwfUILz3qfW6tyfkV7WaQPXNmEYEew6wPi-vdnJeFS8xTyrND4_PNvB5zCFL8TUQRyOwps9X_DZhEZaiwsVsYWewNAafUHmldfABnKAOQi_VgbSGZ-4qlaqex6gVuSGTWsvoSF86GU6DonkqcxXvRwWmaycL0qn4Noj1GVMmaNzwtAiflGV05SnFoPdMQt9_bQ6uLts2uCDaIhunx8oY4prMntsyiJfvh0PF0kw9yzrPcf_61VuwJ_S1Hu-a740eZF6C0llaMj9EI2dPsccIir0dSEl50YO_F6r09nojzBuAB0-IkKVTnj7auYGKvzA_067DceiV5WED-Ysiv8kmotJiLHtS09Tao3VPzM_za3BcqYW2iaWWlAhN7sefbodm8z6Hsp98FUQbSy354gLbOnlBF6lDcq-2yLeMBoGvRnJvsz45m3tv21LDVUBgNmO7hBYtF9WVFx01zIkZ8AzEil9ASF67-glgSjm11npPiURBe70Q3IQCnH4_dZoZrOy7JHSKay3Jl1Q_FGvtoLqN3FloR45XHqi9gEu9hYClfw42vVIa5yGgtSw3cJPDtiuCIWE0_QR3uVeEhjOTO5Bxr7VVY_Kkltv5oGp9gvVakvD_XHPg_u4Tln91AQpf1ve6UBnIznji2fTvG7SdR7bvUaTt3MLgJ7z4SqmmG8jP8_uFRCvKvdT7gen6VPQB7fwhY5dJ-Sfb1iI9bBybn1VDctZ6oFboNrNSv_cFFDy09HP43JFxOOVQ1QxtNrK5W6kLz3rBl3uF5Jax5FGnU0PVT5CW9pIVc4x5u6jcK-WJY8J5gNpyrjbFnvUh1iw4noRZNNhQzQjXXsip-9oDW7lyvOmTr2xSj9e8jF6eL9LshwxuoEwvIuG4LOvZtMl9qn1lWHsRS1cCdp9j5H2lTCVSnQjQuowGfc-P6i1SeHCHw-PCHV2JQ5ru4aqFnKtgJDo_bm3CA33HeSTSpMMrdlzsA-6tx1T_SxEuC-EMXbq8SPRSWqbq66AWHOMftYjjk0WJer2aUI47gjPQ-BpuKnTzByMt6LVecpm5dpd0WK3j4DukU4PFLH6hwFhSxOkJVb1j9qyZtE3r0YdxYuvk2S1aBGhzL1iAF9fwaPYL4rLYcRYkN2UPH3ckPqJ9z7BzbX8Ipht0Umwhku1CuRtwmjyBBGEoSAJXApq08CKvdNjlOEiopsJERhq6PnNBhEduFAu11XM-oxVyddsgR8AB84YcRnK2pywilbIwxkgJgq6ty4NTbRY-E-TO8W84GsThj2JzQt1SbNDzqAUJgqiKuiiWEh_ZqINdiuFJFAbEvAtTjtIECZz284Wqsf-d9evkWP_G8GhDhaK4btzFKauyym1zBd1NIVanXqTirbrmsXt1tn4R5ykbfrSxz1_NofyAajewC6JJoygkNeHRNIDFcqm2iywSpKpCEPJx2wFs9NBwOMGlvpF73pVFQhZ7szmO6zNIBwiF14H72M08P5N6lsPC-NYRx2xne5YG49fdmwJGms1LwJHMyvBuSwMLQAoRw4mwJO-fe9jdvOePN3FhVGMoFWfuOh8JP7olnpWpJMKjwMYIhdJInyxm6ZAtT9zADHAb3bQIV3_M7Hi96OJXoHT5qRZgXEGabEVe_8ClNy_wubj_-8vGFB9wbJqzZg5gWobYpu0E54oCZmyqY5K5MO4NPBsKRDbyLdEOvftQ_-gNne98nfQOwu6cqVK51Ed_HvHUUluyKjNCSUBhvhMEbNV2L58ajqCDxo25GbggHkrCOhtlqLEpuBnp_2sweg7Ohpr1DVPi9gx1fRK18W6Xh4MU2y1-clzEOSjkt0Rk2EdNzb2FelOwbag-Ncg9g2ohJOzhAxHshbI3HLORGFKT4VQHxvfBbOxxfP53k4VhfP3zy_elF6U3APPUL2KmC1Yk-XIh-0_WlWeP-8zW3fkGHL08M2wu-4vCezy1DOK8UBQmrbaNh9yjX7nvEX3-thzv2KXmGEMIOuhXhAmSp9fdzuvwo8fU2tLPTAkR_fUDZOIYf4LESdAwUHtqxcd4wzhf6ISfdoEOV-4EUwKWcvDfvICsMBRplwHEk1MYv22U7T5GoaHMBaf2jGr_O4bC-rhQhdpJSCEFOdCUd6rn2X9-JFbD2c-rCmZEzYm0ZKZkSeavCy6ip26iogkp6IHGcjgLjqHnSnALGXbryaoEpTXmzYxKkwDSEmgafVWi6DjC5UKsirvOPWLTHNsZn2ace65pxS_u9GRXdzKx4QAispoRC4urGAQOhMaF9PJnOk7-MCzYeu2AmHV4f2PaGUFqDQKTW94DdGgjxHdXAZy-0ZIKz4e0-zDQQFQtLlnMqtiCDvq_XQzKHzKoYqzjt9N8M2jj2lgCFdiSIJ28fm6Xe3TjGcVJGIoCYvPdRJdLjk_eJuhxVRA0eHLVfk_EIjCwwwC17WJr3ZXx-NEKuKD3R259aigdOAmZmPFBcC3FMe8DUQvUHhiI2Tsl8SReXvvC-o5bmyKS2f88Iq0krFAmbKcOeENsev9Qd2NFHM2EXjID0huzs26zeMkNmkZJ9NM50l91zpp8wSDkEYTPlBBDVlePEoIaxMSUbR9xUlhV9HbjcBGAtSYGDi1Se95_r0jV8nGYZDoIVMXa_m8O1oO5_08EFQp5yvnORRcHM1VMYVWKPjxbDuhKpzfMVEOGSJwxR9U6KYGAbo87lOnlrZXevVGeJbzOD-BvkMUpba_Z2uf1yGyx-kiRlPInMbdrlDFpXFljOf8oz9Qa-4_vmxIB-9YPoZc-OgWUhqsweu4QH1AWJWwY77LQUvmtUmJpgjVSjCRIpVngaQ9hgb88_PRvP8GXbrQAltnPrtM6BTSjEUsvRVIWC9l_UN4oSiFY2H9cS3ZMYfC-3nj9pdI_MzB5l6NjjQhZBIlGfHPv1QMwxr4K9VL68nNtUj6_nOlrxIX23xqryHokkB50YaAjefmtrBPsmO5uzFpMj9FXJcCRp8b6tcbKdLSrAE5E6AsHu-OYmF9Di55-7ixxiyY5NbFkWwDuVoO6kj_iLDAVI-kPDv7HdnKJqGg03mX3LtUxSu6_vEM_DsMzAV-3geExKzhqXgDYo6HXJ0JKkGW32LIa0-SX1XmuwJ2HbJrOvrQr1Us1FVB7oHlNv88HukZa91RmydrLcos4i7UlcOdGgFmyK7gnm-5DBivptl3cGDQUmh_294ZvKTDxSQDAauUrqt3GsRnU00SUD_FCgyHiyZdCiJgvfmcLP-_qkneMe5rCHL7wnnSOf-MsMzzvZ1iKRm0zP6CuDS0WkjDsWb5JWna-n8l4Q2aRfHJCG_VkAwz1ZdpvfDPkgGmU8vbDsUTH5E5WcoE0zOFjm2dKr49ZTi4IJB9TqlbsX9up72aVzZqVTOq17RzVDCLKWzUJcRXimKuUXfFHd7uvA-ZNw0hZifMsPEEUIMTYlvfa6X4l3NqgskxXWKanCbtRl0BC3BlfCtNJ8_xBizAmw5zZ0irYFZUVWUOxyyoOYp9UDfZu8_5rxUoWBaJ1gzTUMZBYq2XsSm6Rto74iiWrbJIIVNlKfhuMrchSZZPDtssAs-G6fNYlLhpHU6yUUxOK9XMyi-C16ip9RGa7ydNUw4OyWJIzZBnbdZkCK22QchIr2QAWIRowwDAKXUW1fOaizjQ_gfvAZwVLsU6YebbS4KhVOmsoMzp1kTHG5le_fFIHqNzXjesGulU5JhzG6AL4os-GSqsiIIcWG7EUSvXPGEXMpXip4WZJYIEEp1Mj8jVwF3U_OaUE1-HsWxjFLOF126qcJ8VZJl95QUtmGUSzxPhxK6PQ2iIRU1CnSvcXj8MXg==",
+    "summary": []
+   },
+   {
+    "id": "ws_0ede91c69e4d2825006afd67273ea087d0bea287418387f1f2",
+    "type": "web_search_call",
+    "status": "completed",
+    "action": {
+     "type": "search",
+     "queries": [
+      "Descript features transcript-based editing Overdub Studio Soundboard",
+      "Descript pricing plans 2026 free pro enterprise pricing",
+      "DaVinci Resolve features video editing color grading Fairlight Fusion",
+      "DaVinci Resolve pricing studio free vs paid Blackmagic Design comparison 2026"
+     ],
+     "query": "Descript features transcript-based editing Overdub Studio Soundboard"
+    }
+   },
+   {
+    "id": "rs_0ede91c69e4d2825006afd672941e487d096cd41e25bee221f",
+    "type": "reasoning",
+    "content": [],
+    "encrypted_content": "gAAAAABq_Wc5FzfhDEHEWl_-AQ2AG5JqJUW7LXp3c4mQ1OCUAM48mpVjmwScvIl0nUaPWB0KpTX5RjSYcVY4r8KwDgO6Jlfs13cNWpKyO3nkHnTu1C-ptdbCv3xJykGiPU1PxrDZZp8r3R0KN1kMKFJr-_0gwTBirHbH5VyS9B-TfkGwoxb9GKPYQxIQXNanSqP7Rr9qsxQZWT73DVSrA5wE5v65soH2BFD2n7yiLa7OvnIoknycN-J6gF1XDt799B6a2dB99tghmj6ikN8LwcRPSTgb9UxD2xlhZk-kb7EV5MvPwewEdNbwIfg8pYPPrv0ZvKfKEOTzBQLooZto361g17H7VyJLWMJdSACcAc58CRdq1nFrhmb5DVTdRNDjo2N28AU0qG150ZleHTNksj4CY5GKrJVKd1_81IBOlNVKtLLRQBsIDxDt207ulmTYj24jWGlDV65iENMDZ-G7P63Hx3rkgb0dUSPZUCeobksswEVHHOBV3EEbms-pOUICjam-Zne3XcJ5q9D_ZuGYbmQaMsQt0NcLYBoHtM2uftOEkC2zE6NbihZSAvLD_K9_c1DF73C1B2HRQT91LRmhHkZpgXwZRl00pjZQsopSFfbKRwdTkYAJQOzlKoZWG2bLYcbPbvAojHZcpbXElscYX_AtfDCut-Ph8jH4P445uFngc3rBqSbm5EKlBOvJojP3gcDI1IdWRGp9Zw33CIjv3_ah9QLuTMKxDYN4BLZnNWdX4BnXaOkOnizyMIn5nFzsoPsdnYRGe4GewH0V6w6-Y3sW9Mv8uqTLKFxwI4ObsweZtDdsHqGr6NvE4fkwLJiQc38gtITcMiCsATxA7qBKxg8Pqz9pb22VjNtUsSpGMQEJJEpK7yA675PBQ5z62JVcj6CTOFnhCtCjp6M2LtlsnwMjjMDFEZuEPSqfSV-8nippthRxHk42m7KJmIulgF7hJ7nurbb__FqjSPNpIaIYEZW8kl6AEn2y3iLlYPDMXmDvJdWv8O9HrhtjuBpsqnVfAkLHoX2E_4MExozB-nYZqVM5XxJTAD5TUdpV-mxbVg9unlPO4EUhAE5MasPfJ0rl6zM21vdR6c52jmuZ9-fiYF_d9CkJrfaSIDv32IQGwbtcfua4kURxRw-9cQlcSkn5SAywlpZ6_mn0f1hlLFwwSA03cw6hz0vSg4lceFkiaJtG9RHiPXa3cFdQTKX5UMpn9RVjZOmJI8zqwa4S9Y3Y_2wKD_MA8oLxFpJMMXIPJL0AkIZ7DrnCUhZSTd3aDASiwo18DpdEgXgm7cWlMRXnLU13rKrWlkEAy8R2llswvqI1Rr5Oveb7hLkhGwjR3WjC_VzcVedy_zCyBguNLKKsFZmVzgNztNc97BUeVJ3SGpU0ThCPkBc2enMVuD8ZvYazjtm0fxzoY4DJ8_pDti_FrdmqrWxTYmSTuBK7KZ2tR9GeURrD0xQQLhevFBbiZrp-bjxgeuSLkODl3aPb3Ae-nQ22fnJmvGvxLCqGJzlz2A3Aa4eopgGslX7cgJxw3Zx2qNez_Q9qozLlnwUPM-OJa-e3iHxeauh4Yl3hvB1XhtiniKxlwuAd_7dO4yM-kzROp8BDInsvbVnw2d0KRV7VbjGE8M8RJdI-pgW1ep7Ho_TPcVXwvrLR1K172NzSlewjaJPTM-7OZcIZpZ-2mRr0Qj1nJHiDnEpO1lh96Tdjx1l_z7ew0JGCpc8bPKTOQILGcQXbZJnhF31s5Hi4imrEP00fX-QSboI76q-Wt5TrSbgQF4o2v09g54LiM-CusskPHPnPyPZ2C2spbAtvPShqr9DCXRnO58iFMyaRVNVdWd0fOjLhIqCuK-wq8fmeXNfXUDXdc96ai8N2JjA7Fq3sqTKQcMTqpNvi1nN1-tjUsHGggJHHiGUBjbJZ3m8ftkcV-aKkc1VvZ-TFcRrdxSEnt43-BSrgDVHnYGLQSesXWaFiJRKtNbPwtRmS_xAI35f6HY6SAfjXV4DqnQKaJFcD8URZHdRLtRZowIRk7AVE1a0Qr16tmm79att3H_IbpnHqGDecQ0DkRZiU8pkywyPH2sN2LyAukTB5arsaTHWQrDFGkX7QuPRATAuUBcL3uKruR6BOeKt9T9Rmr-3oZCM5wtg-kg_CeF8fE5G_qJmd6LwfvWRJLEOHIoBeywAr_TaaunqRavdF25Z8ORyZzS1JmIC0sFvcs_qBw3KB5gCQcQit3h_455KUvYPeOdxAjS_RpVDZ9ZM9IbdLvD2VaVoBbOU5ftrrMdVasRj7fEAnxXvItnzWEzVVBPnMmJ7qDMEKd0vH9F6Fewgd-JJ9Kd_uKWECIGzFSXvMakXJCX-indTgRA5oktF7ZhuBZ40_1dGa9qaTlhFEk8RL5MVXzwUfwT841wGD26JTEHQh4l4oNEcaqcP6ofb-o-TTLggLye_kDnVuoUwjJM-d1QNIGHxj9uVaJpYHiJf14LBVfMJ2NUKi9aENtnzCy8tcJB5JAqlG57-V1595kZgukfSzL3QCqiYUWq4oALT6Oh0x7_VBULro-HmiJ8QEBm_GCw7tcKpeJU4Sxp4RBaRNhR1Vk0vGr_2o3WvMQhh2cVItqZuHF6VrRXTSwnicK0jIpOd61G9f8m8fR4wdAHW81u6goyYdkA4i3YDENLhmQbUmMR8uJF9Oby0A4RD-n4zb7vj3c5MqV9WqO5XKhcE8Jfxs-eP85lrnqvcdhZDiJihtr6DQ0cCjxmMF4jlV1YXgmj4CvpgKR5mPCnQVoDLUl4zRLnYZoP8HJvaJx8CUyEU44bMGZ8IgT9goSWRy4Ek4WAKUKYshogpIc7lELOWeuAYj65tCNEpfDyIAfNVmyCl54iorerMgC6nzBVl4AqLDRDat8jXwSmONIn7zuGB4t_7aAawdtr23WlnlE26Sqk2DB2DrJnuqXi0zdwYmF1nYGMdFBJRGfQe5unB4ad_4mgegSOzBg_rI1y9cZEDmkLVx4ftTzxpyfDI94AMKl_S3rhwGawbV6D-aTwsTwJF01MEueR66_SQEQPhGNyDbRrKvvUHzYuc9ufsk895H8jDwyoFKjKy-EklayJw1sgaTgLDVx8EWddJLfPUGbpH6wNomtQ_kbZkAHEFvPqol8Uwq1sSka_Z65-TAgeiUqAsFzi6hPaEz0_haEfElCtmabQ6MDzz-i41PpDlLU-DW10dtlMBL1FzDnw6xsjcqZ_B0LXH-9mqem4Chq0vq52ZP3qsZfuuSrPcJWkro0Q7JJmCkCeug04HDmZ2BcJU03piDs3FlAye7AbADaLNh79y-BoC3WDpdMptcgSEYBOT8JqvGe0MRYK-ocahdqdhY0WhbBeCptGhr4GiirHIsjt5n6Wc_LterYLNiRxn4ESwXfKvbSTrPHAqt4-W6LXxWDmAOLuijd9Om-6Qm36mCYOkWQmfbiKa0T7wZBLztqnpvLVfKPnrwgPRr2n1WbjN7IJlxXGj1Qpx3McHGeVqKDZv1wXFwhMsNVKYOzWDTeSsI1JjRQDSvmdw9ZnsbKfArypfUdgtFHFRH2sEG5qzBaIGaI5gd56DymkasA8-MigSYWkjLR6DdenO77l4FcEsv7M5rY8y9HdWCbAQV2j0cuGPCkxRJexvU8PQNOdbdtsfcxDZ1b8IO3MVzh26LZ3YZa9Lcta9JReoosRaO0uawftbTp2tBODyTtrYBiufQIiiDF_05TDPiNHmI_iCTas-xrlW4Aocu_zb7BE9TuqpV40SJbsXt4-VW0wnDLn03m2eQO0-9un57kt18XxPHxs8MqbnpZfzYqJ-un0AZIcQzwGK_oeZ1zGSK8VBXBQI-3FW_eGi3ovsq1L410xsxBy1vr364dKTp9hLh8cPu8rCapylYAlN3mnER5wxpT0XqMQbDP6DUedYGClbyiJ8r-8wT55S1bzzfCy_tmCSe6C8v6NAOqsdsgQ8OdQCUp8Tnkl7kHAAjRly-GHAoSo_-j2ICs8SZuPOiT3ptk0vi3a9UV-JzJxH12QS8IRiLMj-bho2U0uewi_JoZOd3s6vgiha5Z9RCjFhlkFcoxmIJZds3lB8XxnS3Fhhry_p8w4DqOSpFkv-KdlxIugEsOYe91987iRftJIXRjb1RuQ5Sq6qufknKZj0Ecs0CuSYNG5oudfGWbvnVJSvH7rBIn7j8lykYvRcNa-0QGYPv3xG6lok7r-OpX1P084netG9jwrsioXUXyYJqfLy07CA0OoiFTT4ZrmnMpyMiJfKybLIocc7nH_38d8gs5hjQuOWc4amr0kBBQgQ13gVvqmyFNChpnop8xKrrzeDI2S4hopSN2OFa06jhEKNH3xVywO3G05iB1g0vPjPcVcZG6zHxDmT4Si408GJzwdXkwN-xMGqEdFaNMGN-CU65T-C-eH8C2zbeloHK_augjygD981vxOioZGD2h_9_TDBTzP9ealb4xbTHXVEII5bPyiw6GK0xFbDnyb1K7e9p6UxkK_wt_uHU6Kw-JYL44FEgzrRxk7I_2VmB6qin4stRHZb1vTWrx3dB3g664nVrFTxLqVTVIvVIB5sbC7y77eVvQGisr2jwXa7Kk2J37SkyqT5Pfqd6IftxBK1fpG1n7NVX5ni10GhMXde5ekUivcraea7_2PCRg9ZSYxHb5qwmOlTuCZnyNzwsy3pV0PW3udmeMXnlr4HtRPuN5-ULvwO0-G2DAQ549ksEbGjJO0gT7WClSs5SIBss5gwELif2MD-zq_Ggx9GC7SpQaWJFEhOqXolyR24D4_0XJisEiCkAyoOf7gZBZw_FTOyxpyOyAiXAzK_ZzVKFjB8k-RQ7dPfu-IDLyaTBkoWsZImyaK4KE5zb7ec_FRbzVF4QZp_J1gtXyzY3Qhj301yy9sxFFkHA4J-V7k-Evkv2WmTK4wckaSH5Ovndq4rP22-clIS9XjhP1MtKsHgxWWDr5794lOzcPU6gYzz25RptGaQBgYMxqlt2BmHC2orwETN2D7jvOE4rndeK3aqhdyauhUra2xVH7N2U4G_VlH_OhfXdZTE-mzf3asvrQawHVyyfwinYw4FoJqk1yWvw9RRNBdYqDk8a1xCidowaBFhjeArfBt0qgWkaVn1_1q_rrbQlRa2zuyfu6QBQ906v8OJe081yEPkKF9xFxvrgiKEwc79rO09iaw3l8mFkvHkuid908di4id5tDXtoeZaVIAWLTOvvV4eSyVqOdv38_9KOz6zrHuBeyuGZzUGI84BsYnjsMhwPy97J0Jxil63sB1bef3gCO5gpxKu9a-F__oqvjqb9onxqlutRUO32EiktajTuQ0alnbJEnKXJst4TmYr3R9HdM_lpBIMd441iYgk8D3219nP50ZmbUH0dGKpO7YLe6Eidf3am_TIjl83I_WL436FV8Q_7BaxNqWrthtyzR7bSMQF0YgJw7HpCb4F2ICDEqdqKmR5VRGYl5Y1wDakx5vHAQxZG0GoCKO_Cf3X4xgcJyoCW9_2-xlgs6ztvBuHjVTe1ImwzqOjh5258xYWwErENqbRwkGkszzXfFSBC6lqJBHhp4f9AwnlhbKIwKqnmWqGZW5wBUcEMvKu5LpDcmXFzBfjuO4I85l5W-fTS7dyKMlPUH5b0pJNnrsTnybVSarrLC0hA0CHpXLfXQPBZtw442IBOG8KuMT_Wn3gcPwEh4LA_Xm2zBISh1WyQM6JdHUWjegPtDzj5vk-REZUysNAKA0z9MkUGLSVyu-kVKQ60-88pQin-QHLBOEQ26a19UzKHm36mUee5Xcc3ZIehevz2dTyPR_pXn-DVWUnAKHGAFBhgtb5p1nD9FZDhr-XLzrcwHMWmyHMbrCl8k2_U7ELUtoZkqN3fpyhsA2f1m2dCIPBrgy-s2smSevUXubATyHFJGyfJorp8W1uS3mUw_JmIOgUqpZP8_EW11VMT6fjotIoG9qc7qTOwYfdqqzjCOSZXvoBrPkRpKQbi9Vo27aafJ8lRnQ5MBeJE-UdUrNYCbX4-SdncAKeO4ATyPNW_ExkNI-UxcRd0MB6GnnFzouwLbIV7kvw1x3eZPbQ6PA8szrELlebqSVvEELm0pLo8umiF4Ns2RB6VPIAvH7lTYx-P_L72byXrcJ5V69rrJ3XdnIf81UmZ5TxBV5GyJYta9LBSMV1f5aqswQKkqemzg_hjL8qPsxBkN48vJZS2EqrdAPHKe8lf_bT9wCOvvWyCRsQgUvEo-tn1Uthond0SFGL3HyvHEi3ayWDTk0rhrjSwTb4ZlaeeIPe8C9sGA9EhqDoUXIOUoP8-VbFGDldqqT4ZlOwoRg24Nb9N7Yy76lUXX8VVtsv7Ur8LPOkr4n0an3YFVkvrq_xbPtM2vqjdR4KPG-QZ4XLKf3zigo7LV3W6o_RzWlRudcmvyd7RnL_Y_dXZJ7xX68Qv76xFFz0ccxUVl2TkPVQB67lbH9pfWud2aEg_7c11KRCQPmnQgP1TVYP1yluXychw_3K469s4mr0sq04x_V5fhQ-DRFKvASQQKUt_E7tl8Z-8S_GBgzj80Bl2LQydEVxPjb6tmAAk6HRA-2RmA05SPYzPpkRgXRt1X09YNfsEyoF3I9mA4KPLq38Tn89ozS6W1T_F_Kb5JKIFovyUh2kD_eokLDKD8STKxDuu4zhvIHNAgRd4wM_rhuG43_JgqNEVxTZXQvWSn0A7xfcoy9fmf5jJEO58bEWLxD0qZbtBf5G0Qc_t1Di4jQ6mdR4kNbvBuLnbijDVLqsq0r9D_IyvUZ1_InikvnLzQu3OQBMYb6uzSGcwUo2oW_7xDmUvF2tLwa78i2OAlCmgxdqZ168YGqebxgzxT5DJc9gardOewrST4_9bXdW-a41WBT8uE6eQbAggL0xlUL4Jj_TBFT8dI0kcXmvBwwbyhlwhn-gqzmzR0SA4AjyPKTshVqj2zH5jNLNIAE3z1XbbjO_vY3eqThdQ5TYTM7ihemXr9R52PEmyEaRynFZrZL4v7gtOXjBlHP65fc6mCxBRGP4SJEMt_03s5liQmkj81dJvrUHT1w2BYwQTL6sa9H84dTLb__D6_esUzVl9qLnlZA0fO34Y-u1Il4mpww0UeKub0ZcPhFJL8kpDe-0opKJjtMEdDBlti5DCb3HyA50Mo--xscg-Lvk2iQcpIuImFLggsn7_UbNH96VKJGnkmtE9SCvurf65nWQT6Z0y-ebo2eVg2ebXU20B90X2K1K9Yf7DoG92ZFRCdMb_OIQ_Lt5U-_rfATYcsWtpx0vGiEQ9a3BhUJuuvoZTfZgVeGIJc1Hu1OitLpcVmUQpTtBtdH8aB7mQdWHs0lhl77iQzXgFUTFiOwZU4Kr7TG2ZhkqnMH1bUu6cKjYSQ9BldItHiJ9x0VZ2q4fS46c9sWBd-8MX7QXnYaRhyMx7tS3v7GOiCnzsSvc0808JaXy_SkkwM3j2ylQjX5igwe4sVEJjNAdhtNRz4rvWswcuzhfTvgmsM-lBTlAeQRNZj3GKPDJHbYaI_NgjMZpwOYvQtd4CLE6jNCB5acmaWflE09q-h2_j_hIFJ2xb7z1dvjPtYRbQrXV-Ky44hyaXcW6TEMjbYLFL8hfz87qPeIpcBvwibpxLNOGpTZfnrHLFnqfBXsJiVEFhpLLgXuRLXQvCB_rfgp1mjozPUQqEIUCNWBQrFCXYr2sx-3JkP2wzDcf_GwY1MMjkr1V6DIMtJsPazLOpxdAbUTZgZcvdt-1Us0qLFO_y9GJZ-jJ2afVGsJOjncS3t7fiMDBre36DxD-gB0Q4kaU2aOaKCRfA6ivmCxPA4OeM9rc1Wj-IebPSMp1Iyu0v8rvfmp5IDtguWqpXY8l0V_kHEN55_9e_Ae0W_357FgShryDO6gPyB7lu2Ocvtj0GwM-o4MSwW-sAWKzFLW-fuwHaC3wSqu9R3F4MEnYGPJoGyzCtQ2rlRlO--IwB_Kc7DJD2k7aSyRJA4T2c4N4rEOckN3vDt7VBMsW8w1ss93MRJ1Y68VYCY6_LFyoHeg5IUV-FeXmVW7IHAePvgkOA2_Zqu4KQ_vObzG1k61HsTTWXQb-WRVmA0Pjg_V7S3J4tMyB1TYNher-OCChcQLOgP3w7s55DN0ZwySPZr8FU5FO6-MUtIw98d010YIIO7Ezl8u_mOKYaXR22YNgB4J3Ee9kL7VxbcdJvLkB2Rn-zIgrjiQQjCGhxyDAfhGMSw0EO8jK3b_F2mLX48ENufFMrKbcd1Ck_80YYZksIYn7lHu9Kat5soNtvJrhFpESLZ7dxP82LbF2yaBdiK09xFksefHqjjIIA8lFMDCjFN1KxmWyggjn6E4WYz7o1lHJL4Vl4VWG5LTAzXe-DQiNfr83H_dl35lgpwXbfxYuWmfJUTDcblt-B8Bg28R7A83u0VrjBjkOjZGo9leaJMvXllC8NLLtcCIzgWj9JGpfE4V3fDvp8YNCBei6RU1Kl7WeXj7MlgPfn5NzuMJmZ9OcbED3IDSO1M4Gyoe58hBMuzE_-EH9VkUDpFISyVEpC_THo5GONplM6KpFXj7MsnXEx9pMxNCx_TYZdQUs1oD_rQvoojzcxrfbwUeLKUH-TviKdjmtT7N_zKbN7gaVbb8d0euPnCBZEpTuFvqS-4GwKTzhObw-XCtTjeP7CBAuS3Cd77UVm3jHVMmCcx8OVJ-SRxLI3AUeavfsmFO5iEEL9-55xHyR-VtiMVGSwd5W76JbzL_Ej2VtS6-IIuiuKffXhczMDyV5iCCW8T61Lak3NXqti_rX-zK33A_9vYENBUDGB-VLJvTmTo9_8ZI9PyzYRUsblD89sbEvWuSalz93AxagijE9GV7NhPbU-EIJCBQypQTIrUj6pDBhom1DqdL0f-2ITV5VgMFqp8Bl_PDYbzTK4_L6mMNZvBk85-s3lOzG_OuTx3lld4Aab9bxeSnzKEEFOyvNsnQQmGmbr1nPkijrgpFnJe0t969UOlB13R-twa3r-nedKOZse4T4neD5zC-o4zjgYYiAqm2EyZMowa-D5qFa1GSdxPC-99sRhglw_XzPRzAwt06CJQZae1EsBhwdE5Wbkd5uUyRw7voGnPuQIttAZccuEenr-Z4pYJaYLGT6Mrr8KSj3mCTfb0_mNA9B7FPXEy1HXyc0mL-v6TFnmCDhYPuEo2psPcLzJCt5yxweIJse3rifiLQGvd5-iLi21v0m-xwO2JOCinKX1pMgTPYO-1FiOAnbQ7SAH6ODZqwcpIFSxi2Be6D-atpgq7OG1XRdV2Nl-vWNd4HTSGfoYDd-py1X5hnj9Ja88ZVhrMiCfEEli9ZePDRSdyecj-v32YYJCbZVFRBiuLtwW1LdZEt2kUKB1hXLFEeEIr-9A0vY5VDk7NJ0kg3iD_Sew8lDVEbamGu0pax6M74oY5HBi0z5IbKBSeHr_UbvYivszqGVBBeDhau8uY_943atF7sZh2yiJWYmEUR7fsHwNTidy6oxSgktIBrLFvrMzfeN_sMyT_Q57fL-ccrYs1-baDiugcHkKtVKZ26eKCH4tESF92_PSqZOmVxlQABKXT9YjkiHy4K0Z4dAe5-WVcdp8aYc7gVbgkbD16qsTSzV_BJGlE_Wpr61bdczLd1CHVCifTsIMfb5y4jZ0KK8PE8zxDzGiEpBjCWKmeUsTAInrfO5ovA-HvJnhyqpCCek1kfcb4bn9UVj670QVe-ITqf2A3bLY2c2QSb4dc5Au8HnVh-rV67vxHknQ5E9V3UI6mXMVpRt7FpatRpbLr6LHjgBZSYRIdEuKTHlrkAtCPU5bTOmv1DMCaRTTAn_9MRb1cDo1SC2oGWbAvf6kOlKddCxR89Zya31RRFRO1ia41Cjqe-4unOBzQmun56tX1WgIuwOG19PGbLMY3uQ3W98WPrY4zmQ9jvl6Gpesc-VdupFoNBkyEbsL5Y99OXdEuG4TFWF6SDUtfRwvrTAn6z8L31YqeQPU2JP_lKwDtmgvjUbWiVGrS1yDQALufwJkFoVwjt-r0wYage4PqmbRR03BIoyT5aO3i4wMIIdEVljUtqCs7Opp1yIBkPgsD-YV6hjRj-LRL2JmbuZvPSr2ksrte7HXxMphqvmUeVDS29OR7r89kW6YHxrCJPWEjS7iaAguKN5UZTsrafBS-siINZ0izgw0OSro5gW3-9u-g27MP1jEugYZJqHsImohxB-6gWHql362wJyhnH8U1wD3lwriDhOzk5pfdFpB4piNmMi9myVkFjPzCVp1PAYQpLzvEgtKJCw_vYDWYJtmS616PtlcpAT8BFaTHU7IoUCjZsOAxz3FXpIB9FrwcDraAlTuys-eTRMGa3jylqHOCKo-WWunmlEY3RpLoz7tNcGBDZQ7UWJcevlf-lSQQwEBWMrgQB-5B7Tj3RLf0ZpoHHAX6DieocXeM-eHgC2a-OkUYWgbLRl2SzYmo8XAYO_0QagLO09ELwZxjWpLV1PaHGSQyKi4p143gulp1TkNc-KFHUI107D7tdSeai0Q7vZWstZq64aj1HVAUmCapEXXbqWwiHzPStzRUR9-KzECSUgWjF83a4n4C3gYdVOrdqVOxAUb2D5Q2y3MGi8zbZMbphAAtSXBaZ0b_t5sScfeoPPJyOX5_W14c4gi1zwvVM8nJ4N5TEN7bDgl_W8YlohRDLQT6vvN635mQwc_XJb8SSYpu8l38L6EjJD8_60xxuMysmwbAVBrQSt19sO0I8jkC7g9zmTlm6UOBC3NoJBwGj12jRm0yMQStYHFp36Y0fMGnjbbwI7V-KumAb_WX4V1aqbhyneP1IaRv4zvVGxhFNZcIxIc6uwcoNxpFPNK4NTox_wNOIl_I_ZpUbqFLCwSCXbN5qlFMmSZmjcD6bMVasCbpieBkB4pAQpHPgG9yoY4nVhEs0I2Md_K6lKj9zLKNTA3EX9Wp3V_DAgMp8DNnPuXnwStg5cdbx-SSr19CKgHgrqTMrjghi8fL7vhBmahpvd9Y4Wif1kPOceVeX-IAac0J_9UahOfubaYBgCasiYriEzlD6MZvlS1EIcIz2vW92f7a9O-79tKlKSNemnO3T3QC-Qxl3mIlXvgzQFL7mMbfkvNOcklZinJSSJ6THfjxi2qm2-PaZjg8757VgNs4FbqXRZMeNGoUrtzd5oeVJrRkPrsDWpYs0gzu9veZPxtHFpOZkg8MdW2JPBtqTONfcBZY-r7fKvvlSu-WLLjGyJ-VmE_OXBA6ExY5r_nLL5e9BKuNJFJVWkXM_0hBuK59MdOhBSZfLm57DKs9ciwl9bJOk1CXNXVK2TaPoyaVNG-N6tr6Q-tWLjHJ4khuR1xdJvs1OUvmYNxX2uSVONbcuQa8dYxxZ79nmi8SI9EF_gxH57E_2PPiQn2GVaKH9BUtMX6-Erzq5L42mi8ch7yVrJ4kd7yJ1_KitL2qSv1ofNn6Qhw-DbZwEtUfmnZT_o9g8V4gnqZgaBERioKqNK2btXKfELTtsYCdVi0eTerYdYBFeoXFSeEYx7Tqa6kiBGE1ULbiaIjMfuEyHT8dY9nj8tX_7mktJc-VpssccTFi1-iDvDeBG2eLWCjyNam6SGnJNaDbRJNiprplkXjEr5FB4rkGg5DNOD4c7pFKoaAKL8Bsip0aZbWfxWl6xGYRuFGawdU1S_jwIF4iCvLMjIBULeKlcKGOHl2LISS5jm3HGohwMRhCh0t-QKNLHdqQzWjbjezNDq8cXMeAxnQjjUDWJPTN_ZKRzdXc7lUJeJLeXPkwuHkdybtovrTuKN0Y0Sj2Ub4Mf-dbM_1bMpQI6rxaV0FDWKWaR_V-eNeAH9-HedTkry9DrkInbLttOzsbXQKCt03L_n90CTVUgJf7HIpYlYQSbPFaZK_GUTGdgdq83XGcuarcaStG20nNSAXopO1pwKd_opBNXUAVm4cqk1MvD6jKYHdarlPgcuIbhuqni3yeGZM8RmaV00iVS-Ss_Uc1nshJI1hhomzWHnuq8W8VpRrWOewxEckPSe1eoryObT10mHf2rzheWFeUKLb6xRSowrnZf0sjwPAS1M_JHmyeAppyebK5HvwnkDme9qhgiikRj3d-Uu5RCcqCuSdzset3fDYacrwucpjfSk_gva_TjEtUS890dhfeYJRMf7rQIoZEB8u7gbx6apF_cIPeUw28wXNuBiJwnOPKRIOpITPu93s2EzBiZ1zSKRaj1TWYhOP8UiqdWgEvv-0RubPvN7dTKKsxcvFKenxuczT1Q42OZYE8Nn2OO2ExtA1Gv_ETNFjczJfa1IHMGMh9gdjR6Vq4pZ3IgRaiA33SkK8XYfcOHDfzLLsaCewKsS3sYs42gZDiaP8K66EsE3fs-x-Zp59XU5nqFfv4oiRzR0-hfBqvURXNfqJHCCK-Or1f66Rx12cW9W2324Ku1nY0pVK40L--HEW-2_GDXnH3BTgupuKr9_yuL1qZ7b3ENH0pRhR9nUTJnWug63DsHqXUayBouSQbBA2i2WixlDU-a2xCzmKJLvfMW8Tqw5dn3lx1yAr8VI_6BqeSMaG07P9uVmnnbgLnmL0J_S1LeL3OgrV7qR-xUXglLG7nx7qjOJhB7UDVC88E-HydGSwHMXC6hCC5JNo6O8M4SGp_hUfU5OICpCzKoY9vSPzGNAE_44GrVzewpgid9A2XVa_YgUX8ZVxSEieRXHy_bcHm17uaVCqiq_brslhB2zjdUBkpbUgRTIkzPsleONxE1hF3NR_-_YVp2R7BHXzl4hf4C5rWPIH6AUtselJnyJO1zUr88a5aHewDjtTTlnfIDamN9CxyGTsHgaVdUHWTrpgN_TcAj0Mj-Rbfw7yU7ASfWb7b6G61jLFo6IDt-2H1P9REUeotZGyHVj3x9WcTEyyCRt-U8q90ucxKUFxbjmQ8tIxXUcjexdC3PDevC2M-XaVy8JHEltfdRiJhGB46x4DdXXLq3fn9Gfhw3FAKvwoYTwFlUsWGCFSpBTQUjxeiDGdQ7CRSg6BXdhu1RowauHXJ-CchLeoPGbQKmSWeEqcrGWhoKRgsptlmWwBueGBp2Ob_AF_NXY6mfzwUscjFVASymcWys29v35aKUzCL94pM9fZRanp1CDVLrfpbLBJBMCe5Q8bxdDFXLt9w5v_Ghl3mDQ0GR07c32EeatOVPup9kGXrEutI8Orw05vpCOiMjKAduRNy3xpk73eRgDzNbM8waTInupx1TLnrA7yRmp1oPU9EkP6rlfIAAO_A0y0FmU72tbOVeXwCCVWUngTCsPyfmleVDc15BEmj-SgZOTUDYl0fu3s8MZhirIP1A__kfpTbCRD7JBSncYNtMFrjd0RiD9RmMGpzQGnyPio46oxROIAFAKlsG7J7Uz79fxmsuxxEIivlzZMy1vgDjso8XtmrgsjGpgzh2Qz6WXiPgMplI-TxDKKnVEA5T_LwWX0bD7_2Qhv2q7kVUuXrBEnyYow-Dn4VqiABqSLWVJwXSUYZ3ey6QLCihLebM1t9xdNrxUOYIzuhvPEKm5IhGy4qnGaZFN88S5_zoHDXJEWk-v8Gg-w-WsujdgqNeebF2Ih8oU2fWwcOzdBgI3efH_cpFEZlTvpMPct2JdyJksYxybP_PFbPlglZERc3rqtyWh3i_Z3fZc5djPUlxRaY2lq6ehMcD9QsVdOIqGxdBZNPVSR4A4T9OLmxhKK14yvE48kgFnP45INVdTpaYrPuyver1AQm3JKtMOs2TB92u7zZDrSed1Fkur12dRtpuxFmYpXwtJq943AJWT1HpBDzUORnLL2-ZCi94TxYjeH-qWNJFQucVGuQVybpLsc3c2puN45o6guhHvJesfOeSz4J__-DGB5lNWIQ0ZxTQahooqX-2_DlXm5o5vvN9CyeuFZ9iNfHJv0p4fvdRwZTVsOqUo0dUKkt-pN0jbRON2F5eCARBsxB_-IbrBGTZqZXxYFDIRNE2WYNW1xi9ep5X6cjcHoBnLeIJEq1A2CUWuNiPFNgOdVJ31V1Q8zsA1DWopZl2ZVthgCgHpOzQ3BGgAYzSdwguIqu4f5hseWnVuMWIRX-hqnJ4rRugyi0JldmQ_W5QItbBF4SMknA-lTuTUni9ZMiGAPIZIcBP0MpEV1uLrP7MqqHn3o-_p4YCTDYPFJZVp5q8P16yHUX8IeHsj6YnV0VBHxH86NUlTOjlxTtvRjfnOo1Pk8PpxLZqvkLnYqZjcGFmjwbmzv-ztGgr82Fjf2_Q8x82Z5RkhohlVBFfLGlvdDGd4e_WsaK4VibzKfaMKa2p2Pv2ofk5huaCM1_mqP6CgyPPIbQdGxZpM6ndI7_L2wENymL7pNKyEmMyQS8DnYmBW7Rgmmi6yTh14d6Jd5BLvr50ebIh-Q8PPdXIHyOhyVsLG2si1L6JQrMgXqXtToEXYP_d8BZsneSZQ1bwP9jIJAO0AYVs8EZC8ThidXc-LN3Gyxsb0R56rUKHNFBBXtV8RexIXcy4nu7DFf7IQxPRkT6UicX5CZwu2wLYnaOWRnfvHHwqcr4OxWdfHAk9cxaKa-9z-Gsm0QpSZGkUssqKiBQMutlwOfxdV4wQAZYRki_IBIwvpYVPit0Jx7a3pmmPWzOUiZdpCYW2U6lm-QE0OHIOjCGkRk6OjQD5PDnkPPQCypmjS9WRJK88PdTPT9mfUrZOl6W5b3qlRxM8gvlHxKM6NRw5jLR7yccjweLU_knnxotFZiGHWCDElwoUFe8rshvPi7a52r9_oh29OMhRrd2g4m0YgqusaDu-rH1iTagz_CuBNxjU58uzwGCXFbDR-VpixT7azmqAJa1iH49QkjdWVCCcU1agwvR0vhPIxWFjZM5rm8T3B6U7uLOhzh1skeNZnAKS7L3-OJeHO5DMiTxuOwhL6RMnm1f5vF7zMIjJ-cEn5kKE8gUqNoY4F_0kaf-wnsbG6aGGx9DHTEeWvRtkWzL1CUMkAnvA5ASjupsLzw0tXPSRKHOqWnvenQuRpwxPSX89FfuymtKw_FDFanNypFByEuQN23LaRUHd70BZuCSCfIg9UkD_x1gNE0SjTBBfpTsOkgGNLZ3C8q2n6r6Mtod07OxfA2fTuZyTsnHVh-oSW8KVae3Ky6obpHdfzt2CJ1sV9510gHHVQdZpdxNVvOPSBTQ_91-KlyUbqAGd1mHDIYPnW9CCLWslWIsjKcn3dtZpk25vYn3QjppZ7wKDPq8okJIkw1Rtx5HZ8eFXWoK2RKdFfxniorvNHwAHE3ruPwpq_XgPQZw1aTBMzucqvopq7K9RQkgwMlRYDTFs2bK-FdfsqxELihYyzTrVVWFx3YuY_WSZWYG87fKCo7m7kI30W_bKvWt_30NmrUb2_bQV5HPdOPE-peeaDwi6SjWUT5OElEEWpw16yhBw0vKSBTfk58aTEa1uMmdJMdmwQW3wmkGJji5trbtfpqPWxvc69WHFW_tzRWOkQLXQ2YEKNKj8zhYMA83miq14qb8swva5ho1bcUuB7P94ADgZ3AnS102ty8N9KHZHVkEJrRuOn8xl6X2RX-w0YNbKv2Yv39BNvqWFXB5_ZfAqsoRLk_HEDgjb9KebhxW_UJptUM5gwFgaqNA-nYBtE27IKxCfAtEl-v-a5nrWr9G1LuugsA1s1Zt93qQ19IDI7POAiJqkW7_yI2XvxPscQd-iiWyqE_vuplYpUasIasjueH13__9oMN_-hXVCHMbtZNHOZJTAXION1QnUY684RhZhQurM2ORTeI-z_zNVZmgfU55_0TcsDBVD9zIGyFS7DnHLQqgp4QpLKclwXMXJVa1LIii2-MeQDY3vZhPnb4si6fKAK_PGPaQfEHM_XOBP11VK7rVGAdFKa7iCHfpanNUdT_QAcbp2cQDx70YHAzOaBcKjB2BePidptXfMlN4AiOKFHs9FdQw_ta4Bm5_Lu1yDKrpQCBRVRKo1Nwq3IKj01NRfgonZOFwemXJxVuKa2NWCHdd99MRZEv-FWI05m0xWmPPo7VvUR6JcZXV4ODBQdfi4TLYE9G0GqxM6QhOmxd7p5RzD6Zn-yOf7zYFrbqTUiPX8PbokIC96WGl_cgX_j6cXD7RA7d3ymmA1lF6vdvGTIH7WvNN4XHJZc-5ytKWqWRrwNYFZRNGhRM3F5EXI6RYeVoP8V7eya3dS2CKEpHJwy89a3TMTHIljZ95PJUHyPCOa3YEbCTN8PBqj2-MBcB0J8IgWtO8vGDSd1R8TWlHcPWTwqfxuV22E6aInGTsD3RIAfv1wFzKo9rXxvvNKnTGml7OfwfhBTM6ARnPuYsPcD4Xp7r4kYEveZOlvk0RpUau68GSb6vIzyAuGji6rbJCARcoe918jZVTP6s4vnxcQ0fAI9OxwD1jeg5ew==",
+    "summary": []
+   },
+   {
+    "id": "msg_0ede91c69e4d2825006afd67315a7c87d0bd19c79186949609",
+    "type": "message",
+    "status": "completed",
+    "content": [
+     {
+      "type": "output_text",
+      "annotations": [
+       {
+        "type": "url_citation",
+        "end_index": 381,
+        "start_index": 263,
+        "title": "Descript Features: Record, Edit, Refine, Share, Multiply",
+        "url": "https://www.descript.com/features?trk=article-ssr-frontend-pulse_little-text-block&utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 780,
+        "start_index": 617,
+        "title": "DaVinci Resolve 21.1 Reference Manual",
+        "url": "https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21.1_Reference_Manual.pdf?_v=1788850811000&utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 1100,
+        "start_index": 982,
+        "title": "Descript Features: Record, Edit, Refine, Share, Multiply",
+        "url": "https://www.descript.com/features?trk=article-ssr-frontend-pulse_little-text-block&utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 1435,
+        "start_index": 1272,
+        "title": "DaVinci Resolve 21.1 Reference Manual",
+        "url": "https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21.1_Reference_Manual.pdf?_v=1788850811000&utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 1726,
+        "start_index": 1583,
+        "title": "Descript Studio Sound, New Overdub and Audio Effects",
+        "url": "https://www.descript.com/blog/article/new-in-descript-studio-sound-overdub-model-pro-audio-effects-and-more?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 2037,
+        "start_index": 1902,
+        "title": "DaVinci Resolve – Studio | Blackmagic Design",
+        "url": "https://www.blackmagicdesign.com/products/davinciresolve/studio?sca_ref=10308913.6vjvYcWnAI&utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 2392,
+        "start_index": 2324,
+        "title": "Descript Pricing | Plans for Every Creator, Free to Start",
+        "url": "https://www.descript.com/pricing?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 2663,
+        "start_index": 2528,
+        "title": "DaVinci Resolve – Studio | Blackmagic Design",
+        "url": "https://www.blackmagicdesign.com/products/davinciresolve/studio?sca_ref=10308913.6vjvYcWnAI&utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 2977,
+        "start_index": 2859,
+        "title": "Descript Features: Record, Edit, Refine, Share, Multiply",
+        "url": "https://www.descript.com/features?trk=article-ssr-frontend-pulse_little-text-block&utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 3305,
+        "start_index": 3142,
+        "title": "DaVinci Resolve 21.1 Reference Manual",
+        "url": "https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21.1_Reference_Manual.pdf?_v=1788850811000&utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 3703,
+        "start_index": 3638,
+        "title": "Product Tour: Video Editing & Podcasting Features | Descript",
+        "url": "https://www.descript.com/tour?utm_source=openai"
+       }
+      ],
+      "logprobs": [],
+      "text": "Short answer — they solve different problems:\n\n- Descript = a transcript-first, AI‑powered audio/video editor made for podcasters, creators, and people who want fast edits by editing text (plus features like Overdub voice cloning and Studio Sound noise removal). ([descript.com](https://www.descript.com/features?trk=article-ssr-frontend-pulse_little-text-block&utm_source=openai))  \n- DaVinci Resolve = a full professional NLE (editing) with industry‑leading color grading, VFX (Fusion), and pro audio (Fairlight); it’s for editors, colorists, and post houses who need frame‑accurate control and high-end finishing. ([documents.blackmagicdesign.com](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21.1_Reference_Manual.pdf?_v=1788850811000&utm_source=openai))\n\nQuick comparison (high level)\n- Workflow\n  - Descript: text/transcript-driven editing — cut, rearrange, remove filler by editing text. Great for interview/talking‑head content and quick social clips. ([descript.com](https://www.descript.com/features?trk=article-ssr-frontend-pulse_little-text-block&utm_source=openai))\n  - Resolve: timeline/frame-based editing with dedicated pages for Cut/Edit/Fusion/Color/Fairlight — suited to complex multi‑track timelines, grading, VFX, and mastering. ([documents.blackmagicdesign.com](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21.1_Reference_Manual.pdf?_v=1788850811000&utm_source=openai))\n- AI & helpful features\n  - Descript: Overdub (voice cloning), Studio Sound (one‑click cleanup), auto‑transcripts, auto captions, clip generation. ([descript.com](https://www.descript.com/blog/article/new-in-descript-studio-sound-overdub-model-pro-audio-effects-and-more?utm_source=openai))\n  - Resolve: includes DaVinci Neural Engine (AI assist for things like speed warp, facial recognition, object tracking) — more about enhancement/automation inside a pro tool. ([blackmagicdesign.com](https://www.blackmagicdesign.com/products/davinciresolve/studio?sca_ref=10308913.6vjvYcWnAI&utm_source=openai))\n- Learning curve\n  - Descript: low — non editors can be productive quickly.\n  - Resolve: steeper — professional feature set that takes time to learn.\n- Platform & cost\n  - Descript: freemium with paid plans for higher limits and AI credits; exports and creator features depend on plan. ([descript.com](https://www.descript.com/pricing?utm_source=openai))\n  - Resolve: very capable free version; a paid Studio license unlocks advanced Resolve FX, stereo 3D, AI features and other pro tools. ([blackmagicdesign.com](https://www.blackmagicdesign.com/products/davinciresolve/studio?sca_ref=10308913.6vjvYcWnAI&utm_source=openai))\n- Best fit\n  - Choose Descript if your primary work is podcasts, interview/talking‑head videos, quick edits, captions, repurposing content, or if you want fast edits with minimal editing skills. ([descript.com](https://www.descript.com/features?trk=article-ssr-frontend-pulse_little-text-block&utm_source=openai))\n  - Choose DaVinci Resolve if you need advanced timeline editing, color grading, VFX, or professional audio post‑production and final mastering for broadcast/film. ([documents.blackmagicdesign.com](https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_21.1_Reference_Manual.pdf?_v=1788850811000&utm_source=openai))\n\nPractical note on workflows\n- Many creators use both: do rough cuts, transcript edits, and voice fixes in Descript (fast captions/Overdub/Studio Sound), then export clips or multitrack stems to Resolve (or Premiere/FCP) for detailed color grading, VFX, or long-form finishing. Descript supports export paths for further finishing. ([descript.com](https://www.descript.com/tour?utm_source=openai))\n\nIf you tell me what you make (podcasts? YouTube tutorials? short social clips? narrative films), your platform (Windows/macOS), and your skill level, I’ll recommend a specific workflow and the plan/tools that make the most sense."
+     }
+    ],
+    "role": "assistant"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "in_memory",
+  "reasoning": {
+   "context": "current_turn",
+   "effort": "medium",
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "store": true,
+  "temperature": 1.0,
+  "text": {
+   "format": {
+    "type": "text"
+   },
+   "verbosity": "medium"
+  },
+  "tool_choice": "required",
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "total_tokens": 0
+   },
+   "web_search": {
+    "num_requests": 1
+   }
+  },
+  "tools": [
+   {
+    "type": "web_search",
+    "return_token_budget": "default",
+    "search_content_types": [
+     "text"
+    ],
+    "search_context_size": "medium",
+    "user_location": {
+     "type": "approximate",
+     "city": null,
+     "country": "US",
+     "region": null,
+     "timezone": null
+    }
+   }
+  ],
+  "top_logprobs": 0,
+  "top_p": 1.0,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 9071,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    },
+    "cached_tokens": 3456
+   },
+   "output_tokens": 2387,
+   "output_tokens_details": {
+    "reasoning_tokens": 1536
+   },
+   "total_tokens": 11458
+  },
+  "user": null,
+  "metadata": {}
+ }
+}

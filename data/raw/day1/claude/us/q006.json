@@ -1,0 +1,426 @@
+{
+ "meta": {
+  "run_id": "day1",
+  "question_id": "q006",
+  "engine": "claude",
+  "market": "us",
+  "question": "Can AI edit videos well?",
+  "checked_at": "2026-11-18T08:52:24+00:00",
+  "prompt": "Can AI edit videos well?",
+  "location_setting": "user_location.country=US, tool_choice=any (search required)",
+  "model": "claude-haiku-5-5"
+ },
+ "normalised": {
+  "location_setting": "user_location.country=US, tool_choice=any (search required)",
+  "model": "claude-haiku-5-5",
+  "answer_text": "AI handles some editing tasks well, but it still needs a human for creative decisions. The results depend on the task.\n\n**Where it works well:**\n- **Routine cleanup.** In one test, AI Silence Detection identified pauses between sentences and allowed batch removal, which noticeably tightened pacing. Transcript-based editing is also strong: one tester found that Descript cut editing time from 3-4 hours to 45 minutes per episode on podcasts.\n- **Captions.** A reviewer found that subtitles were generated quickly and were mostly accurate, needing only minor fixes.\n- **Upscaling and enhancement.** Topaz Video AI is often praised here. One source says SD footage can be taken to HD, and 1080p can be pushed to 4K with detail preservation. Another reviewer noted it required minimal fixes.\n- **Reframing.** One tester found that the AI background expansion kept the subject centered without visual artifacts in simple scenes when converting to vertical format.\n\n**Where it falls short:**\n- **Story and structure.** In one review, the AI reduced repetitive tasks, but it did not automatically reshape the narrative or improve story flow.\n- **Generated footage.** Text-to-video has improved, but a ranking of tools says quality still trails the closed models for some open-source options.\n- **Voices.** One reviewer found that the audio quality of Overdub is listenable but noticeably synthetic if you're doing voiceover work.\n\n**Bottom line:** For professional work, the consensus is to use AI to speed up the process rather than replace your judgment. One guide puts it this way: the key is a human quality pass to catch artifacts. Among the tools, Adobe Premiere Pro and DaVinci Resolve are commonly recommended for professionals, and DaVinci Resolve has a strong free tier.\n\nThese sources are mostly vendor-adjacent blogs from 2026, so their rankings may be biased or quickly outdated. If you tell me what kind of videos you edit (talking-head, social clips, cinematic, etc.), I can narrow down which tools fit.",
+  "citations": [
+   {
+    "url": "https://manus.im/blog/best-ai-video-editing-software",
+    "title": "10 Best AI Video Editing Software in 2026",
+    "domain": "manus.im"
+   },
+   {
+    "url": "https://www.ai-tools-hq.com/blog/best-ai-video-editing-tools-2026/",
+    "title": "Best AI Video Editing Tools in 2026 (Tested & Ranked)",
+    "domain": "ai-tools-hq.com"
+   },
+   {
+    "url": "https://pixflow.net/blog/ai-video-tools-in-2026/",
+    "title": "AI Video Tools in 2026: The Complete Creator's Guide to AI-Powered Editing",
+    "domain": "pixflow.net"
+   },
+   {
+    "url": "https://alphacorp.ai/blog/7-best-ai-video-editing-tools-in-2026-ranked",
+    "title": "7 Best AI Video Editing Tools in 2026, Ranked",
+    "domain": "alphacorp.ai"
+   },
+   {
+    "url": "https://videodubber.ai/blogs/best-ai-video-editing-tools/",
+    "title": "Best AI Video Editing Tools in 2026: Ranked & Compared",
+    "domain": "videodubber.ai"
+   }
+  ],
+  "sources_consulted": [
+   {
+    "url": "https://www.forasoft.com/blog/article/ai-powered-video-editing-solutions",
+    "title": "Best AI Video Editing Tools in 2026: Build or Buy - Fora Soft",
+    "domain": "forasoft.com"
+   },
+   {
+    "url": "https://manus.im/blog/best-ai-video-editing-software",
+    "title": "10 Best AI Video Editing Software in 2026",
+    "domain": "manus.im"
+   },
+   {
+    "url": "https://massive.io/gear-guides/the-best-ai-video-editor/",
+    "title": "What's The Best AI Video Editor? We Test 10 Popular Tools - MASV™",
+    "domain": "massive.io"
+   },
+   {
+    "url": "https://videodubber.ai/blogs/best-ai-video-editing-tools/",
+    "title": "Best AI Video Editing Tools in 2026: Ranked & Compared",
+    "domain": "videodubber.ai"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Fotor",
+    "title": "Fotor",
+    "domain": "en.wikipedia.org"
+   },
+   {
+    "url": "https://pixflow.net/blog/ai-video-tools-in-2026/",
+    "title": "AI Video Tools in 2026: The Complete Creator's Guide to AI-Powered Editing",
+    "domain": "pixflow.net"
+   },
+   {
+    "url": "https://www.lumeflow.ai/ai-tools/best-ai-video-editing-tools/",
+    "title": "Best AI Video Editing Tools 2026: Tested & Ranked",
+    "domain": "lumeflow.ai"
+   },
+   {
+    "url": "https://www.ai-tools-hq.com/blog/best-ai-video-editing-tools-2026/",
+    "title": "Best AI Video Editing Tools in 2026 (Tested & Ranked)",
+    "domain": "ai-tools-hq.com"
+   },
+   {
+    "url": "https://alphacorp.ai/blog/7-best-ai-video-editing-tools-in-2026-ranked",
+    "title": "7 Best AI Video Editing Tools in 2026, Ranked",
+    "domain": "alphacorp.ai"
+   },
+   {
+    "url": "https://storyflow.so/blog/best-ai-tools-video-editors-2026",
+    "title": "The 12 Best AI Tools for Video Editors in 2026 (Tested for Indie, Branded, and Agency Work)",
+    "domain": "storyflow.so"
+   }
+  ],
+  "web_search_used": true
+ },
+ "score": {
+  "mentioned": false,
+  "cited": false,
+  "google_position": null,
+  "first_mention_rank": null,
+  "competitors": [
+   "Adobe Premiere",
+   "DaVinci Resolve",
+   "Descript"
+  ],
+  "competitors_in_order": [
+   "Descript",
+   "Adobe Premiere",
+   "DaVinci Resolve"
+  ],
+  "competitor_domains": [],
+  "cited_domains": [
+   "ai-tools-hq.com",
+   "alphacorp.ai",
+   "manus.im",
+   "pixflow.net",
+   "videodubber.ai"
+  ],
+  "answer_box_present": false,
+  "answer_box_domain": null,
+  "aio_present": false,
+  "aio_source_domains": [],
+  "score": 0
+ },
+ "response": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011ChA7JxBtMsa86HD4L4H2h",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "server_tool_use",
+    "id": "srvtoolu_01EXjXMBR3T2cfZGFw5LJsKf",
+    "name": "web_search",
+    "input": {
+     "query": "AI video editing tools quality 2026"
+    }
+   },
+   {
+    "type": "web_search_tool_result",
+    "tool_use_id": "srvtoolu_01EXjXMBR3T2cfZGFw5LJsKf",
+    "content": [
+     {
+      "type": "web_search_result",
+      "title": "Best AI Video Editing Tools in 2026: Build or Buy - Fora Soft",
+      "url": "https://www.forasoft.com/blog/article/ai-powered-video-editing-solutions",
+      "encrypted_content": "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",
+      "page_age": "39 days ago"
+     },
+     {
+      "type": "web_search_result",
+      "title": "10 Best AI Video Editing Software in 2026",
+      "url": "https://manus.im/blog/best-ai-video-editing-software",
+      "encrypted_content": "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",
+      "page_age": "257 days ago"
+     },
+     {
+      "type": "web_search_result",
+      "title": "What's The Best AI Video Editor? We Test 10 Popular Tools - MASV™",
+      "url": "https://massive.io/gear-guides/the-best-ai-video-editor/",
+      "encrypted_content": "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",
+      "page_age": "165 days ago"
+     },
+     {
+      "type": "web_search_result",
+      "title": "Best AI Video Editing Tools in 2026: Ranked & Compared",
+      "url": "https://videodubber.ai/blogs/best-ai-video-editing-tools/",
+      "encrypted_content": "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",
+      "page_age": "14 days ago"
+     },
+     {
+      "type": "web_search_result",
+      "title": "Fotor",
+      "url": "https://en.wikipedia.org/wiki/Fotor",
+      "encrypted_content": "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",
+      "page_age": null
+     },
+     {
+      "type": "web_search_result",
+      "title": "AI Video Tools in 2026: The Complete Creator's Guide to AI-Powered Editing",
+      "url": "https://pixflow.net/blog/ai-video-tools-in-2026/",
+      "encrypted_content": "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",
+      "page_age": "113 days ago"
+     },
+     {
+      "type": "web_search_result",
+      "title": "Best AI Video Editing Tools 2026: Tested & Ranked",
+      "url": "https://www.lumeflow.ai/ai-tools/best-ai-video-editing-tools/",
+      "encrypted_content": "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",
+      "page_age": "142 days ago"
+     },
+     {
+      "type": "web_search_result",
+      "title": "Best AI Video Editing Tools in 2026 (Tested & Ranked)",
+      "url": "https://www.ai-tools-hq.com/blog/best-ai-video-editing-tools-2026/",
+      "encrypted_content": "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",
+      "page_age": "211 days ago"
+     },
+     {
+      "type": "web_search_result",
+      "title": "7 Best AI Video Editing Tools in 2026, Ranked",
+      "url": "https://alphacorp.ai/blog/7-best-ai-video-editing-tools-in-2026-ranked",
+      "encrypted_content": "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",
+      "page_age": "96 days ago"
+     },
+     {
+      "type": "web_search_result",
+      "title": "The 12 Best AI Tools for Video Editors in 2026 (Tested for Indie, Branded, and Agency Work)",
+      "url": "https://storyflow.so/blog/best-ai-tools-video-editors-2026",
+      "encrypted_content": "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",
+      "page_age": "153 days ago"
+     }
+    ],
+    "caller": {
+     "type": "direct"
+    }
+   },
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQSgggKEAgTGAI4AUIIdGhpbmtpbmcSDMl0gZM8lAao1ZEx1hoMeedLLBnAWaqirvV2IjC0C/WIrYVc5K7XKZnp35302/wGyqowmEdwgNMr3I6Yyr5PpiDVcQmzIbI4bSUg/4Qqnwc3pMcQhrJP0PIGEehISHg+41iVBY9Ex86nvBee+tpDstuqEbQjq2K2DTp6oond7WTszdB7kK1bk4rxv+14KkOphYJdIsrs95ffZpuJUDxFIBDji9kapGuNYrznZ0DmpTrndeHbBNsOVb9djnCTqlDpeAIdjJCf7qMCA42QW9Bybr11k9MIUe90Z1hBk30uXf+YFCcxqbJMs4uyHe/VTs676tt7IujAHZVJJl/Tqct2qBsKCfBhC2VXlvVsAF9bzaUrXVUaB1AQCFs/UmdjuqWNvzW0wmes5gHpIrYbfpNR2K6WUTs2tmMWygHcVK+jQSrHHNUgjNr5ylWlXsi57TTmaEgcZUQBnensjLDhzS+j4WV1rCkFzaa/UFzN89HrAEPFksIVDW2+XnHp1IczJYZbKUqSz3uu8HmGb53DCdQLKicOw0Td3F0qtjJ1DWWowfQNpNUo/M8JwfZ8L1r7fmlKyefP1Lq8bE3iMb+sgP+dPW54cPmMGICqzdMl39VDi7x1jlO4zkOxUIRe9jm0XBzMyzHLIn6ZcGQNbIgbg684NjFBiB2WoteH6Mm280oLUzZTDbnbtyDu1MUlvsdu+SMbmfsFujTyJH36nA6JpE9vTDMGE+bx+nFcrlLOvPLnLG8LtnQsI0zttd5bSH6msAabmUfXkGkXgZimGgJDCXnm4K4wNTHC8+VUXmh+l2P1WOdRKWXEBC8XuKNg1YINkrF8qQM28uJGbe6xkLvJLh0sPnCbnHcyrPgmgs9VTuTX/b8CNxVB3J5LPZ9cayF4+kGFPRo/1FwpEBBnzi5jQOdcp3pzOoRT+lU7mYFpwccI4xM8kAjqgs7zB/hvDHrd/3DzA3YSnLxyj4f7xaMkAeITc91YoIT/OhhTPJSfZEH+SVZxS1V8UNixJB0zciJk9TTRMpOD0KoLGbngpFuZ7BKfGKfAA6MZl2qtqdLClNHIzkHuSAl3NCFRdcjjD6EXU4HCLFyZ02OmvH/jyXthHOJ4nSWdrMJA29vn6OAUXtT6Uvh3UV43hYPeG0bSnaN75G0dq3nhvM+khKm1TZRTtKxRfjASK6Uf38+3qHLq6PGfXcnKXx6fSco3GWbfmtLamwQJ1lGYmvD+91FgQ01lVLzHqAj64n2K7UHHa+Co0Mbj9S12Adr54/c/TLAJMK6lleqEM/s77DGT+wC5lqI4u5Pqua1x+fJK+ZDIaDj2gJQux+aYsmeyHCqqYef4rH8MoiIYAQ=="
+   },
+   {
+    "type": "text",
+    "text": "AI handles some editing tasks well, but it still needs a human for creative decisions. The results depend on the task.\n\n**Where it works well:**\n- **Routine cleanup.** In one test, "
+   },
+   {
+    "citations": [
+     {
+      "type": "web_search_result_location",
+      "cited_text": "### Filmora AI\nAI Silence Detection identified pauses between sentences and allowed batch removal, which noticeably tightened pacing without manually ...",
+      "url": "https://manus.im/blog/best-ai-video-editing-software",
+      "title": "10 Best AI Video Editing Software in 2026",
+      "encrypted_index": "EpABCioIFRgCIiRiMjZiZmU3NS1iZTU5LTQxZDctYTE0Yi1lNDNhMzAwNWM2MTkSDOe2GCKqZ18no+xnHxoMYxb5GQAZwtPrMo5mIjAeK02vVWnVE+yNxgk5/+bQLZabPfj460MuFBZXu0ngDqKuRH13l6g4Q7GHvg/o648qFClgMoIYm0WuSLJDFo0LZqecyMkQGAQ="
+     }
+    ],
+    "type": "text",
+    "text": "AI Silence Detection identified pauses between sentences and allowed batch removal, which noticeably tightened pacing"
+   },
+   {
+    "type": "text",
+    "text": ". Transcript-based editing is also strong: one tester found that "
+   },
+   {
+    "citations": [
+     {
+      "type": "web_search_result_location",
+      "cited_text": "# Best AI Video Editing Tools in 2026 (Tested & Ranked)\n## Quick Reference Table\n| Tool | Best For | Starting Price | Core Strength |\n\n| Descript | Po...",
+      "url": "https://www.ai-tools-hq.com/blog/best-ai-video-editing-tools-2026/",
+      "title": "Best AI Video Editing Tools in 2026 (Tested & Ranked)",
+      "encrypted_index": "Eo8BCioIFRgCIiRiMjZiZmU3NS1iZTU5LTQxZDctYTE0Yi1lNDNhMzAwNWM2MTkSDDFBD7lGWnewHQgYthoMJtP6XmGtr7AJpQEXIjByWzkcKlhQOLO3fBycUn5UKe7W/4SBdbMm/jfcai6MY4oaJq0XBrwXr4Pf3gI29L4qE3ZBA5f0FRm168JJBvvspjIdZ8QYBA=="
+     }
+    ],
+    "type": "text",
+    "text": "Descript cut editing time from 3-4 hours to 45 minutes per episode"
+   },
+   {
+    "type": "text",
+    "text": " on podcasts.\n- **Captions.** A reviewer found that "
+   },
+   {
+    "citations": [
+     {
+      "type": "web_search_result_location",
+      "cited_text": "**Subtitles were generated quickly and were mostly accurate**, with minor corrections needed. ",
+      "url": "https://manus.im/blog/best-ai-video-editing-software",
+      "title": "10 Best AI Video Editing Software in 2026",
+      "encrypted_index": "Eo8BCioIFRgCIiRiMjZiZmU3NS1iZTU5LTQxZDctYTE0Yi1lNDNhMzAwNWM2MTkSDJjP1FnJvuEhmVwwGxoMSqz/SjhnLODGJOrLIjC22I32066EoMuo7d4Eak8qYRsEkqvygmhxS+ySvt3PbiltwnEIO5vLQYsIXIFK+EIqE7a/eXtIlJhiYtTRYt/uaQ3dv7AYBA=="
+     }
+    ],
+    "type": "text",
+    "text": "subtitles were generated quickly and were mostly accurate"
+   },
+   {
+    "type": "text",
+    "text": ", needing only minor fixes.\n- **Upscaling and enhancement.** Topaz Video AI is often praised here. One source says "
+   },
+   {
+    "citations": [
+     {
+      "type": "web_search_result_location",
+      "cited_text": "The AI upscaling is genuinely impressive: SD footage can be taken to HD, and 1080p can be pushed to 4K with detail preservation that competing tools c...",
+      "url": "https://pixflow.net/blog/ai-video-tools-in-2026/",
+      "title": "AI Video Tools in 2026: The Complete Creator's Guide to AI-Powered Editing",
+      "encrypted_index": "Eo8BCioIFRgCIiRiMjZiZmU3NS1iZTU5LTQxZDctYTE0Yi1lNDNhMzAwNWM2MTkSDNm+sKzD5apq3pbJsBoMiJDrHeBCloMIPk1yIjAcqYXBZWpSzC3pLCPCftcGO4+8OF6CVlk/x+IXmsVolBN0oXifg1YHPqVgVjJK/nsqE3NDpIJPgd27ZmzCoSqL/zthmM8YBA=="
+     }
+    ],
+    "type": "text",
+    "text": "SD footage can be taken to HD, and 1080p can be pushed to 4K with detail preservation"
+   },
+   {
+    "type": "text",
+    "text": ". Another reviewer noted it "
+   },
+   {
+    "citations": [
+     {
+      "type": "web_search_result_location",
+      "cited_text": "Descript, Captions.app, and Topaz Video AI required minimal fixes. ",
+      "url": "https://www.ai-tools-hq.com/blog/best-ai-video-editing-tools-2026/",
+      "title": "Best AI Video Editing Tools in 2026 (Tested & Ranked)",
+      "encrypted_index": "Eo8BCioIFRgCIiRiMjZiZmU3NS1iZTU5LTQxZDctYTE0Yi1lNDNhMzAwNWM2MTkSDJijJN9Y/zfcuJl+9xoMoe2yUp+aWirnmmCqIjDYPWa7BPRNNB8FryNfY4y9sKuBsIQWaW+GOWSLGTSq8CQx2zyupQe/yWhgU1rBqfsqE9MgvWYhGSkkQ1VioOLjyyyyeMwYBA=="
+     }
+    ],
+    "type": "text",
+    "text": "required minimal fixes"
+   },
+   {
+    "type": "text",
+    "text": ".\n- **Reframing.** One tester found that "
+   },
+   {
+    "citations": [
+     {
+      "type": "web_search_result_location",
+      "cited_text": "Converting the clip to vertical format was straightforward, and the AI background expansion kept the subject centered without visual artifacts in simp...",
+      "url": "https://manus.im/blog/best-ai-video-editing-software",
+      "title": "10 Best AI Video Editing Software in 2026",
+      "encrypted_index": "Eo8BCioIFRgCIiRiMjZiZmU3NS1iZTU5LTQxZDctYTE0Yi1lNDNhMzAwNWM2MTkSDECBz09XdRNrPVOt0hoMfz28tLRewxfhPcDFIjCkadQvPz/oPgueldeR4K3v9x/DBGV7A0fcwSTK1hGj6tReaxvnrTGBiPMFi3c26e4qE4O6pzOqk7h9yoKRTkOEb1M6JnwYBA=="
+     }
+    ],
+    "type": "text",
+    "text": "the AI background expansion kept the subject centered without visual artifacts in simple scenes"
+   },
+   {
+    "type": "text",
+    "text": " when converting to vertical format.\n\n**Where it falls short:**\n- **Story and structure.** In one review, the AI "
+   },
+   {
+    "citations": [
+     {
+      "type": "web_search_result_location",
+      "cited_text": "The AI reduced repetitive tasks, but it did not automatically reshape the narrative or improve story flow.",
+      "url": "https://manus.im/blog/best-ai-video-editing-software",
+      "title": "10 Best AI Video Editing Software in 2026",
+      "encrypted_index": "EpABCioIFRgCIiRiMjZiZmU3NS1iZTU5LTQxZDctYTE0Yi1lNDNhMzAwNWM2MTkSDPl7GXsOE0l5WL8ByhoMO+dVBDSw5poAvdVyIjDrfJfp4KpQXA0OiIBmGvaiqyYW+36THkpIcypk2Vkn/DSj7WNk24OtvidHbKkSj14qFGevePEGGXPBqK53ENhhs3ty1Zx+GAQ="
+     }
+    ],
+    "type": "text",
+    "text": "reduced repetitive tasks, but it did not automatically reshape the narrative or improve story flow."
+   },
+   {
+    "type": "text",
+    "text": "\n- **Generated footage.** Text-to-video has improved, but a ranking of tools says "
+   },
+   {
+    "citations": [
+     {
+      "type": "web_search_result_location",
+      "cited_text": "Quality still trails the closed models.\n\n",
+      "url": "https://alphacorp.ai/blog/7-best-ai-video-editing-tools-in-2026-ranked",
+      "title": "7 Best AI Video Editing Tools in 2026, Ranked",
+      "encrypted_index": "Eo8BCioIFRgCIiRiMjZiZmU3NS1iZTU5LTQxZDctYTE0Yi1lNDNhMzAwNWM2MTkSDOHSGNo3K/2dt3Q5yxoMn2hX7v+HGzEvU0MUIjBU8V5qIUWecFHzfmVcq8czK6b2hs86GgANXDld5Fe9zIlEJua09qrtzyPV+mOcNGgqE3YDPne4n7k9yvZawFwUCCr1MxIYBA=="
+     }
+    ],
+    "type": "text",
+    "text": "quality still trails the closed models"
+   },
+   {
+    "type": "text",
+    "text": " for some open-source options.\n- **Voices.** One reviewer found that "
+   },
+   {
+    "citations": [
+     {
+      "type": "web_search_result_location",
+      "cited_text": "The audio quality of Overdub is listenable but noticeably synthetic if you’re doing voiceover work; it’s better for patching mistakes than creating ne...",
+      "url": "https://www.ai-tools-hq.com/blog/best-ai-video-editing-tools-2026/",
+      "title": "Best AI Video Editing Tools in 2026 (Tested & Ranked)",
+      "encrypted_index": "Eo8BCioIFRgCIiRiMjZiZmU3NS1iZTU5LTQxZDctYTE0Yi1lNDNhMzAwNWM2MTkSDN44yAEAXnpz4s55fBoMFLRF1CxRqw9xKiJeIjDrAl1yHiT2f++gm3c0ajg92G/+9lBTg5WwmZheqwSURIJ6V8cj51oD5BKRrajDtwwqE9pXV5uU0hWFswck1s2GK/nTVkkYBA=="
+     }
+    ],
+    "type": "text",
+    "text": "the audio quality of Overdub is listenable but noticeably synthetic if you're doing voiceover work"
+   },
+   {
+    "type": "text",
+    "text": ".\n\n**Bottom line:** For professional work, the consensus is to use AI to speed up the process rather than replace your judgment. One guide puts it this way: "
+   },
+   {
+    "citations": [
+     {
+      "type": "web_search_result_location",
+      "cited_text": "The key is a human quality pass to catch artifacts — AI accelerates professional editing rather than replacing professional judgment.",
+      "url": "https://videodubber.ai/blogs/best-ai-video-editing-tools/",
+      "title": "Best AI Video Editing Tools in 2026: Ranked & Compared",
+      "encrypted_index": "EpABCioIFRgCIiRiMjZiZmU3NS1iZTU5LTQxZDctYTE0Yi1lNDNhMzAwNWM2MTkSDEskNF3HEHxTrGzjEhoMhD9QgYzaXFI0dA8xIjBQ20OnKNccx6bv97SsRNx/WNKoAWoKmHXp3MOqZ35jHlvdkUvlrFY5j7j2gC2ZsBEqFMY1sNv/g2sxF645G2sJ2LeOTU/OGAQ="
+     }
+    ],
+    "type": "text",
+    "text": "the key is a human quality pass to catch artifacts"
+   },
+   {
+    "type": "text",
+    "text": ". Among the tools, Adobe Premiere Pro and DaVinci Resolve are commonly recommended for professionals, and DaVinci Resolve has a strong free tier.\n\nThese sources are mostly vendor-adjacent blogs from 2026, so their rankings may be biased or quickly outdated. If you tell me what kind of videos you edit (talking-head, social clips, cinematic, etc.), I can narrow down which tools fit."
+   }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 15043,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 1065,
+   "output_tokens_details": {
+    "thinking_tokens": 142
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard",
+   "server_tool_use": {
+    "web_search_requests": 1,
+    "web_fetch_requests": 0
+   }
+  },
+  "diagnostics": null
+ }
+}

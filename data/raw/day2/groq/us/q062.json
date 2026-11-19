@@ -1,0 +1,77 @@
+{
+ "meta": {
+  "run_id": "day2",
+  "question_id": "q062",
+  "engine": "groq",
+  "market": "us",
+  "question": "What is the best free auto caption generator?",
+  "checked_at": "2026-11-19T03:45:56+00:00",
+  "prompt": "What is the best free auto caption generator?",
+  "location_setting": "none (no web access; model knowledge only; max_tokens=800)",
+  "model": "qwen/qwen3.8-27b"
+ },
+ "normalised": {
+  "location_setting": "none (no web access; model knowledge only; max_tokens=800)",
+  "model": "qwen/qwen3.8-27b",
+  "answer_text": "There is no single \"best\" free auto-caption generator because the right choice depends heavily on your specific needs (e.g., editing video, adding subtitles to a website, or working with audio files). However, here are the top contenders for 2024, categorized by use case:\n\n### 🏆 **Top All-Around: CapCut**\n- **Best for:** Social media creators (TikTok, Instagram, YouTube Shorts).\n- **Why it’s great:**\n  - Extremely accurate auto-captions with 7 languages.\n  - Customizable fonts, colors, animations, and templates.\n  - Free desktop and mobile apps with no watermarks on exports (as long as you use free assets).\n  - Easy to synchronize captions with on-screen text.\n- **Limitation:** Best suited for short-form video. Not ideal for long-form podcasts or lectures.\n\n### 🎬 **Best for Desktop Video Editing: Shotcut / Kdenlive / DaVinci Resolve**\n- **Shotcut & Kdenlive** (Fully free, open-source):\n  - Both support subtitle file creation (.srt).\n  - You can add audio, generate captions manually or via third-party plugins (like Whisper), and burn them in.\n  - No watermarks, no subscriptions.\n- **DaVinci Resolve** (Free version):\n  - Professional-grade editor.\n  - Newer versions include **auto-transcription** using AI (may require sign-up and have unlimited clips? Check current policy, as free tier limits apply to new features).\n  - Steeper learning curve.\n\n### 📁 **Best for File-Based Subtitles (SRT/VTT): Capso / Claude.ai (with Whisper)**\n- **Capso** (Web-based):\n  - Free tier allows limited minutes per month.\n  - Great for generating .srt or .vtt files to upload to YouTube, Vimeo, or your website.\n- **Using OpenAI Whisper Locally** (Truly free & private):\n  - If you’re tech-savvy, you can run **Whisper** (OpenAI’s open-source model) locally via:\n    - **whisper-cpp** (C++ implementation, fast on CPU).\n    - **Buzz** (GUI app that uses Whisper – **highly recommended**).\n    - **MacWhisper** (for Mac).\n  - **Buzz** is particularly user-friendly: drag-and-drop audio/video, choose language, get .srt files for free.\n\n### 🌐 **Best for Web/Accessibility: YouTube Auto-Subtitles**\n- **How it works:**\n  - Upload your video to YouTube (set to \"Unlisted\" if private).\n  - YouTube generates auto-captions.\n  - Go to YouTube Studio → Subtitles → Delete unwanted words → Download .srt file.\n- **Pros:** Free, decent accuracy, easy to edit.\n- **Cons:** Requires uploading to YouTube; limited styling control.\n\n### 📱 **Best Mobile-Only: InShot / Canva**\n- **InShot:** Simple interface, auto-captions for short clips, free with ads (watermark removable).\n- **Canva:** Has an \"Auto Captions\" feature in its video editor (free tier has limited minutes). Good for quick social media posts.\n\n---\n\n### ✅ **Recommendation Summary**\n\n| Use Case | Best Free Tool |\n|----------|----------------|\n| **Short-form video (TikTok/Reels)** | **CapCut** |\n| **Long-form video (YouTube)** | **Buzz** (Whisper GUI) + Any video editor |\n| **Tech-savvy / Privacy-focused** | **Buzz** or **whisper-cpp** (",
+  "citations": [],
+  "web_search_used": false,
+  "truncated": true
+ },
+ "score": {
+  "mentioned": false,
+  "cited": false,
+  "google_position": null,
+  "first_mention_rank": null,
+  "competitors": [
+   "Canva",
+   "CapCut",
+   "DaVinci Resolve"
+  ],
+  "competitors_in_order": [
+   "CapCut",
+   "DaVinci Resolve",
+   "Canva"
+  ],
+  "competitor_domains": [],
+  "cited_domains": [],
+  "answer_box_present": false,
+  "answer_box_domain": null,
+  "aio_present": false,
+  "aio_source_domains": [],
+  "score": 0
+ },
+ "response": {
+  "id": "chatcmpl-ae3b6acc-8a9c-4bd6-b5cf-0e16296f7cdb",
+  "object": "chat.completion",
+  "created": 1795059959,
+  "model": "qwen/qwen3.8-27b",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "There is no single \"best\" free auto-caption generator because the right choice depends heavily on your specific needs (e.g., editing video, adding subtitles to a website, or working with audio files). However, here are the top contenders for 2024, categorized by use case:\n\n### 🏆 **Top All-Around: CapCut**\n- **Best for:** Social media creators (TikTok, Instagram, YouTube Shorts).\n- **Why it’s great:**\n  - Extremely accurate auto-captions with 7 languages.\n  - Customizable fonts, colors, animations, and templates.\n  - Free desktop and mobile apps with no watermarks on exports (as long as you use free assets).\n  - Easy to synchronize captions with on-screen text.\n- **Limitation:** Best suited for short-form video. Not ideal for long-form podcasts or lectures.\n\n### 🎬 **Best for Desktop Video Editing: Shotcut / Kdenlive / DaVinci Resolve**\n- **Shotcut & Kdenlive** (Fully free, open-source):\n  - Both support subtitle file creation (.srt).\n  - You can add audio, generate captions manually or via third-party plugins (like Whisper), and burn them in.\n  - No watermarks, no subscriptions.\n- **DaVinci Resolve** (Free version):\n  - Professional-grade editor.\n  - Newer versions include **auto-transcription** using AI (may require sign-up and have unlimited clips? Check current policy, as free tier limits apply to new features).\n  - Steeper learning curve.\n\n### 📁 **Best for File-Based Subtitles (SRT/VTT): Capso / Claude.ai (with Whisper)**\n- **Capso** (Web-based):\n  - Free tier allows limited minutes per month.\n  - Great for generating .srt or .vtt files to upload to YouTube, Vimeo, or your website.\n- **Using OpenAI Whisper Locally** (Truly free & private):\n  - If you’re tech-savvy, you can run **Whisper** (OpenAI’s open-source model) locally via:\n    - **whisper-cpp** (C++ implementation, fast on CPU).\n    - **Buzz** (GUI app that uses Whisper – **highly recommended**).\n    - **MacWhisper** (for Mac).\n  - **Buzz** is particularly user-friendly: drag-and-drop audio/video, choose language, get .srt files for free.\n\n### 🌐 **Best for Web/Accessibility: YouTube Auto-Subtitles**\n- **How it works:**\n  - Upload your video to YouTube (set to \"Unlisted\" if private).\n  - YouTube generates auto-captions.\n  - Go to YouTube Studio → Subtitles → Delete unwanted words → Download .srt file.\n- **Pros:** Free, decent accuracy, easy to edit.\n- **Cons:** Requires uploading to YouTube; limited styling control.\n\n### 📱 **Best Mobile-Only: InShot / Canva**\n- **InShot:** Simple interface, auto-captions for short clips, free with ads (watermark removable).\n- **Canva:** Has an \"Auto Captions\" feature in its video editor (free tier has limited minutes). Good for quick social media posts.\n\n---\n\n### ✅ **Recommendation Summary**\n\n| Use Case | Best Free Tool |\n|----------|----------------|\n| **Short-form video (TikTok/Reels)** | **CapCut** |\n| **Long-form video (YouTube)** | **Buzz** (Whisper GUI) + Any video editor |\n| **Tech-savvy / Privacy-focused** | **Buzz** or **whisper-cpp** ("
+    },
+    "logprobs": null,
+    "finish_reason": "length"
+   }
+  ],
+  "usage": {
+   "queue_time": 0.165032624,
+   "prompt_tokens": 21,
+   "prompt_time": 0.001979971,
+   "completion_tokens": 800,
+   "completion_time": 1.7504005569999999,
+   "total_tokens": 821,
+   "total_time": 1.752380528
+  },
+  "usage_breakdown": null,
+  "system_fingerprint": "fp_c17bd6bdd1",
+  "x_groq": {
+   "id": "req_01m7ryjg7vebw8zd4jjsr68v2d",
+   "seed": 447434110
+  },
+  "service_tier": "on_demand"
+ }
+}

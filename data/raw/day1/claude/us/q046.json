@@ -1,0 +1,315 @@
+{
+ "meta": {
+  "run_id": "day1",
+  "question_id": "q046",
+  "engine": "claude",
+  "market": "us",
+  "question": "Does YouTube detect AI scripts?",
+  "checked_at": "2026-11-18T08:53:44+00:00",
+  "prompt": "Does YouTube detect AI scripts?",
+  "location_setting": "user_location.country=US, tool_choice=any (search required)",
+  "model": "claude-haiku-5-5"
+ },
+ "normalised": {
+  "location_setting": "user_location.country=US, tool_choice=any (search required)",
+  "model": "claude-haiku-5-5",
+  "answer_text": "Not as far as I can find. YouTube's detection targets the audio and video, not the text. I found no source saying it analyzes scripts.\n\nYouTube's official blog says it began using new internal signals to help identify AI-generated content in May 2026. Those signals are aimed at realistic visuals. If a creator doesn't disclose AI use but the systems find significant photorealistic AI use, the video gets a label automatically. Detection can also rely on C2PA metadata, which records how a file was produced.\n\nScripts themselves fall outside the rules. One guide notes that YouTube's policy covers audio and visual content, not the writing process. Scripts written by ChatGPT, Claude, or any AI tool don't require disclosure. Another says that script generation is among the uses that do not require disclosure.\n\nSome third-party guides say YouTube is building systems that could flag AI-written content, but I couldn't confirm that in YouTube's own materials. The official blog and Help Center describe detection of AI-generated audio and video only.",
+  "citations": [
+   {
+    "url": "https://blog.youtube/news-and-events/improving-ai-labels-viewers-creators/",
+    "title": "Improving AI labels for viewers and creators - YouTube Blog",
+    "domain": "blog.youtube"
+   },
+   {
+    "url": "https://undetectr.com/blog/does-youtube-allow-ai-generated-content",
+    "title": "Does YouTube Allow AI-Generated Content? The 2026 Rules — Undetectr",
+    "domain": "undetectr.com"
+   },
+   {
+    "url": "https://eliro.pro/blog/youtube-ai-content-policy-faceless-creators-2026",
+    "title": "YouTube AI Policy 2026: Faceless Creator Compliance Guide",
+    "domain": "eliro.pro"
+   },
+   {
+    "url": "https://strategyworks.in/youtube-ai-disclosure-rules-explained/",
+    "title": "YouTube AI Disclosure Rules Explained (2026)",
+    "domain": "strategyworks.in"
+   }
+  ],
+  "sources_consulted": [
+   {
+    "url": "https://rollingout.com/2026/05/27/youtube-cracks-down-with-1-new-rule/",
+    "title": "YouTube cracks down with 1 new rule for hidden AI clips",
+    "domain": "rollingout.com"
+   },
+   {
+    "url": "https://blog.youtube/news-and-events/improving-ai-labels-viewers-creators/",
+    "title": "Improving AI labels for viewers and creators - YouTube Blog",
+    "domain": "blog.youtube"
+   },
+   {
+    "url": "https://strategyworks.in/youtube-ai-disclosure-rules-explained/",
+    "title": "YouTube AI Disclosure Rules Explained (2026)",
+    "domain": "strategyworks.in"
+   },
+   {
+    "url": "https://eliro.pro/blog/youtube-ai-content-policy-faceless-creators-2026",
+    "title": "YouTube AI Policy 2026: Faceless Creator Compliance Guide",
+    "domain": "eliro.pro"
+   },
+   {
+    "url": "https://vidrush.ai/blog/youtube-policy-on-ai-content",
+    "title": "YouTube Policy on AI Content Explained for 2026 Monetization",
+    "domain": "vidrush.ai"
+   },
+   {
+    "url": "https://injoys.com/en/articles/youtube-2026-ai-content-disclosure-label-guide",
+    "title": "YouTube 2026 AI Disclosure Rules and How to Check Labels - Injoys",
+    "domain": "injoys.com"
+   },
+   {
+    "url": "https://ytzolo.com/blog/youtube-ai-generated-content-disclosure-policy-2026/",
+    "title": "YouTube AI Generated Content Disclosure Policy 2026 Proven",
+    "domain": "ytzolo.com"
+   },
+   {
+    "url": "https://ytzolo.com/blog/youtube-policy-on-ai-generated-content-disclosure-2026/",
+    "title": "youtube policy on ai generated content disclosure 2026: avoid penalties, boost trust",
+    "domain": "ytzolo.com"
+   },
+   {
+    "url": "https://undetectr.com/blog/does-youtube-allow-ai-generated-content",
+    "title": "Does YouTube Allow AI-Generated Content? The 2026 Rules — Undetectr",
+    "domain": "undetectr.com"
+   }
+  ],
+  "web_search_used": true
+ },
+ "score": {
+  "mentioned": false,
+  "cited": false,
+  "google_position": null,
+  "first_mention_rank": null,
+  "competitors": [],
+  "competitors_in_order": [],
+  "competitor_domains": [],
+  "cited_domains": [
+   "blog.youtube",
+   "eliro.pro",
+   "strategyworks.in",
+   "undetectr.com"
+  ],
+  "answer_box_present": false,
+  "answer_box_domain": null,
+  "aio_present": false,
+  "aio_source_domains": [],
+  "score": 0
+ },
+ "response": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011ChA7QrLKbjNvzBrhXDepg",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "server_tool_use",
+    "id": "srvtoolu_01Dyqbw96Aip2R5f4Uq4JBpr",
+    "name": "web_search",
+    "input": {
+     "query": "YouTube detect AI-generated scripts policy 2026"
+    }
+   },
+   {
+    "type": "web_search_tool_result",
+    "tool_use_id": "srvtoolu_01Dyqbw96Aip2R5f4Uq4JBpr",
+    "content": [
+     {
+      "type": "web_search_result",
+      "title": "YouTube cracks down with 1 new rule for hidden AI clips",
+      "url": "https://rollingout.com/2026/05/27/youtube-cracks-down-with-1-new-rule/",
+      "encrypted_content": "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",
+      "page_age": "174 days ago"
+     },
+     {
+      "type": "web_search_result",
+      "title": "Improving AI labels for viewers and creators - YouTube Blog",
+      "url": "https://blog.youtube/news-and-events/improving-ai-labels-viewers-creators/",
+      "encrypted_content": "EuIJCioIFRgCIiRiMjZiZmU3NS1iZTU5LTQxZDctYTE0Yi1lNDNhMzAwNWM2MTkSDBl8x6ENEIbt+RAKzhoMAezA5JL+b/GW8kgVIjAc3bRcIagnY63HPkYwLBoECPc+DOKj6diUHF0bAk8vqwoK/RzIKrb3XePbDe/AqwMq5QjOP5BSq3pBF5q2jfPCYlEXaD0DmEUUtWRNfXyVAcj0UnMvcocIA/Vf2sLGeABkMTi6mI/kxfYT8buxNWmckTmXuTQDrPdTBP2EqD6CT98B2zcgrPR42Zd0UUaSkdWDqXdSWKdkaTnUxnERaf6u5l7m4A6I6yPlWdZopf4XQIo57tY1r9tihXu4/02W6E/UulZwQk+tN/XUY9qT8Auo5ZtX0RgPJDH8vHFsSXTwsitEznAuCmdmM98AUBNCTJ6F+PG1Hu90ThwSYWyiAgSYqCxQMPQ5Ps5vr2yQswyEeJbUjYi5OqXLM+hGFvFHuqfPihwx0YiVo8NsyJXRdJh3u+rW8XSLcEpWPR5Kf5e+JcinP5Khw0zl5bbBfVp1CDlNaWQJ8iJ0wnzipEFNNzaC07lNcstugcmIytzdUWT8MfIif3p5/yXPCHW+iglA3HIS7RNswNuo1JqIAqLwELDr1XeBIRvRLbazG73Ht+OUo7P1H57t3sKakAKQ0ZEpu+vwrj5FGjeRrgfrSM+nY+GDaCdqF3GB9IM1jtxVQHeAhNJXQGQ4BW23+nKVcJucPnFPAwbSclp/8xI3MpD1wHbjxJRGQ014flQGpEuxC3FIiofrO89JqUwWWj1dhjKufXv3a0Mb/jx7F8Mj5iuan4xIv9QsM2Nakrb37R+0JYj/Obr7s1d1Qzxwo15szOUeOFI3f1qNteqdHWsGlerXcmdutLdlcjCJDi6XOs3lwKGDq04vuKO72IJ33g9H0tR1dSLVzwXSzcKWtx/8cj9NgX5HnBY4aIZ5SPTfi1rAQ/XF+gy+13h8Kv3v1y7bHidHvtxnsybdVyvAth/ELCMbElhnbilE5HdXJrC1ypFHH7SMKasXb4/LZrKXb+2tncfh1RUSaP0rW+wJ2/T29HLMxHa/kx/8T1sw95jEJWRLRKIg/D0OibFS560gUmGq/3KLc4TQMad731ZONadJAY6Px3fH8+Bf/+Z/PovHEghtnBITkRbxk2G+9/djGyM4xyh/7FvEDb58FRVvfkVAcswXKiLP9u83MnCOzSfuveUaxyDsvPJB5SS44+JLCQBla+PHgq98fAU876jTxfLHo+VOk4Yu/m8zufXBBxX8WimxVOSdEXkvchV/roLdozRkbkJoEuW/P8rHbwLc9uxgvcu48XJ8sS6XNAVk6vB+eMqH3CMU71SM+ROdHPGd9J5+AEjr03KllPuzRVHgSfOSx6Iwh0lVOrtHe/XJJS/ODSsG4fApHn5nHi8pxI6C+Q1Agq3pDMbM5b49mJuN+10BpuQnCgSSUzQNYG9fkWdyr1qDVjElT5RCG0oSTmjpip/CUyLke9mrwgbp5xm5RZbLA7QxCfDvUt2Vl6zk3VjbLYu3f5zgMBTAFwfZ43TMbWkG/PpTtL4TwqnaqkbeD/3B3nMGz9PjK/wz0Ppe7n8aqTTlC/Dl+XzauR7eFf4TbHQhVJ+EDedU+TosqsEkzNJ65oEnnqWcQGFRq6hTsr4YAw==",
+      "page_age": "174 days ago"
+     },
+     {
+      "type": "web_search_result",
+      "title": "YouTube AI Disclosure Rules Explained (2026)",
+      "url": "https://strategyworks.in/youtube-ai-disclosure-rules-explained/",
+      "encrypted_content": "EuMKCioIFRgCIiRiMjZiZmU3NS1iZTU5LTQxZDctYTE0Yi1lNDNhMzAwNWM2MTkSDNOfhbZcm422Z6x0ZhoMxO3ErdXsPfBiOYPiIjDMBrY4Tc0jGC5q2ycL/w4iGD4NzhQQ0jSjx4w0VhnX0t2noGWoe0Rq3nKLlzcSCmMq5glIvG3vqUxqIIwocBjHeX5TjaCAEH6UWMunH5GR1zbkeqFomChtvqmLjnqrpdN77FOJROOjQJ80/bBksNqSejDK68kRv4oPbphcZdO92ANgaoEU3bsCnbqxAvBNiJrZdL86JFxH8Uu6+jaCewLVuIj62uWs6MtpHZfqxYJ3BkrlAUY7FxcoB2vJjtxgSINdIZmINpr+/jKwEyMxetJtYzx8P7JBLxpZwbJo92WTq1T2roHV5/PcbvGxWtMHHlKIX2AaB8jrngdauWztTHPwJVjdbVD/3BC9/G1SkepCFxP1H/C0BR0WYFG/J9V4pQ/zYh0ymtzIC9zo+p/u5wbp+kFc4nu4kOqhwqquGIhw/FZDWGG7nN46GZVU45bWl4NrZOKHB3EaQ0+MaRgflLojIaxqABxTeFP6bSBAae7J/B7dAbBAuXRw1xfTmmVPLoyHDhosr4NHPvJ8AcoDV+tiV4uVEi+zeeAqmvIaVtX6ySA88hZnH/8itUV+KwpNYifaOxP3wVbfDFJibm5f79mjMvMrVmkLdoSvlM6Z/pfsIYFKi1mIQqcEkmTbnYVltkvFtejBSwo2BMU/kp4dqut8nHOe9sDJ3LGKqIrOg/pXlB8UVuCN2FUCm5y+i3ntqtwOMoW1YMYZKA40LpaCU03mFKU5fYtImdq2R0oBfC6M96g0m7l+3D1Pu3ZuqAKBr4vt8hZSfiNEmFuKDimwOAXH2wfTaFHrkUetLsKUFYr59or8qXr4l0gdz+3Ov4udkwpSDFWGA38If+ixsuVdld6MCsvv7dWUA9iTrwIIZFRtk3AzDddjtEHeL0R6kJJqAT8Rlq4tQJDKcZLV6r1LImyhEP8RAVUCz8P782mgMB5BhUSjG0+LBwkYOXvjpcbhmE0tXDBAUpBXQaMu2A+AnEcfdwadg4xM0d4V7EJpYbNI1/OAPoi/skl4blZf+LQ135H2n6pj+dW8RkR7swTCB5j0JK4ZdFyqmAu59av+2LwtgYdlNFsTI0S7aTBv/h7Y5Las17yc/eC5XkWZDddKhwhi+WmS+qqdJuTg+1Zlg42lI2vq+gJg5eLoCkwJJuM4XznLeAabKbYgKMUctkDD9XOBot6OgM1Yinld2XuZ4/dINU6cTQAvDMxMfSGzzCdiaj+braL3bN2/EyJpBpUWeE3rSG8+ola+8VG+bVhv7fNXDn7uuYm9k9jUAscnOV8DNggZtX4ov269irsOVkiQ80aYXMET0ocH9Uh+ojEt1ALIz3iN0QidTLMcDD3XdI5uC4Lteo+R3vIO00SsXoj5aOsWxFBZ5B1b2lFqhKR/vYAC0t3QY71DeMoTXLVjMKAI+hEgitiAb5piIAC9gs4FPObWhRNrWHoaMmFBeKSQ/JRO/NAmfu8w0tKL0N/QA93OD2hfkMqOnpTaOjUVtan0Lmnu7PAJSfvhCqdb74W175JkZj1CG59NRYbFozrE4cf8HTXGE9CeDkny3w/nQJWxvHwTZ/8A2t+fd3+O+0zsAo3MjlCgQLLU4/u0XEmOLHwhfUKyWPJMeWWUKiyXPqCU0kFUs2+B3Y3jlsNdkBuHRRR7lgjIGDqmflAE5KQ7Lts/chce/z+EAmryo85iGe8MI9ZXYNxyPiLI299Pgl8jPQda1BTN7W2J7eO59AG3lISIz4STN3N3pxgVlf8YAw==",
+      "page_age": "174 days ago"
+     },
+     {
+      "type": "web_search_result",
+      "title": "YouTube AI Policy 2026: Faceless Creator Compliance Guide",
+      "url": "https://eliro.pro/blog/youtube-ai-content-policy-faceless-creators-2026",
+      "encrypted_content": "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",
+      "page_age": "186 days ago"
+     },
+     {
+      "type": "web_search_result",
+      "title": "YouTube Policy on AI Content Explained for 2026 Monetization",
+      "url": "https://vidrush.ai/blog/youtube-policy-on-ai-content",
+      "encrypted_content": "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",
+      "page_age": "136 days ago"
+     },
+     {
+      "type": "web_search_result",
+      "title": "YouTube 2026 AI Disclosure Rules and How to Check Labels - Injoys",
+      "url": "https://injoys.com/en/articles/youtube-2026-ai-content-disclosure-label-guide",
+      "encrypted_content": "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",
+      "page_age": "11 days ago"
+     },
+     {
+      "type": "web_search_result",
+      "title": "YouTube AI Generated Content Disclosure Policy 2026 Proven",
+      "url": "https://ytzolo.com/blog/youtube-ai-generated-content-disclosure-policy-2026/",
+      "encrypted_content": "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",
+      "page_age": "170 days ago"
+     },
+     {
+      "type": "web_search_result",
+      "title": "youtube policy on ai generated content disclosure 2026: avoid penalties, boost trust",
+      "url": "https://ytzolo.com/blog/youtube-policy-on-ai-generated-content-disclosure-2026/",
+      "encrypted_content": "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",
+      "page_age": "211 days ago"
+     },
+     {
+      "type": "web_search_result",
+      "title": "Does YouTube Allow AI-Generated Content? The 2026 Rules — Undetectr",
+      "url": "https://undetectr.com/blog/does-youtube-allow-ai-generated-content",
+      "encrypted_content": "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",
+      "page_age": "20 days ago"
+     }
+    ],
+    "caller": {
+     "type": "direct"
+    }
+   },
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQShwsKEAgTGAI4AUIIdGhpbmtpbmcSDFvaRe7SlXBH3QvRjRoM+0Bh+zODJcHkF/seIjDAmXg4otPiL/Tq5JIcIEZ8+xD7/6orypVe1T2aa94yIvD/Iey1TNVBfXDKUk0OA8gqpAp8Zrz/VQR0xW8Awq3ktwr2kx4leoxQZ3XDCdKzMJ3WXQPZeVvZzbMKpK4ub2iSc6mnWm950xbhx6plw9AkX1QwHUk+ujlaasYAd2MCX6STMclOhmoQ9JjVcse7q875BpYNJKa/iD/TGX88TVMTI8obdgkH5BiRmE5+OmodwqtN97kY88tUDGdhOn8IO4TsXdh+Y/KA/Tz8jzgZb5ymjBtEP8ZFKs7TK/7LKqllmct4M4Tk6je4vAUnle1FSFv03Dsc1Hi9qjxKZh9GlqEgb/noHCoB1f5WdJ1EHn6JbwJBwpj93rPokdr8LPXxfyfccGQz7cutdSb6O6Eq9qJ5oTK6L+Hr4zBgGbmET27NyU5HILUZYEe5eONUBXoLsjd17HbW39rSZaYL34RtUrfJbDCl6ehzpffuh6FCC2VkVvyRuHJ14NAyt20B7J7nDoYs/p/WK17EbAK33MB/dURHyMGtMHTwN1eN45MfE07v6gkS4sfwHVDq5Y3rD03rHyW/tLMOTCW0OK5NDiYxiYHTCKUgZ2LrBaNWDYxZaY8gT7bDiZ1+Q48QH8TvO8kWsqb7xvIWVCdctv3iLa4JoXPIekVW9DQ4Lwvsgyr2uRqPJ9QvGA5Zd1lYQNhLT5/lKkKJ37WxVllGxuAAm+Ga/PIXVCOeCShb9WPpWGtJtZMGV0pW7GwkClD7ZHE0UNZvrnNXUQXAT8+wbl2fSvhQ1b01qkvD8h1fLgpllcVhzRtQZT8IgPHFlJkBzDvQ5hxSiVEEFCqG99iJDwAARGUqU7BbRK7hnA2oj14kahlPb2DEcYornaCZ5bmFsOFaDCURR7/yw8bqBIyKlhzg0T5PYxZluwFJo8BBZXE3aCjHBvnoIjheAdjoK320x+0farZgclHVoEEpzkzoDevFXiR9Y8ty6dpLprrCprqoI8WrAC/Xg87WxzchAWT8+yveQLGUgwz0Zp68MtvhWSsf9VOkomTiVEiow41WqaCSR3LF3sk4XPu4n3caMofMy6fb61vkmN/QrcGmN6zoGS3/8UuIje4Mo41s2EJOHgDX6cnAi+4H664rBtwbLYULKa2ulkpIJTZZo4wR9CnPUNsvTwCeh0Z697uVF0cRn7kTaJdi5Qpu3b38kuZsEQQvZdiMZ5X1k5u9/oCJdcE9eWXtzA3NdPbp9hZhRSWRunOHX/DbLUFXJBDt2zFa2Go+EVPMtC6jSlsIunX7E8QdpkV8hN5btlUmu9E/vxSNMECOVNFrPU0COe7mySs0lABTiJQEEjzDqZTVFJ0eMEYNzRq/MHeoBMrK0QD00fRabXSScBJith6kC+0y/ULF82t6yy2KFsSdQEAMBJeDUoJb8XxZNxwjjYKUYY8zHGkuIa3prysePsHZROf7XbjQeSuWTLzu1AYGnL2Lbfv5i2iEikxfBPJ9NZJrIGlCQFvvMEl6Hz+H1pwdEB2v+u/vjwaujl25V/LWsFnjZ9xyKR/Qp0+ZZVTmCfX7zBTXDCuLPjadkOS/7O/tqOpXNwlDlOwQFzZoQHAiYfV+pufeK/iobDJ3oK6jUSJzQaxK3PcDXTaSxHd17pNYUMaCtnActmd39i6mpfVtyHXv491fdi9sLPNIlxzpEe5lrmScet7kaYjahxtmWUwoN20muKq4RmsWqbhV5DIAtPta5Q2swhVrPVZEGZhr4rVx11ViNYW4KAaD6qAMDxL7TXYstNG+nIVlJ3/MMZi+ARI0+lG+u5S2NudJrIDhLsi6Jv8liCpPmBgB"
+   },
+   {
+    "type": "text",
+    "text": "Not as far as I can find. YouTube's detection targets the audio and video, not the text. I found no source saying it analyzes scripts.\n\nYouTube's official blog says it began using "
+   },
+   {
+    "citations": [
+     {
+      "type": "web_search_result_location",
+      "cited_text": "Starting in May 2026, we’re rolling out new internal signals to help identify AI-generated content.\n\n",
+      "url": "https://blog.youtube/news-and-events/improving-ai-labels-viewers-creators/",
+      "title": "Improving AI labels for viewers and creators - YouTube Blog",
+      "encrypted_index": "Eo8BCioIFRgCIiRiMjZiZmU3NS1iZTU5LTQxZDctYTE0Yi1lNDNhMzAwNWM2MTkSDO8CWFmSiCC3QEtMuxoMFtJbfGk6510dKdqyIjADQ/uuUCTNUWE6d3RwlmrhIuddoXQGUTMU3c/LNX2DOOk0EZVm488UNlhZoicMtLcqE5jwnbldMUUcYcPooIzvy1T/104YBA=="
+     }
+    ],
+    "type": "text",
+    "text": "new internal signals to help identify AI-generated content"
+   },
+   {
+    "type": "text",
+    "text": " in May 2026. Those signals are aimed at realistic visuals. If a creator doesn't disclose AI use but the systems find "
+   },
+   {
+    "citations": [
+     {
+      "type": "web_search_result_location",
+      "cited_text": "If a creator doesn’t specify whether or not they used AI, but our systems detect significant photorealistic AI use, we will now automatically apply a ...",
+      "url": "https://blog.youtube/news-and-events/improving-ai-labels-viewers-creators/",
+      "title": "Improving AI labels for viewers and creators - YouTube Blog",
+      "encrypted_index": "Eo8BCioIFRgCIiRiMjZiZmU3NS1iZTU5LTQxZDctYTE0Yi1lNDNhMzAwNWM2MTkSDJ0+FRUHL5pZmCAGiRoMFez6KWICguUeJgwSIjDzUf1/Z8oj7ZCSQGUTK34d1PZwLYSGyyPEcqmzFf9ui5QAMxDlSYSj75oYAJBWgXkqE/nitVY6Bo3fUxQMKgrf7YdU4JQYBA=="
+     }
+    ],
+    "type": "text",
+    "text": "significant photorealistic AI use"
+   },
+   {
+    "type": "text",
+    "text": ", the video gets a label automatically. Detection can also rely on "
+   },
+   {
+    "citations": [
+     {
+      "type": "web_search_result_location",
+      "cited_text": "The Help Center lists three routes to an automatic label: content made with YouTube’s GenAI tools, content that contains **C2PA metadata**, and conten...",
+      "url": "https://undetectr.com/blog/does-youtube-allow-ai-generated-content",
+      "title": "Does YouTube Allow AI-Generated Content? The 2026 Rules — Undetectr",
+      "encrypted_index": "Eo8BCioIFRgCIiRiMjZiZmU3NS1iZTU5LTQxZDctYTE0Yi1lNDNhMzAwNWM2MTkSDGWNj7SAUuiAw/YqoxoMu9faNuj8hRKbLlMSIjBxLwa/1c+sJvMPVdIPDCPOB6urVPTlDZGbJvJdktTpXqgxD6SRXFdZnuL+oqoA7mwqE01VXvzCtHUfAXAqLUN+cEytoEIYBA=="
+     }
+    ],
+    "type": "text",
+    "text": "C2PA metadata"
+   },
+   {
+    "type": "text",
+    "text": ", which records how a file was produced.\n\nScripts themselves fall outside the rules. One guide notes that "
+   },
+   {
+    "citations": [
+     {
+      "type": "web_search_result_location",
+      "cited_text": "YouTube's policy covers audio and visual content, not the writing process. Scripts written by ChatGPT, Claude, or any AI tool don't require disclosure...",
+      "url": "https://eliro.pro/blog/youtube-ai-content-policy-faceless-creators-2026",
+      "title": "YouTube AI Policy 2026: Faceless Creator Compliance Guide",
+      "encrypted_index": "EpEBCioIFRgCIiRiMjZiZmU3NS1iZTU5LTQxZDctYTE0Yi1lNDNhMzAwNWM2MTkSDCVlwS+eOIICdo6fTRoM1strmk27amffG3drIjAD2UCPki/q9cRRtiYIbaCYMXiMDs6ftTcr74RsOh5AUUV2R4kGjXuOQbu25fWTgTIqFezP5ZWvJAATItTputy89RCAaIg9dhgE"
+     }
+    ],
+    "type": "text",
+    "text": "YouTube's policy covers audio and visual content, not the writing process. Scripts written by ChatGPT, Claude, or any AI tool don't require disclosure."
+   },
+   {
+    "type": "text",
+    "text": " Another says that "
+   },
+   {
+    "citations": [
+     {
+      "type": "web_search_result_location",
+      "cited_text": "**YouTube repeatedly clarifies that**:\n\n- production assistance,\n- editing help,\n- script generation,\n- thumbnails,\n- captions,\n- voice cleanup,\n- ups...",
+      "url": "https://strategyworks.in/youtube-ai-disclosure-rules-explained/",
+      "title": "YouTube AI Disclosure Rules Explained (2026)",
+      "encrypted_index": "Eo8BCioIFRgCIiRiMjZiZmU3NS1iZTU5LTQxZDctYTE0Yi1lNDNhMzAwNWM2MTkSDH+k0MXA2HUwv42F9hoM3Sz/dHv0c4+1av9aIjA/qScBa3c8zcegDVWcjxP4OjXglw4mvh6at1EWZS+b+4GsJtr1vdsbEfyaZMbR37EqE3/fQCwY+uDKnFMsmH1GnJKGU/IYBA=="
+     }
+    ],
+    "type": "text",
+    "text": "script generation"
+   },
+   {
+    "type": "text",
+    "text": " is among the uses that do not require disclosure.\n\nSome third-party guides say YouTube is building systems that could flag AI-written content, but I couldn't confirm that in YouTube's own materials. The official blog and Help Center describe detection of AI-generated audio and video only."
+   }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 13565,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 775,
+   "output_tokens_details": {
+    "thinking_tokens": 293
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard",
+   "server_tool_use": {
+    "web_search_requests": 1,
+    "web_fetch_requests": 0
+   }
+  },
+  "diagnostics": null
+ }
+}

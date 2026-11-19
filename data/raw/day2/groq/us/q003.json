@@ -1,0 +1,73 @@
+{
+ "meta": {
+  "run_id": "day2",
+  "question_id": "q003",
+  "engine": "groq",
+  "market": "us",
+  "question": "Does TikTok have a schedule post feature?",
+  "checked_at": "2026-11-19T02:56:46+00:00",
+  "prompt": "Does TikTok have a schedule post feature?",
+  "location_setting": "none (no web access; model knowledge only; max_tokens=800)",
+  "model": "qwen/qwen3.8-27b"
+ },
+ "normalised": {
+  "location_setting": "none (no web access; model knowledge only; max_tokens=800)",
+  "model": "qwen/qwen3.8-27b",
+  "answer_text": "Yes, TikTok does have a built-in schedule post feature.\n\n### How to Use It:\n1. **Create your video** and proceed to the posting screen.\n2. Tap **“More options”** (usually represented by three dots or a “+” icon depending on your platform).\n3. Look for **“Schedule post”** and tap it.\n4. **Select the date and time** you want your video to go live.\n   - You can schedule posts up to **10 days in advance**.\n5. Tap **“Publish”** or **“Schedule”**.\n\n### Important Notes:\n- **Availability**: This feature is widely available for most users, but TikTok may gradually roll out features or change availability based on region or account type.\n- **Platform**: Primarily available in the **mobile app** (iOS and Android). Desktop/browser versions may have limited or no scheduling capabilities.\n- **Changes After Scheduling**: You can usually edit or cancel a scheduled post before it goes live, but once published, it cannot be easily modified.\n- **Best Practice**: Many creators use third-party social media management tools (like Later, Hootsuite, Sprout Social) for more advanced scheduling, analytics, and cross-platform posting, but TikTok’s native scheduler is sufficient for basic needs.\n\nThis feature is especially useful for maintaining consistent posting schedules without having to be online at the exact time you want to publish.",
+  "citations": [],
+  "web_search_used": false,
+  "truncated": false
+ },
+ "score": {
+  "mentioned": false,
+  "cited": false,
+  "google_position": null,
+  "first_mention_rank": null,
+  "competitors": [
+   "Hootsuite"
+  ],
+  "competitors_in_order": [
+   "Hootsuite"
+  ],
+  "competitor_domains": [],
+  "cited_domains": [],
+  "answer_box_present": false,
+  "answer_box_domain": null,
+  "aio_present": false,
+  "aio_source_domains": [],
+  "score": 0
+ },
+ "response": {
+  "id": "chatcmpl-5671a91b-02eb-48f3-b959-921dbd4e7604",
+  "object": "chat.completion",
+  "created": 1795057008,
+  "model": "qwen/qwen3.8-27b",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "Yes, TikTok does have a built-in schedule post feature.\n\n### How to Use It:\n1. **Create your video** and proceed to the posting screen.\n2. Tap **“More options”** (usually represented by three dots or a “+” icon depending on your platform).\n3. Look for **“Schedule post”** and tap it.\n4. **Select the date and time** you want your video to go live.\n   - You can schedule posts up to **10 days in advance**.\n5. Tap **“Publish”** or **“Schedule”**.\n\n### Important Notes:\n- **Availability**: This feature is widely available for most users, but TikTok may gradually roll out features or change availability based on region or account type.\n- **Platform**: Primarily available in the **mobile app** (iOS and Android). Desktop/browser versions may have limited or no scheduling capabilities.\n- **Changes After Scheduling**: You can usually edit or cancel a scheduled post before it goes live, but once published, it cannot be easily modified.\n- **Best Practice**: Many creators use third-party social media management tools (like Later, Hootsuite, Sprout Social) for more advanced scheduling, analytics, and cross-platform posting, but TikTok’s native scheduler is sufficient for basic needs.\n\nThis feature is especially useful for maintaining consistent posting schedules without having to be online at the exact time you want to publish."
+    },
+    "logprobs": null,
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "queue_time": 0.052819082,
+   "prompt_tokens": 20,
+   "prompt_time": 0.001075736,
+   "completion_tokens": 291,
+   "completion_time": 0.571579587,
+   "total_tokens": 311,
+   "total_time": 0.572655323
+  },
+  "usage_breakdown": null,
+  "system_fingerprint": "fp_21e59ac2de",
+  "x_groq": {
+   "id": "req_01m7rvrf6pe4n8ps0wyh3y4k9z",
+   "seed": 273303275
+  },
+  "service_tier": "on_demand"
+ }
+}

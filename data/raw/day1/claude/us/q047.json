@@ -1,0 +1,479 @@
+{
+ "meta": {
+  "run_id": "day1",
+  "question_id": "q047",
+  "engine": "claude",
+  "market": "us",
+  "question": "how to ai enhance video",
+  "checked_at": "2026-11-18T08:53:46+00:00",
+  "prompt": "how to ai enhance video",
+  "location_setting": "user_location.country=US, tool_choice=any (search required)",
+  "model": "claude-haiku-5-5"
+ },
+ "normalised": {
+  "location_setting": "user_location.country=US, tool_choice=any (search required)",
+  "model": "claude-haiku-5-5",
+  "answer_text": "Here's a practical way to AI-enhance a video, plus some tools to choose from.\n\n**1. Check your source first.** Note the resolution, noise level, and any problems like blur, shakiness, or old-tape artifacts. Understanding the resolution, bit depth, and noise level of your source video helps. Pre-processing low-quality content, such as denoising or stabilizing shaky footage, can significantly improve AI upscaling results.\n\n**2. Clean up before upscaling.** For old or noisy footage, stack filters in this order: Deinterlace (for tape), Denoise, Upscale 2x, then Face Enhance for people. Denoising is often the step that makes the biggest difference.\n\n**3. Pick a tool.** Your choice depends on budget and how much control you want:\n- **Quick and browser-based:** Krea Video Upscale is a simple option for a single phone clip. CapCut's Enhance quality option works inside its editor.\n- **Granular control (paid):** Topaz Video AI's standout feature is granular control. Six adjustable parameters, including Dehalo, Deblur, and Recover Details, let you dial in exactly the enhancement profile your footage needs.\n- **One-click:** HitPaw VikPea takes the one-click approach. Its auto-detection system analyzes your footage and selects the appropriate AI model.\n- **Free/open source:** Video2X with Real-ESRGAN is a free option, though it requires some technical setup. Real-ESRGAN works on any GPU and is a cheap UGC upscale choice, though it can flicker between frames.\n\n**4. Run the upscale.** Most tools follow the same pattern: import the video, choose an AI model (general, face, or animation), and set the output. Select a general quality mode or a more detailed model, then choose available upscale options such as 2×, 4× or a 4K target when supported. For a 720p source, 2x is usually a safe starting point, and 4x gets you to 4K. A clean 1080p clip generally upscales to 4K well.\n\n**5. Add other fixes if needed.** Some tools also offer frame interpolation for smoother motion, color restoration, and AI audio cleanup. Tools such as Neat Video or Topaz Labs can complement upscaling by removing artifacts.\n\n**6. Export and compare.** Preview a short clip before rendering the full video. Topaz offers side-by-side comparison view, which makes it easy to judge the results.\n\n**Tips:**\n- Expect results to vary. AI adds plausible detail rather than recovering the original exactly, so very degraded footage will look better but not perfect.\n- Desktop tools need a decent GPU. If yours is weak, cloud-based options like HitPaw's cloud rendering is a genuine advantage for users without powerful GPUs.\n- Free tiers usually have limits on length, resolution, or watermarks, so check before committing.\n\nIf you tell me your video's source (phone clip, old tape, AI-generated, or animation), your budget, and whether you use Windows, Mac, or a phone, I can recommend a specific tool and settings.",
+  "citations": [
+   {
+    "url": "https://cloudinary.com/guides/ai/using-ai-to-upscale-video",
+    "title": "Top 7 AI Video Upscalers of 2026 to Enhance Video Quality",
+    "domain": "cloudinary.com"
+   },
+   {
+    "url": "https://www.krea.ai/blog/best-ai-video-enhancers-in-2026-blurry-video-to-hd-and-4k",
+    "title": "The Best AI Video Enhancers in 2026: Turn Blurry or Old Video into HD and 4K (6 Tools Compared) - Krea",
+    "domain": "krea.ai"
+   },
+   {
+    "url": "https://fast.io/resources/best-ai-video-enhancers-2026/",
+    "title": "8 Best AI Video Enhancers in 2026 (Tested and Compared)",
+    "domain": "fast.io"
+   },
+   {
+    "url": "https://lazykiwi.ai/blog/ai-video-upscaler",
+    "title": "Best AI Video Upscaler in 2026: Free and Paid Tools Compared",
+    "domain": "lazykiwi.ai"
+   },
+   {
+    "url": "https://www.forasoft.com/blog/article/ai-video-enhancement-tools",
+    "title": "Best AI Video Enhancement Software 2026: 8 Tools Compared",
+    "domain": "forasoft.com"
+   },
+   {
+    "url": "https://videoconverter.wondershare.com/ai-video-enhancer-tips/top-ai-video-upscaler.html",
+    "title": "Best AI Video Upscaler in 2026: 11 Tools Compared",
+    "domain": "videoconverter.wondershare.com"
+   }
+  ],
+  "sources_consulted": [
+   {
+    "url": "https://www.krea.ai/blog/best-ai-video-enhancers-in-2026-blurry-video-to-hd-and-4k",
+    "title": "The Best AI Video Enhancers in 2026: Turn Blurry or Old Video into HD and 4K (6 Tools Compared) - Krea",
+    "domain": "krea.ai"
+   },
+   {
+    "url": "https://cloudinary.com/guides/ai/using-ai-to-upscale-video",
+    "title": "Top 7 AI Video Upscalers of 2026 to Enhance Video Quality",
+    "domain": "cloudinary.com"
+   },
+   {
+    "url": "https://fast.io/resources/best-ai-video-enhancers-2026/",
+    "title": "8 Best AI Video Enhancers in 2026 (Tested and Compared)",
+    "domain": "fast.io"
+   },
+   {
+    "url": "https://www.forasoft.com/blog/article/ai-video-enhancement-tools",
+    "title": "Best AI Video Enhancement Software 2026: 8 Tools Compared",
+    "domain": "forasoft.com"
+   },
+   {
+    "url": "https://videoconverter.wondershare.com/ai-video-enhancer-tips/top-ai-video-upscaler.html",
+    "title": "Best AI Video Upscaler in 2026: 11 Tools Compared",
+    "domain": "videoconverter.wondershare.com"
+   },
+   {
+    "url": "https://www.aimagicx.com/blog/ai-video-upscaling-super-resolution-4k-2026",
+    "title": "AI Video Upscaling and Super-Resolution: How to Make Any Video Look 4K in 2026",
+    "domain": "aimagicx.com"
+   },
+   {
+    "url": "https://lazykiwi.ai/blog/ai-video-upscaler",
+    "title": "Best AI Video Upscaler in 2026: Free and Paid Tools Compared",
+    "domain": "lazykiwi.ai"
+   },
+   {
+    "url": "https://resource.digen.ai/how-to-enhance-videos-with-ai-tools-2026/",
+    "title": "How to Enhance Videos with AI Tools in 2026: Expert Guide",
+    "domain": "resource.digen.ai"
+   },
+   {
+    "url": "https://resource.digen.ai/how-to-enhance-video-quality-ai-2026/",
+    "title": "How to Enhance Video Quality with AI in 2026: Expert Guide",
+    "domain": "resource.digen.ai"
+   },
+   {
+    "url": "https://resource.digen.ai/best-ai-video-enhancers-2026/",
+    "title": "10 Best AI Video Enhancers 2026: Top Rated Upscaling Tools",
+    "domain": "resource.digen.ai"
+   }
+  ],
+  "web_search_used": true
+ },
+ "score": {
+  "mentioned": false,
+  "cited": false,
+  "google_position": null,
+  "first_mention_rank": null,
+  "competitors": [
+   "CapCut"
+  ],
+  "competitors_in_order": [
+   "CapCut"
+  ],
+  "competitor_domains": [],
+  "cited_domains": [
+   "cloudinary.com",
+   "fast.io",
+   "forasoft.com",
+   "krea.ai",
+   "lazykiwi.ai",
+   "videoconverter.wondershare.com"
+  ],
+  "answer_box_present": false,
+  "answer_box_domain": null,
+  "aio_present": false,
+  "aio_source_domains": [],
+  "score": 0
+ },
+ "response": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011ChA7R11xjYNT5LZE1gk5o",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "server_tool_use",
+    "id": "srvtoolu_015iVk1nCpdrAoiduT79AumY",
+    "name": "web_search",
+    "input": {
+     "query": "how to AI enhance video upscale tools 2026"
+    }
+   },
+   {
+    "type": "web_search_tool_result",
+    "tool_use_id": "srvtoolu_015iVk1nCpdrAoiduT79AumY",
+    "content": [
+     {
+      "type": "web_search_result",
+      "title": "The Best AI Video Enhancers in 2026: Turn Blurry or Old Video into HD and 4K (6 Tools Compared) - Krea",
+      "url": "https://www.krea.ai/blog/best-ai-video-enhancers-in-2026-blurry-video-to-hd-and-4k",
+      "encrypted_content": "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",
+      "page_age": "26 days ago"
+     },
+     {
+      "type": "web_search_result",
+      "title": "Top 7 AI Video Upscalers of 2026 to Enhance Video Quality",
+      "url": "https://cloudinary.com/guides/ai/using-ai-to-upscale-video",
+      "encrypted_content": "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",
+      "page_age": "160 days ago"
+     },
+     {
+      "type": "web_search_result",
+      "title": "8 Best AI Video Enhancers in 2026 (Tested and Compared)",
+      "url": "https://fast.io/resources/best-ai-video-enhancers-2026/",
+      "encrypted_content": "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",
+      "page_age": "175 days ago"
+     },
+     {
+      "type": "web_search_result",
+      "title": "Best AI Video Enhancement Software 2026: 8 Tools Compared",
+      "url": "https://www.forasoft.com/blog/article/ai-video-enhancement-tools",
+      "encrypted_content": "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",
+      "page_age": "7 days ago"
+     },
+     {
+      "type": "web_search_result",
+      "title": "Best AI Video Upscaler in 2026: 11 Tools Compared",
+      "url": "https://videoconverter.wondershare.com/ai-video-enhancer-tips/top-ai-video-upscaler.html",
+      "encrypted_content": "EtQNCioIFRgCIiRiMjZiZmU3NS1iZTU5LTQxZDctYTE0Yi1lNDNhMzAwNWM2MTkSDKlN+HU5BIm5825+0RoM1Rt0VTs8fuNY32twIjDl6nop+Y9dAOZgsDS339zWIkwS0JP1MEVPqgf4mfhYqXV4v1TaF7XXlkk2UQzCVPoq1wxndWk6/uip1t75ek7BjU616ElKcsb2rm6a95FykuzRHqkJgnq2uyl8ZwLx2LrULCtMqrQNd5VzobBXH4V49XfCCmNqFqu9OP8F5MqYBfhz3FL/QKTv3WbQAcPlztkYfdY4sTZWDE4V8hQEqWqEBHrHpZGWmggsQ86aHj58TMlGfU/1ehKfj5R2YUwSqMFbIPp+jQCPMUwVtc9p4W7YVK42HX7GEE0FXBqJfOrWwEn7heyymsy3ipE/3L1y26GVjrC2+ORoh1zPAjgpU4tEJ7U+amPINtyLak+WGq7xmO70YeRXqR+aqVcpbhK6b0GclsAmQ4m81oBrSE9uGEMBHq63AQ8W+nmcH/p62u5FaHSD7FDtIQ6iwaTr2NjLbRw1L8EAfOkK8U9Bqx+R4roLWuv9uDvlnkO45jDsDw4OwuvRjITSde/ShJMcxjFxaFFuhy57irUZe67f+rynBOvzklVOx8d46uHfxD9DWVBGg3xUqrfkewO7yN/T4NgbZdkEaJ9qsICRYRl0m6XTdMhLYrmKyyq1jAnRfW7yhMYIyp0A+vMZfRdrv+vnYBhfLzDupL/2Qk87rj/5Y/jqVxZXgIk2S2QaykLfweMgcaLkW4hBdb+7pVACNl2JE8rov2KKdMqiiVxaFV99Y/vsDcg1jGjIMgItrzl6t4MkU88og7MRxMZJwncfASWY5NlgouCwS4tUh4co6aSw2t9z4YbrsBySNhDBa+KnlzgLsO67H0sgjYsXc2trlKQZLJxJySPw8ReUItxfwNCrbeDK8Kc1IfNmU7qeXZWKWRWKmBrmIQVRiLnx9LEOhgA4x+SlUKWv3NlJrJzNVgHUIspSzd5DWFr1fWjmOHUdUBw6gyIt5hDaCm8ugig9xqpm3E/o108ZEfySC13fAFh+KcYbyv/SNQWr9ARspMPuRCTjNWx64NLtFPMnxNXUwAHtlLDoF+K/gDbVm776buL4DxPXgt/SK77dFjvq9k8jemi4u2xjF5h1HGzXxbdAPncfwG9g98GWrB/Bn6MBvw6I6VrQ7hLr243pVFbtDCtE+YKA2MhM9AIdamuXbQBF7ZyDR1CsydVR54LHdLEUBNLd6FwMwKYBvMnELlAoJvYik2HK5DI+FQdERor2lAg80l7v/84N7yNfas0sMmHjEFGqcJjzEbun8dQVL+nfzbhm0z2sLpOqVsLT3rC9Hr73E9fGKKvTcx4A5oQj2zJqk9WpezYrXhQuYi3IMsZTR/ZnEHf5S8XeXJK7fgGXYgR9N478rpNqPvEcWZQ5agCectGaiUl660wJsg2ZANOnox+h0d8XMqBn764JMQujJl6o6QhOPcdIDrdLHFG6S+s0DltUqNAKMe3dtYd7NWeZvBslC666J/Cg0bp1VUuFfJiNQbT+sWpMLUU+vHtyvznmwypc8hWJ5LlBY1OXq/T7ziOL3JhSAnuJdagzunvqRRM35Jw4GMW/MMxa5t5FajHq93kq/5/7xhGlEAOyQJyzLTljAoBIi6JndlDlOvZ1hIBkcyX1RccWzKQ3K5tfYiDflaGNkJrCLGWCgbPdsh8MuMknzI10xxrMjStcwG0RBhQstvfK0GyrQ2s3rig6g5f2JH/gvricP7OUdLQrIcqh7z1JnxvGDqtvzXKO95+jkDmuLg/8yl0TCF6Pt29wJSpqYO11zsR5IleGL2Y5B0tqxArXa5rbYh+6fn3WUbuHmDSWiOmFqFcnOJ8hlNipM90XoEymClXxEUBJ+I1MdQjc4PksnmRGxerHQOfUJHXQlPFd1/uhAioSysTHS++zgL3Zcvws8QPKgEV201kgDwhdto8gnekn3LasaPGSbS8Z3imE3i97N+fCWnKZDNjWGXj6lC3E2lJBELzMdJlPfBKJVleL/6oUFbATev5qY9QKt+tBA6NBUJh+8Q8yrXfFd88lHSk7hIlUrEJicV+6UCsi+Upo4MUcJLWhXA1wyytKmFBKj3K42OekN9JpvS8nKpQvKCl+yx8FrfJ71fF0/KLGL2bOqNv9Cl6WeDH27oy6USvwSt75crSe3OJ+bjoT9hn+XkcwvRhwS9v9zJcLY7ibVWGtiKZcLzHf2vBf3R+Iyd8sJn9YXXkTnVDVT1PXz+OCwTn25vTMTJAGyozjnVL2ZcNXgdNXQu1tQRBxlFG0wJgkEC4YAw==",
+      "page_age": "7 days ago"
+     },
+     {
+      "type": "web_search_result",
+      "title": "AI Video Upscaling and Super-Resolution: How to Make Any Video Look 4K in 2026",
+      "url": "https://www.aimagicx.com/blog/ai-video-upscaling-super-resolution-4k-2026",
+      "encrypted_content": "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",
+      "page_age": "245 days ago"
+     },
+     {
+      "type": "web_search_result",
+      "title": "Best AI Video Upscaler in 2026: Free and Paid Tools Compared",
+      "url": "https://lazykiwi.ai/blog/ai-video-upscaler",
+      "encrypted_content": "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",
+      "page_age": "42 days ago"
+     },
+     {
+      "type": "web_search_result",
+      "title": "How to Enhance Videos with AI Tools in 2026: Expert Guide",
+      "url": "https://resource.digen.ai/how-to-enhance-videos-with-ai-tools-2026/",
+      "encrypted_content": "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",
+      "page_age": "130 days ago"
+     },
+     {
+      "type": "web_search_result",
+      "title": "How to Enhance Video Quality with AI in 2026: Expert Guide",
+      "url": "https://resource.digen.ai/how-to-enhance-video-quality-ai-2026/",
+      "encrypted_content": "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",
+      "page_age": "143 days ago"
+     },
+     {
+      "type": "web_search_result",
+      "title": "10 Best AI Video Enhancers 2026: Top Rated Upscaling Tools",
+      "url": "https://resource.digen.ai/best-ai-video-enhancers-2026/",
+      "encrypted_content": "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",
+      "page_age": "145 days ago"
+     }
+    ],
+    "caller": {
+     "type": "direct"
+    }
+   },
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQSxggKEAgTGAI4AUIIdGhpbmtpbmcSDFF1FLpHHxhIOaJAjRoMsmIn2CIH8UUQrRRgIjAqhFvBockAAE48Nsq+v/fxFSsAE0yIkvn+zBlh2bBiiItXcUuTRErSZcF+++JYWmQq4weOEOmnHxlI9x32YysB+VdkcmntTIaXHXFot3hZmQ0HMqb5HkDjYRkgWtL9ZX/KqYVcKupeY74YgOuqVAKw0egXSaeajAZX1RSsJhKvjok/b0579lw7QinyEr9fShEbmOaeadvkFeLFYtY11TmwrxFuXKNqTUIRj05as1Mg3yhPCpMznNOP1vUR4K0TMN+1RpvCPD4IpGKOzTgv21jixAECtLcXLTJYAW5OygwEnFk3VE/gPe90aMt4Nu8sovEmIuxjT3FhXu4Epg+/CQPG+Peu5SMq3bjLHvTXk0T6WwUb6WTmkNCIf/Fe45NNePaeEj959UWDAHtbdXKLxJol/Hj1Ul5yR7QEMj38j8vQGZJ0jO38CL1vu5TR84d5qWbwJpw5BPNb1B1tkvhsaR5ulnAlZFArSdjHmfpXicobR4uGSxjskcHZ6Lg7p22QkI//4a6NuWT3A5ZZGwd+Q9L3jjT4vcILZnO8umZf1SwssOdWKt9N8MQvUxKeKLizNudW12zgT4rxZHJIr3t8B23JsQyaZKDjUcf9alI+IDTdT48g1WtS7AdMyZMO4Ux9EoHIIXt/kPGD22r6ere0RDtMS4WjfEorX/KR1fL/ZRPXs7wvkA2Opb82ExZKdO0TD01DzGbrrZsXODacaIl9sFYO039Nuz9nAiYbF1BduSII+kUymHITyRcRioHbJmsJrrdmQwT3u53DcZxMeI2n+2BjXliFR3WdWIJZ5hvzIc3e3G0HhbSsf3lBQBYC+L0fnNyG1f3kNw2CX9Uwrnw8j/kaXJubWPILXeP9M7gj1p5fSYz+cV8krtuc6JSVzujyJI3eZBCFVsut6AwEniEO9LDpvFrBVYT9ALAesDP8U5qS/Wc7ALm4sn6nqQ24as0iviXSg80BtChsr3NOlEmuNoqez1Zy5c+vhfsFvRS7v4diIQdPJyn+Gtbwdw6RBzxlO3wMpmpPjdjEwFvT+Z/IJ41jCzwnERQXKuJmKq/JM5857JNW8b+14GsYDZgDDFOEuODzWMSSJAqQ4nC6i12I7rW8VwQUtLlqYaCn1ZAOdHWblDHfYcSpglqI0HpbYNGDPsdc899jrfGwfYNDwECHGHt/KgekII8yb+qxNJCOEcEsEZsp1C1TPy42os9QA1PVl+yiR93nJS7fms0fZV0lO/AV18t6Tg7MR3cyfERx/7d0vsMmNP8Qh0YURaztYHtKTGITrVkB7kS9p/myyn5g542bfREfnwa0eHAhSz1v2yGuk/jaWacTDJsgkrgAXnflixvfpEtuh08zpvOrFG2ahh6712PaMndcoyQ+O5IoEogbo8NesZO52RgB"
+   },
+   {
+    "type": "text",
+    "text": "Here's a practical way to AI-enhance a video, plus some tools to choose from.\n\n**1. Check your source first.** Note the resolution, noise level, and any problems like blur, shakiness, or old-tape artifacts. "
+   },
+   {
+    "citations": [
+     {
+      "type": "web_search_result_location",
+      "cited_text": "**Analyze your source content before upscaling ** Understand the resolution, bit depth, and noise level of your source video. Pre-processing low-quali...",
+      "url": "https://cloudinary.com/guides/ai/using-ai-to-upscale-video",
+      "title": "Top 7 AI Video Upscalers of 2026 to Enhance Video Quality",
+      "encrypted_index": "EpEBCioIFRgCIiRiMjZiZmU3NS1iZTU5LTQxZDctYTE0Yi1lNDNhMzAwNWM2MTkSDAM7fsLGjNS4jBwSTRoMGz++kywDKKzXBokCIjCFeNpcFMB8h1umEmveWntiGcmyZRM+WIo1f8x5snQkk8awHY3WZnq82100MSj3MwUqFUgHC970FM6tGkoAU6iSjgEom+PHrxgE"
+     }
+    ],
+    "type": "text",
+    "text": "Understanding the resolution, bit depth, and noise level of your source video helps. Pre-processing low-quality content, such as denoising or stabilizing shaky footage, can significantly improve AI upscaling results."
+   },
+   {
+    "type": "text",
+    "text": "\n\n**2. Clean up before upscaling.** For old or noisy footage, "
+   },
+   {
+    "citations": [
+     {
+      "type": "web_search_result_location",
+      "cited_text": "Stack filters in this order: Deinterlace (for tape), Denoise, Upscale 2x, then Face Enhance for people.\n\n",
+      "url": "https://www.krea.ai/blog/best-ai-video-enhancers-in-2026-blurry-video-to-hd-and-4k",
+      "title": "The Best AI Video Enhancers in 2026: Turn Blurry or Old Video into HD and 4K (6 Tools Compared) - Krea",
+      "encrypted_index": "Eo8BCioIFRgCIiRiMjZiZmU3NS1iZTU5LTQxZDctYTE0Yi1lNDNhMzAwNWM2MTkSDCnfT8OxgeoqF5mOghoMXoAsQwST8PHoD4o/IjCAGeAF8w9P3GmemsV954Cq+5/3qYThZLNlubWM1TfbdxmZ1nAAbY/G+OzZO+H1JjgqE5NvmwD8lUBnTCarRLb3TsL3fygYBA=="
+     }
+    ],
+    "type": "text",
+    "text": "stack filters in this order: Deinterlace (for tape), Denoise, Upscale 2x, then Face Enhance for people."
+   },
+   {
+    "type": "text",
+    "text": " Denoising is often the step that makes the biggest difference.\n\n**3. Pick a tool.** Your choice depends on budget and how much control you want:\n- **Quick and browser-based:** "
+   },
+   {
+    "citations": [
+     {
+      "type": "web_search_result_location",
+      "cited_text": "- **One phone clip, right now, in the browser** → Krea Video Upscale.\n\n",
+      "url": "https://www.krea.ai/blog/best-ai-video-enhancers-in-2026-blurry-video-to-hd-and-4k",
+      "title": "The Best AI Video Enhancers in 2026: Turn Blurry or Old Video into HD and 4K (6 Tools Compared) - Krea",
+      "encrypted_index": "Eo8BCioIFRgCIiRiMjZiZmU3NS1iZTU5LTQxZDctYTE0Yi1lNDNhMzAwNWM2MTkSDMbrQcHrYzuLOTKnHhoMOKRQ0aoCy6F9wEgLIjAPGOUboF2/QccgFrUxVWIfY43fVjPA7uY+bp9OlRE9xCJ5xc6Y4zWKCvDO3IWtCHYqEws5P53C+c3EtuJR/TNxFNtnvRsYBA=="
+     }
+    ],
+    "type": "text",
+    "text": "Krea Video Upscale"
+   },
+   {
+    "type": "text",
+    "text": " is a simple option for a single phone clip. CapCut's "
+   },
+   {
+    "citations": [
+     {
+      "type": "web_search_result_location",
+      "cited_text": "In Krea Video Upscale pick 2x for a 720p source or 4x to reach 4K; in Topaz Video choose Proteus or Iris and set the output to 1080p or 4K; in CapCut ...",
+      "url": "https://www.krea.ai/blog/best-ai-video-enhancers-in-2026-blurry-video-to-hd-and-4k",
+      "title": "The Best AI Video Enhancers in 2026: Turn Blurry or Old Video into HD and 4K (6 Tools Compared) - Krea",
+      "encrypted_index": "Eo8BCioIFRgCIiRiMjZiZmU3NS1iZTU5LTQxZDctYTE0Yi1lNDNhMzAwNWM2MTkSDMS5bMc8g+ciDrp53xoM6ERBtyM6Vlcnun/SIjBUkfnswTFWZoIUlKSYx0TOLArh1Ucvr/wgGilW7Me4XncUd41E0XPiytRGLaYn5csqEz9fXudNr954tzHaRQoKh6UtI80YBA=="
+     }
+    ],
+    "type": "text",
+    "text": "Enhance quality"
+   },
+   {
+    "type": "text",
+    "text": " option works inside its editor.\n- **Granular control (paid):** "
+   },
+   {
+    "citations": [
+     {
+      "type": "web_search_result_location",
+      "cited_text": "Topaz Video AI\nThe standout feature is granular control. Six adjustable parameters, including Dehalo, Deblur, and Recover Details, let you dial in exa...",
+      "url": "https://fast.io/resources/best-ai-video-enhancers-2026/",
+      "title": "8 Best AI Video Enhancers in 2026 (Tested and Compared)",
+      "encrypted_index": "EpEBCioIFRgCIiRiMjZiZmU3NS1iZTU5LTQxZDctYTE0Yi1lNDNhMzAwNWM2MTkSDHg1R5MYHuQXVyyXUxoM1S46G7WZaBvANeWhIjCeE2u9KSBWaVqJh6VknGqLw1n8z/0cWtVTIfYI5i4vluuLOPNG+eZXv0AxPWSEtVQqFUwpunMuWamBjqaD2WCVvOzOzH38PhgE"
+     }
+    ],
+    "type": "text",
+    "text": "Topaz Video AI's standout feature is granular control. Six adjustable parameters, including Dehalo, Deblur, and Recover Details, let you dial in exactly the enhancement profile your footage needs."
+   },
+   {
+    "type": "text",
+    "text": "\n- **One-click:** "
+   },
+   {
+    "citations": [
+     {
+      "type": "web_search_result_location",
+      "cited_text": "HitPaw VikPea\nHitPaw takes the one-click approach. Its auto-detection system analyzes your footage and selects the appropriate AI model, whether that'...",
+      "url": "https://fast.io/resources/best-ai-video-enhancers-2026/",
+      "title": "8 Best AI Video Enhancers in 2026 (Tested and Compared)",
+      "encrypted_index": "EpMBCioIFRgCIiRiMjZiZmU3NS1iZTU5LTQxZDctYTE0Yi1lNDNhMzAwNWM2MTkSDCXIzp1UzOG49o0NTxoM2Xk3mOCMfJz8EzqoIjBc8AHMasXVYC6vymQHM1N13aktMzyif/g3b8J4iuoNldDESaUfRh0wgpoBFi6B97wqF93aY9gxoyQlzzBr8XjO3gQTKBOzXFebGAQ="
+     }
+    ],
+    "type": "text",
+    "text": "HitPaw VikPea takes the one-click approach. Its auto-detection system analyzes your footage and selects the appropriate AI model"
+   },
+   {
+    "type": "text",
+    "text": ".\n- **Free/open source:** "
+   },
+   {
+    "citations": [
+     {
+      "type": "web_search_result_location",
+      "cited_text": "AI tools such as Topaz Video, Krea Video Upscale, CapCut's enhancer, TensorPix, AVCLabs, or the free Video2X with Real-ESRGAN predict edges and textur...",
+      "url": "https://www.krea.ai/blog/best-ai-video-enhancers-in-2026-blurry-video-to-hd-and-4k",
+      "title": "The Best AI Video Enhancers in 2026: Turn Blurry or Old Video into HD and 4K (6 Tools Compared) - Krea",
+      "encrypted_index": "Eo8BCioIFRgCIiRiMjZiZmU3NS1iZTU5LTQxZDctYTE0Yi1lNDNhMzAwNWM2MTkSDHHnIBtNPlTg5QThjRoMInB5fGmyE6UokeuAIjBq8gO8VOn0GxUNOwnMGa0oU09Qxb174F7zxDFh42H4hV5MPm4XW0NCrER9Y2FTn2MqE+OT5VH17+8uRmOI8WY/WqkZfDUYBA=="
+     }
+    ],
+    "type": "text",
+    "text": "Video2X with Real-ESRGAN"
+   },
+   {
+    "type": "text",
+    "text": " is a free option, though it requires some technical setup. "
+   },
+   {
+    "citations": [
+     {
+      "type": "web_search_result_location",
+      "cited_text": "| A free upscale of a phone clip | CapCut | Free upscaler page promising HD, UHD or 4K output |\n| One pass on an AI-generated clip | LazyKiwi AI video...",
+      "url": "https://lazykiwi.ai/blog/ai-video-upscaler",
+      "title": "Best AI Video Upscaler in 2026: Free and Paid Tools Compared",
+      "encrypted_index": "Eo8BCioIFRgCIiRiMjZiZmU3NS1iZTU5LTQxZDctYTE0Yi1lNDNhMzAwNWM2MTkSDF9mtWmOgWTKRCm7BRoMoOVe24POVqb5XYJxIjAi4SOgOx/I53jJuPrrQvjs/0zZe69n+G1u2gw+iUsr4Kv9vedzmlxfftveyW7tztsqE+8h/rajHTVdZCWQrulr/SrwtysYBA=="
+     }
+    ],
+    "type": "text",
+    "text": "Real-ESRGAN"
+   },
+   {
+    "type": "text",
+    "text": " works on any GPU and is a "
+   },
+   {
+    "citations": [
+     {
+      "type": "web_search_result_location",
+      "cited_text": "## AI video enhancement software compared\n\n| Video conferencing app | Maxine + NVIDIA Broadcast | Custom OpenCV + MediaPipe |\n\n| Podcast / dialog clea...",
+      "url": "https://www.forasoft.com/blog/article/ai-video-enhancement-tools",
+      "title": "Best AI Video Enhancement Software 2026: 8 Tools Compared",
+      "encrypted_index": "Eo8BCioIFRgCIiRiMjZiZmU3NS1iZTU5LTQxZDctYTE0Yi1lNDNhMzAwNWM2MTkSDP2QhkETTkS6PQz3fxoMsoksVqZfsnUF0t73IjD+b1Om6eQ286fK5Z1A1KS+qEF0qWCDUVBuZBIGK1msWz2m+5MQOgKrkj00XJfaSsEqE+6XlWnfBzYWXtSuxfsH0LaQQY4YBA=="
+     }
+    ],
+    "type": "text",
+    "text": "cheap UGC upscale"
+   },
+   {
+    "type": "text",
+    "text": " choice, though it can flicker between frames.\n\n**4. Run the upscale.** Most tools follow the same pattern: import the video, choose an AI model (general, face, or animation), and set the output. "
+   },
+   {
+    "citations": [
+     {
+      "type": "web_search_result_location",
+      "cited_text": "Select a general quality mode or a more detailed model, then choose available upscale options such as 2×, 4× or a 4K target when supported.\n\n",
+      "url": "https://videoconverter.wondershare.com/ai-video-enhancer-tips/top-ai-video-upscaler.html",
+      "title": "Best AI Video Upscaler in 2026: 11 Tools Compared",
+      "encrypted_index": "Eo8BCioIFRgCIiRiMjZiZmU3NS1iZTU5LTQxZDctYTE0Yi1lNDNhMzAwNWM2MTkSDGubUwQQCw6SbM7u/RoMjEpiXA3w8BB1Js0LIjC0ODEy+apbBQ1O5moMKhrfMkSqMJfBwPhui1Ot8Ov+dUqYwgL15KioCbKqMhgnij8qE+LU/4wvBcsg/pVygJqi6PvCWi0YBA=="
+     }
+    ],
+    "type": "text",
+    "text": "Select a general quality mode or a more detailed model, then choose available upscale options such as 2×, 4× or a 4K target when supported."
+   },
+   {
+    "type": "text",
+    "text": " For a 720p source, 2x is usually a safe starting point, and 4x gets you to 4K. A clean 1080p clip generally upscales to 4K well.\n\n**5. Add other fixes if needed.** Some tools also offer frame interpolation for smoother motion, color restoration, and AI audio cleanup. Tools such as "
+   },
+   {
+    "citations": [
+     {
+      "type": "web_search_result_location",
+      "cited_text": "**Integrate AI noise reduction with upscaling ** AI-based noise reduction tools like Neat Video or Topaz Labs can complement upscaling by eliminating ...",
+      "url": "https://cloudinary.com/guides/ai/using-ai-to-upscale-video",
+      "title": "Top 7 AI Video Upscalers of 2026 to Enhance Video Quality",
+      "encrypted_index": "Eo8BCioIFRgCIiRiMjZiZmU3NS1iZTU5LTQxZDctYTE0Yi1lNDNhMzAwNWM2MTkSDKUPNWGgHlFp8hqrXBoMUdCu5vMWyVuwcfWsIjDDMg0IPErKTWmcT253ZHriDgefFTJSdyBYwgomrhktet4omJIXvfJzoc6Fu5HCClAqE1wW4t5+zx1Q88RMQJBmAwKGn70YBA=="
+     }
+    ],
+    "type": "text",
+    "text": "Neat Video or Topaz Labs"
+   },
+   {
+    "type": "text",
+    "text": " can complement upscaling by removing artifacts.\n\n**6. Export and compare.** Preview a short clip before rendering the full video. Topaz offers "
+   },
+   {
+    "citations": [
+     {
+      "type": "web_search_result_location",
+      "cited_text": "Side-by-side comparison view makes it easy to evaluate output before committing to a full render. ",
+      "url": "https://fast.io/resources/best-ai-video-enhancers-2026/",
+      "title": "8 Best AI Video Enhancers in 2026 (Tested and Compared)",
+      "encrypted_index": "Eo8BCioIFRgCIiRiMjZiZmU3NS1iZTU5LTQxZDctYTE0Yi1lNDNhMzAwNWM2MTkSDKIrssJitE3kgWrsihoMmF2i7X0Wux7WRMHeIjDHod6bg+VFexI5VqF32akpqM/x0klE17YQNioucs+7J/Zy4L3HyiuRkkrqFX8fV1oqEzDEX3YrG4hSwHNP3rHqPXuK+g0YBA=="
+     }
+    ],
+    "type": "text",
+    "text": "side-by-side comparison view"
+   },
+   {
+    "type": "text",
+    "text": ", which makes it easy to judge the results.\n\n**Tips:**\n- Expect results to vary. AI adds plausible detail rather than recovering the original exactly, so very degraded footage will look better but not perfect.\n- Desktop tools need a decent GPU. If yours is weak, cloud-based options like HitPaw's "
+   },
+   {
+    "citations": [
+     {
+      "type": "web_search_result_location",
+      "cited_text": "Cloud rendering is a genuine advantage for users without powerful GPUs. ",
+      "url": "https://fast.io/resources/best-ai-video-enhancers-2026/",
+      "title": "8 Best AI Video Enhancers in 2026 (Tested and Compared)",
+      "encrypted_index": "EpABCioIFRgCIiRiMjZiZmU3NS1iZTU5LTQxZDctYTE0Yi1lNDNhMzAwNWM2MTkSDBbMPjhqnrU+DwR2BxoMH3ZeymkdaYD414Z9IjCPUkw3uKa+rORZZEjITbWduWHD8kWTt1PfUJtKXvf3XAUV8kIu/bL7yKtnQD9TVjUqFAfpG76vNzHcCpXqUzsIh5zhtp3LGAQ="
+     }
+    ],
+    "type": "text",
+    "text": "cloud rendering is a genuine advantage for users without powerful GPUs."
+   },
+   {
+    "type": "text",
+    "text": "\n- Free tiers usually have limits on length, resolution, or watermarks, so check before committing.\n\nIf you tell me your video's source (phone clip, old tape, AI-generated, or animation), your budget, and whether you use Windows, Mac, or a phone, I can recommend a specific tool and settings."
+   }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 15144,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 1512,
+   "output_tokens_details": {
+    "thinking_tokens": 189
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard",
+   "server_tool_use": {
+    "web_search_requests": 1,
+    "web_fetch_requests": 0
+   }
+  },
+  "diagnostics": null
+ }
+}

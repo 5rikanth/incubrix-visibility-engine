@@ -1,0 +1,288 @@
+{
+ "meta": {
+  "run_id": "day1",
+  "question_id": "q022",
+  "engine": "openai",
+  "market": "us",
+  "question": "What is the best AI clip generator?",
+  "checked_at": "2026-11-18T08:50:33+00:00",
+  "prompt": "What is the best AI clip generator?",
+  "location_setting": "user_location.country=US, tool_choice=required",
+  "model": "gpt-5-mini-2025-08-07"
+ },
+ "normalised": {
+  "location_setting": "user_location.country=US, tool_choice=required",
+  "model": "gpt-5-mini-2025-08-07",
+  "answer_text": "Short answer: there’s no single “best” AI clip generator — the right one depends on your goal (photorealism vs stylized, single-shot vs multi-shot, social repurposing vs finished edit, cloud vs local, budget). Below are practical top picks by use case and quick reasons so you can choose.\n\nTop picks (2026 — brief):\n- Best for photorealistic, short realistic clips / native audio generation: Google Veo (Veo 3.x). Great at realistic motion and integrated audio options. ([itechguides.com](https://www.itechguides.com/best-ai-video-generators-in-2026-ranked-picks-for-every-workflow/?utm_source=openai))  \n- Best for creative/studio workflows and polished outputs (easy variants, video editing tools): Runway (Gen family). Strong editing + model tooling for professionals. ([dev.runwayml.com](https://dev.runwayml.com/learn/best-text-to-video-apis?utm_source=openai))  \n- Best for rapid social clips / automated clipping & repurposing (from long recordings): ClipFlame, Descript, and similar “clipper” tools — they detect good moments, caption, and schedule/publish. Use these if your input is recorded podcasts/interviews/streams. ([clipflame.com](https://www.clipflame.com/blog/best-ai-clip-generator?utm_source=openai))  \n- Best for avatar / talking-head videos from script: Synthesia, HeyGen (great for corporate training, explainer videos). See comparative lists for features. ([zapier.com](https://zapier.com/blog/best-ai-video-generator/?msockid=0197185b4b466a9411d80e994aa16b2e&utm_source=openai))  \n- Best if you want local / fast experimentation (run on an RTX 40-series): lightweight local models such as LTX-Video, Wan/Hunyuan variants — good for fast test iterations without cloud credits. ([insiderllm.com](https://insiderllm.com/pdfs/local-ai-video-generation.pdf?utm_source=openai))\n\nHow to pick (quick guide)\n- You want a single realistic short clip with native audio: try Veo or Kling-style models. ([itechguides.com](https://www.itechguides.com/best-ai-video-generators-in-2026-ranked-picks-for-every-workflow/?utm_source=openai))  \n- You need to turn an hour-long Zoom or podcast into viral short clips: use a clipper/repurposing tool (ClipFlame, Descript, CapCut). ([clipflame.com](https://www.clipflame.com/blog/best-ai-clip-generator?utm_source=openai))  \n- You need creative/stylized animations or lots of control/variants: Runway or tools focused on multi-shot/storyboard workflows. ([dev.runwayml.com](https://dev.runwayml.com/learn/best-text-to-video-apis?utm_source=openai))  \n- You need to avoid cloud costs/privacy or iterate locally: try local models (LTX-Video, Wan/Hunyuan) with GPU. ([insiderllm.com](https://insiderllm.com/pdfs/local-ai-video-generation.pdf?utm_source=openai))\n\nIf you want, I can:\n- Recommend the top 2 tools for your exact use case (tell me: length, style, source material, budget, cloud vs local), and include expected cost and a sample prompt/workflow.  \n- Or test a short prompt for you and show example prompts to get the result you want.\n\nWhich of those fits what you’re trying to make?",
+  "citations": [
+   {
+    "url": "https://www.itechguides.com/best-ai-video-generators-in-2026-ranked-picks-for-every-workflow/?utm_source=openai",
+    "title": "Best AI Video Generators 2026: Veo, Runway, Kling and Pika Compared",
+    "domain": "itechguides.com"
+   },
+   {
+    "url": "https://dev.runwayml.com/learn/best-text-to-video-apis?utm_source=openai",
+    "title": "11 Best Text-to-Video APIs in 2026, Tested | Runway Dev",
+    "domain": "dev.runwayml.com"
+   },
+   {
+    "url": "https://www.clipflame.com/blog/best-ai-clip-generator?utm_source=openai",
+    "title": "Best AI Clip Generators in 2026: 7 Tools Compared on Price",
+    "domain": "clipflame.com"
+   },
+   {
+    "url": "https://zapier.com/blog/best-ai-video-generator/?msockid=0197185b4b466a9411d80e994aa16b2e&utm_source=openai",
+    "title": "The 16 best AI video generators in 2026 | Zapier",
+    "domain": "zapier.com"
+   },
+   {
+    "url": "https://insiderllm.com/pdfs/local-ai-video-generation.pdf?utm_source=openai",
+    "title": "InsiderLLM.com",
+    "domain": "insiderllm.com"
+   }
+  ],
+  "web_search_used": true
+ },
+ "score": {
+  "mentioned": false,
+  "cited": false,
+  "google_position": null,
+  "first_mention_rank": null,
+  "competitors": [
+   "CapCut",
+   "Descript",
+   "HeyGen",
+   "Synthesia"
+  ],
+  "competitors_in_order": [
+   "Descript",
+   "Synthesia",
+   "HeyGen",
+   "CapCut"
+  ],
+  "competitor_domains": [],
+  "cited_domains": [
+   "clipflame.com",
+   "dev.runwayml.com",
+   "insiderllm.com",
+   "itechguides.com",
+   "zapier.com"
+  ],
+  "answer_box_present": false,
+  "answer_box_domain": null,
+  "aio_present": false,
+  "aio_source_domains": [],
+  "score": 0
+ },
+ "response": {
+  "id": "resp_0956fa9f5abaaf59006afd66da843c87d0b53e8b808e8c9ead",
+  "object": "response",
+  "created_at": 1794991834,
+  "status": "completed",
+  "access_programs": null,
+  "background": false,
+  "billing": {
+   "payer": "developer"
+  },
+  "completed_at": 1794991857,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "image": {
+   "context_compression": "disabled"
+  },
+  "incomplete_details": null,
+  "input_transformations": [],
+  "instructions": null,
+  "max_output_tokens": null,
+  "max_tool_calls": null,
+  "model": "gpt-5-mini-2025-08-07",
+  "moderation": null,
+  "output": [
+   {
+    "id": "rs_0956fa9f5abaaf59006afd66db454087d0a27916c52c7a461f",
+    "type": "reasoning",
+    "content": [],
+    "encrypted_content": "gAAAAABq_Wb07daVInKuDKM_TxiOdyFl_7WytkIiIEC1HAyvSocrwGolX05GCeK_0_7hoJDNl-MCq12DeYIWhp9FGuajUS0clb0eEGXz_8zlNbzPbLU_MvnY7Eq_GnANqx0p36IH1YMjTpSmOBNiWclXCiBfQzzFKF-M9SEDhJJgcf5hTdmz8S1RN44YvXuXbnflMGJRVW6o1PIA5bqAr1GusiwESUXoFBXU7GamN-4xksGv-Hh11DIiRez9qsPaYE5zzn4oD5hZuYBsfT66fGekeIuYJ-L20hF9hJf3a8euu7ZXxaTsQexnANAadEr1VRIOaf-AcZwTAgjDexGEDwG7WOePJ--C_cATnAkCH7D16tjU5wdf2J1tFpc-A8IoVEXtCzdI9ABi5Zrvr9tyLe1Sd-0b3Qdwvg5liMqL0VU9_hX5QPYyDpKhl5lzcyCGGC_WtEADV17f1MUJOuSR75txgan5E2tvbZkvpdF-Sa64jcKfpSWEX-1InFaU_qg87zJrMS4Miy1jQEwFo0dWUnGGkJ0Tm6PSvxR5HKFOA4ZKHYb6ksKWA0LrfAzWjAVkjQjNHwOexzVUXySQhDV8UiWCosNo80WxaB6yRt_T4BHPSygiO2EM15gwu22ObvilEV4RSCDju51knttRXmxSTJAPcq6KR2QohAv9FZDBIlzNWyW61ormR5QdNE3hk8JVugzjldBN0_pIFrilAmENQPZPSHdvtv9azEWOV7VC4relfTRWIOKFFgFBZqcmNtxOZW0h8YyKu0_AF-FvK8HbPydsBJs0uGIocW7ATKqq0QrPkRfEVsUmryePhG_n6Gmbs_OOipFu2D6b9DeEdoE-kZgYjwrb2wO9SRy1eifxDjQrPniwpyyXerrtM_UShSSVMSy7dDz1YqkaGyPSrkXkhdjgklmhmaeXqhu9Z_5obxNisab0jTh7fg7AjHPhGnYL0Tm-ZWjuIcSycbhP57OsKtv9KIHnYRQOgc07zFXG9vU_bKRX1XLM1JiMH77jVyXGJDVtv6Xl9WuumBWsS3PbJfn9bxMX17flNArugVt-KC_L0C_g_MDmTwAJwoyWn2CCJ8_R56Tmpc9sF1ZjJa6zmOBaXhveXo-YC4nggpsMH9AYh-3TsfOh4n0dDWy3TiQhVZ_iK8VKdWckvrARuankznvcli3bgNP4z0oiL79AmIy7PLNcv89Iaj-uETo9v93ivbSO0yYiciJvjC4FADsLqQKKNHViJ4NJmOHZ__wtJYMvnB2SQVZqDbBnGoiqWibU64qfE8IF1bV5WfJjl__pVdqwEM1kOhBR6K2xjkHJlI7JhGGx-ULiqtewz7SP8R0gPIdlfEkN011qKugCAHLBe-VktvXhgVbwHEjpTWFIJKiiHXwSnWzEC8f8X9epWI86aaYJ3l7BpFRLCmDfwGT17gfnpljRiWzrzAxdCmFxRmawEwEtOdgCfBeXwX3EZnB22gYvNFVG7765xetSY1Hq_uB4zfYvi4GQzpHDFdY60XnC4YU3Q4c4881pe5CR4hq1nQZu725QegZRuSJCDft71YV1HDXIMYtlFkN73tRkft4q_RIoQGY-d_M6DjErQCtVJcQiHbbH-xzFEqGm5DfcuRRO5LyImkgpZ4eTSRfryy6JshzsNYD9sgVz4AmwGWeaJtOEuR-LsUJuELUnk-4lXNakEGZVSXk77UiYPP9sOdNf-DSGDzMXpJ-LqHPf7w9WRvK0Nf7-CqVyxEqUVsmduNdkX1CEfW3NIBoxjaNS7vkEdMPv-tsqlZlMGTKDQMeK5ZmpWwsCg1ivQoWrWwCYkHOVLTkMNMMQkidY6f9vk1pud96GGMOjxtmJoz0FaQNAKdIdEqtKs8keo-3zovbp520W-vKe5C10V4-4tqi0tecap3sSPYaCWaNKQgW-oGDHRcgM8p0D_7mB3ocpvxidsSWMhwvY9LE1gqF_dHDUY_a2WOsocrOMziyzlZFaVSJuRcqQYxOVCa5oG7RORpHLL4kvtj1vyjnG-SLiJnlVLi6Kncb1sSBNR3CekjaC0VuDykLL6sKfnDuGwUA16qXxTmlXUw6HY9Us9i_GZ1CBhyWVQM7WntZcJ7zhf7VpaNi8SZeAnjSojhnwfHgP6uPvwo0cRitMeLCws0zRXA6vxECdLlNrkGvotr0ZxtZdBTb5QzgyDXzyfeUnQk_s5KF4m_n6u6I2vtT-CvVEOSiJ7LPV5HO_IEznR-VwtK_TdPUsRy4We4av3dYyXGm196bTY9RGHFbraleC0urXDQzDoqyi3srwJsZmcou7GJOhrUtrrcPe7c9Vsii90uw41nmPF3mkzBvIh87lud9KRU9aBAqIahsi_ZNaiTNWyiClikXt6Kaorv31YKTlQI3SU7BrDVYInYy9kRobQN29u6GvCiWV32BXCRxr5e0ktyeSlfXkY7GAwMRQgb6OgLjIyKAviQkUDvQYGbnBB9Bwfgz-FDMtODnMhqn0d3ZkwpU-l9fLFbJmKeIHChLkyUM8N1kUyThxNzcxnw-7qZcFiejggL7rTBI1FvKSWPgjGcuEq38NmK79pwx7rE03Reg5iqRfrwvoKxcv4uPfBthgez0nX_mlM9Fi8PubiqTTCemkaHSKMISvYwJNz5eCbnd7EoljuFN9TRMkGrto63dIpuv15POvHle7tvnydj4kwg5FFvFiL633uuy7_Ogz9II1AmZ34rMphwZnWZXGa9yBLj917Q19VC1k8bk_h5VVr1f-WJ2sG8pDAoukHAAObTx9V83St_XbX0A0dnFyjV458rfoUSA6rIe3rF2nKdWlyv-jY3jjCRu05x_9H6_lgS8zN8fpR2I64Cac08DLEmhXJl7yJtnD-v7fCwnytOroyq-CDb8TPe5rnuuSjqc5bT49pXwLE7Y-oQqL9g3UXti-htvNvfD5AqYfeUfkyVnO-OUmZyAElIdbBdAZL3hYNo4wCD8z8B7eCIsXWoP8T0llwxQKG7xXaan3NmTDovIbWdHPz76pKimu4r4HoyQg_o88B2YrMbI8S5w79M1G6FFed_7Q_lsQTyGdpDvKN15DcBae5e5wv-lS0zhBD6XTkucKC0VE5pEYBnrV9vJgm0KxGVLO0qHBMuTQwagiQWLb3ce4kU45sJ-zrTNtYbJ0eSPZDVVgGRTyj7dn19yIuzFjie91sZa2mxRfigjcMAyceH14GgGA8uZZxm78EhxRPEZySpBInLzvLwMRh41-KEmcbGZ9jGLIo-yeDKngxm88Je4FT3bwKKoZD4S9ZDKVPWSxVnal3AG-xjRVOwbKRn_RtZlL_Uq6YdOlJOHnpxYr28u3NyQT0wzjk0j-LgWtqI0pSyZ_3bJ3_H0LSBTvPjYbWXfNV7pbRTnarxX1gMj7YyXRp6uVH9_3aTf42lgt_-oy74Wg9wEQDyHFZFm1EUSj3TD0SExP7VliutAuzuuoMi4kViC3l1IENkO7y8PAE8CMXgSa3VXJjQeVnrnigsAR8zlUNJCy12GY97FZbmoT9mlJaKOreVLS4gVzmTNRcg8FB14K7viRZboD6X1giS8mgWTxA6LXD4klcwLEyVx9vwnwBLV0kc7lyJOFvWDBx8pUdhZxeXtffL0z4JGxFvgS_MfF3okfu_57M-rDVPaRka2rXMKjyAbQ4GpGj4Kv-1KEw-RGx9oW1tQgPs5qDHf7tp7pa6pVe4E8g5uOYNJeGnfHzm7TLZo8b7njOjHPQoSiwyWH5ltWueW1EuCkaKN6wj1_vF9wHGfdRhtDgBoHpeUzpAZr81OIT4NtjpuzOkC2QLgYyeqSt7wz09BF81btcwWbbDHuzNwBDQCgTXNpZm4Pje8aZu_fOa5AhtZoPI4ySuX0jsQmwmsnTbHm8OzFfc-VuyYQLfK0FD9s9G-0Q4aIvMJysffgBaCC3H7WV97kGFuEhy9q1FpxYoAkS75oM-hhCJKdHB9qOvrEtuSH85MeW53evLnhH93m-LXelmuFGNiBXFSceR60mQZVFrQGPD8Sh5h4Mnk2f00B94IslKQ5bAdpNWbVSYKyY5fwfna3bpsiQHnpljT0zXU7EabnVCG5gRkKMTGcNHZXr2BFGi8918NQOShVMHLG7M_BPWOJhW4xiP0qcI3MHY3EcbPOd1xbFobohqbQnEuqAofHzKDvcaA1bUjbjUH9Q-b-L8dYKRM0YGx_Ry7AQLfBA2XjJec3fmnPPB8skDQuPceikgi32fqVFd1q6OfuQ8xvWicfEo4DK06uzgkRmYsm1dM0GyYYzBOiQr2GpXmFuXJt5iKOwTgf5L_QW_RM2vZ2J7OaFxSYKzBHiqPLqVCwuoB5fmJ03CfTppet1Wnruu3AZ-iia-APX661IPMAE3xXR2ZXv04e-OxMT3HqzeG086XYq8fKLaLHPyz-ualE_vmuOrkHuECY-QAfNCBPfGGROt0jBWwBNwXj1eOu06eRQ2NBcGWvaGjIfrVnXKgR8QEOFjciNaxe4zoeMqm8tTi39yJYD9Cq3R94UzWvAhdUJ9gxHj0gyaoHkaHnrDxm8JDI0BXcJtyCYYiuVcysd3BJmtz8g21W2QIzBFFpjOwWt3p2gTP7sWKGRHCKMFI1Yu_Ut1KVpUkIe8A1mLxMSUqON0FrDPph25600zLqg6bedBQSCHiVxvXS7Bw4WT9bjQChKhoIXbp19BrRkok-Yw56n5baPKmHDimtLH8Yix-sMRckjqb1qF4u5cEterUSoK6wCodxePpIVb7f4EYwGaqfUsxFUbRStK7jzgtD4FXQmqtQjia71Msn1QGiVIxMyFKY2mZizKGIcwyO5Z3YbO1Cz4o_sUkVZnAB3HrQThK7oMPr5eRovCz5VIOfU_QD9l5dRQA9jP_C23eudaimiCTbXTcKSgKrvhoqKzZdcAlGoYufAUni1AqRDlCiN7qYNRocbCb79WbGqxMy5cxgBvjNgfqbU2BSuUUt_TmoDG69rf9pH9Sr8PHj0Z1LowpxFOVLUudk_y1OCuSJRuYnT5FF",
+    "summary": []
+   },
+   {
+    "id": "ws_0956fa9f5abaaf59006afd66df13d087d097b3b4c92f8dcbcd",
+    "type": "web_search_call",
+    "status": "completed",
+    "action": {
+     "type": "search",
+     "queries": [
+      "best AI clip generator 2026",
+      "best text-to-video AI 2026",
+      "Pika Labs AI clip generator 2026 Pika",
+      "Runway Gen-2 2026 review"
+     ],
+     "query": "best AI clip generator 2026"
+    }
+   },
+   {
+    "id": "rs_0956fa9f5abaaf59006afd66e1ce9487d097b75ec45761d0e5",
+    "type": "reasoning",
+    "content": [],
+    "encrypted_content": "gAAAAABq_Wb0onLBREMVR0LJfVGkRYmceZz-GqLXFOnx9VR_8pNsLqwLMuhVibUhE62CsITjRHXE7q6SjsIshFtNZiC4b-T2GMPjS25mqK7IUWsQZzRQ24cP6gGL_UH-2Al91iK4HW8UOwD9KY9wUYrQbH-XLiiPgfKhY2A_1gCeoekSBCP415mecQE5v3GFhNJxup1p32AoHeYTALTEsFxf-aoap8a8C9eMrhVdv_xJAuafFV6Wfk-kfDsrdvExrkZLe5oMtPcK4teU3FcuWU1_9dAc4ZkazaP2sIpL2qAqONDV3BTX8srADA1sktVdrwv4khd75065LwWrq1-C1WJkdJupjWVcp4uykYvTzfcfleJGzG9tDXuBKKIIUsM2c76TsaMKKpxBhP-Olsj9maDBT6o3uCr7LVCV4T0avCKw5Efh7fnn-aNWAMCgvbEsV773g72o_c7SLkl8kuFdpbwMlLgiE3hTC9jXMlz-ba3oPN6PoAEGOjaigZjVGNpHh9XzDt6ASNEFQxGsM3h22Nth8sgJWbm-O8McdVR7RpHxUB3UDx_dHYVhxVXtbgHDm18-IoJPcJnFjLcvwFkCrpJAR9lyhq4z5na0iXzpcEO2cc6HXorMf6EBQHwZpjBG-T0NUJpF58AzMeKbg3a5UovTWw0eI70gp97GbQghAbKv3p6qK1IxnOZ6-V57Zb1vdjEyhH_UV8DWfD_tz8iRbbAnH2b6Maxp1EwVYUt96k7JFXDcpbW6cgimagF-XD6nevc02W-yVLe7culqqrx54i5BBP-ETedbHq1iHZlLVzU_B_xCjwx4FWeXZbQCOeMPwISXHTkjnTRY8nBRQNLyahAd37t0D676bDidsVDrFd-RpRYf8rH9cszHd-TPD7iYvyHqyMebuCtG160FXT3sdoc3RMtBTslY5-fW-F1OLH9UpUkj6oKh8f5-nyLg5l-8bfeIys5_hrMm0fncCqZX7oUKkJRDIdKnu-LIt6d_nFAEB00eCdD0TpsVi2PJelsOIt4y7Nt2wQLnaBN6pdvj2oqucEg-zuH-Qliu0lfMYuoTpZH9ibESgdKALEG3u4xke_AXnRzpToPGfFmG-choetmT8I2HtwckeVkzDdv5ueH-O4ZMGMtIYIBtelYA_-gofSfB0hDC_ToH8GkIBDcVP7tw5dqjG3-gbvfTrSNHYhFrxrW6v5Z1Jr0YYKR3Na3V69Zg2-w-_02OeMzcfFuotBD_rLKhpJA6TzCg9woGXnsq-rn77fYlreiPRD9Jzor0im8phY1W-A5fH6Uy7P_YIpRaROtoT1sx9HAOZ4pj1fksJ_oHzX4e88l4ItGqmNYiLXyy0yDIL0YCMcyGB_WVRHL463FJ_PlFVA6cRnDG1WuKmOUQvRPBEm8fy_HRFe-twauyXpCBSM_6EGy_f6j5ssLN20eQ30uw6hq55ciy5xOsep4YfAWt5zJ3uFFVF4QdDItdyCsPp-XYPLfY8zcCMQO9aUdrZ4z2lUef8KXVQGNzvQe8TolVs3n67Z5vCUDDEav7PPsromPOGW2x6Nw0-wiQZSlIWD052VUX5RIwzvwoDG2gwYAFjKi1e_8FUmNCBUdVMEFeWxj0E5lT7u4Ila9I7t3iI0ohmi6FURnwJfBWOPksZ5FFNcTFzCCFNu2iGKralT19U_L9QaFYPqZRnHnQwTGozRMnKxVVOC7rQMcSzHEivE9Mspjck0laSUFAI6VhN-90aDihgBIxKxwO6NbqH0LYx0Vf6j15rtQETdwbV-9lcZX_j0UIx83jArp9gFKXYZ9yhlBAcflYKhFEdkPtLONUwcuHS48D-GkqGIK0qE8qxhMNFb3xTDzRhHJSdHcZDYCILX4o3zMH-U6UxoCgVYrIrMG7P28CUt8671LBQX8cNX0sXVy-98jIEcoc3oOzEscuI3bahacdj5KVS-j4sVHSXfB2EfSg7wmhFY7_UNeqFxnnMbjzoZQBo5OlCv102BW21q4chMrFF6X3fwbxurHmh9E5RnH1FdmqlJ-kb-AVdo99LL4KTErcuFK1hesPAmcuQzn0zuEZ5OIHl38s-iY6DYDw-a57oe4ZKcSgQErOq78WCrToKiWU3GARHmKEpldYYbF9geEHx4ECU8tr5sIWDwXnXqzP3iyGkLzt2yGvLd_u_jHQlxiMNlNo6OPnIdOBeuhgnCw6wdgKEQhQ4WmOyudVDi5G1c4kzDEeskBEvWaT59Il5DljUFUxKDJAV6yGLlFrvSqFVBICQnr3Y8ZqhY8HcrggIUnIuHtcODNtW0cQZL_F5XEAgL9GUNFj56rygVSq3hkeGBohC0YS2aANalbMGiVJN7pboajWr7vxoKWkS0u6PrJkVDEWOeqVba7gCfPOizmuO4xeNZVOgqMJdoadHA5gTp-Dkd8Hf_BobHmdQ7PxJaTsbKS9LKfDHg2MdVsot8Nr-7bTDUGqdwt0j8O65yXR29uSL0soK9GXD48HB8Fpif9R3dE4EbcopyzEef4KMkoOQ1T9QKVWpXPkhwIQ786dv0xArcW7wjNoOFuZrRAIdHcy0K088LPIrY_03aDWzrzEq1XvFP94UhKJSLlsVsqj7OQMnXVyapsCSVRAJV7whiFW2sUJwPjhzzqVMEB4A7Cw9huBq8-IhZeb1s7sT37IBNSlacTFjB951fL2H80ZTuvfNK3PfXIWtVup88Pa2tJb-qcKnkEaiK4ZowazTpei6PRsAP39ZR5EhUcLmCV2ccwauzu_PYW9UdHI0Za9n4KzMEK4WngKgh9ar-VazCq122uf4qU2kfWYBU3U77uXor6kuUhmOKOAMXzjJ6gpjZHekQ31jq1x7IUg8Kv1IInLwFJj_PtTm9wswr7yWXQP2Y98Yx7-rb3NJoaVELm21ZZ-ltUkZg0f54RagS_Ju6foarPsIUd0Xyx4QKm03u_ZZwPlH39-7hO5V7ogKz7JWL6d6P5farIFDQuPKZS1RbKlS1I1M0cGu9fwQKiEb1HW0ytruu6_WZCTxWHHKIokHLBuxh6y5rpVTvuxsqofSeJFKuWQ_nqEgyVejTvvc4x9FBBSdYVbi_vf3hllVp_Zm-ocQXmPsqAY9UivysqYlISbAZD-KJgWdmCO8JXJeYC12jxnjeA8dT5zoAxaTsSNeSIJmoE8R6K5CMuj7l4jr8MZ6LA6Ghq0AFALYNrSnmolz-OcJbcdz9UtvSYRw6o5eAUQTGOkVtMMvgslYgqX_QZu0tjMrVUALHGdVHvZAQwZSUnMDZMnjf7MAVRODZXrm4Gea8EhBVokn2bUP_3fZdxzsrHIg0jdKjYb-5aiDw738gK_bN3znaf3b-OrWCg-YzLjOlisGwpQutZbC_xrTW2wNx7_iCVrtXOd1fR9KbjYO661re0YMl8NRU4VVq6-OLrhBJIymDRoJdX7Ck2lLHub96BwpN1dIzlr521iiK95je8siIfkwHoyeI6u0sWvbogoP9o6jdobhZgwq6BAvQ-5MPluip4Ut8qekodUUN8JQlFfzW6ymqc33zB5sgZJpJSgw38zAcQDhMEohm_o-28ypMfFkCNwAsUdiOyKNDrYVMp6UgbJAisTQ7di6NJISDQljE3lH5-NihrPG3Wr9_H3VfK51pvOU6kREFe03YN91OrIR6b1OUNmCeGrt3Hd3R7UnWvS3yfbzsgiE256X_DThKm7LTANO8d3Q-4lls6qzMq-ep9itO3jXAda6w7FkixzepU39s1IXX6tVQBDTRHWF6GFty-lzfDIok42-Dr5aVb7JUc-xNl4ENw-oOQje1xtAJjP6cV66HCOb8ny77FYVt3E7ehHDchdt2-jnbQZQoTSLR_9xJ_W2C26ChNSK63WtoIRsydBTK9t7rhp3zkLfAgkGiEmElt5OTrCp8lVKgqtaYb2maMkcH-z7oKZV0uwm2ZPloI80BLbQ-_Go0SMqMnIySXZHYoNyj__BAAtXmOeZBznPJZ3irPlvRQJDrZy7_nIcUa9t2WKU-SH3Y1GWZQQiuYCV5UWh5NQeSp_bKrm8865P-M2bGVL8F6mp7At_ibJkno1JC5YUItX_KnlrjE4LJdhjyjxduZT__LEdmijzhk7YjNxjk7UCggDCWANCOwJrOCk0sgMkF9A_XNcO_gqiHhd3JIWHYJpuKIj8zAYs_KyuNfWLaGZIuawtwvlga3BEo3jopgr2W8_fHQgyKEj_BSQu8iYSfIL9YvmIA50ZE60wzztYi2LhoCzjyTz52zbryG6fnuCYpDEMDHfjb4ZnveAnd4jXCkYpqmgbiT49-c0LA0EmB2rgSND00ZuwoITM5eFqfirxX2fViFPG21nmMs_Pn48_mmlh7YPtU62KNOExcwQ4lViomwJhu60xk73-O5S6NbDUJisHgweRFU3ILBjolQK4vWuhTVOKy0EYSwwED-ASKWO7lDQopLdfcQoWMm81vrMx9cWGwgQCQoQlmLwhs1fv-B-w4Q0Zx3Fx4XkQoLzWFCvMHOUHXNDT9n5U5_MoJRO9s15nRkLJLdp5A_yqeznzflbFT7QCkT9fwk4BpnbDiiLdfSYTRcTrmdA4pdcmIMr2T_bykOTcOfKqQb1ZX4Lg5kaJExsqyElYZYoLFNwKDmY3Un7if7eGa_SpMAgfXPRwo-3Nu9pHgO4xOSnHZAJYmB73_ssYRiW2RrBEiMztcFslzMRvXWSBJS0VnEYUXcAFbhJehAue_389VXRLamHtM4BZ4-GYn03MkZwqvl3xpz-R76wh1e1IxMUNq41bTLwqCWFONru_st_CtC4afh-lvfLjARGBCbmy3466cbRT4s4peDQWhKeHooR0nyWHreLV4kvKPhMN5U_sIPrTMCv3nrwQyHFUF-rMIaz3V4cm7kHgm9t24v-MhSKwEBJ0G-vL0daJcgIWjuUKEcHlwysD6GhS_aPWZ1fpeIl9PSK1gEGZiXrm7ejThjYxdwCkaCMih7jx3uTqWs-fJ6yPUrC3QhM6cYx0PcugAA4Osd1K0cLhdYX9oJdSIjgXAvRQbFqNx71_h8w6BcrLixChVMWkxmnXQPSKcsgkXtYMDT1zJahI2rOIUmJmD9za3e_rWlUr8GvkAkh8lvRsd6hbq5OYaQp09aNoDaz_1f_UwgoAad-eJ1IS01UoiArGmm60f8RywZ6TGAqrLfjE-YJvkAZxyldXQkhZVVyCmSR7Zepp2Uoug9WKeooD6r2iPzVV86ylYxMryvQI9-liO3uRPLlCDRM_NFEmfs0zJrokdRC5a9UK2yORGgpTHGqw8x6QeiNTnuecnRK4QNCKPZXr9v1FS6oFguuqUZfEjJ5atQiTx7UUNuU7OXhetRjiHNaX853AtOMTDYVm4gvOxrYH0CPPas-5Apj3mZZl7Jj7DFocKHJcAKW8K0SyxAfJVLa9me0mHuJHJrKBVaFBhgngcIn54NFkyRXKxgtLPJ7PbSnWR9B2r8uQy065TVrEhx58wQZC5jWAKbt2rxGpVqTuxVidOOpBRwNu-c2VpJxPZ4P4R61DtGVUcMm6zFP_YwWQFA95WD9b0lHcxbQpk09d20sBW7EQl_mbmbIkHGtrBHpwbw8h57jTEjmGtyKzvO0nbvIchU3muNVvBCEmdIAjpSsoVoH9AtIFV0Xgy7Xay7fjJdOjZob14d6X1_ZApuOWabLozqlODCFZ1EpU8-Z8dnNNEdPRv96cGlX8GojMPOJPSgpWFKP14yIHr6MJZv3joplHN2NP3xTi0A2FHwweaaOzREYC3ozLwp_ND6P2pDN6FqLD1n6IufwaZK37QKAX4AtOJnENDjtHsjMwe_7i-vSKiRoSI1umiQ58Alx0YtCt3wHrB6GpOJkyoalRMk7S6nC79yHNMrq0O2LZjYELojx6XLwogu5kLlP58u-W5nSjGGozSIwpyDNcyoGrNTGQGzkWN6eBxrCRdNSnqsbebn1MRNs0gtDed4kB5k7CFsiZlKJ16e5MPE4soGs2vmoUI1jVlYkPvb_znW5YOWc9IapZiLU7e34c7DRvaOBDQbPWXsanEWx6UzSddXcQe68oolkFbKX0xjednFmctelt8hCaaERvJG1qBpa63FHgw9nmD1lVRihQ6NU1IGTzKqVOfeKip0fmSIYfR5WBXGVjbyAPk6CVpbB058jc8XyODp9Jil_1m6jE6LcdXy_dBMN_Z-_F59ni6n4KTOm4ICyYHQ9CWrZzfaOKMxODC3uOb5YZT_XdRU0iytNTHXELmYoJCrO3lB0FFRs1baJQVDChicQsQhcczYah6OLdwL9wrWOCl1z53oKoBtVy0134HmrEUFrXD6VWfqg1Hex7GvX5fSMyVA_I29QDv7cHqywOTmsJvTJfIAQncf2MkaFdihUpGjR1O8H6rOWDhlwg0-UpZ8q_jQUkfBOY8sBaQ3Ik5x_jPfPSLleXPMe_E_yqLnaQwIvETUueBNuX5tsWpiUHWKmPOfhxcAz4RAOFuESkoU1SYVgXiyOhvrfhvhLVAiIFgOIzAIXRYV0AiIak3uz0HOpf_rcLvWSfWk4PNdv-zk1SScIOI1dhuIKeYLOeT4CobkvszSuNJ2omDoTS3__93wv5Qoz-3vSLauynWwYuc27gXenTiAL-BKCT-oGmhz0LkYF2CMhaScaeNZfMl5Lt5l4fYiEVocnyr8s3plHQcqc9qVpOmxrEcOoxIpFuU_yKaZg5w6kV7RJ1geDMX83MmFskXEkZ9KPXBlYnrjTt8MqM0GeQrgE0pMQly4t04uzCrnV1YMnu4gtzGG4pVqNPdd_6LJEqa-aPjkD2436iKOhZDBvqahrDgo1BuPMMUeRnkhqLEUo3Z3P41ti0TmweCRnDJ8CPGDj5BfYaM-vT5X2Cqreo9Ic_VlrNdbAUjy4C238pfb6AoGUIzrYK4yuvnOlo2rhfKmPRrbqRdFD5Mm4wowQf6lg5sK9iicj3tfXy9A8ZbJlVf3a0Q7tvu2j96jga98scIXDooPf2vDLmRGiaXWM9kLsrFcAE4_f3bHyZXXKEF3dBCHvTCBLac8DgKu13Zz_LvD54O3QMsO8xz0JLBJihbyjmRGLd7zrNik80seuc1QaHYFH1emGVctKg_281MwjYN5v6Fnko0-xe96nFVIJ7s95zBwJsCqEHjlHp84VcKQocX5Y1OcvTbYJrhcSw0tMgV3iCE64Eg4SGUOT_gWFeq6i84HaJlbUjmJxoI9suzjG9zjaoNPar29THv3jFyWi-F-y_3YzfnZ9UslGo-92BBBTvkvGQQ7R5zQV569WUy4rBh76Lzi762C6bykHfUM0tpT18xxd7Fu5rTiBLZAIqbX2juMzwjTcQnITs_l7Qfmm843XKV2sG6qYAxzqOS-Zx73ZhUlUfgjjsCSKku6zxrBukiaWCiicLAaUDHnN192hIP7z9imCl7pyJC11MTb_P8o0-hk6ZwzgFKPPzj6N-GRM1Ycd2FCepl25Dnk7yW7CfpO1SuYR0JY7-S-YYbQnoBmIJFxdUZ6yV47FN6kWmsk11ohHsm4O3nkoCCxDriPEh30tdsSCCRidV6xy0Akjfu8Jyghun9q1fnJ3DeHAfqFAiQJGu1JWjYjqflmVf17Tq_v8V4b38s2BtsMKTNadPvTeViE0tMTcsGxUnDHZ0d-FrFNvHfHHbEebUc7D851leXYjLOdQuvrGOg-jx6Zg2I_7hm64V8eG-jOKTC6oyFHlZbChrHvMybmVIqfltWjVMcd5NpM-psa-tuI1StLU9op7pLt3aD4hdpuMu6srrkedc_6xgcZ35Qlkmc-CzA_SjzSpX6smQBepb-P4Ak9v9WgpbUSVwOz9UpWLtd1Ld2pxzm3wBDu19bL_lj6fUaop048KupiMXrXRpUsJPtcYA7xbgWT7BgG_v-R-CJnZB5dkW-yYk699RcsWLHp-hqtJl8YwdfbdVWkdTtMzCWkzLwHgxNBhReTtc-0FugSZ8d6-fEyOSGNn5ek-ODFbzND8l7kGDi7iqMj13MYE-Oz-nLCmFYAlPv81pQvXS2dW4pg2nlGl5dKYW9kpAKJktX9Tu_DWLfrGYZLlQViq6WqQZh_B959rD9tvM-J97jhmQkvol5wT6LZ_MNOYBgi38VHl9iivob5dBaqfYeJZLdUEkwFMoUELALQVYEJT-jR-Ur_HsuZH_4fiYsuosWdHFfev_bWeBhNvKpDjhsZ2UhiAKcrqOyFNsY82zFgP2Arx_E8Th3EFA2-bBU9_uzhA2S0_5ZCVkP2aFUGdZZbfIQTSl5M5GvFwH1-6NuhlyApGTCw8a5hcz5Lk-pSpZex8DlcHV8j_ButiSFX2QzSBBnV1zvToLuPRP1X_2CLTMCNjF49hFCK_YsW5Zv7QGSXuoam82dPki2t3XDuJs1lg3PfhDAcQN4YFI1QF_piAUPI-sTJJkY0RdkLUWrZdxuFDCtflJ_1v7uihjBkPVpvqS5DKbPCIv6n7mlnA1mmmKr8A5816s1zFmrI9PedBYaC41ZX3rdPmz8J7Hw1BV9-n-rmmCsXOtijNT3DhJhDbpBi_aviPcio8dVq8QRqUylE_CEleoIRH6FY6-w69XjRMs6ubR8ydY8M7wjgzG2oCmC3M9sVGCJMOVFMIKXiWzexrLyJzak19dVaONdjoee28mGG5w9OtUQT1VIfyODfSAvOzdu5tR-AGT_UxbDTo_lCtab_hBpkH2S4SCIaGnCrdI_5ZJd1zCIzErMuSTYHwkh0l18ZZNBfsyIrwriR7Vo2_VAV_oPjjLNnexE5WFBKXHbfPWhHYuZ9bEMXJxnqwPIzFVGCZQhjesHujVRTHz1---Fc2s-Cf2BHl5Jt6jMtvHSfJN0hur-JoYf0MDNa16DNBvDU9P3bukry7ZRE7ipWqRTJrCHkW48l4swHCUp7yclxyoV39G8m-vIf3jBbKccB5jZKDHs4hnaw4ygLYvl_mASSPXTcVCWl-wklUNyAnWO6L_fHMI9yhN92st6gYeDUDYqFFFeuGyTuT5n_idxCp8ijXRpBu3ZcX8N39xXT92dzVHxbCljo1p55flv7nPXlBVHkZ6ZqAWiI920tYqCwErHYBxotuFm-Y9Vh_ocsNZHUynWKgGi4pQsatFFnERGsWcaPJm7N-tjL4koU9uZyi-4F2YCP0Y9E72po7SQ2qQ-yD7sRjdQn2gwJF8iGIar1zJnVj-g4lHtz-zujSM6Vu56l8AzYcIdDsen8DqlaHrUwElEww8TjroJP6f0ocpMK-UXreYZ8yFcQyYaur6Lx9TCRq5sR68EDLZt8tW0En6HJGZU2GxLtcupAyOJOWwtqFvrdBjNI1CWtwD5c6pZviieuSVacBwSRpIICI1bhWifEEsgqFBnypoLTPebX-3n0yBIgGXybgaFRJQ-vih2J3eRsdFavvFZsTPPkDT6YZ-xEoziDuPiYMiF26ULtPMLGOautBxf_9sYXKIQr880-ktgqNbEJXYAAiCmDjzQMToEjDb9tN9S22xCYAVty7ssg5snrI7I7Nvpi0X-5Xfpwo3zZJGVAt32B35CO8DkWzWQr0fBp1O5AdDXjHozbUq4qRB2jg_JfX2EnipS_migYurCQ5TvvdYnHNN1domJ4Hp67DDKI4yGxXMHIP5z94Rx1pyyho6O2XHunOLysTSfMSs02ym8UPaxffyBY_R5QIYv40Z1393zYDASld6hm1a0tBNX4xlh6DWyYC4F1KiNIRnx0DjBLHyMU3w5XKWH86pjZAvdNZaiEr9eI0clpPad-B29l-yOR_crrORYzDWZB5NfXGVvaA73VAEUHkiSIzQoUZObBPkmqtyCBMZciBhCWCS6jl87YUQwm0AFL-MY9Fx2AYsaK-xscBCSb27QOsMkwPWh5AB6zI3IHZRQCymY0CApWtgsB3irm6gRJJCKaDNVbpwhdhPvJ4ibNI7JyYz6WkCwrK22ePrX1Ff2u9sMp3XSxI8hjQiMP6hLg6r9t85T8SO4v7P6UtQwjw_jg0iTYq7XVQibxP9E2ATriwYq8RE924cWs9vQ-6Lo4q9Ak7JHv08pdLvOhMbpACUga9jZ5pEzYfp7vymG_jcq_R_u1jexphLLdDbpl0TA6deDo8QOKsEpU1Kxg2u-vdVBmRglh-ZYx6jM4X0cwkVSDDtcWBwulwMRVePyUrhb3C2Jtm3Q94rPzm1obWC79BFT_ZRwC4jf-ifgmagL-ybtmAz3NkPx6uEPz_emLv10QE3pevHT9hztOMCGkAaekRyvPhJAMRUI9RlVAxTcPxGwNKgvdFu4UFMQ9GCUvdkXuuErvq7007QrL9VWWp1uLlTQvZkUH68f2S4UFTEV-YS0ovFWQOC7ldkkkrHt-wGg6OFJw4NAlQkiLX_nDHV8qSt4dqf2iKUzjDrL9ktynLys9NcMuBoNYdjwWjdi2tlzk0d4XMbcOw24smdH3FzgiE1aXEwy-kirm0v_eEtiLfC0K2mZI_guKmeFH39EGQmFNI02isp6UZyeGONicZS_2NF_FkKNaofbRvM-bQ_mWLgL7zvezqVYbK_Sywe71kPZJDCdYjkIx69-9itBR8EBiA0BXgNkrtr-G06xZgtZo4aXFH8lv8CSzhIQlJKs7AX29zD2Q1sQZ38mUUkL0sKpPVCdPb9DwnZLvqXJW5a8V1A79_tk2mPJtMgFhSDKvuG3erSlDSIUPVBKp2GiQSZc4cHXIFXXbF8MRXX_jd8clZBfoBHEg4dF7F61AWXEQTiSJefqWSQMC4sJlWZSHUr1QWtM6Tur_YhPG2SJGt42Fcljr7CsVwzqboIo9BTXqE1Gn6NOIpKz94wsLuj36wXV-ccG7jbkOyDoLRVu2INJaWd8reHcAxw9NUEDWJm5F4pVvAAvtJpBMig6s43J_tm8lkrFpcAX6pnm_V3uprvhvCYPb0XeiFvuQXtSMkV-gWJ6c4XmU1MFQ_fDpEDtBy33wxJmW2CJW1iuxRtA8qp9BTfN4IJosIDUIKnN_YPFyRvjm1IxoZ_2ZzR2ZS1y2wEnDnTyH7IZw_dP-K0A3Xv_f4hAIlL8J3WBPTk6qABCIzB35PduX3wl-3zAWl5rNfSBYrn8wFbGO3Nslu2dlJmxw0FbBdbuWsEuqm5PJtc3xR5NuyqMIIhcOKtexpiAIoEH6qXNWARuGCwpEMnlXnKPcfyyOux6Wp8WuiqF_Egl-5N7Wp8vahWYpzpNx6vAeEn8d7-C1BPcUSEjfGzOCUQ_QUkfIuIHc4gqvffDcDNEPmpz5hizfH2Yoro7Q3mbWVSzuiRpzcsLhxzYnTQZNxoTue0QW8kw5r_CwK12FhIDX3bamHwNvE4Jvv67oT5uIzG3auP3rgYvEZggxzgXYVy-mMeMLTehoLOhG4KBpcXvTqYl9ACgTvmZzX3HAtyoQggvPmalbPqctJpUwjLaydr0qQlqRsdVFu03OnNhpS3jx2dIQYbLzlMY7uJPddSUO6ijVyVSl23EZz8VwMSJFnxZ3DXa1faQwNZGdGa8_UdXziDENNHnf42Oxuck0PFoJPcxkARRwGdhJ21GDyIFL6CSwPQxa0YgRYtS6GvYR0xzj7xh621udJ1V3--p-HlBYWxhCy9yqwdsUX3W_4PIYy9IO2JDvkysUYmvd2i5TS_FYddKFCk4oOTySPCyaNK8Pz25FPIdcJycq5xd2ZrYBV_qaIZlmvjy3gMA6n-aJ_MQ4oiLMJ__wZiFG8L89dLTdQzUgrXiQAGmip_H58AUlNlRtapwIq9S3lbm1UvX-anso2k_6zqOG7ub1MR-MAgpBaaCw70regAnLl8WlkflBcl25UCOVFDjUUAWKc-3zKy8LMXRu6sJgyiBQ6FFENR9G3gbuXi-AQ8kfvu9LdOu-6XqWH9ThVNFnNAaedqGiGVsbInw5eqCqYrjrWyXs6dcRyiRQnHj_j9LZmgCUwCzveYM6SUtWA513Yy3KFuD7MM93sFwxL1_hPE-C6D7FPCsWg0sAmbxuGvvIpiVpEDHAFxcbNAbGsh9WUKkqP3Hm-D6rs90iNtafAz2DhCzPUdUjhac_dvc_e1FaaapWiT6D80X56u3jUDj0n-fSoo4Hme6opVR-4jx1yvdzZCbE7TD3LA8EoyGGYmzCQN-T9gJy7Ah9gRFXhPapgrD3aaHRfNstDZc3Mv20DkZAeQqh73MJYrgZPzox2FR_9oLkaXsaVt5YXDfSGmsU-E4Smt0Hl5YiiFz0KBMrGTh5bKx1sghbVlW2PKRMWe4PM2kHnIrwzDr3fqW7D9Hm1Q0mppRalVZ9JVtpePoE1NuK2nbVqYEutACIB4_qsbD33L6JwTcpJvqgf5ZTgUXvytvBk-4CmsLeSDYCBnEIGiy6A3ibPltIIbTnsnhHRqmTm0guxtQUs1LvHQEpgE0gfSMM22xAjP4tZNJngr8tmGkLjVcSTF22IAhr9Up_lraAfrY_ApDvaspPifj59Y-LO5IjOrsJ2_Sp5L--k1m40bnYRc1U13xrI-pHZLGw-ao0yGBSciV1x-BtkL9l8LipNLoeCwQst7bxuJmwaS4vwJfT9A-ZgD7D2huIjpEacEQwkuNntF2A6TVRdg-wNBdRCWHigsDgZxjM3kn3e70riHuzSJ4Jvz_b0slTdIsteb6duN7oSuDFYO-Rzayf9Al37mumFhD75CbFU_OY4CqMcDWupx3iNZh7PSPokqsPkNhgKe_g8-fqFdhAOZgAeoQ0pm-0re5RGwqAC6iLNwIJlRTeJsm96w-SmjsTjJc6ZXdwE4BrimjxDvjELLAaO9ZGC6yZXIrFrQBguWNwBs8MbSu5FikFMPaHXlkNw1nStxQupgR3Pi2raWu9Ph76Ae58tJfpk5SthP7iibXxXx9CpT0gNcwwdb2PO_e8VT-6e_PKFPRTyCWJtYdDTDqjsWqMMpC0uQRGNuqev2OxMrispMFOFbEBptlbsTWOOUnm7ktmjWshGYBtQhX9jBS0vdhYGWYi_-sDHjzrmDuYDFHTPPOtWeytXphAIt0glEdlBwH7pJ2Y4j7sDgGXkp47grDE1TzAiADsNAL1lXVTElhapeMopLIvf27T2FrflFqsI2mIhBjkI9D2k9eWqsl6PPsHKyXyQR1yiHPfj4POCxPoKTD01vYsnlb9bU3kwxoAtnQy41jY0-WOv2qqHeoRDk4rJBMKGyC8Iu6l4Zs5BjbIL7M9mToq85QpZJQV_axbTI1dPuk2l2wp-fcqnrf4anYtE_Gsir2Vmf8MGWoWW5svmNP3upG3oUcmVwFei25OXd2Cz2qoWIhPdyRjsNoYLZdJqdiGbsvJ_3ZS-NVdQjSCf9DW-TnUVhVqnlHZRTzG05DxP2iH0cXLY4MmUSVfFNAnK21T-zHW_TUylWFQ6KS9D3RuMBJvbj9yfUXPN11GeHOrlR6V3VG2-oled5iVMiSayixlWKQi9qy4e2U7oyq7JZe8vjDpSMcBaZCI6kvkQQDb34Iw2dyZxIXFYiprRJCeOhY6XTq0mxrJV17XCR4vHvhhxa3KPR2Gggmvfio7O9rY8TOK8MQ6liOo-5AJNwkY8aJB2XzoeMj_nAOlIdhv9TCcosjjDVSiUdrRohZkuOQ3DW7A0rOhEfjkDJdxbIALhKFuaW3QyfZGn_S1Qb1-0G62_94W8JLe2yQ3bZQ0pLwS3JW6Q68meaMeJSJZmt6JOMIKL3d5R6CaYr5PfSIUYW6BtV5gqWD8o1gdYZCVPVPMiuFACp6zPkUt6-r1urP_qsIOOVn6rTWJI2gdW7vDmPQGEpLcw0x23EzzHwFowbeGntyFiLIOu8DcgdKB_jcUxRNN4drUJEq5U6K4hnpw88wAaLOHiBvMslYj7tXHkaO09VKxytWlCu_CW3VtUoL_0deq5",
+    "summary": []
+   },
+   {
+    "id": "msg_0956fa9f5abaaf59006afd66eb93f487d0b899cdc6b4ee9d11",
+    "type": "message",
+    "status": "completed",
+    "content": [
+     {
+      "type": "output_text",
+      "annotations": [
+       {
+        "type": "url_citation",
+        "end_index": 602,
+        "start_index": 470,
+        "title": "Best AI Video Generators 2026: Veo, Runway, Kling and Pika Compared",
+        "url": "https://www.itechguides.com/best-ai-video-generators-in-2026-ranked-picks-for-every-workflow/?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 866,
+        "start_index": 772,
+        "title": "11 Best Text-to-Video APIs in 2026, Tested | Runway Dev",
+        "url": "https://dev.runwayml.com/learn/best-text-to-video-apis?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 1221,
+        "start_index": 1131,
+        "title": "Best AI Clip Generators in 2026: 7 Tools Compared on Price",
+        "url": "https://www.clipflame.com/blog/best-ai-clip-generator?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 1504,
+        "start_index": 1381,
+        "title": "The 16 best AI video generators in 2026 | Zapier",
+        "url": "https://zapier.com/blog/best-ai-video-generator/?msockid=0197185b4b466a9411d80e994aa16b2e&utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 1797,
+        "start_index": 1702,
+        "title": "InsiderLLM.com",
+        "url": "https://insiderllm.com/pdfs/local-ai-video-generation.pdf?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 2048,
+        "start_index": 1916,
+        "title": "Best AI Video Generators 2026: Veo, Runway, Kling and Pika Compared",
+        "url": "https://www.itechguides.com/best-ai-video-generators-in-2026-ranked-picks-for-every-workflow/?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 2275,
+        "start_index": 2185,
+        "title": "Best AI Clip Generators in 2026: 7 Tools Compared on Price",
+        "url": "https://www.clipflame.com/blog/best-ai-clip-generator?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 2501,
+        "start_index": 2407,
+        "title": "11 Best Text-to-Video APIs in 2026, Tested | Runway Dev",
+        "url": "https://dev.runwayml.com/learn/best-text-to-video-apis?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 2711,
+        "start_index": 2616,
+        "title": "InsiderLLM.com",
+        "url": "https://insiderllm.com/pdfs/local-ai-video-generation.pdf?utm_source=openai"
+       }
+      ],
+      "logprobs": [],
+      "text": "Short answer: there’s no single “best” AI clip generator — the right one depends on your goal (photorealism vs stylized, single-shot vs multi-shot, social repurposing vs finished edit, cloud vs local, budget). Below are practical top picks by use case and quick reasons so you can choose.\n\nTop picks (2026 — brief):\n- Best for photorealistic, short realistic clips / native audio generation: Google Veo (Veo 3.x). Great at realistic motion and integrated audio options. ([itechguides.com](https://www.itechguides.com/best-ai-video-generators-in-2026-ranked-picks-for-every-workflow/?utm_source=openai))  \n- Best for creative/studio workflows and polished outputs (easy variants, video editing tools): Runway (Gen family). Strong editing + model tooling for professionals. ([dev.runwayml.com](https://dev.runwayml.com/learn/best-text-to-video-apis?utm_source=openai))  \n- Best for rapid social clips / automated clipping & repurposing (from long recordings): ClipFlame, Descript, and similar “clipper” tools — they detect good moments, caption, and schedule/publish. Use these if your input is recorded podcasts/interviews/streams. ([clipflame.com](https://www.clipflame.com/blog/best-ai-clip-generator?utm_source=openai))  \n- Best for avatar / talking-head videos from script: Synthesia, HeyGen (great for corporate training, explainer videos). See comparative lists for features. ([zapier.com](https://zapier.com/blog/best-ai-video-generator/?msockid=0197185b4b466a9411d80e994aa16b2e&utm_source=openai))  \n- Best if you want local / fast experimentation (run on an RTX 40-series): lightweight local models such as LTX-Video, Wan/Hunyuan variants — good for fast test iterations without cloud credits. ([insiderllm.com](https://insiderllm.com/pdfs/local-ai-video-generation.pdf?utm_source=openai))\n\nHow to pick (quick guide)\n- You want a single realistic short clip with native audio: try Veo or Kling-style models. ([itechguides.com](https://www.itechguides.com/best-ai-video-generators-in-2026-ranked-picks-for-every-workflow/?utm_source=openai))  \n- You need to turn an hour-long Zoom or podcast into viral short clips: use a clipper/repurposing tool (ClipFlame, Descript, CapCut). ([clipflame.com](https://www.clipflame.com/blog/best-ai-clip-generator?utm_source=openai))  \n- You need creative/stylized animations or lots of control/variants: Runway or tools focused on multi-shot/storyboard workflows. ([dev.runwayml.com](https://dev.runwayml.com/learn/best-text-to-video-apis?utm_source=openai))  \n- You need to avoid cloud costs/privacy or iterate locally: try local models (LTX-Video, Wan/Hunyuan) with GPU. ([insiderllm.com](https://insiderllm.com/pdfs/local-ai-video-generation.pdf?utm_source=openai))\n\nIf you want, I can:\n- Recommend the top 2 tools for your exact use case (tell me: length, style, source material, budget, cloud vs local), and include expected cost and a sample prompt/workflow.  \n- Or test a short prompt for you and show example prompts to get the result you want.\n\nWhich of those fits what you’re trying to make?"
+     }
+    ],
+    "role": "assistant"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "in_memory",
+  "reasoning": {
+   "context": "current_turn",
+   "effort": "medium",
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "store": true,
+  "temperature": 1.0,
+  "text": {
+   "format": {
+    "type": "text"
+   },
+   "verbosity": "medium"
+  },
+  "tool_choice": "required",
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "total_tokens": 0
+   },
+   "web_search": {
+    "num_requests": 1
+   }
+  },
+  "tools": [
+   {
+    "type": "web_search",
+    "return_token_budget": "default",
+    "search_content_types": [
+     "text"
+    ],
+    "search_context_size": "medium",
+    "user_location": {
+     "type": "approximate",
+     "city": null,
+     "country": "US",
+     "region": null,
+     "timezone": null
+    }
+   }
+  ],
+  "top_logprobs": 0,
+  "top_p": 1.0,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 11172,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    },
+    "cached_tokens": 3456
+   },
+   "output_tokens": 2015,
+   "output_tokens_details": {
+    "reasoning_tokens": 1280
+   },
+   "total_tokens": 13187
+  },
+  "user": null,
+  "metadata": {}
+ }
+}

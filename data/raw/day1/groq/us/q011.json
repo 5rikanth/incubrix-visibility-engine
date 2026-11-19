@@ -1,0 +1,83 @@
+{
+ "meta": {
+  "run_id": "day1",
+  "question_id": "q011",
+  "engine": "groq",
+  "market": "us",
+  "question": "How can I convert a video into Shorts?",
+  "checked_at": "2026-11-18T09:16:09+00:00",
+  "prompt": "How can I convert a video into Shorts?",
+  "location_setting": "none (no web access; model knowledge only; max_tokens=800)",
+  "model": "qwen/qwen3.8-27b"
+ },
+ "normalised": {
+  "location_setting": "none (no web access; model knowledge only; max_tokens=800)",
+  "model": "qwen/qwen3.8-27b",
+  "answer_text": "Converting a long-form video into a Short (for platforms like YouTube Shorts, TikTok, or Instagram Reels) involves selecting specific segments and resizing them from landscape (16:9) to vertical (9:16).\n\nHere are the most effective methods, ranging from AI-powered automation to manual editing:\n\n### 1. Use AI-Powered Repurposing Tools (Fastest)\nThese tools automatically analyze your video, find the most engaging moments, and crop them into vertical clips with subtitles.\n\n- **Opus Clip / Vizard / Kapwing**: Upload your long video, and the AI will generate multiple short clips with captions, highlighting the best moments.\n  - *Best for*: Creators who want to save time and find viral-worthy segments automatically.\n- **CapCut (Desktop/Mobile)**: Has an “AutoCut” feature that can sync clips to music and adjust aspect ratios.\n  - *Best for*: Mid-level users who want control but with automation features.\n\n### 2. Use Manual Editing Software (Most Control)\nIf you know exactly which parts of the video are good for Shorts, manual editing gives you full creative control.\n\n#### A. Desktop Software\n- **Adobe Premiere Pro**:\n  1. Create a new sequence in 9:16 aspect ratio (1080x1920 or 2160x3840).\n  2. Drag your long video into the timeline.\n  3. Use the **Reframe** feature (undock effect) to track the speaker/subject around the vertical frame.\n  4. Trim to <60 seconds.\n  5. Add captions and sound effects.\n- **Final Cut Pro**:\n  1. Use the **Safe Margins** or **Reframe** feature to keep the subject centered.\n  2. Export in 9:16 format.\n- **DaVinci Resolve**:\n  1. Use the **Center Crop** or **Reframe** tool in the Edit page.\n  2. You can track subjects across the video to keep them in frame as they move.\n\n#### B. Mobile Apps (On-the-Go)\n- **CapCut**: The most popular free option.\n  1. Import video → Set aspect ratio to 9:16.\n  2. Use “Smart Tracking” to keep the speaker in the center as they move.\n  3. Add auto-captions, effects, and transitions.\n- **InShot**:\n  1. Import video → Change ratio to 9:16.\n  2. Manually zoom and move the video to keep the subject centered.\n  3. Trim to desired length.\n\n### 3. Key Best Practices for Shorts Conversion\n\n#### ✅ Content Selection\n- **Hook in the first 3 seconds**: Start with the most intriguing part.\n- **Keep it under 60 seconds**: Ideally 15–40 seconds for higher retention.\n- **One idea per Short**: Don’t try to cover the whole topic.\n\n#### ✅ Technical Adjustments\n- **Aspect Ratio**: Must be **9:16** (vertical).\n- **Safe Zones**: Keep important text/actions in the center. Platforms have overlays (likes, comments, buttons) on the right/bottom/left edges.\n- **Subtitles**: 80%+ of viewers watch videos without sound. Always add bold, dynamic captions.\n- **Audio**: Ensure audio is loud and clear. Add background music if the original audio is quiet.\n\n#### ✅ Platform-Specific Tips\n- **YouTube Shorts**: Max 60 seconds. Use #Shorts in the title/description for discoverability.\n- **TikTok**: Max",
+  "citations": [],
+  "web_search_used": false,
+  "truncated": true
+ },
+ "score": {
+  "mentioned": false,
+  "cited": false,
+  "google_position": null,
+  "first_mention_rank": null,
+  "competitors": [
+   "Adobe Premiere",
+   "CapCut",
+   "DaVinci Resolve",
+   "Kapwing",
+   "OpusClip",
+   "Vizard"
+  ],
+  "competitors_in_order": [
+   "OpusClip",
+   "Vizard",
+   "Kapwing",
+   "CapCut",
+   "Adobe Premiere",
+   "DaVinci Resolve"
+  ],
+  "competitor_domains": [],
+  "cited_domains": [],
+  "answer_box_present": false,
+  "answer_box_domain": null,
+  "aio_present": false,
+  "aio_source_domains": [],
+  "score": 0
+ },
+ "response": {
+  "id": "chatcmpl-0e0ef92d-d827-45f7-9968-4e85f01579e4",
+  "object": "chat.completion",
+  "created": 1794993372,
+  "model": "qwen/qwen3.8-27b",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "Converting a long-form video into a Short (for platforms like YouTube Shorts, TikTok, or Instagram Reels) involves selecting specific segments and resizing them from landscape (16:9) to vertical (9:16).\n\nHere are the most effective methods, ranging from AI-powered automation to manual editing:\n\n### 1. Use AI-Powered Repurposing Tools (Fastest)\nThese tools automatically analyze your video, find the most engaging moments, and crop them into vertical clips with subtitles.\n\n- **Opus Clip / Vizard / Kapwing**: Upload your long video, and the AI will generate multiple short clips with captions, highlighting the best moments.\n  - *Best for*: Creators who want to save time and find viral-worthy segments automatically.\n- **CapCut (Desktop/Mobile)**: Has an “AutoCut” feature that can sync clips to music and adjust aspect ratios.\n  - *Best for*: Mid-level users who want control but with automation features.\n\n### 2. Use Manual Editing Software (Most Control)\nIf you know exactly which parts of the video are good for Shorts, manual editing gives you full creative control.\n\n#### A. Desktop Software\n- **Adobe Premiere Pro**:\n  1. Create a new sequence in 9:16 aspect ratio (1080x1920 or 2160x3840).\n  2. Drag your long video into the timeline.\n  3. Use the **Reframe** feature (undock effect) to track the speaker/subject around the vertical frame.\n  4. Trim to <60 seconds.\n  5. Add captions and sound effects.\n- **Final Cut Pro**:\n  1. Use the **Safe Margins** or **Reframe** feature to keep the subject centered.\n  2. Export in 9:16 format.\n- **DaVinci Resolve**:\n  1. Use the **Center Crop** or **Reframe** tool in the Edit page.\n  2. You can track subjects across the video to keep them in frame as they move.\n\n#### B. Mobile Apps (On-the-Go)\n- **CapCut**: The most popular free option.\n  1. Import video → Set aspect ratio to 9:16.\n  2. Use “Smart Tracking” to keep the speaker in the center as they move.\n  3. Add auto-captions, effects, and transitions.\n- **InShot**:\n  1. Import video → Change ratio to 9:16.\n  2. Manually zoom and move the video to keep the subject centered.\n  3. Trim to desired length.\n\n### 3. Key Best Practices for Shorts Conversion\n\n#### ✅ Content Selection\n- **Hook in the first 3 seconds**: Start with the most intriguing part.\n- **Keep it under 60 seconds**: Ideally 15–40 seconds for higher retention.\n- **One idea per Short**: Don’t try to cover the whole topic.\n\n#### ✅ Technical Adjustments\n- **Aspect Ratio**: Must be **9:16** (vertical).\n- **Safe Zones**: Keep important text/actions in the center. Platforms have overlays (likes, comments, buttons) on the right/bottom/left edges.\n- **Subtitles**: 80%+ of viewers watch videos without sound. Always add bold, dynamic captions.\n- **Audio**: Ensure audio is loud and clear. Add background music if the original audio is quiet.\n\n#### ✅ Platform-Specific Tips\n- **YouTube Shorts**: Max 60 seconds. Use #Shorts in the title/description for discoverability.\n- **TikTok**: Max"
+    },
+    "logprobs": null,
+    "finish_reason": "length"
+   }
+  ],
+  "usage": {
+   "queue_time": 0.331127168,
+   "prompt_tokens": 21,
+   "prompt_time": 0.001572638,
+   "completion_tokens": 800,
+   "completion_time": 1.68951765,
+   "total_tokens": 821,
+   "total_time": 1.691090288
+  },
+  "usage_breakdown": null,
+  "system_fingerprint": "fp_21e59ac2de",
+  "x_groq": {
+   "id": "req_01m7pz2dejekmbv6fp9n1mtenx",
+   "seed": 240302502
+  },
+  "service_tier": "on_demand"
+ }
+}

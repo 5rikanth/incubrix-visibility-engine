@@ -1,0 +1,277 @@
+{
+ "meta": {
+  "run_id": "day1",
+  "question_id": "q039",
+  "engine": "openai",
+  "market": "us",
+  "question": "How to add subtitles manually?",
+  "checked_at": "2026-11-18T08:50:57+00:00",
+  "prompt": "How to add subtitles manually?",
+  "location_setting": "user_location.country=US, tool_choice=required",
+  "model": "gpt-5-mini-2025-08-07"
+ },
+ "normalised": {
+  "location_setting": "user_location.country=US, tool_choice=required",
+  "model": "gpt-5-mini-2025-08-07",
+  "answer_text": "I can help — quick question first: where do you want to add subtitles manually? (local playback like VLC, upload to YouTube, permanently burn them into a file, or add as a selectable track inside a file? Or something else?) Tell me the target and your operating system and I’ll give exact steps.\n\nWhile you decide, here’s a concise, general how-to covering the main options.\n\n1) Create a subtitle file (SRT) manually\n- Open a plain-text editor (Notepad, TextEdit, etc.).  \n- Use the SRT structure: an index, a time interval, the text, then a blank line. Times use hours:minutes:seconds,milliseconds (comma). Example:\n  1\n  00:00:05,000 --> 00:00:08,000\n  Hello — welcome to the video.\n\n  2\n  00:00:08,500 --> 00:00:12,000\n  This is an example subtitle.\n- Save with UTF-8 encoding and the extension .srt. ([theautocap.cc](https://theautocap.cc/guides/upload-srt-to-youtube?utm_source=openai))\n\n2) For local playback (VLC, mpv, etc.)\n- Option A (auto-load): put the .srt file in the same folder as the video and give it the same base filename (movie.mp4 + movie.srt). Many players (VLC, mpv, MPC‑HC) will auto-load that file.  \n- Option B (manual load): during playback use the player’s Subtitle / Add Subtitle File menu and pick your .srt. This only overlays subtitles during playback (doesn’t change the video file). ([vlc.cc](https://vlc.cc/tutorials/vlc-subtitle-guide/?utm_source=openai))\n\n3) Add subtitles as a selectable (soft) track in an MP4 (no re-encoding)\n- Common FFmpeg command to mux an SRT into an MP4 so players can toggle it:\n  ffmpeg -i input.mp4 -i subs.srt -map 0 -map 1 -c copy -c:s mov_text -metadata:s:s:0 language=eng output.mp4\n- This keeps video/audio intact and adds a subtitle track you can turn on/off in compatible players. ([ffmpeg-cookbook.com](https://ffmpeg-cookbook.com/en/articles/subtitles/?utm_source=openai))\n\n4) Permanently burn (hardcode) subtitles into the picture (re-encoding required)\n- Example FFmpeg command:\n  ffmpeg -i input.mp4 -vf \"subtitles=subs.srt\" -c:a copy output-burned.mp4\n- Burned subtitles are always visible (good for players that don’t support subtitle tracks). This requires re-encoding the video stream. ([ffmpeg-cookbook.com](https://ffmpeg-cookbook.com/en/articles/subtitles/?utm_source=openai))\n\n5) Add/import subtitles when encoding with HandBrake (GUI)\n- Open source in HandBrake → Subtitles tab → Add Track / Import SRT → choose whether to Burn In (permanent) or leave as a selectable track → start encode. HandBrake also supports offsets if timing is slightly off. ([handbrake.fr](https://handbrake.fr/docs/en/latest/advanced/subtitles.html?utm_source=openai))\n\n6) Upload subtitles to YouTube (manual)\n- In YouTube Studio: Subtitles → select video → Add language → Add → Upload file → choose “With timing” if your .srt has timestamps → Save/publish. You can also choose “Type manually” to transcribe while playing. ([support.google.com](https://support.google.com/youtube/answer/2734796?hl=en&utm_source=openai))\n\nQuick notes / troubleshooting\n- If timing drifts, you can shift all times (text editor or a subtitle editor like Aegisub / Subtitle Edit).  \n- Ensure the file is UTF‑8 if you have non‑ASCII characters.  \n- Choose soft (selectable) subtitles if you want viewers to toggle or to keep the video quality; choose hard-burn if you must guarantee every player shows captions.\n\nWhich one do you want step-by-step (and on which OS)? If you want, paste a short transcript or a timecode and I can produce a ready-to-use .srt snippet for you.",
+  "citations": [
+   {
+    "url": "https://theautocap.cc/guides/upload-srt-to-youtube?utm_source=openai",
+    "title": "How to Upload an SRT File to YouTube, Step by Step — AutoCap",
+    "domain": "theautocap.cc"
+   },
+   {
+    "url": "https://vlc.cc/tutorials/vlc-subtitle-guide/?utm_source=openai",
+    "title": "VLC Subtitle Guide: Auto-Load, Style, Sync & More",
+    "domain": "vlc.cc"
+   },
+   {
+    "url": "https://ffmpeg-cookbook.com/en/articles/subtitles/?utm_source=openai",
+    "title": "FFmpeg Subtitles — Burn SRT/ASS into Video",
+    "domain": "ffmpeg-cookbook.com"
+   },
+   {
+    "url": "https://handbrake.fr/docs/en/latest/advanced/subtitles.html?utm_source=openai",
+    "title": "HandBrake Documentation — Subtitles",
+    "domain": "handbrake.fr"
+   },
+   {
+    "url": "https://support.google.com/youtube/answer/2734796?hl=en&utm_source=openai",
+    "title": "Add subtitles & captions - YouTube Help",
+    "domain": "support.google.com"
+   }
+  ],
+  "web_search_used": true
+ },
+ "score": {
+  "mentioned": false,
+  "cited": false,
+  "google_position": null,
+  "first_mention_rank": null,
+  "competitors": [],
+  "competitors_in_order": [],
+  "competitor_domains": [],
+  "cited_domains": [
+   "ffmpeg-cookbook.com",
+   "handbrake.fr",
+   "support.google.com",
+   "theautocap.cc",
+   "vlc.cc"
+  ],
+  "answer_box_present": false,
+  "answer_box_domain": null,
+  "aio_present": false,
+  "aio_source_domains": [],
+  "score": 0
+ },
+ "response": {
+  "id": "resp_0ebe901164ab6d6a006afd66f2d9e887d0885edf0bb8c47cac",
+  "object": "response",
+  "created_at": 1794991858,
+  "status": "completed",
+  "access_programs": null,
+  "background": false,
+  "billing": {
+   "payer": "developer"
+  },
+  "completed_at": 1794991892,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "image": {
+   "context_compression": "disabled"
+  },
+  "incomplete_details": null,
+  "input_transformations": [],
+  "instructions": null,
+  "max_output_tokens": null,
+  "max_tool_calls": null,
+  "model": "gpt-5-mini-2025-08-07",
+  "moderation": null,
+  "output": [
+   {
+    "id": "rs_0ebe901164ab6d6a006afd66f4711487d0b5e05636d3d8001d",
+    "type": "reasoning",
+    "content": [],
+    "encrypted_content": "gAAAAABq_WcWaWwC7AR1zyXGIQqWaiRzaFJMyTAKGw5Bc0wstGW-iiEPfR0wZ37r-TPQ-tg7xPRpXpmNb5eMEKOclRMydvg_M2RbMNeoO0t2FV5ih_ApWDxcGSlivPzNb62U8Pd6HuCinInopHNVMIhIf-CxzT89zgL1YZt9dHD8reC10FCVUKW8rDO-7Zude2PsCbW2u0DKuWn7fhUTdtwSNnYJFPHLmn3YNS0NjU-Sdu0Ls2J_jQWrjc3ZUeeZoW2VRfGfq6jYMLjB0AI1sV9Rz5lfZxDErrhlAl8YEhML539HKtTpz63wEejwRvQSZ5hm8v73Dj9CgsO5G67NwBGgwI1b8jI5rch9UWoz0shivJe-dnxBV8nvuNEPAAqtyGALqvXY-IR5THOO79XSHs63J1DXsmHMvHVYnXxufmaXk8Fr2HnsH7764fhpPjDRu8ZNhdOY5lhY-nXcKHMTgh8UoAju62_FX65WO7XF0uiIpYezqw6kxGcteRSDAB1aPvTbFUjWF-R-FbgUt0X6tXc7vLjl4JjAxkVgHHLGMklW5ZtTP7ISBAeTsGGJVcizm_wQRGXtHiamttMy_-r-M1amHbIQPDa__ZhHpWWw0YKzzyCYOhElk9reMUExZ6m_V_7RQYLLfLeuEqmI_UF4knTGwpe-xD_5MQiAfmDHaTyxm85wc01p4MTz2QmyT6aQ1NRNlrM7cq6G5EVkj6ZMb8-uCqAQyEbFKpLK4FLGJNtgRV7scz1zsVtygzznez1lCT9pd6HTWrkw_OV98GcLCnzvblxzBrm7_iUDpSfAL2Ph6NLYdBPkMtYAHF64JccsFEkIMIOWdz1V0yW91HUpc5OY08t4rec6A0VMmzhBfmQyvXuG4IfxDfE6JG_FLlN9tUnHhja7CqVLu2SUGvesNpgvx00yDHRLNDzKUluCW4x1nIRR1uWyYRVVYNQK6VNaggE7mpllzb1btDYTmnHHs0QEd8EGNgI8fwR3TFz96nODGDflfUWYddpPbX-w4aWGOjLQPpPyNNm9V_d0qtiJrqI5ogzBsMKa1mUCNsCFpPizs2tIoPGlxV8_slf2vssmPyclf_2pg1npjZhaTDrYeGBvLmand6ePHVgjCYfI9HAop2idr0m0Gb6lSEPVR0bwZidAwE6f-8tZsp80OQutqyIzC1-jXsZmMzz3mpLTRyb2MvJXo5xbLedy_Yw68uiVO9r6k2gW3KJY1s2d0Uj-_cBVkyVwTyuf8Oufgc7vuOQa3ITM4rLewvRX2aQQbtrnOoOd0RmpZc0QdRiS4DFt4XBhon-QAef24eKWy1gVovjwMZphj0ROdnubPLnVwC-4ERn6nMl_5i_CWGwCfQrxjtWJE5GUQEPjuF9Yr-qqazZVdiRuLBv_c1zFIMXNwyulyiztKYvQ2q68JF0nnSp5kxwZQsn5XUAy5hQFiDcpkr49_vv7K5OzxPQ_wmHAsh4LErnx12y4J_54psCEb-cJ2s8YfE1C1nHVKNTotFS4MXpOia673pPeWR9qsQNBC80FZ7PVV8r8ufanzoVmVkmm4DnfdLDRAzYYcm4Dg-53Z4n6uVe40e9wx8WBjNwNF9hRlQHOE-pfKnP1R0XS4ulGfBkfAJvyvy7U2VPwPB2PtMKHPOPdYPn4rtlp3f1H0E9gAiMEKL3-JVevQ6B8S2PBegF9P8BONOmupmmCHLrSsyWjuY81x1vpeLDj6r2P9oOnWJA8CeXgnTJorWzUk5m9pooy-pngfoIowCHkJf9wg2ttDCsANv3Mh2CEZDnXeEoS8oTbG1R6xFjrFjJ_Ms6-O2sflD9wqwsr61LMA88BINbYFO83aPB-OABZCMykIcEOcojUUg7x13Ei-4ESd541x-zOn9PObYtUqY4bJKPVFj0CbXIk0dHbHruE7cBWnShj2gFyv62otgalEFfe8GbPtVqay3woV687FMh112VpLM0iXj1PApNBx99nEVF2lZYsnRtqSar60l3cc25vrtFtJv-j_xMydjnlkkWy-nc6H9ZH2oMwvr7Pz_eTffMKa-8KrdiNe3XsNwdPuSzjd-MFDaU38-DWrCgAhrhRHWoNglFeX46oObjlo7akIPP-7dwzH78tMIe98A8LaQ0L78OvWC9cxWeRLXJhmmi3Jzpjvs5ANfp4ZtFRH4FXyo_ztLqwdTcAIlf9lUt3Zih2vEUXcbsmZApCowbLPgxpW-kESl9YxVsWThXsSL9vn-S-aUBDIZ_5QkEHhLWix03RHDp3MafwWF58XyfviytHtxU82pcD-eKFKeXC1ft0nctxGlGzUbf-OrLJK-jfHs9oV7uoXopr-7KWNtO52HQWBZ7eMDBGuF2gDgHbIq_4TVKUKjrqMvtRyokgZKf_96Jb3frD9P-J3aeSuHO1yt8vchy7W5SbWya3Vcq6KHE0jAgNfQ-Qv_shYv6j3jeaKrZsYEsd5H0emEiEmB8rhWBlpciFtPN3Ei2A84QrkQ85RMprmEBiJKij4CrHYyFJe2cvoqnob9zuFbcMzZT1b5d32cWBzMeZgG5gszUAFTaFKbe9cZylg3Dr86ZIpRCdB7eZ3iK-OQX_JVl9cSTNHNp21jSDXcRakarK3ia4wmvqH__jGvYdAwmbDTDdOQV07E75RRwXUo6aAzrJTf_BYp0vQRzzNd2hHWwF6TJ7JyTsITsAkeeex-sEv_Kweh98mVuxUT2WZtGbDs3QO-Pt8k32L9M2wwa-VBukIZccZ3q_jHh_IVeBTF2gx1VIP1o3mMMkLJa3bKenVR8yb0ledVq7y34zsOj8tjFUp_o4uF5sq8Sm9EGHZvqyQL3QxHcj_cTFhOBywP6mRK_oZXYWTqIrOhWXNCEKCy83tTj68OEOR-O6KoJJUJY1yhItAtzm_nL5YlJcSfsK33OD8yZ-5548vSivVTz3oM3oEdQoYAqvnOq4ZFSVUsZ5N0qgNidarTgtLrmujzO0AGnKgzN9ahLbj06ZaQ2BszmXX_uNvRhVNQcM-a4vUdePxHKmBbATIMQzSHBNVprF8BpX2noDkfTV9Q1YFkuoyvykf_XxT3jBPfR-x2Z7MPvfJV4-4b9-k5O4FBuRqm4qhDf12LdfJFaG8l9rqvag1xEwKoxRs-IF6OaEcm7zwlCY6N8EJS47K9LDckegKqSuHM0vLcdMPsVb8ogG0hDhC59bB1FZXixJD7FmsQQgE3yLWZyfdrZ7MhEHx6XFVY1LUdbXyx77jP5LWdzNRELaZ2oVCSa_eOIqLQdeKIDdQFHhnsiy-sS7JPMvRgxLdAaEHkkpulEV2F3uY0C8i6M6A8WjzX6kWRz5ovdQ8ddOd2mcrG13oZ0ThTMizS2n2gLSnFaLt8uqgIE4gdthuw0Q34X-hi9RG9dWyXtQ3aI8QACk-L9_fcbO4jDGUTkX6GKz3NGyHWckHCmeqV2y1jxQx2svLi_HxYN-KSOIyMxHFhNr9t3YIvIl9ZzJssiCRnFcGXlb51rI5dC8XNHu9_z6ZeNIRHOLzNBKPxkLnidzf8NEPnp2rC71NuKn3-z_SInaOBwI311FJAriNethPxPfs8fNKkoL5qU-8fKk9E0difyHPE3B-J6GpPcrWz5IXV3sjZxEo_mGPK8SNe2xfLA8fpNg5YvUltK5BGqNQwKyod8DRmLuZpVEi4Jnrx7XPu9yekbLJAeN3pv4juD-rAoKQfqaRYj9Dya97ZTakGhsZWc9am5xGQl87ygxtpIDlk58_5pNdi3vVSifaEXwTzeOq_h-r4_p_iYkdJeEOFH_ADF80ww8nDvCJ6OgcTo-2gOyfPAN68iDzyGuljyklzQwCWNiatqc5b2SxSSosVB4KRlEYblSjoEjmOJXUe79QwWE0kMUN1rPCUbov6X-DVDgw_ctNp4Q5uC7HimWYlE8Fh6XuWEaKjsdM5EKZl1Z8AJz89aeYXRhm-CH5QdIhjJrMmHH-FqUwgLXYzXJMMlPBKUFEnEFvzSnWNoiEjy3nJpueuIBiM4dEKfco_F_jh8DcXIG0_xLbMGHfC84ETf3ozN3qoBnH0eaIHL0Y-uFApxu3yGfi2J3jgwc4MuXwfspwL0HhIEOB77iI0ZGgVEJxJ6hTPQzrX0lcgBYCQNYjWja9xnRoyLOcZe5LH0v7WeK_MKf4VDM20Q4nkn_Nqt2NPDr23itKBfhJBlEZbuMDCEaJrBCORLYuldIkUhb9r1pTZROKAwv6W36jCu77GglOMg-ok0Z2k1ySYRrCMM3ZlDnM2nE3ZqXVbezoeKK4VtwKoFD3di1Gs9IZTovf2-UCDvQIcemtfHAbw9Mtgpc-rB6iCsLStUr3wbCIr84JPueMkTAPlibyy9h8Ne-95-zqtSjXhHdm0XVAxKYpJExG_de_rhpCQK2PX9monr4xVSTdfddeI9U10cAem45V8Y3t6x--jafMCN2mn2imQU9bk3u9olGZSCzA_vCjUZ_ZYlu2TcdeGx7b5VIui3fDF3rQtnLlkqaQmGZ-Czwbj7IxS6btWtXRZdR2Bu-mccFVFoJUcbruxDtJLRwjQCLvsyd53zNjU1wKBv4XLfoWC1AhvhUhwVyxQM4Gol49fSjox4oAU-k6hfHSRt-Cb6w0Z55R2S6qR82u0MIYB8Fzd0bk_zDFCsLpNMfezdwwyLrwHboV_jDfOiJcZA5Yu1h58KZglmpZoA4sNH0jh8OEag8AWrjptMQm6sQOUnuKZHB9oqM4O_ekfegm88FiaZkiGPbKm4N2ufMt5Hke-5Wy_zSFrjSycunvk3yxWMd2NV6aIDx7HRcRBra6jlaz65U62Dyo77fvfBQzBYod5Z5Y2EtFW-gDVfNmAO0n2JoiOPWCJRRGKKvX4rna2VVQpQTkUWCMTGFd02oTtnQGCadC3zpWxQyCCqu4N0KzdAMKZJwdE_uEGb2wZTosj6bJqtiiqHBcv3rEgdOJcNSPzzdFEYCwNdn5fKD7kvODNb7plr7_Mk3EugL1zxczWPyMj2wkFEvtVvUjAAVH25FuEIwL2M41BrzjzpkjCFjHJqWeJ1z33DCMw4iEvfidRTuWOjNKzYlBhtADU63zuCj5osjq_NYKimYz5cSnibbrMIS7bTJrhHWaMZU8W6VI9OaoCLAu6kRg8lzXmtZFsc8OOgJzjA6bqkrDMBOgBp6E2LxFcprA0ePgogg8X9AzQa-FS5OCfjVItGbfC4fsKWMgnmvSPjaQZtiJNTu7B1fXBbwT8SMdY9xj-Tgjpzp7ZCU_kVH6oN_LQSHx19Nf9SLs9b-g5B_KqY9Aj5Bzo5oRjP6rZx4B4qYG5irNJxCU_nANyAGXdZQ218NPSbV1jySKN89F1_SzuTwC6fG7hQSa0XCXf7fYGzNCgwiXLFYhTum--PF9Yjs9LqTTOnBv-ot-uWQBY2rnN_KjbUWYSF11x-KZoQbQzl5QGtx8DYYCZnfbOeYJyCaMtATAsvzXMNRfEd4pUUTQWYNNLBDlB-rqbkoMLTCTlo--rx1Tb-z4IMK4JKxBHjVbPO-EdXPyrz7ZwTmxQ8XC2BLYD4lLXF_iOtbE49jU4xoAJrYerP1HJTsFhSHmLzkGuObqLjumHkb_cO7U2kvjjcLzr2HtcutCgA4uaha-EYWILAtbPz-QudD8Sp3cKZr_taGbOpCtnE40eL6T9_Fo8ZI_wJWq6MTGBHDIMPeo38uLDGkYnUVacoFlCbhwFl0dpfXwWyuJMkHY-sIfjs5-5euwdGTNMS7Tg0AzDXjnfZgL_kaHfutyU01TFfNts4jc4_nLUgxv0GkgEMVeuCo8sb8NTW-vFwxdKITxZrThcY7T61NHIv-QPwVnulyQfUhgNRxKrr0BryKC3oWzOMIfroie0cWfwAJ3ZO8pr7tRtVs00OLWeAC5_YQlKqWbV7Py7nxG-ULWr1j",
+    "summary": []
+   },
+   {
+    "id": "ws_0ebe901164ab6d6a006afd66f6e2e487d0b82a039194afc276",
+    "type": "web_search_call",
+    "status": "completed",
+    "action": {
+     "type": "search",
+     "queries": [
+      "SRT subtitle format how to create SRT file",
+      "YouTube add subtitles manually upload SRT",
+      "FFmpeg burn subtitles SRT command",
+      "HandBrake add subtitles import SRT"
+     ],
+     "query": "SRT subtitle format how to create SRT file"
+    }
+   },
+   {
+    "id": "rs_0ebe901164ab6d6a006afd66f8f72887d0a057ec432f85aa26",
+    "type": "reasoning",
+    "content": [],
+    "encrypted_content": "gAAAAABq_WcWBOKYcU1PVwSKve-DYgQ1MUDlPqYic6y-vnyDxF1WDVFRjmN1Q2qrh-_5zC3dS9yuDC-rvXqMfERDDmNOsh4J9Qv2XIecqzF14T6eFRDt8MvpixVf_CpzhgxdV7tvg5fYOJInKzX34CzcHTIyjUq7AgsHL6-duNSHhMEQsZAdt5sykctyjQfZZOr9JHyP78z8wArK5f0QL6bAp4SDOwW7_SsTmrv1TNouOAJJEkdFg7gCnMNZ9tZUgz2THIMeuMMsSOnBWowz6bbCilKEU1n4YvVht_NK4u5L0MUliShCL9diceVE7QrTE9D518JDiS8EvzhkqjFVuQtmRid5TzcehhVJpIkF1R2ejiITgt5-0BK5FSVTb5Le2diyEtSX5iQ_QQ-cK7hAPtzFcQkxbx1f2UQC0YBCBYSS_PzjjVvpceKyjxYVoE_MRha-pkJzWdbl7v-5HgOsDWoyXafx6tluZZBWdWdAgPIJf1KOj9fHPLsTxtWgGmjNffb11_SSt2VKTqUJSNzYwRwdZu0D-mA0VyYG5FOiZawJYn7yigazwkVUEon_UChnvMGVJYs8WFaDY_MM3MHaO1Acp5kcXugYKVx8m2qzJATyQ_PhXC0h5zq4S7fVx4fXEGuT4QgKhtE8nnxrsJrZo1-AJEZhBaJt9iyrfC_x63cm0X8IbXfTAQBQdu3HZ4P1KEVbkDorFpxGrPWgZztkXZ9sprdJNtQ1X5fI67vb3lcDtWvI72TQ3xbAs6fkLTrV3Mk2NfxonpFAGq7CQww4xgbYGoBcwb94-Rnm3siXLs2fX6WXusUtvoMSmSJiEl_xjTb5l_XEJVrosIcwIT5eKorrDI_-GecQboLTR3PhpX3a2nM1XP9gXUkuq9ANl6D_D541lwZ-9JzjfMLff-heKDRNAihD31MsPC3b9FSBtVfbGEHoC8FjHrztxWbfgXXMo4BfKp9Wo8up06BiSdB47PcPgpjPXH4pBMmqWkguJMrUxjFutgkRvxgngVQX8PD8zj_H7tZnZPj70ad4TBfk1DEp66o-Ap7Eq7sY6asRG3j4YpBLeUC4vV6A0uDGL414PhyWS4iorJA7Ps3tFwWapAHQsCBIG6ETVclhHnoO_GVjy8gHH4tpwFARX7qD35_zJ9m4xG7GPg_4Y1df5UaElYlD-vUDNBXR8cqITs9UCXodZZMvV3KfKwRK72GSQlqFm7umaXmvsnf2PcdhziNVxqvDBviQpS5pvnDXihijmFYMDER8jcoMGCv3zu8cIDvQJOhE5aG75cJ1YhWPqzKfjTJ34wJn5ym-3lLDqgMU35t-YfClj5ZWEsnS7qSuXQ7dptNi2rzZhfaiR8asQe7Guv_2bQhe1mtq-o1A6GK0kIqwGob0gXh5Y6QZnu9kJhe9lKZ12UbQr-NRq5rJsR6xo80n_xo-2vGHPqjvAl-EQrOC82jPU7GXoNu9cAMrMs900WAx3LETbvXmMKFj3rNNZzHhlyKFYrfDMrKmu8qy1lKq6AarnsjDVr4uPQROiG2IUd_xocYPvar1DOBGksT8Pt93PgHCRg10azIyxqUjy6ubhJAhCWyE2XXVuRs24Cy_okjAus9LKPC03uomujSj7bSoV0Rjv8eBK2FOkENnXkixnGK6rQif_pNhA0uXr-_a5ExN3bHo7zr5Y9l89fBj-2pninGYOB9gtxEF3bQIRCzjbTyILTnoN28e3FWAoezGZT8vSnnRLmwF4aT4CqLPK2uY3OZKaOXgi8daIJdWDlYephcpCEqqhk_btgCUv1rgJ80veFEYDtiGqqmv2wCQU4opWeVvc1t2L7i1AJpTpNvaj1VskFuJxe92razARLTbEAEL7OeC-2q9pw-mTDWClAwIG2PaA9csApNFhiFYcTxRklZepGlfp9Xbg2iOi2TzRhnxmtbVehpacVy04kggy6hDpbJ_ZqYDuFFHf0iRalvd76e7MOFkd0ISiVjC_y0GVXhZlzb6LdoWh7JTzltgO2SZqfrrPvIhNTq3zmNx6P8ySAN9AQxFgEx3GkWwt-aa-kbMfyZtXXzvB9f-rX_MhOkSIHBwmxf08QwpJACa5xTu3mHN3r0hvheUJvK8qr7N5Bg_L--kkBCg1h8nh_lrqplC4gVi1oegde8OKoi78eQJ85F2Q-P-_tfGkD4J4oNYsUQZ6ecofZCTSlyPnhLhH31RQYdb8CKe2p0sqZ2JROoaC5-t2ImNDuXNd675u96deWz5upnQrjIjTcH3UVFe9fbzMuwBm6-nSQUELQAVUMmev-9o2iUD-lUJ_w69LNRIsL7Te6JQOjqxnkb17wV7xBDs4e-GTbgPrnuquL9QqdRXyPUTmABXdeTOT9cpkfTN7qcXkRUxiGRzGIs6Kwi2tQTAtLt0MOA3moNb9KvyIO0j6d1ZSeax1jvjqwxHBVepO3OtsbaSrCJlDkQZaeN2D7cDKKBr5HNiZESAXjr1MOjIhFM00vf7uBOh5RrrwULoaFJ4-qMa4OBpIRYcKQwUm4evVsbS_iWEuyYWkRMTj0aaG2HtofRANHOaUkmJEqX1Uk9wY74ZmFAKkF4Jd2Ba1i3ccw_p7N3CBRqUWUqamR3vmYri9T63KzJyRMObU94_9VUS_g6EY_l4__RRqKeZcB0he02haICpTAHUeT6M9PvljHGBAkD565U_fp7ZZ3sLrea5WwzspMYTkcJQDoIF3ynOtcz4M-dbHoz3N3OyA-YhMDTVVLUtBnmTLchpYBPBIFyuhHLg064OwLuYEPi6SRqdPm-eRhneZqUwDrBl2gcQzv8oxq2BsWAB78VDn2f-mYCdKNeRLEUBTcpo1GO3sIyPT-QOcKJXbuJlcRP7W3gDSPZZ5_z1D804h3HCpUJfxQxYZbNckb1c8yt06M1K5O8MYYy5WX2S5QPdatv7OyUxA_J9Uj2m50en3RD00xEosgSaTjai3sdb17bH2E8hRG3L4VDSsZKxSqU0vELZkMIadlm-kSThgVI3Dw8Wct_p-SOdRT4JoMp07PpAARq3cx2JQD4G-1HGTXER8fKklEQ0llCP-HKK1OiaTLy5Dev_fjav_5jp6YyZDdxYsQzuZGDRI_jQI-GjrDAJ7m2wbNl-WTlshftNuFFgvXyx9kDbOzXz5AfwC3vzh-YaYlBGFKI5wwTqWjQYRccM-ZHPBV1xksNyYUlKiaWTodbJDprBJjcPhHYbnJ0liEwV-cOXSXHlHVjEqIvaBtCBNS_aBag21aL78HBJHdjrZKwEJ140Phkqjx3BzY1axVEIuCC_bh2ieO_cWIC2Se9iGX6NSg_obydGVrD-9XCA3jPUV-mAjIdMgwPVIaQhIupdSNGK-ZirruhoDup7spgPCA-g2FnSlCY5ICZDhnB7JRvE-Ju3XlB8v3TBO0Rorl6epLRRtm38Xo3tpiJkfD2v4k4Rny7XAuRn0mPLPF9xh6MHpaU9paXAA43bE-xy79mn2K-PAsPYuxKNITFX0Ywhx17YFppul0xNLqE5J1j7ifz_BaiyEtNO7kkH6nOShLMynHJLuMntNYpeW_XTCJdXG3wtis3n8Nt-PtpToOUFdUNfa1NSm41ASko-Lmk2iNhy49Zk7jp-5ilIkvuQO61pGsOtC5yo92k6bQ0eH8dn4HS3uIwKx5XgBOjvFQV9VSsiaNqrpu9yis0HqoI8orc_h8W2sYOrgLH48X1RZIdJY8jkQu6Ny5qOs9H8GCG1Bg88ZL1kbbZRrl750h7nsorwUEjMGnho8ZBv4HWLLLw7a5CiREhybgXSy_-0E_QhQgZNbbkl63J9BXYEvi3fQAtpSFrB5F7vNnOrW_cg04LbJA2XyozGFzDXNNbS2ecwRX_QOVp7ItMMdFzB9uuxiZutYnpA5IKHTKGkKdQQ3_A3DCO1yZpm_Sdi0jx1VO3ZcRnZ7ZIsqGab1G9lQOXkifHYzydN3JpZOcqCQ43aF7X6NFmRHrmnt9Ean2ok9g14HFAf-OZthSEO1n-IXks9umtyZjZvar85ivu1ee_z8vbiEctZIS2P70qSuAaWs4UN9G3rMKdeT9Kk46WpA22oVhYbCAQwmhCMK4eyPhQXUciJ4YoxvKQDknKXfvwyfiRNtJlXAJcdPehedMddL-xL0U_t404wreA8mp8LxwbIYFT6S5aB4A0S4Je5meEQdkDdg_Pb2jJA6ZqWrVCsti3TP9da-_SmZqFHBrgnsg2b0H9eQ6q-evBYss6AUaYqGxI2xegKpekOlN8ZmSRysA--yynzAyM_4a8Hj-fl87ugxHp_XPfJcbBwqaQ7vbojRzY_7NWasKa3Mtc9Vl6RCVeUUwcusOgN7KQQJujiv2LkCXRHbWrZjrwned8MW8v0NuTay-fbABIkYWVHagJYrapucdSdXxjb92u3G8GUOH9u9bPuY3l0ZSJop3iwP2OrqBOgPXKgOYGKMKKtCLHjs86yXwk-2KO5Qs-U4USsBXvSGqFZ34Kv5omfN6mgN6sKqPY_bkWGr7gbnr3l721iAmn3V2gIyXgXNIcteesXANAjL4v97x7n-nLNqLhqewtMa7fUf46-3kNoiO8H4KasBBlDuXwd9zw7ogSr0pkZSFu_Fgeuz_XX5tcOFcPRpsHBj43zKfhrUZzYYB3h27rkG1eRWPN3FD-ybewJt1iJcUtLM7gI01EaL-bXUETHhk7M-NpfkE1r09vZEt14NIf3-wMzpKclgxt7AzGDjRCCvmB3ToLrkKs7zEO2a-KXLRFSxmrPiab20QffKrQWGls_W2x3xXVH3H11F_BpwyWvNCupxnMOHD3mypmiGvlzwLHgCEDN-xhH8w8h8YhT7fq2NwRQBW8mIkd0DJ5EHWeUJRJVHjhZ1i1wxHQnTMXFmd0h2XT8zs7Fkj_ONpvVI9F2im4tzWYIkST6k5biovgZV4BguD78NPAMTU4COM9oOVuG1esHF9CRY2Ox3rE6_bDqVSMqKeE6Q-bkU8IJhn83bg4bjSy2mFjcYAsw10tQV4eXpecGwETPyMehD7e2FbrogTAN1z38XJJnB38MK0AgCglwSjHLmTXRfKOSZw1BkM3-bc1XOn0mjpvQiBTOXJCcJxeEufSdbmnMxDyA9EXShAb_ruBgpZgesJIiLlkpu1dgvtjLPQeIbuOBJX6U7uptgRs0XQLPAI0zZ1wyRLPnRyhDi5cR3S-3wzWd9J4Q4RRLxMtPHI99KR-7tNTQAkYKV33Q3GCfpJgiPC6p9V6JhWTjountW6zpRbU6QbAaEf96VYXi7AMJbdyfLxUI4-_KL8DS__5AY2JNc1FAAmjlLlHEcDS3FhuI28a7ZYOtcJfBq_L84adH0d2Wiw3YnY6qwNBlNquanwfgKUoy1m4f95X_Zr9pV2Xgaq7s6qgcJFMaUfjZ0xkf15EAfj33TIc1wfidxctZEsaLOpFotsKOZJZ9DkyD7IT7tbSct50NKFZ6cxtuRSn-JoL2wtnOrGNnLCtlg2fvKaq9ZHp_zqPGHBUjbxrglXNzSZNEUJcBnSHrUDxhPOgbopDMs9iFHP3NoJuQS2MBfdV2DXeaDxCRKkWQlG06qN1ivSeso0ZPJaXTi41CPC_q4nV3OD2y2CpPtPpbo72oL6BfcOoY1Lv0jYSWAIItO5oGklyKyS9N_VTL48EreYH3UdyHhWD2tjHNtHr2vg0_NU4Ek7oIoOJN5wMkQN28Efr18wOiLO0lgvX9tWZ0MPKjvrlbZnQyKqkQpBkxdhOfh0klpXvUMLJBY_XkHtjkUJoF63k7MG3e_w9oOdIDK2v6VDqEllXXkXlvEgKIw5DPqVdWQUZTFFKEMbLbQezSDvf8OBhKtBUQQHYoUFF8Z5LOTs32DmQ_Tu8Hsg1CfmQuzcJ03BJmgrI9chJtPMMdVdZUK4MRIBW6cAZ_vDkZ2tRIBIdfus9z0aSS5YFBl1l3T98WdrdhWjTtW7KamaB4FaYquCedjNLD-E0-1obGSrlb7TQUAW_AwoM5evW3pT8db761xF-V0abYI9dlFxm2QjAAkDpc2VzSp_huWQgIoRly2iiWfO_7sNBlEGwcEbKfFG_Iwh1vkcWICRupm0PQN1s0rNeIHWJHkjENpU7QZSYfozRq0KNDF5lmtpqcpeKl9lLclNivEK5LbdGzwv-3MW9CiRpYZRAueOp5yDpZBitGmztD0yrO69wbNq2cP9bm287cXUzY7Qp7auoQ4-zby7v3MsPFwdMIIo04kApppavVOTCEkDD4st-6TPmMmlsoYQHkUshFYjrRCZVfw-CyAhlz4EEFu5-6jG3apZPVcqqgKVMdimv55n_bIeDSZ7vqOxwBU3tSFi2g3I5jVv_2_KObQb2sxPgq4x_NEOha_D6xNZqCQqBZ7mVsWcicXF0LpezVz3jEu5pWCt7T0MlxawJtU07tRNGe3ZHu6mUrwUTQlY-pfCO2gi6SMhe52A6JK8YAdkYoQXHrbaAFPR0W0zm_SVd5XE45r-RtFAXfHb0Uz4BT8oZqd0W3OrTr8LgxpaTgEdZuo0PTV1fnSJ45xzBoTM0IxxOtrzAZPC3M9HMpUy0qHBmTprxh-HiUpjJFvv4dQF6JAvD3boYnpGLjn-geYfns0u2HiyEUxBE39-Pm9CI47knxhvsReNTGTZ3e98IigzzAm76FKErKMetLN2yIict_MU4W6Lm6BKEHeM82gQmhju_6b2O5D3vWRvLlaxDGuFXtf2Hr5k2VVps69hBBOsz3f4YAg3NBASWP72OAqAu9ZZ0mtaTPl2V48wadYY0izblDNEbC1sveJtl3yXIjyS2ayPAg04G4CthbpiKz9H-8vdyJpYH0hftcGu1XIzrtaymD7Sf7twEwwHPP_yZDN5QjGeLOna32CRrKSilzv3gI-qAK-0n8U4J_VZF3nrqaE2a3j1YRdeAHG22MfDvcC3iLsIov0h75Rg0nuYAfQm_IsNJmJfhDv1JImXnIAQvgKmiW3QhyH4DaOJ1aMf1tFIvpEX1rJ-CcOBYZNNft0LJEdSpdj74bfocgJP3MTc5IUNkTCmctdqlKCIA_iKXdLSwOMzV79AUPrx21qdS_JAQN3dxEn_sLhuSyHKBJSQzML5tS8g7WaG2qQhSOvqd0X5U_chhCJbOLnAgKfBfIbE4QyyiRL0hz4LyQhYp_zg-su-ChwALsAncOuCLJuT-0KjPJsXc8toSyZCogtBM6dfv74kIshTsuMdgMKvpJfChoETDtOpmQzGTOrjgE_Gn3wd2Igyp8RN8hnOk17WzJ0gqYEJDpOldCaYYtzZFmLABFBL9kA8onLCGRg4AUjmcI6-T16whh2raB3VEHRACcrnSmmxsSc3JN1SVk-NMY4SREnfAKQGiNGCdHYgxsyEZeHwsJFc7oGlNDiTCDYGPqiQhvvfK-Zs0LPRLqBNyDIDZEhgnPWjFmznDTjODwm2iHNwKF5SE4agH7Jlma82PkQNhUBckfLElJmKNTOIlMbFgbWIS021U_TLBwzZM=",
+    "summary": []
+   },
+   {
+    "id": "ws_0ebe901164ab6d6a006afd66fd813087d0b549bb7afadb343c",
+    "type": "web_search_call",
+    "status": "completed",
+    "action": {
+     "type": "search",
+     "queries": [
+      "VLC load subtitles same name auto-load subtitle file",
+      "How to load external subtitles in VLC player"
+     ],
+     "query": "VLC load subtitles same name auto-load subtitle file"
+    }
+   },
+   {
+    "id": "rs_0ebe901164ab6d6a006afd66ff665087d0a37ee463da7852a2",
+    "type": "reasoning",
+    "content": [],
+    "encrypted_content": "gAAAAABq_WcWJ-rENl8jAAbubUdt3TrA_FZbwXKFL0VC0hMVKsvVlVcAfigaDFAqLEzQpMfBRQNlyR7xN--6KSJnXpwqdQ9TtDMUrUCKreN121EJu3UNsy-MvBa3evhL50jJwLS6K-VB-RL4PkwfJMzealha9qES-k6nwMTiykWqkK0xb-ya_GF331n4rvLVXBiHHPro2vMLIomkU4BYaCCWMnmLvT_bxWE-6fmFD1HCVAQbl1lI1TF-vUcPArkPJCWRbEVIXm1vnMVJ4LG0SpIBjIdieI48O3Pig5TWaV-WKb43XYvGK3uoXHw3_95gdIbtryuU_iZlzrKDpZqFa-MbyMYvV6fS7233GcuqEmM_TvoYcmU-B4HhxMK3SslVrXTP_gqNcQhVyXPB6RqnPQ-Vt4C2M9puexazFtHz7LbtIzztf7y_3mj9Rudsi5keAZVqGzcULvmkHbnsKwnBpL23_EYRuJemN4RZMYrncpUewVo1dY7p9yDr5MxCRaSlv53tRW-inOJDEYnFN1vf3K481OjInnv4pMkqc7u-HRIYqpUEk4zCusXE3sS2qqn7McxrRU8dgVx3L2SmK6IFXhEL8ml_MHOlXy-NIpzc3_KrukB03zskd0h4zlOu0wec9l5cTRC5ICitD9cnsx4POzjk5F7oJJQlftA6QLVncepKJZa-GUjcmZaM2jRr9EnWw_lE6DRt0873Lsb25mnrHB2jEOcY5DrWTcKxlWt-2eTYnVIOTRDQDbrZh6nugMCgYfCX34zOX8xwHEZL7RjbboZMsiqkhMLrDzOAu2sDad59siO9t5P74Dj2rUEBuOh7FZYlEU5Glz_6KScynBX4XvgJJyNZle4xNxVjXTHxdFrffDpFoi7_no4lCvdqH6oOJtxDjYHdFZ9U7oXcwQAr7GVb0bMQzlrBErLLXEuWPhTGnlb31-rhBVtji2p3uw1xmR8RwcyiS_4E6h_BNUILHB8W38KA_7V4b13vHpeAw8pnW_WxBTjD3wRs2X7lod_ixELHxdpmDGOQZ3f5K_EZ7D6sFGfij2jgYYIQ7uYqJXdHm_CNNeLqVgIw3h_A0kO6XXBDphv2IqXK8CCWpO14xEwdFDdk3K0ZGNJML4-RD3dzlJ7OmrisaOED_wnI06npRMw83OaAV7alUK81KTlIsMLnBwDJ3LyPF3LC6of0OA2qIU_wuQ5GrmV5oKB73IyPrdivd1NReenLngrHwOwJEcKc2Tjd8Rv4XsKEMJN62JSxB6u_Lr3UuGTHEWL0g54lhfqsNRjPgE4hDvH8Iz8ufydtj2Dq_m9Q6ffsV4LQ8tjfli7nVMy1e4nSpr_MzDNt76FlzaplUaGIIL68ZPUhUPDD7aNiKryWeeuy5h_7Cz1iG7XwjqoosquLRh9kGU0hJ-2BPy60cT6XstGC_3b9cs4lNCca1QHlFO3cq3VuJBdqCcOtKyU2EBWnarytZ6jxZgoaM45frdDpy1YG2Gp4qgvgmlm5BRBM98EA6cQBKGU_MTDI5_WKohgQO2GuCq8TX-xLd14mAzTMLpPkD5tJrV5ZjD1OEW8gQmTipfZCxfK9cpMkDwc4Q_STkd_BFH3Fe5Z2Iwe2eJPfO146Ya7smVseSRsIrYyvp-jSCZ6wx6rm3a-wL1dEaZN_pIvG2LlBvFeGYBwPtNEr4UtIpf6k3Rj5l9Umot1-ltKnhXPM9xrSELNSGJSk3pgFTm8MrgWBQZP6aq5_AAAPVVMfMTfzIq978uuDaUzA0BApHEfeFVN0IZGIuBVo38vRp6CW2VCA7qdPxVjtNCEsMrzfJ5Eh-W1NjpnpzOmEthqaWGCBIxzZiD1SKrhVuJQ_XdaZaV67KefCXum6qTZYZV5eF2JT1rp64EXIibue5aOoIliK7RnIcVYpzaV6s-6PF8r_bfmgUzafC4XxGuXvYASq3dFv2yyqP03bSs15f3xGrWVX9TrGir2ZmCppmSDv5SaNrSvWFRyYI4deCoFdEGzmaT-BrO_b_mVfPiLzTVR1TjG9lU4FMaqGp5mmTAAHCix-pocYs3-7NpO6a7ihHLwqyednq7RQwU4Nn9aiB1s8jCyV2t1ufeFwXyh-8YfFGZFwFstE4CSk02LRRqyw2hQJWyakt6H79hsM7irUGNA889HgzJSvxilVSyb5Po052FQESsTLhiPR8YePLuf5bCiUey2WRtIkobuO_o9iWMO-xLotfUF_IZYqORYTg8v29fe5gInFn1XzdJlcZtumMXYk8t8cGiCJb9dMqLyjit8AcxV6ZS2n7L6gqdZvX3hfoXK91ZLZCcvMWDeEg-ZjK61CSYQ8pBxdQlYd2A6aMIc-_rEZAhN9hR1KSR8vm4e-9KXR1NvRnIiMSU0UXjsDK18CUayRtIMtFGCUzTIKzwBXeabJWXxhtrFNnDp5dJbmf6YtbzKaIjG1tzaQg2E3cVdxLf6o5QW2mM4N0Lx1tejMgfInetnI3gkofRecsPAM12IpNHsFrWv8ea6m8XIpRp9EPhdVxmotPSX1A85MrLNdb2xxsCejsNzv2HzUtQGhOTCiFPNOD4GgqnvDVWVGEQVXOqS65IuwaR0HkzNM_BycVuCTk3zONGeVde-Nqv9q-udbi1LeNFKPf7p9x0HDoo9FGsqAO4fQjlfHfKt_lHjb34187NxRkjm8DM9uLojrMdJaC0p6IqYTirpK6QxUAbFGeD8NhtyjD5v3h4CPF8VMF8dffnBKfSkDc-0xiCVO7bSg_VdasJPYLxHPlMrEK9Q2hENyRud3iQJz__IuTZpOOFmV_GlfceK_5hSdBva3BpgOwppAb_UBasYCo0Ny_xFWnIueXfZW-FA35hNHv0x9mtjA0txnEFD0mFXSO3-K9DCjmkY4TM3t6YNPlOYfPFOQuPjVXwbHnPbye7TgaxTn2aY7pr85Kq4haSWR3nQaDLLvYZrH-WlXy4MlsfLaupej5lHA5Y1I1DubXZQOXSuGnOpYOSp3IA6kx56EyjMaDKJhuiLrG-pe0bPYWY9CuhjCtJDLkXDgFUR4tKbep_Bh274DzeHOcWG6Xu4uP1tM7DJjhw9cFdpTLf_-BLWtZmrOdpIhL_Wh30R4onJ4ty0AeLO0nPqOS9ZDi7MIxbihjvFrTdKTgf9Z3t587nhgadyInnOi1bT41psbaDCnRZP0hpUhdZqsdAvSPjcJ_Nn4sXStt1jc3i--6jwT_ylPHKw03M37HD0kIiEBgQ1W4vMxtYGWeOnrX4kXlyWiSdubWHv0G8qAtilwRsBM0KH9Hhu2LcdFXN3sJE26BELq5qbUL2GD8iY11EzsMIwN_XrBpT0nbICrPtTZn7GoIcnIvIe_vcUop2OT-wVkSCJHb_pOXA_w5kFlyW8-Ptmdty4oOuZtBjXdy2qnOf-_68Kr-lUyLHdQi67hAfyD10q3LG2npZpzNRaGcdcHBIrYDuh6CTslrsOaZU9LUDBGv2pwx95U1PSZAfn8MfzOrya4Or3O4KujFgVoER4ihQHKAKMZXzzcVXHJwiG7zF67OOs_lVFp6GmN_O3Xwn8AN4jiFoE8qSuAroHq7HlhPzWM2J52ICglnsOfBB66kbkqSILDH3g4gBlVDWwSm6J8twFvFJpZDZfdaORBGuuxSI4nbETsZWhWtUSOgXyekszJmO7CUrGWZrku8DEsutN6VSbjRvEpwHNCQbY0FkSFO4vJlO2MQLv8a_PSJ3HYrPqySEnX6TgX2dLwHFrHD5aaHZ-ZGNA9gQsJWf5QPSYdGds7X6-i9v-jqegQyeMtTStaov-DX2f3xvqMy4p_UU0Lk8B5wKB8jpwJUp3aReabl0g6l69h3MmLZK2ZvUv45JE45xINommrKEqsgvT2ECzv0lQ3dzlhocDsTQojp7QqFMPvdNuG8KiX4SLEwGiRogxBjdDRxAV7ci_YB13_T2cQbWg3DMeFNLpdDf2oZuUseNCs2qFrhKfx0CZ0x33LltE9IF3GxDNWfrLTQonsHfc_oAA6U7yWGaTS76VGA3txckEh5-Wa9Txt2G3iFhLzFfOiDD6l0dpywSK6gxHAT6HDyMYy3yhh7LOvQExKCm7IqngXqr7C60i87VPR78NcnTcGXdUpqN9OiU1dt3_k_K8Y6bzw_XifqT9EgyijCfS_eU51HV7XU8XUR3q7-t2zIo6JwLBVaMHXZspYloLi4kHAcCiM0OUWLuHIHMpDsc_kIU7y9hyBbaweA7uG-z5pGlf3kvrPqK2YGj7E-jw11aU7LB8vtBWEv1hPoQVRrflx5bny0awZO6TULEHEGqx4qm9OsBJYQ06HtiCLdLSfEqjXcERHgs9MoZtEIntn0DuJJuQzuWkqXItkufrKHTo2H67jDUBb3a7FRuf-KPc55UvEMAuBVcPinTCCdSkgnxWHeqkpVMNs1mWBPjWU7suQTw0_ryt9PEeStB_Ayp6DTDmJjJ8RkKzFDPK1v5y6zhq5kLebokdhVxv1fF4nMXm2_2OAy8NPKQGXQ4yO_aAwys3dlOU4F_2ROU8sXMgL0VA2lM1OYBxJFc4ZN0hOrLI_3aWlvkSYB6mWxk0KCPXONRK47V6ukfI1KmyGQmDDt-Y4G4V3klZ2Wkpp3IWIHT5pfKbAirVXuNwWZ526S-785S0iYdfG6uBGnTrSe2nkW1ypgCFKKKFY5ktW61Lp3vpib0RS0iZDIO7TBmRADyupaknOmkngW-yFAIdZm7TX75U0EynnIZRcmvpMujySKuBDG3CYm1z-txjldhFFIlyTVCdBFcq7Ux5-CmvFgfto2U-DIhzipP1p42P3Hfw6gecnvXVsrAUC7OOf8IQw_hlI62I0yOhV4ccbOVt_xMu7cDgu9yq1jlPblvT_N5GbfK8B0w6IJszVz2z0ETUQMXSkOqDWTBZiq8vO82trymh9NVGJ4JjolcktfSZQ0HLBaGONRR7uRwj9tclTZcoPu0kr_AsIrMgTgeo_-U4JAPT7Y27Xj8xVV7FSu1CPf1GAXsmOAag-XiFa-YgOdCSBruQR-ESQvsj0-yvPZDlgn0AnSVrCQI-Bt2M-77kRDnG-k6wenp_NiH3MW3LLY-xLn32ciprkCoDA8rc9bynOcNAFOJCHWMh6H1qd6_-D4uiPsHNBxuU1NaGQZ8e6iddqgMD-uBVBvBGe05lxVSnkxzMu45zw2p1zkr6y2xaiCvejZhIp558zbRQqzSuJAWPvHom4KRa5PuDP1LWC8-AJLiVMiVQqgzeonGhStlwfKWt1KNQBeGHtem8r3dmNzslUbwNn9XVbU1Wd-PQs-7bFFcsS9IW1YY4swt92YgL-UChQDx-f-G-M8KemwFqoxE51c2uW_d0bZiconzphCWe_hWkWOe0nE4RuufiknfZBujaq18guNTIYwCStDP32yDTjcKhbWRp3XKKeOJ0wTcBAHKxA7bChQvMq83hI17r-Wvp6gFmBzvzdi-qpLcUz-9npusfnp-5gdrQ7tnx2RF93e5SbQU6rUML6661rRsUIXxeZ7Ty4ncx0JpqwAZTwJrtxt2SD6cVPzcCd6G9XtXzFH9iRw4B4EoZ5CTeqXJexFExvgWUU9nX8LKICe4igma8w86HusKHYtiDaumwzFlDZPPxlnnThx8lkR9dN5yeb0IQ4r8NywyOXMk0anZYbidf9XXbTi8aCqqcm8XFvoGrrq5Cfvt9VhnqysYmSWDElRZ2cQVaUiQEZ1KVR1v0eemTLEkFiXGkyVMzXLQzhRwt1yslgZ4Ei_J9sjriq4o17Te4Kaog8pJN4hr9yk8jooiEXE4iQVUntVjilaOKrzrV-SnXQwdwCCmjSlZB8A_FMDPVxHUjrmjwgsA2WqGU5WMQOnqUtirEIRMCnn4GpYFebZe1Oft4-XH11mB3WP4oD2feuNZURk_6vng8hc9bef40bb_AeUlWwDidZziph7YKDsp-BzstZXt2ggMW5fKSt0wORGWRJHadRXZVPfVBBYNNM-5IqAKVlqWalFsfqRtX92oasottMDFyCxbfqPh_QVh_FD8G4qjOQEe7jOGU8ey5BXeVt5tkjUfXGjT-_PV5VXqkh_2X3Iam3KqZp_e95KRFTWXGO9ZCA1lJm_XNbtj8r2fCw6jiTbUGEzB7DV_8BZUIWtBcPw99vM1OJpuzQALmqxhfzP8SzHHA0V8UcOdUj2Ujy7UrK8H1qbB6Ycl2-yn_lGXK7cjMXUIeoqKSzrixjrQZ-dT5FmR36n4jbAPk1mfHC8fOG94v1prCOhxcPP2Vr7qA8_eMsqXlkdzv7nnKa0rv761uDyXMRsHRZ9GEICSeGx5kEOgrALqjc7VwfWpu4QP-hxWpEKB6bbtcxps9UUNCQ0P2brUJTzm6UXbgmF3wsqeqUtGtoEeV7ZAtnEmYt2HBobCF9-lf4EKFfn6Gq6c8H79MzS_CYljwT-ooPXPHzNbs4CFFSB4ggw7UFtG4NFrSTENDBqtGw-okqSEB5RgU60a8ugeAFXJE4tRUn8FW8v4TW3TR1E3J5PMsReyLZX6DrHlRK2oxvuns6CsIoZlR75SpZurJM8Tb-vQciyBQdSBA3U59_QuY0QNktOEaRrTtGXXLZaupsMT8aTyNviKgeWtdFXHAa4bP8fKaKzxcIGtskGmHCE9yDhcElSRwqxHI0LOrFag80OpObjR0gUdk7zxNCviu-b3MtLmUCBvmguCC0YqGqR6qKhJzmBs_rcz7JzNVq5NNlInD5PeZY0HI7doZId_edQAwjzG3o4sZ31LIgr75QKJnjFPaDT7MsX3hAvFVYd8Tf-Y5uiOnBThPJxrsf6LkLw0BCmIbVovRZ1ZA9dJc9RI-lQ3LZ1KUHsRupnpVn-7J31TzPcl-0qOH0h42vw55jYHDF3Fs-3o67k67JONSiP5T0KwT_qbFdwTiEusR_R4vnlyqiCt3RqRbD4dZgudR8o1oLmaXRL_GGDOBdsFaY7hSMRO9uVQLpl0Ec3p9CHuCMZiL63LfM4Z_vIx4ndr62FCyGuOuJgDedrVHKx_q9xPOnAo60yqyrkqrYgchng7ojXriCyF_7-CDMlVy-SJaMe8DXq2O9V7KoN456BfYmeDpi1G0-e3Ei1GZtGW1pQHgkHp_m3m0R1IPSnBcacNV8HKDXk3fpp8e5dd6q5lyOQjSwyblOajanQGeDolytlEylBY1yoo3ZFoeMy0nbf6WIkdQ3JyBl0xO1OqjCTVtKaChDDhaDSVwyjCxJLMd2J2ksCpf3ny4G56rX09N7peFaO3I0co24yqp5CTiKaX3OPCZCQGW1O8SYFjjVwC_PdNsM8zzCoG69GPHG-uB26qtTnWEga7Ef7beeCGWdLubUGWsBumXvhEZpTO7GkO4krx7WZrCE3Ip-A9N3XQ9bJs8za27SVNHWuHTb0iuJxPsR6JE9xqtaPTf4jkBry3Sf2Nhnt6FG6Z1_WqLLRJhpub0QAYCypSWHFqhM7yLMRGwmqgnb7HQStX0lSVADdvpvllECX1T2bveUnIzt4o24g98LdjBGeJpMl-1xLC3frxmQ6wCKtpZWq-gZgb33Dka9VRGxh6FMnTNVGe3pP2T2htf_bd4MnMtRC2Mn8bonVZfRIfb6lsAwO9UMTJugqxxPxGttuaoT7c1zeIMMytr0oVFHwaTOcmk7dVJz0lsxWaiajk1WO6FfYtsuma81tHnJf1Y3PQAjbIATtwY_JhOvRQc5-I3EnMMXbNNQLiM_EyodIFwxl57pC9BJTKgagp1Qjfu2XeZ05w48LEKI7a7dHfOupxvwNJNMjJCxtKTEXLJKbL12zZO9yjFnHIErxkd2r_A7Gr7u7-l65dbHEV2_jPyebiMVTIdPFJ63PDJBnUC0DWvldcmnbGpsoX5INctdE3_8Xfu59VThMtfGPXvlGuJclgPorSf8zgNgSkgbH5sGDUK472eGxc_6QRfseE9vTMJYKaG73yxkyALzaF9rWiD92_7bUHhtT97qoAAZKS3cNdk_2asrEE5cmsojUM-j2PjV3rdB2OcSG0_fIO9V8hQU9ZGu8hrPoCOSel_GCRo22Q7QcF05NCvJxYaRmaB0fZJNjMVxAQaIqzwm1wUsHXgAP-eCdbixPM0ASvxdNPnW1u4PALKkTraqDhKBZBpqPtwx2xQCYyKSNuMSyV3DxaNh1VEBmybWyv2FDLhgBP0f82KLyg7V5wck9f2gYSCjwQPunOKORDptiEwcd_JiKE7gry5luf3s79pAa568IhTm5YLlADY5yWwpkTMDraBEZ8_EFH_k3D7HSzle_n61sRoxyqVP2z0rRUX6a5yKwwibJpDHPLTrr1m_iCqzLbe30rzzC6OSvltK9HnFROiI_M2bMP3EgLEIrO5ROvxTW--6K1NdFZmmlsQCsdylyARlQbCZXe_kuCMynCMLOhpkw4Lp1J-EMiWbhpbHdWKppQ76xILmkAFfFpbhAMs6wXskmU0B3ioltw3icdvSmIfoCuJnZIAnRmTPAbpiRnPuFRXfMk_auGRnkgUcKEAqM380VVfbmT6vBGFAt3CMHZjxo6GKiBrTBKT4-4V95S3ly8W1J-4rHk5U0knCnOeKMTgm0serrQVOVsaXJvWQJ3HIOo7GC6JuzYRRdNIHBy9J3NadZbfBhRMZgHkK92IWEPBbh10dxVB3-OSZzqg_3g8LMjoAnTfbXS49grgArLHvxzb-F0WTAu48o2v_2dG3wJ1kNVXaHZvayXgR_6do65GRIsUJJ0vGVxuT0UVSezqPB--dE04j1aVmXQdK-QvZCbHis2MDep7sq7PuwrGcCPyRgwLvDibLxNMDUbU-itY9aoJnG53a_iEgW3PTPLBddOyAzcUCfPyFr-lri8p6hxs5rEdQYjR0CSvPDN-e2C3S9vSHiHJ2WnBMWSdtYHH4GsnT4mkREi5glonraVbWqgHaC0rY8ar-WhvQhGQfRoU1fRLFy8AcU5Z-RZQTp0iDupt9QBPHL8xD64ZzAYfUcIAYLPH7lAqtrcH-Qcf0NONa5pAWw7SgDHIKkLuZatz1YJF0yuj0bA-tDMlVV2liiRCm_jd-qmxtTKOz4MlWVvbhQu-H2qwBeKdXsA_eYhVKWw3iZ9YXhRyM-I_ztqQXvje9iDNFempoL40nN4-bOLCRubVfheaInG787mKaS3FVv31ZyHazFCyYPNxYvyYDLZn7xo9qOt-yWRS4e9fcFxZF4vAfFtJtYOhIoxMGkVBYmRPjkwZCHxGqhKE6fT0KGUS41FRq5Ksd-NPaq499qvMBk7aRUSMPJnjEkB8YSktkTwG1MnPDcy48YPX2RlElItCtm44_nyqf31b3nI1dndpzFXCdMdrN2niGYa_G8faCbwV10sB9lJNrbhUg4WU2E2v6Ru2IuAhYWRehABCcApYv8ghQQJxinYDNrSeC2uzkjBsa2QxOGIKPWMzVPgiqKA86MUSsDaIzgmFWIxl9w33zaQ3uzF8Nw7j6LSb8oW3E0a5CVl3RRcYguC1rQ5FyFxcQutJEBD3-hSD5CVnvSdOiQmf5wzkwjnN3oF6vUDNGHSn1HbFdhAk7lQ4XHE9yPKQOJJM0u92KlnZ09PejAb2ffffib01gn4zVGX3bWHr1o4x24DCssc2FLEwYfWUuXeP9-bgGxZfGsmGorm0q0FhZxVdtKdenC-lnUo6r92sXimS13bbaZX5GJkVBK7T_4kpv4Sxqojc5dayk1mqre0bt-Ge7Tj-hWpQEATwFmlCRsZ8-7YKvM-HIqRg0o2BCQ9jiK1v0lL3BYo4IJjtMFuj1ZXK64WeiVz4dEX1C8NxKJJTsVkSicjKhXQMIQ0JmoYvqu6QTBgve9j_fbuJSG_TB1OurhyfoN9GJS5LyxY0ZnNQgtWU0F8VTiV6ZNRmNGJfWWvVGnBDLUAtthg2L9zKZbq8NmqGU9W9muGUMgNnnRCV4fgs5D4a4Fos6R1UTziwTq80AtzMXX4mgiowNDyQIhy45tj7lsLCiMkk-LCb244Hndg9XUSbo4JqfW_23OwyuGsjhrGgd4KiYzmPXFPtx4oGszGuR_gqnciydOWtqf57yjNrL4QxQj8sQ19hItJJL2zXyXwl2jJ0OZTD6fCLOC6c0KobKIRJ_SjKFphcq3eKLyn_6nHtM2kIvgEmKWA5kKJZgLb5PygL-JH6xaCRNixiSQl5wYVNQa41VpU7fMtGHRxrwKHiMnC6sRTr_5IjsxubOah6RbbINf0cCJYaYkqwFgw6t-S6m0lGDQaGmIo7g459ieXT5_6tI3hKo5eNw3JuTabWqM7EU_AIVa1OWNh-tE8_a660MR8VIOq0hYHM5dAkGoCO5p7Ch3Kb_Ok0klJaoL7MKpCLTdq3s7kbn_D55yX_SNdVv7_a5ynHVuNjO8wtfhbSAetakTwqhcZndrMTZlU9R1uGopPBQmcXwGAvZuHb1x_le2lGlQ99R1d-3ECviGvSNQ20bfnSTcUAWG3TWbX7hgOdGApEnhB2djfVpLjEvtHhvfUB2cCKeWsQzCFnx4xam_bjkUdm5wjBRc6suUPJa5ozS-9s-_wBu7myR_fKgiyrEygQQ8AV9XlXxv4WrlOp4Cpypg2jk_R94Bae1UX1o9XzFXXfA4KQzYhoixbZAeT2Z3A0auk1oqDZc-AoG-tnC6nAmzEDVaaXVVt3LC9UW_KTZdJyLQb-PNDXNyhtlEaN7cCAEFYnU5mJQbauqRsaJHmS1XGTWN2nb1GEJljtdUPWfM0AJNXcWOxhqrIXa4fJocDtjhyUOgAGDQFmhaGO8oElzMDITRmUZcH5ueszlWetx2e-e_FlPU1ezdI6WqVwlPm39umRVptv4iCMrQj_fOTmym2PAMp1Ywp2mstddsID5tUwb4XTg-JTGVUCaHhuxAyJMGkunSvsRJynC_83m4gs2nztbPQ9c5i_I4NUORce7SCCeihLcsdo14wbi3FrzG6q8bZRT4oCOp4jbo-FdOTpTKG7koDLh3e-ZMsrqjvb6H-bisH5NXUo3-3J266cNCP-KzHkFi6rY-AiryQqkW6twq_91n9YaT91wcxdpEwViKRmCnx2sRxn-0uBRCHnUDiBw4PV9nR__YE_7Ragzcb0JlwZnpdHUTIo9QYfG2w-qZ5mSqHECy1SCBiNX5bQ2-pjIJ6KbcrWUreMMZEIf2fLYEWEewkOER5PYvUphJo4zKGO6wuoWi2dC-O8xRd8dO7M4GJRyRTiHUpQyy_g9GptgAKVlD6D7H5d25xxqnXq4RK56-Ora4MuWLVwMAqYBFI_x7kdZpD6D9VY8u_QN78VXNsjodWKjPAR4uKUM8lYJBGWXyVZ98BG-OBomxaDF66VsSSxzkyjLEWoYCOlCwX40zIGGhpOkuKy6wzHwGkHcUnhZf-LfH6mNzJgtQ9DPC8z8uttuyD5ep-ZmTD2JhHYvxCwc5F5k4aTqweq_vRJajLrAcbDUoc1l7rw8W6AqLhSTNoXzruvc9zXQk-0Vu-kXGt_wdN32QkcB3i1alRX09SpnCOSADqMHsT5VgSD2o8hqf7T1EkjvIR0C9xwFWL40VUFes4jCfLeRQ0qgooPzvw2176BEUg8LpcQFY8_bj__e2vhX827aKi2xMpO2H_4HI0T5dL6QMr4Yuf_Vp5eqIxgFG3J1xkeW97sPVcQXvw-kea9MK0VomhLJfzdCcHdU_VcrDArTqZmqHRD6EfjppPhTcfsq05BXwzRpZ-50X-O78OdyvnjxR4ZDJ5mZCdeBeEGsiKcrqK6ArPDmC8kJNHDLD9CwW9n1MCJKMiY8OKcGihwq32QXtfF54dsAMoDQ4zNvRGTkVlZIyv0O02rHyuDKTD5JjeE7EyblgvzQmsaoAsNHB7qTydI4a-ttivdRIwbS5qrcpQPGSHN5Thwu9eXBZu2BuqrSgzTcQoXA-pb9CxxyG7n7s_faOToh4eFEUut2LryEORijjjN-zQ-Q3FIb7lZTXBFiyaRK5cfMsW6WYiqQPrftySiPTV4dKCQxnutjC9NQ3U07",
+    "summary": []
+   },
+   {
+    "id": "msg_0ebe901164ab6d6a006afd67099e6487d0808dc2da1a6fffdc",
+    "type": "message",
+    "status": "completed",
+    "content": [
+     {
+      "type": "output_text",
+      "annotations": [
+       {
+        "type": "url_citation",
+        "end_index": 891,
+        "start_index": 804,
+        "title": "How to Upload an SRT File to YouTube, Step by Step — AutoCap",
+        "url": "https://theautocap.cc/guides/upload-srt-to-youtube?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 1391,
+        "start_index": 1317,
+        "title": "VLC Subtitle Guide: Auto-Load, Style, Sync & More",
+        "url": "https://vlc.cc/tutorials/vlc-subtitle-guide/?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 1846,
+        "start_index": 1753,
+        "title": "FFmpeg Subtitles — Burn SRT/ASS into Video",
+        "url": "https://ffmpeg-cookbook.com/en/articles/subtitles/?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 2260,
+        "start_index": 2167,
+        "title": "FFmpeg Subtitles — Burn SRT/ASS into Video",
+        "url": "https://ffmpeg-cookbook.com/en/articles/subtitles/?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 2630,
+        "start_index": 2535,
+        "title": "HandBrake Documentation — Subtitles",
+        "url": "https://handbrake.fr/docs/en/latest/advanced/subtitles.html?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 2982,
+        "start_index": 2885,
+        "title": "Add subtitles & captions - YouTube Help",
+        "url": "https://support.google.com/youtube/answer/2734796?hl=en&utm_source=openai"
+       }
+      ],
+      "logprobs": [],
+      "text": "I can help — quick question first: where do you want to add subtitles manually? (local playback like VLC, upload to YouTube, permanently burn them into a file, or add as a selectable track inside a file? Or something else?) Tell me the target and your operating system and I’ll give exact steps.\n\nWhile you decide, here’s a concise, general how-to covering the main options.\n\n1) Create a subtitle file (SRT) manually\n- Open a plain-text editor (Notepad, TextEdit, etc.).  \n- Use the SRT structure: an index, a time interval, the text, then a blank line. Times use hours:minutes:seconds,milliseconds (comma). Example:\n  1\n  00:00:05,000 --> 00:00:08,000\n  Hello — welcome to the video.\n\n  2\n  00:00:08,500 --> 00:00:12,000\n  This is an example subtitle.\n- Save with UTF-8 encoding and the extension .srt. ([theautocap.cc](https://theautocap.cc/guides/upload-srt-to-youtube?utm_source=openai))\n\n2) For local playback (VLC, mpv, etc.)\n- Option A (auto-load): put the .srt file in the same folder as the video and give it the same base filename (movie.mp4 + movie.srt). Many players (VLC, mpv, MPC‑HC) will auto-load that file.  \n- Option B (manual load): during playback use the player’s Subtitle / Add Subtitle File menu and pick your .srt. This only overlays subtitles during playback (doesn’t change the video file). ([vlc.cc](https://vlc.cc/tutorials/vlc-subtitle-guide/?utm_source=openai))\n\n3) Add subtitles as a selectable (soft) track in an MP4 (no re-encoding)\n- Common FFmpeg command to mux an SRT into an MP4 so players can toggle it:\n  ffmpeg -i input.mp4 -i subs.srt -map 0 -map 1 -c copy -c:s mov_text -metadata:s:s:0 language=eng output.mp4\n- This keeps video/audio intact and adds a subtitle track you can turn on/off in compatible players. ([ffmpeg-cookbook.com](https://ffmpeg-cookbook.com/en/articles/subtitles/?utm_source=openai))\n\n4) Permanently burn (hardcode) subtitles into the picture (re-encoding required)\n- Example FFmpeg command:\n  ffmpeg -i input.mp4 -vf \"subtitles=subs.srt\" -c:a copy output-burned.mp4\n- Burned subtitles are always visible (good for players that don’t support subtitle tracks). This requires re-encoding the video stream. ([ffmpeg-cookbook.com](https://ffmpeg-cookbook.com/en/articles/subtitles/?utm_source=openai))\n\n5) Add/import subtitles when encoding with HandBrake (GUI)\n- Open source in HandBrake → Subtitles tab → Add Track / Import SRT → choose whether to Burn In (permanent) or leave as a selectable track → start encode. HandBrake also supports offsets if timing is slightly off. ([handbrake.fr](https://handbrake.fr/docs/en/latest/advanced/subtitles.html?utm_source=openai))\n\n6) Upload subtitles to YouTube (manual)\n- In YouTube Studio: Subtitles → select video → Add language → Add → Upload file → choose “With timing” if your .srt has timestamps → Save/publish. You can also choose “Type manually” to transcribe while playing. ([support.google.com](https://support.google.com/youtube/answer/2734796?hl=en&utm_source=openai))\n\nQuick notes / troubleshooting\n- If timing drifts, you can shift all times (text editor or a subtitle editor like Aegisub / Subtitle Edit).  \n- Ensure the file is UTF‑8 if you have non‑ASCII characters.  \n- Choose soft (selectable) subtitles if you want viewers to toggle or to keep the video quality; choose hard-burn if you must guarantee every player shows captions.\n\nWhich one do you want step-by-step (and on which OS)? If you want, paste a short transcript or a timecode and I can produce a ready-to-use .srt snippet for you."
+     }
+    ],
+    "role": "assistant"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "in_memory",
+  "reasoning": {
+   "context": "current_turn",
+   "effort": "medium",
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "store": true,
+  "temperature": 1.0,
+  "text": {
+   "format": {
+    "type": "text"
+   },
+   "verbosity": "medium"
+  },
+  "tool_choice": "required",
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "total_tokens": 0
+   },
+   "web_search": {
+    "num_requests": 2
+   }
+  },
+  "tools": [
+   {
+    "type": "web_search",
+    "return_token_budget": "default",
+    "search_content_types": [
+     "text"
+    ],
+    "search_context_size": "medium",
+    "user_location": {
+     "type": "approximate",
+     "city": null,
+     "country": "US",
+     "region": null,
+     "timezone": null
+    }
+   }
+  ],
+  "top_logprobs": 0,
+  "top_p": 1.0,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 13758,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    },
+    "cached_tokens": 3456
+   },
+   "output_tokens": 2609,
+   "output_tokens_details": {
+    "reasoning_tokens": 1664
+   },
+   "total_tokens": 16367
+  },
+  "user": null,
+  "metadata": {}
+ }
+}

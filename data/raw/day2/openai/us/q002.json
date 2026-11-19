@@ -1,0 +1,276 @@
+{
+ "meta": {
+  "run_id": "day2",
+  "question_id": "q002",
+  "engine": "openai",
+  "market": "us",
+  "question": "Is there a free AI avatar generator?",
+  "checked_at": "2026-11-19T02:41:15+00:00",
+  "prompt": "Is there a free AI avatar generator?",
+  "location_setting": "user_location.country=US, tool_choice=required",
+  "model": "gpt-5-mini-2025-08-07"
+ },
+ "normalised": {
+  "location_setting": "user_location.country=US, tool_choice=required",
+  "model": "gpt-5-mini-2025-08-07",
+  "answer_text": "Yes — there are several free AI avatar generators, but “free” usually means a limited free tier (credits, watermarks, or size limits) or open-source tools you run yourself. Here are common options so you can pick what fits you:\n\n- Quick web builders (easy, no install): Canva’s AI portrait/avatar tools let you make profile-style avatars for free on their site. ([canva.com](https://www.canva.com/ai-portrait-generator/?utm_source=openai))  \n- Stylized/photo-avatar generators with free tiers: Fotor offers an AI Avatar/portrait generator (free credits, some features or exports may be limited). ([fotor.com](https://www.fotor.com/features/ai-avatar-generator/?utm_source=openai))  \n- Community/morphing tools: Artbreeder lets you mix and evolve faces/characters with a free tier. ([en.wikipedia.org](https://en.wikipedia.org/wiki/Artbreeder?utm_source=openai))  \n- Open-source / self-hosted (best for privacy & unlimited use if you have hardware): Stable Diffusion and its community UIs let you generate avatars locally for free (requires setup & GPU or cloud rental). ([en.wikipedia.org](https://en.wikipedia.org/wiki/Stable_Diffusion?utm_source=openai))  \n- Talking / animated avatars and video avatars: some services offer limited free plans or trials, but most fuller-featured talking-avatar tools have stricter limits or paid plans. Check each provider’s free-plan details before you commit. ([avatardir.com](https://avatardir.com/?utm_source=openai))\n\nWant a recommendation? Tell me the style you want (realistic headshot, anime, cartoon, 3D, or a talking/avatar video) and whether you prefer a web app (no install) or are okay installing/running something locally — I’ll suggest the best free options and note any limits.",
+  "citations": [
+   {
+    "url": "https://www.canva.com/ai-portrait-generator/?utm_source=openai",
+    "title": "Free AI Portrait Generator: Make AI Portraits Online | Canva",
+    "domain": "canva.com"
+   },
+   {
+    "url": "https://www.fotor.com/features/ai-avatar-generator/?utm_source=openai",
+    "title": "Free AI Avatar Generator: Convert Image to AI Avatar Online | Fotor",
+    "domain": "fotor.com"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Artbreeder?utm_source=openai",
+    "title": "Artbreeder",
+    "domain": "en.wikipedia.org"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Stable_Diffusion?utm_source=openai",
+    "title": "Stable Diffusion",
+    "domain": "en.wikipedia.org"
+   },
+   {
+    "url": "https://avatardir.com/?utm_source=openai",
+    "title": "Best AI Avatar Tools Compared: Free Tier, Watermark & Lip-Sync Tested (2026) | AvatarDir",
+    "domain": "avatardir.com"
+   }
+  ],
+  "web_search_used": true
+ },
+ "score": {
+  "mentioned": false,
+  "cited": false,
+  "google_position": null,
+  "first_mention_rank": null,
+  "competitors": [
+   "Canva"
+  ],
+  "competitors_in_order": [
+   "Canva"
+  ],
+  "competitor_domains": [
+   "Canva"
+  ],
+  "cited_domains": [
+   "avatardir.com",
+   "canva.com",
+   "en.wikipedia.org",
+   "fotor.com"
+  ],
+  "answer_box_present": false,
+  "answer_box_domain": null,
+  "aio_present": false,
+  "aio_source_domains": [],
+  "score": 0
+ },
+ "response": {
+  "id": "resp_0e3c90c147653387006afe61ccf16087d08bc63d7ed23546ac",
+  "object": "response",
+  "created_at": 1795056076,
+  "status": "completed",
+  "access_programs": null,
+  "background": false,
+  "billing": {
+   "payer": "developer"
+  },
+  "completed_at": 1795056107,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "image": {
+   "context_compression": "disabled"
+  },
+  "incomplete_details": null,
+  "input_transformations": [],
+  "instructions": null,
+  "max_output_tokens": null,
+  "max_tool_calls": null,
+  "model": "gpt-5-mini-2025-08-07",
+  "moderation": null,
+  "output": [
+   {
+    "id": "rs_0e3c90c147653387006afe61cd582087d09aa20634d76a36ab",
+    "type": "reasoning",
+    "content": [],
+    "encrypted_content": "gAAAAABq_mHtYyfWwfkguqpGqKF2BpNOYX9sVrpkdhpy69BFrb1eyW90TX17voOBfXAAinhqmzGdEY-gEMdPCgty-GOH_6Pht630Lay7U0_Xglb3tfXZ9yc0wtDwKiHve-K50OBLq14p78vdedk5rLxlezyK5oe9_LNVb2nwtF0aX6zMThC9DqJF33qGixM18Ay8A8MjC892pnJ9-lk1WQB2pA2HIffBf8iEnNPB0gLZiGAPYrM11nv5BGKPuPue7qapoRGwiyx2Av7YN7EovYAYUP5uEnQY-c13DW8seGkwxzZcAlUf91ceVhy3YskApbtNTwpEfiVBfJFGo0Ner0woKOBktUnUe-IOtZ3ZJ2ZY5n0DUjcZ__XnnQ2ai7h9lSd0UApoKlNP9ysm7t9VmdpXHPW8HIbL1vlolwPQdwdEXtX6BMigBAE-5MF1lUjxkwmKLSgSVwQoB7uys8GQN5NR7OvFp9ZJq2sO-zXlIZIZvNxaf98Sd2SNocSoHSeqCPUkABTfHvLtEmvQErpjKUDGFZT1K8ZoidPv_5KcPvvuDjtjZDMsDZPI4xaF_8h_veUa8uD_ezZ-zTZpm94D2-8DdwtIPpxsK-tsF63PV8q3gNxgsVZISJZmgCxbVLGUFpeTCYA1sHCxJIc7FQVl6tM9q8IcvdiRHR2imh3WXHGdt6MLC5JSfX7A3xhU6RP80KQ_8D169aE-vbe_D2p11hwDSwWDghRGzMMzdaJJ-yOab9ot7n-DUzxqr2J_Pq2d3N4SS6ENTWrpC85Igt0FU6KC2Hyw5zm28jmHvb20Axdd1QPeHcIfBD-Bv1j1aZdU6f9pAvKE7GSjyYk6DG2mniSof7XuAJYhUBikoVcVLUrnNCFvsBzVEIKy_Z9IT4y3MQqq9hCGWFS06kOWxZbx-SATHBbmziMJcxbpbFaRmMxoceLO_D9tRRhQAot4qW4B_WEdW8GVVyF0IOwXOJZK0mgirpUX1CQ1v_lMqdVwXXjIB4ckGXpAOKGRCQqA4e1Wb74rPzBoeYhMX_mRyVEkCZJWN8J4vcu-_des9uXmHM5PHgPYPscfs2unorDqSrdUnBvIQkwquLFCNsyc5xZq1bqU0KgRKIPJ9xb-195l6eYUq4MXeQhja85QzB8Q7-1o4qz_H7wbt_NjyEzpBjMO3jWM1hOqub5aC1MdCV1l8STpm6mpnPUcyD7aAnuY3zvYYsC5Jpa9zhD9CcpPhBYRcIsehlGIK18do7G6vWyIgy2S3bJQgzm9iTGVX2wr0jbzMhMBcMKPW7h6C6S0xAXuTC9lgvAeVxv1UDks7qZAFXyjcAdXS95RiRospZ8QtXUx-6Gn4HhHK2cqm6PUoK3xg94eK_prwwS48tDb1B2FEeAN3g6VJmPskjDESXn5FDLBBLAtotLczcwn6ltq2i5steTZ36FqaEb_zlLE4g6wIg5lhWGUwqdf9OJsfuh251W5gKA9MSWRW2VTej-sNr5zLkKzEU5ald0ASeltdK-ckm8V-8NfNVTH-AIt3bVaZiesVCg117jvCUaoOT5v4hZIX30GyJB-KDPnEI611CCTgzgRGIv0sbS2mdpDc9_NUTo72BnX0y08_Ditqyog9oJJfgL0P4R4arOuTK8josIQAj2f70HKbSz18CBhRwr-DTR3kH_I-Vsnji1m4_5teF32OjXuUVhaSi9rmm8XyaKuv9Rs24zsW9rAwC8oW51iJgw8f8oKVwDmlDjJl7mYoGTzyuLRZ5gsMrrzMMk4OqFMVmITV-AqsxK9Y4y8yKshVFC-YNIxrD-w3BqwISoQBWqGdCmSbESvO8r3-UW12Q5jy3vPL3PqRTwiMZb3HyXJ1bB1IL9v8u-W9l0DPQLilEZk4oNuulT_EtTBnL51A7BUDGDQPf6LRwP4MrndWmBccU3pdL5C57v5T-1zmC6aU9-DdgSxnz6nktI1j0LUCMaxMIwXYRKHQ0Zt-OdtJMVv0hRKd4vEulVt9XkDqbTMHLihYcmVU2PSMghuS9eDVKnx6OTKXXpGKlHH0B4W3TbosKFlg7GD6TlifgKICPBmSiCNC_mCX4HwMuK6G02S1giJlmIUafEN1lPVWAUQyISAS6eiNGsNBVzzYUmCcbPNFiH3396RgrABJpkOGns5BDZYpkiMIWZHJFCJ72PunDNF2hw8BzEf4gmGmDhD8CcdoAUIK1DsJmhfXtNnoFLn5jSTX3XWUfgYlfetiWeoZ03BnC1cVGvFzB5cDhqvqf-4lbTFEAAtH1pNFvYR2pNUvgg9Iu3C-USFkuVouyfPb5sxhSLZNthqlq50WtHnepp8scitK9cM77PkZHHOX-pqVVa8vk_a7g_eveo31gYjAafeLzbNp6IIK9kRICz5C5n_FUlhUKlvMhqAngFbtZ6ugZgUjMkZaqYEx42n8JPS6dEG26Rcm_JbxMftSfwjBA0jqitDTrL5QkKPQ8PwHHioocQIaQW_tyXShxntZ76JIYDr_lOF9FJEapunZrXz_UvH3DfCGld5bh1VQjF9onDBOeY125cyZ6VujUIyPReG1t8m9sDk7MjndSpGBKtA6533lJcOcr2e0I0xzN5EbMU1MWq4HMxryMI8oe6iFMze12CHPMkcD3x535ZESMaykNhIez7B-QYuODHyl4TeaqDeOYhrmLhQP4F14GDcDcLR0R1P7U9vuT0MrnMiltlEkhH6dclapibbGjULp154ZkkT4cmBdFlno_rMQSZyxH4IZ-BjZdcB8SHkn0L975Pa36vb0-4nNVcRuL5WQe6yx-w8dofIzOZhxPCu6X9Pe4rGzwkNjtAqiYfEhLhAssFGhzE2hVCUO03L-VHAr7fmUppvqVNaSL928t6juPYLt3y75rYZxuWJ9VCSJvE5LwIx19AvWKBLx59p3TdlE9mopQ-xYWb2CpSd7MoGMPQaAWte5y1wVyYmyzUCEwx39WvGnZBEwXYlX3rTAu0VWYGjq8AOIL0mNdMcBbstCdiwodnEtczBmEHt_KO5HMfBmmGBNtSGrLEabPNAVSyg0vyreLjA11Mdx5ipDT2u1uQupG8JiAit2lU8vtH59AVoynvSXrn3ece0IVX3dBzgMGAERE2bXxaDn5wtwWX9ZaI4fp5LuvR1I61pM9QekQkh3E7PkAoIVe2LGq_owviwpuSzQrfGbg78WfaMqggq3Au2h8MiTgj279ufJ3p8aGHnUlbI-yexHkIr2bNfr2k4WLiRVC_Fz-hYkAEndlx20X5PTxR8AT_C_JcLcqLa0pwVx-AcreOo5bIZfXNcocv0fhGdZW1PNCQISDg2P54vZUPZpR4uORtS1Obx2_sp2HtW_Vw1bPND5nLa31W1NE7S0Wn3OgF-B5CQzBR4boyxeyX1wS5EWtwmK96VTKYpDt6dUIqI_7_f2mNPZ--a9RmtMZL21RJ_nVKaN9SsTEOB-CMQYTtpo5afvAVyNiJBTR0I-5fUKh0T6ip4I3OszRrYzXO0ZbW9QYE7t6HnZISoSXqDVAiequ_GZscXOlunFwQeF6g0S1CSZE87PRFkmemYi0pjVksJpi2W8674mLX5X8fvVAzVpW-x5olYF_ubOBcjF8a4n-vK0sICwBNJJVPBLS-PPr7TIPFsfRFoQdEs4NCL2dWmLIOBVo-byzB2UnyCfcTfWQ6SWyjUSpyiN1Au8DPL5dYISJkue-_fMlZmf1Z7wIyXRs8OPUSsPeeq7UHBfSk_cbRcUK60WhocTterwuKQlVaARHdPcjnmI1FA6kQq6B31qE1keCPOQrn9hsB8PORqXHPCqFlw7-nx48OgkIGOWm1D5UCGOiv_35xBn-P3XgWPWWAiiHbKtFdr32RBquMMrw87LyCJbCYheipR6bL-fgHvZhY0J7AgrGbeaXyqp4V_oH8nEfa6wv9rqyhdxIbX6inZqyutIEDwhNd9ULFdb2oJ776gGQDuT_jdOz_G0XKhrX7fX8Di0f1CV7tXaBouVYCTP0P88frzTtOFkKm4szy7xXASNUB7Mxcyrm2R85gyeWFHQywS1um8kguXTR62BEQp6WoCvXW_YrxqQ07UAjAV2z3ZfH3FGy9K1nMj7TTSsNo1JqrOgrEcwwtZu9QneB48CUDSt5ACms_HceXHNLy5iHUQDFY5G6XBsNnXKlcsVL6Oqsg_7Tluw1Kqh0B3WJ1jBjHLNrrJVRIg7JstkTspAacds0Ba-ZKgkKFTpk-3x9hQQvFbVmoNyFOA1Ads1O28SAW-LQBtFXV6wUf7GG4SvysknusLMjul6vLT1_swa_sALlSFuA6S0e2WVrxx7d0ES14UzE35T-ROV_Ipp7bRrADb7MER_Ejl46D7RS8LFFGhcmfm13nqR8OWLpzVDd6nVhqlTKRtREZdIZ4UKHXCIYvErtCbnYlG6cshoeFCvW5EEH_nOn0mwsmWK3JY74HwYxdjNK6FrKi0JOwhd85HuXgx72Q6p-r4ruTUBd3bAWNWB1MnYPeTDLoMhgOuZkfY02GHJe1QqIFu8d9fAQ4XvHdXoKqS89RS-_VNGzoaizzras8gOmBAYAwCOUyFY5ovwUnpSSYCkvtukxojoN85i5Ul6sf3lBBO4iU24sIiiuhmQqPCu2GLDYC9iBGdR-icpQHKos5wc4xjXoxH8ZAyFNV58_8Cv61nGlbQT0fSZcTAWG7_RwxcwdUpts4waQXMP81W0pwGOOGikU5OHU_HtcZExML1k9if8ef7zL5-M2QqaG61V9q081apMG2mUqkocMiYKUSWhpYtOk3kjAwoI2KhCL-NXnY4UY3IIMiDph6upSROzhCPm7NVObaOl3fbXzkJFKTVewKUhqZhl8q9QsVk2tzTYzSyy3gyC9kwJNZkAJgoZppgXFw77RnrwuNW7l-BZXjWoL3bgwCq7xoUNBgkZC7eXim3LdDb49a2Xa8eCqYT7vyi2Xt7UaXhbhgd6u_LJi1Jak1JXYmQM4qxGRDfn5y9wr5MmMZLILTjGFJF5HhvAznMywYND-zkQaVLO-t_-P_F4ozRNOnv1ooRgPUvrD-Ex9fzvT4SnjC_GWL5qIfissu5cX7zDs04J0To8tTGaK3unBNyxN2MHyiHKLeNf5vCnPC-pZL8xvbRa8qlYx5bgYNe4CguZfTFvLhdUGFWJo07_dkN1PTwz5pURJvLv7wlOXXgY2akaSzwoI4xIwbcovnft6K9LSOsRNM7Ruk2gyn_jFPtjmdu8S1ISmNsqD6ybYjJtE5A867k1OintF7zB112OD1JyeVlfvCmzUEJDfJTi_PDy8Jfh7PfZKKgJNqxBS6iskgwveP717yPrz_NmxFKTe1pOfwh7O-qbfE6rLZ0TzQiwdkmhYQ-mJbEMY4mthkBdZ8L4LYnRcVUcP9y7Zg_3wbHQvFRkt-4SgV4ZYkuhShoGHEgQr1STl67eZNhjDwzIFpCg3qpjEDGVJsW3oB4TAiCxZ139PdjyTp5H0fYihGX8lXxUpEOyDXRq7hYnaNC8Ux_0sFtuZ5VbcHdOle0gB9S-K_3Gbe2IHLguNLWNB81aYaxc_AwzB75XFxTN38JAUQZynRgVHWmaV62SuH8OGielJdjoiu3JeP3eARdf6wsj_IC6ZKBXih2L9_X5LG351mMtq9JzzEEI7crYj2uxEH2V2ECcsZLNqzstuEHDMOl9oP74WLuksYis-NkgQ2JoR90FdZlw1iLNjLXXZYxlVgvlysEKSa20FbYhLcrADwNt0AgnIqqbcfC4V2xwhNTIxLkJFs3Zk-4--Pvk8-Wn8eb5DJNvP2P4qEK2IPxtSpoD7SCobD0U2kNFXzOAi51W_b9I182ZnlE9vH-iZL_7GB_iyUGOTPnvqIdvx9NfVi_z3T94ygADxSNqngHS2wFhLpO4JHad0WDnvbDEQ5d88y9q0sAHQSIcZUNVyWIw_Ck6ch2729Un4NEshVriBx00fb4APZvOLbhFh4ZJlg5m_J09VvBLg2i8avd1QH6EL88QHRebHT5NO7O-J_a9Sd8CrwsR0JK9ygy6FZLVWtQPgWgOc0fT4nfaB10vvdHopI2QFladYznUgbBFmfCV94ZlGH2yBNXBW13nFzNfc_iB_9QX79vCtQBUbeifoAuvJdVr0X4P68jqwkggHSZabm8HZWtcfPCl3vw4rvS0zqeRou0VliRSl5cWgeW-OTiOGQbsyOp-Luk_KgrLiTO_adXW7CGgiqspNTmG-lz67nsXyxqedmNKf26RrorM_NzKOKZakm_ucmYIDXxU6mzzl2puH0u4jS4uxowyFSGh-tWqa5Wc_W0gV4Ly6BsURWRDp62LdmwOE2AciythhsuN3ncjvySVk9nYIHfFSwvXGCTStj00tCdYm7uco3jm8IMgdr7SxZcEhT99xGK-6KLc0sytkUCjfNSdDARf0vzqgAMbbYLNFrLHatumGhc60UCuA35bVORuruUOij4RSlO1C7g7GOiZDhSSlz8fyHg-J9QkXxmr517Yq5C7IRRBc-6NcR9UA315hV0KOLFLuRdyQJBijgnzqmNaDk3uABsrsLLlRyiaP9HfObUaciv_dhVJV2MFvRtAK6etSBUo8w85aPnNKt4ni5W4lyRAFaoSLQFgBopSBkK3sN40lmDuFRpsu6Yc88jYXLYhU2pzZfNRueDmQP8OM5b37RUdvEIa5NDsSuQfCPh9I0LIWg3uAxVNLOrctWjTX-Hasbr-Jp8HE3Hz8w9ZULSMMOkqNegJoN3F5IJjOOrQssqp8iboC_I1QPdM_Ns-5NyP96nYoFxcmHiB8dPEPe3dgU477yOdQmNIkdEF5lC_Wt3QJK9jwgL-vwQhmhku_E-JdIZtuJAq2vugUOoeDhMwVzAqK5v9qZMwBV6AFJLn2qrQayll9j8NnFOlIcuDML55fUCBi_6p_ECcSbUj4GJZy4F9ynRW83Sb9iN4FqdBzG6OP5BAu39eh453645QrO7hMJkIIZf9l55jcq1xOcDjANZsQAczN7gUmB36bU8KWT5_KqkHg2kiOGBcCHk1tRN6_v-D9abG13BCULaQfFxXIlp40k1WqsnSZ8lF3AkkjO8-wvbZsXzkl3bD3fnYE3UDIB0el-YfZ-OuVPq8VCJ5FBlSl9KhVMbD0Lstu5vhj1Ph_x4sePC66EDBAYUi8XkQH0F8YliZDnr8aaVNBHMn4eMsxJh6Z96KSu0h4Vh",
+    "summary": []
+   },
+   {
+    "id": "ws_0e3c90c147653387006afe61d220e887d0a6e49253ae9dd620",
+    "type": "web_search_call",
+    "status": "completed",
+    "action": {
+     "type": "search",
+     "queries": [
+      "free AI avatar generator list 2026",
+      "Ready Player Me free avatar maker",
+      "Artbreeder free avatar generator",
+      "Canva AI avatar generator free avatar maker"
+     ],
+     "query": "free AI avatar generator list 2026"
+    }
+   },
+   {
+    "id": "rs_0e3c90c147653387006afe61d44dc487d0a03881e22567f762",
+    "type": "reasoning",
+    "content": [],
+    "encrypted_content": "gAAAAABq_mHtLNMOJyh9XSCj_f5Dphi4IWUX5dLnH3wtQUdfsoFEzJRmw-SSoK2ue28TPI-GmnM_luOPGYXqigLEU7kJoiTnFMLCYHKGm12H9FfGGy36tbyAY0tW0VJCjf9waE3CPKySRx1OOhZ_Z-fKk0g2MNBrrUMJH216_YRpeqioDme9BS1F2RrJO0MmlwRGHvpxYeK1Y9ltoLk5kj9RWeFAJUh6axde9DH8FiNnNKv7hUQFIwgEOw0aGSrWQj2n8aValqrInpbPvy0nkk18bj4nKjr3Up3TkJMVNWn5L6JuM1tDrxT6MjjxiWTfCbzqXdyZpxVgenU6tO585IVX70l7SDIMddestOa2JZhZOywceUxKKZeGVSjqfqU0KI2TWUCnMhwSSL1jH4ouuOO61NKMatSlWcc51Iy-zCfGxu5LxHuWXLnS-CZtbdBlAxVrMuYt2ex-_Y5J9MkRAJ2OrwGxkop1KRgXBu87xVMPNyNkFcvFv_fhdTQdYzGYYwBckysUUPp0WHy6JPamJ_HhlFPWiKoE9GqkrYvunMS7GYCX8jUEbvbRirqdlUyQs_jD2DY9WyBhRcTpiREB7RhbtXTcmWjbipFJsrLFrHyXnLfkrB7gAzJIMfXpfvokIA6HofnGkHXzArxmKVRz2SieQDSFceEiCi8Hx0xEwqFeFdY2Ofsn1RIJTnKUcgh3Z9q5mizstbGzGpm1IDoC-nqmt7MO16Q-I5XBlHStSjR4-DCVNvR6k7_CQY9DilbxN_eiLe9d0JLQ1omR7fXXKFkJH0OBYBpynLtpAnEDc9u9cKgmpQE5CltNhDDZ41oZuj79H0JiOotRkjCYiCcMftR3KGYSOXdYS4kynzq22gEyKfC_HkiDusuYPrePII2KehmAlRR4MkXiByDbQvVrkQ_jZFwh65qwahR0uusqL7xPnDq0vAziEt7oB8Y_Vi3zZckioqZTEkgsGIMGk1e-ST3MBYIAozt8SO9EZsxJJk4IeXe9cBKgsGzf6JpzToshAOnw4iYQ8lBABxu60_nW_2YFM452YnhGOSMGotLcvci68OQvZgXT31-dkod-hGsULivGa6NSWgQNaqD6tx1yi0WAAgLmVMecJEyPSA4WJIYTzQ_u-l9O3AN4AOGBo1xM5AZQuciHpStSyvDH-DXxITXEkpPUbUqckytPi_AJrCud2XJtmnfAdwxO8hEkBilDJ_CGd9AteNJBLyNJxzXV3mjwKebbTljdcHHGGikJTNEhNffzJHL1TaS4Ye084srT9WUIaJF_bxodl43Wdo5nUxrV2OHIPWT1Fyx7y5p-eDfGmDHE38X8P_Hk57zBpBR88C6Jnx8z32Vp1xhshMDFNMveWTQd_29y6zd-MXLeSUs4TIu6b0R6dh2wDF0MI_k559H5XxQ6hA5UqN9I-ugQs_A0TkSNbbkwuxgkfYhPDHpNN5Y78nZx--WGtHhtjG54HNTPVGJgSkJG_e41zeb6FXPDpQQnTciO7lp1mWsgufeyQAl2PFy_bs3aUsHV3KjME79mV31s3Rq5NFIbaVBD-Y7kLy0KkkwFw_NU03tfiVFbF-ECjmttyrNWHvkin2eE52X9IdDOaJgYuZGIh3iX2YvVtrcbIqpMcLztDYK36Otm8m7Cp5ASaBqXxQ6WiroKlnXn9heLZ15z7qi3BopgTH8Kf18iDHvk4TUp56ahi_Ui1u83_ROCyKSICQilRYW5sPtQna47-xbvSBTk7gKhCcGDtzyEld0wH6LwE2xyDqII9Pbf7VPHl2yOlLz6U2hgDCHPpollhPCGJnwL885bX27Xh4wKL2zwaGTWTudR0BmBnGPL-BSLqwMky7LnmSfaYikG_oaf-XUKHwRyPQRPl9dpbANZIJi3x007JHx-qBPMr1BTOsvm44VSyWHSItqKAmv-W4QDNaVwd8Z63yR1CRX-kY8xzA8VBz9AeVm2EqjRml4ywgCbT7zmevtgJ-wB7c429P4mnUkD-LYoDSUz9HQpvILIWYpHYDpqYmXAPAz91qB8UKS5t0JKeU1P8NCNuXVCfLcMfhxDNTzXjLIijveZliRZs2i6GBFgaB1CMsIhW1gbSX2dYFeQwA-tbJY7PbGGQzj_qHAEWNAYckk_dwabbazCCr3si2ESF-ZuAJ4jlaYMUzw6kEzK6wln7RQgdchQ5DIemXqL49e28xx_k6Sp564PGpxKGieEqU_bUjhgGul0g32Zc69ciCAI0_DlKolJhzCAT4kWLmmOggdK1ti0xxM4VafEH8wQ2nyRY8w0s_UIsfmbWyoera9VkiWKh12aJ6Jzyvx0dicx1La6lMVndRYXB-pBR-oIk1-idmfq0mfaVfBTjZR6pnC1aMpn50nQeT8wjj1d4Y6le7T6BDL3p8KLCS4pjlmpH0J1roDVdawJFW1oQYhOJJoB_q2jlbtJTvALaxk-yKHUhCkpyw4x43y-GhmYMwbnumAxQCjZdRE7qC-ESRF5p8JzSBc-f3fTEhG31lsW66dffP6OOlxaaF3x2jqZPn0Mo077EOHzCu-WE8XZYf9MloIwN4Stvxv1k80Oa5xtQWJUTniWfntBGONZ06d6bs9JEoqGLJzGGcNBhHG--iivujoNTt3ReM874h9tqb5oG0-0lyVALo3SxDvTyGn0vmnOEv6-Tjq-1vIWBvEYl_zxcZbUOsKpt9YzGSUrVMm5XzuG8hZqn2xFRD24TLw45ZXK126rdC7GDDD5ShAZLGkqfrm0e_jVoANfZ9z1FkByJKyUORS4qHauliMdgiruhr4VqrvKbY8kXNOg-Q9zgE32Q4hPzLQr9V73k3yJX14hbtT_jEnUdYO6WCCYpVw4w0Le9PW44vlAvMm1hPHx8xf62brmRLEFhd24q16GIolq9Xs23qIStB4ekM3U347-x2HM1p4i19dS4xPsC0xEIB4av4qaPMDCGS-E39C0btKE35YB21UdzEsaM3i4bE3GnrUqb4Nk2AVQBBiaxZ2RV5KyQamDxO4kEBYQcS37ftAodtk5WXeJw_Lxrseq4D8hYf2TPFM6Ow0W7oRrQmOpy3lzepsQssgRRqCXt9ZLQLgn6rCIl7ha7Q78J0d_YRgvKMpCEVEeXWBPFKxyIetvbE-5ZhwlHOOaC2XSrjD-iwKR4o0OLLuvJCs9SIi6biqntvaPhuzmTQ2SXz5l_ZL7AcCFxFKlqzUN2KREEreUAElHozWwyIaDbYO82Ee-9mvSq29fzEBvKMfm0IzWgX_TO-sL8F38-2k3JbmGnqmE86vsJZrBo9TsKIJDpFo1z6RK2tSwpBpkmxPOwAz5ef9pZGtJRpEmo4LPo-Ar3_JVSMRsrgxHt0HDOSOAHi0MGjqcimSlGPaVilnmMZt1HFTnPA1riuMlCa6YOBSIpngfOl_HgTyT1u6nExzFAUj3Aeodw5S0MxY2QowVHfqZzKpgI3A6NnSOdZQGM2i7vLcRcwM3Q-RYk1JzPicpjkQhvLXCkmeqktTFPtes3iG8EBUJ24ne-vrcrUxTiNngXszmf6QpneJ4C_Y0047oFlh6ROKu6oa8NHNutS6n27jRQ8NaCtG8q1ABGzaP7l7VLHruwYiv3taBVJCoS4krFTpzaCqmgiiG17O6UrfEY0wkBtbXYHGabBVEHWCkOC5ENIq2r15qJD5LzCGIMzDmbGfwQXSqmwrBHqZx4h8b8EEYrXgFV8H7aYCTIwAml71WQhG_uEZ1MCuKu_fscjxOElSKKUQN1wBq7d0yVnhGGvIpfTDgYzdwu7M2lLLxcK3a1P7Oyogi1HTRewtGaKZu91CJSqorCyc7VpnmnrbRgeW5dcYiPmiPmUtlTrp-6zQJd9pJZtPd0dhNugCFPNoQRvHVtFvXuxY6fph7_p_MF--Ijgv6n8Vc6HQiXjxplTTk3bNyo-E_C6XBpcuIoJvCYWKCF-trPIiHQ93Nw1HkKMMO-QszVzCdzRc-YqJJt2O6Od1hfD0icdCfQPjY9Iqgdw9-xHQioJF_QwzqFQyI6CdY8hmKWYCYq7BnWqxXj4zYS39S9b99UbJrT_B1AHgT2n6IGcxrK2HP3r66so0kyWcq3ThTcnbpaTZyRC2fPeStCT6_e-n0ckbW6fYxFyYPHLP72e75nziOFc6gCFVp0nMPjeQH1tqEYgZsBXNOc_S60uW8UvjQOcXBWFb3sxTo4SAdIN3hRDr-jRQKRn1u_e0L5JWknBWsHr5OutqBnkzYP1GdRdNJBTGTj3ApPjRjy-99g1L6zl545Yg8n2Bf8wlIqxTqGUXFVj_pAO6XMP4xljk2gSyzIY_PdAaWchBCDuJ_P9dLpqtcjwXAyWBo323TcQMaXLTgkOLcqzu4JYq7x8ZSlazJDvTddV2EbbkOnDQ3VjOow0LgaGrvjvvqbXU2dOTJ_4y1yaQKd5Bg9Zx87RWGL_H9XAi4U39Q25BP37LEvlpoTEoWG4fBN2oNqMmGlGyKL2Txv30khd1JNeGyDAZbn6GJM-HDbkBlnInkuZF34FiGe3KwvOYBBnwDoxldDtnj9zOWk25EVyLbhRSHYejEsh71s1VaKVtojVl4I6KkYW0zhVo4MTjQr86v0Oy018fBxyNidihJUihwv0-lIgN6Zxs8wD6PkdhHyAidzsrlP06r9h2NOSINX1A_fBlN2MlIwVjvMfWcjz5lTpSe4j8PgkzaMpHmd6HdBqvXyunKUNbsXvK_1dL7tv2vnT4XU0xYvS6TkpcH4UhPeijPz6XB6c_lcSvBV-8BODe0thcVdunbrR2wodWVlbgoVCwG3lqKQ6oeghUK1Plo2AMhnR85cWOzMPRfWilGeGfVb60q5fAJ8bBHLnT81i4ajKwD4ZBCASSptPWLNaD6iB3Y2xbX5Lt5rsawmxUqBZaNH8dHONoqUPiIkPEp_YaZ5Icvf0TNRDdfFeVbAvdLCBXl7abFSiGr1UrcdkLJLETHs93iVEsmwb35278fiV6B36wk_hKEKKEkDvuOeOE4mLBgdvsi1PokNlnR2_UshUpCTroh_M5ffy65rgUjoMIv2W_MgLR_G6GVpf-M0p0TY6AM0V0Ao1U_NKgTXHhO1dDZvQwhttbr7oNHRs3O3GYoFJZPXFHCJq2DFGuY80-rjn9b9gN2_xT0nNzXGG3Z66Q3NGAEMp98KCmMwhGFor6yD27gi2l-UBwFxNOA1-VNFNooSR6sqm38zDOeHbmpdrJuIVUt1X8c8Oi17XAlMccY7-K7_flP4HZsLEKLy2OorX2vXdgu18asS7nGQw450SNPahCtV2AunlsI0vySalSnIMIKo-lLVe544T9hIlzqdAmf7KsJN6gUQtgVEfBTZ6gPIY6xo62mL8Z4bOGMPNOH4KdpgAHIVF7JQO5KqquhVdh2XSF3Vvjf9xOUNZWIDLkVfLpJutA90gMxVXtrF1f9hGx8KL-VMWT6BYrhTodKcFfbSx4K_r7J7cTlpOEIYRBBk-HYZqd5arbazH2rJQHGnQUTYjHSLJi4tIZjlcR4ZLPl6PGQDvRvtIWcio0jwhVENdYxkZhPp_yE79X3P594nvaTok7kFSmJfuIQlUnUvereDrX3POavAyD8uJbRCY0VpfLNRq_vytl5OE73zCRMp6cFUukxdO51-qYmvGolFBLwSR9Uoh0zvXP8jkDj2ftG2klJBRqk1Y1tAtUOyp8c6LMzHP0fLoB1rPH6ftk5p5s38LItfi99wwZXpVxz4IAIdIhp6hbp4WpF7ypRinlJgIYkKP5lyz-7ovBlYvOrq3pttOZVAsiAQMfrGHnxHahWvVDdcnJR7vTWrjiQmHuYXddrn49Q-DcjTseqf514kioe02_Ijx_14QXLe6mLGS0vmP-j13dTyaFbSPuwDBfodJfQXuXWbug9d80CAq8etWiT4rQQDMD84YD2Yubz5tTdqBobgQHRyi-0Ygw-WKXfIO5viiAGKqsZpB0EJTqeT88SAZBVCLb9Yrzz8vdvA2iC43ZmddhXlr8E4VRTb7GRfLbwLn6LlMwlkk13yWPSYJHkIWxX7ILDrb2-ufXXKRfZm-OmSOqTDLC04XdgKa4zzNTO08VKmxa95AubbiZSBwScatajoAacZlPsmXrU6-WicCbECcouIc124GID3o5EK88xRw7hGasd_3jLTG3FhmXNvObNTBJPrkKU_1ClPictDkBIx84gKDMJmIaCfhueKwAf31GEs692WneIEezxnO37Wc0RdqCQ2g1Xx48HXyqigsEATxz7ldXkQxNK9Moo3m5NUommFBgjv_LII42I8XcLvlt0ePSrQYDZGMxhXgRcuGVm6U-5PpLBhtvyCO9giCsFonN-t7hcq5yUvmivKP8B0CNZ_XsZglyoLnm3L1Svawgq1mNBj1TANXcp80NJ4EBvytfcbaE8BY93EjqNckfD5kT3apqDk2P64FLXESbMSbkJC0qmD8hCr_de8P7JIvz6tmkd988cTGMt7t7RBKv3E67qie8qpI2AKVhIC2n3SwzLarAagBi-ADOa37ppkqMe8YE_4UX-zyMTrNPps4LElXovFFGN4v9kF7hsY5nvE3b0T6iFXuhPNwEB38M6FD5wvZSh7t36njMIYSiRQUQjvCg8bgMtd2Vkz8Smp4kM-n67x-WcurlKIBiSk9GwUW9mGjPPkY464zWu3m97Dz7lLlG7XtuR8FluOWeWX0sclfy5HY27GqS3zLDu7Xh2IW_qZXXfrdfBzrBizs6u83fM1dYvHs39U__ZgK4LDaSC8s1llYqJWjC87F6gqHbTINxscifZL_kPbGC75_YgurQj06-iZdY7375kzaOGDHnPT-IAsu_zEoASSD-NtbuXRPON1rN4hM2gubfwCgONytVwLT9QNXOnY0qPwbPC-8hTItvq6dV4CGDvhfMbtdE3RttUZ87NCKE=",
+    "summary": []
+   },
+   {
+    "id": "ws_0e3c90c147653387006afe61d9891c87d0a50e4ce7188d13a6",
+    "type": "web_search_call",
+    "status": "completed",
+    "action": {
+     "type": "search",
+     "queries": [
+      "Stable Diffusion open source",
+      "Fotor AI avatar generator free Fotor AI avatar",
+      "Create AI avatar free 'Artbreeder free' 'Canva AI portrait generator'"
+     ],
+     "query": "Stable Diffusion open source"
+    }
+   },
+   {
+    "id": "rs_0e3c90c147653387006afe61dcabec87d08df1392f8a3b05e8",
+    "type": "reasoning",
+    "content": [],
+    "encrypted_content": "gAAAAABq_mHt1pkanOz-G9oixZjYkOJyPKs6zi-7faHmghW3QY72R6iqQKQzdGBI7jvdeeezNdsjzrNeDY4EYAJRt0zBkCOWMJYiqxyF_-6_KhGqCjq3iyFzqFBdziBeIhoMXvBrgMrG9gDL-R3YX1OwbSyNaA4JS0cuwSy99K44C80Bssj-hP62ioJIXwy1l8bN-oJdJez0cH7RcdxcOBCgSXHp8pqrcAAlL067RcGpirzntAKB_9mt2JUTV6TjRZqN-OpitolEQISc9dQC_UsBUG-3iaHBnkypEBenZ-hw5A7FXknI1PIlQCx-czyIRVClexhiv75ozmv1qSayVeY25SVpcDTdE2YZWy-k55cduo8XJYFiH0dSp6qiDRCnS4QbRZDL2zrr2ltWC7yTLHaLaNP8tr24fsABE6WYcSw8EfN0aXTRC52iP6qKzXTtx4l_WcvXAH1YyNuZwi-e32N-WcZV467E-UP-LYggycr1_1EtRMrbDsAbRy2hfZF5myxv0jxrfvx4cIAqTeyQj_9QDYjHaLqx0r1hFYkEl4eDgeuEiSezF8FGWgFaal75fcSjoxlpzsI3DuGLOMAZbH2w3GPhGY2SnP0JGIqiNfZIAJ_01Hwvn747mE6VLX6bJ-435TGJ_MGKV4FFzEL7FMuQHeFmMCUc9l07Gl7aFhXlGt7kmQ-zg7NqHmk-iv2sE4p13n6X4nLIBoLjQI3mlkF_0wB-zvwsLk_ZzKgbGoBKVSLoWQfUtPihwNwjwd8bShnpr0q5M6I706yfRqryeWenizHMd2OhvjyICnx2JYVgxlESYHU5bKT6WtfoWWxZxHyt9PuPNcG57dIyzvzCug17GeCwloZyeqhg3NgdhGaaANTw933EKutbz8mFTB0GCUKltZZ3bL1r-GTdiEFNUMLbLbmaK0B-m09XRGf2w4p5mFL5VrEKC0GA7_WCrFV00xLfC16FDaAhPBRpFnTaQrJlyCdp1cyvcSeNHewoHHWDN7q4H_Q4rfpC6XjfoTg2tzaTdvLWDXwoAsNCgl2rDs3dNfewXqVNRAeeT99ygScTRaiEUCvHFKh6VBUtUL4Sgm0J6HNwamZwjyPBRKhOhdco_Hi47wB3PvtrAsbkHXi0YqBCNjx-62zj2CDINECgmXOtXKrVbAVE9NuJiVPvmuBdlAthMsnIPJRzgjlPQ1dtuEvciep5TunfQYe6K5M25jKKq6L-JckvdXMwwWmxrGoSW7fm-UoGSgiTteCxajtvqJzu77NSTJ8e8DY4SWa12DqqyJATQx8jLZh_g1qDA3vvJrk_EiM1DYC7fLnO8OoRSTAVN9uiZOdftpkmjI4WOZt7wMWQhli00I3CoZ4nEZMqaT3A6NWvYHZkZrvuTjYIdYE74r6y2GwgXgrnYK2C6SzaxvKeod3htfwV2Gzq7pHFaVhIBq453tU1gUK9bMvJ1E5c3qkPqhLOxYm6QayO8dN11wgMthaTj8qKdWG3vkf4_LNrNafIKXPz2cIHtscsjVNvhgpZ_lziQ76d3VyIUX4jSJz7sz2S4u-jrpCBL0jYqoINgC-7VRurPlCa8KY3mf61SrHSk_5FcZqCqetBxKjZTPjtPKYfbN78ggsCtTok4gchipdS1vPQfirURl0DIzP-HE9CuID1F-Vtk00VfeRF99qMSWSe7mh9lKfkv2Wsy37bZbPZWEt3L0oovFfuqnVKHc17kibRjVABXqgQVq7ZlIosLEDAN-qXU4iNsPORttUsKwrz817G8LZ-7u9DTPPofQznzXAxkCxjYQXjpOKZ35M4OCxVms0q1djahys5cXopRYfojRqE0Vc_8oogY9e3cxK3Q1RChAo69uIso8PshxvCUgKsqICsc4iVHxDWnngVYhw16nWRnqKS87zBkw7KGACugDCmElHxSwTkYfCFdlk6d36lQagA1RilD39h3d2iKcl4MpTB3EjzR-UY5ZJYL7VEvwQWLY6NZdc7UTidHXPEGpLKwe0jkGiw3X-ATksZRxV_0Dqn6yQ-iwYZhDUHKm_bUlH0wnvU_yplTXLUmGAIxzdSGMPtclKB0_0erVAUx-bCioolnXJC2rKSuZfjxeSuwhyk3MHeqI8sHW1fXPqHWomnHlNEufHkxewUTat5yavLKa06IdO7xeM8gbUMyLx5z41ok8A8DVYfX_4FGu4oRdK8dm6OscW8tbkYf_Rt3iiT_Bkj-qusDImtbWGw-E6JQEn18BV2TGP5osviZrxsF-hxBSkvlpVP3zws5J5q0BnRLiTbYLlkMpSfrgxAsqcwK3UoKYjREBkzn14mVY9-FL25o07nro__rehZmH4aZ0rei7uqmQBD3noI4ad_Cp75jf1KH3WdmWjseaNbYNW36pI7up2VpxJUq2wbcjAeEpC_fxAvpI2M8tI7RvqKZ4rPFA-SCTmgY0FJjJPaw5olIEAVFWx1jk9oIpEQsRYoaORC7Uh7-xqJybHSXWjdmNaJ2w3qsx0Z29ZlHCVG9CORxOtpGbn_WVCVocyWEV9GbMhUVtAZyNhEJKBkaoldL_x0Fyd8vcXLQ5EEH5J1EQ_-_BJleW5a7Fl0ECBKx4bfqEcJfT_Vf1dh4WtcOl_Owq4Gea49ZNDuyPhBPlYMvjsNfXRYBb7p1aC6cjdoVyODAVF875ikfhCdGpTUjaYWhCpj0zv-rvDpWZYRopyQ4M2g18gp9AUAfHdwSy7TAdHHIAmA85TwLgJWRgaPd1W2rV2U7UYcvQhyIuXcFALCJ7l3LbYZfTmZgn5XJ2MnkWNFs0u47Q7-0MnGn7r6I8L_Evd8FqlPAH5lphDvVyRy2Cu7b13FVPImr0QASMn8TDyCDwCKmDMxr2XNLuKirg08DJ-jDRpaZFD-r4nQylQvdUSKB3m_Zvz0CdDoS7Q52OGY2mpQXJCu1oIkyx3mxKb5UGsHUnwlhrgis_MAYx1Lg5wpv1J4v2Wo7NaeqDdsptBDkKj1GbUQ5iTQtGA_T9hbQbAYi4V0jT1SnhrmUdQsAiLEpD-NXzlwQlD-Mdnh0dRFmqSRV8-NskQhuWKq53wqCb4w3uwHawOvtLnzJxZFm0yUiQ11DRmmwaUCXHV4xE_tGF8nRmo5uZoTHY8ABmQ2QAMGt_3cJ4yhGPNVY9Ujd6WcXm2lDeiIQLm1a8XoCZF0ukNXuLmujw1sIUskwr-ZTz4d1r5P3G9yRe6OJxHjJA2qmnBztKJ0URnCmv9BjG_Zwxz-1P5UojIjZi1yW4ESW5fJKhewOBl1kmJbm9a8uT4SlQavQIwiFaIxBOTSbOgcsDzlEeKWmc6TYO8ryifvRmcvxrISOF_DPuIomsEe09E-ir6zkZr9tIRCogNLzeLSyQYwKnjyDq4p74B9_20fZJcvGqwXjc62bdSK3k7dvEnPp89Oaun_6GByG6v-B3-yaUcwgFBsSd2QniITxO8KjL22jJnFUy6rDOP0lk4yINkgiZvCuB-BkF3T4pKfYFY3pXryJJ-VSUMqErdU9fED6S2TPqGBjJqZrjJ1TXUE3gDcg_7HeE3OvQJKRqRLgEVCSz5ubdzoo2dGIBKQPMrWSv5YF2DDcheegzdnf2qU4bUAjRVCflHRDosuz9bVGn_Ec-hB0tpt1M6AveshG4QFe3OBiFzAFXvYdk_d0q65aSQlDu8OynKM1EobaEoUQYonu2JTLPB832Wt1Voe9DQfasahB_LtnmaVH2VcnHezRtUszUnfZkq02Owpsht46E4eHFFbsDmuB-_sxmD9_ZupcY2-ysOp5y_snxElYjc2M6UsoAlKF0NAxUacN74BV09dwIdSOp12JYRkMc_Ep2_FByLJgRnoMezOW6o3AvhUZdH7-oVDnfrN03I7kwX9ilDTN3cteHQRldIorXdXpV1j7BOO7QIKwGjH--9NM2otMWqxjrrHy0qEmOp6kukJWCfxHf2FKPFVtwicCdbxjJTnPoFN7yk3gq8PN0N8av8tQEzKsyQvg99FiPtyw-UtOPgEAb2_R0nwoRyLoF92xhP7U8KfMVrg4DagIKnbrEZTQQEL-Nnj1uwNGNe4OqLSKPukUuNGYTYeZl1ZkHpDvD9Fj8x-2PHImFSEo8LFAaQb4o-cjiFHQMGTUxv1SvvtQnmYU5Uu2UEyc0PHrNuNdue1xVLO8NpMBVGkQ68EWatdCDfMwO5aEGZ-GiaP1_5X5ZrPchB07FNacwJAEFLgkSHtIeNiTKyTZZlE745oBYxKyy7zFfYyJjngH1UCtdo0NiBzS1lwVEdstp6Gc_f5Io-lrhYYaRTShrZG4ZfI6OzZ7A74FN_N8cbdz4r08E13yguK16k-PCqEIsikZPLwm0rDxeNjfSHFukSDaMDznRfQ7rTDz5v-2jo1-iL8EEMiMhEF5TDOFRQYGa9kvSHqAygY6PHFPGwOTdEhnSaSpSzJpIOiSNvaz7IdJE0Utf5ALb1dkyogrzRugY3_GRFhk3wk76XR1DowhPE_WxXBMb8eJa7GRAUDjulMxq2jkJ7SGs2TE_2te2XbOJm8mJAIuRzywO7qGlkBpkBCl6b12JlmzPPb7gq37PD5bBodZac4Sum9d-SzJnYhRJmdYbjbfeVap9aGnXH9Loj5Nbc0Ypd-PhOY0IAX8qpUaG6zXazLx3WPOKqk86SqkBM0Eg93wpjfvjB5TzUc1xICqeTl1W-JN0iCkJM15pDzIqUakGOdDJ2wWAyK9khHnTMEjqYiznm1uB93oyrK7bEpateCH80mQgpRKSeWvaBgOG2UyuCTAe0heseqTqaC5GXU1jTD--0rtKRkEhOEr5lk6OLeJbtdVlGeTedPOJWsWZOKLLotmH_lBGvIe8ZgBwbwvraV9PjK-ZLUaJTn6EbTyN1TxBKro6UchiRtLndhFJiaLiEQqFyILn7nfVKIR7HakzPhWubK73H_oBvl_Pj7Ngne9obmdVd4rbG6vY1lMYDlHgecvc7aWj5mp3ZmpHjy3Ge0jOdpvjPhtOzwtxcEd7ovJZrIaCO5h_hv1AX19yaKI8930P0JOMXFeyZ5uNuzURffOWVrmhd1M6esBEJ_6bEDYuuZ0pmjlhxwVjaVoerv6e8wfeYjLJCE6g1BCi9ClEeqeL8kxATF2F7ASyVhmu6ztRPgKgoDngOMJnw5VXGJn_hGlMOEpQ_w-HVnXGzeiPwITeRkgfwxqMzbfb1-NDVyuJpLkhjYSBgiYTSfoi9f75BibTXU3SWAO5wVhRzjBNNaQb88__lzESnA7LF8IXKE9NtZxYejBDFpDfJoofMQntFljM_IMNTbsY82kVFXUIJyFJ7UtDlOt2cy0YJ0PkTMVnusTzuw9AY5Ti9ienZgz7YLpuJSgmf_8dPiYOZwEWPS16C2um7k4Os4vS3sem2uXEkigAW1urXtwHQ21BwyCzmsxa8zd53iRXNoLi23oG0l97SgF7KyVfD0tQ8-6QiiAbNEJg9eYuo73qp9Sv-5-HnB5w6bKPkORvntOX9S3gVjw-loRbTtFzHAQAEUYLv4NBjk5g7rmCX5puJdNbki7mp8OtuQei9YhwhxsC9jUyYZPDJB1mIatUKjnrx_PMuOLLnQv3wf7Ui-OvEQUAJpcRz93QL63xSzZGFVaJzwhavgPcXGp2Bflh0b5xqeg0SgLaVSqokTWF-GHzwVTON-NWRSXEoQSc-EU3lZ-jKn0SKxcTU7VWsdXyRdPWRWrzO0wtgUSRjkT5uxAUT-RqttEsErSTI5s30oH_xXlCcUa1itE6z4GPmq-TQDDGJQyCU4Uqupc936WUos0bnjy6EBNteDNiqtkn6I_bZMeSHiZBCKW7OTIUUYqKrvpsjBq56tOb7JYs8HEbnwruRz-Nvwoj2cYSNk3aX50VKCLSvD-HzXzWmc63KBG04UulNe9bHHSw3hAl7C_BOknqefE-vEeUIhei3rNszSsfPOuesj0QmwnBvJd-mlboKwVACxZWAGcU3qZMvtDKOZKsvaNCpdOuRN72LPcr6rIn9nHaF96cOMYExqBfZmoI768CIjJIRudyZMZ2jQvgOVFN2wko0h0d6YFzCb2NesH-sAtd8T0Wwt5D33uejXdgOU_zL22JrWC0tYr8m5IBusYlMFBCDMN9FTKT6RKuBJyhKCQCOB3q-E3kmDr15TpClZ-HJFpWMsYHokt10fOl8Nc_60TJYrormaU7AVhPEkLpkMt-69gQxRLOubE84I0WtEnVHNwqJZhIcBdwYaAK3_dazvo073LNdQApkZkSn4_Sx3671bYum-5JD-q36oLYwRddUXqNJ0ByVjW1xeidr3HNRZvq-_0LLTThcIyJG7DTd7bxzwkvCHGbtzVcHmAIVDDOCPiTV2HJWogtLRMpslbhXfx7_fo1nI1O1jCHiLfY_XuBbO4ktRlGq2EPII5zcoeZmFcuwDCW827ik647YH8qDDD4F_BL4fm-2WfarQsznPwc9EZWw5lulFDmT5xYgGDXx5rarogqAC_ZQeZKUd6TGJ1jq3Hxsq-wwyLiV4oJERMO1Dkr79FybMoNrNTBMqUnbEmlYWYtr10rWqlXIdgKtSfQU0wmwCf8A7wL8QviGlNsDKNPm4pPoNyL8QgcYhCgCtnVZSc9-rKsPkb_Z5MxM4M6iFkRseP8HmZ_p1Q5VISi4nZWG3NeWEMV_E9AWLrDN-XloaPgn2ReXObgF_Ip0XvCczl56-Z9XFkKJd7VdXDwATIMdQj8BNmU71__hr0rkJqNv0p98tDt0cl97Uutd8ECXNZfdtBP5nY5HGeKfV-6-JXP0f8s5cranWGGR_xvKf1rOo4J_iaYJI0_ZJrHrd8En_BpkHgbVQsJZCACshEA6qsfIWtcTjptoFeB29ANa-mLxAC337vIha7LFSSW2va1HhR4jDM0LZsvg22KEMdlhVX2SO1jYixWtxHWpK778nQHaTaxuO_xHL4qF_gSjZzxbkyFi1eufFWFSoueW8QbKaUk8Jy80zvuaZ9Uq7x2wnT7xexzD14Y03KJDmcxtSCEr9DKYTZt7p7E--r1YraUi7itoi7pDxd2gIZIQqq0x8HV95vcT27f1RVhSabjbx8zQCahQzksmMICFVO5qPAyn_9otZI69NNblbFItkJtPAjgU2I1yA6McY3tA1YQ21jXMd2aachsSGL4tVj0-I3zY-iBL6RvA4SINFWP7UvTZrcu0opwHVE3tyQucMp2bHBG9L5w3EVqMVV38REA3aIuzGaJkKjgTknpNFGvGj4gu1PMwutydv7kCGLagtHJcbDa2QgfVNi2_CHPobS3VdnmOf7kNIypaXC9aqIO1UYuasPnCd-qXy5bwt6xFRFS8TzMdbaNWiU-DeNBQvA47OutFW-7pXAiU-mJMNBG1_3mVG1QFPlDyc3GIo2arS5T1hHYV0nyoFEEOeY4mXD4CpDeBxN_B925s8W9je0sVQXj5tUncGgo7dzdXnr6hoKmfx7WopnzrmF9XCLpPZ5O_nIWFq7jqQ_jjZhn2R7oh3eLNA7cCkFrA9znkVXr1NEY6-UDYdsibwXDDfpkkydo1EfxbCLKhU_KFwlOCL9Hl8Q5OJtv99cU8aTa4t9o8yh1QrHnb8Ua0uVehuLPk_gqiwsQ2VadU0OfWtT2rZuVNNQZfQ4iNhpr_Oi6PMk0jqZmDnbxfOhoumBEkOYqbySF0SI2NuxzwHjbTzmxya5Imsk_uexu7NriLGtdku_AZw8MxyKfliZ2poniMShoMHY0iu8tvEddMqLcGEkbuCgHSwOiDdUTV6MATmZhbRiInIOB2IPxLMWVxgElNy4l6wqRumLM3Pr1O6z3rS5kbyqPL9XZ9RsQ581OCUt23zNo0wtBT3yO5RH64xtp1gCLAofJ8eYsHSsPGl4vpTriuilCR5wKqmyEwvbHORVSoBjLaNOrtsyIMPLGBZOUXrjQGr3s4aXO1p_uYbpcGcvWpv2opnarmjQQR3CWU_yN-96nC2FqlOnNyxZOvLjNzNeXNCnTR5gaUC4fVlMKDFHLjAQXyEkCZdjQeLBFix_EQA1G2Um73ZPNGC4EFFZE4pGedxsbK5M3NzZLKMaMcNjyHPYCUxB9bMMIYGZqzpNWfYsMntFswUEfe3THV6FUevmSbiNSFVaN7H2uVOoqwB4poBa2oHWnisy9-L56CUx1zOTf9z9hGad-EwF4-IQ1FGX4AWz8IZhOsWCZXw_1pVzlntSwI13-UrezURnh9o-3gW_npp8nyBE5wDC1q8l1_qnlHmZW4A0kXvOnh_v34H9dlQCUv5l2ZV-5n5fevPOXh2sDzSzjU7TPiaS_cKwvyhaE1VDOzOFj-xcZVWplWzyT55aL8iAYMZki08xAzMNWlBT22h-l6P3vtr00hyM95Br3vf4xeNQZ6znQlRkvLDh_7ZVYrCxz64GID4P7iQtiWzezmaC21_KuP_WOFd5K7hPYoFjA7PKgzwYM-Gb6pXCm6EnFWqKFKssRD_jq7jviEUYiHlGtA0UEhzEmYjPjHfqBf5c3n-LGc2BZaQOb-rpN7H243--otDhKMotOhzN4JPhtZbmVZEwKg88Sw3NJPFH0LrtsNI7X_MUFDFUTNCjdI5O24BUcBxukHJ2JFBNYbJvL0v7HkoYwD4omJZEv8cs1UjNN1BwHH8M0sE7-2OPX8Q4sp4H5Vrd_F4ocaoAhYQPeTpBGvKrFi0dhF64CIYWyIpWOCAIf8a7rZUUxYSH3uoQpRAnzAxpSrt1q7llA-18oANsM701SS1RrVFZjMtyFsTWZs1qXdf3PZv5MTfqQ02RJTi0vNaLAr_0YCp21BiqjKcXur45bkzWBjEvmevOM9LM2Zk9-AmLlpp7oMUty1-_q1cjAXmoROZvTIGYnsNEhKqNrt4n8_mEPtzybXpDa4LwIOZvliagxFsqEDJc1YUN7PvwzwmRPRGcQcxUFRxHm4qH0FBTt6LZkwcreSzYDKWlOBqprPwCsinaCEc0I-7sBfjEVBPQFH0xyI7HhubWxipP61lTKrXj2n_klDIB6oGNHEPgXoazc1RsTNREI4FW-ZOc6wN4WSMN2x8pMk1nfJqet_CCOX4DsKFe27t_bgJwiftV-st4GenhgQumO8wj-pVcBt4L0zwevO-CP0oaWnui3I5uk7WWKAuZV4ol2tPOIzfWXp8c9P4bZ1-4xEhsgMAiavn0fCKxed4l2vtjdihc3d_dKchvC6Z47aNKcJW7Qc33bnlm5TMSvHhKeK404DlNIotuoKnkBiQ-ef4bMZg2C9S_NF0whX1Jen_eJbzHXUweu0IMyzysGE91hdx_YESEB0COD4rw0QXty70gOjA9pe4ijmBovVIu1cGi-rpkd8F0W3Y5Y-7jprbq7ybGX0rophjvbGzQh0TjwUu7uqZTXYFhdPleePLMjT11ZbSFQJoMkqp-mEyrWJffuj2t6H93jUo6PtjRYiddOQfYJYtGbxIgQIZgq-X1NL4eBmEHBz7AcJWpd1ktpahlKqmQ5dRUJNJ1QaEbVeQjZnN1Qtna_jNLcLYodfO37_FgFKNa6b2NBFs-4bJoCtBd4997xhQG-NyDa3vpBWPpuU4nGxWZhBgKkFbn-W8Jr7c7QbZbY9N5KlblsLQZ2gNz1jtVqhG0BgIVUQ2t6m0kRHKZnO85vUvx_191XftrKJxkXhOckyivmM4oFk4pIZiLkcy8Ld7K3RRGhl2sl1JnKnubtRxVacJFKFXSWQ26ARaJBmU4_eGmTOrGe9KNtpiXPxvOfuFeZk3C7ngBf9QivTVmV33CmqsGB8snxC_cVeARshP6_2bP2IXrEqMMB5LYOCDznTL4kO5eKKJhnGYv_pHvH1s68AuFR6rsD4T0kVW7caohMe_wywrXJy9Z1QraoS51JwqBrhPLQw78wsweT6CF4Lq8K7wmIJmvlOf9-_2C8y5Pu-s_AqzWiHvA76t0KUo7l0d99nDbqR6qh9VhuGjB2tBO1hlSZ2nXSk2wWU6YJj3ixrjx1NFYAUqaCyO2AIj5wv9PhEKnIrIPOF6pQmuCIRDoXAv8WxMRUHoj9THqqmlJKpNX2E_fszxa9vb6chzWMXTXGMJMrkj_sYfB3sukYt_Sk9UGB2xpK75aSYFnDoWoJuryEnlokGP4scLWuBGzC0gNr8uqTqhIExpcQPev9NZm2xotHlsCYNgtQJvF3QWlsob4v2d2xod78JdpLUGrd0XTLM2sRSImpK_ZXWNJszunw24FrywJZgMdeSeueClqV_Q6L9S9vLXOlAq9EyLwwzKS0prhHoYqRNU8XgLSZJ7EzVMNQXsaa1ZL5d2SF_UqLrzO5y4ilJf2wHC5w107uFiQg0QD6tWL7CyQwJClfWnSaO-yo60mj4UfYmv49KnSviJU2izJui41Mv-p2TQE4PISvAvHMVQX3zP_ophE6f99_34abW80H7WbCKedctujBExkjequFlesEkjUydiXjica9YoLPs-ZeETYX2Sxs2QqUlAym-2_TwcOOJ0CvpDr4IujvdqY3YC03Qd0WEjZyXdihnTS3gDT31_yMoHOUaa6ii4C7xHkr2WNSskcGYBu9WEn9UjFLXfjQvZoxODodNqYagedLylwjLEQ61dwnC3hUc3StZrhKZqxekm_k8M06TeSyn4SdAeiTw1uP4nMdi_BbJ9IERALeh1VNSE1hiSU9Xsvgcwo9SrGMTpHKmU_DfD-2M9sDXsMFkI_BI87sM4tGyxWrjOcKzBzbnU9VTp8t6RRv-9Eoi254fS5R_4s725HajfyxneZBvKCY-LqA20FNqFIWOkk0H6FNcN7DdQuzL8aLwRiQH6AvQOmFIIcJMLg81iurvClmOPuFssivl0yG3gC36U6_bBLxzcq0YdNta3we3Ro4FXUnFoziBfhOSegOGaaEhua_LQt5wtVWzkb7hics0Ugl8iQSVuGs4dBYoe9KRYqEI3nB1OaSm3GXw4yinXSrcVnE4iOoo9GebWE0HAROf6aMbEw2hn7YqVh8k0AOQ03G0YutfJGHY-pS4bXqU5KSbhDJCgabaFqouQePlEWAYGPKEuUxHb6jvR",
+    "summary": []
+   },
+   {
+    "id": "msg_0e3c90c147653387006afe61e5d71887d08ea8003193ae0332",
+    "type": "message",
+    "status": "completed",
+    "content": [
+     {
+      "type": "output_text",
+      "annotations": [
+       {
+        "type": "url_citation",
+        "end_index": 439,
+        "start_index": 362,
+        "title": "Free AI Portrait Generator: Make AI Portraits Online | Canva",
+        "url": "https://www.canva.com/ai-portrait-generator/?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 680,
+        "start_index": 596,
+        "title": "Free AI Avatar Generator: Convert Image to AI Avatar Online | Fotor",
+        "url": "https://www.fotor.com/features/ai-avatar-generator/?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 861,
+        "start_index": 781,
+        "title": "Artbreeder",
+        "url": "https://en.wikipedia.org/wiki/Artbreeder?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 1156,
+        "start_index": 1070,
+        "title": "Stable Diffusion",
+        "url": "https://en.wikipedia.org/wiki/Stable_Diffusion?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 1457,
+        "start_index": 1398,
+        "title": "Best AI Avatar Tools Compared: Free Tier, Watermark & Lip-Sync Tested (2026) | AvatarDir",
+        "url": "https://avatardir.com/?utm_source=openai"
+       }
+      ],
+      "logprobs": [],
+      "text": "Yes — there are several free AI avatar generators, but “free” usually means a limited free tier (credits, watermarks, or size limits) or open-source tools you run yourself. Here are common options so you can pick what fits you:\n\n- Quick web builders (easy, no install): Canva’s AI portrait/avatar tools let you make profile-style avatars for free on their site. ([canva.com](https://www.canva.com/ai-portrait-generator/?utm_source=openai))  \n- Stylized/photo-avatar generators with free tiers: Fotor offers an AI Avatar/portrait generator (free credits, some features or exports may be limited). ([fotor.com](https://www.fotor.com/features/ai-avatar-generator/?utm_source=openai))  \n- Community/morphing tools: Artbreeder lets you mix and evolve faces/characters with a free tier. ([en.wikipedia.org](https://en.wikipedia.org/wiki/Artbreeder?utm_source=openai))  \n- Open-source / self-hosted (best for privacy & unlimited use if you have hardware): Stable Diffusion and its community UIs let you generate avatars locally for free (requires setup & GPU or cloud rental). ([en.wikipedia.org](https://en.wikipedia.org/wiki/Stable_Diffusion?utm_source=openai))  \n- Talking / animated avatars and video avatars: some services offer limited free plans or trials, but most fuller-featured talking-avatar tools have stricter limits or paid plans. Check each provider’s free-plan details before you commit. ([avatardir.com](https://avatardir.com/?utm_source=openai))\n\nWant a recommendation? Tell me the style you want (realistic headshot, anime, cartoon, 3D, or a talking/avatar video) and whether you prefer a web app (no install) or are okay installing/running something locally — I’ll suggest the best free options and note any limits."
+     }
+    ],
+    "role": "assistant"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "in_memory",
+  "reasoning": {
+   "context": "current_turn",
+   "effort": "medium",
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "store": true,
+  "temperature": 1.0,
+  "text": {
+   "format": {
+    "type": "text"
+   },
+   "verbosity": "medium"
+  },
+  "tool_choice": "required",
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "total_tokens": 0
+   },
+   "web_search": {
+    "num_requests": 2
+   }
+  },
+  "tools": [
+   {
+    "type": "web_search",
+    "return_token_budget": "default",
+    "search_content_types": [
+     "text"
+    ],
+    "search_context_size": "medium",
+    "user_location": {
+     "type": "approximate",
+     "city": null,
+     "country": "US",
+     "region": null,
+     "timezone": null
+    }
+   }
+  ],
+  "top_logprobs": 0,
+  "top_p": 1.0,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 13958,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    },
+    "cached_tokens": 3456
+   },
+   "output_tokens": 2097,
+   "output_tokens_details": {
+    "reasoning_tokens": 1600
+   },
+   "total_tokens": 16055
+  },
+  "user": null,
+  "metadata": {}
+ }
+}

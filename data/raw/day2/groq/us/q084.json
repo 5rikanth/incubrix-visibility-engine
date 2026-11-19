@@ -1,0 +1,69 @@
+{
+ "meta": {
+  "run_id": "day2",
+  "question_id": "q084",
+  "engine": "groq",
+  "market": "us",
+  "question": "how to get an ai to write a script",
+  "checked_at": "2026-11-19T04:04:16+00:00",
+  "prompt": "how to get an ai to write a script",
+  "location_setting": "none (no web access; model knowledge only; max_tokens=800)",
+  "model": "qwen/qwen3.8-27b"
+ },
+ "normalised": {
+  "location_setting": "none (no web access; model knowledge only; max_tokens=800)",
+  "model": "qwen/qwen3.8-27b",
+  "answer_text": "To get an AI to write a script (whether it’s for **programming code**, a **movie/screenplay**, or a **speech/presentation**), you need to be specific and structured in your prompts. The key is to provide clear context, constraints, and examples.\n\nHere’s a step-by-step guide with examples for each type:\n\n---\n\n### 🎯 General Principles for Any Script\n1. **Define the Role**: Tell the AI who to be (e.g., “Act as a senior Python developer” or “Act as a professional screenwriter”).\n2. **Specify the Goal**: What is the script supposed to do or achieve?\n3. **Provide Context**: Include details like audience, tone, technical constraints, or plot points.\n4. **Set Constraints**: Language, format, length, style, or tools to use.\n5. **Iterate**: Don’t expect perfection on the first try. Ask for improvements, fixes, or refinements.\n\n---\n\n## 1. 💻 Programming Script (Code)\n*Example: Python script to automate file organization*\n\n### ✅ Good Prompt:\n```markdown\nAct as a senior Python developer. Write a Python script that:\n1. Scans a specified directory for .jpg and .png files.\n2. Moves them into subfolders named by date (e.g., /2024/06, /2024/07).\n3. Handles errors like permission denied or missing files.\n4. Includes comments explaining each major step.\n5. Uses only standard library modules (no third-party packages).\n\nOutput the code in a single code block.\n```\n\n### ❌ Bad Prompt:\n> “Write a code to move files.”\n\n---\n\n## 2. 🎬 Movie/Screenplay Script\n*Example: Short film scene*\n\n### ✅ Good Prompt:\n```markdown\nAct as a professional screenwriter. Write a 2-page screenplay scene (using proper screenplay format) featuring:\n- Characters: A nervous chef and a critical food critic.\n- Setting: A tiny, cluttered kitchen during rush hour.\n- Conflict: The critic is late for his review, and the chef needs to serve him in 5 minutes.\n- Tone: Tense but with moments of dark humor.\n- Include stage directions, dialogue, and character names in standard format.\n\nEnd the scene with the critic taking his first bite.\n```\n\n### Tips:\n- Specify format (e.g., “FADE IN:”, “[INT. KITCHEN – NIGHT]”).\n- Ask for dialogue that reveals character traits.\n- Request specific length (e.g., “1 page” or “2 minutes of screen time”).\n\n---\n\n## 3. 🗣️ Speech or Presentation Script\n*Example: 3-minute TED-style talk*\n\n### ✅ Good Prompt:\n```markdown\nAct as a public speaking coach. Write a 3-minute speech (approx. 400–450 words) for a tech conference.\nTopic: “Why we need to slow down in AI development.”\nAudience: Tech professionals and general public.\nTone: Inspiring, thoughtful, slightly urgent.\nStructure:\n1. Start with a personal anecdote about burnout.\n2. Present 3 key points about ethical AI development.\n3. End with a call to action for engineers to prioritize human well-being.\n\nInclude cues for pauses, emphasis, and tone changes (e.g., [PAUSE], [LOOK AUDIENCE]).\n```\n\n---\n\n## 4. 🎙️ Voiceover / Video Narration\n*Example: Explainer video for a product*\n\n### ✅ Good Prompt:\n```markdown\nAct as a marketing copywriter. Write a 60-second voiceover script for a",
+  "citations": [],
+  "web_search_used": false,
+  "truncated": true
+ },
+ "score": {
+  "mentioned": false,
+  "cited": false,
+  "google_position": null,
+  "first_mention_rank": null,
+  "competitors": [],
+  "competitors_in_order": [],
+  "competitor_domains": [],
+  "cited_domains": [],
+  "answer_box_present": false,
+  "answer_box_domain": null,
+  "aio_present": false,
+  "aio_source_domains": [],
+  "score": 0
+ },
+ "response": {
+  "id": "chatcmpl-438342c2-a9e5-453f-9b4b-11cdb73d32d1",
+  "object": "chat.completion",
+  "created": 1795061060,
+  "model": "qwen/qwen3.8-27b",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "To get an AI to write a script (whether it’s for **programming code**, a **movie/screenplay**, or a **speech/presentation**), you need to be specific and structured in your prompts. The key is to provide clear context, constraints, and examples.\n\nHere’s a step-by-step guide with examples for each type:\n\n---\n\n### 🎯 General Principles for Any Script\n1. **Define the Role**: Tell the AI who to be (e.g., “Act as a senior Python developer” or “Act as a professional screenwriter”).\n2. **Specify the Goal**: What is the script supposed to do or achieve?\n3. **Provide Context**: Include details like audience, tone, technical constraints, or plot points.\n4. **Set Constraints**: Language, format, length, style, or tools to use.\n5. **Iterate**: Don’t expect perfection on the first try. Ask for improvements, fixes, or refinements.\n\n---\n\n## 1. 💻 Programming Script (Code)\n*Example: Python script to automate file organization*\n\n### ✅ Good Prompt:\n```markdown\nAct as a senior Python developer. Write a Python script that:\n1. Scans a specified directory for .jpg and .png files.\n2. Moves them into subfolders named by date (e.g., /2024/06, /2024/07).\n3. Handles errors like permission denied or missing files.\n4. Includes comments explaining each major step.\n5. Uses only standard library modules (no third-party packages).\n\nOutput the code in a single code block.\n```\n\n### ❌ Bad Prompt:\n> “Write a code to move files.”\n\n---\n\n## 2. 🎬 Movie/Screenplay Script\n*Example: Short film scene*\n\n### ✅ Good Prompt:\n```markdown\nAct as a professional screenwriter. Write a 2-page screenplay scene (using proper screenplay format) featuring:\n- Characters: A nervous chef and a critical food critic.\n- Setting: A tiny, cluttered kitchen during rush hour.\n- Conflict: The critic is late for his review, and the chef needs to serve him in 5 minutes.\n- Tone: Tense but with moments of dark humor.\n- Include stage directions, dialogue, and character names in standard format.\n\nEnd the scene with the critic taking his first bite.\n```\n\n### Tips:\n- Specify format (e.g., “FADE IN:”, “[INT. KITCHEN – NIGHT]”).\n- Ask for dialogue that reveals character traits.\n- Request specific length (e.g., “1 page” or “2 minutes of screen time”).\n\n---\n\n## 3. 🗣️ Speech or Presentation Script\n*Example: 3-minute TED-style talk*\n\n### ✅ Good Prompt:\n```markdown\nAct as a public speaking coach. Write a 3-minute speech (approx. 400–450 words) for a tech conference.\nTopic: “Why we need to slow down in AI development.”\nAudience: Tech professionals and general public.\nTone: Inspiring, thoughtful, slightly urgent.\nStructure:\n1. Start with a personal anecdote about burnout.\n2. Present 3 key points about ethical AI development.\n3. End with a call to action for engineers to prioritize human well-being.\n\nInclude cues for pauses, emphasis, and tone changes (e.g., [PAUSE], [LOOK AUDIENCE]).\n```\n\n---\n\n## 4. 🎙️ Voiceover / Video Narration\n*Example: Explainer video for a product*\n\n### ✅ Good Prompt:\n```markdown\nAct as a marketing copywriter. Write a 60-second voiceover script for a"
+    },
+    "logprobs": null,
+    "finish_reason": "length"
+   }
+  ],
+  "usage": {
+   "queue_time": 0.184451188,
+   "prompt_tokens": 21,
+   "prompt_time": 0.001405817,
+   "completion_tokens": 800,
+   "completion_time": 1.626148835,
+   "total_tokens": 821,
+   "total_time": 1.6275546520000002
+  },
+  "usage_breakdown": null,
+  "system_fingerprint": "fp_424cb89518",
+  "x_groq": {
+   "id": "req_01m7rzm2mfegyst0pgqpsbrdvp",
+   "seed": 593443804
+  },
+  "service_tier": "on_demand"
+ }
+}

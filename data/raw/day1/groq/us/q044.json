@@ -1,0 +1,85 @@
+{
+ "meta": {
+  "run_id": "day1",
+  "question_id": "q044",
+  "engine": "groq",
+  "market": "us",
+  "question": "How can I convert my voice into a video?",
+  "checked_at": "2026-11-18T09:42:49+00:00",
+  "prompt": "How can I convert my voice into a video?",
+  "location_setting": "none (no web access; model knowledge only; max_tokens=800)",
+  "model": "qwen/qwen3.8-27b"
+ },
+ "normalised": {
+  "location_setting": "none (no web access; model knowledge only; max_tokens=800)",
+  "model": "qwen/qwen3.8-27b",
+  "answer_text": "Converting \"voice into a video\" usually means one of two things:\n\n1. **You have an audio file (voice recording) and want to create a video with that audio** (e.g., add a visual background, slideshow, or AI-generated visuals).\n2. **You want to create a \"talking head\" video where an AI avatar speaks your voice** (voice cloning + AI avatar).\n\nHere’s how to do **both**, step by step:\n\n---\n\n## ✅ Option 1: Turn an Audio File into a Video (with visuals)\n\n### Tools:\n- **Free**: CapCut, DaVinci Resolve, iMovie, Canva\n- **Paid**: Adobe Premiere Pro, Final Cut Pro\n\n### Steps:\n1. **Record or import your voice** as an audio file (MP3, WAV, etc.).\n2. **Open a video editor** (e.g., CapCut).\n3. **Add a background**:\n   - A static image\n   - A slideshow of photos\n   - A screen recording\n   - AI-generated visuals (runway.io, Pika, etc.)\n4. **Import your audio file** and sync it with the visuals.\n5. **Export** as MP4 or MOV.\n\n> 🎯 **Tip**: Use **Canva** for quick, no-editing-experience-needed projects. Just upload your audio, pick a template, and export.\n\n---\n\n## ✅ Option 2: Create an AI Talking-Head Video with Your Voice\n\nThis is where you **clone your voice** and drive an **AI avatar** to speak it.\n\n### Tools:\n1. **Voice Cloning**: ElevenLabs, HeyGen, Synthesia, Pika\n2. **AI Avatar Video**: HeyGen, Synthesia, D-ID, SadTalker, Wav2Lip\n\n### Steps (using **HeyGen** as an example):\n1. **Record a short voice sample** (1–5 minutes) of yourself speaking clearly.\n2. **Go to heygen.com** → Upload your voice sample → Train a custom voice model.\n3. **Paste your script** (or use your cloned voice to speak your text).\n4. **Choose an AI avatar** (or upload a photo of yourself to create a digital twin).\n5. **Generate the video** → The avatar will speak your script in your cloned voice.\n6. **Download** the final MP4.\n\n### Alternative: **D-ID** or **Synthesia**\n- **D-ID**: Upload a photo of yourself + your voice audio → It animates the photo to \"speak.\"\n- **Synthesia**: Use pre-made AI avatars, input script, choose your cloned voice (if available) or type text.\n\n---\n\n## 🛠️ All-in-One AI Tools (Easiest)\n\n| Tool | What It Does | Price |\n|------|-------------|-------|\n| **HeyGen** | Voice clone + AI avatar video | Free trial, then $24+/mo |\n| **Synthesia** | Text-to-speech + AI presenter video | Free trial, then $18+/mo |\n| **D-ID** | Photo + audio → talking video | Free trial, then $5.99+/mo |\n| **ElevenLabs + CapCut** | Clone voice, then add to any video | ElevenLabs free tier, CapCut free |\n\n---\n\n## 📝 Quick Workflow Example\n\n1. Record a voice memo on your phone.\n2. Go to **ElevenLabs** → Upload sample → Generate cloned voice from a script.\n3. Go to **HeyGen** → Use cloned voice + pick an avatar → Generate video.\n4.",
+  "citations": [],
+  "web_search_used": false,
+  "truncated": true
+ },
+ "score": {
+  "mentioned": false,
+  "cited": false,
+  "google_position": null,
+  "first_mention_rank": null,
+  "competitors": [
+   "Adobe Premiere",
+   "Canva",
+   "CapCut",
+   "DaVinci Resolve",
+   "ElevenLabs",
+   "HeyGen",
+   "Synthesia"
+  ],
+  "competitors_in_order": [
+   "CapCut",
+   "DaVinci Resolve",
+   "Canva",
+   "Adobe Premiere",
+   "ElevenLabs",
+   "HeyGen",
+   "Synthesia"
+  ],
+  "competitor_domains": [],
+  "cited_domains": [],
+  "answer_box_present": false,
+  "answer_box_domain": null,
+  "aio_present": false,
+  "aio_source_domains": [],
+  "score": 0
+ },
+ "response": {
+  "id": "chatcmpl-7a33bd4b-ed12-4f2f-b16f-5b4caf552f77",
+  "object": "chat.completion",
+  "created": 1794994972,
+  "model": "qwen/qwen3.8-27b",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "Converting \"voice into a video\" usually means one of two things:\n\n1. **You have an audio file (voice recording) and want to create a video with that audio** (e.g., add a visual background, slideshow, or AI-generated visuals).\n2. **You want to create a \"talking head\" video where an AI avatar speaks your voice** (voice cloning + AI avatar).\n\nHere’s how to do **both**, step by step:\n\n---\n\n## ✅ Option 1: Turn an Audio File into a Video (with visuals)\n\n### Tools:\n- **Free**: CapCut, DaVinci Resolve, iMovie, Canva\n- **Paid**: Adobe Premiere Pro, Final Cut Pro\n\n### Steps:\n1. **Record or import your voice** as an audio file (MP3, WAV, etc.).\n2. **Open a video editor** (e.g., CapCut).\n3. **Add a background**:\n   - A static image\n   - A slideshow of photos\n   - A screen recording\n   - AI-generated visuals (runway.io, Pika, etc.)\n4. **Import your audio file** and sync it with the visuals.\n5. **Export** as MP4 or MOV.\n\n> 🎯 **Tip**: Use **Canva** for quick, no-editing-experience-needed projects. Just upload your audio, pick a template, and export.\n\n---\n\n## ✅ Option 2: Create an AI Talking-Head Video with Your Voice\n\nThis is where you **clone your voice** and drive an **AI avatar** to speak it.\n\n### Tools:\n1. **Voice Cloning**: ElevenLabs, HeyGen, Synthesia, Pika\n2. **AI Avatar Video**: HeyGen, Synthesia, D-ID, SadTalker, Wav2Lip\n\n### Steps (using **HeyGen** as an example):\n1. **Record a short voice sample** (1–5 minutes) of yourself speaking clearly.\n2. **Go to heygen.com** → Upload your voice sample → Train a custom voice model.\n3. **Paste your script** (or use your cloned voice to speak your text).\n4. **Choose an AI avatar** (or upload a photo of yourself to create a digital twin).\n5. **Generate the video** → The avatar will speak your script in your cloned voice.\n6. **Download** the final MP4.\n\n### Alternative: **D-ID** or **Synthesia**\n- **D-ID**: Upload a photo of yourself + your voice audio → It animates the photo to \"speak.\"\n- **Synthesia**: Use pre-made AI avatars, input script, choose your cloned voice (if available) or type text.\n\n---\n\n## 🛠️ All-in-One AI Tools (Easiest)\n\n| Tool | What It Does | Price |\n|------|-------------|-------|\n| **HeyGen** | Voice clone + AI avatar video | Free trial, then $24+/mo |\n| **Synthesia** | Text-to-speech + AI presenter video | Free trial, then $18+/mo |\n| **D-ID** | Photo + audio → talking video | Free trial, then $5.99+/mo |\n| **ElevenLabs + CapCut** | Clone voice, then add to any video | ElevenLabs free tier, CapCut free |\n\n---\n\n## 📝 Quick Workflow Example\n\n1. Record a voice memo on your phone.\n2. Go to **ElevenLabs** → Upload sample → Generate cloned voice from a script.\n3. Go to **HeyGen** → Use cloned voice + pick an avatar → Generate video.\n4."
+    },
+    "logprobs": null,
+    "finish_reason": "length"
+   }
+  ],
+  "usage": {
+   "queue_time": 0.257281984,
+   "prompt_tokens": 22,
+   "prompt_time": 0.00150366,
+   "completion_tokens": 800,
+   "completion_time": 1.675648571,
+   "total_tokens": 822,
+   "total_time": 1.677152231
+  },
+  "usage_breakdown": null,
+  "system_fingerprint": "fp_21e59ac2de",
+  "x_groq": {
+   "id": "req_01m7q0k81fesft7agwxfeg37yh",
+   "seed": 316815465
+  },
+  "service_tier": "on_demand"
+ }
+}

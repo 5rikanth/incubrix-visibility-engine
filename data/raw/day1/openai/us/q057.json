@@ -1,0 +1,365 @@
+{
+ "meta": {
+  "run_id": "day1",
+  "question_id": "q057",
+  "engine": "openai",
+  "market": "us",
+  "question": "how to make ai video",
+  "checked_at": "2026-11-18T08:51:19+00:00",
+  "prompt": "how to make ai video",
+  "location_setting": "user_location.country=US, tool_choice=required",
+  "model": "gpt-5-mini-2025-08-07"
+ },
+ "normalised": {
+  "location_setting": "user_location.country=US, tool_choice=required",
+  "model": "gpt-5-mini-2025-08-07",
+  "answer_text": "I'll give a compact, practical workflow you can follow plus tool suggestions and prompt tips. (If you want, tell me the video type you want — e.g., short social clip, talking-head/virtual presenter, product explainer, or cinematic scene — and I’ll make a customized step-by-step for that.)\n\nQuick workflow (6–8 steps)\n1. Pick the method (what your AI will generate). Common options:\n   - Text-to-video (generate footage from a written prompt). ([itechguides.com](https://www.itechguides.com/best-text-to-video-ai-generators-for-2026-21-tools-compared/?utm_source=openai))  \n   - Image-to-video / motion-from-image (add movement to images or stills). ([itechguides.com](https://www.itechguides.com/best-ai-video-generators-in-2026-ranked-picks-for-every-workflow/?utm_source=openai))  \n   - Talking-head / avatar (AI-generated presenter who lip-syncs to a script). ([runway.com](https://runway.com/assets/runway-education-curriculum-packet-dec-2025.pdf?utm_source=openai))  \n   - Hybrid: use AI for assets (backgrounds/characters) then edit in a conventional NLE (Premiere/Final Cut). ([digitalcameraworld.com](https://www.digitalcameraworld.com/tech/artificial-intelligence/adobe-firefly-for-photographers-and-videomakers-plans-pricing-and-what-you-can-use-it-for?utm_source=openai))\n\n2. Write a short script + storyboard\n   - Break the script into shots (shot, duration, camera angle, what should be visible). This makes prompts and editing predictable. ([howcompass.com](https://www.howcompass.com/how-to/How-to-Make-an-AI-Video?utm_source=openai))\n\n3. Choose tools/platform(s)\n   - For fully automated short clips: Google Veo / Flow, Runway, Kling, Sora / OpenAI-style labs, HeyGen / Synthesia for avatars, and commercial editors that include Firefly/video features. Pick by use-case (realism vs. speed vs. talking avatar). ([itechguides.com](https://www.itechguides.com/best-ai-video-generators-in-2026-ranked-picks-for-every-workflow/?utm_source=openai))\n\n4. Write prompts and generate\n   - Write a “camera-style” prompt: describe the scene like a director (time of day, camera lens, shot type, lighting, subject action). Start short, iterate: change framing, motion, or style words. Example template: “Cinematic wide shot, golden-hour, 35mm lens, slow dolly-in, a young woman walking across a cobblestone market, warm color grading, realistic — 12s.” ([pixelrope.com](https://pixelrope.com/blog/how-to-make-ai-videos?utm_source=openai))\n\n5. Add audio (voice, SFX, music) and lip-sync if needed\n   - Use TTS services (e.g., ElevenLabs or built-in platform voices) or upload human voice. For avatar talking-heads, the platform often includes lip-sync. Balance levels, add ambient sound and music. ([itechguides.com](https://www.itechguides.com/best/text-to-video-generators/?utm_source=openai))\n\n6. Edit and polish\n   - Import generated clips into an editor: cut, color-grade, stabilize, match pacing, add captions/subtitles (important for social). Many creators use a small iterative loop: generate → review → refine prompt → regenerate a few clips. ([itechguides.com](https://www.itechguides.com/ai-video-generation-in-2026-how-to-build-a-practical-content-workflow/?utm_source=openai))\n\n7. Export and disclosure\n   - Export at the right resolution/aspect ratio for your platform (e.g., 9:16 for vertical shorts). If required or ethical, disclose AI-generated content (some platforms/policies require it). ([howcompass.com](https://www.howcompass.com/how-to/How-to-Make-an-AI-Video?utm_source=openai))\n\n8. Iterate and keep prompt records\n   - Save prompts, seeds, and settings so you can reproduce or tweak results later. Treat AI generation as a production pipeline, not a single-shot trick. ([itechguides.com](https://www.itechguides.com/ai-video-generation-in-2026-how-to-build-a-practical-content-workflow/?utm_source=openai))\n\nTool-by-use-case (short)\n- Realistic cinematic clips: Google Veo / Flow (good balance of image + native audio). ([itechguides.com](https://www.itechguides.com/best-ai-video-generators-in-2026-ranked-picks-for-every-workflow/?utm_source=openai))  \n- Creative/collage/fast prototyping: Runway (workflow + editing nodes). ([runway.com](https://runway.com/assets/runway-education-curriculum-packet-dec-2025.pdf?utm_source=openai))  \n- Talking avatars / corporate explainers: Synthesia, HeyGen, D-ID. ([runway.com](https://runway.com/assets/runway-education-curriculum-packet-dec-2025.pdf?utm_source=openai))  \n- Fast social clips / text→video templates: many new services (compare features/pricing). ([itechguides.com](https://www.itechguides.com/best-text-to-video-ai-generators-for-2026-21-tools-compared/?utm_source=openai))\n\nPrompt tips (practical)\n- Think “what a camera would record”: lens (35mm, wide), shot (close-up, wide), movement (dolly, pan), lighting (golden-hour, harsh backlight), mood (somber, energetic), style reference (like “in the style of [cinematographer/film]” but be mindful of copyright). ([pixelrope.com](https://pixelrope.com/blog/how-to-make-ai-videos?utm_source=openai))  \n- Start short, then add or change single attributes so you can tell which change produced which effect. Save each iteration.\n\nTechnical settings\n- Target FPS: 24–30 for cinematic/smooth motion; higher if you plan slow motion.  \n- Resolution/aspect: match platform (1920×1080 for landscape, 1080×1920 for vertical shorts). Many services charge by second/resolution—check credits/pricing. ([digitalcameraworld.com](https://www.digitalcameraworld.com/tech/artificial-intelligence/adobe-firefly-for-photographers-and-videomakers-plans-pricing-and-what-you-can-use-it-for?utm_source=openai))\n\nEthics, rights and safety (must-know)\n- Verify you have rights to any reference media, music, or likenesses. Don’t impersonate private individuals or create nonconsensual deepfakes. Platforms and jurisdictions vary—follow platform rules and disclose AI generation when required or ethically appropriate. ([howcompass.com](https://www.howcompass.com/how-to/How-to-Make-an-AI-Video?utm_source=openai))\n\nIf you want, I can:\n- Draft a script and shot list from a short idea you give me.  \n- Build/adjust a text prompt tailored to one of the platforms above.  \n- Recommend 1–2 specific tools and pricing tiers based on whether you want free trials, high realism, or fast social-ready output.\n\nWhich kind of AI video do you want to make (length, style, talking avatar vs. cinematic footage vs. product demo)?",
+  "citations": [
+   {
+    "url": "https://www.itechguides.com/best-text-to-video-ai-generators-for-2026-21-tools-compared/?utm_source=openai",
+    "title": "21 Best AI Text-to-Video Generators in 2026",
+    "domain": "itechguides.com"
+   },
+   {
+    "url": "https://www.itechguides.com/best-ai-video-generators-in-2026-ranked-picks-for-every-workflow/?utm_source=openai",
+    "title": "Best AI Video Generators 2026: Veo, Runway, Kling and Pika Compared",
+    "domain": "itechguides.com"
+   },
+   {
+    "url": "https://runway.com/assets/runway-education-curriculum-packet-dec-2025.pdf?utm_source=openai",
+    "title": "Copy of Runway Education Curriculum Packet (December 2025)",
+    "domain": "runway.com"
+   },
+   {
+    "url": "https://www.digitalcameraworld.com/tech/artificial-intelligence/adobe-firefly-for-photographers-and-videomakers-plans-pricing-and-what-you-can-use-it-for?utm_source=openai",
+    "title": "Adobe Firefly for photographers and videomakers in 2026: plans, pricing and what you can use it for",
+    "domain": "digitalcameraworld.com"
+   },
+   {
+    "url": "https://www.howcompass.com/how-to/How-to-Make-an-AI-Video?utm_source=openai",
+    "title": "How to Make an AI-Generated Video (Step by Step) | Howcompass",
+    "domain": "howcompass.com"
+   },
+   {
+    "url": "https://pixelrope.com/blog/how-to-make-ai-videos?utm_source=openai",
+    "title": "How to Make AI Videos: A Beginner Guide for 2026 | Pixelrope",
+    "domain": "pixelrope.com"
+   },
+   {
+    "url": "https://www.itechguides.com/best/text-to-video-generators/?utm_source=openai",
+    "title": "Best Text-to-Video Generators in 2026: Researched & Ranked",
+    "domain": "itechguides.com"
+   },
+   {
+    "url": "https://www.itechguides.com/ai-video-generation-in-2026-how-to-build-a-practical-content-workflow/?utm_source=openai",
+    "title": "AI Video Generation Workflow: How to Make and Finish Videos in 2026",
+    "domain": "itechguides.com"
+   }
+  ],
+  "web_search_used": true
+ },
+ "score": {
+  "mentioned": false,
+  "cited": false,
+  "google_position": null,
+  "first_mention_rank": null,
+  "competitors": [
+   "Adobe Premiere",
+   "ElevenLabs",
+   "HeyGen",
+   "Synthesia"
+  ],
+  "competitors_in_order": [
+   "Adobe Premiere",
+   "HeyGen",
+   "Synthesia",
+   "ElevenLabs"
+  ],
+  "competitor_domains": [],
+  "cited_domains": [
+   "digitalcameraworld.com",
+   "howcompass.com",
+   "itechguides.com",
+   "pixelrope.com",
+   "runway.com"
+  ],
+  "answer_box_present": false,
+  "answer_box_domain": null,
+  "aio_present": false,
+  "aio_source_domains": [],
+  "score": 0
+ },
+ "response": {
+  "id": "resp_06fa5459008e3ae2006afd6707e87087d08f6d48d006f102c3",
+  "object": "response",
+  "created_at": 1794991879,
+  "status": "completed",
+  "access_programs": null,
+  "background": false,
+  "billing": {
+   "payer": "developer"
+  },
+  "completed_at": 1794991905,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "image": {
+   "context_compression": "disabled"
+  },
+  "incomplete_details": null,
+  "input_transformations": [],
+  "instructions": null,
+  "max_output_tokens": null,
+  "max_tool_calls": null,
+  "model": "gpt-5-mini-2025-08-07",
+  "moderation": null,
+  "output": [
+   {
+    "id": "rs_06fa5459008e3ae2006afd67088f6c87d0adaf9ceb80e395a7",
+    "type": "reasoning",
+    "content": [],
+    "encrypted_content": "gAAAAABq_WcjjYdlcJexADFC5cv6GWi8bUvrIbhc8hgEkRFYb2QFSuNyIcHoWRJecVRgE3IlykmXJP35Ib-GBDEKkq8iOnv2l826WANH6LroFXqPEkcM57J9xMWvcSVXz5VZnRQT95io22dm-x9tXg5u6YrQKZznrK3oWBhYQzgLoo4TZuaCoQflnqoPU5G03HJzU_0cfmZhZ3JhA86cnYRAgYEf9XJjfdrKJvJgGNaYTJXwKi6t3EauZ1wXh7ZfEt_35gPj0Cu2tPWA0neCHtK5-wT_VC9wlP-GMgU1RRvuBqs5DrbF6vpVAnJM-GX6EPdCrPWj2lb523kQICpK1GZWCjXKo3o4b-CqNBJtpjA41qlrRn_9QGab3329YslA3qcZp59oqg3QzPvE5DysdGYU5zG3rplkeJBNlNrFADQdNWLBd6bALJifb2Q_Lmf1rSYdlfumMQQUjF4hq3ARKAc4qX4KbaJFHfe_QVWJ0XKqm86Z0gPGTPFtV86YRxQhNpan8fZK7zTxNshFFohWDQWcfG0aspAIURjt6L1hcjQhvUBCe8CthQCNybPGpQ935qtjUPR27hqWwdP8jUGarsSe7B7S16JQfqlUnm1agg1VO6B73K08eV_g8SwrGWWpcBg0y23RrsXhX5JscDwDSUeoj6YuFavpLIpEV9-QwSj7FnP9q0Lx7OH7Cr5rnDoY04t1T1Ia7VyuIRK2Gznav2ucc_Yb_QJPd9PfVfTbcs0LWGaejGuYx_Zh8OxKIX02jcS_F6Gzi5IPLW6UUngljgxh-t07VaaDbljzVK_aCNO-EA5Hx_1XPwPvZ-A-ttrztxrESCp0S9u87185d2ZR3PC1CbU4NXFuNmUoioQqNkrdTbpG8VOMae2JXS3fgGyVElyAIYPArBDZupBhpx0U8t_8mLamnJ4HiojvljFZp1Fq2qTkwfdX_E_qAfm0k5nNbrVs19DC6Gyd7Lu0hR-L4wL1W_mE4zkqsNA8AF5h-GMwy8Q-00_xVR4kgDLq0rBxgg_qYaDu8nYfaxVcqEzf2GChS2DhrJtJS0K8scam_N63kUk7xmFINDfoXTBnvZAiQXSQ5rtJNu3WFRF4jsZt7l6fR6OiBBpQCB9-9nUlGzCsuyrE1MHBp4Na047nY3RvHZ4M1_XG5eDToaMCDUjotMuXHZGHRgdEW1iZtnBlB57OfpWI5jdNkb1p2aaYmSbVKlm7h23ktP63YBV9X2xj5jwwGSLbGIBkib35sN2mv8s6AenhkD8pEbuLV-EPKR_kEZ5s8L4-Cvxzagp8gAzvtSKmFFtWIs37DHlm4KHzfirDVsp3kF1_EjeVWjzHtN2nfswGyESYYKMKkBIJGoenLR-I2pa_JGZaidq8ZhrBqkJKQ7wvRqWvSfgYJqn703D9hsqscoOykmBpKtMQB15LYgHoQ0rn0LLkbj4iEI8g9jq0aIFZhrU0prinLTN7Rkqapim7VfZimiFzpUpjtmU2b9lVjeYSi0SNUxB4OwkfS--VuDOm_HdLadadPKGgdae0DW24BZuIRIwxKwPZOBL5NWIZAqNaqgHJR3p7Y4MonzWAVkFygAeZT6n6eKt_XNfQblDA0KCLn92t8sg9RUeKr8RXkx51cuot68uSx8SLpajIld6WcsG8a-L0yjILS_5T8V3Rpbx92Vtt4zuUaecBmwkJwwwFdh7-jmMCXe1dQnxxTQnmEKasVF99H3XdoC-gLjp_VySmJLGBw5VQu9CpGf0-2iBfVWhzmjwvYSur6CxgaKmG9dPLIWpIJG3Qy8kBu0fOoZOiSlBLlvAegEtcS6PgT2K-h04H1MDSZ3GoH0wYCkCBIUrnryB0MuplG9T7FBtltXXkYNAJLcGOIDs_7EazK-jz0uZzkDB1Q1olMcBO1QH3B8mTibH0NKyNF9JD3LULXAb2s4ZAbWuWc0udKIsXUAFsbWFUURlKr6wAGDOMeEi2igi_lCIegcYyT2yS7fxjFvz3LW9cexGVn4QKBbHgyWCsvQOuMwaP-_sQv_l3rS3jLU6MfgcM6kcdb8BI1jmLQo5SvulzMiSvlFHsH5f6PKyTF5GAhKwstweHJS3tt3eYY3LEuCO49WsVcDcMa59MsIZ-KYzQ2tmp9Q4EzDF_pI_HQ0LT_Fjmur_AWnFJFb68EHwnr6qmMD9gsDYdPmkn7uWa1xfzev0ujP1swqNty-VUYyMMiQ0SfIb0RGnfBp9ZjmiunlV5t9PQ-B7bsk9FXTYCGi69ULWGcpeGlqrbJv_d6Lo0O_TfHfp5zsjS5cCwS2XzvCnKnnsMQghIo7sb6ipu1FdCmJKoSWpbo2oC94arTE--qySM3aZrAHOPusqoaFWQMIrcVhOvxhWZpLCqR1EjfUV6pZF5YYYesebPKFKPw09yt8lnzHBZEq58B4AlvwBORG9S7aAfmeqISVTwmmq93HLFFrh_iZXhNoQfpnawpJ7ULnHTjDZWEp-Huk7rdeLY0ZFexrmph1Z9-BCXhiCQMgEn0FrOy4jbvlh7yK2wSOw3hvBiylFgpQjPmrB-H4613pdJ5pS4lL9AwZBfRiXVm2zBOb_d91XhiaIbn9pU9UzdfhW_uz0qIyqeZ73V0EMTL1DC4UUeTac18F-8l0LrVSNwMBT6OinpsP3ytFOsuP9MdbGoS7HgdITtO1oJ27uiioce8hRemGEgU_tlDK8l38Gzw7lu3ERzVERcaZ45YL0bq4ILR1VtiqaAYEqemG4jECSrt6ztiuWHSySHS2Pa3_EFsW2HEuYwc5yz1kl2nsuIAqeDPNp5Fpjachs15nXqxMlE7UFKAuLfrn2gxmMIWnTsK0iG_FREbZ0hXfDfHNreegf4aVdbWLVIgL713qZWWjGTMRedaDgQZ7n84SyONlHUZBK8ok469O2tPnXaNI5FDXg2nBvaXEvsjoX2VxgAU1_ETWlE0X-MoIjK8dyqbtyOVGN_O9DflMdpXfuGdiMlQsALZp6xQzhlUOPfP_0Dwoe3EeUxk8YG5o5NZcbgzSqDNyGNnfReMmN1la8oIU0Sd2IYhFkyANluc_qmYE-VajZFluc6vVmxPO0zTgfKxoM2fH4YpgSs7J-qD0TSltJFk4FhlcMPKmDs7ho5vD1MGjbOHW7oCd0Zo7mEX2ybrWT6tv1qADUGfvmQI2mG8JwkouBTnoAi1T9sFyRDeCJO3wXWjbY9_PP7tBx9qaGyoWD23ZI-TlZZw057xSGN1xxjqqfw3xJ3RrIk5x35jYog6bMx9OHdbGyjGcsKYrewEBz-imt_OaMhLbAvQDBp1j-c28E_qy3QjXsmibUIur-Q_FvyT3jbFB6is0XCOzyhwwmkfVV2KBgCddYSXHq9QFkYjflDITC5RQGM_mf9835Hb8QPk5C4WqVOGjF4WhpY0Sbbcvk7QBtWrUMEsW4jMgb9g3Y-uUCc1l7LJfCvZqQKzV5j_m3metuYpqCOQjDIMdn959nZK3VD4fNHz5dNGJVY4-uQguB0giAv9nJK5PFmiK0FQSBVEzfWFo7Ff1oMNP3sfHJkAupKFRzpsgoJgZojapeT73GmsSestDmltiDPUTxpnvt-eHLCOFgUBOjN7Pn-NfBppm6rJY8ORDCB90q4aajbvAs9e2Yc15_bT_ChiS4PRSToAq6McYHL6SmI--ZWtrw4lVDx7GuaubD5gqBOI6avcmhSfwihCLBbdTQx_UW5WRxAyiyPHZl-LdjjMd08dR08AvUCPDtynTmNxHE2zUHkUd2OZjoQYhytHR8weRJ3KBJGgtYWqZoH-FCjz7e3AVATS5mYpETUYoAHAUKdkDLD-Tebw6DVqkPFHv7XeIrAuU-PiJsjEgrmzKhof5HMp1UP7c7Aoqmf6AaBJuiFWGN68HtyRuy5QVEDLKdEvStwUP8uLt5duzeSEA28U2em0DgNmtjoHQTnE6OcwR88lTbqIZcQxjdRUq6IKKr6dwgVXc7y-9Fa2NsFEIrh4NFIw0fTcJ28vVXGxf21r8CcN1fjkV57Wk5gzm3Zbn9A9iOQuZmWPlcXEAGwOIPwq3DCpp6xM4XPIX-feHBG1oOIinnezZlngvsAVZcgxc-joE_nfZ2oGAw-gw2qIKn4EcuxWDufjP5-AfUBkFm67WUXSTdJ0Y0g4Qfxu-HUN_DPqoNsndMFovL75wKzkAjvk_0IBvgSAm8HgBdE44M5QHMVvGkvy-vuuArpI1ixNsn43-GB2gJhU6tB-As8mG1GKpyxzIXvkLtza5PUHRpftzSV5uwAMW-Z_n2vRfvav9EwY-oKbsWXrNh32VSPceX8hLYsjJXP-D_4HrcNmHXHFJuKz5jPavn0FG9HBwtHLYOsYhahcYBE7RcVQCymMrGgxDgS19Tq6dsOpATu7-xa_tDLAYwosYukJsWacUdvt02tJ-BQqC-jxBDODKaOzH-wLh_IEYAyFRTMhPosyk8C1to0EzH30524CuN0wRRFBBr_pODEebAV-rH9K7MdTxG6uzf_fg4oyg9G6RcBOIWQ1FBPem02u3IPmtykl9Irja1auap5W9g98Qlremd5Yfwb3KI029pbv_9HYGBIPvrjhUHODoq1ehgRLKmFH67Q6e1AES5X1d6wUSIP39RjRlGd-XiA8teFJM62cSaW2W3jmJOJ15yRqrbLskaffsWfCn39kEGG7aDlErH4TKxvE19IBGR8skGTkZ6KqSDRpnHTd68OSvHBaZdecX-SSipMh8mxKkxXZ6S9DPbBPDgC2YS-YupUHMjHnErRPC77WzJ56y5MJpbuhkC7zgjzM45nbQGvPkyB5WrTDxBc1ZYVMC0E8b4Td85MalI9LH4_8_00HOioqywedprtaEYdZP_vGe3C2UDADA_uLankdh41AstHvYuyyxPzO0UnzVHm7EIQT0LJBE3088UTM9nleJWp8p8JxkFhg2fP-smtKyIIgO_mqUs3R-PC20jT5fRk8lBGnO7NJW-nbXaZorJuAnnZG2uvhDTvlIa3B39cjoUzXVdWDIMUpKXbKDw_rq6lH-0HRQBevUgP8FPTWwtH1u9bQalKE_s25nSks3j7E-KFtdYsvv-q-MmxyAqMqRDoO-6PF9s9yH_9NR7_1mFD8MsnZS-kVoBNMCdi0hL-kOuP3qqfkQeVXwfgOxaRVTi-vyL-JuvRiURHLvJ5Y-7wecGReX44zUmmSq2MaiQE7E8Jnaq3km5LACVvCtr51PSLhjjLTOJXJk8xQHmaq0Xmx6vpcgXpxKw9SeYqsnl3nbvX_d_m4VfjOgnZk9hgSO9vnM7X_P6aDYd7_Oo5yW0g-BHbt0sZQ6eumDpn_5LVIcVxlcfTkFWKUiBEhxms5Kngv37QpBu5ci-LW0oyPT19_0d08CdYoafFNA6rw0uF0A9WWgmGft4D_myZpxGxINK8HgFbfPSBPkOtbnbEpQ60RZ-l4AVq_d43NjWg6C0M8ihT_MhnL6rM9bCRoGLKvnsJLx0_sl3isiQGY2BMydhalAsp8SV-qiwvQ47JRCsqyDgXLEqC7CwqXPLcBzvUIs8cOcVEAkfrpdyPCU6H0Cx_KRjsEnZUd_1a3226O8CLvCSILUecd5UEW-jowpVliZPxSWETPvdVNcTnfYdw54z1E3rWHnwaqHBC8o2UCQYiN4sjeDJ7AiKOV_eL0EJHO1yNQQVkPzuC-A==",
+    "summary": []
+   },
+   {
+    "id": "ws_06fa5459008e3ae2006afd670c6a3887d0872461fcc6180296",
+    "type": "web_search_call",
+    "status": "completed",
+    "action": {
+     "type": "search",
+     "queries": [
+      "how to make an AI video step by step guide",
+      "best AI text-to-video generators 2026",
+      "AI video production workflow tutorial text to video tools Runway Synthesia Pictory 2026"
+     ],
+     "query": "how to make an AI video step by step guide"
+    }
+   },
+   {
+    "id": "rs_06fa5459008e3ae2006afd670f6cfc87d092979c4715c3da32",
+    "type": "reasoning",
+    "content": [],
+    "encrypted_content": "gAAAAABq_Wcjtr7YBiMK8zDLn07ex9kpu5ej52XGmH6xttkG37Kld9nUyMew_8Jn7EOAuU6ClaU0AOYDZ4d__itzg55fnJ-ZtCpNM5GexhKtw4BX_tknfLD2u-shJNjZHJrX2RDAAoTjMBucR1-qE5LmQVBB3MO5sjUKMbcds0R7UJy7o-GDObuxeGvasWdmzKe19Dl6aQJe4HRry4VMC_p_KPboj_xQ6kaIkX7EHB2aCzvjPWj4HYYWAy2y2W5KSffr0Oe4wtQQaqReAIgtxUjEZ-QUgCKWth9oeOG11Lpp63HzXp-fdCz7tT3w5NKaILxi-_lKkEcUjYJRqpil0xYksK1XdJtoqejjSHWdTPUX_TENAk-S3tpzTBNA-rNuUUwmbRNuhoE-VmKU56rUH6O_W-IykF2n05Ql6eHpUKJOJiq1_CKuVqlkWDKFD7cBPSsiszfPjROkHM7AeiA5hlitv_YbWT4dX8tlAnmBwHmLaURTJMcLjltazEbt92gbWZxT-dTPLYvhPztKGKz6JuBV-7lYngoUBfwpe-iOgCb2QOkK2biHqAhLVZeStlEQjou-B9PFiY15pMbrcRgC8BDca89ZIxWjrD4RYMBf33HdJe8NJt_WnrLQP5FuELSZglgvtKt-Q5A9X29dhBFoz8fv_iWqnQZKEnjMXiJGFAfgPiQw4IAC6SpOxFLq5Lcw913O1l35eBJAPJrmZJVzdl20TInJ15oQXC5TTO_6DvOkJi_pFTEew7bm9SWtltvpQ6vDbJNsEdh1iGQXm4jdwuqXtgpqt_1ntLzCPdiX78Vq4ZZljXxkpmBU-sB7r2SDjKNMrdH-meZ4nD0zI-CmoKetuS7eyfSmi9-R6CLk-9N9iPF8CHyYStxVUvsOKbvnvXGTRWUquBtAkOcAO9TDNcaqPbuRHSW02RDvMiKEiYsWl_hoExKsBXp5wwOwlmJ7ZrYh4o_zngGiezyPsC-D3RayGkdeZVWpIqSg5IcgNdELjpn1QE8VGa3-Bf7vBP_OPvo0fHy-5aUiBo2suDjiYB8xEWvYsPZky9XFrUX7SzcaDDEnCYAFsIbL67LIl66Bu0kF1KglPSZEFlHqmLAXtLNdGnnmujMVatr_jG05uWm5rOMFFjtnufATv8-foFtgXOcGpyGz0zRUpdOxAEnYUOTZZS6eTRKVWDlg1CAYy8h9H1vFbynxRNVqvelGrQ8UCau8ndd7n8Vr8yUURIXJL6PYLJ1scD_ejV7357Vm4w2F82i9Vw2M02kD5l9jxz3yvytdK0IAgV9ny5fO-kVmfVeenhXYovcRNusaHykULLGMgRKXChFcmQyjPTshcPcaHymYaCkkZHT5i8jsx4-FuE9SuaOqxnUnY3wBiAWMPj9vm94uwpP9adVmv3PsEecD1dHuvaKFjjbNhQqV5OeDysFc_jvm2jYp38NXR5Jr2I4h7OyWVG1UTrtAwWwPAh6XFXcuPcMhiemnsqF2bCO_rukMYkIaSW2fg-IRKmlsGaUtSvjJUAQqKrYLxqbhe8baB5mpUzJJ_3v41pTeYkTYtpE6WzlTpvmWZgNmd6XN1okr6dGjWWPogbHU_9Dlpf61S-trPocttydF450nmjPuZIriZplJsnoS_H3Oj78LHeYA9TQrWc-TP037Okzu2gw-_n9pRbaptV9cXDoxY-kkTOiOMpYFleqve6A-BV3UmSCfeQiKwL1Qb49W3fVz059IjwzrsXosFRdNRUWxCuf6Y-Ms8wfbEpWiFjFy5DWmex54quCQlc6MA5tAiz1I6X9qr5KwfE-Aomic8bUWHTd0C7tV60ZUSruIOumokwBdzV1-7eKVutOrMHQ6HRJtF50_T8vD6VN43dtg3heuIGksaAuskevxNpUyCK4fuZsjLFzIfJBmCK-cZ_gcr_YnW321xqE_frhop27g_aBWX20K5UZS54da0nE1Wewei--eZZop01dHiizcUlJSdLId_UhJ8K5dRv5hpyTZ12u-3vY9FcBBzsuVdXwsfVFLFYS5Cw7FAKv9suokuBVRlMK0x1cA4x2WxJPxH5UnqeGXnOgon9NL6WmzcrKksfiM2nCJvLTO5RWt7nRGMaHSBIKKi7nP7FK4ew2JjZxKCxTSyOdNFx6xHKkSugeIxQjVZhr5gCVL8RuTXLl_u0irxzaBxCLe4a_2lSFk8hIBixh6YMJhZInihRF8qLCvHmENjLd_Qozna72lQ1CSXNviHT6_IfTSUZ_lcbCJK0ShsoXv5B4JgPH-lSsX6s5qmGGMVOWgzOSAIu-L7GH9GeErQlvPMoj8rQGb68nVmT5rp0rbP0Rsr0Q0vItLaXnwKFc98SRPDtkukjrfbEvkx8zf01EtC_gw5WcuNrdgl56iBYBdcFILSx6exA4xFXduelRzuM-wPv6JLb_r2m1QpiI1KIUNKVExgrfQwDmnpyiisoObOIhsAlLp-rt7vfe81s59cdbYi9rbbWf8YcJD3gbyeCPfS2ug5DlvULqxf2F6QNm6AShecf_tRxAbmObA-KChGdBsJ9q8Jp0_j6PCW1W6UfcgqyY7xxKjZdP-foUGLrDY2MPj0C8ISD7UCbfmSz3u8awrF42FJFPxaa5YExxCMO2OMYP95DE_uumYKIUTvyvVr2w5Mp5xmKHFd5gdEtrbOES5535E5BLlblRV1behkBEl0qPfp4_Eb_MB1TgzC88x8CGLt7l-cX2NZT3UD0U_G_8LO6WrBtPZ_t-I4M7y1ZuwM8OuxxSmBzijw3EXvCz_a48jaseVUf_w9e_5Kdes28BCtcW5eaWJlfL0ozcQPdpSwUloGQh7cCBVZ1mW1amQK6F1x3ORM65l7Lh5fkSHdKDYykWeZzy7HEoRoYAJmpKyoiARKxBCFK2opYiImZRpNVMW9uiAAeY_C669AbHUjNTSCHZaE7wh2Bo1hLeetekYmseY1-DTEjhRv-EdsRuiJQ-jz9t51VtgFqr7MJTKNeEqd4yF48PdrwsMhDtTEnOze3ffjjVKbreOP3YQK75FsYhbyRiDWVD1kYeaVVuAaF2KRo5WtPjZoUNNLJpV5nSZRscm2IB_aUll-sb_ghBHiDdBaEp5jwbHfCbaVUfT-zAmqDK6FZpDI6guBy-IAq59zVR_g7tNmEm1BP1uBpRVQ22osL7jGpeNKUTwktxOpRpyH0O9OwDeA_SJYUjYQjehnhCv0UHI6LBJb1e2ra0qjWgd-P0PK4EUtAHQSWzpCrDbvdmLIVTihtzYrp7SlTvYzibrc2fydMfJlZg5qs_GKfD418Ce5qit6u0AHRz2Yy3xkMhkoN4wMyzLyDlwVDdfT8XK8PbZrNWvbl-J4XNSSeJCwRV63yBWKVYQ36flVim0MScX3fq_M-lizK88J3xqdRSZrqX3K8ozJ8jjPilD6B_g1R45UZLj0J1iPH--CiNtnNpl-RlqW21LZB7tG-XE8BKc7YKgU16_DRixLLDeqowJZ5aM9YSqCBLnvhmhChB8Y_MzeXyUOhvLyF4jAP1qA_RyBygMhFe5fWHZLGfeQwZLHqnMRxFCNbIClda_GbR21JrTFZ0-QU8SSzgstEXBoD_CDrLjgbDr35AR8TLNUpiolRBy-3PsZR5DNaTvPk9p2VFUl0NnLdZFZtDnP9baM6GajF-jiJD7-d0BQEDcS38jMGM-94oDSBioayZaO9WFrLyMzvFU5b3Oi9u_BRI3pUT972WG9aK6mdh4Cf0i69VjsmLpqbU4FVcWJW1_-2z38hyD6aPnQYDw7u8p3hmv-9dozZsdfxrdM5bVvGQnzH1PI5v316_UAQlbGEygPD_0_9h3lZN5wAuCEU1z1d4z3EU6C98KlqrynC6GSWm65J5izaoHqognUoaeENGj0wyjCKJsBzJikfIxqxbakvL5VtxUKWiy5uicoYq-S6cbHojzBae33x7KejMTSzqiF1_p-dpth_eI9O5WuG0EtuBH0LHcxJve3pXDiECJ1B2CqvHDyAlKlxPDs91mqLAo-XUJ5vrY7Niib0zlAWoYQXe_fZTKGBJTFBWrZR2CITkw2pKoAT81QWOyq5Q15yCGlcZo3Al14MgYnzLSMuQJRcKU4NPweVYR_awpZnYqq31tjfFmrFZ0XbpQfZmflrLfcRrm1iOfBCxmGCSB2HZhDPLUcxFaG_halxRqv4jMf9O47nNq97YiTWj2IgWwS7B6ESFXbvnIz-jsSITKaEwiYtHYkNYt0401mkgag3CXm_2UtlnLBKKc2IF8Lc5uhpNXxckcBejrFqpwTt8hw-65jLtPp6J0xCfnu7ELjtWfDYJ5g5n3lN0mketJONYpQiXR6TR4CIw4-rapoWbE48kCcIVdVAzA_ZxJmUfA_8zL1ngnIfeJVbSQgVNxw9Yy1Qq9QUtv_hQiw6vC7qWjWJLu57FmVvPOQbi9R2l8ctaoHyy81rS-uhG5SGZzI7pqn7vCZf_GKjhl_at5Q8IbrqkkEZf2xIabVTfQE7zGwebmXOt1KUzrD9u6otIGuDVEio0WKnyce-J-Yo-WSe9A503VH4pqH9QKfcVruxUOTAykk6jfpgSY6rxAj-CzFeFLvnazLrqUyVKFC65SdxYYTq3fKqxI4MZyR-zWAfkky1eNlEqn4JuFH1q6OKm8ud56ToKe8vpH3pilQ5nSP_qoZ3YmXYjJLx9J2j5Jv2SHuRMmB7Mw8p3aBpvDUD_jjogIhwDCu6osoJiFvDUTEx9dXJpNlvnqNebS9M8ZrOhidj18OFWaxXrXlMFHTWvHfeEK5IHhBCMLRSiXvw_kSpNguHosiKpQlg0tHUKKtLC9lUo4nE6HDo1fC4iqsE1UVyxvLuORtTBqrnhzfqqxjDeTBK9erMopNzIC1f-5e1bosVJAPwoc1JdiVnp_0t_dewkdcnlBb9ijmGZNW3M_YnSInBmYKXN1zlW5s8agbE3C4F7dDKlv1Z2UHxjXfsbu21Tcge5FIdVzJGb7WLHj0AiRFteqrqcXL2pq-nXXBL5EzXm1gDJ4VRw5WNpuVyjMaTRo0epuv6_I8VPj3xQlAP-lbm3Q6daSooX1tzhFDUN4gSaNRSqN3I3Ygz2vso41usfaDRfjCR_Z-wnHjcqTY-gIEDeAQWyD8BuvXc0orLAd90vZLrdx0QKnoNOLFydqtn0Q1GgP6gKHyFcBFRMSk68IDJuuv-1pgcfUgZN4bWBUSWCqXKyxp4zvO7BmQZgpUsbtyOu18Fy5vLVj4pI2UyGFVvLRWPK_t5CC9qsiGkxtZ_FljHvl325Cwoyw8CfKAN1COPsUX5acTGPG4SVoU1my3lkzzbC_blHmfYi2lcvbKzjLAGzagOz5wggCcmgULU3I12SHHE3twCcfn9fTzJQokDlh-ok4Ajqu_WaowFPov6COTmsv2QByInOBJwuKCqaTzLpkpcNsnAHgrrRZF8asBfAZUStAzur4LUtNmMMxTOpFmMjFegbyQvmLUG9DiijzLdEPk6Hq0AU8SKgGT3lXdtAslJaCTnKLeSTqSyCgkDxOhlOGn58dG9YmpbdwwZeYGznwM0JSJlIJBiI81CsyFATIbRHIAlxUF2PTacrlLczUQt2Ug1msctUwePNF3QjrX1an4a4jzeSuBLAQ8TRojcYjkdhKI29LvV7CuTzgg96bsyC79lnuuRm6m8u8SMs7-DLsMgM6KkMQamc6feSegyR9gfTi_KICKKLhq8LTLo61KZiQDrnUQSBto7zGqGwfQbzMmNQfgmSRVkW7tBizuQe7bTgcwFD4EJX2CWw7FEAjzOLkQIMXL-w_zizciGKeHQslW_yEkrFv41p0KrQ6-7UXYHguW3DQnX8kw_6ioIuHMuAuNZwChFV4arxZxQO1tjDRkqJNShmOA1pD2tRMZ8u3GIwrToAoUW4Iso59yd116FWTiX96IhzOnDq-ieusHLzTGtxbeopWxtdSSkKMGwxaBnHqp0iiFcQ5iXRXw484OwpYl5gZXgKGKrq-R83CYh8ugZ2MWygb66doL8KLNqHPsJXevu0Q695CgM8bLKw-MbWGl0-r7Juk2Yb-X5kiJSFsp6FrUprn8kONDp8iMfQcPZvSReiJvCRHXdYPFbHZRWDlmMfgEucY-GZmluZPxnAy9wBzWCO2_SYnTCj-QEytuoj-if5TY2hnhwQ38aHzfKJY2o6R7PU8H2JCyRbWz4dlXpVSuaYMvvoMPj68YEt1wSGNV5KnlfR_6gAsU8s4_63hKF76NpJChZ5-hmPdcimQtnw-whnQW9Pw1AZlWDmqNPAyn2gX_GAI49gS5fkLWDGCkoO3qmwiQ__ThhDxUMFuLTNoFrVUTElm6TBnTpegANvOWqdKLn-Ld8ffQZpMxCQ10iy4ukH-pb5Qq5RTkvSi9C60LIWr12q5AjU3zJP7uowK21BtbJ2QfjBY7z55bOBhh4Dw6D53iLh88b0LuKRq2Q_n5G9HLt7zU5MoCMGcZNFxOEXwuxoc_v8ySI9YwQvBs4YxBQlq6MbfhXmn1ontkTYngI3rbYGKjNJGFLO8omGoB_tvXrQRd6r_gCiKFpLndJE_eqs_jwWL3xLa5MFuGSi7-XOtCvQij4NTeMN5yyvKXKWijagl5IL6g0-3zjYq4adaTV5LHxAzVPCqr6x5sITjGNLKMDJLj7rC_yAUSa_l1C0zDvJCdwWzXcyUzme9IxhbiS9O7CGzY1LIqkDy_sm3agEzNVnYPOKEGJ955TqMdKVHvlV0O7TxLME4faw3E57V2nmPdlxk1dkczb7vWNk6H1_BOcpchUIj4CKn2SiLSzpAVJLW8m3UiX5IkmaXkKWn2s237Idoz3Cz-_xAW-VXmyyGEm7sCIQWydP4BGjY5J0doVfapwzgGY-ogNoPikaBLQ4yyWoUYQNF8zsUGFBIUbroF6vADgIZnloHTXGZGrh4fYy2OFOmEsQsfRQ_tUvuyn7We99BaD4yU8HKoE1mxf_lgEnX4ptlGGVRsVBUi6AcpNKjmbYQ2YbaueAD92tjIYvVscqV0nuL-6VJBfk1QIhka_PRJji25x_dWmxnCZrMpTvxcuIhm9KjGJH5EEuqWQP9W2HI-c1Ka5wuhF_RmEQdtiyKiWvhlleeDWOn_p6K1lMWCgGxffwFHAWS0pbXxSTQCw8NCs_pWwBn5QGUOwv3LyW8lo-vlgm6LR29XcOD_7dkH-RnnRL0Tc99WjWfwjERSP5hJ53aOWIFGMIsynUyWxXgIsF4zjLRJ_TQFpxu2GMlVNtiyrk_fpeQkAkTkC-0TdRorjM6WriJDbEkqdEm43Bh7-Bc__P4RZ5pJV_yhyHXI_PAaw6O82bKPlMvd3RDJTnHo_z1RyvcM0fXJ6ZdtAMqERMhyzIVhUbK3UNTRKTIW4Uc67bvBLx8Ve7OfhJaa_vhwg0FPoxOWzfTk-QY8x9ldaBu7Xr7w90Qag0WEPORXOtfE6bClLs8-4EofOV3DXu_llouPG_mVCxQXMGCCt4m7uTfB0ZuY3JixdaEtLD6GTzvq2QAUfXc9rq6XQSdjhFMrAHWRHfmzh5iL5zTTn_fWIN8T0iJyo7Vrzi51p4UtsOmE02n5kPBSu4hCpbS1GHSU7n2Z4ZlL3-jw8-huKYvFii2Uc21DIj6ebZfk3ZH4qN2YT-iTH72PIETw8HNEIJQISPbTtPn87CAqEp6uEVYiAUq8qrgpk2ps82Y0MBueNPw3YZrJbsHh9UsJy9S8zKzX-nfB0DRvzNd-qq9gBzhc7SXoCGQCgMYGMXzGM31FLKa0z6FKubwtbFi0i3kDNoeNl5NIUOI2XWfycNBeg4-63yrV6BKIDgfz--7dNYp44AzJReF2teP4UVThLtCkVkWNziKhzOxc1MwfK8P9_wDlForvyjObEuoSaHJZ5OAhyBVY3YGYmod8ri5dFC4O8GAor2xBBdMdxgao4v8JmGIjVEUnkwEkxb7qdKbwplW1D81ml2s5lkiOd8KdHhxteRqU-4kvFI0kpCq3MisD316JdedFmd8UokKco8myvm-eXgs0cSdC61FlRzzIwk6E9ZppEC2-W24C89Me1o2y61h3BkQpxjqobFy2OIMrDdl-R1wbfD7Jkw6WGgzr2Q5T64hak7HSoaePiodPXIy3h2RY6MPIx_JTmwvedTGHB51W5FDQNelLDbysrwGet2XgxzMK0CIK9R7qxUoUanzEJVUc8DV7mEY7-LyaA-c4ZYFtcKTsJ8uSMfPJ-aEyrkmg_suCixIMy3EVI7xhdcmqSP310SyiqfCbBqy8VrpxbK6B44GgGFoKV5uADarv5kwqQeHJaWTjlWZtYZfRyIba5mwo-4gekpcYWIRcgP9UIG0SlMltba84i_B67XgpxE3vTOdTSsZazngk_lGliFWRqVbKNuy8-MF0ZVU_itljEC2rBj5rembJIw2VmYRzJPIh5SSV69xLD__OnkUMeQ7pkAHBC7X8WZstNex_Byr1bGWoxR2v6OWC0c2NzfvEizZ17aD2i2Grpd8vhwjIULo7XyiymsMrONebIXMd2gjNPsKGR7kde1aNVmOwzUEu4BJerh16RXo7eTPt649a5SyR1ckDOQOEwfBmugQH3_8bff7zGb4nve1niW5mss9H8ow165bP2Pywo_NjH-9ku1m5ChN6HE9NIeQ74BpK7ZuO2J8kX8ChgVnbd0Yap7VwfZg2nuNzT2tKbYspr79Pu0Ua5zcidf49yDUwhl3B6qKcCCn8beZj3srrvxsXjBs5U4Vrw4pKWCfZ7Y-rIuBW_WMY-CMGG6s5LgoFEWICH4HyKKwMxBpPpqm1oasMVxMUqS1XnVpkHFeog6SP69MnkbspIXLYdQzTWeKDuD1bWa39OF-WUzVcnMhXY2a-5_qbcXQoa1Zc6CwyVdma7JvhBuXVk446qDnaseaRYgKl8yZkfTkLZ4KfFYlskvvjZveTU3A8Rqr4EdyFjAbJ8jZRnv94h2UGn9DKFgNFgIb6eH9E5uWxu6elu07msshw3siLlGEaa5CnrOXBxSegfGZGmKrFb_C-ozRaO-AVBjsxdHmMLxH0dKsiOb_6S0dE62i_KlzlFxZLtERqpvur5wb_6NXyHpSaGoMJAMx0q2zi4psJYlwWlFHrX3q53X4feGxH-3-xw3GKokGD_v7CPf-1E1gWKm1wuwOKLbITlQhhCrQNSccPTSTg8CCVhqBhx9XdPms-1Rniw-wxYpfH2YSNPAnOSleiDoM-LFfTr-xivkaDYijNDbxNT6FuFN-vFWD7CI19lA816JDLByYQn4t4int-ysxSyDo-ShMPjfgkBo8QqK8syKz-BG16FCifFb_5rDh_pATETjQOYGGMDFih4l2PXZc4i_YQ2OfxNDvr7R3aVuYL8DDlUvx2yn8fZMAVsRi4cuuA2KbV_iPTVnGdKit23Hy0BMoK0mXfo2EYWN5GhqDuGAaLaAwES9BB25NdUw1k0DMIeC2qcJYOIhFE_95awAaWsvFRP_GRGQegepBWPyJ2IhefFtrIsRg9pqf2O_XkiuHNbfChNxuaCM_dtQ6eBE2M4llur92cNjsJ_l9F9UWoOIFNDEG",
+    "summary": []
+   },
+   {
+    "id": "msg_06fa5459008e3ae2006afd6715c46887d081bbbfd306f36af2",
+    "type": "message",
+    "status": "completed",
+    "content": [
+     {
+      "type": "output_text",
+      "annotations": [
+       {
+        "type": "url_citation",
+        "end_index": 571,
+        "start_index": 444,
+        "title": "21 Best AI Text-to-Video Generators in 2026",
+        "url": "https://www.itechguides.com/best-text-to-video-ai-generators-for-2026-21-tools-compared/?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 782,
+        "start_index": 650,
+        "title": "Best AI Video Generators 2026: Veo, Runway, Kling and Pika Compared",
+        "url": "https://www.itechguides.com/best-ai-video-generators-in-2026-ranked-picks-for-every-workflow/?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 971,
+        "start_index": 864,
+        "title": "Copy of Runway Education Curriculum Packet (December 2025)",
+        "url": "https://runway.com/assets/runway-education-curriculum-packet-dec-2025.pdf?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 1283,
+        "start_index": 1084,
+        "title": "Adobe Firefly for photographers and videomakers in 2026: plans, pricing and what you can use it for",
+        "url": "https://www.digitalcameraworld.com/tech/artificial-intelligence/adobe-firefly-for-photographers-and-videomakers-plans-pricing-and-what-you-can-use-it-for?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 1550,
+        "start_index": 1455,
+        "title": "How to Make an AI-Generated Video (Step by Step) | Howcompass",
+        "url": "https://www.howcompass.com/how-to/How-to-Make-an-AI-Video?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 1959,
+        "start_index": 1827,
+        "title": "Best AI Video Generators 2026: Veo, Runway, Kling and Pika Compared",
+        "url": "https://www.itechguides.com/best-ai-video-generators-in-2026-ranked-picks-for-every-workflow/?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 2442,
+        "start_index": 2357,
+        "title": "How to Make AI Videos: A Beginner Guide for 2026 | Pixelrope",
+        "url": "https://pixelrope.com/blog/how-to-make-ai-videos?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 2798,
+        "start_index": 2701,
+        "title": "Best Text-to-Video Generators in 2026: Researched & Ranked",
+        "url": "https://www.itechguides.com/best/text-to-video-generators/?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 3192,
+        "start_index": 3055,
+        "title": "AI Video Generation Workflow: How to Make and Finish Videos in 2026",
+        "url": "https://www.itechguides.com/ai-video-generation-in-2026-how-to-build-a-practical-content-workflow/?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 3507,
+        "start_index": 3412,
+        "title": "How to Make an AI-Generated Video (Step by Step) | Howcompass",
+        "url": "https://www.howcompass.com/how-to/How-to-Make-an-AI-Video?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 3836,
+        "start_index": 3699,
+        "title": "AI Video Generation Workflow: How to Make and Finish Videos in 2026",
+        "url": "https://www.itechguides.com/ai-video-generation-in-2026-how-to-build-a-practical-content-workflow/?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 4082,
+        "start_index": 3950,
+        "title": "Best AI Video Generators 2026: Veo, Runway, Kling and Pika Compared",
+        "url": "https://www.itechguides.com/best-ai-video-generators-in-2026-ranked-picks-for-every-workflow/?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 4264,
+        "start_index": 4157,
+        "title": "Copy of Runway Education Curriculum Packet (December 2025)",
+        "url": "https://runway.com/assets/runway-education-curriculum-packet-dec-2025.pdf?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 4441,
+        "start_index": 4334,
+        "title": "Copy of Runway Education Curriculum Packet (December 2025)",
+        "url": "https://runway.com/assets/runway-education-curriculum-packet-dec-2025.pdf?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 4661,
+        "start_index": 4534,
+        "title": "21 Best AI Text-to-Video Generators in 2026",
+        "url": "https://www.itechguides.com/best-text-to-video-ai-generators-for-2026-21-tools-compared/?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 5035,
+        "start_index": 4950,
+        "title": "How to Make AI Videos: A Beginner Guide for 2026 | Pixelrope",
+        "url": "https://pixelrope.com/blog/how-to-make-ai-videos?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 5624,
+        "start_index": 5425,
+        "title": "Adobe Firefly for photographers and videomakers in 2026: plans, pricing and what you can use it for",
+        "url": "https://www.digitalcameraworld.com/tech/artificial-intelligence/adobe-firefly-for-photographers-and-videomakers-plans-pricing-and-what-you-can-use-it-for?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 6025,
+        "start_index": 5930,
+        "title": "How to Make an AI-Generated Video (Step by Step) | Howcompass",
+        "url": "https://www.howcompass.com/how-to/How-to-Make-an-AI-Video?utm_source=openai"
+       }
+      ],
+      "logprobs": [],
+      "text": "I'll give a compact, practical workflow you can follow plus tool suggestions and prompt tips. (If you want, tell me the video type you want — e.g., short social clip, talking-head/virtual presenter, product explainer, or cinematic scene — and I’ll make a customized step-by-step for that.)\n\nQuick workflow (6–8 steps)\n1. Pick the method (what your AI will generate). Common options:\n   - Text-to-video (generate footage from a written prompt). ([itechguides.com](https://www.itechguides.com/best-text-to-video-ai-generators-for-2026-21-tools-compared/?utm_source=openai))  \n   - Image-to-video / motion-from-image (add movement to images or stills). ([itechguides.com](https://www.itechguides.com/best-ai-video-generators-in-2026-ranked-picks-for-every-workflow/?utm_source=openai))  \n   - Talking-head / avatar (AI-generated presenter who lip-syncs to a script). ([runway.com](https://runway.com/assets/runway-education-curriculum-packet-dec-2025.pdf?utm_source=openai))  \n   - Hybrid: use AI for assets (backgrounds/characters) then edit in a conventional NLE (Premiere/Final Cut). ([digitalcameraworld.com](https://www.digitalcameraworld.com/tech/artificial-intelligence/adobe-firefly-for-photographers-and-videomakers-plans-pricing-and-what-you-can-use-it-for?utm_source=openai))\n\n2. Write a short script + storyboard\n   - Break the script into shots (shot, duration, camera angle, what should be visible). This makes prompts and editing predictable. ([howcompass.com](https://www.howcompass.com/how-to/How-to-Make-an-AI-Video?utm_source=openai))\n\n3. Choose tools/platform(s)\n   - For fully automated short clips: Google Veo / Flow, Runway, Kling, Sora / OpenAI-style labs, HeyGen / Synthesia for avatars, and commercial editors that include Firefly/video features. Pick by use-case (realism vs. speed vs. talking avatar). ([itechguides.com](https://www.itechguides.com/best-ai-video-generators-in-2026-ranked-picks-for-every-workflow/?utm_source=openai))\n\n4. Write prompts and generate\n   - Write a “camera-style” prompt: describe the scene like a director (time of day, camera lens, shot type, lighting, subject action). Start short, iterate: change framing, motion, or style words. Example template: “Cinematic wide shot, golden-hour, 35mm lens, slow dolly-in, a young woman walking across a cobblestone market, warm color grading, realistic — 12s.” ([pixelrope.com](https://pixelrope.com/blog/how-to-make-ai-videos?utm_source=openai))\n\n5. Add audio (voice, SFX, music) and lip-sync if needed\n   - Use TTS services (e.g., ElevenLabs or built-in platform voices) or upload human voice. For avatar talking-heads, the platform often includes lip-sync. Balance levels, add ambient sound and music. ([itechguides.com](https://www.itechguides.com/best/text-to-video-generators/?utm_source=openai))\n\n6. Edit and polish\n   - Import generated clips into an editor: cut, color-grade, stabilize, match pacing, add captions/subtitles (important for social). Many creators use a small iterative loop: generate → review → refine prompt → regenerate a few clips. ([itechguides.com](https://www.itechguides.com/ai-video-generation-in-2026-how-to-build-a-practical-content-workflow/?utm_source=openai))\n\n7. Export and disclosure\n   - Export at the right resolution/aspect ratio for your platform (e.g., 9:16 for vertical shorts). If required or ethical, disclose AI-generated content (some platforms/policies require it). ([howcompass.com](https://www.howcompass.com/how-to/How-to-Make-an-AI-Video?utm_source=openai))\n\n8. Iterate and keep prompt records\n   - Save prompts, seeds, and settings so you can reproduce or tweak results later. Treat AI generation as a production pipeline, not a single-shot trick. ([itechguides.com](https://www.itechguides.com/ai-video-generation-in-2026-how-to-build-a-practical-content-workflow/?utm_source=openai))\n\nTool-by-use-case (short)\n- Realistic cinematic clips: Google Veo / Flow (good balance of image + native audio). ([itechguides.com](https://www.itechguides.com/best-ai-video-generators-in-2026-ranked-picks-for-every-workflow/?utm_source=openai))  \n- Creative/collage/fast prototyping: Runway (workflow + editing nodes). ([runway.com](https://runway.com/assets/runway-education-curriculum-packet-dec-2025.pdf?utm_source=openai))  \n- Talking avatars / corporate explainers: Synthesia, HeyGen, D-ID. ([runway.com](https://runway.com/assets/runway-education-curriculum-packet-dec-2025.pdf?utm_source=openai))  \n- Fast social clips / text→video templates: many new services (compare features/pricing). ([itechguides.com](https://www.itechguides.com/best-text-to-video-ai-generators-for-2026-21-tools-compared/?utm_source=openai))\n\nPrompt tips (practical)\n- Think “what a camera would record”: lens (35mm, wide), shot (close-up, wide), movement (dolly, pan), lighting (golden-hour, harsh backlight), mood (somber, energetic), style reference (like “in the style of [cinematographer/film]” but be mindful of copyright). ([pixelrope.com](https://pixelrope.com/blog/how-to-make-ai-videos?utm_source=openai))  \n- Start short, then add or change single attributes so you can tell which change produced which effect. Save each iteration.\n\nTechnical settings\n- Target FPS: 24–30 for cinematic/smooth motion; higher if you plan slow motion.  \n- Resolution/aspect: match platform (1920×1080 for landscape, 1080×1920 for vertical shorts). Many services charge by second/resolution—check credits/pricing. ([digitalcameraworld.com](https://www.digitalcameraworld.com/tech/artificial-intelligence/adobe-firefly-for-photographers-and-videomakers-plans-pricing-and-what-you-can-use-it-for?utm_source=openai))\n\nEthics, rights and safety (must-know)\n- Verify you have rights to any reference media, music, or likenesses. Don’t impersonate private individuals or create nonconsensual deepfakes. Platforms and jurisdictions vary—follow platform rules and disclose AI generation when required or ethically appropriate. ([howcompass.com](https://www.howcompass.com/how-to/How-to-Make-an-AI-Video?utm_source=openai))\n\nIf you want, I can:\n- Draft a script and shot list from a short idea you give me.  \n- Build/adjust a text prompt tailored to one of the platforms above.  \n- Recommend 1–2 specific tools and pricing tiers based on whether you want free trials, high realism, or fast social-ready output.\n\nWhich kind of AI video do you want to make (length, style, talking avatar vs. cinematic footage vs. product demo)?"
+     }
+    ],
+    "role": "assistant"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "in_memory",
+  "reasoning": {
+   "context": "current_turn",
+   "effort": "medium",
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "store": true,
+  "temperature": 1.0,
+  "text": {
+   "format": {
+    "type": "text"
+   },
+   "verbosity": "medium"
+  },
+  "tool_choice": "required",
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "total_tokens": 0
+   },
+   "web_search": {
+    "num_requests": 1
+   }
+  },
+  "tools": [
+   {
+    "type": "web_search",
+    "return_token_budget": "default",
+    "search_content_types": [
+     "text"
+    ],
+    "search_context_size": "medium",
+    "user_location": {
+     "type": "approximate",
+     "city": null,
+     "country": "US",
+     "region": null,
+     "timezone": null
+    }
+   }
+  ],
+  "top_logprobs": 0,
+  "top_p": 1.0,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 9028,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    },
+    "cached_tokens": 3456
+   },
+   "output_tokens": 2315,
+   "output_tokens_details": {
+    "reasoning_tokens": 960
+   },
+   "total_tokens": 11343
+  },
+  "user": null,
+  "metadata": {}
+ }
+}

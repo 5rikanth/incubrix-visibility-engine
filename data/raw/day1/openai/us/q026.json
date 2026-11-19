@@ -1,0 +1,280 @@
+{
+ "meta": {
+  "run_id": "day1",
+  "question_id": "q026",
+  "engine": "openai",
+  "market": "us",
+  "question": "Is there an AI that can edit my video?",
+  "checked_at": "2026-11-18T08:50:38+00:00",
+  "prompt": "Is there an AI that can edit my video?",
+  "location_setting": "user_location.country=US, tool_choice=required",
+  "model": "gpt-5-mini-2025-08-07"
+ },
+ "normalised": {
+  "location_setting": "user_location.country=US, tool_choice=required",
+  "model": "gpt-5-mini-2025-08-07",
+  "answer_text": "Short answer: Yes — there are several AI tools that can (partially or fully) edit video for you, and which one is best depends on what kind of edit you want (trim + captions, remove filler, change backgrounds, generate new footage, create an AI presenter, repurpose long clips for social, etc.). ([buffer.com](https://buffer.com/resources/ai-video-tools/?utm_source=openai))\n\nWhich tool for which job (quick guide)\n- Transcript-based cutting, remove filler words, overdub/voice‑fixes, easy repurposing of talking‑head videos — Descript. It lets you edit video by editing the transcript, remove filler words, repair audio (Studio Sound), and overdub voices. ([descript.com](https://www.descript.com/features?utm_source=openai))  \n- Generative and pixel‑level edits (remove or replace objects, expand a scene, change time of day, generate or extend footage from prompts) — Runway (Edit Studio / Gen models). Good for creative, generative edits beyond simple cutting. ([runway.com](https://runway.com/product/ai-video-generator?utm_source=openai))  \n- Professional NLEs adding AI features (generate media from text, search footage, generative extend, audio tools) — Adobe Premiere Pro now includes generative AI tools integrated into the timeline. Use this if you want full Premiere workflow with AI assists. ([helpx.adobe.com](https://helpx.adobe.com/premiere/desktop/edit-projects/edit-with-generative-ai/generative-media-tool-overview.html?utm_source=openai))  \n- Quick short‑form/social repurposing (auto‑clips, captions, vertical crops) — there are dedicated services that automate repurposing and social edits (many modern AI editors focus on this). If you want to turn long videos into short, captioned clips quickly, tools like OpusClip / CapCut/others are common choices (see comparison lists). ([itechguides.com](https://www.itechguides.com/best/ai-video-editing-software/?utm_source=openai))\n\nNotes you should consider\n- Cloud vs local: most of these run in the cloud — you upload footage to their servers. If privacy or sensitive content is a concern, check each vendor’s data/retention policy before uploading. ([runway.com](https://runway.com/product/ai-video-generator?utm_source=openai))  \n- Cost and limits: many tools have free tiers but limit export quality, watermarks, or usage credits. Check pricing for the features you need. ([runway.com](https://runway.com/product/ai-video-generator?utm_source=openai))  \n- Quality & control: AI can automate many tasks (cuts, captions, object removal), but for fine artistic control you may still need to tweak the results manually.\n\nIf you want, tell me:\n- What exact edits do you want (trim, remove pauses, background replacement, create b‑roll, generate scenes from text, add captions, make an AI presenter, etc.)  \n- Where you want to work (phone, web app, desktop like Premiere), and your budget (free only / <$20/mo / professional).  \n\nI’ll recommend 1–2 specific tools and give a short step‑by‑step for doing that edit (or a workflow to get the best result).",
+  "citations": [
+   {
+    "url": "https://buffer.com/resources/ai-video-tools/?utm_source=openai",
+    "title": "The 11 Best AI Video Editors in 2026, Tried and Tested",
+    "domain": "buffer.com"
+   },
+   {
+    "url": "https://www.descript.com/features?utm_source=openai",
+    "title": "Descript Features: Record, Edit, Refine, Share, Multiply",
+    "domain": "descript.com"
+   },
+   {
+    "url": "https://runway.com/product/ai-video-generator?utm_source=openai",
+    "title": "AI Video Generator | Runway",
+    "domain": "runway.com"
+   },
+   {
+    "url": "https://helpx.adobe.com/premiere/desktop/edit-projects/edit-with-generative-ai/generative-media-tool-overview.html?utm_source=openai",
+    "title": "Generative Media Tool in Premiere",
+    "domain": "helpx.adobe.com"
+   },
+   {
+    "url": "https://www.itechguides.com/best/ai-video-editing-software/?utm_source=openai",
+    "title": "Best AI Video Editing Software in 2026: Researched & Ranked",
+    "domain": "itechguides.com"
+   }
+  ],
+  "web_search_used": true
+ },
+ "score": {
+  "mentioned": false,
+  "cited": false,
+  "google_position": null,
+  "first_mention_rank": null,
+  "competitors": [
+   "Adobe Premiere",
+   "Buffer",
+   "CapCut",
+   "Descript",
+   "OpusClip"
+  ],
+  "competitors_in_order": [
+   "Buffer",
+   "Descript",
+   "Adobe Premiere",
+   "OpusClip",
+   "CapCut"
+  ],
+  "competitor_domains": [
+   "Adobe Premiere",
+   "Buffer",
+   "Descript"
+  ],
+  "cited_domains": [
+   "buffer.com",
+   "descript.com",
+   "helpx.adobe.com",
+   "itechguides.com",
+   "runway.com"
+  ],
+  "answer_box_present": false,
+  "answer_box_domain": null,
+  "aio_present": false,
+  "aio_source_domains": [],
+  "score": 0
+ },
+ "response": {
+  "id": "resp_0ac32af4a8424037006afd66df911887d0b3a1d829f9ed0ae7",
+  "object": "response",
+  "created_at": 1794991839,
+  "status": "completed",
+  "access_programs": null,
+  "background": false,
+  "billing": {
+   "payer": "developer"
+  },
+  "completed_at": 1794991864,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "image": {
+   "context_compression": "disabled"
+  },
+  "incomplete_details": null,
+  "input_transformations": [],
+  "instructions": null,
+  "max_output_tokens": null,
+  "max_tool_calls": null,
+  "model": "gpt-5-mini-2025-08-07",
+  "moderation": null,
+  "output": [
+   {
+    "id": "rs_0ac32af4a8424037006afd66e08b5087d0bcfb524c76a65fa0",
+    "type": "reasoning",
+    "content": [],
+    "encrypted_content": "gAAAAABq_Wb5dFMrlcvJ6iIZMWjACzb8kwZT3uSpTAjGJu-4Xi1yWMEmZ0CfSiRKauniIg8e15omhtdjFYnJoz6teTUZ80guUS_fe8ZwD0y69Sata5EZ5gqtOJyQgGjJpFsdPgILRfzmyuUsn7zBxQ5-UdwG9U6a1Zk7pmHSHloS0uDlRADMmNcuEZ3uAM_0ogNM4GCcpOoXmv34mnd9LTnO25JTtKc4UUI9SR_XkomkjcRN0UXQhp3PIz7DHLZX3rZXdtkd_WwpZSbERJe4SYceFZEfgBnpffpoZEODO470eZlOD_SapHYxEuX1Ba8WrSBIMLba8g9q4JIYOYPT0KiFNk8uXDdtGZ_6raRAVV-s9yoLhfDNLmR1DltsJe9EEyqFyJhA0jmbyIFIWjLJVbTPsaigmX29J029SeTEL9DCS8L0ZyFfxvdlU-ks16c4iiGgEXjAtwWFS5wlH4vWmv1f_Fj8MSUxSzgOBAYKCj9Zx7MDM5KkZNOsPsErnv13KCgwrZc8_1PaGw2H9WFl8Rv2vtGSbrZBogl5TUiEKV_bmK3TiCctIMRSzcglWR-3DEWMNfJI6AHPLRSN9WmgLkG_GdCpEfpuO8AlZRivxqybKhvt4fDkVoZGwjFpkbLe7qedBR9lpE4Da-pGxyE39y_VNJJFqSrN3AB3po665r8-Tl3w-NWzEUAa0lry07pnqU05ylxeyFc_GRQXD-rsQfyok6p62tdIsKtPR0H1e4Q3n8sny1azScrDUgQpVtIgIyUxKjA8bUkv3IYUOO7Bj3tIqOQiR5P1uV_Qm9bR7VfzLiSMyMe5DThAvoJQhiuXTwQ6GP6YjNBTTPKHN3ddxoJGnArJyjnuru4ZtllfAugDHJ6f-bAxUnOZbewGKR2rV6LCV6180WMKSBK_Zd08-P_b5-N1S7mLLY4zcVpPCqs0fOFIgwBa6jKxmA3DLrvo5BT9UYvYuZ-gOpixM7CWzW5e9anulUt13EAHb2OdhSMcjRAi1MQu5ZeT5RTOGTa-y89psOOOkWIwtiX7XJx1Uc1NA4giA-ZtzOpXYFus84OGyck9TTi8OKvpi86u0fdZHMsTyBxGkDwyR7QE4zf48et8-uV764o46IWRzvc2DWBn-w_lhwTF4KGsFGpv3nqi6YF_Uz3VH1ssLntexziM-ZWYizU06FdbiOu_rRsB2idX3v1LgrbFIkjhsQfA6cwp3clvnXnZ3230b3QeXOZmsgWjAWK9vU427ZcbBzBRbkyMOuKX653KuOzDAOYzMGMKHD88ZyA5PFhIRimyY3EgedJKf9XY73M3ksvIAW-Zp7B-_c-WZX-Ljye1EZtY9B0QmfNGf_FPmZeSW-PnVTE0IP3Rr4vYqKs-as0HmXSl6uUYZzZjGaYJ_wTDrbZsjI3l9lTfk4bsfrgf8_CkLFyBG8pshqWj6iYJn0vESB1SvnuqahXJobatauDSAI6c9zbx9J0tPWhTkODMZzZip1QgAglTmszhM0oxbggO_zLXPFqr9-u4HKNMMNK5_mcwpr7s-TctxJ6tdFdyPLuj8U36OTI_65x4hmlPJXXmH_27aoLBKvLyaYByrX9L111UjbFUrbK5K0Fc1DoQc7QRXCpBuyVbPiLnRNwlH19U9yIPepf-8_F8g4X65vLu2f0DiNEFb0JQ5CQ5vvTpzqMwxSxGKrQp3Q74CzkMXi-7R9VXyJjo-Q5_Iyhbk1Gtlxy3ZSY9VC7RdTyE78k7WDLzUc3RfBoW66XULobOT6MJvs8AvQ2oieDfSr20BsCQc3gYVktYJS_1cZTJYCrmY7OtGAdBQrhNfbz4vKc1ORAyjZAc4oifnDaEQzqerER7hmtakmSbmiUNon-3-lRbamc7VVVy7lcxru91NCZmYrqHVuqqsa6hGI9jcFQWXjTAAbA48JOvKR3JKtAMluYnaIyunQI-v0zDKzQotaR3vBpQ_psdBoweJW--gaOZMcEiHqDIYOtiW_e-uCnoUlT2AvrR0qrl6nonjSTODXIto2bO6CA6vd6hZQX88-gSXkoOfQtcBSxr9OU-BE3upsSKC2FO52R8quP5z3cq8_6RZ0kzBwJwaHbnP2HpkL8Ufj7gb6uDcb8y9gWqRtFt042LPDgLyD7wEYwoIzrwu3vnFXR52-JXDSlNeslxA_3HX3lhrfkWfjuPGduoSt5FSH3IHuoj1CRfFY3Pj4f4_NYXwdBjQqicXYm51D8D1VD1YkgSMULyAMYHIU03yZcVFfoycrN_jv-ysqHocpKf-A8c3-q91rotbyo4_N6aEBaopsNKBJEIQH7RbmOi1WOQjaSayqCt2HGqGNdbu9-sscWnCmE22dBNCoJiGNSyYsMQ9JDQIQKbczzwEf1e-7Dw75LGcNz7sO46YrIZyv6cdGxVi2jvM5X8hYHzv5cq8LcBye_K6s0n11DWKT-Tbr3apoqNtVHisvfN284nucjKz5QSvdXixFssakyZWUqiymiaD3AxvgJunvt7I9JKN33oN9yJbpociAhilDRpZecR4-iQw84xagFGWu79xuwV2j-jf9OK4sE-h3uz0sCn2RKEDASlPyhkptKGGgnB1Emi121A9G3kHCimfSk9Gdkna_hKQQyYOqUy3MvgoJ0_CNfyXgUIIWHTaELH6CY-0gq9ZLf1NkhZ7yxXEQTbjmMJ46BJ0DVUT7WO5T3Y0boI2IrYxxtyhIyV0FMeP81Ur5AkW_sotyNHpC1oEYKxGx9hwdwSsyy5l1lrVGZnvHUfOe7cEgyE9lWIWV_imwt9mge3w9uRzJWijhrk0RF37XN68k0jHBZvYPkcu2OJxFAerNKjkU4qbm0DWsaG4tr0eyTqNvXM0ymtXu6atTvkbsUcWjX_19weLp7rxm02PgO_Yc0NjYvGBF13E-Rs16IIUgLKm1C9alyymlo9WeAnj7eSrnqlamOInYa1X80hxwdAdn7kl0lYWnJG_qf33J_N8ahulTZvdOx2Nla-rcrM99Mut9a6E64kf31AageDJ8RkIhkhzCkSc49Li7vf0TuzBZ12srevHMX7lAFbGWwhgwpBYvM2wDkpsU3Ek6VlmG_grozHfZ6xtGLUw1fx0fZQ9KvMlFAd4PK4hmxKiZmdqzw1P2P9PiD3SGMRZX-5Z9TdUju45883rvrfp16-HgzCoz6omRKxXuZI7smweqr15JFZljtOLLuBWUjFFNTBmW_QY1bjI1HaMilk9abIr-0tna0kYerJCCzy5wrxJz5OMmr9uCF3O7FmyyHSkH402L0R9IBa4M3M9xq8DqXRf7P8sNkfOHo2HhLnnEVE8Xsk_tDVujlK_vmUKOaGOA-J3fjSPUPcsGJdwNwGmhNv6oM0-_JYwXsKuJDe9PJnwSePH0EpRsvH99j2HAdNMCwwShpTgS8A3GSuOjaOM3ThZcGCU5TxzXa9Uz0og3t_BIfVuFjZYzvu9bCnOfBkrBgKE0MMuAHbwDHkP82An9FwTviPnAbKGeg3kZtMxH44vvtwLFUZgw3ubpEmL9QAamWZ6VVlbxMUotOIya2XGf29M8RXdNlbOISHykufdspdNZy4n1cOEI2Nv7dFNSmeiTUCzAVJzQQLCgswMcGwdbB6uQUDw0VpJ9G76R9RI7RDmQJB6O8aX6LNVcL2WG4uY67fAFXQi0s1LXQStGKSVu7z_QYwrjUtfb71frnKaAvlxNE3ozz7CWAY6jrTjpSdqmZ61ehI1k2tapnt8dIQ5FGDd2M_1SFoxYiOVG2VG3eSf_3492HqmmzNC1eiAdSVc-ykndVvcyDPMy4qxaP2IuuiBTD_ERWOJEbD7jJWCMHV-chnjfwO9YV6J5I5E0jDAg0lk-E4sjRmY5U2puVlSBuL6gDhqDpsW6d5AIHXrZSWB5KyR1iwVnYb-GSLHgRwXobeMeE1AjVLmppjZ7tGoiaTDHHOzGCGUYDQSCFWz3fPnKfSbZrHSyApxr71igBaC2iyLs9rjnj7XI4JXEo8R1C7AbQfQaEeZ6Tws95E31bLYNO6Q_yJBHW9DmuYDE0NUWmOngecry5IudQ4N00aLt_me44Fi5Tke5ipc7PMbmlLhm5vOExXDpBkUQ9y-3wdcBsPTjIWso05ze5huPJ6uQOXiH3grqQaC7U-S-EE8ZtcwqqtcRmRg9lOC5F1cNdxDWfiLgRLxwDe84FuNdwd38olMy6UO-ng3x1mklppA7aKeFto8H8V_t1qQn1SGNhWV8m8SagTaVxtv0YOU2rsqzlVR3KYGSJANJS1y63VYdQeAd7fxdYYCJ5yi4EPKxgUF4bf4GpMwqfxZdXU_ha8q-AMpEKtjeft8iRnOU43OB0qHkBCdlZMdrHERsabeEyMe8Z2CT0AEVvGIEOH3MAo4t2TY7Ff-2CuQ8ob9j5zsjTygz88SvFxvdR0tWBOATBUgpx5y003Fg2xADrW-Cd60yKxOpoH6zSYlTmcIM6upins0fXsmTDywAH16NNqVj621p65FKmZaodMdHda2oN17OTQQ2yVJMkGE4ULxQetaMou1H-QxdD6IrzwY86DT3YiiWECa1SNHKvgc6tLznjgBKD9uWgxQx7DorATj5jJA82WVEwvZpH223pa52bqBcCuVR8lxEVxbNKFeQb-lnXmkMvyIYHhJOT3S9zuw-13aPOlcsewc-e57afQ8mKYVOb5H5BXVdO8FWSVIWxMZiv2sYrLi-ej8s96G1UonBvxtRbRz-l1S-GnTnRRw1oQ-qL5v2VBdZFxjv5fHX6pYyIy44OR2q7KRtkDkVkEsA44V7El299_ASuwTHJBluvEaXFKczSvoW96woWUv8AFdlN7F-nkFqpQuzKL6Lq9FsBipAMOoxSKRpo3IZJZNtihl5T_D4vySb_OOVovpJbCvt0QV8fC1tVvlPzcMO6QuLGN5krdauO6-LVdpoHGdtJSFLOcYx1GRvrDFNPPeMWafUlk8Eaa4aOhvPx_96d3R2nCChlcp4j0MlBT-AfSScG2xUfWYRqV7Qb8I6JOIRXN-qVfa3j-K5p8Zv1sD9mFY7Q71nfFEdpYn1f3oRunbYml1m1j2BoBO-FmQEpkZNHrb6vJ2-p0f7mMPJuh41ZwMzrDsTT4Z13NyHiQI_UZ6OuuE5Kq_bOn7u_Y7EFrig2VtEaDWulErnOvQKbB07ycBXxdL5EeN9aKMl172zleL7htxydDAmzvcGl6vmgN0ygUtMcmHuqxcvEgPDZKo_Xb7_wQgbFXAqqwBkPDLanaM6bPYkJUTs3crv6GNL7lkBkvsWwbgJlbH-cC5FCMY1XdVS1e12-B1vAxhcOB7doLpk3nhWMnw1XPHU9TNFa0XtLn3nw_wOUz1SyLXtZBvz6isYsSGQJxxEcurL0ax2Q4S_RsDaUJuF3K3qRTDUum8NrU7WqeRSdvc2TryNrBJ6OOLt_OFJtnudbqZ5lk--Kqs3Jer_HVu2-mgG4-aQHBa0IlTM_FbOBi9a2uFKQ0lKp6lnsmsCmPoOuDiuHs2fetIr8UBCsIQ6bXXSldyt30iY1pNkbSxOnnvTcM7lZLjgVAcLf2AMhMrrhg9LyjPQayaDeBbp9-zTamQr9mAquBkEuqc8ZSNLetkAk6cJaBwRptsXsHeV3IB2nByz0zz4MMY5Dbq2-Mvo90Jh6QeAUZbX6GcSfP4SJS_U4EVu0VsN8iLvc8WCEpErQIyilzO-jZoHsUaE_YIz5ZdNAQChc72IP35LutnJ8-D7LYUp3zpPm1bQV8WlqvgpRUnF_HpzEJ_YR-N6fDFaUVZSnULTRPysUsEuKxpqCWhgTfwFEi61mCSXgOpGnebQGtNAe67eulshKj90Lq5JC8gs6hEhudbGn1QGPOs_C_ouDJx2k1Hi7uEq22jKK23y5pcvtShf2vL8azDD9v5TDM2UkybO-V4-UpQvz7hDtqWR1oXndt2hJ_DwjvfsqPVTa_Cbf1RYlOXaVWADPaQv2o71hD245ug1BVie4NCEmmb75H0WYbwyxjVhWQBeFDA5LYYx9mbvE332RGCuq33-Np-Q7o7eToZPjSHG-rtsnwIWgn0VXJt2ruQXkwDQNlj4mf16X8KHvHQN8H62iX99UOrRxycbEEyXmmTR9NxcX3SuOl9WgDuFe0Lf3u0XsJPtAP-7Pu5KYn6Y22KX163kBYORzssWZLmVU0EYMaOvt1zjhE3xGURWdxkCouwBM7L4039F-3TCQVCN5w5-VmhUtQOcJEE4BIHTg-L2Sz_BxHSaF-Dv3f1iWjbH6rkyMxHqO_pM5EqfXfRHgnjhalvCljVML3TPL_1t2rTydRBl9i7tI0ZaGPukBaX3otyGkuG2sE4t-Kq3joOfTMfQGm8Hsg2cniCL56NRgqN4xQcMiaNQagw_aw0snmY2PTatfNpoY4WcuRcz82qBKyHdxg7eE1dyi3R3OwOlSYIVtCpovX9P5wJpFOD3g1vSBhv9JmDFaihU572ThLBL5YTKD2Q4XAWLTZDNJD1JlM1c8sU4sw5novVm3wtw1wI1sVrf2Ej6E-7UwOBYV99dbqn1SIYCpuVsqauT0VBwTqKa7UMfC9C8yKfzMyz1jrYO2FK3xZShRWpqMIQXyraqNfNZwNrUAuC1syDy3UHyZVZ0dbvTbdTiQBq4Ynls47xAO7FajPfGbORb6BPrPB4Vvd9ikLyf-3N_O29TypBODnuP4xQjNmgpklY2q7hqZ3Fz0EgelDrLawgGexN5ZlBNmEAtl_xzKOraAT05HUo4BYsykUdb7J4UHEOKqinTcOkCqomrablWOLghXWV2GHKsNzRysaS9whAMFrVK51hcueAKTl4P0cltqst5xov7VIZMH6vh-N0mMk_gIpLqjTbsN3qV9TocWaWqKU49pG0cMlimYYOAK9HHDIoxt4ctw6pp_jMOVhmMggWYPlC0nlFbILGmf7YdIW5LCWc8JG5qcYRZtgJg9oZY2GA9tufXF9xu8pWH971HzsyCpzEwggL-OKHNYYH-MxQG_XZIkfpNFLddf35clGu1WSsMUOtPsC7cPDPU_lqiqsDD8RcCpemI1BUTFWk2tfFR-sP221PhahhOuoRcC1XsAj28DXo_xBzuTKNdSqNoBBacEumkSQmv2s0RLcsA5xU1SylCfrYc9FfchjiXsArMH7bo7FBCFxWV5DzKr0KqmrJaO9CvVwMR2MFgYZ-85vd7RQ2TpNAQ_wPEc6Rw9pRkwGqKtxGnMa3Ham7IhW3CSoPCZfcsTABq_ESi9WahSeZLlwUELcqT4-ukKxuDguKUVcQMqlTkfGavAyW-ONU1_cK6oZnGqQHyL_nZytBCJLldLANKA9ZeGyHI7SANfhrdNIcROgX9elK3HBj-TZJPdEbbsB3Nlc2hTGQqWJ7HFs3PF4_utXjCJc9XDtz9UNMMsKLjfHZH1xrwby3k2N3iAbVYHVMsRBJNmt2uqNd6QUs2keFvO9vVHhZ1WrZ2YC0Fb18-3ukzAlesNPEcNLm6JxHBn09C8X_tg-549W1i8wTvbR4K1Hip_Hgnz52iOCa2hQO6kr2r3mpBJccnVrWLdVZTHf9lNmHyM6SIKo2YWJ-O7cdTWBqotkxdWZ1-GmxSrweYBrei5Zw6k6XGt9fV3OPVMH51ykqEdbx5zZOWYg2aUyBXCyMfrd4GGpXHyFAjmXXynW4jVatIcPAMbkJxULPl3_GNn1QCHXHCtesv0quShWFW2e41myDP-fE1KMxJSPZGdc-t03Jki8kmoBBhKsRsX_odxbE1Tp0_JUYAEHRcLVhfIUMpSAV1liuLd5_aRDDlt7imjwlo8BZuuF07CPzvihB_V59YvLlVqm31-GTEHwjRqdY6cxF2xN8Xse7K-HGQ46FKPbewNkCOCCSWG9q9frG4FzAewybDXSKZu5yn0nccrmlkIy0KQcjtwFmm2ra_tIChsfvOvZIUE-0yIVjYwVxVtKqFfWeoshM_ZsWMxbRaB7lvh8DK_rv9xYWhsNzJnLyTveuaUL15oNel397KY0Dug8FPmAtQzFXSAGTZcuPLehLeUNmQTiE3WKmdOreTl6ImK8IbvYWyo22sIDdNZkwhvvGhYHnlFAiQpN0WHTNYoyq0ToaWA6CQScMvOCkuOFI-AKOiOXf8Du-dhjUDulA-wAu-eKkLRiF_1Uc8AJM88cEVvkg6VaQjE_u9Ox7AijyUs8PLA9dsFOyPSqvrz82c8ZgL7U_GL1DfPDs70jVijQGzMUNL1oP-FJkVaeMu7AY2J7W-xIclnRl4qyZYVCdjTOjZguhvtmjUHX07GFXmt-1a44eKnLflr-I1W5sJ4uuOcT9M3T13GKIDI-NPex1gU7B8iqW5ive3obZjlj0ieyCCIGcj23O9v5MKbDpL-rorzDFdX1cWS9djmAT1JB11LgKvHf-peasYoXumT27xTXVb4i0Be1sBuKmzIaPHqHuR8ZhosO07_a4npGmGcHWpNwRm5efo2rWEw5OnmD5wJeE_ai1rWzfiriAT1a7EDFAT2WMzki9PTkwITHRtJjTkJzuaujEJVr1_MPe0G9vSpWd1mF3szVoDUaZRrjdWRszP1iReYvS1ZKiV348aKpJOw2KB6QJI7Esv5s7r8ZAJG-GInNlll945t9_NC_w-vjuykDxiPKlovL-wZHf_wAjzM7ZsLvbfCfrC1j4KdEEdKu5QYZf7Eb8FFC-u_9HSIfC7FecndUn_uhVRpgU-nVScU0Kk4qXAsaPx3t3gPhpbQ9bJpO1Qh2ahrPqQeeW47c5jrJ7dc2otRfZiPlR3RApf-0Bv3E9z3ODKpSXYY0ZIVBfBaf3S807Tl-4hpU32O_oQH6EHotRKrmB0IdGDWC4Tqrg-Kb0EfzCU8vvBE_C1YNOVgd29F6_bksAAYJ-YibX45h63jpxU7bLPyL4v13-RZEklG1_k3RoZ_g70ekAYPmICXDiu2_ukmjEO6TF-k0lxs6o2sPzQn01TksdTfmuiI8kcj8Ji9ArEfyRnL__PAXfhBvaaTis7U42ga7RjhBSfTLciB84TonzGjus7Lkl2B1JqW0SgX3UjyrRyinWWvKlHF506s8ZJu0Pcdp2T_Cufo5y4CK4C0OsP2JStQdS7wOH22IBPSG48lH2HrqMZybFgjMXXgnxbu_n5Kd0zv2A8M1ylSs9cMSARhJxYIvnKcMiRDERHvbTOQr_AOKNr6GcyasLcnaVsZoBW0IxZxbbABLHldwsHTrZ-LqNUN47cogemOrqLCWX7vtmux4jR9V5vybNgLhHe3AjVW9jPvncFxK0lbtttveXhCPc61mN8mHyFCvRboQgAy8Qz9OZWzZQXQojfN-8C2Vc46c5oNFeRL3yzbgqtIRM4Fmo0YvAaV5TlIWTp_BQj0dmaFPczZ9y7d9n5QUYalH831laArUyacUKUR7cMWs-CcgMKbhXOpfjnSCs-hH2p1xbeSgVDvyXHcBedSFvFYQErllOcxFCiVAC-nmswpb5WyVjX1CGLwlndHsY-8VA_jTl0boeYlfxT8NkGjnKVcGgi0qHyMAm7PKF9jYcS6SepF2seAy-BLHqlEqwTpWsJU_v-4p6B21S_jvPgyVnW4enJ_mIsprG4PkXn1mDZZojpr0UmbMN_xCB7iwK8-XDeh306HhhaxlN2GYsljDlUOaKJIdRZA-cJVl7iIrVRHzPuEaMtA8a9tOU6I3SiKaEfNXLdb7Bvcyro9XxZhEG9ZeWy5fHB6fEjH4wx5xaSu6_VCIrzMURVGqwAxbqN41iHSBQ4kYzke9OWZjbX0kcVFb06XRrQRcp9bY_MG19rimEKJsvmELNh_XgSNLCGadkxrYYdScqu1KwtxqNzTiyddBri5vNS9vfXMmqEhOo3Fvfvg4WDrgqqTYc8M1X8HysDQ_qGKob9zPGCtKlV5MwN89i59UmbOWURNPvqf3j9wgEgXkXXKJKZatnxxWFVaT4CTQ-YELVtMnzxDG5MgMe8oyIIkkq5MKYORib0Uy22LqAbqU67tO6NwFKvjZrK5eukXwj3YjonJZwS8AwJOp5j4srrLmy7eLLqfqi4fDAPG1JRM9MmI7wIzx9i2Tyv3OdYr3B2LqJM9J-sBM4PZIINkGzRKdGvGi0qATTNQsOZrSPEwozo2jfRnDsibTcJWMQvIvRLv2N3gr68P3CA-8bTkD5Y5Zpvoz7rM4llk9dbRmBg3T46J7IJ7y_iJc0A4JgkG90isqN50g1dAsETNrXRzE6UcJuWcnWUwDptq5cjSATpQ4mf-lSJups_xOb_3WaeO2sMtNG_bNcAvBTf1nrJXRQPNQ8GYA3uhHZ0gWxUKoAK4jsakpxF-FEXQ14kupHTHsK2xAi_OJWVFUwsWT7YTyVhxHdU8jzWPFEvcgFi8k1iSgV9OC_5g0YU4EHWZFk_HIO7aVji3M23SLzJHg94jv9MQvtoevbcvTHO_BZ3xdA_aoGkAt3Jw7M7fySCmqMVnbNjX874Xorx3Q4gK0Ledjv0s89V5byMcvvuxUs1d50oyH0mLSG0Ci8tBQPw9k2zeCd_0z0cyJcKQ_uybVeP9F4wfxnPjW9hB5yZ-7br1sgzgM48oirS35Eb_uERx_vjFBGx1-abMkg8RyeIXDrCNAVy1z0woByEu8MLbsEhRimvFKvODybiCvuhxd3xOGAkbZgE5rLL2pe89bv02Dn5AZ-r81kXzs8gpZ0puP9-wjRkULbsvxVPB2xYpSD3CyqNH1GclFrDozlVdWIzTYdccrsrmBYn4ZXomTyuyGCDyH5WyaN37BwymvEvn0vOgeQ2-cvj-4YV9tV2Zzhe9QfoO52ioAOuotRGyXwb8WhAKNiJeoey7NlCCHe12IiMgwdwShcH6o4CAKIlJqftoojkq9uX0F7i1WI6hq5N7FJdNoJXpE_KuNm5bGGYyLJk4SrQZ0w2b1sRRjTaB7xr0pNquS5wyQewu3kZ-I3fyjPXO6BswsAYNDGIi9y7b33pR516KwC5YRiAcAk7SJ539anWq7FpYY8eROUBbPTiICrulQxToCdzqdmzAPt_mvyD7CqTQ0N0cZIZ4EACb2IxaCgOpiLlIr7nz7187NqcWXz0EBSgeCMkfLQW4hfyGpJZqRBVnlhxBFtX5rblZefkDnIJtERjiMiagdd82Gyizmq3qe8Pkj8qZ6vFx9ibKR0ODDTnhEILoYLWFD13kTtVzERg5gkbmvMzKWgLBLbf3N65CzmSMcJ8_fLbbaYwjtMu8xif4oN3-jS0l11J7ftR7M2DnrQBYYYBzDsv2GVzRIheDYMugwRiZOAxVCtQlLXxNxjC1FR3OqSOZg8dPFwrA9qvw-A767dco_mIqZNT6Wa5uevYZr6iEVf6dkK8xadtctO0s0aB0nFTPEOi-9aowByd1NRBSB6thQcpt9SJDZnYhefjpriqP3ityOl9WfXAdAkEVXPJlZRV746ex6Cmu2oMW-99_JY7kt_xuC4LJulmcof4hdk97wx2oHBfaiWSU0qApvyFXKlSu9_WdHU-cn06bPUMGIpTbzzczM63ZQDRIsCBrtjYN9e7OF4wSM0QQelrZdQONtnyUYuQ2U",
+    "summary": []
+   },
+   {
+    "id": "ws_0ac32af4a8424037006afd66e8064087d0a8146a2c4dd7ddfe",
+    "type": "web_search_call",
+    "status": "completed",
+    "action": {
+     "type": "search",
+     "queries": [
+      "best AI video editors 2026",
+      "Runway video editor generative edit features Runway AI",
+      "Descript video editor remove filler words overdub transcript-based editing",
+      "Adobe Premiere Pro generative AI features Remix Auto Reframe generative editing 2024 2025"
+     ],
+     "query": "best AI video editors 2026"
+    }
+   },
+   {
+    "id": "rs_0ac32af4a8424037006afd66ea43a487d09ad3d9abe6ad7215",
+    "type": "reasoning",
+    "content": [],
+    "encrypted_content": "gAAAAABq_Wb5gAlZf4BW0MOtl2CkLfxO9GLGzsdoZmF_t5gGdIwbdy_2GHivZlyfKPqlqrGna3QlRuxgawAOEQknzdlLhItZzHrUszN5R-Rue2uSKs5gl5jtwRwYZIDmXl9WxLfPZRHxJZyZdnccc4m8pmzyGZek5hgMHoBbF8p41mPsvqL0YFeWC-qMZOqSSG3IAHoFkhh5Bri5ARisNsE0nIcZkNsKrtmGwth6j3kXyscAALftALjrn2Npg1cqTgSrW8NxiQ3Zwi9u3xLoacEQRe1bpBkRI0u2_lUVteRAlyboYD18rPWrX8IbOglF84oF5aenJJKorcm3L3sNRxgjsU7KGdXiAE4yqzBR15VPqstb_W7YBhF_actFqUL1u6SfUrbThlA3fCB9P3hGsEJPFC4NQx6e65TyBBw0cJSg-N3ADaVgjN1_AogAVmoZ2Jjsr8l41eYkCdYMyxFPaIUeTeZY6Pc3Napwh6Ays_n_I6bzn4cFmqwJGGWUHfhLimuBxQfldryBRI3nNbNxNdiGMD620BJit0anUJufJVsr7XstbITagxGxaugiIUF8WdeU-30TBb4IXo0xhUt_yOwMpd6CkgET3E-hVmVfiIxhR4f6VZSW5Jw4-yN7eq4qoBxO6BN4Up7nCQYovhLN1ZCARBf9WbHpksUzNisX2MnrqV0Ft-Tz5t8C1nfv8o8hF9dcxRkU1f8lujYncljgsAcLITCLRCfcKTE2X_N9UihTJPeakDHYu5keVWZZnNZjM_lj2grrv8J4D39kIfxkoTBgv12MjU_yB4lb5g2f67pM4egVh6-pKg-06iOA_BoGyMkNJm50ZDL_bYh8J9onHUpvcMBRgq_yQjkDLJrb6YtcoTQlKolSG7mg5PCfl3Pgk_Lw1XOE37KNQWUKmY4JJZOJ3cU5ld7fc4YFFv7483nXZXZ6pVWvBDUtILT348wn_o13Oq4J48l-UT8sz9YS5dYK4Zxc7QPnNRvnJV4tfLQ2yR5Q_RgZCsFGmQjxW8NtsyjwMMlAMV2CcTLSb5v8RHW5VA0nORuH8llu7nsbPyC7jX-wtDzjVRJhOQBxOUqICrkrDzHdg7z2a1MQT4I_2GzumBgAS7_CNMo0pyPVWEuIq-5QeaX4tSFC94VeL0pygSsyucNY-iuowSDhPDDl62QoA12ODHeLO77Af_Se5VF87UomLY_Qe4PGYiD9DJemG9Zbt3Ot1ptrTemD5rUZBFHkUqDeUWbrwv1O7AcaL2CtnU10pv9-_tIdATpJvuhSepbY81yMJ3hH-0RqQ3G4Or9gCLZ1Z9xkDJ6bEqrcI4ru3wE4zArC-eCxHBtw5w79Z0tx9HVpb0dRQtUWsHwXcxdcmqEppHwBqKzX7wveRPND7nTgRj3AavdzleLpgAiYI4tsrzPMEyreGtgDr-GZ-bcxDxw5kHScPVn30IjBgFE4U2BYPGcqgfwOacxHbt6lqPbxKYDosObBr4Xv1C7tElulzRCao5KkGwpBRd20cyTLvhpPsQlsZmNj1T2uSrCUDSgMtU5klqPnw8Mz_YXurBdE-qcjbAFy2qnTYE74W_3ieQGm-eYfToYzPlYUK0P0wtS0PeUdF7yCau5nElVhqdCBEc1_KqPF4idyoqmTZq2Y-uIZoKHm05IqhPFwv-7dVekFhOoSXG30PXtx7M_joeTNGnq17CVeXJKFBa_qbr0bEsouQV0xzl0P-P8OjZfYRHGzTHpJDWcUF_EyTU_rNGw5u8KFTl7xpSZT7QO1AHFKwj2-kv9t7iK4GP8_oMaLV2XHCLKGkqCIDiYRVmtyCs_Z3XMDSHyIySB2tI-8ubWPEvlBHICwC-_S_gtmcpRQIqZTbamrJbT4zJTxcoANUdgfI4waTiBTCQS5xoiwQWil6M9tqRpv8Nbazz-7mhOM6rK5ByZroZxtc1JN7sEME94lkKzKgzwvj2cr_W4e0COMnLDk0zU6aYFUPd2bH9zorpNDwsC7UUA3mVYA_40FP0TOQKuISjVoL0njdmba2hdq9eH2WnU1I4tSrLV9JqhVReVTMTuZcUtbyVWZO0MDy9akBFNxaqco1_catop7W6zDvX4od_g7OFsaqFi6T-ahj93-68V0254lIw_uZmtOFT-GzV8cQTYTkodTBLnzhnTCPTGFKGmX4jN3uM7EfBCOai3OSDnCZczU5xwx9BoTh8J6DvYXfXWn-5aqDJFtkyYpEYRDyljcFwMhEdaFx4iicB9XzObm2dMivfCUyi9x80Q0PYAtjFoQGgrUVBJGaXatvD8ciAOPAK7-tmxH5C288VCFuhDCyRRIKQJHzSpXtCCF1DHlsr580k6bo4Hig7G-l_h8l3uNSVD4AeCCaA3APyOnasMOmYkWijnY3QYTvlgRF4i2fsdc4kh8LHcvxrYlGgKQ8-1icLhXzTIfIKlx3kuJOUjcy7Z0i-UBzZQMC203OcKhoaBWr2SFSAZQOobfo7NyE0yzHYKryM9U-AC8rBDRsIJleww718CJPVhMIQndBKEW0pZMXEFEHXKj64p1CmGg-jUznQtLTV3QQDMP1YPWvXBNKi3jIW5XIpdx9Ayj698YzhgGgQg3u8H54MfPj8BZxM8xP01zo8-1VTLGxEMZdDNbSAAf7W7bX9KINx4HHGv3UAn0QJ44Aj7BAS0Z1i0u3ZzOCU0E6FkXj4D0HEwFGWTnvN_TUodvqSSUFGjG55u1wLicZV78fNA_0Q9BKdXfRgWhXeovq2znREI7wO-hb-TR12iQ7aaMlAeqUwuFYw471KOm4_DewV1k4OF2jXhXcLDsWN0HBmZkZ0dR5Eub-gN_y4zOcJyWrbTJyFlLG3aXQ2hH8dx_PHlWYyfnNfWEN6RFjXjbJf2YbMYrsidrZLtMcHkuvNkYLFZ4NZWzjlih4T0dNYflceueK4bCv7NbomghqaGXvrbWcGQkmygMhnMctoZO-1UR1xm559D1Q5MJXTKTOtLn2DJdtjzE3yMvML-enZv_XmYSoH7hbsYrkR7B94WeLegXkuDqg7KeOLLsHtRCaxcuL7RAvThd5-oLWdVn71vR52-VuHcjAXIQRQDzhYCZgpXje3a0Gq0uNTXF4OMP9HaNFETBMmD6v2g_daDa6jwMw7LU7M6K1_AiNfUEKZstPVQf_6a1oOQuPNcjMPdD5qfholbd7KzAE1HHCHE4ncdBogRInd_15_OnDIo_3Gt1Sj5SKBMfYEQSE8yXN7ExLf3ztblglkKQhl4Q8IPPI-Rlko9a-kr-T1ICnZTDuqkUGHoMV0v-IjEVpR93nLO1hHa9Yc918oWj32DUNpEZI0sQErJlLOQlx73Owlyar-LAVKygbgZbmFbTg5rEcKvA4vaSxBSEUL6WzbnFE_JQMaS2OKL3pGIxmtT30qusqeCV2OHGy_RnX7ublr3ItsR39OwPQJuwr3YQ-gJsKtWLSCnrRNz4SPvT4ucvElqcGmRt7uEokxHIiHZpZ3Hr2f2bFI0DaCq_tQJLZxe1zvnlpUm54VP3aMlCCJRfXmnvaa6bJ5R93XZtjKPpisiF7zQXdC8iwrm1m1H_ik8YrM0STBgSDcim7YPZU9IYV3hlHE7qhXyodtj9cFNJu3wpOp8QCsxF0qI4nFl2wAIxVQpSJR6GvYdt8vAQsC4RzUZ9nVXRhpYTo95g4DtWJ5VZkoFkcVkGQ8z3RAFL23WDs2f_-5fd74qIgS6pvn753EcmUJ6EjmQxSs4yrJyv4keAhRta_LRzlE_lCMRh9bALw-hIqvBS5BkeRjZEOFTpt-KiBQTRkaex_-1HWhoizPODikkZHOux6a58Qwx1Ccb-5XuTkRhmYCB9a9idiFbTo-KPpy2nNXv-qw-Hyq8FjP-jRzM5n_E0i8Ewqvoa8zaiYOJrimBY-1QsOvCiwOL3bGGNEpukCQKsi7gfbdMALf_lme9aUw2WLOWuXWZVYSdojHlqDkvzRvGEEpLYGv0ZIx3RW4GuwxZCGb6iBlNY274dlw3nO1pe1P3M0Zdopqia9Wv1JT5P5QrOT_EKOjipRwNfZxzwbIj5xFoJXr4MUXYoHK8ELyqtDIW20Bp7BZZVFXRifMmHCc5T-gq--COQHrvO2-jsUmZzJ4KRLcJu6TudmBZ4civKnSsRu1Uz3EuuSdpzmdRdqvUerr5TuOTVBfq7Plc0eLTyqVdwRGJ5aA7dBNfm1aT1Z8S36oplDsqK2ajJEpZmjtIWy-t7U8TJ3PxqZCmzQqkyW7SldzpJ4MKzfv7pJFbYt9OMz8oS6oNuAdmQUUq5PFxGqm9dwRKxQXcDMMUEuhw2MkTf0ibjFmHC8jfxjr-Rw4-HKm86kzUaWlKpXqnx1zpGwhz3nMBKhhLqcTF2P0iB8cS5ZidPeSMONtEmo2ruyYvjipeKoTec3gDA6c6W0s06XRr-3TRrKFBh8Xcq0Axm0zVXbPwJP_hi0mGFwp53qAVbRfGQyU1z75A7_A4UefgmxW1eYLkI8g2rB8kVPFoKNF4ytH2XMW7K3Y44GEKVa5YNeyJfRc5_vTqGkWuOW9IGmGjuD6LFL_RpwbiVB_zHoFu-DV4dPBxJre9OGR0EDxgjScGu221E9I5qZ6HIbr0fYhw0vL7kRE6h5agwrv4vuYCsevgkTON3_gGffK0fHhZHKmaEet0aN_sAVVP1xlOlVgVSAdrNPHAoS6APXuXUGK2w0njySdGWxaW-Bng-oJgpVIsAP4bSLtLA4BATdjDLOVDr1VLFJ7x9F0SZqhpSM0iYmGis8GAe0DEAfPqDIZGKhJmAPUOWHQV_AvQXs-bXbVUj23XXNZFURzkz0I9GfobvYiy5OPqqAvXmFuyUIjmlk-WZMkeXRgtdws8Lt0ad7Cfmy3DAzMhrzwVza7_4Tf-yslrX4DOlPM3JBjmC8JI9c-fwtm3WGhXt3hX39i5tS6RXRwEuYOZhl_VSMH2hTtvCe7SEvRQornLtzJHfmJUkY90fhIWHNYPGhLJiDOxwzTlKlGZYljyyeCuE-xqG5VajjAPgr6QC_Ak5bPt8b7FbrWnQ9HE-FJ6liwMxMAjYdddy9WIJ4Qw94iNvDGSuAjSLn_YiCQ1ieXbxGD6dA2D9QtlMkvTTJuksQ8mW4qptIkYr0WM6xjALz-Ifz-1GjSgY8TqObeU_8zd87EbICxBxWaAahTA7z-CPqg8bYf5FxbdqYhN8z2Z9n4uru5gvDBirYywJOXxjWXLVeeS6mxPNGEFRTub29CxBdNnDBWdOjoBgt-gRGVCQ_PhbNYRRP-aRKt4ISAVGUR4RQcvXvc9N7ToWDS3pRqWntQN936kmnGWEMmvcnCsjo33e6rV1p6xT6F5Kb05IcqugMwvhPpTlkh5d3aTvrt5-At0twKMSass2yJx19v6HIXG5DXU1No4uhhPeF03TbFX5gxPXmT_KM_FMlyO-Ywbt2K7yd6JfqZDObozHJdl6aYbiBRWH4z7N-JzJSvRYw2Uhg92dpfpgZFOr8uP-K525a5ucyCb9ZjQfNiod_3AfGH7jGgxXJYq2mlQQ-_LSB4W1St6kaMPhDjVDWjcwUeYUwC11IbReDd5ALoJMuwsBIaR5MIPRwCO7sKwJlo8SRD6ve0Yw0KVF0ua4hZru1ha9GzXw9hQtQIN9Ll1Vf3blimm0TDMZhs8qSFL4xbFyv73pvVsNuQgXbbhG5s3cRy_pMjaKkAHduhV7QQMKsQkpwG7HVu_36LKDrkZikFGF-dP36-8Vj7d1FoPwxNFWf49Jj9ofw4FU8vFt1nGMEJDOSO-uNqzrANrtqgQwp4r1N1UqGXvxSCUjvqOlvFZJgEYQt3mvqj0Rnd7Og4OjUi0YuVl1dELMfQ1DYeLuJDPsBzReTp3D8DARfqmMsHG96nfF15agGTPtn-2uhpGdMdftWlc5v618ELrTcI-BMKQ635ygQEHyM1WyXHlBdFD9oWZCP_EORsl_-Ic96lIpPLiBpJTb-QS24bbyfdeq-jP5QlgOKKj2V6wiMZzW42DmIt5_hwHkYNnkXPsAhVb33dMX0TNakWtJUfiWroz0ZXpn16kJCUr7oPL0TB_usrTv9bdCw2lAaYev3ySsp5Jw-GpxsTfG45YNadi6CHsY-DHc3KM_iEgcvOcGy9DewB8eRhFa2uN6zjySdMz-sx1DxqiDmoIB7EwfxoyQqhs0faiRH3Q7VEceVSb3NFAF4_wiWJTswDxmiD6F8tILbFhSVHEJRKw6Y2VexYq1ZlqK1YNe2thtbWKEyegxWtRcFIklLsLcfzwbq-_RNnLvrRKhjyerDeIMk6ph-Ch6ZFA3ajkzqHBIszhmALvg7U2mi0IGatB_rh2U9HgK7CIwPKksj_LQ8V3W-wSNBbdC0EbY14wuhPbOQEf0vC-87o3wUiqhMcPkMOQ6SMG--WmO_YjnCd5l3H_7ZeLZ1X2MsK0nSlsx4pRHKHnY3W-g4Czz0X0AL4UovwgHQ9_3E8Oh2LW4EAcHsyL55SsRWkEY_XBPaC2-wmmY5n4jF2_rMzYAwsgrgp0nkMVfWuYV-_mRF41GBqN7XhxbpM6ubBYqW9N6rfYzFo6Nvci_u203sIsC5TU2aOglVxZ59qk0vPg9OmeF4sSsrfhri9wCJlc22rgGvDhn_6kY5PbchEazemhE5tpC2pEw9whT89R6K6H4fudzboFloQ-Zr3Wy5Bc3_F2lCDqqN_C2SdegL_Ts--3Jj88EFBxEipa0RtxtGpyqmgMS4uAL8EJk2NZbSQ4oj7YgmWmMrJwIpQ72ZjG1I4px4PPE_73ILcKc4C2iQPKcj_tJZjoRJmxv-grev2TAEY0O6g9m-9Ba-MtjLWgw5xGGgT_7PsqMc4zSBMAtmGxUmPowkBiu6nZSWVfsuaLBfkJQuuQnuWgiT3iEs-N_3-ecROYuvzVBvXkdT_7ssjwZ0NSaMBOK1Ube9Tw8YUt2kOo8zM4h8ZeJQu1xSaJEkuMmFbuMbNYzRpRug27yTwfU2vy0rl-v5DLEzXu1FOuH8_HJROFSmikGemrqwhes_a2Dbi5EYXc9gQO5gEot7lkERyzQYpeLyQDtBYWuHcmfne4OCLmoE29HzEYRcNWR0Bu4CVSq9WXfyEJcgGaPJnNOohPk6rhsKvi3qW0BTfVw0Yecd1cTvtQQFbdbUcQBL6c5WSYKFE8L2UGQ4FsvjwzqqDSz9VB6Fx-stXAW8PYdi-mieysL-r6GQVWj3-uunK2Tlmugd7x8y1__TudpB7Y-3hP1l6TJbOt4fBYC5qCG6X0haSnuq91ri0LOjBwmGvLvKcWreH8Z2bAq5GIoCtWnZJzfilsEnej9jUpKp809z-fGMHsg0nrAXkB_-7qbfsI08-iWz4vbQzMxWYZgKbeOscR2H8FOyoEdJRMol4yz3yC86o6e7JeOPLr479y5hO9wdVa98bmrjl-f7fpZ7rgcQOFXNGos4bNItYMQJvN_MkBhGyb7D_dXldEeldzTeMyYYr7yt9jFjBaUuErLk0qE7WNhI5TLIOMeiuZh11gmGOcji773Pbs8QGMstl_HwllF3l2JCP7kcGQ5WP4Am-wr2ZIntzBu3VWFfQrVB-1uPKEoyfEd3_tve7CFX__Ca21esHN2AJFPm4pQciIpszjeocXpWvPYbzd9AAMXvXn7w_MwQnNEJVJPpu2UdOrabBSo5v_n0cqpYJeBP_K7s_FwqBzAvNNe_6mJlHHmdejtfA7WeTvATEJAcVGuafhEG57WnreMjItnL3d9-sRGq3NhoOaifk9Pl9zQiOC7Rakrroxg6QRE0YUe0qTvc5bwAUNexJw3jmIISCqLZNT-OtZ6QsCn_z7-OXd2f7E6BlJ1I2t0QKQJ4VAP5CfMoRqsDMjo8qXVD7LYox9LKzehNFATOKrwcb3hj04A_plJ0NK2vIzJX_rgt5mEJKEPjIW73rWOUZxdOJOPJ3aaVeVdqXdfITMGsq91IMaTuTCY9MEOqaHcgt1a_l9cJ--WrXyqE6mVqYptAHLnbREnqOTYfEMhGXcf-niKlO9umBoYDl8PQPP-Bz9pjuY_sVLIymSgafDPNuNQ2c4OsAZUe5Xz1KQ2IaWqdNSEljY0kDxe_YPQmnaEybVgyihbWR5UF5vVjpwUAtGtGBH_hzbVhCPcNJRpplyYO4aRGZE9B4-UVU3yBxsvh-Yw4l2JOUCG1xO37XRJ4pmtk3Ja3aY3477nEvVcY-JbnIC8NbMXfQQgMIBuI1cOKj8Pqxvm6qC--8EQMDY28Aq2pR32b5vbl39ouhiiYhf5Wea2XZHYx8Z5g_UNRsbt-AJhy47wcEaeRzsxew-xDSI6JYrVrGSetjXwYH3F0I2sweNrN6NhLO9gocEXExebUGBH6ZQHvYtiF6q0bSV7HyM0ankVthgeFzm5MBzDPI2Q5o18GwuCj0Hc1o5kibQXHouHckFeihvA-YNSE2Y-AlQVAdwpVXq91wiW08NjjZipwxvlO6_rNQJUUAep3z5HZBTLYgSIHezPgIDm7xvtWkWhMSRh2mCKx2LLLfB-qtCHwUPk0z8p8pBOelsxJwXbIFJ0vOFTajyRWsZAK5eu-i80pX0HOND5Vk88JPw5e_Vhu_W7ZddmsbLPLQ-8Ywv4ytsy4RxHLRUy1Ql8_urY56cCckVReDD43dQAcw953RTibrA8V-_SleH3SziabDNjgR6aOStl-LrBOM5lmzNGpB674OVmPjukjpa0mNWsGJ1ngBEIBKBMhCMLtnfVVDMBa-SboT5sE4XDUiuV3hqT4pGjrC5AxeuEds4AZY2NQddzJKIhXLF3rSfq1jBVerrQcghRY3OSA1qHO06AEWCB38Jyt-TM14OwxWJDhWatASjHyCIE1iZVjPLk-4VT9oHbeVZjAqS8pAN7vFQAk4I6CTcZkmEagKH7VLyoEdaeuHo8370gIz5RrxQvlHVidSSDmPYtAID6rJZYlPuYBHbdMsp5Tkjdjvw_n7pOXuL6MgAYCte3NTx5WfioZDdFv-kuldRx0MBApGwGogoEK88sHBm18GfgR4pTudobgJLsJgwKTLjrX8laumI_h0wAgkmPofsLjeCLS3UwoaSC0YgFFvEMSZ99jXZtWk3ooJM6n5f3a1F9D05l3AcZwqfzx6CRvSaTUaweGNsssd73XszJmlP4Vm2ormhdfmdI_myRHosu68grg-agIbuWzVwrOKnzJGmouq1vn-AFOnXSnD-8zs9SAaIq0Eu8VcPXSqh37gxkswFrN2kY8wCvAqhs8SWw7ENankNt6FI2J7MimKekwGc6bhG3Sd08zaP1RTpGvSLXPtrUzQZEwnfhSQhKJQHfJ_VAQyYFS6PHII_DeHH0_iYoULbuRC3FuD2aBUscP1ota09L7aptEVIk8oc5_9ryKrVPhkNvnLQxlVOsyFxuyfITISN9d2R2z6AWMb_0jrbA3EQwanATVS1EsTnRXJvPmr0Ue7BAECeG5GH8Szc3E0QihPDLWhnhhujA60LE80uUlLtj433nGjK6KU8qHR-qChdjJlD0eop-JBDJT2_-KGe7dKWL_U-JFPDdQdBK2jj_NelmsRLs4UZ6jfwXAenvQ6rqmPfCNT9Fg7iAzIb8mC_uX4_wBojOBzAaTx6BidbXmS0CTTUXdAJq5AG9xCHTK_RYtkLsPOvWQ5bqsaWo87SkS2Y953ODUGVQGRdSKXgppQE3C-gAQb_HJwCtDSwIJ8HBhOOsFZCU4_zMJ9SnYJxw7tO83Gwji1AUbHD_cCr-PW4STDcQIkUHrLV5bmg50JMa6hVYHu5k9aBV4-Atw7naBTvh1ksmNYPpMPOvCYmJsboydX71VNTQg7ws3GdrJHfqmTt1qt_GkhQnmlxSz_7ZsldVKT6KtIAonIM5HUCw4gvoGuWmkFLzeJCOYMN1TkhFi5kf0uo0g0--tRo3EqB7adHYElIvjnj-FAGi2GsRDJ1uirbQkmCpHLDbLOp_YbLJWiOeGv9vUtfrCFI8RyQgw9jU0WAwK9V9QoxBSOajZV1MTRlBpqvUpSAqfBbb1GadVpvxgDak8H3vHvUHNnwtO9lG-Yf9WyyjlPWRzNDnVxb_xci1G1mrR8CQAsqePNf31vkRE4JSzrDfAc-xsF88kJd9gWbdV_Qua11DU6U9MqmGd1rrabnKfV4Ia7dGvZieJUyW595KbfzBjwL6Lgk-nkEGxw6FO8-zIVbjz98LcbN96Ajs5I0-yFmtC2c3U29uqGQUjE6ift8m03_Czyw5PHOaCrF5E4uPtZpTOep92LOEJ-_cpgZNgljouQ9VHGnIZp1gu7dE5xEIOr0hz3u4FzwwqnJwgAIZwLTcqUDMC7BUbxrpzVlKu-KEiQ8v9jQH3yazWgpic2TB1NOUIR3daizCngXLmCHuBOLVR8cdGwVaC1vCqnetl9ptAv35k_MlrsXACS8ayHBgL5RnfnkrFFVJdRdpUiRDxKGwZjfATLBDU51eakkW4iV1JsfgJROXC3hpFvBAL5ePS9hlWHdPSHDDvCF1xG2Gey_dGsptzmRJ_lXbvS94t5TUt2iyXHdjypy6acj0YYOpYgFbRc5nxmSTHMA1L7i_So2ShtRwRX-tfEx9OVbSqiFZ0PqEBZXnnUw7lOfUIYT9cQOqBtgwzl7LJuhmRYQ7qjMfncUcxZaXbK24vCcyDAhTtEtQmlBCgGyAVK55N9lp9gTTHgcK5HKzolZHycGeEiGw7xVgtfOmp9oeH6K_y7cdCE5uAtWVv6xUj9wZrls6l1ZIJ9Nbs3qthOBZhevGgopSvki2aXHJ3l4OgfF_1VKcvaCrqpr7Nk3pCe1OWoBxJdWnjayPlW-U1J5vDouUORTF95JkbLECsfXLO-RrynCsOtDJ6MYLWr42lLdFjvAfyfcXuWk0KMa-DydIWo8G7aDg0ETB6Gi_FjCfR129LVqXfU14VCj84tiGZ0woR4RbRSmUKBXqTisAnPmf3rtu87jmXTZRq3PqXmaPv0K0APqQzPt5BGxtoEvPvY_Dftxp484E-aWuttahEIcO2fSD80b3dvWwarxpPKXoGdPQTEWhFi49MjDMW4H0gAsckcWCYnBISg4qtgRjs7TFTRDDTXVAWNJP41X7tSXKD6p_LztZzaBnghL-zUUes4lW8sXFfwRC7Myit-HYTrOPUAlpWHgeS5NLmGuUC97h-nHp9brLzsihMBg_EEJWO6EFDyI_zmWcq9gAQraWc180InlzKdwpBppXTf9kmUQNu-lNqNkRHU5oEnFG9ellpT6IbkrpzCbold-FXIqLUBKTuNKd9ixrGW6gevwA8IKxQb09i4UzBRbo9aLEalS5IIyk61i433Zm7phlCo_eWTxn6LCsfC9E0E9C862oLxHfiqeZJHMRd9X1oQwQSCAnive8BX6oYmeWJdRjaTVFbjMusDMCmaucqo4Xr03CFPMQj-Bm3D_ePdoXtPyU63vVUvKBbQDe7Cuc3UuoCeJskh-y37cDW_XbSyzr1TI4UazDEhqOcbKlLe5q1sytkbSCx8KwqWI8YHcoNuaBbFW7mA-hxUjDExFlkqWZ6X3Knpcf9HUstZhmlNwEdNlOtG5t6_tq-1eowY6NciS60gt_C0M2llhpTegja_MCFqHq6UFb-syEAZ2KZkXoTDfJiMf8oWb-gOPGqgDDhZDxskT_yAx3Y3552BqRlCRa8Myw4cXf0bbHG_3NuWRFjbcKTPVfVL3woOTGiYWP7lD7zb5cylDtIedEJDCg4CKqqX06eK4ni9TNC9utm9d7J0is1TC0QzF8QjZGG0YgAfi0WhyiLu5e1lm0ILvYjuDdpQDnRDOUXUU-tLBqjwJ7Oc7QjNpx1R7kc7eGDtKd_cX7ldPgEdfZJondoN2x19F05N46nLSd9e5YXQALxtj2rItRYHabT8dLp4qkQU4Il5hxWQ-vhHEEJwJa3Kmvysgx8VvX-KLAFhVXau802mzhAxfuh5v0IzauqdMCW3MwzlxysbVzlCb0tzi_AvgUbU2wakEpaZ6ruwKNYOtvftyS9G8-Rqvwrm7ZSKrN6D_Lqz85Hy1NRlDwYt7ZtvDiu0opQeNVG6FxcCmbTVAhPPs6n1F0MfFQy5ai8nONlie55w1L7fflq5e1ckZP_bhu2vJFeib7ZegHscdZhklDMN9KWSFNhvoVyUzTohm84ueBp1wTcPpcrrO0A9qA-ns2u1o_-Z_BXZQk7DeQcwWbfYoHb2UXpNNj4hnqDFseDPFJ7UDQcg0BpzYFz3-voKVuBmFgdkZMn2jMzdIH6WgUPyrpp16wfzAXtEu6PX9w4qgQSyTN4a70WpLTDBDJ7yWIel2fRXjx4-UWBDTEawe8yLF_wil16vtRL0aISSTc_JgM3gy2JUcHqeL285Rktu_lFpmzaqIemb0-92SUQHu-5ApuFUGpsa78lsStBKEQUqZD9Jqyfga9ROAhtpQe8yh18vy6SQF9NR0Uqjl7qg-iip1xyLTik8inpe2htTRNPbGozYCi6Ho0eEmu0kcLxCATvNNjDCQGSNC7qzyhxJJa1rzWrHNH90-ZIVVGlUxcbZF4xkiUFy8v55u9RqaiSGVb8c4CMbzDibWffkkeKVbcWg49JGwXWSLb-SeGiiKzQN9FItZO-351zwsipq_ciwkWaKBmKYlhsRKK4OxiydjDyxG8DZP_ZH42DLq4DJRBC6S9f9WoCFQEPcLtRkPSF3RGH0136JXfXyO7IV_A1Gdb1iGb4DKOALfEd1Q_T05WPuFtFOfx6HuAJ9rEx1Pl2aWo8dwoPxG6U4dQGsgGXuJbgOjuoJrYauqPMqZp7UEiSWmQ5fYzrNVYHVcgeQw9D0l5FRI1LN-c3FLrXc93cjT76tQACJtIc6GaX5GEQxUQ-l-jxBYTMjejWJVJvHJ5kFH6CsaqjOGLVHEEFaaK7BCD1k96co1AftG3g3hBp9c2seJhLZl7xglmSAXBuhMxOfK38f5IEU1LTJ2n7cG29NwGjpZl3wQh8Dm6FEnnRIqAH7vdz9LrEdAOzQoN9x6KcOak1h8Q7ngSGZtRFzI7Jbl86naLS1O8ZMIRgnAd8695FbSpNzceqzKQAIXina_fsctBg9RjUeryHUaHQ-tm2zvlXcdcYxl9x6RS1wv_MbpNQEP1qrfAUfNJxH7JVc5-v7vBIcbxH7CRRONASpwOBeWtVtmhNRzO61Aah7Jlco4goGDL6RTMgneYBfIk1x0mJHj_7w_FD-vZHOUWPRKtf3pMNrRuVfo9OltqXxfhfgLjDrEjtaj3iJvMBy5dXHjB54DsV8bJZjpoNjWOPcuyJcEe9mI_R9exAA0oeK1ggp--rF_YMxIHnt3N8H-TjDDgNohYJElUTRuUX1BGKgsSFXBoVQ8D93Ccz_0KAYJnrHjz-5sid0Gf2KkXsxIKEHcGeuDP_4RGKdY59xVn30-slD5hTxxphGJ9EYaPWC2zkmI1VcS46EezGRBNt3K8uovMcGhKyke1LXza5LXd8_jZ5lYyekGU9EThMW9pBVnbnaJf9Gd52Xju3I7zycaDRFxuxK8S42ov4qjdp1h6O5wxCMMdYA__FQEd5Glsvgm3KCobxCTvNf75Wj4YoYB2ZKJOmO7NhRr0eq2s-wZEshbrxKKOYPNyErVGc8-7W6PWuFp21YAC9GhgNtkze9QztEUZWt-ULYo1z_Ph_PXSCwGt0Syd9JkaWzeJhX_UH74XcQ2QqRo1bQNxsx4KwgJwanwjzF5cYHp0PY7tQMco8i2p6WTwDZAp0A-ogF8NkpPbC-KXnHdFT0hijR13Sc2KduD-Pgo18-GEvHF-HJWaDkVXy7tLdUGDCkBafCMg7IytHNuo0paHmYe0-SJjNmQquBPey1aePB_0hjw5NuJNGfKQ2RMEfFpOM5zM0wmvkbbBSXcA0yHBm_SShHsHIUUC0fqRAMqVgmPoe6EtBKqi1zAwNIr1EKMRolOZzJCNtViU2tFf3YgkZuA2GO-pKciueRHy2fuwexOIi3Zpr6nbBb-sDcXdNyniKMfqX4mX8q92xfRto2DAblb9e_iNzF8QPP6eKRoYjJVd4npjwIJ0YlebHF522a8vXwLd7zks1WZr1lSuWS7zUSBiFxr2LoHWw_CnxWdB-zb_JWogxWCMatE7dKs1gO44oqpEG8f_wSZebpqEZKdjIHmqOTaVC-w=",
+    "summary": []
+   },
+   {
+    "id": "msg_0ac32af4a8424037006afd66f30ebc87d0937d4ba942692094",
+    "type": "message",
+    "status": "completed",
+    "content": [
+     {
+      "type": "output_text",
+      "annotations": [
+       {
+        "type": "url_citation",
+        "end_index": 374,
+        "start_index": 296,
+        "title": "The 11 Best AI Video Editors in 2026, Tried and Tested",
+        "url": "https://buffer.com/resources/ai-video-tools/?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 726,
+        "start_index": 657,
+        "title": "Descript Features: Record, Edit, Refine, Share, Multiply",
+        "url": "https://www.descript.com/features?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 1044,
+        "start_index": 965,
+        "title": "AI Video Generator | Runway",
+        "url": "https://runway.com/product/ai-video-generator?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 1459,
+        "start_index": 1306,
+        "title": "Generative Media Tool in Premiere",
+        "url": "https://helpx.adobe.com/premiere/desktop/edit-projects/edit-with-generative-ai/generative-media-tool-overview.html?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 1899,
+        "start_index": 1801,
+        "title": "Best AI Video Editing Software in 2026: Researched & Ranked",
+        "url": "https://www.itechguides.com/best/ai-video-editing-software/?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 2200,
+        "start_index": 2121,
+        "title": "AI Video Generator | Runway",
+        "url": "https://runway.com/product/ai-video-generator?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 2425,
+        "start_index": 2346,
+        "title": "AI Video Generator | Runway",
+        "url": "https://runway.com/product/ai-video-generator?utm_source=openai"
+       }
+      ],
+      "logprobs": [],
+      "text": "Short answer: Yes — there are several AI tools that can (partially or fully) edit video for you, and which one is best depends on what kind of edit you want (trim + captions, remove filler, change backgrounds, generate new footage, create an AI presenter, repurpose long clips for social, etc.). ([buffer.com](https://buffer.com/resources/ai-video-tools/?utm_source=openai))\n\nWhich tool for which job (quick guide)\n- Transcript-based cutting, remove filler words, overdub/voice‑fixes, easy repurposing of talking‑head videos — Descript. It lets you edit video by editing the transcript, remove filler words, repair audio (Studio Sound), and overdub voices. ([descript.com](https://www.descript.com/features?utm_source=openai))  \n- Generative and pixel‑level edits (remove or replace objects, expand a scene, change time of day, generate or extend footage from prompts) — Runway (Edit Studio / Gen models). Good for creative, generative edits beyond simple cutting. ([runway.com](https://runway.com/product/ai-video-generator?utm_source=openai))  \n- Professional NLEs adding AI features (generate media from text, search footage, generative extend, audio tools) — Adobe Premiere Pro now includes generative AI tools integrated into the timeline. Use this if you want full Premiere workflow with AI assists. ([helpx.adobe.com](https://helpx.adobe.com/premiere/desktop/edit-projects/edit-with-generative-ai/generative-media-tool-overview.html?utm_source=openai))  \n- Quick short‑form/social repurposing (auto‑clips, captions, vertical crops) — there are dedicated services that automate repurposing and social edits (many modern AI editors focus on this). If you want to turn long videos into short, captioned clips quickly, tools like OpusClip / CapCut/others are common choices (see comparison lists). ([itechguides.com](https://www.itechguides.com/best/ai-video-editing-software/?utm_source=openai))\n\nNotes you should consider\n- Cloud vs local: most of these run in the cloud — you upload footage to their servers. If privacy or sensitive content is a concern, check each vendor’s data/retention policy before uploading. ([runway.com](https://runway.com/product/ai-video-generator?utm_source=openai))  \n- Cost and limits: many tools have free tiers but limit export quality, watermarks, or usage credits. Check pricing for the features you need. ([runway.com](https://runway.com/product/ai-video-generator?utm_source=openai))  \n- Quality & control: AI can automate many tasks (cuts, captions, object removal), but for fine artistic control you may still need to tweak the results manually.\n\nIf you want, tell me:\n- What exact edits do you want (trim, remove pauses, background replacement, create b‑roll, generate scenes from text, add captions, make an AI presenter, etc.)  \n- Where you want to work (phone, web app, desktop like Premiere), and your budget (free only / <$20/mo / professional).  \n\nI’ll recommend 1–2 specific tools and give a short step‑by‑step for doing that edit (or a workflow to get the best result)."
+     }
+    ],
+    "role": "assistant"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "in_memory",
+  "reasoning": {
+   "context": "current_turn",
+   "effort": "medium",
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "store": true,
+  "temperature": 1.0,
+  "text": {
+   "format": {
+    "type": "text"
+   },
+   "verbosity": "medium"
+  },
+  "tool_choice": "required",
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "total_tokens": 0
+   },
+   "web_search": {
+    "num_requests": 1
+   }
+  },
+  "tools": [
+   {
+    "type": "web_search",
+    "return_token_budget": "default",
+    "search_content_types": [
+     "text"
+    ],
+    "search_context_size": "medium",
+    "user_location": {
+     "type": "approximate",
+     "city": null,
+     "country": "US",
+     "region": null,
+     "timezone": null
+    }
+   }
+  ],
+  "top_logprobs": 0,
+  "top_p": 1.0,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 9455,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    },
+    "cached_tokens": 3456
+   },
+   "output_tokens": 2543,
+   "output_tokens_details": {
+    "reasoning_tokens": 1792
+   },
+   "total_tokens": 11998
+  },
+  "user": null,
+  "metadata": {}
+ }
+}

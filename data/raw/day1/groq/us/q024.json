@@ -1,0 +1,81 @@
+{
+ "meta": {
+  "run_id": "day1",
+  "question_id": "q024",
+  "engine": "groq",
+  "market": "us",
+  "question": "How to put an AI voice over a video on YouTube?",
+  "checked_at": "2026-11-18T09:26:09+00:00",
+  "prompt": "How to put an AI voice over a video on YouTube?",
+  "location_setting": "none (no web access; model knowledge only; max_tokens=800)",
+  "model": "qwen/qwen3.8-27b"
+ },
+ "normalised": {
+  "location_setting": "none (no web access; model knowledge only; max_tokens=800)",
+  "model": "qwen/qwen3.8-27b",
+  "answer_text": "Adding an AI voiceover to a video for YouTube is a multi-step process involving generating the audio, syncing it with your video, editing, and finally uploading. Here’s a clear, step-by-step guide:\n\n### Step 1: Write Your Script\n- Write a clear, concise script for your video.\n- Keep sentences short and speakable.\n- Avoid complex jargon or ambiguous phrasing that TTS (Text-to-Speech) might mispronounce.\n\n### Step 2: Generate the AI Voiceover\nUse a Text-to-Speech (TTS) tool to convert your script into audio. Popular options include:\n\n- **ElevenLabs**: High-quality, realistic voices; many free limits and paid tiers.\n- **Murf.ai**: Great for professional-sounding voices with good pacing controls.\n- **Play.ht**: Offers natural-sounding voices and easy export.\n- **Descript**: Combine transcription, editing, and AI voice generation in one tool.\n- **Microsoft Azure TTS** or **Amazon Polly**: Cloud-based, cost-effective for large volumes.\n- **CapCut** or **Adobe Premiere Pro**: Built-in TTS features (simpler but less customizable).\n\n**Tips for Best Results:**\n- Choose a voice that matches your video’s tone (e.g., warm for lifestyle, authoritative for tech).\n- Adjust speed, pitch, and pauses for natural flow.\n- Use SSML (Speech Synthesis Markup Language) if supported to control emphasis, pauses, or pronunciation.\n\n### Step 3: Edit and Sync the Audio\n1. **Import Audio & Video** into your video editor (e.g., Adobe Premiere Pro, DaVinci Resolve, Final Cut Pro, CapCut, or iMovie).\n2. **Align the AI voice** with your visuals:\n   - Start with the first sentence timed to the intro.\n   - Adjust clip lengths or add pauses to match the voice’s timing.\n3. **Mix the Audio**:\n   - Lower background music volume (e.g., -15dB to -20dB) so the voiceover is clear.\n   - Use noise reduction or EQ if the AI voice sounds too robotic or muffled.\n\n### Step 4: Add Muting or Additional Audio (Optional)\n- If your original video has background noise or speech, **mute** those tracks to avoid audio conflicts.\n- Add sound effects or music bed if it complements the voiceover.\n\n### Step 5: Export the Video\n- Export in **H.264 MP4** format (recommended for YouTube).\n- Resolution: 1080p or 4K, depending on your source.\n- Audio: 48kHz, AAC, stereo.\n\n### Step 6: Upload to YouTube\n1. Go to **YouTube Studio** → **Upload Video**.\n2. Add your video, title, description, tags, and thumbnail.\n3. **Important**: In the **Description**, disclose that AI-generated voice was used (YouTube encourages transparency).\n4. Check for copyright issues:\n   - Ensure your TTS service’s license allows commercial use on YouTube.\n   - Verify any music or sound effects are royalty-free or properly licensed.\n5. Publish!\n\n### ✅ Legal & Best Practices\n- **Disclose AI Use**: YouTube’s guidelines recommend labeling AI-generated content. Check their latest policies.\n- **Voice Rights**: Never use AI to clone a real person’s voice without explicit consent.\n- **Quality Check**: Listen to the final mix on different devices (phones, speakers, headphones) to ensure clarity.\n\n### Example Tools Workflow\n1. Write script → **ElevenLabs** → Generate WAV/MP3.\n2. Import MP3 + video into **DaVinci Resolve** (free) or **",
+  "citations": [],
+  "web_search_used": false,
+  "truncated": true
+ },
+ "score": {
+  "mentioned": false,
+  "cited": false,
+  "google_position": null,
+  "first_mention_rank": null,
+  "competitors": [
+   "Adobe Premiere",
+   "CapCut",
+   "DaVinci Resolve",
+   "Descript",
+   "ElevenLabs"
+  ],
+  "competitors_in_order": [
+   "ElevenLabs",
+   "Descript",
+   "CapCut",
+   "Adobe Premiere",
+   "DaVinci Resolve"
+  ],
+  "competitor_domains": [],
+  "cited_domains": [],
+  "answer_box_present": false,
+  "answer_box_domain": null,
+  "aio_present": false,
+  "aio_source_domains": [],
+  "score": 0
+ },
+ "response": {
+  "id": "chatcmpl-3d035960-44e7-4d5e-9d0b-4977312907e4",
+  "object": "chat.completion",
+  "created": 1794993972,
+  "model": "qwen/qwen3.8-27b",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "Adding an AI voiceover to a video for YouTube is a multi-step process involving generating the audio, syncing it with your video, editing, and finally uploading. Here’s a clear, step-by-step guide:\n\n### Step 1: Write Your Script\n- Write a clear, concise script for your video.\n- Keep sentences short and speakable.\n- Avoid complex jargon or ambiguous phrasing that TTS (Text-to-Speech) might mispronounce.\n\n### Step 2: Generate the AI Voiceover\nUse a Text-to-Speech (TTS) tool to convert your script into audio. Popular options include:\n\n- **ElevenLabs**: High-quality, realistic voices; many free limits and paid tiers.\n- **Murf.ai**: Great for professional-sounding voices with good pacing controls.\n- **Play.ht**: Offers natural-sounding voices and easy export.\n- **Descript**: Combine transcription, editing, and AI voice generation in one tool.\n- **Microsoft Azure TTS** or **Amazon Polly**: Cloud-based, cost-effective for large volumes.\n- **CapCut** or **Adobe Premiere Pro**: Built-in TTS features (simpler but less customizable).\n\n**Tips for Best Results:**\n- Choose a voice that matches your video’s tone (e.g., warm for lifestyle, authoritative for tech).\n- Adjust speed, pitch, and pauses for natural flow.\n- Use SSML (Speech Synthesis Markup Language) if supported to control emphasis, pauses, or pronunciation.\n\n### Step 3: Edit and Sync the Audio\n1. **Import Audio & Video** into your video editor (e.g., Adobe Premiere Pro, DaVinci Resolve, Final Cut Pro, CapCut, or iMovie).\n2. **Align the AI voice** with your visuals:\n   - Start with the first sentence timed to the intro.\n   - Adjust clip lengths or add pauses to match the voice’s timing.\n3. **Mix the Audio**:\n   - Lower background music volume (e.g., -15dB to -20dB) so the voiceover is clear.\n   - Use noise reduction or EQ if the AI voice sounds too robotic or muffled.\n\n### Step 4: Add Muting or Additional Audio (Optional)\n- If your original video has background noise or speech, **mute** those tracks to avoid audio conflicts.\n- Add sound effects or music bed if it complements the voiceover.\n\n### Step 5: Export the Video\n- Export in **H.264 MP4** format (recommended for YouTube).\n- Resolution: 1080p or 4K, depending on your source.\n- Audio: 48kHz, AAC, stereo.\n\n### Step 6: Upload to YouTube\n1. Go to **YouTube Studio** → **Upload Video**.\n2. Add your video, title, description, tags, and thumbnail.\n3. **Important**: In the **Description**, disclose that AI-generated voice was used (YouTube encourages transparency).\n4. Check for copyright issues:\n   - Ensure your TTS service’s license allows commercial use on YouTube.\n   - Verify any music or sound effects are royalty-free or properly licensed.\n5. Publish!\n\n### ✅ Legal & Best Practices\n- **Disclose AI Use**: YouTube’s guidelines recommend labeling AI-generated content. Check their latest policies.\n- **Voice Rights**: Never use AI to clone a real person’s voice without explicit consent.\n- **Quality Check**: Listen to the final mix on different devices (phones, speakers, headphones) to ensure clarity.\n\n### Example Tools Workflow\n1. Write script → **ElevenLabs** → Generate WAV/MP3.\n2. Import MP3 + video into **DaVinci Resolve** (free) or **"
+    },
+    "logprobs": null,
+    "finish_reason": "length"
+   }
+  ],
+  "usage": {
+   "queue_time": 0.051871011,
+   "prompt_tokens": 24,
+   "prompt_time": 0.001700448,
+   "completion_tokens": 800,
+   "completion_time": 1.745819002,
+   "total_tokens": 824,
+   "total_time": 1.74751945
+  },
+  "usage_breakdown": null,
+  "system_fingerprint": "fp_21e59ac2de",
+  "x_groq": {
+   "id": "req_01m7pzmqcgeytr3wte2aptbft1",
+   "seed": 1840560246
+  },
+  "service_tier": "on_demand"
+ }
+}

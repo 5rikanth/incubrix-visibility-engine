@@ -1,0 +1,73 @@
+{
+ "meta": {
+  "run_id": "day1",
+  "question_id": "q027",
+  "engine": "gemini",
+  "market": "us",
+  "question": "Can AI generate a video from text?",
+  "checked_at": "2026-11-18T08:57:56+00:00",
+  "prompt": "Can AI generate a video from text?",
+  "location_setting": "none (Search grounding off: model knowledge only)",
+  "model": "gemini-3.5-flash-lite"
+ },
+ "normalised": {
+  "location_setting": "none (Search grounding off: model knowledge only)",
+  "model": "gemini-3.5-flash-lite",
+  "answer_text": "**Yes, absolutely.** AI can generate videos from text prompts. This technology is known as **Text-to-Video** AI. \n\nWhile it is still evolving and sometimes produces strange artifacts (like morphing objects or weird hand movements), the technology has advanced at a staggering pace.\n\n### Popular AI Video Generators:\n1. **OpenAI Sora:** Currently the gold standard in terms of realism and physics understanding, though public access is still limited.\n2. **Runway (Gen-2 and Gen-3 Alpha):** Very popular among creators for generating cinematic, high-quality video clips from text or images.\n3. **Pika (Pika Labs):** Great for generating short animations, 3D renders, and cinematic clips with good control over motion.\n4. **Luma Dream Machine:** Known for fast generation and creating smooth, realistic camera movements.\n5. **Kling AI:** A powerful tool capable of generating high-definition videos with complex motion and physics.\n6. **HeyGen / Synthesia:** Specialized text-to-video tools for generating realistic AI avatars that speak your script (great for marketing and presentations).\n\n### How it Works (Briefly):\nYou type a prompt—for example, *\"A cinematic drone shot of a cyberpunk city in the rain, neon lights reflecting in the puddles\"*—and the AI uses diffusion models (similar to how Midjourney or DALL-E generate images) to predict and render the pixels frame by frame over time.\n\n### Current Limitations:\n* **Consistency:** Maintaining the exact same character or object from one scene to the next can still be difficult.\n* **Physics:** Sometimes AI struggles with complex real-world physics (e.g., liquids pouring unnaturally or people walking without sliding).\n* **Length:** Most tools currently generate clips that are only 4 to 10 seconds long, though they can often be chained together. \n\nDespite these limits, Hollywood filmmakers, marketers, and content creators are already using AI video tools to create storyboards, background plates, and even full music videos.",
+  "citations": [],
+  "web_search_used": false,
+  "search_queries": []
+ },
+ "score": {
+  "mentioned": false,
+  "cited": false,
+  "google_position": null,
+  "first_mention_rank": null,
+  "competitors": [
+   "HeyGen",
+   "Synthesia"
+  ],
+  "competitors_in_order": [
+   "HeyGen",
+   "Synthesia"
+  ],
+  "competitor_domains": [],
+  "cited_domains": [],
+  "answer_box_present": false,
+  "answer_box_domain": null,
+  "aio_present": false,
+  "aio_source_domains": [],
+  "score": 0
+ },
+ "response": {
+  "candidates": [
+   {
+    "content": {
+     "parts": [
+      {
+       "text": "**Yes, absolutely.** AI can generate videos from text prompts. This technology is known as **Text-to-Video** AI. \n\nWhile it is still evolving and sometimes produces strange artifacts (like morphing objects or weird hand movements), the technology has advanced at a staggering pace.\n\n### Popular AI Video Generators:\n1. **OpenAI Sora:** Currently the gold standard in terms of realism and physics understanding, though public access is still limited.\n2. **Runway (Gen-2 and Gen-3 Alpha):** Very popular among creators for generating cinematic, high-quality video clips from text or images.\n3. **Pika (Pika Labs):** Great for generating short animations, 3D renders, and cinematic clips with good control over motion.\n4. **Luma Dream Machine:** Known for fast generation and creating smooth, realistic camera movements.\n5. **Kling AI:** A powerful tool capable of generating high-definition videos with complex motion and physics.\n6. **HeyGen / Synthesia:** Specialized text-to-video tools for generating realistic AI avatars that speak your script (great for marketing and presentations).\n\n### How it Works (Briefly):\nYou type a prompt—for example, *\"A cinematic drone shot of a cyberpunk city in the rain, neon lights reflecting in the puddles\"*—and the AI uses diffusion models (similar to how Midjourney or DALL-E generate images) to predict and render the pixels frame by frame over time.\n\n### Current Limitations:\n* **Consistency:** Maintaining the exact same character or object from one scene to the next can still be difficult.\n* **Physics:** Sometimes AI struggles with complex real-world physics (e.g., liquids pouring unnaturally or people walking without sliding).\n* **Length:** Most tools currently generate clips that are only 4 to 10 seconds long, though they can often be chained together. \n\nDespite these limits, Hollywood filmmakers, marketers, and content creators are already using AI video tools to create storyboards, background plates, and even full music videos.",
+       "thoughtSignature": "EokBCoYBAWkUfRMlodKrM1uoZ3NtWcrDuf9tx2DpnmJntSnDAzvhIS8P12afJrL+vgB6P5djaBPdXX5nYMqMB7AXSuHluYJx1TZreDqQMX+ll+lZ4QBTZugUSeYnnp4wzebNd+EzW0AxUBUyE/YACDKNdGzsVLZbIIy8kTGqk3u2AF5IwkV/TUdsUiA="
+      }
+     ],
+     "role": "model"
+    },
+    "finishReason": "STOP",
+    "index": 0
+   }
+  ],
+  "usageMetadata": {
+   "promptTokenCount": 9,
+   "candidatesTokenCount": 430,
+   "totalTokenCount": 439,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 9
+    }
+   ],
+   "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.5-flash-lite",
+  "responseId": "lWj9avz-L66z694PoYPPgQ0"
+ }
+}

@@ -1,0 +1,292 @@
+{
+ "meta": {
+  "run_id": "day2",
+  "question_id": "q007",
+  "engine": "openai",
+  "market": "us",
+  "question": "Can ChatGPT make AI video?",
+  "checked_at": "2026-11-19T02:41:21+00:00",
+  "prompt": "Can ChatGPT make AI video?",
+  "location_setting": "user_location.country=US, tool_choice=required",
+  "model": "gpt-5-mini-2025-08-07"
+ },
+ "normalised": {
+  "location_setting": "user_location.country=US, tool_choice=required",
+  "model": "gpt-5-mini-2025-08-07",
+  "answer_text": "Short answer: Not by itself — ChatGPT can’t natively render full text→video files anymore. OpenAI shut down its Sora video product (web/app closed April 26, 2026; API discontinued later). ([help.openai.com](https://help.openai.com/en/articles/20001152-what-to-know-about-the-sora-discontinuation?utm_source=openai))\n\nWhat ChatGPT can do now\n- Write scripts, hooks, shot lists, captions, scene-by-scene storyboards, and voiceover text. ([coursera.org](https://www.coursera.org/articles/can-chatgpt-make-videos?utm_source=openai))  \n- Generate still images, short looping GIFs, or simple coded slide/video exports in some cases (via the code tool). ([shotstack.io](https://shotstack.io/learn/can-chatgpt-make-videos/?utm_source=openai))  \n- Call third‑party video apps or plugins from inside ChatGPT (for example: AI Video Maker and other ChatGPT plugins) so those apps produce the final video file. ([openai.com](https://openai.com/business/plugins/ai-video-maker/))\n\nTypical workflow people use\n1. Ask ChatGPT to write a script + shot list + captions.  \n2. Use ChatGPT to create the prompt(s) for a video generator (or pick a plugin/app inside ChatGPT such as an “AI Video Maker” plugin). ([openai.com](https://openai.com/business/plugins/ai-video-maker/))  \n3. Let the connected video tool generate the footage, then use ChatGPT to refine edits, captions, and a thumbnail or description. ([demosmith.ai](https://demosmith.ai/blog/can-chatgpt-make-videos?utm_source=openai))\n\nIf you want, I can:\n- Draft a script or storyboard for the video you have in mind, or\n- Create ready‑to‑use prompts for a specific video tool (tell me which one), or\n- Walk you through adding a video plugin to your ChatGPT workspace.\n\nWhich would you like to do? (Say what type of video — e.g., short social clip, narrated explainer, presenter video, animation — and length/style.)",
+  "citations": [
+   {
+    "url": "https://help.openai.com/en/articles/20001152-what-to-know-about-the-sora-discontinuation?utm_source=openai",
+    "title": "What to know about the Sora discontinuation | OpenAI Help Center",
+    "domain": "help.openai.com"
+   },
+   {
+    "url": "https://www.coursera.org/articles/can-chatgpt-make-videos?utm_source=openai",
+    "title": "Can ChatGPT Make Videos? | Coursera",
+    "domain": "coursera.org"
+   },
+   {
+    "url": "https://shotstack.io/learn/can-chatgpt-make-videos/?utm_source=openai",
+    "title": "Can ChatGPT make videos? What works now that Sora is gone — Shotstack",
+    "domain": "shotstack.io"
+   },
+   {
+    "url": "https://openai.com/business/plugins/ai-video-maker/",
+    "title": "AI Video Maker plugin for ChatGPT | OpenAI",
+    "domain": "openai.com"
+   },
+   {
+    "url": "https://demosmith.ai/blog/can-chatgpt-make-videos?utm_source=openai",
+    "title": "Can ChatGPT Make Videos in 2026? (What Works Now Sora Is Gone) — Demosmith Blog",
+    "domain": "demosmith.ai"
+   }
+  ],
+  "web_search_used": true
+ },
+ "score": {
+  "mentioned": false,
+  "cited": false,
+  "google_position": null,
+  "first_mention_rank": null,
+  "competitors": [],
+  "competitors_in_order": [],
+  "competitor_domains": [],
+  "cited_domains": [
+   "coursera.org",
+   "demosmith.ai",
+   "help.openai.com",
+   "openai.com",
+   "shotstack.io"
+  ],
+  "answer_box_present": false,
+  "answer_box_domain": null,
+  "aio_present": false,
+  "aio_source_domains": [],
+  "score": 0
+ },
+ "response": {
+  "id": "resp_0ab59315a046a1cd006afe61d2d48087d0955477c3ebfac676",
+  "object": "response",
+  "created_at": 1795056082,
+  "status": "completed",
+  "access_programs": null,
+  "background": false,
+  "billing": {
+   "payer": "developer"
+  },
+  "completed_at": 1795056113,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "image": {
+   "context_compression": "disabled"
+  },
+  "incomplete_details": null,
+  "input_transformations": [],
+  "instructions": null,
+  "max_output_tokens": null,
+  "max_tool_calls": null,
+  "model": "gpt-5-mini-2025-08-07",
+  "moderation": null,
+  "output": [
+   {
+    "id": "rs_0ab59315a046a1cd006afe61d35d6087d0bcab84923d7a1ffd",
+    "type": "reasoning",
+    "content": [],
+    "encrypted_content": "gAAAAABq_mHzX7N23-J-iAda8ktVUPa0f95qoPshkHXQX9ZSS-RQeHJ_onmSIouIMZEMm_UgjXmUKnFNvMCKXw3xWKqw8-Miskh3z5io_WYO8qQN_Yxu-loOm-DlL6UnNMpcof4S3LeFfHgbqBYG-J7AtDokQ1TZh7uJR4eUWB3x2G09pBqXU5n_aOgiw0Uu4d8kuXUi7Xm7CPjPQe7swFOqa0bK-rJ2-vlfyTngQg9Heov9GfTLaReM6xcrRhwB4YKZhqFr2ZN3plwLUQb8YBxY5ulufWahk5RPKj6ZxD8I7nDmQhiTqKPom7wZ9PwrDrL4rK4krEulYOsjhimpp2xqjg_97wawmBD2H6NriXaOobk7QLsWY5_-GLQVT_NtYghhavNn40G7ek-FvwyZ7TqvyH5LopmK_8CHnBrht7gFgQnlHcXH4527iETnSO_hBzBPBfaXhmET2wLmFns7ZnvdMMZZnTTMLr3lTXwEnr8y_KrT2krHEuSlMYM4oVE76D9yxmtPNqKnIMUhFaucFl6EuH3dkJuzqlglP3MZR2al4g7g-KPQhs9OUjjw-eYv6WhI1TaRksohYOG7UYABoxqL4F4ZfO0JjJgm1t6tFWW8Hea1JfjZvfummhGTDWFJoloiddI1QQNUy7HjmK8weBtW8Xcos2LF1XbKoVlzKLId5gJ6WDbXAfLE7sNT9Yq2N0w5g8ICMlBChxes7_Z4UlWxqIE_yQkYm-KShOJrRK3A89ULHQvOpjLrjIRs4h96pknarTvOqm4gRWQCqiezSFqL4Zg2UTVOXAq-6uuPY5stgi2t_gVp_TiadP-hed_ysQWFrq4fwLWmhPtqKmhRGP8gqvuwaV2NCL7NGU-9Iav4xSnHIZhwXW2frGHX-63SICMale6EeApFfFr9xgTXLx2llOHp_XexZDjq6ePyHUSBL1bS2iW242--4b-_Xb2g4R9lD5u-4uRzmvwpvmVRwaCsCQOkLgp1VCMb0Zcd5LFWi-Z1L-kg4nD1VQ4kaqCz9qRfNf0e-TgTkyXUjgw5BybrBwFDA_YKtzdOAGbzpyToEtxUsiJYPynJl9XTiWizmXuLM0gTdndI4JDXVEYouikd5Y6rT93uXVcW_lbv5_oc4M1ON7qBahPVKuDrKIY3aWqL_5hLgvvsSya54_MQNDR1RUCEAkVJmwWdj9mcdXCioc_VqOuP_wlN_gCAGACFsVf_0LtvdLPAzvWY9hHsdZYunAhDQRbXGkBfP9Yw97YPc87impUo8UuVfJkQ1Gp9COyqFhv1pOpSu0jvUYRrjJXTx8EEF5lZmlL3Yyk7OIH7GwOeVYpsbK1wkQQ145eqgPRC-AQQBiI5tusU5fQcHXcFHp6WXZzJvPgcfvDVx5FFN1u7IqwAOvhVNPIttjG6fKfngZTWsxj2rt5slsxdppp34HNtswqEndm4T1mhRstVKql10vRXLq2FjLxGDa_zPf0V8wNg0YkjRdxv9737I-GJWdTEpe07OeBUEQXzF2YqQUxczooiR4juH3sC3t5KpePdTTAdV5s_KR4UD_zj-N9sNf2LTV2fJAd0zpwvE3QCnLsOKJ4WDrXzhe-JvmgCbZW5H64rVg8mlhm0ZlPvYkEv_tgc7Alz1nKCFRrIy6gOkmdD8Z29-CW8_HnYFBHGJm-0seBMAkB_ZpGrYf5kvPzdrKHujEaaE69eKD4AxWOB6UWYfFA5_9NKJPd5nbPLpxOg1FJo2i-HuV8ZfoJVFThI5NtW_pCsKxWXVJ-CoYu4Zpz4GMXfCkhaSNKwun5vhpA7GQ0YzkXPoMJYI_tHCC-dWSpRLRs-JOz-HILcXxiL5nzxcBd4DB1a3CGGbdSqlh8XtU-RCJWoet5jDCv7bc-d-d7mcd0Zi6IjfZ3jCiLNFoaQePwzwQBr5CKddSTPBGy5a_mDH94AMnPAWso85unNEmFJqsFIzduD2ywC5a-0s3-9NVe7SRPpr73xOagIl2-oG3Jb5Yz2Gzrf7xn6Z40nhTqQKtQ6Xt0KmnFBLRFLh-de05QLREIuuxgMMbQx2ikfR2pJ7tv9_j7_RfKVu8RdYa21OqkiPxjR7iyAXXw2W4L0ZyUAILvrBNUW0V-XuUuCq-4yjEP_bgw-4WJVXUZeZxBcflTdl7x_I1uXn3Pe0TSiI49Au3r3yaIh5PbVmH2SPiTYsgTVuTfMvXKRvT2rK-PuUAQoeJaOyAoRKgYAz543S41cqb4HZP1b-6Oghv3tX14z6aDp8cFyoypxQ3v6aN1-gAbuvkoy8hchP5S1XWUrFRPuRTwtjU6YgerWY2QaKS8hQONMEgUsMdLtmqLQhDzvAIMCQYsMYBmjcdveUJHDyaF5UytVXSvEQNIDljJlyrzkFcNG2JDOf-RoCXSNdvIP66vnj1cb1b8KNnZShF_o6A36rTR2BxCJBvAKx0bz_8t0j41Ba8Rlk5zEke_zdruriDJjwYgxVzwrjwS9HyNZs5-Q6kajif9fJnvqQRxiruQFMg_zobx1T9JOctgczoKIkv4CvQ-_MXJFrk2ioqCrQ7RwrlgbuMCZqiRJLXLBPZQGX7QCIYrlNtE-yXKmmmRTf5U1ZnhrBKox1hBARRyHpnxabCCQHIIGOu9wcdoxEy5bObTxA5YQvecX4Pxp5okd4sdfF_JezFaTaix99NrDmXJncbuwzpmkAwRtyss4dUd0iTKR-jHwWp0wBbneReQjOFcJiDHS0yjx-xNRIWXwHBAzcWdOGp3l1rEgMFOoodrOjwMUGik8BaotMURdMx52s-dGgAH85FlRWQuhxPb3GUqTW0JpZW0v00UOVuvE_a8jOq0_FsUWxigF1HeOJ1Y6SpUdEHZbU4AG2hgsf0ND823LhavN2kffCTkz7zyyrhuySZ8OAv3NP7amiMDnjPYRf6FuYwbI-8DC057YTU6TwbXqJKPqHPz1jpXOAmJkINWpxjZLlUQB4br7o2nXNNwg_FhgCuI4gsSPaSU-prHtKcQEHihvbkxr2TRMo1GTit_I3dXC-6zazVHq6W6bAwJ1hhk47ARxKIe2R13Xs0CWnabA9qkzeSVAygl7cqfZtu5MrOouM8SGERAWjMXdr2FJC9RG2bZxuRgPTQpbRgSIPrUJ-uG3lH6wGHl-SCP6qLLI6T0SVZ7XEpe2PwByXiDZGZ5uiw7BXsHTzP9DLi02QjYock7TQFbFaKfzBexQCWNcbzhdDTy3wIV4IFJzH2Z-hqo1DX_4t3DXFvmFbCti71frzQTHaZ4wnMdSmSB_wdSL8cOCWhTc9RQg004E4tqGTC144EVxlHVKIZMh5x9iwsOCAEce93ou6q70-yDSsF3QsrLUfYyvBohUQnzoReBnBuiCXmsvR_9uV9nliSsKhklE79xmFAzuBENyH4ikJuDC_b6HAcErc88YKeb-5MDoNUf5gYSKvXhrghnzilK8FtNA9qpbwzQiacIKknJvyFrYubUcx5lGZ98ZtZBreCFNZyhF0SJbZ8M1NzfssPqNGakWPJ9vqiPTS7Ni4yGUdNtXUCFV5FxiWr9Wuzplt2M84OXJEoQ6nvYl9yN2yARHWEih6eaBk01QQwAV3XYHt3onN98LOY-GC4FD8_oZNQgLty-XpIL4TB0PYEXXaraF98KFjpTCyWhyrCtVp3OP7GcELsMCxsBQTpBe1T-wknf85j5aPAMZ6RJsWrBcsLmmsp9XkS4IwMV9oaEy4yOUwVdbmPfj9Wa67tR_Oj3UNCu9xW-wycePPwmZX06pd_plg3c36YgeAxJ-eF4Xj-_bCt3zyJl9DbLnWWXUU2ZYbJq3KKo9HJ1qxsd9j6-oWGhg8LizXTWKcOg6Zl-gRFDpw0Le1dB0iODhi0C2S83KyJio-BqqLsXOzT6OBG7BC7i_B_CThdtoiVt55q5Ed77ZLeQNI16zJeRnyH_HJi1ym2H5D0-QjW6nXY5wSpcHrsOCbEgVzZ5ttLxaqMIUcpXdB_3KsHFMDmS-x8a714g-F-dv7F0iFUz2wHPAaPwAQdrACZ2JuQzAU0auAY87I7mNM-fvdZeq1f4o-vQY_3Uape3X7FEPgrLWS108bG_c-qH2Y2PRfVy6J11i24YrMJGcmGfC4U4HJT45he_UmjrKbYGuOt_1Kro4WRWCBFwUwF6JdmdjOFjb83Le9E2_hYFLxnnQWNQ2yGjPeAgdQ8kwSrgL8K1VqX7w6-6ApfS3YZmomPUbvWTKaYrjYd8ItGP7KweBCMqd5Z56Aiob4qLZlUtIdch6Xu_obW-Us5xsUX-Q0Ib9htuTr2uaOY2aysjIzNVwBtY_SDQWIF_E8u2H009s775bC3ahG1QeZhjp1iPEZYmW9DkCJj9kX3cbReHu10YSN49y3RH_4RmpaZNd991jNJR_K56BhBtRHq4lOMUhxooX1kVh7FbAFqqNV-QgLLULRJZFmmsftPprkesvKKoD8jgR5jsS-QFxy8zmbsXZGYxhozDZgeciips46anFxl_BnzvypUlOJJaiG4XmTDcJmjYsEetrMDqOgjmnf2knEP_6Lz9dMyn8LAUTpDV6Nn-MLEtaReKEwD7lLUg5eXVHkuJ7YmVAVd5YBygFds0gQv7-QxeM4Wb6wCw8TgTPI9gLNyxPlfwTjEh4at5726n6-X5FbauEdzcvMnNl_sGMvjEUas0tYyC6yi0ojLtX0wrCCnlY5gjwnMAjEfrjA8B1VxGbgbEd7kmCp0nJ05zCSC5I3Fg7hFQ59Ua0MWqjQbNIeuQzICU8BVBW1sbMAELeSdmnOYO_mW2rjaSjtRAzQfGhyWoIChuwwASowCdLa7qt065WY9O8L1fLfn-334F38KHA_5r_5CQfH6tEElVhKPR3fhdfEOrPiYPhWFPddHxL_ohtVbcvpRiuCSIQkEoeNPUN1-i7f0tm0RQcWCzUPqLd--OMU44dmIc-UyqwDSrfwwf1WoBqpL7xTQ-AQ3RiuEn5Tn0NylZCNdRbYgXn8Cglog83Jf5IpAh_JJgyha4hd2EBbRkGRRm5gKWKnODBsw2fHjCahlxh4QO4pOuki7d5H_sDNzqTIz3gfOLV3BP6L9--h1Y0QCyiJpfLJbJ94kJ0Hyd7TRO84QBndVWT3CiIdtXedYCVrD7lsmivclHR0_QaXEqkIjXTE3vjQfInSKtNVlsmHjjluNc4zQejwLLk8wRfLzI5c3r5M61hV1nyNxP-dMnOORgHFT93GRy0kW6HCXe33lhVIDQRUhETwiT9Vh3WZQQ51uvfc6WWHxPDCtZAgi584qiKz7BhMAduoIQPmWEu6dzXG-ibXzswJN3cfLnSKJAw_gEhUcBaWOVhqPCcwe8fp6OgNdOGxs3ZO__iMiuF4hGeqU7tnvdjXQx5NxH2g4HKu-r9SjuENsaoP4oVIXWMr52bwemxEw3r-onYNOr7lQYuFJ919RyQMJNpf1TvM-_fzYdYiIhGg_TwcshxdOD8Hn0uN1jGg2LBPk5OqvXS8Tv2XYiF9u7PCi6VJvn27v3Ealo6YEhTUuMfzX0VqJdJUW7wfYySxjzyZrKeiBtOM4R_nE-7KdQgMNYlTjoSKWroA8Ej0vooy5YJeL4xKW-djAULCcdRbdgDwDjGdq4Qw9Z8yMRg88ySA5nT3ZHP74mcEvrfxvH0PdZ01jSbAjv-a4V4mImWnXuT_kq1WFbUpbMgZT1lFg0zhrDMKIy2NBlJjmxVO9iyOsic8dWPm7nFjT4O-vZ31fs0vGcR690cZR23BqzdW58cEDOfgXk7TGSIK54VRxuWQ_MUnFksIBOvLtyIBdK6riU1Eebh6SAEIw4xOGii4Ay7Eq6zrR8xXlYaJJ_JnBWL1-2jAGPxxHvDhjZWMUR6RucS3Yt5qoapaezUlbScAISTMJvQitLNWJmzbfdfvYUMpdrsvtCZyES8rPo4dSDLW0oDq_662fCXddUsq6AqxboIiwvHquibDBxHV9Mw5TrjM10TJS52Q4EfzD2d8uSFJ9XTcpATGW5zrDO0OpUgLXzfDTsxbMYqQHQVYBSUr1la1TurfypoeeLaC1t2WGBOKZKINYmj3R_J8YYzV9fOn6cyfudBsL04SSMZTi0Q1rJ7Zih55KbXiLvc4UnQP-hAHT8iwVhnYElPYHqCxX_5FP0ifJd5CX4uFe29A9coVGwpN_WLKviLFvA1Z4xoE4s3r8vaiSCENMkQxzPIg1oHfY87C21nhvGJh2CWApKkD_94lPcSTtcKJONten6kZjuvPzx93yumsatRedxwf7zKYmziPD4zcUuLmJu3ZyqNAsbwjDDMnSGaslJ3O9l27G-S8y-segGRd-QcfXQ3qyn6ot2kyNm1gf9w-v-MpvxGxn2LFoiMpGgczOygVpm3942PbGrSViTm6vMqUb1C-97Ab71exl404IOw9dlJHGujQOuM8cmvvu4AzB5aHMwGSgm31oVZqftBqattvNWewOlFG_glq9AX80E18i296qn-cfo9J5nxtmixers1rObNbErZxxh0_Vg7et2wrCg1ab3MmUzWXuJGA_KbSlaiF2X1s__yKbSBpOQnl3wt3-m4pz5hsl6i_N2a6tDQ75GpuKPiEHfq44YSXDyFSdbwBtRhBd8ge708y0A0RGZzizz7kuCEHDpmnEiG26fJgc4Jn3yfwT3PwxqrJ1h0vRSfWDkX5ROoBWCBXRv1YZz7Ph53hf3eA9Q_2sftzhXWa5DueQYfpepFJx6dHtrP3BTf40cT6fdtkRxfvH28UrZZtsJxLrCDb4pbNAscr46A10ckc2BtyoX7bQY8R8rD-F8H_h3XP11m97NDCWZJAB1HCIFcPASfVDU3rU8Rb7epr7UIBds8iigXJR_QQ5yvzzYrn9Yaqwl5-tFVHuBYbu7bthovJ3LIV89EzBr5pg==",
+    "summary": []
+   },
+   {
+    "id": "ws_0ab59315a046a1cd006afe61d89b9887d0a39e32fe850b5c89",
+    "type": "web_search_call",
+    "status": "completed",
+    "action": {
+     "type": "search",
+     "queries": [
+      "Can ChatGPT make videos",
+      "ChatGPT create video feature OpenAI",
+      "Which AI tools create videos from text Runway Pika Labs Synthesia comparison"
+     ],
+     "query": "Can ChatGPT make videos"
+    }
+   },
+   {
+    "id": "rs_0ab59315a046a1cd006afe61da664c87d0b9ff64fa601b2c19",
+    "type": "reasoning",
+    "content": [],
+    "encrypted_content": "gAAAAABq_mHzXicIS2TMayjyivin2AqT93mDfmFTDmaMFUiYH94ZOWNJwaWfvZuZBau-1opO8MaxkrSmSGH0BcCa6zq3dh0wtMPatKvxsQb4ae9LRxg2cTYIsUQszLYH5Q_ozEwK6CF-0hDrloSisT3XEYuXFkDqgIjm6nAvQtyL_Cu6vCo7XbH4JtxZPurQd7-sHtNNTLeNaGwzj7wYutIrK0TfpjJn0suQiLEA3ObsO6oiQ4dSmVmhCQQ8hEKjrJdHe9_659CIjFHbEXeRHOyh8DqFslSt__BRRY7lyM4aZVWRy4QVJB_0qN4Vh9cDwWRBPLeHm28qaer7fg7mRxmd4y-dcjmKD2fyPkRCWyXX72AzxB4OFX4jE2Q4FPQNWz2PXEleFfyj1FJBGTjDGy91WvXFU3dZeUTWuIWOIXaSpHsrWTB0-qeB4j04dvg5gh0LwsFt5tXGI4EOJW1V5pOrbORJ2LL7l_mWLZAgnpZG3GWQUtAGFwEmTpmDpdKE9dStxuhoAAdtcIkjqqUWlVv9lUnZe2j2GaxUAugmjV0y75qUvZLUwTcYw7RECxJWu8gLS6k2HDDYaz6Zj-daA2R7d5WL9lWHRpNKLXtkiOHW59y7nkFUpTrveu-ha6E-4s0EpliYjKQibP7yr7_AtgG7fjhPCeQujVR430jZos5qnPhgqx4CBNFjTkujgMF07u4LVyW8-ItAMGNtu0yCLnIpfP-jWMXo_wktXuhihyd_uAczDPdem4BA6OhrJd3lSGgJKSTZucsHIvytWiQVdNTLfPSevdTtOZwOqB6Ne7DiNYjfqANHSWWKBEkocxCB2IX1nwK7Z_90Y5_mw0lbgvw097WC6LaxpxlNcyPs18VnL2m9AljNUQ56wCKUFIDQiVNgRzUDfjs6mYeARWn_esQ-x6acTWiYIZvdVqu6s6BIdqoGjoUBY7RAUglQ4gQYoyakQ1ACabvkJVQsPQuz0kwl1ePEfpoCrYq5DXWOEsO5Oh1XtyWvvsDJqqVcfLKtOuD0LHAr33sSFXHnuooczixzl1yErYI-c8tLQUmMXCSn7JBy2uDHGyuCQa_P_V95I91b2hvaDIXQ6B6qj-4fLFIHZo_cGzVwi8Lu0DuT1UNNU8Sk2Nh3D8tcJR_ErVlrKLl38-FkYdl4xYCNbL2CDydFdd_AU8cTtmmLVEiP3rkHLJnMxOG8IwaC2TKriA5omYVNK6YkKSW_anQhHQ2EVrnOUeyKSkHvgo7uXl4gtgvcnbf2vlKfWJb05ihMFfID7TOn1b7bpvDsPLBJ5wlqFSqoPjkZcuglWep4naWGC7X7eFsN1ldUVOfIAjzWEGm-ObXxqEQcLjBdQffbBJp8lnR49vx60Kj-T1FLewk7cdPCxAtPSYdcmpiZPmgwFEBvMZ-mYzcz5opJluoyIX21Tc80cGCxzIlColygC8WezdYwHKofnh-If7Tti2uatXXJiw_RhemuX_I15D9E7PcMFZItPuT9bVUzIAo8Ow4DGC02sK7clfTOR2lO4wH_K3hzyehhI3Rs5a0pYlBEXulksw4v-Sn9wkQSCQUZuiT346jcmsGyaBP1TXsqk7gSWJ81J1qT8CNFxAi2n_U6SoroIASl-eCUPKx9ZKvDZX-cMrcOSeajZTNBb3hc0XD83DBD99hmrbYSrJ6HYOgfuNrhWUhIUxH2YCX_fZt9eEGodM3Pa0I9HairhS30GAsHzWYH2uzX3T-LxqF09LNFQnjqVt8nvgr4POLzbqYTpkutPat4gwEZubiVhOBQjFkkuwaZAcAd40YJZwjqgPsves9n8C12naJNk0WOIVNwCVbDF4lTvCXUZ_0nnAGEaL7o8UqHcOqCTnntkOmgf1mFL69SfIMPl6WwsrQdqVvSag23LzYYz6S9TPV-iB9h5Lgewh9SBPq2Vgq99xfAyzc4Jk0uCqcP5jQyX-x5WU1QxKkwDiSflD7aWhggCXY6cVFPPradixexeNcQN0mVsk_3ak91MsOqvO0EFzzkv8X4rVSeRzwRP42FLdFoFTuj1lRtepzVjbYzA5KvQJ7Szcj2iXEI6guzq1Qr-LDx24p9oBjHomjawZZLaiNQ9RP-1iYfvJQfBMDAqhIGGRy0ubRq_XzLSgPtwlfl0PC2tdzU5LoM8gG6jK8DncofIR2BUisn5sjEnR3NRxMzcX0dCsbT9TOPLK0Mas_8XxpRc9XH6WoYIEsd5wtdM1B8hCHdNpctsG02sPpLqR3O_bzzw-roFxPVd9LkW1V091sT4jmZSqZLOMKcZYQxwAXZH9SGRIp4YNHxzOFL_7v1XUwHf9XiRZA5Ja8kjQBnIYNfIKwprmlRwsLAKixmD23sxag6fHgH1F0Sx1YRtPHKOfGHcRzFQDEHyRbJi0-iveqlqBSQKPZdgPcFSYOD3LpZdqcYb-eP2lgqUaqdhc24ktoqM_fwtPfB7mVD76GN2Hw4wiQde9C4iiT7xln15l_4Acy18FR5N2gPi8XZog0Zc1HbSZ74wpevvULoS8fqcvlBAPhRGWm_xjb8WDz2oHfu7tJJZTsEjRCQ-P2tQ2DH0Zu1Fm0D9LONdUs_1wCtFNfTr9ys6AkayYIXG31wi34TRqC0GqFEtzhvK7hwkZb9aJ-KOLZX6V9DYSEYBvhkiuoH27eff5hN_a7X_D3A6vd7mpHdE3Vi7s1IEpTpXqtbZpBRoeIXHwq30OvQuDl7GTe526SuD7Rn5dAHC4a1WoQR_H1viqhKPJwEQvqNKl9oKafGZo1CpR0yuqo5EVV1jwebEf-tlstaSJqRXZli87e6j4JSt7gYe87o0dhjsuViCK0R7XleQwsrc9f28v3NEjETB57JwZY7AMEyfcZB8CeG9VSHsyBNRajlxdQ9FNj8-pQDnff7TCWW5Lxlvfu0eCNsZaNKteWZ5fB-VI8amJbc3QFXM4DjQflQ_rkK4mvvpcZPlR4HYIsLtaDF8TjTTIB0MRAUn1aYxmqU-rsg9IdAoO7AN2xU00aFFhFHgdHrVcbZo0YrDTSac6msZd7bdYJDfASvpPlmLpTvqNT7t17LAlQq6wzgI9lZDDlMqAUlL3hyyiGfEe31XT-3Ykt1R56oTHpVXL4EDgMFvEfW4a27FFEiY8c8yA7pRglGzBxfMeIzDnVlzPO9v8fMiZXH1tbl0G8NnAhgosZoJ-ttYkYVSXh5mFM400gnRknoal82fYS4yxG4NmFLTAzQSmUBlDG-yLG6enrj6NbYwSF7kDB3KxDC1Q4ZC41_k4tKiUcKDH0e9dXaL2qL6hzgcjEBWynPZf7g0yVYnAAetstUORXoqxbJEdVmPLritoE3CXMz5c7v2rGooi6elfpV9-SJdoPEYfNQ68gcE7pr-Rg-_e3Ru3yXlTCv1XdIkeaVPZOgxq4hz3HtoopTSGGzoIVr7GzPyD6NyLxyEI7mvjDAEOVIwtw9T7PLnLdlrJKuAlob3auRIAUZxIXv7aIlJDA3A37nzrvJdMs_36o-MnxbLG-nu-wxyYhoi586I9EBslIdOHtUcmNOTB9f4Pz7fPrCgDObib739Kp8shZtgT-cKyXkkDIXSG72lK3E77EcCQAECLBXYlWnJR7iX7jzvYUptjIA1OwFJiJwD0TOC1u8FdvUthIH_B6zO_N2Bpy0BBA1XRaeiPsjFa9HTT6IZJCRHM7Y8CRXMFM_TylumOYaHVWZUUyFuXDpLFFMLY0gGAQGku2s_7snhsB4qfJim6tLeGSN3dD9ABOw07HEnGo8-QbK5ClNPPCuIAQyE9zg2oeXyMfSzZPvn3wZEU2Zr4PEpFFZMG2r81cbcSEEmTNjoIkqhpZnYgCQ0nLlRtNy7cmbhn4hwcXmuHVX8LJo2f0TDJTQGFBUwq_BrTP3b-_G0vBdhqP79pWQJn47fV9N01ejhatMNkUvQAUT4tBZpD2uj8IkilrFgvFUMdBFs1fwjfgdrUddrYZIlIHbnblOJ2ktvxyQyFyEVoHHvy3vGDune1dJ5hYAJKAfR0c_Xnm9luYvc0q8dbsgSwDhxpdxCmenp_BB5pKNWtmOnpJDflGENDqAGExIlfbYbQ3liL_7HlfCbInTaeemm30eRdCvApiJuH2D-xAVtFMsHsGZYfxodPmd5HVts9qfz-9_kRFEJid9rK8AwDxhWMUVPg0AGZkJHO7j3eAQAQpD9E3yDN1Ao_XOsLZZQlu6Ma_B_UUQXKkWPE3TVUGIHruFRlwsBEViO6YDxfPMzM9WbTqAEGrNuK7rVEKN9-YppTe85n6Rpojd2c7_TObmDsZkBgdgBJkz_Bl8dmN0ciSBF9TbJ6qK2gmYgRNS2ALlxUMXfP202R37drow5drybn8_Wd_7Quqwwiw2bc6kzFIgKNgoIX-fNi4da_KRc5ocsm1hysjTKFoXE8HJGinavwcfoAvZLHmOON51K1IZd2pNc9wvwav1zmKsvbYah0FTmsXCyNonK-I1gSIwplp-lZVYZwIamGn78pf2xfja8KZ3ajqEzGZ-zUGBKc54IDIvj_UVneo1DUOc9A9SEwz62lRcOBmRxEHp-kUzq43B7JIuskCZfL4UmakNQB8hVQo0xWqrEW1haPVtcFhZBY6Mh3kplBmaEw7UuWldxREVw06bqS34DM2xobfiuJ7Oj8DpBUkH6bgFGJ-HwYRE5JpZ6ExPo-XhgT2rJFVP64ahc0L1J9ep47tTgJVsFs_B3FaoZZ-fUPYSpYiExHSGACaL1BLKC1okNGtc4UhFXISRkiRmAJM3bPUHgcQi0sRTnGPniMdOLojhX76qiXkdW-aUD1mIiT45aq1fgG7XJPjnJyLr6gsMgtllNPA2zeoDyfVJwVYAzQw6m5vi2eLJoNtD-cYNexFAdY9gNyisrM71DPihgeFu32KsZSAHJhkq2HIBhZtKK3DnFZpEu86U12ncOwh0s2IKyARhlJDzLgfQ1f77Nn9AU7VvoOpIkx1Mth1dMhvlJ-k0n4NqZAHBPGwsquIKuQg01JnIAnwPVXRyYmc5gMZRZkEjrbbHHj5ibUU0xPFIHzkV_oIAt2-d6BGMwrFUb09shaeIvpPAGoMkyxtrQ5Xep44r7KK8UH1pusYqk46Iv_7iedUxnkl8nCb8AbY8E_l81nzixEQ0lEk2LDhNSgnQJtRB4k1HkQ0a-ErwUCXwIq6rRxvyzNPVAjldw6XfwxWjhBEX5B7fz_uDrKoHVubFUVs5QN2_QZrs7N8ZiVd-YZZHqboZfyYhuzsvAhebFphFmvptP8D0CTazCEH4T2HfxVswFaQ82R9Be0X7CTB9KobdQmHEUxG919tfB-lQcQRgcpaBz1rMh0Bnl3YiogsGuFm0Czh_tlyi_nZ7v1ITgd-yvuCdpcl3aGv8tPCV4WZaHKvB-wWv30aTV_j2mQrzvBlRfqWdnnR89n66HMkAIRtyr-28RFF44MDLEbm5O6t4StPt1btCFktOybp-xN2quRM-71Q9qoH2d0S0RSwJDeLSuceD_7MTAPX-lm3W-9elQ70M3Vk37pjROhjJ7-3rsaraV-RZoRRGvSs4z5klaOBJGxrUwXuLIZpMejd-ee_WtEzRiev0TB1fCsxqtG-C7YQ1tpXk8L7Y6RkQcRdLMP1kr1cqh4A=",
+    "summary": []
+   },
+   {
+    "id": "ws_0ab59315a046a1cd006afe61de5c3087d0a80e281290b649e4",
+    "type": "web_search_call",
+    "status": "completed",
+    "action": {
+     "type": "open_page",
+     "url": "https://openai.com/business/plugins/ai-video-maker/"
+    }
+   },
+   {
+    "id": "rs_0ab59315a046a1cd006afe61dfaa8087d0a8f3e06c983f0728",
+    "type": "reasoning",
+    "content": [],
+    "encrypted_content": "gAAAAABq_mHzn9bfRiC-51rRTJDcjyzZYIX9ELt3SGD6DZeVNrb26_oOWL21AsFONWZrxY4_QLaXMdLUtMZ3uaWx2MRmmiL8BdXWA1WXH6mvJmbmBCprWhFEd8AOEfGAkVTTAh1xZ3crbKtx53h-bl5xp9teGUT6YGvDe9TyzdyDPNkrHrl_8tvFVl0cdNgM2wOKLdDJOR-zoitovSxZmLJttiPQbyeewnVgEZshe6lHiPWpDUyMko5l7oGQmKqisVWXouJW1zVx9FCAThQjpN3FOGN46G7BXZlyveV-BQVkw5EH6q_wKMWGujIwwUPsdytWmdqe_UR4cxOpuEnSXWpOj1kWjOmXvd5P67ehLKjCPyzyWBcxV6g52Xb9So2bn1j4Y3wQRrTGr4CCeL97yTJxQCh5HwAr1hWJTIm_iL84d4uNFavbkMdkeJ0lfpYvCNatcr-n0AyPEMxJXdIJxzkgZiila5bYEQpWKzFVm7HPn-4Zucwqbf1-17yteNwYQBmFdOe0ZG4KecA0EVX-5Cu8WbB3nZKC6UoLLSVz--TrUWdNk-5Vz5_5IFKslaPJQO8fBBEKQrdcCTxRhJ_i8gZ-1U0NJf9_Tk7bFBwpnV34_jxPmvqDw63wMF6hYrEbGHiNSq3Rx6LwcIA9eQ1BGPvwD-eB3Yw6m87fIBVP5hp_u4YKmOqxAnQJJRyz7N6Y36_W_4TjdkRk6yuitN4XBAA7-BqKAI3rKLt9AkWJjOLQ-DbUdAaKAYd3oH8RkZp3Pnf1kixCqlFRZEdh9eGV_P17WcOy-rLouzQIDzr-TXiBhRFxLhH1jyMAgriHK2dl6-hegIIftRLHLqln21AYxMvRHkpG2tQC1iV9yBuzJZNXjx4LwJxCf_3e_IJ4t-ybs3x8YUTmBTAbYrO4Juzvr_EBp1Ef3z79F3NX5vUEyPzpNYP86RR4e2O37RDMVuX76XYMR_BflopN68vTpz93j0fecjGNaiNGMkeB9JnnC0K4o_2ZH_gaCmAEzj5EESfsx7nkXZoAycgeoGlcKJOtbb4Fca3IhqnXhGJxNUF_XxAySQEqzDe6QnXukTlufQx1SPzlMkxApq4CJEi630kqzlVZmaF2dXG1mN5i8HWfKd9tMJBeCQPQG0GRLe8kxkdggNmjzS3l3-R3fGoN5wCi_I_iV0EIO_DD6S4IX2dztMZcEQ2XjE_GWXYPAKiJa3TuBCHr5_ZPWFMynaYnezGNkkuI9hXr8EjQo9SV_znaJ56Wqk8uiXRRn_0TuffUZ8oybHdjpTBrLYfal6zssC9Os_6hKPojCXqXaQo7Sp2bD2NP_WgfBKcidv5kaoOfuYy2N7eok6wqHuo0930jqoPtMFRm9JlcNcoNkHBc4akvFqBXFY_xFLYEk8IgvX2hSXEk36CxSKOg7NAaa5Lmq5axCk_ra1jitpCvP_yOdRcPSA4Z6xm3t46RcQ-Ppc8k1f9nbZvFs1hxs1Fh9kbnehIQChB_YTxnvkt1pVvDEReTegaG2EL0lvcS7WHfn9_jEBnaUKzkGqHTwU2XMYNbOaAkWgAHx_z-uvmF9G7Ra6d8qsqIEKL-9Pr7fQceS1kDq3FomdStKJnPqcVsGkFhKSL8mqcwabnHNri_c_nhvV0oBlWsVrgt0EkKIvomkfBdcmShhibpjzp05uPY0SJCEECMAZV5kFs8eYuY-zBLeG_-L9xDYHwBWu1ToEkxuZdE4FU6Ks5seZZXvZLHCAvqXUQNaNcajnSM-YdtPpMXont4HNa5a_tb_JttXGThvqUGVpJLxBteZo2921OWhlzry3C3mUGmLnTfFha9Z1stxxcZ4ze_y7rA6dlibkYnXXkg0X3GOnKflNOCb0V-w6A-ZRBRmwW5CR1N5oKmx1iVAKNgLW4wbFc_uDIWZiQFEx1fqOBPUTqPadHAqM71UpEqj3NebXhpZ2SHbxe8TGmLRCJswDewJcaiUFB25BjjxrtE7Zlhd_liynXJwt8WdR7xLe_MAbZDmQxbyMPMgVzLQ9-Wo09UVUJOl9zKmQEsIilSK3hWABVje3unl1CLGtnw9wCfNgZ4cLlmPJxRtCpyBFQYj0HTbEZGADDK8q91O1bn-WnmGshSiZCaInwE1OaehKU1RCC9ncyWJUDDRVR3245qycspglvRj2n_E6pH1sZRYMdFZsuMhwr6vhDfr8yobIrSbkbSk-gjF-dzH9Q4NqOMQp6H3tLz7sMNKDHv2lQmO4_XE2u-lWn1uy_vw8lQFf7cU0_IiJnPTjzU5yDb_flJ_TkZjH_45cQGVTkhKZZST8G0rGUvx156upqPQhPz8GmPPu03DIrhQbmTqXvgMOdC-GH28VL6TpnuRdrGTqJAueU0gJ4e8YwwVj-2uc1XldeiZcU0w7hvms9Q0snvvqZieWx9trHXmtJ5_bGNFinhRKmEjPYkv5DDBeCmIlkPOND-qTuY25mDBe7n7lHHFlDmiMof6MT9EgewyH5ef4PHTJ_h4cZVEoKx2PWxqILrMSKZ8B14c9GHX77GHbU9GmUhWA4zYJqZ7sIJELbxiJ8dwe68X8GAr7DimpjJFDww1LqgTe1jbMvZRUWDjwFlbcmDFC0QV4lNvPtZPzq9cYzkvYxEf3RE5eBRgQ6EIePBFfbdjzHE2-8LmMRHNQFI7QBTi3LzW7oGtjUbXRTRD_mWj0vhh_BqtopWeXb22X3D9sIiOP5FPdhQZpTp6h8GAKuwKvfGK38Yc9oo-T_M8CrwkfxVzS7ZZhgrkMzmR7qx75HjYq6C3tF1Npmw7TNGrZVt0kch9wYf4TVykqRULHJ2Czcr6-enJ--Me2da",
+    "summary": []
+   },
+   {
+    "id": "ws_0ab59315a046a1cd006afe61e0ae7487d0813ec35eb123f728",
+    "type": "web_search_call",
+    "status": "completed",
+    "action": {
+     "type": "search",
+     "queries": [
+      "OpenAI Sora shut down April 26 2026 Sora API discontinued September 24 2026 OpenAI help center",
+      "OpenAI Sora discontinued April 26 2026 'Sora' OpenAI shutdown announcement"
+     ],
+     "query": "OpenAI Sora shut down April 26 2026 Sora API discontinued September 24 2026 OpenAI help center"
+    }
+   },
+   {
+    "id": "rs_0ab59315a046a1cd006afe61e32ebc87d0b032e89169f16caa",
+    "type": "reasoning",
+    "content": [],
+    "encrypted_content": "gAAAAABq_mHz5c64H7AM2pA1SURMEQ0XccPzRZZ1FZzEzsXmdcPUGpFg8WFDnrWuGLiNvoW0AfVmpUm8uwMSehRpnc_AGIIBNiqM5kSiLxP8agECy-IxDGRz1quwGrqZGTDL8SC9UhQLxu6q1ZhbPfHJcxvsHemVkei_NphWKJ5lTrUixEfpWwGl8mwLgFXrDsM5DTvMYC_vTLexY1MIe71142_gnGFa_iFU6FxLWXpJI5N8zPMhdAJQUH5qmASgp24cZXel7fnVj2RkqyOfCK_PRrYLhBQni_XmjBt70Xt_2ejmOwtXFPOE69AXDGp6H8rgATEkAcJjfCTeQH629U7fPSfvZdJleBGgGmmR76nbG382DcAfh9u7ipZkQ-Q9jj2G9gWhL3xFtOjLrQWTbMzUt35SATpjYZdHd3New95vDRyJic5e3kcFPcqimxbqE-7buYb9VXwRCRVdFZTl0s30t-nMQSLz-i3PYC6mlcMEzRULjbsMS7iq9pPj2QMiB8LcpuHHuxzvuOmt0_2kTU71VJLfaGzysYDlimPZicXYLUiK6lRNNbmYbV8eopFbZaPy40gwPvL94_-KjS_uTR_4wWYLJ-5W6-SWFUt4mR6zyITVc9WK1cfhP2UbgaJjFWviT_RMA0dRD1DM_owp7WvlpAXz5sgrunIosYJQ_YA37OCyzrVGtXGCTAOAnnNtymybEBph6_xnGOUVKFwx8h99yAWa6d1jFOMZriIW49s0Ybn1E8kyyFuPthaXESRwxnjjUSXqT8hzzdo140t27EoSZa-63vxRkUltpYqt87CfYiB76BWuQ1wKy8dB_aJNVWMg2ja0B43-8Fbk7dppYz-CYd0t1zGdzNDq99bBPHP_XDFoEsZ7QY7ET4b8VumSjmzk1N3IipH_Zx-S2klWahdvPlSZwd5ZP0jGeFFxI0HHTajmyvCfhYQYYtJwXNKMcJY2iXxwaDvfCcfEbDlBuRgTEBUsQV_GtUkG77rKzsB4Pj_FKUd8craowid_Uax47mYob335N4LZjopBlnsrdRr1mi3TQFIU666Oa5iY8GukKnK3IwMd5D9TdPZYTz6x5c2UuMySXvrsufWCKQQe1fa3DbRWIEJQ0n_sOyYVY77YB9ZMb_fxr3O0jW0D1AvCojARk6mi8stSxslO-naYrAB8NJF4N1juCHgt-t1VgBp75TVIQmcKIwZhJCF_FbHUkg-8i8Qs3skgKPbJ80RiLJRlcy_vkcseAPijRtJ8JRvbtIcc097YqPUAQwLEc1ALeghupwBuTYEg9p60i0pB-zpasN-xOlCUBwuX1d6Cq79lZMDUrNZCuRfDo1IMmbTIr3TcxnKjPo3vTQt6SFBD0lpxWLSnTEGyzaBc0bFc6DCYxLX2PaDwCmO59H_8wASlV9PPMrYAaV75g8YA8xIE-44p90znDoAlvlZwXnQ1kmTibYP5OYcnk2T5AhY-pMmU1T_Rrnveh9pf1c0D6zlrGN7t0YcHgjT08JAeAVEdqJEw3Viy0UnYFyHW3opJ1U8ISmQjO2fcix3ml-1AQrK02omfFv80fKXUmcAUL2DwGJm8DvB4B6HXt4TMgI9GHb8Y9HdbJzEUNwZjiISaY91Ljd8Mt-xMHIvnM9WWBmpUR1GUJK0yEtPj3YOXbYwtN7w935orLhXjNmEFfHKmenh8bfhChkB69cOIz-fF_QIOPtq4YFgjjUeS8Nqmdjs96ErDY09TwvQaRHNtGeVypMls7XxqY9jmN6uWweiTanpbbW--5JNzggGwWE3QNDqMzPFbu4AlDShVXVdbpuBsUYmOnRmp0lF2FadhB3nse4GC50aVvT_FWaBcRQbxU2kRkNlilgmzotFmBal9tOToTAkBtJn6izzVV2hCVtc8o0kD19eFMNHGhvyGTRUWGflxmkHiAjqnJTsMspvE1oU7Cz67X4M7P8r8mP9MXagqDQFU8oHBDQ7dDWIr9K-O4fLzFNkjJsw71-PVqrig0ctHmubBef7ReduXam1X_M58H7-yP_FQnAaUuElCLWQOi9eSYMsz-IBjHO1amLHCFGJ7y-NTRSqAUaKuvmFrZygVO8TxsHcJkSUicFQP1BQpXmhMB_HAkXJdOb9c2oNYdLwu5Akmi46SS0Uvi_dlzV3B6eh7JDerOELBusWZqIuzGIQXAWXDFYkRd6D8UzYXaIOQ1gVbMcSJBgaVs9wph15iVN1XtuOtjY4C8aKWnum6HUWpnvCUJMrHpjm8dLCUQ0cj_rUr_NDU8vYWwDeTDjpxhAg8_hzhsD_tgjSp7P_fAXjOWjqWFu32TGHwyRZbY5eL1iWkdmZtQObAFe80J83QvZ6CLy7vsoesnmVtsI3BiL1G6Llz-gLZmtDHpPuWI78wr4Y__rNZUSX6LucqX7uoh3VuW33iNFsRRBrM7mjioLnRmYcA83i_YtT18zl-q6crd_TXjpnjcTLQOCUhSb3t-s-4N0j5uyjQS4uGCCQDt2PbY46UP-kbUXcp8X-YHbEjIpDka2ffBb9VHjKTK-iarWctlxQPCXS5v8c2ag8XYOM75CxdHD4gcLd-eHFV3tbjKaRDE-B3kv3ptqNOUVh0-yhDU1wx1M8qNIqBBE_Jp-rLP4Sa_X1q7_kSoTCZui-AVrHKxb1iBj9QCG4suiZKYuYmEJzJW4WL0HHpCY5Q3y8dJVCrF_zVqCZFZJQo89_2W7ElfJkco0xramfTlepUcTQ2mY-fYTdJ4s3ZMsWFHDFWfnVacOBpouNcsaHFM3wBglgDfI64OZi_7F2KbSqzgWZlD1ANVqd_pqO3z4ZxSXdQytzw2-evRpdxuQbOIaH-mcwbFM07GPPIaOnTg-mepHcXsVORYoHGfKgovZQlW68aNhguWIu6XttJZtzSUNylfwter3rnA8FO5YvkqvqmiFcBfCSTf_M4TdzHI2d5UMgatirpY64MGBYwjRU28hrahh1pIRKikndzyoYrRtUoS3hQNcPr-b2jds-xtKATkeXw3qKEt8Wi3HzZ9AfWOpjqq2PVm1t0LnCh8mLXTYaz3SY9hZ15GzjxolfltXQhv31Mbx7muSyViDqMB6rI1tzUZWSYgrX6DqRiBwFNfrYGriYR6FZw-Nef0Yw6jvx6R4xVj_A6NQX5YIWNNu0cL7pmYW-zpSgXOt1GLMbN0cLDnYd7xkjBDcLCig7JafX1PqC7aynxSEvs64sOwTs6QuQbaX456FaahttvgZ-y92uSW5Ulk62X1y836GhFmUlMn3yYa1G8OSCDJT-55DZR0iFKltcdXIPq2hlgzitKSBKGcjMSsrNISW_c2UIt6qR25AGOMeDw32iPZeAwt92Km2aMbls7KHh8WWeU77uAzWRkHQ4I6C4lB_pLv8WDkJVKaEZTn649t9Lc7HCqwb9dIm7w-a-MjJ74anaF0O882-h9K9bCqjyov2MwWvvKIM2sR8bFiVLiX2LZQQYZTnDBBdjUMAfi4EsadwUp2rCpnWELt6VfJwE5ZZbNILFNqU8dBjKpfxLu-O5L3TdGbKj3ypG5GyoQ2eyYKvnOB75kBwkovVinQYFV2XWdyGzTEPwb5_D3xer6CWuS8t7ghXD4p7Apcxvcpwu7t1GAVcfADvSll3UNEQSNk_RSF5IBQ2WFvzxmPHOnn0jiKvJiY2H4sgq_TRiayjxG4krNoTcs58BfWqN-ZxCuYD4ESI-qtZ999JAmnTbgHO9JmZPjp3MHyoWOerf6LFqz1GaQHHvhUHB5uqop41kJ4-Er5ozgp0ZObAuobo14I0kNVQgHKkbyrJhPN4LR_9LaKG_H2X5fF9DPdbwG06YmX6ssUMI12dY_f12dM3pcjbVnDndxSP-OLxMYEbz4zVS3E4SRRxKg22K61s2F-adOv2bC-N1B8SoQSj5YIDGk_fDBGTl406pnxSpvtZNZ0ExWolyy3QSfSMzRbmutBo-CT4FnAaHPJ_jpKNWWQZQ0px9D92jShsLewrqRVnj2Jlf4hKI8TSbhTf9fZszAoVHv_RI52nL1Ng1YjK1C2dOG55GixvNpHY1LdobYOSX_KkcwFSrdC8AV5ZhBKC11lCbmD2r5cNfLhFInoTq1DTZzA7KrwVMI7mKkyMnoUepVqvHCd9Ky1GKSOcdTZQNrXOxWt_-5T5qIzPsdKTA1ux-6SCjjr0P7soMEdENDMELCy0bgqS4cOEvp-M5sHpAP82-ga0ndfnZSCBUaiKDDnDpH-QhEb_houublujlEasra2amAAzbnqlL0BNllKZVjwnIhvIxqbVlQqEsDoyXDMWuQ8HdU6mYGa_Gt7AQkJ4roupdRIVJ8Ri2RsxjKPqSGn1DMYucqYu19KcloOPjU7d4wT4l9XX_wEIGGhyjU107y2ly4PX8mgloRyhxUzmf_StkFh5rq0imXaT2aZg-kF_sSNkydcC0ukYnvLZ0MshqAKyybK9SiN5cApb3y6J-3QcCMHj7MaLuuhCs3fB3cKjLeiDw1F5AJk74l4dcJwJTjE3S-WLHB1J5-Qgn8fifOoShU3et0ZwkaZd4DN5hOeq-k9qLDN19JttaowWXTsP-bz4VJ1m4CDx3VTeU7NspbPWVLE3_0c8o73pLOesvlZ1t3yTj_E4N_9TI3-cdmliBZQ48B7YUQ_Rlh6jVjOLEVDZGxuENz3HfZV71cgNxp6NO1Y5A_0EZreNUgayXsknRG64H9lg7tsjcSl_No-Qw-DFv2iWuS1e92Ieeyc8uMTMVfCKa3U7zKnCL2IJ2Lum0EZNKFGRG_g-FyOIGi9CeY6cnMHeRGodkXPsEKkobUuavUEwkXbtYHAkM5Phz5mu-gDKHjprCn4tL0sB80ikSJ54Ye6qKUnDDpg8UxE1LBJR_aoI9vOic5hScCsPGhE1GAbDwERmkVEOPtoj7cb5ORGQcZypH0u_E1m8lWgIfyGOlijaQF8gXBVKk3OGXOky_pkdFtmXFVGCOVcPR3SDAJZ5DFPfWsMopjr3ZwgVQbUcPg_6B7oQbfxbvBABA3KtghbknXfswD_QBaKOgrJ_4nyvpS9s4HeMVBpllbdbG2ZTEI54rUqETBRXf4cD5jguhON7mZ7nQU-_2KWBFLiKBNIIs1IvweQFyTvEkf2xab4HwYFyt5cuQesCv3lZYm2w0fTVcsdjABoozrj1yHuEQBe_uv5_mDz_lvpx7bETYZr3acZZ1h-BXUdr9KZJB60T-IFAiVX_PSs_8VCjQKX5CMFkpcpZSchadZdwg04sXlqR3mGr1AmnmRo6_avCIPvlU4DozO7zJL7j79riISSOJS6XCkrg8iV0WhpZWqzIjwwhUC34wy6f4ajbTI3y2IcVdvncMpF_fbqzPvC-ztJb-Aks3rBErOrxChIn3cNbaguPDRTe-zpcCVc1S50SQqJo5kD_eGdohVdOx2Q0BmwqSCXaUNxuLiRLhHl5uXmhxkqwGcIftybeCvUcxhXTItbw5c82M6nwsz7y7aoTUnrmOIQeSE56RD3TSSqlLHqXjiOFvp4DjqDulQnpRiy5KcuwnW4gVJeE8yi5Ir7jdhzDzhzzcCA5G9_UcdGpIHMHBfBzJM0xUKKyFPZd9_Qz8aLTh_MoIvePy4bVjPmnEXMh9HXcW6LhheuDBYH1NVKsmxy5o7InIV49Ttrws61rKtnrQAiYGxf8zXXHV5W6AtyHpPAC4qpMrl59rGq45zerfFtiEfCyells2GyPRmsiJOOET4EnGZ5YP0TcMGzOS5XDaYDJduYstA_I0-IdPCiwCqgzH1AqwwEws8P_9eX_6Ax6BG_op277c5uz3DyaaY6DBE4pdanBNIGHColUSXEg0EmHYVSBcV3mKduPbrqnBJe0EjeJYqplLKtoIPSZh1Y3gV0ygGS_Wun27W7_rpJvWXJhZVFydKmhjYo-dxXtOmJ4NHYqKBmGlgPeWzh3jvdOvmatGspTD1EbUe1Z2dO0cy968Nd2qBJU-fjx1V5LH0vLhw-hnAvtQw073idffoe0awd5Wo5xFFcr_8ptWhX1Ne6jbm_NrGkmqZXy2m6dwf3bsYDa8Hhiv4je7El3SdbMhszYlMt9dj6f3nKMSist2T8hI1wv6NFuxQTtzKOcAQPtvQzHDeQJ2Z9AV10Ynt5jBFGld1axc0VEpGjseIGXS1EwN_vbCy5YSSkHjmVmuiLpzilWNIR4bbxRz1Snvy9DMW0vK-4mFljI4-W4xpxewVGgRP4VJXzY8kF9k7qn2ijdF-fyeoqKh6Qa6Dd7FGmcLvjJNYnK-kw29OHe4C0C7oUsL5KNh2O66bV38fK0_e7AK1rTqqO3y22-OYsmIxd3LP6Ol_Fu3nOW0RCZ-atq-lEWFFXqD3rjeNOvRHuRGdVE1XYn-rIv6u1kOz1reJ4pQRm8NFumMKidUCekJg7HQQfpDNeBRxdIwa3vI0zeRtQBXoFnOhezuR47rTpr9KSzLroL5BCJIWKSnpDWbRGDa6tPLcqWtMVlNSiO8D6GAAKvhbYeMZ88EkO367xjrsD8EOQP0SoC_LDHW-Bg4V6uOlpopTr7nkeikke1Pe9vC17LXLceEX-Wp8JbcT4uSsruq-oBDZiZVJIECJ9eOaoEolXizk8fz-RxFJVHLSpEz6bBoKHvBNdffmMMXEa2JPzNL59CUK92FsUNwjCsraoXpd0hB7e2fGOXPniRbXyxc0LgU-GpFaGOUcP6zlGR_tu5p1go3a-GkfL5gw4cmbaDdgVBQpPy8oZGCS8oF7_bLqDFgJO2MLMyAvN9MnEAnSOKm-pkB35Gj8mxMyrCL3C_UL3KqaamLzmyKrgW7hBBYU6AIquAoAkOCdO9nJA1ni0_JrjiXfRp6i2r4kPOiWnI_JCMMlN8CZR5tmRzhTtBd9QmQwWTHnES_ne7t-hnQDRz6BAlNizIVa5qYjhg8F_uELci6EQH1uPNv5OmapU0AQBnhaBDcBhXD1fPPgn373lebbce-is1uSvqhj7NfFplO3dFIxznR3vonF8N3yBDuEnJhQtWjtzhg8Z6yRXPHYcJLptKCsqtqpotcpRn3lHAYz6N_s-Ucyy4gF5gr5V9f0npr4pi81_-UiEaP-tdB74NapRNVstiQAsSz54s0kN3XlqTfaqcjUr3RFu3cEAOFD87Sl6Xa00UFWMKkRAxqH6iW0cF6aZj7ojhGQ16g-C4EAqyjb-_An84R9Kkf6LZwcFs8gKKJVwIHq_IuEBZqAg_P7uysFHDZJqQvlus4aEFjSkJRNUhxrzDw8Uj9iS6roh2i6QPKHf0F6uXb5Pl6CM73jghTVIxtW8Lv4YxzlWk5reJV_anWLQKYarmQxpKGHGBinDRTK6a_v-wrMJ2rXaIxExk7477wcwpKYHH0yRM2phfazvo_Dn1ctTRs3YlLxUeg6ccQpfnDKI00DegCP6zDuV-2tYs5Q1ie15-fs6Iv3FGD2z8k_pvRSY5APQZ2PbzIs3XAwvN4Q4tV7AZosUUAFCp17DF93-V9PXkgH8WBKh4ETTLjVTeXilXK1QopvJwKVwYTnQYAqe-tJnVuHCakqwjXYIRIjBdj9rR5HXXOove4aft-lvN_BBWAbYX3WNgkBvhHcmmKNBum-tVCGSAPKq0MVG0EVDbryyhZ7M9dN3DaoNgxY4Ym9pdWw50qHTYZrm6MQmnNQUckDUkeeyNlpSxP4WLatgdesZtgt3UphPi2v2fiIaSw4jNgiU_A5X7sBI9pAL3SjuYaf6ogWOdS-apfXMLYetScBpN2dS-ay9xrxbnqGu0Y5APSODThgLmPeiaYovL3jakmSVHJ5efRgMs__i9DXStkGOMDNwTRItk54VLAlbJsXhgcob-xcZUlD3Enf07jxlS-gfIci1yod-cjyZQRvXw2DaVma3wwR0y704WdbfbhKFWZ1PRDAhwXVs9ypXdC-mKe9dnzknWGZjRcb9GLy0COSYjzSM2ewPsQOJZNo6eztoTIVZIV_jhfzIk5L__MdGtX-wXYCJfaPN90X8NDz8NOL6HvXrJBAhA7oyJ-RZ0c0Kw_BOobTimHKIZsUxu7G2i0PNIfMLDjha4trvsy1zk-LGk3lSQviVd-oQ0boe7HwSut9KgK-Yvc3wk6GES7BGg11meBkLBjL_lgaj6y4cYTJWCO13zHgWfLvzI6-9pxDiV7VMesz51yFj8YvEOeGoVOouozwSsdFmfkktRLvt7wTy6iVlZ8g7-fZWD0ZpCTOkeT2cVQnydj-1wc4yeKfB5IMdTvZ_YBPA1YWhTXfaZ3QdaNlMBksiKdewpoOb-6xAJueIyNP9HYqHT5NkZPO9_KjxraXC7sluW4jNZSFDaosO6kiMTk7amRyEmLWdughzKrxgvF5VJbmeG0cBB8aiejrkpR3A4DwVUaaviQFB52Gg6e0SJWGzXffBq4LjSQ6XQmq28k30dsQAEw03_DYPa_CFwaWkMC12yvl2kP-0jRPRO4FMV_wVLK519BVKcr_W2nGiXWTlLnVjfRbEc30kyywwq1aOGhbjrGwEaBH9TglJ-J3QllC1HWuv_jICvzvV7q93KbDD4K5ofN1MpGmRfpa_3I7OW7geVM_n8jfK0uoHZRt4SxhciEnD-6_QJfxYqTYTOT7vTphX4Me4pABwjZXT-Kflc3Mx5RTnNkxLQA8X4Fb4JnzffjsI--T1N1u6Iy8NMMVpASdYbnDXlmGLuFROL5Vp8vJgf7VyAhHp9ZpYl7nsQIe4mHFQE0t5CxgVDC0Cr7Lib_qi6SwMGzIIASTIp1eSyi9Ag4RcT-2zcX-9iklxwYPrNcs6duTWaO7A-bzPXNeo4rTfDUPLpcjh3hPyxW3XCWgKLK4yNJtZkAcLM_Woths3aeNxlsSns42DmElKFA91oKUZFaKf01szIYHuEC7N2-o1anDzw7spGLyUN1vNAYZcBqwodqFsQXGEjSnaen4JATNCCV7kiCk1mrYJBTjhMnDOCObTjBEsrZIZbe-zqwVrBeQTbk_N1PDexptcHnbDT0SgvMJ3743juqp7517zPoEh8Tprmb9sCMr45DPGi32tyPEy5IH_PAPRSJs_A7uELLDVqX3HBtgPO2PZtv55neW1hbDIJOk1PJngluUw3sMYcy0l3qxJX8Bc9K97jzT2hDjjb11mhI6uaaXcBeqfCh0Yz6uAF6T3mzL1yd5zJ6vSUjxg9TXCcFgXJcP8-BT0YFCFh6zrByC-bdRu1JrIw-AOkx23HDeHXof-ifrYtySoWHgEDP0smcx-iTXvWzgkglOjY_YjbYHkBSML2N3A6k-QMAQCLH-WLLuq1hU4L5R6U6HlHpxaTyu_hD9bi2Vg-9CFN_edrRDQVpiuNFG6u_1tXLsFmIVLm1-IKXMi0S_d4r91oSUjh1ukaCyjGOq17TgV8-ToyMbjVWXqw==",
+    "summary": []
+   },
+   {
+    "id": "msg_0ab59315a046a1cd006afe61ec8e2887d096399e7ffe86d515",
+    "type": "message",
+    "status": "completed",
+    "content": [
+     {
+      "type": "output_text",
+      "annotations": [
+       {
+        "type": "url_citation",
+        "end_index": 315,
+        "start_index": 188,
+        "title": "What to know about the Sora discontinuation | OpenAI Help Center",
+        "url": "https://help.openai.com/en/articles/20001152-what-to-know-about-the-sora-discontinuation?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 528,
+        "start_index": 435,
+        "title": "Can ChatGPT Make Videos? | Coursera",
+        "url": "https://www.coursera.org/articles/can-chatgpt-make-videos?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 734,
+        "start_index": 647,
+        "title": "Can ChatGPT make videos? What works now that Sora is gone — Shotstack",
+        "url": "https://shotstack.io/learn/can-chatgpt-make-videos/?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 965,
+        "start_index": 898,
+        "title": "AI Video Maker plugin for ChatGPT | OpenAI",
+        "url": "https://openai.com/business/plugins/ai-video-maker/"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 1256,
+        "start_index": 1189,
+        "title": "AI Video Maker plugin for ChatGPT | OpenAI",
+        "url": "https://openai.com/business/plugins/ai-video-maker/"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 1474,
+        "start_index": 1389,
+        "title": "Can ChatGPT Make Videos in 2026? (What Works Now Sora Is Gone) — Demosmith Blog",
+        "url": "https://demosmith.ai/blog/can-chatgpt-make-videos?utm_source=openai"
+       }
+      ],
+      "logprobs": [],
+      "text": "Short answer: Not by itself — ChatGPT can’t natively render full text→video files anymore. OpenAI shut down its Sora video product (web/app closed April 26, 2026; API discontinued later). ([help.openai.com](https://help.openai.com/en/articles/20001152-what-to-know-about-the-sora-discontinuation?utm_source=openai))\n\nWhat ChatGPT can do now\n- Write scripts, hooks, shot lists, captions, scene-by-scene storyboards, and voiceover text. ([coursera.org](https://www.coursera.org/articles/can-chatgpt-make-videos?utm_source=openai))  \n- Generate still images, short looping GIFs, or simple coded slide/video exports in some cases (via the code tool). ([shotstack.io](https://shotstack.io/learn/can-chatgpt-make-videos/?utm_source=openai))  \n- Call third‑party video apps or plugins from inside ChatGPT (for example: AI Video Maker and other ChatGPT plugins) so those apps produce the final video file. ([openai.com](https://openai.com/business/plugins/ai-video-maker/))\n\nTypical workflow people use\n1. Ask ChatGPT to write a script + shot list + captions.  \n2. Use ChatGPT to create the prompt(s) for a video generator (or pick a plugin/app inside ChatGPT such as an “AI Video Maker” plugin). ([openai.com](https://openai.com/business/plugins/ai-video-maker/))  \n3. Let the connected video tool generate the footage, then use ChatGPT to refine edits, captions, and a thumbnail or description. ([demosmith.ai](https://demosmith.ai/blog/can-chatgpt-make-videos?utm_source=openai))\n\nIf you want, I can:\n- Draft a script or storyboard for the video you have in mind, or\n- Create ready‑to‑use prompts for a specific video tool (tell me which one), or\n- Walk you through adding a video plugin to your ChatGPT workspace.\n\nWhich would you like to do? (Say what type of video — e.g., short social clip, narrated explainer, presenter video, animation — and length/style.)"
+     }
+    ],
+    "role": "assistant"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "in_memory",
+  "reasoning": {
+   "context": "current_turn",
+   "effort": "medium",
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "store": true,
+  "temperature": 1.0,
+  "text": {
+   "format": {
+    "type": "text"
+   },
+   "verbosity": "medium"
+  },
+  "tool_choice": "required",
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "total_tokens": 0
+   },
+   "web_search": {
+    "num_requests": 2
+   }
+  },
+  "tools": [
+   {
+    "type": "web_search",
+    "return_token_budget": "default",
+    "search_content_types": [
+     "text"
+    ],
+    "search_context_size": "medium",
+    "user_location": {
+     "type": "approximate",
+     "city": null,
+     "country": "US",
+     "region": null,
+     "timezone": null
+    }
+   }
+  ],
+  "top_logprobs": 0,
+  "top_p": 1.0,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 16140,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    },
+    "cached_tokens": 0
+   },
+   "output_tokens": 1987,
+   "output_tokens_details": {
+    "reasoning_tokens": 1408
+   },
+   "total_tokens": 18127
+  },
+  "user": null,
+  "metadata": {}
+ }
+}

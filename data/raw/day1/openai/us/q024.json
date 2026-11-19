@@ -1,0 +1,314 @@
+{
+ "meta": {
+  "run_id": "day1",
+  "question_id": "q024",
+  "engine": "openai",
+  "market": "us",
+  "question": "How to put an AI voice over a video on YouTube?",
+  "checked_at": "2026-11-18T08:50:36+00:00",
+  "prompt": "How to put an AI voice over a video on YouTube?",
+  "location_setting": "user_location.country=US, tool_choice=required",
+  "model": "gpt-5-mini-2025-08-07"
+ },
+ "normalised": {
+  "location_setting": "user_location.country=US, tool_choice=required",
+  "model": "gpt-5-mini-2025-08-07",
+  "answer_text": "(Quick note: I looked up current tool pages and YouTube disclosure guidance to make the steps accurate.) ([descript.com](https://www.descript.com/tools/voiceover-generator?utm_source=openai))\n\nHere’s a simple, practical workflow to put an AI voice‑over on a YouTube video.\n\n1) Prepare your script and timing\n- Write the narration and mark timestamps or rough cues where lines should start so syncing is easy. If the video already has speech, export or transcribe it first to match pacing. ([recapo.ai](https://recapo.ai/blog/how-to-add-a-voiceover-to-any-video/?utm_source=openai))\n\n2) Choose a TTS tool\n- Options:\n  - All‑in‑one editor that includes TTS + editing (fastest): Descript (import video, generate/overdub voice, edit on the transcript). ([descript.com](https://www.descript.com/tools/voiceover-generator?utm_source=openai))  \n  - Dedicated high‑quality TTS providers (generate audio then import): ElevenLabs, Murf, Play.ht, etc. These give more voice variety, fine controls (emotion, SSML tags), and often cloning features. ([elevenlabs.io](https://elevenlabs.io/docs/eleven-creative/playground/text-to-speech?utm_source=openai))\n\n3) Generate the voiceover\n- Paste your script into the TTS tool, pick a voice, and adjust speed/pauses/intonation (use SSML or the tool’s controls if available). Export as WAV or high‑quality MP3. Many services let you preview and refine small sections before exporting. ([elevenlabs.io](https://elevenlabs.io/docs/eleven-creative/playground/text-to-speech?utm_source=openai))\n\n4) Import into a video editor and sync\n- Open your video in an editor (Descript, Premiere Pro, DaVinci Resolve, CapCut, iMovie, etc.), import the TTS audio, cut or nudge lines to match on‑screen action, and adjust levels (voice vs. background music). If you used an all‑in‑one tool like Descript, this step may be mostly automatic. ([recapo.ai](https://recapo.ai/blog/how-to-add-a-voiceover-to-any-video/?utm_source=openai))\n\n5) Polish: noise, EQ, and captions\n- Apply mild EQ/compression if needed and remove breaths/clicks. Add subtitles or captions (YouTube will auto‑generate, but uploading an SRT is better). Good captions improve watch time and accessibility. ([recapo.ai](https://recapo.ai/blog/how-to-add-a-voiceover-to-any-video/?utm_source=openai))\n\n6) Export and upload to YouTube — disclose if required\n- Export video (usual settings: H.264/MP4 + good audio). When uploading, use YouTube Studio’s “AI use” / Attributes settings to disclose synthetic or meaningfully altered content when it’s realistic or could be mistaken for a real person — YouTube now asks creators to label such content. Also don’t clone someone else’s voice without consent. ([support.google.com](https://support.google.com/youtube/answer/14328491?co=GENIE.Platform%3DDesktop&hl=en-11&utm_source=openai))\n\nQuick beginner recommendations\n- If you want the fastest route: use Descript (import video → generate voice → fix in transcript → export). ([descript.com](https://www.descript.com/tools/voiceover-generator?utm_source=openai))  \n- If you want maximum voice quality/control: generate a WAV from ElevenLabs or Murf and edit/sync in Premiere or DaVinci. ([elevenlabs.io](https://elevenlabs.io/docs/eleven-creative/playground/text-to-speech?utm_source=openai))\n\nWould you like:\n- A short, tool‑specific walkthrough (Descript, ElevenLabs, Murf, or CapCut)? — tell me which tool you prefer and whether you’re on Windows/Mac.  \n- Or help writing/ timing the script for one video?",
+  "citations": [
+   {
+    "url": "https://www.descript.com/tools/voiceover-generator?utm_source=openai",
+    "title": "Voiceover Generator | AI Narration for Your Videos | Descript",
+    "domain": "descript.com"
+   },
+   {
+    "url": "https://recapo.ai/blog/how-to-add-a-voiceover-to-any-video/?utm_source=openai",
+    "title": "How to Add an AI Voiceover to Any Video",
+    "domain": "recapo.ai"
+   },
+   {
+    "url": "https://elevenlabs.io/docs/eleven-creative/playground/text-to-speech?utm_source=openai",
+    "title": "Text to Speech (product guide) | ElevenLabs Documentation",
+    "domain": "elevenlabs.io"
+   },
+   {
+    "url": "https://support.google.com/youtube/answer/14328491?co=GENIE.Platform%3DDesktop&hl=en-11&utm_source=openai",
+    "title": "Disclosing use of GenAI content - Computer - YouTube Help",
+    "domain": "support.google.com"
+   }
+  ],
+  "web_search_used": true
+ },
+ "score": {
+  "mentioned": false,
+  "cited": false,
+  "google_position": null,
+  "first_mention_rank": null,
+  "competitors": [
+   "Adobe Premiere",
+   "CapCut",
+   "DaVinci Resolve",
+   "Descript",
+   "ElevenLabs"
+  ],
+  "competitors_in_order": [
+   "Descript",
+   "ElevenLabs",
+   "Adobe Premiere",
+   "DaVinci Resolve",
+   "CapCut"
+  ],
+  "competitor_domains": [
+   "Descript",
+   "ElevenLabs"
+  ],
+  "cited_domains": [
+   "descript.com",
+   "elevenlabs.io",
+   "recapo.ai",
+   "support.google.com"
+  ],
+  "answer_box_present": false,
+  "answer_box_domain": null,
+  "aio_present": false,
+  "aio_source_domains": [],
+  "score": 0
+ },
+ "response": {
+  "id": "resp_0c9c5c3d640cb283006afd66ddafac87d0bdc066e30d8cc6ad",
+  "object": "response",
+  "created_at": 1794991837,
+  "status": "completed",
+  "access_programs": null,
+  "background": false,
+  "billing": {
+   "payer": "developer"
+  },
+  "completed_at": 1794991866,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "image": {
+   "context_compression": "disabled"
+  },
+  "incomplete_details": null,
+  "input_transformations": [],
+  "instructions": null,
+  "max_output_tokens": null,
+  "max_tool_calls": null,
+  "model": "gpt-5-mini-2025-08-07",
+  "moderation": null,
+  "output": [
+   {
+    "id": "rs_0c9c5c3d640cb283006afd66df552887d086482db8374671b5",
+    "type": "reasoning",
+    "content": [],
+    "encrypted_content": "gAAAAABq_Wb-tjMNLf59dXvS__gSYMHsLeey08Ot21XwPDRMS1y1m2kVgqAJsAmGq7ZQn4dQKpXgsB4YpIQ4Yn4rujhdoEefmI4UK8XaJQIdtxQVIAsCUPhIVtqFNNq9Mhj0ejmcTCHZzwpnIsNzBMow_qdpGW8PXL0Ta8z5JH63Hr_ac7X_CBuWwVX8ebKi-2PPBAgxBviZSX1nwMzR9yiZRsHm8oKKb-8GoNr1eoibNUtW3rS3UpK2VDHlMmR3CMTSV8-laBQWFimfcpurg2eD2WK1EfHKDmiX3QvBmuSaUONl2vDH3jg8JluOF9xcCQKnV-UjBfk6t3t5TjLzPD5yl8_FdV4A1cAAf-OJJGWcZ1xapr9QSkz-lwx-AWvZsle2AKXz07tm2FInDOmrDtVgAqcZifjUxWa0Lrjf6WNoGw9FMUWIs4ZY3u3NjVFNa_JCfsZw6Lw7a-XE9F4JgAqlNaOfaK7lq1Es5hxEMEFeXf4cBP7Jahtgpbyu1UNt07wMXHZs0PoiH_ezDAuLLQJPfXVmCnMBnmBlDh20shm_-SdQvvtEz4-bksGii4OHJWT-olnV3dZ81jkJ0sDnHJknsSdZTPiy6F2mfhpSaUetIXTR-Z98OwR6-ntjCgKdsZqfqtlGzfhEOfGg_BzdY-6tIMRfPJc6GL9nq3IJclZD0Xbg-ZsBOcDirDlQOg5VuUQB0QBS2Dt_7tyvOTulJflEb1XBnhULMMKtejpq2d97pWaBzig5Bgei1bW1xLdC9AzKUSiA9u5z0qu6y8hpRauMhGYO7lt_GQP3rXCXQo3Sb5Bj9_jTzbEF5wpmsV8KKx8WH3N-nPOOAwlRbY0BBA0q_LoWxw3h_berhTSp0JOirmAhpX2cKIjoanBnTB2k6Zu2nP4X38rUtICEhQGpczSeH79OaHa8_vl0yW3ybUEvihA71ehLAdxF7LUsEF30KdfHJczsGfrw0-dxLFL6Wt8WKbF8rm6mmQLYglbXyP-YAL1e5Ja0V4obuhCcW3b7Zju5X8yu6jpU3QLW2N1bbwF793pmkzEy5tat9Sp0Hc5L5HdzWM_yssD27fBLvrRZ2obOpn4lXVlJ3v3jOiJu4sxKx-Rm4QSKHPEOkTU3e6_KHhi5KoZJ-pKffv8vNAFelvR6UriiAMFK42b3dgcezIvbUfUetxpTpbHLJZylTRbpFQNVW2U3Js2RKL6yLJs3vFofHVeV0D-88va8vMMVHmICvIoUNprqP2ZqTvF7bs8IRHsQ4Pmo12P70qXDCo-8-B7HRaevMG9J_QUD1Lo0324Lc4EFBiT-2LzpOiA82PkTs1Cd-xTOdm2TSSRaTaxeFEmByMPoNtutjIXJQtrU3MDaLWioD5GMrIxO_isx2PZJO-xd5LKLv1wmOstHB2XoobxUTczvThcFQH3mwZLl4rwSbJUCyVO6LA8Dtn8jU-c075JeNVKu0j5qSZhpMePXM-jVHHRcfk6f_x-c9_mLmEHImVU1tPrTHwrJ3QnYna4FyCEE7bLxsXvhY29eGc7VE46Dy-FJqFj_dOK3rJvh66eK--L3PNGtWSC3upUj-xUGTS9wbsAwFd-_yS9JxhtmhquXDNOM8sjzPQykPAZGeTKB-OOgulLYpNxiz66APFf_v69N72sCpUP9kDibf_mOnxUelvdwbtKP2vw66XF0RVSEHtukYTYri9gZNtfG8TKBIvoX-Ao-EdRtaBZdHeEkzPgpPJ30qwc8KMdzuDCJCWV4okKImx5NwKtHqoRlEC1UuDlK6Jpd53AqhkDq_l8JCk5ShBofuwwGDc-VJjN8v51cJb2WUIz6V0RFvirp-1ftymwguf0bMRX4h3vOasHOSihsbsmtMxr7J9aBhPKrygfT8q-ooOOsCJLFzWPA5-VpHE8STOAgVJMjUVLEm9JU0Ipb_wx6YuwDCD4idCl-EIsNfXUfj5Yckk-qY_sIFJnaubXa34PlUEpgCbIRyRkfmktdU0t15WNKjP4vtMmx1M1BUh7VCv1D_Y3aOHh4RpyHvGL5YbTJ1VL09aKrKBoZ_T_9oKAR46mwAJ6JzW_lSC_LFPlSXW9PrDhQMCaVy59QuTG3hy3qZEI67W_QIDB2DqdF3k55JHT-dAXclsqCNGCvcOnU5m6y-vfVetPbPPj4JTRtdj0Zv-nNhfsOSmGdVYpjFY6tvN3vsGcuTw_aUAVxNEsCcoSgPP4iNefj_EMX5ZRlsExRRWDswSdrZFSFSFdg11EhwR3-PPUuZbN5pWf7uOpmQf4-rD0VfGG2vGMNLSIH9pwC7oi3D_hPhpu55qpIDNe9YpGTon3W9WCHCuCHAA6MLFOc1greV8mVibi4NQoHvMVWklN54O04ACoIJqdQTobgLci6vnYZ0rVBuZoda9hiGNtG9Mkku59wjEKsRuRTv3lFEyxuQoxaXAWZkAwea3zFeC-Otr_84aYXf8VIM8yO3_v1qo3eX3NfdZM_hOlES4edmIb5LI-pq0H1UgLozsTCfbVTItslKFSfUlBBIXGuVQ0IdRddraOqAsYgjYBRwksAf6ZGdKulHHO_u71yQkCW2zsiR_BKUm4jpwHM6qdRJ7O4E0k6aSPEfOwrOELMmRKKnA5LWDliplutEGgf7v8KDzVFYNqU-9vUc6bV4E3-ISix1e4esx17vfAIgB-u5rqeD6tHLeAlS3jgsMwVijjbDs0Giyh0CNxGu22x-RNTvBsj7IIZQLy39oTUrAQCVQOoParpes7PxP4lCZDaDlNX8xEMiqaA_woKHSAdDTPHAntQLt2-FxYsEcn35IMmTIaxhw-yECDN-BQ2c4T8Il19XFLRUsI_68TuSry-X1fe9DFCFT5ZgJfWRzl8z0IvYTUPv6o4D_FUR1r8ScvKqsxyjq1KwzDACy0OVmV6WhwGd1ToP-Gm-5ZfTTxd_vatGVXL0r7HAXqPsW5YFHgVatNHBLKIDTTJW2fLI1MvlopOR4DFF1UP944Bm0SIuR5DcasuoCERfjjljzsybxBqZmmt6CDAvsatDZPfWDYjS9f4RFYFcqFVQZJH41fvMwPxe7nL4H1VQJ1V4RsC5TjCUoDNk6Cm00vgDnFNNgDD-Py3hd8ZVcBCE3T2OIGCdfIH-LCbGqR9bvXt0ylQ-raLMJDTYmlp-6uuHOwmiO9JD5VZGTZ2PBNowJqq0wFnqGypod3sWuBKEO4G78Qpvy3hTUWdT4lic4oWtpgnayZN4qk6dI3HUc0GcYHKSE0L_yIXhEWAeR5TlBZ1gk4ex8CZq5riMUKmkaeJWziLW0BM5aYwBYNQk69pFpiXLeTq4CLnCKO9ymrh096D1XjfThy2e9i_XLZ0TT0Ijknqr4KZW6sSpJbWXUz-LHDAvoV56oJWdAyJuvQBTxV_qzHwLH78qoDW6p7-UKOc8zi9OcGGn67qWlJIlu49hgwQUjut-WXy0BaDp9dHRVu33saZ9Txp9HihwJ8veaxPnq5xoOFvKmAzCXwXvLWWBpa9wAEPIpbzMiffCLtUqsc7hyoAnHTCQQLetXrrQPfxj7pZOJbvmJIIEy-E9ihMtUxgZUDyNdXNCY3lQZmBOIecSMva-P6zk9c4hOx17j4axMwaOsaX1_I9fwm__KMUACBn0iwrecAtkRMmZ2Ugh7JiwczhH_2ffHTOXnB5kQhajRCWQy67p-pCV8rL3ZRppdJfR8yjCbHh2VhVDNKkwq4Qa-CL_Its70zvgVsXA_TcmOKIPVla2qf_yKZDXRjJqFlJPFdVIbYs-BjqxgklFHr0F_UAEHi-RFA18pTz57oLbongtbbq-tBVvmHC2p4BOi1kIG0ju_XedfJczLUwAKu0Qtjt9e-AwU4wqdhdah9YDCRYi6-xdLzN9bY1ler5JCSwpWs-6B2XJek7kxg03DiKvZanAuSlEi71N-f6cpMLwB3VfosR5wJugNTcXexnLo4hjyGmoFt4V9lJqhC8mBv6w0oJek5Qk9Kvys0YqPaIqzu8JKlplZjKuoPFIkjdvIenq8aHlTtMORbNDIzZ0HlLK9i4YbQdaPWHiF7SzTu3rYM4LSqsBF8l8vM_WLpI2DIXLejDFrmp0Kt2jfaeXveBR38d4NiSNcbMcWjMVEJdkDNw-SKsSMI_8bCvZQGYyOFT2pJHUFpN1YAoM7odqvoaMhIxvEz6xrUs-F2twbGWTxIBHyYzaupLQCrMQiTdSawAmcsJZpBbwybHbbSiYZhN6vkk10aLlIU9Bg7TbjLHgse16QL9v2zYKGnchqBNuDNCHMHjEFGD4CRwTfyemCEm8gXhWJiDaSe4PBkjRG0kBjJzYc_kejUtyHNJx946_qGm0jNLIwdks4li0DAL6n76xKmmtF96_Rstf11qhqaNr4iZZ2WTKD_crW7Bjj3fgM16gmBzSyFLTipYQi0CQkBmmaMZdPNmvZs7FTrIKYlg1tHNJna6qbKHX3GK05YbO5G-4hfzQSxKHmLk9s9JPH7FduMj1oMI38vFB36gttJ3YnEvEUuG7dN5uyqwmyikUKadEIqtBgISQYawI2WZRPF0w_712RjSPpC1Z7dJyECPHUfKKOGB8fkuAGtbatjFcRSg8qwEVcmk-VUSIfTPT-QpYNRqD3Nwr80PygVQ3gCiWjn7S70-yEed3nmK516WaqQNbD3ORSFtcnIqF6_MvuqoA081IFSj7qpFXo0V421FJdtaMBWichpMtBvQrmAeb7xSx94Cgc4XFqaHYzyALRdltz28nrxcQ7An5kS9KYR5K5yP0MEP8TJybib4luYhr5ZBxeOlIRR3M_KpnZ_NltGGkPtd8MSODgozdFVyGBYNnczzQR98BNpHDVA9Ls2hYfxwb8Ts2KYorj9B0fmdfyE7X_A1F1OaKG5d8sf6jKMTXBanHMUcpErq5SV7GkWKcXaRruexo28rGIZh41fI9KPyAFzsMTc_4Fv-fJ9s8mCFuX6IA6_nAF2KX-YARwVuVRz3u8AeS-rodzjxwvIG4MG4E0kDeOsIJrENUYPaofy3fv5kdthsSvgMiAj4EjOn2n7ZrTfUOMlXSpFxebzYmZkwSa3EnLujIkzbkn_0CoPupNNXH65uaAecfh-oYWdQI4CCMvI4-jeOZwAzYSoHvEI85f573nnQJpaBx4vKStME4hnSRaZMXpuh8SjiGEsVYd2OEMv5neD9O9xeppgMzkZNnHCWtTr_MTBocGxAipve3uaVfm7EGQPIbkcGRklHnoP9_br6r4pIhoOhg6exI57Ji3wnsSGqBIv_hZA5k8eP081yjbWOaV59R60PXDu1NU2YI404HKmNuwgItzsMwk98NGCmZoClTBikm3ljWsZE1XCaz-cQCbSQkcoW5jSCCFngteACLulRY5JcwArhFH9w1eHRHo3YGlBzUBsFxI-qGwfAAHYN9gn_sYgo7CMzJB-r-fCDNkpe6HY0EW4uDwAZaZ0v12fa--6jvdTvjxfYW1xytgf5MvPVIZ-yEgWciG41IEYUq4-BFGyiekM7T6YgxqeSYuCdL269RCoOGRNUR4j19iklHOjPTQ01WvOvdGJuf492Pdpe3rFyH_P81YDqzjJ9r5sLPLFDFgQs56olOvY4MbAduxPBO4adtxgi9IZnVzK-omn3v_5Hd9wxPt80Jrnjcd7vREucW9Mj22D0SPW88NahheE_D4EyQoYVSU2SCP5O8nmAKZ1oLYRr-osbsmVn-7XtKa_spsibDyTek0kWSnHgLCzBGakoTGWNZmVQ-4qImtnyMZXsDlYHbGhg1SEOJZ5URuaLiCvQAsLj0DpRvnfIbqV4gD1dCHqaUwqn8M_810HMEw7qahvXbwtZxfYMORQQNTqZHuXLT6j2HuGq5oklVb2E1rQeluFjA-PPwHu1JF_vj099GAfe3err4iT1MVUsa1QFtBB1Iafkm8urveyXOjcYGg4fQkrhNG6RTMGeZbf-rPiQPMzV0FXMRNgNDI-LghEOY9Y2gg_gArXmkVRUxCNLvnn7uuNKCHQQPmZhRVmyt-b5hDynSlPY5jc7vtJjyKCx3lrmhVDVc_wiSa0iZtFxYlvUTdc87KZcrEquPtHfIT1cq9bCCXESHO48U1ut2KLncQMy1ogAi_hsyVduUEaaImQ239BLtdVawBUdk_XobM8UKnD2x_-Mri7bWzeGLJOBJQIRAIuxlr3OXOAXEr5yYwxiT068XGPW1C51KzOsZi4Ce_Ybd4DuruHhNhaLiOCQmX1CmDZIVthH50i4YnUCoDt4bMO9A2HTgqaffjc7keql2eD1HxicTmay0y98AREsdu3VHXTY9eMxR6XorbM2TV40mrt5JO8N-02Zt4aMZk16_Lli6pfQQOgKpxu44LCpB8WQ6ZuhgxFpgcqRyDNiQEeaQvVHHcGMmUtZSvcmqutg5ThATk_z2o_Wrj5grp3kLZtIaffp-5KPNA9bBqRHvyJInlqiG-oFt3jqAwa1wyBZgCiVE4di9NbkF3vXNogJuF1y8pRFCpmi8S9Jn2B3Z9MHWVmVbV4Azy1Tg5BO37jIZg9p5YOVesN0K9JR1BxTrIEnMLKtCDDmCYWHEKi_U_UwF7-Gctl_DsPW-ashVOgpT9nrcm-69WUn3nGd8pfVWcUbmgMSLtsAP5_4xXPuIBJzsm4n4JTAKLNwX_pCV2VlFdyPjhABvKGEFSp6PWkdJsjdLh0R30Zm7QQlp6JUwdBAlOUd8O-RZ4epdYYgmP9XaXG6Ho1gGK-bE87Nd7PKLD1Xcd7CR_ZioQZ2Uyo-SCpf4d9DDCEcFug8iaGvvPu2uGdW0b-9TTuLxJqjzRKywGqV5qjkypPYrH9Xjrs_dv12lZEmQzGASuM8S_xtXYoU79ajzHVcF7T0Da32kgIxZRclGg_VCGw3zrQvosUGyAwAX40A5B3AibgU7VdLLUOdAc6glKqelAXqUz35bQkDDDlwpTouF-hh2xIOL0bxOOTcJVzYMM9peisMpnxnFEKBYVNROvRXBSZC7NkGPkwy0d-3",
+    "summary": []
+   },
+   {
+    "id": "ws_0c9c5c3d640cb283006afd66e4c55887d0875a342f189acf2f",
+    "type": "web_search_call",
+    "status": "completed",
+    "action": {
+     "type": "search",
+     "queries": [
+      "How to add voice over to YouTube video tutorial",
+      "ElevenLabs text to speech website",
+      "Descript Overdub text-to-speech Overdub feature",
+      "Murf.ai text to speech website"
+     ],
+     "query": "How to add voice over to YouTube video tutorial"
+    }
+   },
+   {
+    "id": "rs_0c9c5c3d640cb283006afd66e74a5c87d09d434678be89eb38",
+    "type": "reasoning",
+    "content": [],
+    "encrypted_content": "gAAAAABq_Wb-jXXaw9OTdDF8m2rEes7NJBBsia0WDdm8fQFPmlP5aBjhRD4n55t5Rdl_UuS3fzvA52RkPtm05pneExSplemRdPTTKq44AL0CTVUrn_NXxWDb4KTfMIz9NS6lfH4eVXmjrcy20blsppyx0rZ4mTj8ogVaj9czq8RKzCjb2XQjdfGi-vLBTUeTtYicEK7V6YZ_RXcLvE40Yy-BclbPiHVpyHXv2wREbsvx_5A9cevs_sMNOkhoqzdcia13ndje0FAuLNRULUEqPnIxMENnBS0q_f2s0aLmqimNTi_xCznys2NNUfSuB6jLlEQfIdsov5i4jdcQZOuWCs-Al7UwK6q6FQTPkEe4PuDUEDVf-DnCrYi425hWbTQqT_5LrLcwuzBk-aai74e84ogaOA8sOH43I7AyX_ZUPtSMzngTiqUom6bzxvlosf-l8MIpgF9SFjdAwpROpFWS6NCzuqd_N0OnOFC45lSaDJmp3MVppTHwC0bCc48BfptW2Ss5eFkw3RFpBtcepSUmqU1tNFAiff_A2vZChiy0gWS7buzlFaGvyaYDwead9wYFnQFORuGzDyAT1AjVm95DgqYLX2UvI-sV7bo1byEILeIFcq445I7BvRump8CXtZ3fgEUIX1wKMhdVHjSVEhGL0H1tybnj-zylMNsyRBXLQesJDUcHjb1HxifQek4kWXPq6Akc6jnuD8zaz-q7E0S_yuy1aG5oZeGYSmFdOOZQ5Th63o5AOONeUSYR6O__KQXTqcACFo9H_LKQkFKJ8pk6Q9l_uVa3GmTBPBMUGIX3vUsCVWJXKafREnadWg54KrP76LV5HHgC6YHwwHdVv58PzmPYer62awmIHeCo8QYXJ_cCJPNsG2Bd3yy4d2f3ZzhGS9rnYtMLDrQfrXihvwrSLBvRXo12ugPwwnz7LVGwRo3PKzRHr1yFL9fmglrbQcwqxUGXcv1H1Zw2SRw5QrqOJPHj2V0x33SHYMFz4oL8XP50bGRW_G-wDtgNZNNURKMl-vFLF-Z2lLjJGzWgagtIOcTIt_B24UExFMH8_I-7ikyawUh7kFYKWob2-JumGc2jmV6xBPxqYP_hb1aAFDKLW524hZEApAwyrQqcjvMdlHz1tDKCnmhuWyIbgTns3EjTpwrQhK2BiOW7gm7HIoWpvirgpkWoRJJdhUWuFhZMu6swjNyQRtc1DY-99in_ngESUU9PbJqkF183W5A1vvL3mrYAIDrtbtxbMo0S-qidxk7Hg41WLQPGBuHYEhdbYDPSaVNpbG8DmgYKe-mZ9ub43lAmnC6cvMH4zX2JmAdo18FwWglt5Lli6YJy2wnlTZe-LtMI9sIS7hb7zbNY4JpoUFBqlbh_MtwlbtMik5X_MWshvAnntgUAcBTbuvdeikBi_hQwSJAbzX15pNeax0-lBX-kEx5GGH94v_6Z7Z9uBkshEZYX4gev13Od0oEjjqnpQOluK60i_70A8s5Bs8bE-qTuI0jWQvkYKyjtMCqIibr73r4mXQECVa6hzqnzvH0poILTC19PYzrTgIfHHUylbia9t4NfG_SDLNdDBV6PLTFIswsOLxEu5x9TXAPcfdBHHreBhN_whjXvbrY3KmN-UsrEZ1UnNCQxOfng9P--yNjq7sspVBqfBI_-gdSAUZA2JkHtfDADpUDW39UUxDo69iFHEgpYrhLGejkNAeMHMhgktMQ8BgbWN3kjBaj-Ike9ffIX0yCsLRN8ZENDncHvisvw3tvfPcFsGCbPNtNPlWO9Hcje-0XLw2JmmlPtFMXb2hPnKVzu3SMsR_cJipyXVx6MTKtjJaHySz5BEsesp_OCndP3g-1j37Vd-bTpBfx-N-dNP0Tt-949NHVaNsxqBKMrugWgBd-vzLnNyf80FIo4seSwXJ7LLw1UQJ-HAmhbr-jWuYXh1sAyi5-Qsisn_gcQqmuN-9AKRvIhOfeQaEa5f0zQjxYooA2J4yDNs9PW16QDFyAYAmN3Ru5kZaJxh-7tBuU0-wbLhW0cGb3oY5GOczKbjVYCU9Udm03lvqV7z5FD5EPCyo3J_iygzjjYzh2XYwBhykzIjGzjqAEW8TaCUvGMdOmu18uwwXhNQ2BcptyzhyEZ2hn6r8SoVyeJaRZgkge1KWHmVXXLTxg13_lc26xmiRi4wYMXJ2dALhoTC5ZVgpY3IM_YAWEe44UpyjZWee3GsyVD5UAgISvlVHGwzhBZyUqqeqoYXW91XEeJu-ekDaz1NXYhGmfLP5dtAurTxh-OQnQnwN2skAoREB2vqnlFY3iZp6waU9uehMIiR6Sk1CpOL1vox_4EdrJ6Vc5fgXBVuWbv_EevrkfLiMQGz45oL-qctehfvWB67vpn5NC4cOo8DZYw945KNPDMrZauN1Bvbwk8HkjX4Qqx9FjHGd4tqg9fnFQT1ZMlfanuXOkBDPgWQD3ozSdozgezA58nYA_WKrO-NKhX_kRVWGe-gIbrJOHyz2ghKmtihts9Kl6wkNN17cDPCrsNCktgW_AoTJHyCWalhB5LLeiqZ-LYorVRJgOqym-8D4m8OainYnkK-g0JZUjKRmyE5ZXuXmzt6WQfSiH7BBYB_WzmN8Dzr41jD4Iy_fwZEHXUblk6-YuLw4By1DVwyItERzS8aTv93bQTaZ4AMrygWb1eGys2cLVy4lZXY1eUQ7H755-8PI5552Ayjrh9KNB2KSMid91fDDiBJqomM8bbNa_g8ZINNq8gB1LHyE__Yk9ZVRUxgtqIf-Lh152WreeX6o1lfvdgvPXexM7VU_lj9pXzzmjSDgPpHzERZJaCNVeQ1OM-siAsQMM3MpjnPdmxccsBu0qZV1fx9E9KNjgqRbiAoFTMnxY_lZ1DAYXON4IhOhhqQANL3NcPwPlXaMezJLjk2vB3kvwOaF_PxjowKJ9Q0sKW7CRFXymNJPVbK3IRyNXVzma9CVSOE7uvFXk1ftO00HLpwUAZ0D0U-br6naqXKsP4z_f1hxarJaUEOiWT8eQNDX1aPbrMrBtfQXLEu-CzJRyh_wvPdeK6eh_JPUm40_F_kUh0gGZZcQl7O-6ZcyBDNMmMklvdOYI3vaZY3i9cUmrpa8vMy8zDMQVE_5rCb-ZftLh4fFVrk2_sgrs9G3Exet1wvQ3yauGL40MWEFQj9DVIM3X1ul7DZ42-9Luco52-siSDRdNJYsiXm9R8YyAfA1QDbt7nHv3uGjsO1eF37ycEoanAixcvRYsnkGilbiGy-gOOP6YiBuht4nVutV5GSY_gvyfIGQmr0fo8_pi-keycAknz_xOWQihbEpzqZOJ3WwJFdENuFRowU9k0OCESNdZp-77Q2puhXxEgyN1MuAaL42qEeJ5g2zXpCJX9NaUTxG9OxbuBDwo3xxg0ZkdaUxykRd1pbUE0BIr-dY0ii8UGgkYoMZsw2fjElZSUZBMj0MZCHArOJyjwIKqGRmTc0hJ-h0TUci2kDTsPesXH57SLoqzBbPVNTN3BKO0r-RKCuAs_CpfJ_XRCyIi4rSdAbUL6vave2VUEsEtj6Y-B4Fy6n4bHYXdhQYqdsvYw5kPNzIwszRcsB6gZGHHl9FTre5tH8XgDMAmM4EqFM2sJQvQpMBC4_UsTEH7qaEWVpTbbcEMubClAOdP4NXxXjV-9prSl1YDQDnHpSmRDO_BYPAfi0kse50zh0gzeMbtWeqS9lMOivieRFzvH3kHSeSM3yOatstTAbWQbW7z1hcH2MExQJMJLnH1nc7kBrMTM7VBiR6ksyWfIcstBN-G7ngKj7sLGR97x70t5fd5zCNQaRpu_kI6_3mZrMhnrzTWGyHf5DLPtFqCMIoKpyHkpQ1FOBxEvuh4_oMWLfhDcuFBOllUCLeNd92PAqcdFQbDvlSfF9CDNtji1rO6lMofLkK5ndR6j0pP3humq2EqTQkuxygPy5liOMpQUyllJeH1rs4u_Knw8jYDclRk8wM8_Re1WgSO3yj5nP189lSSkmpa1yhSLmxbfOsuRgj0tmXXSPdDWCkUqEhiGGcCRXhDuB3Ymzfms46BF0PPmzgzsf63YWw-jTMuZnnP_NrBODuhKyLKko9QNxoGnQ49IEOFdbPSA2mzXijepP-ai1pemAEEOs0ekq-19iDNWOcBZvMDyhxdz4C8WlHsAyGC_3HhN5JgTHBV9EZb36UY0twYCSC1pm3s1vEI0DNw3CLcCa0_wvNM0E3ofOQxRvfesXPHREz2OBrqLGgEWPNuaC8c8SsW_CnKRz9AzdCFgsKfoKALSojrd2r7HZJJ33AC-es6Je--twJA20iJrrNk6Rskke2FjV_vbHBoaLQOsDcJUzwe7SbJ8OiMcC4dDPp_3WaNt0Ir-amjgIh-DUmzNHKfYoCSaGo5t4p8j4hMhjQOu1YjREvtO785mEFpMpwK3SQ2nTiDxosy_L0OWwlbyetK7ZHWaiyjwkLiWW1OAYX7TPg8EBWZTbl9VpSA_P3NxjFe0uzae-XXoP__p-p7mXp1WOy6v6niKLeN7ZJ2zHvOZNbtXMmAACecRGZ11FF7nYVN77sN9Loit12J-XVyOissIsPjKfLB_cRCSQWIkPtVUUE10D0PB92WgGRf6qAsxvdZR05XyfnDaXUtfm81m-lSd4WfiNdgQCz0NmJ_dgpUjcw_Gk1ZsgCgQy_ZVDCtJEU-DSmK6nXuE2g2Yi5jg_YceDA3-qnMtC-MlscQ_mocY1p9IBQPwN36CWyC4ORgyh-lIuW0QzqU7CQNHWBKYYcyBPst34oF1i-zWBw3lI6jbquYJiqJX9AdH4H4b_KFtNhJ9eusrxp-xRwB94DAHiZ8ux0FhQlgUzT-9O2ztXAZL8gy9mMzUQB67dq2gRImnj1qnhmfdNmFnVYFnIpJFQr1Dfdlx8H898Oj-ZGnk_ExQU-wQPvPNvMFc7Us3QIziuZVcZmKBks39kbn4mEkqHIuMZPeeIBVTk8iUG4RZLmCRqt-Zh4qYDXWwNPofAcwwfK8bXcvdKhDOvdNSeNsvoTncTAaH1WiULSc_sSYrkA0r7bj1j-AEQ--Kt8Ny5sKWYnv3L4Zuu8YHEIZD9BeSzNKvFasi5xaf2wxHxh7RJiW0Ja8xSnta8usK-Uy2Xi14O6b-1l6Mj-8avnclwh9BJ3XY3SqE0N6QLy2-sZNm3DEbG1KDVuatSEvx3am2xU2eYO6do9ujbBGdgkcwdk4dBo_LThENbVddqHHK7H-FCNfyWEL50f0G8jLm769enmBSO0NGO0JWKduWmaSWj0dqFLBk0QF1bRzlMBD0jj1Gf4ndHbIeCcirA_b-xcYLjsLBmxVedZFmn0DTiM-ZTzlnZZiJ814VAHZf9HiFquwCY0vG6CxFlJ4jJ-tfYcQrJdDBRnVvi4CrivR3mx6FDVSsIqTyoO7Mn5-3UTQVvDsQUDurE1lt99id12IcH9QLhmwQ-sWsUPWgm7GVw-13YxhPp-yOR0frnicg_kidONDW7QoQe-WccsesMSUZ26txW9hyzTwBnG46ukzOLUbeFTdFJIyTe8wZR3rRF36-KvvRHK3yy5wfUMKXn2WY3l1xc9kd2f1ZaRXRp_MDlGATBLBV8kMFp6R5liZZdCsNAeteKPzEf-ovVvkhsE3QYJke8k_P9xTzqRa4ZBBIf3NZtlYK_Edd6oTB4sVKdq3735_YDBaSorbUqTHY2CUBP9o3Lr2ehSH8mvt1Y_uJw-siJrO6AIJr1Badn9fhTHYLV6WVyuFiw6riBTWv9302s8GjzGLooAnU3Pt61_8UGJu7xO6wGj1wvl_SIWLEVSc7sdhHKIGRZsMagla_Cu0wFwzvwQzNtgnXzzX0whQK8PSSA3LsNDL8NYHaE-F3GIzkrTdLszpkYu7uxkzxUvfl_UTDDBMCe4jxSLNHFYT8OWacPBX9YHCcGxgUAeXCI5M1uMYB4IkC7891UPJOFCQfDSlczGRm2CywZhMI8xV9n-5aF5CX6ATgBfeiBahyPbHoPPLZdoERwPrmiPlDQsCIKN096QhL9lQPIlnn8A8tfJ1fu26m7Tf8tG09-bSedRT91cYSZaRYKGaa5wOKCGIxErRAXsLxq7w9Hex6AdwFjAw9eMDfewArh2N3pmh74Re3h5LatA==",
+    "summary": []
+   },
+   {
+    "id": "ws_0c9c5c3d640cb283006afd66eb6abc87d0928ea1fc26edad6b",
+    "type": "web_search_call",
+    "status": "completed",
+    "action": {
+     "type": "search",
+     "queries": [
+      "YouTube synthetic or manipulated media policy disclosure AI-generated content",
+      "ElevenLabs text-to-speech features voice cloning site:elevenlabs.io"
+     ],
+     "query": "YouTube synthetic or manipulated media policy disclosure AI-generated content"
+    }
+   },
+   {
+    "id": "rs_0c9c5c3d640cb283006afd66edddf087d096b7ef9c9553b6b1",
+    "type": "reasoning",
+    "content": [],
+    "encrypted_content": "gAAAAABq_Wb-fPgAI6oPg5D8AmwJBgX5utb_kXMHlp06tbMVHbmxAQS_a0MjTraku10HZvf7jeZWUaRMcEs76a1IEougltZEyH-ptYG7g9-zV1fl_aUmtZZDARghr-5_rn48tyK1r_3TX-YjlguS-p_-chxU5ZJmP6a0nHDVQhQu60ouyQhZugBTXr831OsokgNK50849xua2cXH-_hyMJjXJI5wroGU-x57jLZ-1zGXx-E54jhmgJh0CgINhHQ5VkBJVGt5CTis_Dx1M5xOylNzhuyDdlspYutAKwhUOseX2BB_9fsKc7gJAjJ8xIdWli1ycV7cgc9gvbaCp2ZpJZFhrwzf80iiPs3MczIBb96CQ153n2CvsG6udEWzxEbnz1_F8uut4Ptr2GJPOobKTe6ssZt6Zwk8o1OJhCt6T0EEQ_IZni50dg49Zl7drubjF0R8LVX0xtZ8CbU2djGKWvB_W2aDbsZsUZxFeYwERtFg-a8p8JEEFuA4R7mVur6fmFoPQOp1DqKxA_LMbuHvn6M1xubo0_Gp6kwObb-L3lD9u69iMP-HHN4JJ4WAuxTySUVejNEcz_vOvL4ovSr0UWfXlozxyWyYHXBNju9EZgmvVJy3nje6D5cNtiVmExrXbBsNEGxoCeKcgy93cEjmdyhgT-QFqYudfk2p52MN6FnHEOd1FppHab-YRQ94Z6uRhohEBex0NMeXGXtLql048_e92alzQ3ViJ9hq6FLhLmkk71-GV7ulmwnsaEy_0JEyRt0tMaR8e6iIjeXhVdfFwl743Xcz1p6RWv4T1AdbcvSocChUZWwWC2q06VBdxsx12vAEn4y_olunR5fuDKThprxfaZo4qDNjfpSLMzcvynGpPzA9ZRJN4M6vp2zWHyp3PIWf8lN4iqpNRLoJpmjKME0oEFNiCid6zBK1JtskeqmrN0Hxk80z9aTy9MnS7ZMD21o_6JFJLsCQeCVQpsJ8rGiKMrwv1Dk2HdX0onWuO8YFSHWLbWpg1uBGzdaxgjlESXdmqRVCP0QrCp0g1_KsoSicEQyybK-enuZi6wgug_2OVWyOrM9J8a4vpV_rpXi6yeIi8aMCKXJ7duPQvqi44oFn_etpJw2kaNQcFqNopBTE7dxpmiPxksX-4b1w_Th2cX44LQ2UToW_ztMWBS_aH2SycVKXRnE8XXRS3hLpuwWTUCGbaPgYPPQRbDvZOk_XY4cooLZhPhEcQQSRHJ-hqw7aFvP3ChdiJy5GZhQvtGc4ohkmrhdpRQlInnts8e5vXuDQy9OpJLuNZ9ZRlDLBqWrD8folVSe_qni3uSWDpBXLJLUd4hE9ImnDkLJvLDDrNT5RRydaHZDMkEjT_K228btybi0YDXZ600HjY5DfVFe3ykjciDClfUcREsnkSVIPhgZ6BqhMXZknXHogsR5tzMm-y0OGn0olg6YYU1NxceiOOncN1VYSXhEcz86KOzNXZB_ivEG3mqUL0JnpEC0xw5lJy3k3bKFap0xbFqSSw-xrHAshKZLipj83bLougObN6sw6Ghk8GZ96BA1eBLG-RbbanreENNx6D0Q3-cyl9tz35D10OEZzaL3YAQRWn1nLEcgmith_ehW4Bhz3GEzTqrOdBwlkd29BLvTiskj3mdT-m8Z2KuWss3NCQHqoiVfasUI7xheyUBgBoDOYpxWFWSWYDEc1DGuCEA437WnZjRi01x7cT2UWmkcAkWFo-_5QM2aOSW2ksiBVzGBFRBBKcPOY0mG8m3pwp1AcgEEOyFgZ5Ke95rvpucwGQExlzOiSIaH9D_-NB1uB6ZjMn3Sz8BxAg5ddzmLhtNVs1hmUf4az-3O-7zOel9cn-mwQNWW2BwMKcvwqaOMs1zhpZR5rX2REHy-LTjub--b51GidXl-9xwXqrCFMfzs9c3g8LbRX1KcWYnPTtHnWYNBYmsQSMsHtWngXjio_V3s9nmn7i3D7YbkQVr-J-GfLeN1Z9U37o4dWfhP0jwe-srPiEJcu4LQNkNbn8criMMSVuSCHZEVm51WpeebzpNnyXKASxisSUzmFGZbj8a-APgGj2Gx0CYwa06hNGgp2B_JAyz7Q1qVUjPGVfSX1n-QFuCKE8zDpvBMoWcJ8-RqQOe99lmd8MC2-x0Yn932t6BIP7R-aTGujoMnzmxee8-mzsN1MX9bvj04XDJeZy0ykoSoZzzzyGTQG5Zmo6oP9lMlcwpys0O0kTSJqEo8PVLq9-pGofhEd0C_qF1gUgCrQVkh1o7nwxGyZCduFHkb6XcEvRNIHAT-RMNx3JtyH92ohEXPZ3DfRFquzH9QIXRwB79ZtQ2QPeEsuvLbZ5v2Fpqg8AY2gEWj1ca9Mca_xWlt3NZq0IF0HEKrrpf_X2FPqVc2jhf9muS6PQhZVd2V93htufr7XuB6XEO_A4PKz9rQTHsuzqqz6S17MMA5CbnKPBbnujkyPTog6s0e4sNrAYkkOx1_ssvO5tIxsII92YfsF_8M7M8xWMP1JXz2TtQFfrn8966RfLqzYx29gGKeo0GaH7BsutNyKlD8gFM3q3KQQEKl7D_cr2SAejpIgFOFAUZqOxs41jtE60BRgkLkyRtKIwT0FJMz9DukBRtl_N3v8rz-O_wc7616ZGwbUWQA01aojcYin2DZPh2EPUX2jmk5G2T2UJXUn5YUPSiaHR8nhkNYZMLxgAddUq-9t0aGIT6POv5RDUbHoZKs9YhPzJQg6XbX8lHV_1bRTj_MT58pFIK2oFy58YvY3ib5wxqRiaMmXmeD-umNIsjURp8qHNXx5fpTXKH7T2OiDJtFg6dNdmP7TMVquC8sQzUl7k4xWZqX70uSsEVzOuuWJ-rswWDGc6TVEltoKZYgqgvCU0kCvo8eLUxgoP1f-4gjPgyFr2zBknSk_x3SlON3DbbZ9tppVXKl7zUHVbxEHs3coV36ZaoBYA6wxAM_2FJHJYXEMBPx4SOJVCLqIIfcDa5RMqsyzr5srdWN7eVqtGxEUTpteZQ3oORtq0fBWYUfaT6tekngivggxP14HaAlKAwmpDJEGDUEi_QK7DkLOajxMeq5x5B5eooarEuT1vU5z3d-tMYktDemVHBtNwlNvvU0SdF8YzgxawHRIHA80CDSysGFuUFjRPetiY_XrqDZj7ZcXuEOJP3McZjyoxz13tNvM9xMxA9WUdOInOxgunrTnGTDYv6AqwbT4paXGtbPxaulzkhOPEYV6e5aW28bG02vAQTKZf77yYjqCKyh3yycWbnC8SVJY0hw7pSrjezSl-C2vOCPt1ZmPt4N1yt_yaggphJaZoAsUC8GfyfN-DEsega5oJiR57gy0Jb6Rmpodt7y9E2IyiI8mWZYcHWlmFdI58xoAQ7HipkVzaeaL1CQK3bNm18dukg-xjSZ4yWCLTIigKKnX8uJ5FnbbPA6NK-8cDlcOpfxDqPfEe1aDC6qWYaDDamXzY8HiXUVoHpQReAfoBierlH6zuo2wlgYenxIPgjSVnfirlVPBjfO_4_bDBe_czmL2kiOVKknLJlxmD22ComoT_DnnpREApRI7W495-IIC_goVCYQEh6OLQobfwgzLACfHWp1rtBHc03zoweDWDw_N0fEGrsJoB3p2O8Mf1nBeKvAyKnm8qOZ0FXUVHl1k1dtUJeA94cQnMUEqx8Wxi3PMjvLCiAfY1KheFo3Gg3bnWxxFBQ1Oc_-MzkSH2re8PuLv2Jlkj0jLbztRCz-DSq8Q36GFjovHit8wVw1E0lPALN8lAqtjik9CFmGxtUhOmMcaIHHm3IjmF6soWJ0X0mdFrEgkbWHaOn_nBumkEtsOka2FwfvpbCXDzBfZPrc1vK_NEIFP4jf2OAy0T7QUd4-W30WbGBHV_jkHS96uLhm1sy96QJiLqCswVekrhZEo9qq5MRlKVLGyd5_-j8_k00Zz6VfKyIWbqb-FQBRQUkt18a0a3WAJmBdz4YT5UPlDLzsru21NZuP9Why3ZnXf7E2fiXMOLvdGc5-blRyS1lLcsZciZhv91MWfhWUzgSU15T8exc4TCXJ_TfY0R7SLo-PfaaI4DLkDSS66QBfHr80aJgPVSdeKloXeEmwNmsMAL4Q07tOFfaw0rc6UsmfnRKsH-epZCuwlTOGQ2qI66oPpxxFMEhxNTNncFC1SqGqorDF_pvigAK5JftI34LZpe_eBP5s6zGVp3aYQ4NwefcPfDJKOxR-ZlsQ7j2B8CdOcAGXFAxIOYfB7papGtM50ZzezQDAfmyBUfoPx0iqlpcLDEHr8hUy7wU6VG50z-vK1zzz5JpzKxsKYsvWx-LfvcERRXnTg1s8V7a2aQmUQo3CJaQ4UJ99SHX0Z4cj7cvNpXqbRpl1oQYhFu145W6ONLIu_9nAhZRjevu6G1OL4fxEyBvGCjhI99LtadR_G4eX9MaS3ZqyTiINWPAhJI09RzyE_t6FKp0Cwck6i2Icjd5RhZ-1X9lFIFkah_ChNjiEzx9nyWsPwnlT36_9WPMqOiNMuRRjCvqOhWGmc2l2To4uYMSMN4FhTe7z7Nm-7sWURDHrLkqhUjw_d7QFYBAJImWGziQewIQy6RZN01LpPdfB-FVQD97ptk5y_i4N4hXtmufoSRHCE1R3jWww821MXo6dbChfZGnTdbum9ntAsnoeXzXaSSdMlKcq6rdTj5XYkZyT6ZyDpnnlnaluG7Wy2Ttl2aKxi9iXQo6BtFTSgZkzlzEeCmXtGCUPBmC4I1TR-rb0y0vbSxH5u9fdyZ9ZMKelBv5Ezb1oYXMtLvkMg4ydP5gpPpwJFdkbQPxnfeg12ImrY3dmBVBVhJzklljJ04QNP0teeeleHkgECzXhb5pu3Y4RHhmceLO6X8yJSF2P8I_azY1KMY7014YPIMAmIqib8VjYKLvBdOJRha-g-0N-BmNlXtMbN6GoWI0O2vJVAqFgNGKEn1xucuvVi2dvkV5eCaELT13n22dsgDJodRNcWi12E2Ow983rP1J9tx8nvXW_Exux8hH068ryphzmhU9bnqDS2gRgpdCgfZmo_FaO4xIPM6MbQZYDIJYLUVwcxNuESW0c4_om0Zu9bEjJAW6-gxRKKUwKy4vYHPCc9OCC8ecMQ5F9SS7Fy6oYqv-fSgyKex2Ev2kqK5hoSRxn_lghwwDivfdYK57Uk4UWf6x0VueqchMZW0odRiQXjeJ8-ZlVloffRvqDvGUL5nePeQtF25Yzat0X6rqFVd7OXCwxS_ldxZ327AdKU8gk5aYA7QaQtwgtmnsC4f7S5uglB4zpNhkJWgCborCl6AL2_8GuLTiJ5iPg3-kSoE0e6m8uO7YINkqKUQ2kLxVpaS5by3ojqEwf85pwTsAhB8K49TSgoeO7wGdHqCgnSijVEhvTSwPQC4l0wcvZ0s6SBIJWmlJGhdzo1NltgSfhqTO7K1CdSVb06MkV6EOP5qDnoi1rctD5F8JM2xQ6id862f3cSVLStK9J4Q6Xluux2UofyiieMXodnUYcXRGoq6jsDvJ3WmNNN5_wH-YE00tZ76T7DN2PLdTGAnkZSUwHx6ZxBr3vF25_wssYsKOL3aVrG_8UywN6pxaeWd7aglKhUafWwDbOPFbmR-a9GMgbAJeU3UIf3zCUGJrZBr1IbpMe09OnJwCTQWOXsWVmsvb2Uj9VxMfzOUqKHZ30PHrX60I_w8JZheRopeIiuixVTE513lVfZahcPflYtGQRw2-9cVcbXK5PUZlqUY8BGSpNIpJ4u2XMKGQGg15St78PMbmd355DrPTCFEzQEsfK1_HiiW-WCSJLrvLqGdDzP2W1omO2SSPECuQw4CknFUsIbc2zzShuFGPeZ-bNdpFTAhArh9GvbGGQ-T6P66KtZLZ5GiHYRut-t1mI_NA990oT4Arc7UJx2Q601aceWyLgrPvUTwiH_2IbPVyUL3B4h0V366pUwktfksfsQnMSbhnXX4wnqxCpow-e5fiZqusIGdpQ2vD-nLlAOdUb5GboKBvMkxstt2VXGDiWpTdSp7p9vJYZ4PKszB2i9ej4bWJUW2bCvXFfqNKCEe9USsOxtzKh-x7L2C8khRz3vyAj32YKsC_MZg9MY6suiyRbmMTDLfSFIBtogHL982TfB0ysEZXg4RhkAHoforrT3qCoPmeAjeT5IILduLa-aaBaHiGti8FCCZMoG3rYXxiAXcthJewfMyPlamJHjDa2i5b889V9Rj_XlB3mdqffGxDpK0oCZjU9_-2dKJQMhPD3nVliaA0BPtjRRxDRRj2dakHvNc55q3BVbCqp8pJqB4_Eg_3CqIIgYZ9X-SCe2lq2NlL2WrTjcuvLD2m8X4dyipmWc2TTCnSKqQghBFkK0ZO1djmxnJaKmbFl4PACRDYZ0cWqARYVYiBgf0ycA1Yrs40VvSUNnMp1KqyxJrKGzUc9Pq-wU4x57EgghnGiMqNVmrBF6Md7xgneuRMHNX-9hVt597a3hVDXxz9reraaIupG6JRp6mmQJ_zLixwk8WN6XRmUIwj4Jfw9c9VSr4snjfdkuZhLAVO5WeZwZPpZMKh-XIu8NGqs7yy921tNVfUKjiz-JrFmRTr00sT2KuWA5CvKHM7con-iebmUndH6mzGiZEkX6It2NCwayU57Pd2p6Vnwx6XGsD1sH8D0NZ6pne8ghVzRGfNOOTZZS9KH56_g9mvUQ5QikNNyQlfgA-4K-OABGNkYxky9DC2HIgbMi0H63z0Mf0pecZ7yj_5HHECNbQXqgrMMXao6Hygz1Zf_OGvNi4KnpZ4Ek5l_Co_Grn1RaJfoZWbAuGRaoqmqoIvRfNlMs7O5oNZgJUHmObwRtM2vctHKY5Pxe6I-dsB9D840VaFWJFariKWFHg84bPV5xMpi5wvo4CoXBVrZslTeHAdoqThrRek-VwkpWEySmYuhKtlU9UF_1Dw4oN5jx1Jf2ON3bQ5CsB3dJmtb3x88erlczCHZiSilFYTN-wyXVNinPrmT9vPGK2PfhXJajpsGxU3Vo0gxGQ_otMD74qpVv_S7S6yJ-sYa2uRQ5ULp5lXNfKv4k6C9o1ymAlrqWfINlf8VCrNdNXlrZV4TCOUjGIK0SUxihwayFaCLDBWe3IXsUxI1CLNC5j4LFmV2RckxtYjzx49ZIP7cHdHLo7bkrE7wMr_BPLJqPnBkTOEdaCQTCAFUZgdE_gFmM_y5_OopiLMj4tRbxrE4V8bF-2T-esJrVWt5LqTWvWoaNePmWgF7XInf8Jcn4l-r8AA64gfg9I8lG4ZVFmZ4r-_Q4005gUWZ2tmN6oOzegBSMrcLz9u3xLnZm-sT_FkR5TQYBQBkUiUdMhcFL-YX4EAIIGl2JLWbC0CjiHSnyl7OmUiwOyjBIv5jCaxshFOj_k7T0J3EwGJrzL-UPNqF16Rc4IzpWcogxgIBBQNaDBI1N0c8hPohAwNqk8XyqxxYleJDClvw9_LrFLdGnqWsP8Ys-u8ugshBEypw95n-D1RO2LHaNnmnenRekc18T-ZYfAdoHlUKMLg42s6__u-atbInPw7RLBfysW38TBpDq4gpKVXB8_hVbxXArF4Lw1oapNJTfBlVehT8sxptcayXtqiLz4RmoXd8xGj_PJsKQLfKK_DUTCWphGkybkeg5ddnCV4TekAxqCXCDKKsvOS1lTcnqdslJwqZhKdMeXf__1Rv2SDlf7ahG1lAE8dxIgNqAuP9lVyyJ-sFRMNso05z8qwI3gaz0Dyoc_QM-rtHe4EQdGccKC3tSHY-OLBp1OJfbq8tmMiRo9UYuxGnSc4KIhUTSu-rWNB73uuOvAedlumKTMt3VLiqiHngkA5aeYqauegsLwfA9xW47UuYLyImMkBUc1HfIHtPaqEr3jbPJmIqvRcLVImTOWk_Flz0KKU-kj59SNWOIeln4tTHAN09jlpz6oz-A2ilUlpHe_yWc_Owf_e2eUzW0V60VlKQmApMb59ItiGsPCYBn4hSDhKT2hV-ZqgXpc50AN2JD3lFIDzAA0Oo78MGSu7lUfMiGj-2yyubwcfmrVDgM_vXL2eruU2TEWMVzHnXjVY7ZvIBeLLwaw17QiGIlw4kdT5b2pZwRADeVx3JybTdgvci13cRy1LzKLER1VA24MVL_oz_rS5uiGBr0P3tiZOF_i3bvx2xzurzVS2waPTknymkHW7OIu7omqAPHfJToSg4YtH5DFzOOcKITT9h94fyunDDde7vDgQwCcq6WnAA-TjhxlnTXtMwGfZksbuJMZjJ5gkzmAuHmWuGN2Ss7HddOW-OzV264FOb8hgVeewTQXu4q0UO3b1h-nnZN3IeSt6rVdrUiRUOOzWoT9HWs0_lqiuz5VTF3cGvQhQCGRqjzflkbT8sL0b93atXiDE9QhQiQjB_W4cKUa1Pnqmv9Q40h0tha4L8KKnXaxUga5i5F6T98CDDB054DTnKnjxiQfnXD5foEDOo3GNc_UkQ5DEZBILepVdJ3ZJbmxxVkrakznTXQzrGz9ehSXkbLXX8RF326WnWKOLffDa_PEK09yu-zrPgAvptwUIQza7ADSpr1VzdA2mQYTKKYY_rcOKWIhYsQEnL7MmNW_kOCH4zA0YX554W-HVk76TlIw_w_HgbpeEm8JG7LvyjuD9S68ddt6_MMmaEhVCJwT213bXLi1MIZltmRwet7g3ZtGkqW1Zbn2FAq2BnnsNxjTdyQF_8BI4jUPViR4LC5cpEqAuy0E_69DfCVz64kQrpemV-pCAvIYfIBi7Y-fQlwrTbnoH1USuF1SGCKoIUJQlbTMh-JOG-8A4TLtBCESjnKKogz_G1YF4pwSictL-624EYIR3JP1riHaRTZ_AL646GejZJby9uEUigE2Ouyub63pwNOIdRwahlnng2hjXBNptc-ei4FopSpj1wAVRwDx-MakskK7dm1ijeSzj_zhSdc5-mvbqk2n5l9H2SrxAdjIG2rp4SfFer9sfooUXkJ_cMBJ_M9S8hN6KkE6ycLjc3aHEZwarSPt4Cn2uvDGhn0OKXfQXkE5A0-frEduTN8LGQ3WmSTCzXifM6wbudgI-73FVxZad1fYUYdt0BN7fNd80JEBq-zvBr7VOT369Dtx8mKJxTN3Ds9UASaULmJGXiIrMCfVPmgHEpFnT5aX8c1FzuI44MhYPAPmEM6gcxNLE-iVhs2Nduj6gnpAlLzHsR3tf3B0hroGYLl-HCJPqWxiIbACFcRhk9QP64dRjTgm6BFx9uLpMORTY9-n4mUGx0eTBnXjAP_nKpiiiCgBEtPOTiHeWewT4KQMiId3uY7b5E7RRwBG39KR8Vxd39Cttfh930ChJjHuNaFYJXnFiT6paMqApJAIXAo5S1Owo42oVSc4qMS_RZe0WmVgwntdmQDVDB9M-vrtCnw2Jt7MtXXBn9axCnJvAdxG07LSU0Ap1gxlk4FpLYnG2g7OgmWj9ZJPB_TNYnVFveTfSfdxI-1bRU6bONj9K-IV4GRh8gXGM_DsWiqALiZMnf3g12Y2WCWNwq0TiYZGzmFbHOF3gbRJCQVrzjQNCBtCC6x1XO5WlgkYWvTrNzdX9v2dlK_yaC4t9BajLCqVfe8EhA4iOBhKmHa-deH7nhPhV6lHBDZkrsjK6UJSPNBEQeQV7Ld85xn84k-aVZ3yJr0cYTaFqla2NcRFfkJzFCUN5BLn1l21VJicbsyVC0m_-yRzYKreqb4IRtTB4OxL-20G6stORdrIMaQY1QQbctqee3AcedeRELpVWGBOk1ktaHJsCukS8npX-1AsrqCg6HYmGyIHqSEPgQ1rPG3WpI1ekZo4rwO99xGi-lU-4po8wkyTny4vuX2M5bhHUiDyisq63lMOaQWLQmZVpcM8GR1WMUbus2bt0m5jvE45fPQx-zsemngZxMHEjyDwTjHtstxSijIPjfpmK3FrdJ-fJY6k1q6zpmJ10_mlMhqBPMkAgKm8vQj0nJ0nf_jEOc0QC1doXDv054CcBp2S91meMe-pUONtCgskDerj8gqaMUshkwCX9RgRgnArSt-Q_Ypb92aRsbH41Tk3_wukLCxLOpCSVYjL2Y0Y3zknDuvoNQ7_FNoOIEcdTB4QYeo6pukf9qg-4YdPsovLN52Pm3N_I_x4UfVdRh9-RX7VpkJ7s3KPKjRvLmwLDcmNY85yro-gkg4XglX4Nv1WIMylJZPIJIt1guAXYeFKZBrmLxTD_eW9Gwpp5vZdapZF7HBYqmaNmh8gGBECeVKl68lA-rViKAstXdyr4gDiU3DNpF6lzp5bbPlYlX-spzYwMLkLn4hUJWIfbIf15cFPh8B66exd1F3rc5SL_aEYGNF0GqvheH4ueP0dGFrwY6iY0NhWGQUFhX3wm0FbBlrToKKEEA0Loev2LQ9LqQ7IDbgNBJaZldHkX2GSZ3YBzGaxn5bWcvH9FyxMr0sfa9OBgch7uJ0RQyVnsX6NtXROAapB_TMAFe7VLNsdyRUy15yW9P4ovZOLkDfFeb0HlWWkQ-kE8zu5fW4lYuqKEs6jtfQFdWKeUAXDMQ3SeKm1hnqiE53sAr-j3KidzERhKBkMgf41aQjStsW2agU8OTrQPHNlAcKu1zCUQQzUREviA5-mbJntMBq2c88ieK19DrMEr-3dRxfx4Cb--XhrRihqvAyEHd18-Gk6DwbtLnwDK4ZVCCUjDNZzgakDKamNrMQZMpE4LKM5V9Oe4St8dfiwTV_deVHdQoFyXi0nZaEuAXM3dmHxHjlc-Jyc_osGjgxiTVe9gTKuWsoa722EQgxyd_zaowC8cDOl1YFNSdhQXNl4Bqyz0FqBlEETvYwMTy6i6HlIChWDOA2EUm-3cCzm1fPKAfsQaVLhDbeKmBGFVSxrcoXatQWhGpkdBHGvcHMTHxx64Lt32dw20C2Z3IGKvPntvizxKsX4DPUMR_eIlnhqVB_Eb11TkdzTJqj9-e0Uw_xBLbQVmh4-0VbP1m4GoNUh6ae2vDqEsZ572DV7xujWCiczrSSG-LpKCBvHLy4c8U2O0z6AB9scJsv4YnXU-MvtghKmM7-1GY-80MA0eZzfDkIle7BI8E3hGHG9wEWPlKPhcDgqZchvKeFiYSUXV3WJtpLcV7ZSAOOZjlpTHYnBxlDLHdwd7g1eOpLR6hei86O-VWaI9U2nJ7SLpMsS_TYlIAV887-PRF3eQC3nw-mDzucfsyj6hXiNcOwSuR_9lTGAcXp8mXmo0LNYnJ938jmkwVXgo7MraXPw1l1rDTmkRJGfRbP4a-Del8tSGL4MhUeYF9GHWCd25siij3EnjqUmbeMNd1qsahwGQU=",
+    "summary": []
+   },
+   {
+    "id": "msg_0c9c5c3d640cb283006afd66f3c69087d0aec51790f673e06a",
+    "type": "message",
+    "status": "completed",
+    "content": [
+     {
+      "type": "output_text",
+      "annotations": [
+       {
+        "type": "url_citation",
+        "end_index": 191,
+        "start_index": 105,
+        "title": "Voiceover Generator | AI Narration for Your Videos | Descript",
+        "url": "https://www.descript.com/tools/voiceover-generator?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 581,
+        "start_index": 489,
+        "title": "How to Add an AI Voiceover to Any Video",
+        "url": "https://recapo.ai/blog/how-to-add-a-voiceover-to-any-video/?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 835,
+        "start_index": 749,
+        "title": "Voiceover Generator | AI Narration for Your Videos | Descript",
+        "url": "https://www.descript.com/tools/voiceover-generator?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 1141,
+        "start_index": 1036,
+        "title": "Text to Speech (product guide) | ElevenLabs Documentation",
+        "url": "https://elevenlabs.io/docs/eleven-creative/playground/text-to-speech?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 1519,
+        "start_index": 1414,
+        "title": "Text to Speech (product guide) | ElevenLabs Documentation",
+        "url": "https://elevenlabs.io/docs/eleven-creative/playground/text-to-speech?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 1945,
+        "start_index": 1853,
+        "title": "How to Add an AI Voiceover to Any Video",
+        "url": "https://recapo.ai/blog/how-to-add-a-voiceover-to-any-video/?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 2279,
+        "start_index": 2187,
+        "title": "How to Add an AI Voiceover to Any Video",
+        "url": "https://recapo.ai/blog/how-to-add-a-voiceover-to-any-video/?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 2809,
+        "start_index": 2680,
+        "title": "Disclosing use of GenAI content - Computer - YouTube Help",
+        "url": "https://support.google.com/youtube/answer/14328491?co=GENIE.Platform%3DDesktop&hl=en-11&utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 3036,
+        "start_index": 2950,
+        "title": "Voiceover Generator | AI Narration for Your Videos | Descript",
+        "url": "https://www.descript.com/tools/voiceover-generator?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 3266,
+        "start_index": 3161,
+        "title": "Text to Speech (product guide) | ElevenLabs Documentation",
+        "url": "https://elevenlabs.io/docs/eleven-creative/playground/text-to-speech?utm_source=openai"
+       }
+      ],
+      "logprobs": [],
+      "text": "(Quick note: I looked up current tool pages and YouTube disclosure guidance to make the steps accurate.) ([descript.com](https://www.descript.com/tools/voiceover-generator?utm_source=openai))\n\nHere’s a simple, practical workflow to put an AI voice‑over on a YouTube video.\n\n1) Prepare your script and timing\n- Write the narration and mark timestamps or rough cues where lines should start so syncing is easy. If the video already has speech, export or transcribe it first to match pacing. ([recapo.ai](https://recapo.ai/blog/how-to-add-a-voiceover-to-any-video/?utm_source=openai))\n\n2) Choose a TTS tool\n- Options:\n  - All‑in‑one editor that includes TTS + editing (fastest): Descript (import video, generate/overdub voice, edit on the transcript). ([descript.com](https://www.descript.com/tools/voiceover-generator?utm_source=openai))  \n  - Dedicated high‑quality TTS providers (generate audio then import): ElevenLabs, Murf, Play.ht, etc. These give more voice variety, fine controls (emotion, SSML tags), and often cloning features. ([elevenlabs.io](https://elevenlabs.io/docs/eleven-creative/playground/text-to-speech?utm_source=openai))\n\n3) Generate the voiceover\n- Paste your script into the TTS tool, pick a voice, and adjust speed/pauses/intonation (use SSML or the tool’s controls if available). Export as WAV or high‑quality MP3. Many services let you preview and refine small sections before exporting. ([elevenlabs.io](https://elevenlabs.io/docs/eleven-creative/playground/text-to-speech?utm_source=openai))\n\n4) Import into a video editor and sync\n- Open your video in an editor (Descript, Premiere Pro, DaVinci Resolve, CapCut, iMovie, etc.), import the TTS audio, cut or nudge lines to match on‑screen action, and adjust levels (voice vs. background music). If you used an all‑in‑one tool like Descript, this step may be mostly automatic. ([recapo.ai](https://recapo.ai/blog/how-to-add-a-voiceover-to-any-video/?utm_source=openai))\n\n5) Polish: noise, EQ, and captions\n- Apply mild EQ/compression if needed and remove breaths/clicks. Add subtitles or captions (YouTube will auto‑generate, but uploading an SRT is better). Good captions improve watch time and accessibility. ([recapo.ai](https://recapo.ai/blog/how-to-add-a-voiceover-to-any-video/?utm_source=openai))\n\n6) Export and upload to YouTube — disclose if required\n- Export video (usual settings: H.264/MP4 + good audio). When uploading, use YouTube Studio’s “AI use” / Attributes settings to disclose synthetic or meaningfully altered content when it’s realistic or could be mistaken for a real person — YouTube now asks creators to label such content. Also don’t clone someone else’s voice without consent. ([support.google.com](https://support.google.com/youtube/answer/14328491?co=GENIE.Platform%3DDesktop&hl=en-11&utm_source=openai))\n\nQuick beginner recommendations\n- If you want the fastest route: use Descript (import video → generate voice → fix in transcript → export). ([descript.com](https://www.descript.com/tools/voiceover-generator?utm_source=openai))  \n- If you want maximum voice quality/control: generate a WAV from ElevenLabs or Murf and edit/sync in Premiere or DaVinci. ([elevenlabs.io](https://elevenlabs.io/docs/eleven-creative/playground/text-to-speech?utm_source=openai))\n\nWould you like:\n- A short, tool‑specific walkthrough (Descript, ElevenLabs, Murf, or CapCut)? — tell me which tool you prefer and whether you’re on Windows/Mac.  \n- Or help writing/ timing the script for one video?"
+     }
+    ],
+    "role": "assistant"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "in_memory",
+  "reasoning": {
+   "context": "current_turn",
+   "effort": "medium",
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "store": true,
+  "temperature": 1.0,
+  "text": {
+   "format": {
+    "type": "text"
+   },
+   "verbosity": "medium"
+  },
+  "tool_choice": "required",
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "total_tokens": 0
+   },
+   "web_search": {
+    "num_requests": 2
+   }
+  },
+  "tools": [
+   {
+    "type": "web_search",
+    "return_token_budget": "default",
+    "search_content_types": [
+     "text"
+    ],
+    "search_context_size": "medium",
+    "user_location": {
+     "type": "approximate",
+     "city": null,
+     "country": "US",
+     "region": null,
+     "timezone": null
+    }
+   }
+  ],
+  "top_logprobs": 0,
+  "top_p": 1.0,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 13662,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    },
+    "cached_tokens": 3456
+   },
+   "output_tokens": 2408,
+   "output_tokens_details": {
+    "reasoning_tokens": 1472
+   },
+   "total_tokens": 16070
+  },
+  "user": null,
+  "metadata": {}
+ }
+}

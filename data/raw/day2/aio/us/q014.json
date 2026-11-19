@@ -1,0 +1,762 @@
+{
+ "meta": {
+  "run_id": "day2",
+  "question_id": "q014",
+  "engine": "aio",
+  "market": "us",
+  "question": "Does YouTube allow AI voice overs?",
+  "checked_at": "2026-11-19T02:39:25+00:00",
+  "prompt": "Does YouTube allow AI voice overs?",
+  "location_setting": "serpapi gl=us hl=en location=United States",
+  "model": "google-ai-overview"
+ },
+ "normalised": {
+  "location_setting": "serpapi gl=us hl=en location=United States",
+  "model": "google-ai-overview",
+  "aio": {
+   "present": true,
+   "text": "Yes, you can use AI-generated voiceovers for your YouTube videos, and you can even monetize them, provided your content follows specific platform rules.\nRules for Using AI Voices on YouTube\n-  Original Value: Videos must provide genuine educational, entertainment, or transformative value. Mass-produced, repetitive, or low-effort \"spam\" content with synthetic voices can be demonetized or removed under YouTube's inauthentic content policy.\n-  Commercial Licensing: You must ensure the AI voice generator you use grants a commercial-use license (many free tiers do not allow monetization).\n-  Disclosure: YouTube requires you to disclose realistic AI-generated or synthetic media (such as a voice that sounds like a real person or digital alterations) using the AI and synthetic media settings in YouTube Studio during the upload process.\n-  No Impersonation: You cannot use AI voice cloning to impersonate real people or public figures without proper consent.\n-  Sensitive Topics: Channels that use AI personas or synthetic voices to act as human experts on high-risk topics like health, finance, law, or politics may not be eligible for monetization.\nBest Practices\n-  Choose Natural Voices: Use high-quality tools (such as ElevenLabs, Murf AI, or Clipchamp) and adjust the pitch, emotion, and pacing so the voice sounds human rather than robotic.\n-  Pair with Original Visuals: Combine the AI voiceover with your own custom footage, screen recordings, or creative edits instead of relying on generic stock image slideshows.\nYou can read more about community discussions and guidance on the Google Gemini Community Forum or the YouTube Help Forum.\nHere is a video explaining whether AI-generated videos and voiceovers can be monetized on YouTube:\nIf you'd like, tell me:\n-  What type of video you are planning to make (e.g., gaming, history, tutorials)\n-  Which AI voice tool you are considering using\nI can help you figure out if it fits YouTube's monetization guidelines.",
+   "sources": [
+    {
+     "url": "https://support.google.com/gemini/thread/341675923/are-we-allowed-to-use-ai-generated-voice-overs-produced-by-gemini-in-youtube-videos?hl=en",
+     "title": "Are we allowed to use AI generated voice overs produced by Gemini in ...",
+     "domain": "support.google.com",
+     "source_name": "Google Help"
+    },
+    {
+     "url": "https://support.google.com/youtube/thread/398057983/is-using-ai-voice-allowed-on-youtube-videos?hl=en",
+     "title": "Is using AI voice allowed on YouTube videos? - Google Help",
+     "domain": "support.google.com",
+     "source_name": "Google Help"
+    },
+    {
+     "url": "https://www.google.com/goto?url=CAESaAHEIkXXJw7lsrn7OekRQAF5JPAZAv9M7uxnkEhjyunbiHVrVFR_M2xRKb3w15qZ7CIaNrmmicVZIFCwbng1mcZ2ZCV0aDE9SPKQv-786ZXN_MP1ykhnlManDAVvHE-JqrxyZ0tz9zs3",
+     "title": "Can AI Videos Be Monetized on YouTube? What Creators Need to ...",
+     "domain": "youtube.com",
+     "source_name": "YouTube"
+    },
+    {
+     "url": "https://www.google.com/goto?url=CAESfwHEIkXXPu0skyl6n1L8KAL7GxkC6ZZ5skZyKu-A1MZSzMQPbUpCdNYq1tGvbTAh2-B9E30BUNz0mvBOoXjdtO-hGBTOHZbKZYbwI7TUSFw5ifGd5NeNnhHlCvgYBdCsc51e9Gku0L4xxa90qkaOOntVQE6k_sQ3RC4NC32QYzk",
+     "title": "Can I Use AI Voice for YouTube Videos and Monetize? - Resemble AI",
+     "domain": "resemble.ai",
+     "source_name": "Resemble AI"
+    },
+    {
+     "url": "https://www.google.com/goto?url=CAESowEBxCJF1yTnEBHDFOCdw_CNmbzaAjr9c4kJXE03TLprBvurNKrO3lW5fI-8xsop2USA-swq-8NUUcKTIqyXS_0dhwWWBwIYrefCZXwzhPo6jnFmgfGqY6sGZ9EVU6IJZlRlK_dYMYmUR9ES-aEgVe3SxK0x-cJgo90ds9vdJVw1rpBH1See3f1OrKIPxU6bSFHxu1cIm1TExzLaIEyWBRgzpYiX",
+     "title": "Are we allowed to use Ai Art and Ai Voice over in YouTube videos?",
+     "domain": "reddit.com",
+     "source_name": "Reddit"
+    },
+    {
+     "url": "https://www.google.com/goto?url=CAESgAEBxCJF18Bq5sRcaSmWhIOtmX9gYqjLeSY2kO4jW67paX7Az7BCO8GBIQFyvQyEyiEzATwCccpAebhhPlFnJl6Sl-PKtNEpEJvnnlITJSgzYQ55Ecmj0P4ZA_Agh4HP-8Zsw6Awx7flhkZ-s8MEiv_-T7r06pVCbdzX4S2ww-TRVg",
+     "title": "Can free AI voices be used for YouTube videos? - Quora",
+     "domain": "quora.com",
+     "source_name": "Quora"
+    },
+    {
+     "url": "https://www.google.com/goto?url=CAESlwEBxCJF10MkRoAPss2DmRrcwjVx09xBCkH9efhTsEYtKaI2_36-tunRMeV43VoeHl97uqJF8-ZQDqa7nsj6pxZRgggtulnkQLTj40CGEm5QwRqE-nH5OmhKCAMt_NTXOfyELFaOuzHx5WlVqBWXO4laOhQxS_cMY-wNd5N8M4_kKUNcwFfXjXT8den3-yU7g-pH3i6E5CND",
+     "title": "Best AI voices for YouTube videos or faceless content",
+     "domain": "elevenlabs.io",
+     "source_name": "ElevenLabs"
+    },
+    {
+     "url": "https://www.google.com/goto?url=CAESdwHEIkXXX_Z5rEBmlWFzXaavJpz7k5w2RR3OnA654KPMBh4REFhye9inNTQiS6jaymxctXBBbtaC_wpMCWOtwMC-rpQiB8c5yfi41MdTXj6lXFku42e2-ZpLAVIeG69s1RD640sphpikzPF0NamHNXPj2SHqySnl",
+     "title": "Can You Use AI Voices in YouTube Videos Legally?",
+     "domain": "murf.ai",
+     "source_name": "Murf AI"
+    }
+   ],
+   "followup_call": false
+  },
+  "answer_box": {
+   "present": false
+  },
+  "answer_text": "Yes, you can use AI-generated voiceovers for your YouTube videos, and you can even monetize them, provided your content follows specific platform rules.\nRules for Using AI Voices on YouTube\n-  Original Value: Videos must provide genuine educational, entertainment, or transformative value. Mass-produced, repetitive, or low-effort \"spam\" content with synthetic voices can be demonetized or removed under YouTube's inauthentic content policy.\n-  Commercial Licensing: You must ensure the AI voice generator you use grants a commercial-use license (many free tiers do not allow monetization).\n-  Disclosure: YouTube requires you to disclose realistic AI-generated or synthetic media (such as a voice that sounds like a real person or digital alterations) using the AI and synthetic media settings in YouTube Studio during the upload process.\n-  No Impersonation: You cannot use AI voice cloning to impersonate real people or public figures without proper consent.\n-  Sensitive Topics: Channels that use AI personas or synthetic voices to act as human experts on high-risk topics like health, finance, law, or politics may not be eligible for monetization.\nBest Practices\n-  Choose Natural Voices: Use high-quality tools (such as ElevenLabs, Murf AI, or Clipchamp) and adjust the pitch, emotion, and pacing so the voice sounds human rather than robotic.\n-  Pair with Original Visuals: Combine the AI voiceover with your own custom footage, screen recordings, or creative edits instead of relying on generic stock image slideshows.\nYou can read more about community discussions and guidance on the Google Gemini Community Forum or the YouTube Help Forum.\nHere is a video explaining whether AI-generated videos and voiceovers can be monetized on YouTube:\nIf you'd like, tell me:\n-  What type of video you are planning to make (e.g., gaming, history, tutorials)\n-  Which AI voice tool you are considering using\nI can help you figure out if it fits YouTube's monetization guidelines.",
+  "citations": [
+   {
+    "url": "https://support.google.com/gemini/thread/341675923/are-we-allowed-to-use-ai-generated-voice-overs-produced-by-gemini-in-youtube-videos?hl=en",
+    "title": "Are we allowed to use AI generated voice overs produced by Gemini in ...",
+    "domain": "support.google.com",
+    "source_name": "Google Help"
+   },
+   {
+    "url": "https://support.google.com/youtube/thread/398057983/is-using-ai-voice-allowed-on-youtube-videos?hl=en",
+    "title": "Is using AI voice allowed on YouTube videos? - Google Help",
+    "domain": "support.google.com",
+    "source_name": "Google Help"
+   },
+   {
+    "url": "https://www.google.com/goto?url=CAESaAHEIkXXJw7lsrn7OekRQAF5JPAZAv9M7uxnkEhjyunbiHVrVFR_M2xRKb3w15qZ7CIaNrmmicVZIFCwbng1mcZ2ZCV0aDE9SPKQv-786ZXN_MP1ykhnlManDAVvHE-JqrxyZ0tz9zs3",
+    "title": "Can AI Videos Be Monetized on YouTube? What Creators Need to ...",
+    "domain": "youtube.com",
+    "source_name": "YouTube"
+   },
+   {
+    "url": "https://www.google.com/goto?url=CAESfwHEIkXXPu0skyl6n1L8KAL7GxkC6ZZ5skZyKu-A1MZSzMQPbUpCdNYq1tGvbTAh2-B9E30BUNz0mvBOoXjdtO-hGBTOHZbKZYbwI7TUSFw5ifGd5NeNnhHlCvgYBdCsc51e9Gku0L4xxa90qkaOOntVQE6k_sQ3RC4NC32QYzk",
+    "title": "Can I Use AI Voice for YouTube Videos and Monetize? - Resemble AI",
+    "domain": "resemble.ai",
+    "source_name": "Resemble AI"
+   },
+   {
+    "url": "https://www.google.com/goto?url=CAESowEBxCJF1yTnEBHDFOCdw_CNmbzaAjr9c4kJXE03TLprBvurNKrO3lW5fI-8xsop2USA-swq-8NUUcKTIqyXS_0dhwWWBwIYrefCZXwzhPo6jnFmgfGqY6sGZ9EVU6IJZlRlK_dYMYmUR9ES-aEgVe3SxK0x-cJgo90ds9vdJVw1rpBH1See3f1OrKIPxU6bSFHxu1cIm1TExzLaIEyWBRgzpYiX",
+    "title": "Are we allowed to use Ai Art and Ai Voice over in YouTube videos?",
+    "domain": "reddit.com",
+    "source_name": "Reddit"
+   },
+   {
+    "url": "https://www.google.com/goto?url=CAESgAEBxCJF18Bq5sRcaSmWhIOtmX9gYqjLeSY2kO4jW67paX7Az7BCO8GBIQFyvQyEyiEzATwCccpAebhhPlFnJl6Sl-PKtNEpEJvnnlITJSgzYQ55Ecmj0P4ZA_Agh4HP-8Zsw6Awx7flhkZ-s8MEiv_-T7r06pVCbdzX4S2ww-TRVg",
+    "title": "Can free AI voices be used for YouTube videos? - Quora",
+    "domain": "quora.com",
+    "source_name": "Quora"
+   },
+   {
+    "url": "https://www.google.com/goto?url=CAESlwEBxCJF10MkRoAPss2DmRrcwjVx09xBCkH9efhTsEYtKaI2_36-tunRMeV43VoeHl97uqJF8-ZQDqa7nsj6pxZRgggtulnkQLTj40CGEm5QwRqE-nH5OmhKCAMt_NTXOfyELFaOuzHx5WlVqBWXO4laOhQxS_cMY-wNd5N8M4_kKUNcwFfXjXT8den3-yU7g-pH3i6E5CND",
+    "title": "Best AI voices for YouTube videos or faceless content",
+    "domain": "elevenlabs.io",
+    "source_name": "ElevenLabs"
+   },
+   {
+    "url": "https://www.google.com/goto?url=CAESdwHEIkXXX_Z5rEBmlWFzXaavJpz7k5w2RR3OnA654KPMBh4REFhye9inNTQiS6jaymxctXBBbtaC_wpMCWOtwMC-rpQiB8c5yfi41MdTXj6lXFku42e2-ZpLAVIeG69s1RD640sphpikzPF0NamHNXPj2SHqySnl",
+    "title": "Can You Use AI Voices in YouTube Videos Legally?",
+    "domain": "murf.ai",
+    "source_name": "Murf AI"
+   }
+  ],
+  "extra_calls": 0
+ },
+ "score": {
+  "mentioned": false,
+  "cited": false,
+  "google_position": null,
+  "first_mention_rank": null,
+  "competitors": [
+   "ElevenLabs"
+  ],
+  "competitors_in_order": [
+   "ElevenLabs"
+  ],
+  "competitor_domains": [
+   "ElevenLabs"
+  ],
+  "cited_domains": [
+   "elevenlabs.io",
+   "murf.ai",
+   "quora.com",
+   "reddit.com",
+   "resemble.ai",
+   "support.google.com",
+   "youtube.com"
+  ],
+  "answer_box_present": false,
+  "answer_box_domain": null,
+  "aio_present": true,
+  "aio_source_domains": [
+   "elevenlabs.io",
+   "murf.ai",
+   "quora.com",
+   "reddit.com",
+   "resemble.ai",
+   "support.google.com",
+   "youtube.com"
+  ],
+  "score": 0
+ },
+ "response": {
+  "search_metadata": {
+   "id": "6afe615fd5fd74e66ef3eac5",
+   "status": "Success",
+   "json_endpoint": "https://serpapi.com/searches/T5dUpZlGF9BUJJZDNDrNA66U_cYUlPAT9T5s_cg3a_w/6afe615fd5fd74e66ef3eac5.json",
+   "markdown_endpoint": "https://serpapi.com/searches/T5dUpZlGF9BUJJZDNDrNA66U_cYUlPAT9T5s_cg3a_w/6afe615fd5fd74e66ef3eac5.md",
+   "pixel_position_endpoint": "https://serpapi.com/searches/T5dUpZlGF9BUJJZDNDrNA66U_cYUlPAT9T5s_cg3a_w/6afe615fd5fd74e66ef3eac5.json_with_pixel_position",
+   "created_at": "2026-11-19 02:39:27 UTC",
+   "processed_at": "2026-11-19 02:39:27 UTC",
+   "google_url": "https://www.google.com/search?q=Does+YouTube+allow+AI+voice+overs%3F&oq=Does+YouTube+allow+AI+voice+overs%3F&hl=en&gl=us&sourceid=chrome&ie=UTF-8&uule=w+CAIQICINVW5pdGVkIFN0YXRlcw",
+   "raw_html_file": "https://serpapi.com/searches/T5dUpZlGF9BUJJZDNDrNA66U_cYUlPAT9T5s_cg3a_w/6afe615fd5fd74e66ef3eac5.html",
+   "total_time_taken": 0.57
+  },
+  "search_parameters": {
+   "engine": "google",
+   "q": "Does YouTube allow AI voice overs?",
+   "location_requested": "United States",
+   "location_used": "United States",
+   "google_domain": "google.com",
+   "hl": "en",
+   "gl": "us",
+   "device": "desktop"
+  },
+  "search_information": {
+   "query_displayed": "Does YouTube allow AI voice overs?",
+   "total_results": 92,
+   "time_taken_displayed": 0.24,
+   "organic_results_state": "Results for exact spelling"
+  },
+  "related_questions": [
+   {
+    "question": "What is the 7 second rule on YouTube?",
+    "type": "ai_overview",
+    "page_token": "J6FK73icHdBRbtowAIBh7TJ9LCFROgUJTaVgAq2N7MY29gsyNiTBdpOBS0ged5Y99TA9wA4zrdoF_k_6f_129Zv98-1ahdBeJqNR13X3ZdOU7nCvGz9Sl_5Nj7Rybq-0nTx8fxj_OOrp4n01e_q5mmFKFsIZJ2wUFRFDZAvWpKCDsSQn1g3YMaXdekkj2LHECeERl3MiTA4qkRivciZEnJ51hGLF8Q3m5MJdGW_mzMsCsRee3kxMJN-6VJ0Q0uP2nfIMYLcKjGb1nsviNV4_bwdHKE_rl-2XzWFggxuKrz71VVEwhIUHSIJM7YETbAmuyINnNIcR57KHHMfKylpS2Bk7rgUFZFEZAW0ZBM-8tu36Nal6QxneLIGHuZttZk2NabWBC5qQWKcqak_Ci1vBM6Wi9InPH8Oemx7H7ipZ2Zvu7qiv0-Tu_8_p7ujDpD035Yc-H1Q4mJ0Kn6e_avcPFneLxA",
+    "serpapi_ai_overview_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=J6FK73icHdBRbtowAIBh7TJ9LCFROgUJTaVgAq2N7MY29gsyNiTBdpOBS0ged5Y99TA9wA4zrdoF_k_6f_129Zv98-1ahdBeJqNR13X3ZdOU7nCvGz9Sl_5Nj7Rybq-0nTx8fxj_OOrp4n01e_q5mmFKFsIZJ2wUFRFDZAvWpKCDsSQn1g3YMaXdekkj2LHECeERl3MiTA4qkRivciZEnJ51hGLF8Q3m5MJdGW_mzMsCsRee3kxMJN-6VJ0Q0uP2nfIMYLcKjGb1nsviNV4_bwdHKE_rl-2XzWFggxuKrz71VVEwhIUHSIJM7YETbAmuyINnNIcR57KHHMfKylpS2Bk7rgUFZFEZAW0ZBM-8tu36Nal6QxneLIGHuZttZk2NabWBC5qQWKcqak_Ci1vBM6Wi9InPH8Oemx7H7ipZ2Zvu7qiv0-Tu_8_p7ujDpD035Yc-H1Q4mJ0Kn6e_avcPFneLxA",
+    "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWYVZYRmlXRk5ZYTJFM1UyOUliVEk1WkVoemVraFRVRmx3U1RCZmNqZHhhRE52YlZoWU1VRm5ZMlJyYmtaTlJYZDBXalptUXkxVFJHdGZRM0JPZW1kd2MwTTJWMDVDT0dKNWMwc3RheTFVVW5WbU5WZG1kM015UVZKUWR4SVhXREpJTFdGdlpuSktTVXQ0Y25WRlVEaGhaakI1UVRnYUlrRklUakJGTjBWUFNubHVVM2RrUjB3eU5rdFdXblJOV2t4U2F6ZFNkbEV3VTJjIiwiZmN2IjoiMyIsImVpIjoiWDJILWFvZnJKSUt4cnVFUDhhZjB5QTgiLCJxYyI6IkNpRmtiMlZ6SUhsdmRYUjFZbVVnWVd4c2IzY2dZV2tnZG05cFkyVWdiM1psY25NUUFIMTBvZGstIiwicXVlc3Rpb24iOiJXaGF0IGlzIHRoZSA3IHNlY29uZCBydWxlIG9uIFlvdVR1YmU/IiwibGsiOiJHaVIzYUdGMElHbHpJSFJvWlNBM0lITmxZMjl1WkNCeWRXeGxJRzl1SUhsdmRYUjFZbVUiLCJicyI6ImM0V09NUXZDTUJDRmNjMGs0aUNaYmxEUjJrRzZPQlp4MGNsRktPSVVrOE1HUWs2YXhPQ190eFlqdU5qeDNmdnU0N0VqbTFXMThLQWQtQnBoQXc0bFdRVk5NQWhrNFV6aEZLNVlGbk0tamZfQUp3WGZncXhpeXlTMDVFRVlReEVWZUlKd055VFVqelRqaTlnSEpfR0ZyWGFpaTZsOGtKWUlUYnVqVWRyZTNQdnZxODU1SnZ2eEpGLXp5WjRpS0VLWEZCQWN3dlpRRm1NLXF0dnVnM1pub1llREZ3IiwiaWQiOiJmY19YMkgtYW9mckpJS3hydUVQOGFmMHlBOF81In0=",
+    "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWYVZYRmlXRk5ZYTJFM1UyOUliVEk1WkVoemVraFRVRmx3U1RCZmNqZHhhRE52YlZoWU1VRm5ZMlJyYmtaTlJYZDBXalptUXkxVFJHdGZRM0JPZW1kd2MwTTJWMDVDT0dKNWMwc3RheTFVVW5WbU5WZG1kM015UVZKUWR4SVhXREpJTFdGdlpuSktTVXQ0Y25WRlVEaGhaakI1UVRnYUlrRklUakJGTjBWUFNubHVVM2RrUjB3eU5rdFdXblJOV2t4U2F6ZFNkbEV3VTJjIiwiZmN2IjoiMyIsImVpIjoiWDJILWFvZnJKSUt4cnVFUDhhZjB5QTgiLCJxYyI6IkNpRmtiMlZ6SUhsdmRYUjFZbVVnWVd4c2IzY2dZV2tnZG05cFkyVWdiM1psY25NUUFIMTBvZGstIiwicXVlc3Rpb24iOiJXaGF0IGlzIHRoZSA3IHNlY29uZCBydWxlIG9uIFlvdVR1YmU%2FIiwibGsiOiJHaVIzYUdGMElHbHpJSFJvWlNBM0lITmxZMjl1WkNCeWRXeGxJRzl1SUhsdmRYUjFZbVUiLCJicyI6ImM0V09NUXZDTUJDRmNjMGs0aUNaYmxEUjJrRzZPQlp4MGNsRktPSVVrOE1HUWs2YXhPQ190eFlqdU5qeDNmdnU0N0VqbTFXMThLQWQtQnBoQXc0bFdRVk5NQWhrNFV6aEZLNVlGbk0tamZfQUp3WGZncXhpeXlTMDVFRVlReEVWZUlKd055VFVqelRqaTlnSEpfR0ZyWGFpaTZsOGtKWUlUYnVqVWRyZTNQdnZxODU1SnZ2eEpGLXp5WjRpS0VLWEZCQWN3dlpRRm1NLXF0dnVnM1pub1llREZ3IiwiaWQiOiJmY19YMkgtYW9mckpJS3hydUVQOGFmMHlBOF81In0%3D"
+   },
+   {
+    "question": "What is not allowed to upload on YouTube?",
+    "type": "ai_overview",
+    "page_token": "uF6U93icHdBdbpswAABg7TJ9bAJOOiVSVInFTsICiQ02mJfIsflpbAMrNBQed5Y99TA9wA4zbdoBvpfv5y_zUuvfX-5V37fdejYbhuGxbJrS5I-ysTPRjbWcSWHMVUi9fvr65DwXcgPfDt63HwcPUwK5UYYzr7hSP82mcqATWdJ55Yk0S3PUZlfoHAXwMdc-DFy4SGzX05QlZIsCZqtb5KAuShjDWp35RFLusINA1TvVZhsbfxsDvSAsrMMUHWLg70Nmzng-uFnMamnNXaFySgF_p3vtYsPOxKAbsysd7VQnrIHKSFcAPHLdnom73FFoCjypIE6chI_OyKxTUeO95UnL49hbRLSqYaV4oMueJysrdetHoBoVZfi0QzbYG-_kNS-YVqcAUkCSZS3S8PjPfZegnYdmdRSwmyfaQRnwRrUnAcYPhbxvwMP_z82lsP26fW3KD_maiz5XF9F_3v6Iy19RnotG",
+    "serpapi_ai_overview_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=uF6U93icHdBdbpswAABg7TJ9bAJOOiVSVInFTsICiQ02mJfIsflpbAMrNBQed5Y99TA9wA4zbdoBvpfv5y_zUuvfX-5V37fdejYbhuGxbJrS5I-ysTPRjbWcSWHMVUi9fvr65DwXcgPfDt63HwcPUwK5UYYzr7hSP82mcqATWdJ55Yk0S3PUZlfoHAXwMdc-DFy4SGzX05QlZIsCZqtb5KAuShjDWp35RFLusINA1TvVZhsbfxsDvSAsrMMUHWLg70Nmzng-uFnMamnNXaFySgF_p3vtYsPOxKAbsysd7VQnrIHKSFcAPHLdnom73FFoCjypIE6chI_OyKxTUeO95UnL49hbRLSqYaV4oMueJysrdetHoBoVZfi0QzbYG-_kNS-YVqcAUkCSZS3S8PjPfZegnYdmdRSwmyfaQRnwRrUnAcYPhbxvwMP_z82lsP26fW3KD_maiz5XF9F_3v6Iy19RnotG",
+    "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWYVZYRmlXRk5ZYTJFM1UyOUliVEk1WkVoemVraFRVRmx3U1RCZmNqZHhhRE52YlZoWU1VRm5ZMlJyYmtaTlJYZDBXalptUXkxVFJHdGZRM0JPZW1kd2MwTTJWMDVDT0dKNWMwc3RheTFVVW5WbU5WZG1kM015UVZKUWR4SVhXREpJTFdGdlpuSktTVXQ0Y25WRlVEaGhaakI1UVRnYUlrRklUakJGTjBWUFNubHVVM2RrUjB3eU5rdFdXblJOV2t4U2F6ZFNkbEV3VTJjIiwiZmN2IjoiMyIsImVpIjoiWDJILWFvZnJKSUt4cnVFUDhhZjB5QTgiLCJxYyI6IkNpRmtiMlZ6SUhsdmRYUjFZbVVnWVd4c2IzY2dZV2tnZG05cFkyVWdiM1psY25NUUFIMTBvZGstIiwicXVlc3Rpb24iOiJXaGF0IGlzIG5vdCBhbGxvd2VkIHRvIHVwbG9hZCBvbiBZb3VUdWJlPyIsImxrIjoiR2loM2FHRjBJR2x6SUc1dmRDQmhiR3h2ZDJWa0lIUnZJSFZ3Ykc5aFpDQnZiaUI1YjNWMGRXSmwiLCJicyI6ImM0V09NUXZDTUJDRmNjMGs0aUNaYmxEUjJrRzZPQlp4MGNsRktPSVVrOE1HUWs2YXhPQ190eFlqdU5qeDNmdnU0N0VqbTFXMThLQWQtQnBoQXc0bFdRVk5NQWhrNFV6aEZLNVlGbk0tamZfQUp3WGZncXhpeXlTMDVFRVlReEVWZUlKd055VFVqelRqaTlnSEpfR0ZyWGFpaTZsOGtKWUlUYnVqVWRyZTNQdnZxODU1SnZ2eEpGLXp5WjRpS0VLWEZCQWN3dlpRRm1NLXF0dnVnM1pub1llREZ3IiwiaWQiOiJmY19YMkgtYW9mckpJS3hydUVQOGFmMHlBOF81In0=",
+    "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWYVZYRmlXRk5ZYTJFM1UyOUliVEk1WkVoemVraFRVRmx3U1RCZmNqZHhhRE52YlZoWU1VRm5ZMlJyYmtaTlJYZDBXalptUXkxVFJHdGZRM0JPZW1kd2MwTTJWMDVDT0dKNWMwc3RheTFVVW5WbU5WZG1kM015UVZKUWR4SVhXREpJTFdGdlpuSktTVXQ0Y25WRlVEaGhaakI1UVRnYUlrRklUakJGTjBWUFNubHVVM2RrUjB3eU5rdFdXblJOV2t4U2F6ZFNkbEV3VTJjIiwiZmN2IjoiMyIsImVpIjoiWDJILWFvZnJKSUt4cnVFUDhhZjB5QTgiLCJxYyI6IkNpRmtiMlZ6SUhsdmRYUjFZbVVnWVd4c2IzY2dZV2tnZG05cFkyVWdiM1psY25NUUFIMTBvZGstIiwicXVlc3Rpb24iOiJXaGF0IGlzIG5vdCBhbGxvd2VkIHRvIHVwbG9hZCBvbiBZb3VUdWJlPyIsImxrIjoiR2loM2FHRjBJR2x6SUc1dmRDQmhiR3h2ZDJWa0lIUnZJSFZ3Ykc5aFpDQnZiaUI1YjNWMGRXSmwiLCJicyI6ImM0V09NUXZDTUJDRmNjMGs0aUNaYmxEUjJrRzZPQlp4MGNsRktPSVVrOE1HUWs2YXhPQ190eFlqdU5qeDNmdnU0N0VqbTFXMThLQWQtQnBoQXc0bFdRVk5NQWhrNFV6aEZLNVlGbk0tamZfQUp3WGZncXhpeXlTMDVFRVlReEVWZUlKd055VFVqelRqaTlnSEpfR0ZyWGFpaTZsOGtKWUlUYnVqVWRyZTNQdnZxODU1SnZ2eEpGLXp5WjRpS0VLWEZCQWN3dlpRRm1NLXF0dnVnM1pub1llREZ3IiwiaWQiOiJmY19YMkgtYW9mckpJS3hydUVQOGFmMHlBOF81In0%3D"
+   },
+   {
+    "question": "Can you upload voice recordings to YouTube?",
+    "type": "ai_overview",
+    "page_token": "ZGPzpXicHZBBjpswGEbVy8xyAriZNpGiSnQwIY2JArbB3kQem0DwT2AmJIQue5auepgeYA4zKur2SU963_frN5zO9v3Trer77rKczYZheCzbtoTiUbfNTF3Gs55pBfCitF0-fXlyvx31KrhG_vfXyN-zJBBgQOTRZ_YMt70t5wXGOKVy4naMURVp21XbfGMNLKRAfmPc4J7hmCQ_IVVeLyksrorHPA5jKa1FqhZzPrq3NDTj5HXauTgCkXkBiZTw1SnWkqVBlXBERl3zWvLqSD3nTtGG6GbTEjfGRbNYZxk-SQe2hN1dRoWXOPeQMhiKwARb1uWa4pSsgZLQvOqsUgkyIkUQcYzPQWUEsWUvskUz9W9SVI2G8f0uxM3k-Du_Pe1ZtSMBQ4ln7DaPa0n5Nc3hOQHsMTZtqOEHZVy9eHqQw8NR31bo4f-fq8Ox6ZfdW1v-0W-F6gtzUP3f-kMd_gHt1Yse",
+    "serpapi_ai_overview_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=ZGPzpXicHZBBjpswGEbVy8xyAriZNpGiSnQwIY2JArbB3kQem0DwT2AmJIQue5auepgeYA4zKur2SU963_frN5zO9v3Trer77rKczYZheCzbtoTiUbfNTF3Gs55pBfCitF0-fXlyvx31KrhG_vfXyN-zJBBgQOTRZ_YMt70t5wXGOKVy4naMURVp21XbfGMNLKRAfmPc4J7hmCQ_IVVeLyksrorHPA5jKa1FqhZzPrq3NDTj5HXauTgCkXkBiZTw1SnWkqVBlXBERl3zWvLqSD3nTtGG6GbTEjfGRbNYZxk-SQe2hN1dRoWXOPeQMhiKwARb1uWa4pSsgZLQvOqsUgkyIkUQcYzPQWUEsWUvskUz9W9SVI2G8f0uxM3k-Du_Pe1ZtSMBQ4ln7DaPa0n5Nc3hOQHsMTZtqOEHZVy9eHqQw8NR31bo4f-fq8Ox6ZfdW1v-0W-F6gtzUP3f-kMd_gHt1Yse",
+    "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWYVZYRmlXRk5ZYTJFM1UyOUliVEk1WkVoemVraFRVRmx3U1RCZmNqZHhhRE52YlZoWU1VRm5ZMlJyYmtaTlJYZDBXalptUXkxVFJHdGZRM0JPZW1kd2MwTTJWMDVDT0dKNWMwc3RheTFVVW5WbU5WZG1kM015UVZKUWR4SVhXREpJTFdGdlpuSktTVXQ0Y25WRlVEaGhaakI1UVRnYUlrRklUakJGTjBWUFNubHVVM2RrUjB3eU5rdFdXblJOV2t4U2F6ZFNkbEV3VTJjIiwiZmN2IjoiMyIsImVpIjoiWDJILWFvZnJKSUt4cnVFUDhhZjB5QTgiLCJxYyI6IkNpRmtiMlZ6SUhsdmRYUjFZbVVnWVd4c2IzY2dZV2tnZG05cFkyVWdiM1psY25NUUFIMTBvZGstIiwicXVlc3Rpb24iOiJDYW4geW91IHVwbG9hZCB2b2ljZSByZWNvcmRpbmdzIHRvIFlvdVR1YmU/IiwibGsiOiJHaXBqWVc0Z2VXOTFJSFZ3Ykc5aFpDQjJiMmxqWlNCeVpXTnZjbVJwYm1keklIUnZJSGx2ZFhSMVltVSIsImJzIjoiYzRXT01RdkNNQkNGY2MwazRpQ1pibERSMmtHNk9CWngwY2xGS09JVWs4TUdRazZheE9DX3R4WWp1Tmp4M2Z2dTQ3RWptMVcxOEtBZC1CcGhBdzRsV1FWTk1BaGs0VXpoRks1WUZuTS1qZl9BSndYZmdxeGl5eVMwNUVFWVF4RVZlSUp3TnlUVWp6VGppOWdISl9HRnJYYWlpNmw4a0pZSVRidWpVZHJlM1B2dnE4NTVKdnZ4SkYtenlaNGlLRUtYRkJBY3d2WlFGbU0tcXR2dWczWm5vWWVERnciLCJpZCI6ImZjX1gySC1hb2ZySklLeHJ1RVA4YWYweUE4XzUifQ==",
+    "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWYVZYRmlXRk5ZYTJFM1UyOUliVEk1WkVoemVraFRVRmx3U1RCZmNqZHhhRE52YlZoWU1VRm5ZMlJyYmtaTlJYZDBXalptUXkxVFJHdGZRM0JPZW1kd2MwTTJWMDVDT0dKNWMwc3RheTFVVW5WbU5WZG1kM015UVZKUWR4SVhXREpJTFdGdlpuSktTVXQ0Y25WRlVEaGhaakI1UVRnYUlrRklUakJGTjBWUFNubHVVM2RrUjB3eU5rdFdXblJOV2t4U2F6ZFNkbEV3VTJjIiwiZmN2IjoiMyIsImVpIjoiWDJILWFvZnJKSUt4cnVFUDhhZjB5QTgiLCJxYyI6IkNpRmtiMlZ6SUhsdmRYUjFZbVVnWVd4c2IzY2dZV2tnZG05cFkyVWdiM1psY25NUUFIMTBvZGstIiwicXVlc3Rpb24iOiJDYW4geW91IHVwbG9hZCB2b2ljZSByZWNvcmRpbmdzIHRvIFlvdVR1YmU%2FIiwibGsiOiJHaXBqWVc0Z2VXOTFJSFZ3Ykc5aFpDQjJiMmxqWlNCeVpXTnZjbVJwYm1keklIUnZJSGx2ZFhSMVltVSIsImJzIjoiYzRXT01RdkNNQkNGY2MwazRpQ1pibERSMmtHNk9CWngwY2xGS09JVWs4TUdRazZheE9DX3R4WWp1Tmp4M2Z2dTQ3RWptMVcxOEtBZC1CcGhBdzRsV1FWTk1BaGs0VXpoRks1WUZuTS1qZl9BSndYZmdxeGl5eVMwNUVFWVF4RVZlSUp3TnlUVWp6VGppOWdISl9HRnJYYWlpNmw4a0pZSVRidWpVZHJlM1B2dnE4NTVKdnZ4SkYtenlaNGlLRUtYRkJBY3d2WlFGbU0tcXR2dWczWm5vWWVERnciLCJpZCI6ImZjX1gySC1hb2ZySklLeHJ1RVA4YWYweUE4XzUifQ%3D%3D"
+   },
+   {
+    "question": "How does YouTube use AI?",
+    "type": "ai_overview",
+    "page_token": "vQJG4nicHdBdboIwAADg7DI-KgV008QsQ4tGkYWWlp8XU1qgQgEjxKqPO8uedpgdYIdZluw7wvfxqU5t_fMUy2E494vJRGs9LruuVPmYd82E9feWTzhTKmO8XsyeZ-C14EvYa2fVaScgCCZKqChC7znkVmzxKaplIdSLhRq55sC32Rr1ycOBCCIQERokZP5-MFQQ1vPuUNEbIaA_GOc2UU7EY9cTjW0FII2TSvq-0d1wKxpeCRet6TSwfNevpQ7NOURmYPobMiA4RBns7LROdwyDRxZTk7bcyEBpcYo0bWTlRenVI3MrBhSEUO6xItgF5R2vgMzM9I5r5eXbHUD0zU6iROcE2pvTzsHQ1igULt6e95mSsTBTgxpoT7fcxoZ7EGFyZ5upEUSqHRX8urRG_2PLY9EMi_OlK7_4JWdDLo5s-K5-2fEPD3d-RA",
+    "serpapi_ai_overview_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=vQJG4nicHdBdboIwAADg7DI-KgV008QsQ4tGkYWWlp8XU1qgQgEjxKqPO8uedpgdYIdZluw7wvfxqU5t_fMUy2E494vJRGs9LruuVPmYd82E9feWTzhTKmO8XsyeZ-C14EvYa2fVaScgCCZKqChC7znkVmzxKaplIdSLhRq55sC32Rr1ycOBCCIQERokZP5-MFQQ1vPuUNEbIaA_GOc2UU7EY9cTjW0FII2TSvq-0d1wKxpeCRet6TSwfNevpQ7NOURmYPobMiA4RBns7LROdwyDRxZTk7bcyEBpcYo0bWTlRenVI3MrBhSEUO6xItgF5R2vgMzM9I5r5eXbHUD0zU6iROcE2pvTzsHQ1igULt6e95mSsTBTgxpoT7fcxoZ7EGFyZ5upEUSqHRX8urRG_2PLY9EMi_OlK7_4JWdDLo5s-K5-2fEPD3d-RA",
+    "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWYVZYRmlXRk5ZYTJFM1UyOUliVEk1WkVoemVraFRVRmx3U1RCZmNqZHhhRE52YlZoWU1VRm5ZMlJyYmtaTlJYZDBXalptUXkxVFJHdGZRM0JPZW1kd2MwTTJWMDVDT0dKNWMwc3RheTFVVW5WbU5WZG1kM015UVZKUWR4SVhXREpJTFdGdlpuSktTVXQ0Y25WRlVEaGhaakI1UVRnYUlrRklUakJGTjBWUFNubHVVM2RrUjB3eU5rdFdXblJOV2t4U2F6ZFNkbEV3VTJjIiwiZmN2IjoiMyIsImVpIjoiWDJILWFvZnJKSUt4cnVFUDhhZjB5QTgiLCJxYyI6IkNpRmtiMlZ6SUhsdmRYUjFZbVVnWVd4c2IzY2dZV2tnZG05cFkyVWdiM1psY25NUUFIMTBvZGstIiwicXVlc3Rpb24iOiJIb3cgZG9lcyBZb3VUdWJlIHVzZSBBST8iLCJsayI6IkdoSm9iM2NnZVc5MWRIVmlaU0IxYzJVZ1lXayIsImJzIjoiYzRXT01RdkNNQkNGY2MwazRpQ1pibERSMmtHNk9CWngwY2xGS09JVWs4TUdRazZheE9DX3R4WWp1Tmp4M2Z2dTQ3RWptMVcxOEtBZC1CcGhBdzRsV1FWTk1BaGs0VXpoRks1WUZuTS1qZl9BSndYZmdxeGl5eVMwNUVFWVF4RVZlSUp3TnlUVWp6VGppOWdISl9HRnJYYWlpNmw4a0pZSVRidWpVZHJlM1B2dnE4NTVKdnZ4SkYtenlaNGlLRUtYRkJBY3d2WlFGbU0tcXR2dWczWm5vWWVERnciLCJpZCI6ImZjX1gySC1hb2ZySklLeHJ1RVA4YWYweUE4XzUifQ==",
+    "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWYVZYRmlXRk5ZYTJFM1UyOUliVEk1WkVoemVraFRVRmx3U1RCZmNqZHhhRE52YlZoWU1VRm5ZMlJyYmtaTlJYZDBXalptUXkxVFJHdGZRM0JPZW1kd2MwTTJWMDVDT0dKNWMwc3RheTFVVW5WbU5WZG1kM015UVZKUWR4SVhXREpJTFdGdlpuSktTVXQ0Y25WRlVEaGhaakI1UVRnYUlrRklUakJGTjBWUFNubHVVM2RrUjB3eU5rdFdXblJOV2t4U2F6ZFNkbEV3VTJjIiwiZmN2IjoiMyIsImVpIjoiWDJILWFvZnJKSUt4cnVFUDhhZjB5QTgiLCJxYyI6IkNpRmtiMlZ6SUhsdmRYUjFZbVVnWVd4c2IzY2dZV2tnZG05cFkyVWdiM1psY25NUUFIMTBvZGstIiwicXVlc3Rpb24iOiJIb3cgZG9lcyBZb3VUdWJlIHVzZSBBST8iLCJsayI6IkdoSm9iM2NnZVc5MWRIVmlaU0IxYzJVZ1lXayIsImJzIjoiYzRXT01RdkNNQkNGY2MwazRpQ1pibERSMmtHNk9CWngwY2xGS09JVWs4TUdRazZheE9DX3R4WWp1Tmp4M2Z2dTQ3RWptMVcxOEtBZC1CcGhBdzRsV1FWTk1BaGs0VXpoRks1WUZuTS1qZl9BSndYZmdxeGl5eVMwNUVFWVF4RVZlSUp3TnlUVWp6VGppOWdISl9HRnJYYWlpNmw4a0pZSVRidWpVZHJlM1B2dnE4NTVKdnZ4SkYtenlaNGlLRUtYRkJBY3d2WlFGbU0tcXR2dWczWm5vWWVERnciLCJpZCI6ImZjX1gySC1hb2ZySklLeHJ1RVA4YWYweUE4XzUifQ%3D%3D"
+   }
+  ],
+  "ai_overview": {
+   "text_blocks": [
+    {
+     "type": "paragraph",
+     "snippet": "Yes, you can use AI-generated voiceovers for your YouTube videos, and you can even monetize them, provided your content follows specific platform rules.",
+     "snippet_highlighted_words": [
+      "Yes, you can use AI-generated voiceovers for your YouTube videos"
+     ],
+     "reference_indexes": [
+      0,
+      2,
+      3
+     ]
+    },
+    {
+     "type": "heading",
+     "snippet": "Rules for Using AI Voices on YouTube"
+    },
+    {
+     "type": "list",
+     "list": [
+      {
+       "snippet": "Original Value: Videos must provide genuine educational, entertainment, or transformative value. Mass-produced, repetitive, or low-effort \"spam\" content with synthetic voices can be demonetized or removed under YouTube's inauthentic content policy.",
+       "reference_indexes": [
+        2,
+        3,
+        4
+       ]
+      },
+      {
+       "snippet": "Commercial Licensing: You must ensure the AI voice generator you use grants a commercial-use license (many free tiers do not allow monetization).",
+       "reference_indexes": [
+        3,
+        5
+       ]
+      },
+      {
+       "snippet": "Disclosure: YouTube requires you to disclose realistic AI-generated or synthetic media (such as a voice that sounds like a real person or digital alterations) using the AI and synthetic media settings in YouTube Studio during the upload process.",
+       "reference_indexes": [
+        2,
+        3
+       ]
+      },
+      {
+       "snippet": "No Impersonation: You cannot use AI voice cloning to impersonate real people or public figures without proper consent.",
+       "reference_indexes": [
+        3,
+        5
+       ]
+      },
+      {
+       "snippet": "Sensitive Topics: Channels that use AI personas or synthetic voices to act as human experts on high-risk topics like health, finance, law, or politics may not be eligible for monetization.",
+       "reference_indexes": [
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "type": "heading",
+     "snippet": "Best Practices"
+    },
+    {
+     "type": "list",
+     "list": [
+      {
+       "snippet": "Choose Natural Voices: Use high-quality tools (such as ElevenLabs, Murf AI, or Clipchamp) and adjust the pitch, emotion, and pacing so the voice sounds human rather than robotic.",
+       "reference_indexes": [
+        3,
+        6,
+        7
+       ]
+      },
+      {
+       "snippet": "Pair with Original Visuals: Combine the AI voiceover with your own custom footage, screen recordings, or creative edits instead of relying on generic stock image slideshows.",
+       "reference_indexes": [
+        2,
+        3
+       ]
+      }
+     ]
+    },
+    {
+     "type": "paragraph",
+     "snippet": "You can read more about community discussions and guidance on the Google Gemini Community Forum or the YouTube Help Forum.",
+     "snippet_links": [
+      {
+       "text": "Google Gemini Community Forum",
+       "link": "https://support.google.com/gemini/thread/341675923/are-we-allowed-to-use-ai-generated-voice-overs-produced-by-gemini-in-youtube-videos?hl=en"
+      }
+     ],
+     "reference_indexes": [
+      0,
+      1
+     ]
+    },
+    {
+     "type": "paragraph",
+     "snippet": "Here is a video explaining whether AI-generated videos and voiceovers can be monetized on YouTube:"
+    },
+    {
+     "type": "paragraph",
+     "snippet": "If you'd like, tell me:"
+    },
+    {
+     "type": "list",
+     "list": [
+      {
+       "snippet": "What type of video you are planning to make (e.g., gaming, history, tutorials)"
+      },
+      {
+       "snippet": "Which AI voice tool you are considering using"
+      }
+     ]
+    },
+    {
+     "type": "paragraph",
+     "snippet": "I can help you figure out if it fits YouTube's monetization guidelines."
+    }
+   ],
+   "references": [
+    {
+     "index": 0,
+     "title": "Are we allowed to use AI generated voice overs produced by Gemini in ...",
+     "link": "https://support.google.com/gemini/thread/341675923/are-we-allowed-to-use-ai-generated-voice-overs-produced-by-gemini-in-youtube-videos?hl=en",
+     "snippet": "AI Voiceover Usage on YouTube: AI-generated voiceovers are generally allowed on YouTube, including for monetized content, provided creators adhere to YouTube's ter...",
+     "source": "Google Help",
+     "source_icon": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://support.google.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+     "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQyMinz4Bb9AyidnbhSoDAwl2REvfQiUGjDYJuvNULoUY_WqPG6ihWqwTdS0rsZQMljc_emSraHbNlHvVLjceeX07PnGQR5HLg2742eFqsivIPVHvMBZN2MPsRVCaqP6WBWGV7ILq7bxgP0VKKQ_0_Cdhw"
+    },
+    {
+     "index": 1,
+     "title": "Is using AI voice allowed on YouTube videos? - Google Help",
+     "link": "https://support.google.com/youtube/thread/398057983/is-using-ai-voice-allowed-on-youtube-videos?hl=en",
+     "snippet": "Yes, you can use an AI-generated voice for narration on your YouTube gaming videos, including for monetized channels, as long as you follow ...",
+     "source": "Google Help",
+     "source_icon": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://support.google.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL"
+    },
+    {
+     "index": 2,
+     "title": "Can AI Videos Be Monetized on YouTube? What Creators Need to ...",
+     "link": "https://www.google.com/goto?url=CAESaAHEIkXXJw7lsrn7OekRQAF5JPAZAv9M7uxnkEhjyunbiHVrVFR_M2xRKb3w15qZ7CIaNrmmicVZIFCwbng1mcZ2ZCV0aDE9SPKQv-786ZXN_MP1ykhnlManDAVvHE-JqrxyZ0tz9zs3",
+     "snippet": "Can AI Videos Be Monetized on YouTube? What Creators Need to Know hey guys so AI videos can be monetized on YouTube but the finished. content still has to meet You",
+     "source": "YouTube",
+     "source_icon": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://www.youtube.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+     "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSJcV3hD6uYEXakRNcJ9hy8tm3tT2xVVZZ6HjWjkNrC605QzcCK_asDptSsKDnJHg4qwFnLqzEKnVjokNWU0i9tBfceoOT4ioVeDi4GpFp_qTQbpmK0juqsCDxn_k8HEZ20GOpCBvOBvPnExNyEZbLy5Rk"
+    },
+    {
+     "index": 3,
+     "title": "Can I Use AI Voice for YouTube Videos and Monetize? - Resemble AI",
+     "link": "https://www.google.com/goto?url=CAESfwHEIkXXPu0skyl6n1L8KAL7GxkC6ZZ5skZyKu-A1MZSzMQPbUpCdNYq1tGvbTAh2-B9E30BUNz0mvBOoXjdtO-hGBTOHZbKZYbwI7TUSFw5ifGd5NeNnhHlCvgYBdCsc51e9Gku0L4xxa90qkaOOntVQE6k_sQ3RC4NC32QYzk",
+     "snippet": "Eligibility remains unchanged: Transparency and Licensing: Creators should use AI voice tools with commercial licenses and be transparent if the AI voice could cau...",
+     "source": "Resemble AI",
+     "source_icon": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://www.resemble.ai&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+     "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSbbCSKJWBo8wjUZDFsv0bG4GwZRYNyvWaNvMlFarzuRt9dN_54mt0Hnz5vvaVkEyaNK1y-vjnCC18200CRkeaGC-YPyYDIXGw9DtCKy0701WT1cGsquPw3EkX-Xpil65bZKEaq_tjGB7KSCBlUB3Caofo"
+    },
+    {
+     "index": 4,
+     "title": "Are we allowed to use Ai Art and Ai Voice over in YouTube videos?",
+     "link": "https://www.google.com/goto?url=CAESowEBxCJF1yTnEBHDFOCdw_CNmbzaAjr9c4kJXE03TLprBvurNKrO3lW5fI-8xsop2USA-swq-8NUUcKTIqyXS_0dhwWWBwIYrefCZXwzhPo6jnFmgfGqY6sGZ9EVU6IJZlRlK_dYMYmUR9ES-aEgVe3SxK0x-cJgo90ds9vdJVw1rpBH1See3f1OrKIPxU6bSFHxu1cIm1TExzLaIEyWBRgzpYiX",
+     "snippet": "YouTube doesn't like AI voiceovers. However you can use AI content as long as you make it transformative. IE a unique voiceover with a ...",
+     "source": "Reddit",
+     "source_icon": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://www.reddit.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL"
+    },
+    {
+     "index": 5,
+     "title": "Can free AI voices be used for YouTube videos? - Quora",
+     "link": "https://www.google.com/goto?url=CAESgAEBxCJF18Bq5sRcaSmWhIOtmX9gYqjLeSY2kO4jW67paX7Az7BCO8GBIQFyvQyEyiEzATwCccpAebhhPlFnJl6Sl-PKtNEpEJvnnlITJSgzYQ55Ecmj0P4ZA_Agh4HP-8Zsw6Awx7flhkZ-s8MEiv_-T7r06pVCbdzX4S2ww-TRVg",
+     "snippet": "AI Voice Usage for YouTube: Free AI voices can be utilized for YouTube videos; however, it is essential to review the commercial-use and licensing terms of the spe...",
+     "source": "Quora",
+     "source_icon": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://www.quora.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL"
+    },
+    {
+     "index": 6,
+     "title": "Best AI voices for YouTube videos or faceless content",
+     "link": "https://www.google.com/goto?url=CAESlwEBxCJF10MkRoAPss2DmRrcwjVx09xBCkH9efhTsEYtKaI2_36-tunRMeV43VoeHl97uqJF8-ZQDqa7nsj6pxZRgggtulnkQLTj40CGEm5QwRqE-nH5OmhKCAMt_NTXOfyELFaOuzHx5WlVqBWXO4laOhQxS_cMY-wNd5N8M4_kKUNcwFfXjXT8den3-yU7g-pH3i6E5CND",
+     "snippet": "Selection criteria: Naturalness, consistency, niche alignment, and pronunciation control. Niche voices: Documentaries (Dan, Bill for low register and authority); E...",
+     "source": "ElevenLabs",
+     "source_icon": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://elevenlabs.io&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+     "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSR6DfgmLSrqahm8bwLJ6A3scAc2de1FkOzLC0U1ddBJTlAGwHkGgj4vPNtvBbzfPb1Eu5vppK1jxE6angq_70zGFgJVWQ4Fx6omUaq6mMyF3fF2IjCvLAHAU0DVaN1UIk_uV9uZ6DTCoejG36oJNlRlKM"
+    },
+    {
+     "index": 7,
+     "title": "Can You Use AI Voices in YouTube Videos Legally?",
+     "link": "https://www.google.com/goto?url=CAESdwHEIkXXX_Z5rEBmlWFzXaavJpz7k5w2RR3OnA654KPMBh4REFhye9inNTQiS6jaymxctXBBbtaC_wpMCWOtwMC-rpQiB8c5yfi41MdTXj6lXFku42e2-ZpLAVIeG69s1RD640sphpikzPF0NamHNXPj2SHqySnl",
+     "snippet": "Frequently Asked Questions * Can I use AI generated voices for YouTube videos? Yes, you can use AI voice for YouTube videos, but ensure the voice does not violate ...",
+     "source": "Murf AI",
+     "source_icon": "https://encrypted-tbn0.gstatic.com/faviconV2?url=https://murf.ai&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+     "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTm5o9MTywzmOuA9VJCHtg7cqJm-vf9waDCxGEGB0R_2J3shHXKT9B3mhfik36K3M3LAOMClJFr4z2wKotHyszbM2tTF_rFuLxQmvOdxiavyrMvTBacKw7MteUso5Dr-BfZipcm73rBxS4mxGjbkWgq5-4"
+    }
+   ]
+  },
+  "organic_results": [
+   {
+    "position": 1,
+    "title": "7 Ways to Use AI Voice for YouTube and Grow Faster in 7 ...",
+    "link": "https://crayo.ai/blog/can-i-use-ai-voice-for-youtube-videos",
+    "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=CAESeAHEIkXXI0JwmFfE8FIxNbWrBWw-u1Oe5n1hVT5Wm7cGizU5F0J0fm4QFNdn9vgJ470VIHwAbFeHLjVIzQLr41hWUFJn4Fk3lhPtXgisLamGac52uuiixuo5Nsyq8mEk2nRwNZbMcq1w8vtCzbWy-iv9AgTbJZCKpQ&ved=2ahUKEwjHlrTKgJOYAxWCmCsGHfETHfkQFnoECDIQAQ&uoh=1",
+    "displayed_link": "https://crayo.ai › Blog › AI Voice Generation",
+    "favicon": "https://serpapi.com/searches/6afe615fd5fd74e66ef3eac5/images/FqVpol7FzY3JVMjbtT_-7nHLB7EtTXy9Xa_FVl1_IvE.jpg",
+    "date": "Feb 23, 2026",
+    "snippet": "Creating YouTube content becomes significantly easier when AI voice technology handles your narration needs. Professional voiceovers no ...",
+    "snippet_highlighted_words": [
+     "AI voice technology handles your narration needs"
+    ],
+    "about_this_result": {
+     "source": {
+      "description": "Creating YouTube content becomes significantly easier when AI voice technology handles your narration needs. Professional voiceovers no ...",
+      "source_info_link": "https://crayo.ai/blog/can-i-use-ai-voice-for-youtube-videos",
+      "icon": "https://serpapi.com/searches/6afe615fd5fd74e66ef3eac5/images/FqVpol7FzY3JVMjbtT_-7okyrHGsEQu445DWrAlg4C86a8Omv21_V99i1vg5LzVC.jpg"
+     },
+     "languages": [
+      "en"
+     ],
+     "regions": [
+      "US"
+     ]
+    },
+    "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CrABL2dvdG8_dXJsPUNBRVNlQUhFSWtYWDNCVHFyc3NCTmVKb0ZJTHpySGFuNVB2MndsVzJBWWZGejJHMXB4R2REX2prTTFCc2RxbWppcWttelhSazhKcVptOEM5SGlFckg2Y1hScE1ZY1g0NGZobUlKWDd5bkpIaDZSVE5McnZkd0ZheFNhbVY3aF9UX0lDOGN2bmk4ZjFlb3FMV05oYjRyQnpjcGRDUnVoS0xwNzE5Z3cSBBoCCAAasQYSAggAGgAiACoAMgYIAxICdXM6AEIECAEQAEoAWgByAHoAgkCLBggAEAAYACAAKikKBGRvZXMVWoAdPhoBYRoDYXJlGgNjYW4aAmRvGgNoYXMaAmlzGgJvbioOCgd5b3V0dWJlFatPAEEqPQoFYWxsb3cVAAAAABoGYWNjZXB0GgdhbGxvd2VkGghhbGxvd2luZxoGYWxsb3dzGgNsZXQaB3N1cHBvcnQqIAoCYWkVi8mvQBoHYWl2b2ljZRoMYWl2b2ljZW92ZXJzKkIKBXZvaWNlFa96pUAaCXZvaWNlb3ZlchoKdm9pY2VvdmVycxoGdm9pY2VzGgdhaXZvaWNlGgxhaXZvaWNlb3ZlcnMqagoFb3ZlcnMVAAAAABoGYWN0aW5nGgZhY3RvcnMaBG92ZXIaCXZvaWNlb3ZlchoKdm9pY2VvdmVycxoMYWl2b2ljZW92ZXJzGgppdjtwO292ZXJzGgl2b2ljZW92ZXIaCnZvaWNlb3ZlcnMysAEvZ290bz91cmw9Q0FFU2VBSEVJa1hYM0JUcXJzc0JOZUpvRklMenJIYW41UHYyd2xXMkFZZkZ6MkcxcHhHZERfamtNMUJzZHFtamlxa216WFJrOEpxWm04QzlIaUVySDZjWFJwTVljWDQ0ZmhtSUpYN3luSkhoNlJUTkxydmR3RmF4U2FtVjdoX1RfSUM4Y3ZuaThmMWVvcUxXTmhiNHJCemNwZENSdWhLTHA3MTlndzpKNyBXYXlzIHRvIFVzZSA8Yj5BSSBWb2ljZTwvYj4gZm9yIDxiPllvdVR1YmU8L2I-IGFuZCBHcm93IEZhc3RlciBpbiA3IERheXNClwFDcmVhdGluZyBZb3VUdWJlIGNvbnRlbnQgYmVjb21lcyBzaWduaWZpY2FudGx5IGVhc2llciB3aGVuIDxiPkFJIHZvaWNlIHRlY2hub2xvZ3kgaGFuZGxlcyB5b3VyIG5hcnJhdGlvbiBuZWVkczwvYj4uIFByb2Zlc3Npb25hbCB2b2ljZW92ZXJzIG5vJm5ic3A7Li4uUgJpc1IDYXJlUgFhUgNjYW5SA2hhc1ICb25SAmRvIgIQAUgAWABoAA",
+    "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CrABL2dvdG8_dXJsPUNBRVNlQUhFSWtYWDNCVHFyc3NCTmVKb0ZJTHpySGFuNVB2MndsVzJBWWZGejJHMXB4R2REX2prTTFCc2RxbWppcWttelhSazhKcVptOEM5SGlFckg2Y1hScE1ZY1g0NGZobUlKWDd5bkpIaDZSVE5McnZkd0ZheFNhbVY3aF9UX0lDOGN2bmk4ZjFlb3FMV05oYjRyQnpjcGRDUnVoS0xwNzE5Z3cSBBoCCAAasQYSAggAGgAiACoAMgYIAxICdXM6AEIECAEQAEoAWgByAHoAgkCLBggAEAAYACAAKikKBGRvZXMVWoAdPhoBYRoDYXJlGgNjYW4aAmRvGgNoYXMaAmlzGgJvbioOCgd5b3V0dWJlFatPAEEqPQoFYWxsb3cVAAAAABoGYWNjZXB0GgdhbGxvd2VkGghhbGxvd2luZxoGYWxsb3dzGgNsZXQaB3N1cHBvcnQqIAoCYWkVi8mvQBoHYWl2b2ljZRoMYWl2b2ljZW92ZXJzKkIKBXZvaWNlFa96pUAaCXZvaWNlb3ZlchoKdm9pY2VvdmVycxoGdm9pY2VzGgdhaXZvaWNlGgxhaXZvaWNlb3ZlcnMqagoFb3ZlcnMVAAAAABoGYWN0aW5nGgZhY3RvcnMaBG92ZXIaCXZvaWNlb3ZlchoKdm9pY2VvdmVycxoMYWl2b2ljZW92ZXJzGgppdjtwO292ZXJzGgl2b2ljZW92ZXIaCnZvaWNlb3ZlcnMysAEvZ290bz91cmw9Q0FFU2VBSEVJa1hYM0JUcXJzc0JOZUpvRklMenJIYW41UHYyd2xXMkFZZkZ6MkcxcHhHZERfamtNMUJzZHFtamlxa216WFJrOEpxWm04QzlIaUVySDZjWFJwTVljWDQ0ZmhtSUpYN3luSkhoNlJUTkxydmR3RmF4U2FtVjdoX1RfSUM4Y3ZuaThmMWVvcUxXTmhiNHJCemNwZENSdWhLTHA3MTlndzpKNyBXYXlzIHRvIFVzZSA8Yj5BSSBWb2ljZTwvYj4gZm9yIDxiPllvdVR1YmU8L2I-IGFuZCBHcm93IEZhc3RlciBpbiA3IERheXNClwFDcmVhdGluZyBZb3VUdWJlIGNvbnRlbnQgYmVjb21lcyBzaWduaWZpY2FudGx5IGVhc2llciB3aGVuIDxiPkFJIHZvaWNlIHRlY2hub2xvZ3kgaGFuZGxlcyB5b3VyIG5hcnJhdGlvbiBuZWVkczwvYj4uIFByb2Zlc3Npb25hbCB2b2ljZW92ZXJzIG5vJm5ic3A7Li4uUgJpc1IDYXJlUgFhUgNjYW5SA2hhc1ICb25SAmRvIgIQAUgAWABoAA",
+    "source": "Crayo AI",
+    "read_more_link": "https://www.google.com/goto?url=CAES4gEBxCJF14s3oBO3yYZGxTB2C0ldmo-hhkdUdft5fRUp0fCF1BBqXB1GG_ClK9FtQ9EePKeIZG3PC_GfOXq5bdoOewrMhXZiVe6avIoJCX0dUVOTBY2Fy_OsKiHwjheG-oAoXyEyK7Ig-hszhLslRuCuBxAFNsc4lFDzZWfo0fSmaSVKuU-xgEVpJXw6tHptXlsA9leVtTTkUHDPlPKAVDHmHMJ1buUa_z3IZWub-zba6lvcoTnmO1ughAI4gpOLtFehejfWtiS9l4qpFKyO2Ecr30Tcq3IH40uLp9f8pPQ5pkMR&gsessionid=CiptGkU74ouyMumsWjRbn-IfhswXwDVwo9XbMj5SVsa_XjZY9iEyGA"
+   },
+   {
+    "position": 2,
+    "title": "AI voice in YouTube shorts",
+    "link": "https://www.reddit.com/r/youtube/comments/1jgqq0g/ai_voice_in_youtube_shorts/",
+    "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=CAESigEBxCJF18nwJQFihdcaREJKS9ZD51YFs6ZAfkitl2ehxp0rsRMKRzHkM8GJZQ-O8rYCJbueRwuobH5ebvgQlpghJp0ySA-f9I0PsTrnfV1Xwuq0X7tVQdEuHSg_v-STIct8D8I_cSDGOJgpH_V3Pu_inof2h05-t1SY05tYyYathmRSeFyOScxp8Kw&ved=2ahUKEwjHlrTKgJOYAxWCmCsGHfETHfkQFnoECEQQAQ&uoh=1",
+    "displayed_link": "9 comments",
+    "date": "1 year ago",
+    "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAqFBMVEVHcEz_RQD_RQD_RQD_RQD_RQD_RQD_RQD_RQD_RQD_RQD_RQD_PAD_____RQD_PAD_QAD_MQDS4Of_RAD_NwD6-vv4_v_K2N_z-fra5uzm7_H72NLq9vkCCAvweWDol4r_hm3-mYX9YTj-cFDW7PP45uP4qJjbUTNBR0rRtbD_wLO-MgW1vsHfzc_gFQDUqKf_WAb_UgAxODwAHilxLR1scnTHa13kHQCLRbHLAAAADHRSTlMA_kAZ4YjF7WQ0GH3klhKFAAABhUlEQVQokW2T53aDMAyFoSGQpMfyJmaEnb1X-_5vVttkkDT3BxJ8xyBdCce5a9j3A9cN_P7QedcggIeCwQvqeU8EhIA3erKvDgJa1ZTD10cmVghNxYOOugzWY4RQiQF6Fna_tz5fNigMDfRsnd1z5zleNs0Yc52bmh89ECzWF4FpllkGge5dB0wpxrQqV_vlqqyoMPf68dDp6-KLJCmLKbppWpRJUlCAvuODmKEPmgnwnYCTTwwhwgPHJXVocrlv3xtO98rGmriOyyFVEqE5zaR9-Fv96KtKgbu6E5w3UsrdAScGJvSwU6Fscqx78XW1M6XC-RHsSQnHeajUTFfrm1ZIlaZKJbItRCZKpWlFTCvGBMriOFWbxeJ0Wiw2YRrHEbUmGPtIFkVxHE-sdBI1GbH2WeNFzsYsYtfJ5KoDY7m4GW9HJrKxFosiZmJmmNcukBkBJvnWnGHRNifGdbitkakJOBZQF0UNoh3YfYm-bwPlRIu3-TvryOvd1_kf6iz1C3z9Hf4AClYvY_ay9KgAAAAASUVORK5CYII.png",
+    "snippet": "YouTube is adding an AI voice to translate. AI voice over work on youtube videos r/PetPeeves. Youtube needs to add AI to the list of reasons ...",
+    "snippet_highlighted_words": [
+     "YouTube is adding an AI voice to translate"
+    ],
+    "sitelinks": {
+     "list": [
+      {
+       "title": "When are AI generated voices good for a youtube video?",
+       "link": "https://www.google.com/goto?url=CAESngEBxCJF1ygjfZX9CSHbvkKzh1Nrlr3GgfII70ahVBTzG9SeDpmIZCpGxx3sQ3le6ePHd_u2i6vpoYy_RUMX7pldbcct2EXvLHXlaVeyAA8T0ccsSRAB2UjJMgni55ixi0zGcIbBMb1VYWfUmIHPl9n_Ms9X0tJXd_sTcfvN64Ohu61NKLuMmcJE_tX9Iu2eQIk1FqbJrFFWnk63jipXEg&gsessionid=CiptGkU74ouyMumsWjRbn-IfhswXwDVwo9XbMj5SVsa_XjZY9iEyGA",
+       "answer_count": 6,
+       "date": "May 21, 2025"
+      },
+      {
+       "title": "Do I use my own voice or AI? : r/YouTubeCreators ...",
+       "link": "https://www.google.com/goto?url=CAESkwEBxCJF1zGvvLAmf59x7cfaMxlyPGOAkN3WJRE3IakEa2KYvMz1MfU_8tm413JKh45zBSDHayCDvAYeg7f8RLaWh_kuVk-_W6B5HlCzCrSUY4vszm6HTY4YtaFjlYj9kON8hWpGKaqxBwyZdgywGKpqgTTMnM28cXE2HUCkxgbQB8DapSXPltPI3wnGnm1r8QRvuDY&gsessionid=CiptGkU74ouyMumsWjRbn-IfhswXwDVwo9XbMj5SVsa_XjZY9iEyGA",
+       "answer_count": 23,
+       "date": "May 14, 2026"
+      }
+     ]
+    },
+    "about_this_result": {
+     "source": {
+      "description": "YouTube is adding an AI voice to translate. AI voice over work on youtube videos r/PetPeeves. Youtube needs to add AI to the list of reasons ...",
+      "source_info_link": "https://www.reddit.com/r/youtube/comments/1jgqq0g/ai_voice_in_youtube_shorts/",
+      "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAqFBMVEVHcEz_RQD_RQD_RQD_RQD_RQD_RQD_RQD_RQD_RQD_RQD_RQD_PAD_____RQD_PAD_QAD_MQDS4Of_RAD_NwD6-vv4_v_K2N_z-fra5uzm7_H72NLq9vkCCAvweWDol4r_hm3-mYX9YTj-cFDW7PP45uP4qJjbUTNBR0rRtbD_wLO-MgW1vsHfzc_gFQDUqKf_WAb_UgAxODwAHilxLR1scnTHa13kHQCLRbHLAAAADHRSTlMA_kAZ4YjF7WQ0GH3klhKFAAABhUlEQVQokW2T53aDMAyFoSGQpMfyJmaEnb1X-_5vVttkkDT3BxJ8xyBdCce5a9j3A9cN_P7QedcggIeCwQvqeU8EhIA3erKvDgJa1ZTD10cmVghNxYOOugzWY4RQiQF6Fna_tz5fNigMDfRsnd1z5zleNs0Yc52bmh89ECzWF4FpllkGge5dB0wpxrQqV_vlqqyoMPf68dDp6-KLJCmLKbppWpRJUlCAvuODmKEPmgnwnYCTTwwhwgPHJXVocrlv3xtO98rGmriOyyFVEqE5zaR9-Fv96KtKgbu6E5w3UsrdAScGJvSwU6Fscqx78XW1M6XC-RHsSQnHeajUTFfrm1ZIlaZKJbItRCZKpWlFTCvGBMriOFWbxeJ0Wiw2YRrHEbUmGPtIFkVxHE-sdBI1GbH2WeNFzsYsYtfJ5KoDY7m4GW9HJrKxFosiZmJmmNcukBkBJvnWnGHRNifGdbitkakJOBZQF0UNoh3YfYm-bwPlRIu3-TvryOvd1_kf6iz1C3z9Hf4AClYvY_ay9KgAAAAASUVORK5CYII.png"
+     },
+     "languages": [
+      "en"
+     ],
+     "regions": [
+      "US"
+     ]
+    },
+    "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CskBL2dvdG8_dXJsPUNBRVNpZ0VCeENKRjFfSVNvaVZOVjAtWDZrdUZmcWI4LVhaT1dsMWxzcEFMZVg5akQxcTdwdzZnX0swdXJ3RzBsRVpwODM1TldrdGgzekxqNXN0Y3pFTjlYMmUtVWUtRk91V19jYk9DWUlPUGxFMXVacXJJeVhadzZmUXNaVGJpMzRFOVNRd0Ffc25aRzA1bU52SGRYQmVYWV8xNFFEZmJhd1FHZ05QRUdFUDMtam5kbUFocHRvVndKX19zOERjEgQaAggAGrQGEgAaACIAKgAyBggDEgJ1czoAQgQIARAASgBaAHIAegCCQJAGCAAQABgAIAAqKQoEZG9lcxWcEsU_GgFhGgNhcmUaA2NhbhoCZG8aA2hhcxoCaXMaAm9uKg4KB3lvdXR1YmUVFsbvQCo9CgVhbGxvdxUAAAAAGgZhY2NlcHQaB2FsbG93ZWQaCGFsbG93aW5nGgZhbGxvd3MaA2xldBoHc3VwcG9ydCogCgJhaRXnWAZBGgdhaXZvaWNlGgxhaXZvaWNlb3ZlcnMqQgoFdm9pY2UV0gn1QBoJdm9pY2VvdmVyGgp2b2ljZW92ZXJzGgZ2b2ljZXMaB2Fpdm9pY2UaDGFpdm9pY2VvdmVycypqCgVvdmVycxUAAAAAGgZhY3RpbmcaBmFjdG9ycxoEb3ZlchoJdm9pY2VvdmVyGgp2b2ljZW92ZXJzGgxhaXZvaWNlb3ZlcnMaCml2O3A7b3ZlcnMaCXZvaWNlb3ZlchoKdm9pY2VvdmVyczLJAS9nb3RvP3VybD1DQUVTaWdFQnhDSkYxX0lTb2lWTlYwLVg2a3VGZnFiOC1YWk9XbDFsc3BBTGVYOWpEMXE3cHc2Z19LMHVyd0cwbEVacDgzNU5Xa3RoM3pMajVzdGN6RU45WDJlLVVlLUZPdVdfY2JPQ1lJT1BsRTF1WnFySXlYWnc2ZlFzWlRiaTM0RTlTUXdBX3NuWkcwNW1OdkhkWEJlWFlfMTRRRGZiYXdRR2dOUEVHRVAzLWpuZG1BaHB0b1Z3Sl9fczhEYzoxPGI-QUkgdm9pY2U8L2I-IGluIDxiPllvdVR1YmU8L2I-IHNob3J0cyAtIFJlZGRpdEKcATxiPllvdVR1YmUgaXMgYWRkaW5nIGFuIEFJIHZvaWNlIHRvIHRyYW5zbGF0ZTwvYj4uIEFJIHZvaWNlIG92ZXIgd29yayBvbiB5b3V0dWJlIHZpZGVvcyByL1BldFBlZXZlcy4gWW91dHViZSBuZWVkcyB0byBhZGQgQUkgdG8gdGhlIGxpc3Qgb2YgcmVhc29ucyZuYnNwOy4uLlICZG9SA2FyZVIBYVIDY2FuUgNoYXNSAmlzUgJvbiICEAFIAFgAaAA",
+    "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CskBL2dvdG8_dXJsPUNBRVNpZ0VCeENKRjFfSVNvaVZOVjAtWDZrdUZmcWI4LVhaT1dsMWxzcEFMZVg5akQxcTdwdzZnX0swdXJ3RzBsRVpwODM1TldrdGgzekxqNXN0Y3pFTjlYMmUtVWUtRk91V19jYk9DWUlPUGxFMXVacXJJeVhadzZmUXNaVGJpMzRFOVNRd0Ffc25aRzA1bU52SGRYQmVYWV8xNFFEZmJhd1FHZ05QRUdFUDMtam5kbUFocHRvVndKX19zOERjEgQaAggAGrQGEgAaACIAKgAyBggDEgJ1czoAQgQIARAASgBaAHIAegCCQJAGCAAQABgAIAAqKQoEZG9lcxWcEsU_GgFhGgNhcmUaA2NhbhoCZG8aA2hhcxoCaXMaAm9uKg4KB3lvdXR1YmUVFsbvQCo9CgVhbGxvdxUAAAAAGgZhY2NlcHQaB2FsbG93ZWQaCGFsbG93aW5nGgZhbGxvd3MaA2xldBoHc3VwcG9ydCogCgJhaRXnWAZBGgdhaXZvaWNlGgxhaXZvaWNlb3ZlcnMqQgoFdm9pY2UV0gn1QBoJdm9pY2VvdmVyGgp2b2ljZW92ZXJzGgZ2b2ljZXMaB2Fpdm9pY2UaDGFpdm9pY2VvdmVycypqCgVvdmVycxUAAAAAGgZhY3RpbmcaBmFjdG9ycxoEb3ZlchoJdm9pY2VvdmVyGgp2b2ljZW92ZXJzGgxhaXZvaWNlb3ZlcnMaCml2O3A7b3ZlcnMaCXZvaWNlb3ZlchoKdm9pY2VvdmVyczLJAS9nb3RvP3VybD1DQUVTaWdFQnhDSkYxX0lTb2lWTlYwLVg2a3VGZnFiOC1YWk9XbDFsc3BBTGVYOWpEMXE3cHc2Z19LMHVyd0cwbEVacDgzNU5Xa3RoM3pMajVzdGN6RU45WDJlLVVlLUZPdVdfY2JPQ1lJT1BsRTF1WnFySXlYWnc2ZlFzWlRiaTM0RTlTUXdBX3NuWkcwNW1OdkhkWEJlWFlfMTRRRGZiYXdRR2dOUEVHRVAzLWpuZG1BaHB0b1Z3Sl9fczhEYzoxPGI-QUkgdm9pY2U8L2I-IGluIDxiPllvdVR1YmU8L2I-IHNob3J0cyAtIFJlZGRpdEKcATxiPllvdVR1YmUgaXMgYWRkaW5nIGFuIEFJIHZvaWNlIHRvIHRyYW5zbGF0ZTwvYj4uIEFJIHZvaWNlIG92ZXIgd29yayBvbiB5b3V0dWJlIHZpZGVvcyByL1BldFBlZXZlcy4gWW91dHViZSBuZWVkcyB0byBhZGQgQUkgdG8gdGhlIGxpc3Qgb2YgcmVhc29ucyZuYnNwOy4uLlICZG9SA2FyZVIBYVIDY2FuUgNoYXNSAmlzUgJvbiICEAFIAFgAaAA",
+    "source": "Reddit · r/NewTubers"
+   },
+   {
+    "position": 3,
+    "title": "How to Use AI Voices for YouTube Videos: 2025 Guide",
+    "link": "https://narrationbox.com/blog/how-to-use-ai-voices-for-youtube-2025",
+    "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=CAESgAEBxCJF1ybNR74C9FhtSNDZfSW-EKq8YvKF4Sj5tDi71jVnFVecVByrko8mKst_k5D5gcdUHe-5tK4K253TqQqR7d4000mkUY09f-wBQPyT0RUYdC2V3r7lns4q93Hv5TER5RzIn5QJXhdhr9rtUu5g2wbHO5c-HQi2tBNcofDIeg&ved=2ahUKEwjHlrTKgJOYAxWCmCsGHfETHfkQFnoECDwQAQ&uoh=1",
+    "displayed_link": "https://narrationbox.com › blog › how-to-use-ai-voices-...",
+    "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAANlBMVEVHcExBuXFBuXFBuXFBuXFBuXFBuXFBuXFBuXFBuXE3t2tux4_5_fvt9_H___8ptGSf2LTE5tCuO4kYAAAACnRSTlMAM4XF6v9hGN8_vTC2xgAAAMVJREFUeAF90wUSgDAMRNHaIgmk6f0vCxWc6cd5MzjmzDofgOCdNe-GgLMwPGic8GgaL5vxae7YqSN-q0ee_nHKNuCKCFfDjuFmzLsuKyEXjLF3E9lNOFa1xp0WVYSJEkMlZXbGPw2ISSRxRm_Cy0CqVI8bzGVLtpyqMnIV87EWNGMRUSoYmq0UW5Srh_UAKImsZ4SWN67gkhMp8xNdfQjlkCwacziy1-MjZcK9cH_w9DQM_VfWf9n9z6T_gfU_zc5H3fkdNhVpESVkSVMhAAAAAElFTkSuQmCC.png",
+    "date": "Aug 16, 2025",
+    "snippet": "Boost YouTube retention and reach in 2025 with AI voices. Learn how to create high-quality videos using Narration Box for engagement and ...",
+    "snippet_highlighted_words": [
+     "Boost YouTube retention and reach in 2025 with AI voices"
+    ],
+    "about_this_result": {
+     "source": {
+      "description": "Boost YouTube retention and reach in 2025 with AI voices. Learn how to create high-quality videos using Narration Box for engagement and ...",
+      "source_info_link": "https://narrationbox.com/blog/how-to-use-ai-voices-for-youtube-2025",
+      "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAANlBMVEVHcExBuXFBuXFBuXFBuXFBuXFBuXFBuXFBuXFBuXE3t2tux4_5_fvt9_H___8ptGSf2LTE5tCuO4kYAAAACnRSTlMAM4XF6v9hGN8_vTC2xgAAAMVJREFUeAF90wUSgDAMRNHaIgmk6f0vCxWc6cd5MzjmzDofgOCdNe-GgLMwPGic8GgaL5vxae7YqSN-q0ee_nHKNuCKCFfDjuFmzLsuKyEXjLF3E9lNOFa1xp0WVYSJEkMlZXbGPw2ISSRxRm_Cy0CqVI8bzGVLtpyqMnIV87EWNGMRUSoYmq0UW5Srh_UAKImsZ4SWN67gkhMp8xNdfQjlkCwacziy1-MjZcK9cH_w9DQM_VfWf9n9z6T_gfU_zc5H3fkdNhVpESVkSVMhAAAAAElFTkSuQmCC.png"
+     },
+     "languages": [
+      "en"
+     ],
+     "regions": [
+      "US"
+     ]
+    },
+    "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CrwBL2dvdG8_dXJsPUNBRVNnQUVCeENKRjEyUkpYd2pkdnhaa1d1VWFZeVQ0Sm9RVE5pVHVvT3BBRl9DUk55V3Y4aGxUd19ncl9wWGdXbzJjSG81Vk4wVG0xS2lIdkNfY3dGSFAxa1Z2VWNJSlNmM0tuOENXaHh2OXhkd09kZVkwWmZjemgzeG1GU1FueGY3eU5GQ200VG9uQ1lzUVpvejZ5NktDV2Z2Y3MtXzZwNHFJRV94QVc5b0JNNXR1Q0ESBBoCCAAatgYSABoAIgAqADIGCAMSAnVzOgBCBAgBEABKAFoAcgB6AIJAkgYIABAAGAAgACopCgRkb2VzFa_epT8aAWEaA2FyZRoDY2FuGgJkbxoDaGFzGgJpcxoCb24qDgoHeW91dHViZRW_5AJAKj0KBWFsbG93FXGNkT4aBmFjY2VwdBoHYWxsb3dlZBoIYWxsb3dpbmcaBmFsbG93cxoDbGV0GgdzdXBwb3J0KiAKAmFpFRKXwEAaB2Fpdm9pY2UaDGFpdm9pY2VvdmVycypCCgV2b2ljZRVsNiVAGgl2b2ljZW92ZXIaCnZvaWNlb3ZlcnMaBnZvaWNlcxoHYWl2b2ljZRoMYWl2b2ljZW92ZXJzKmoKBW92ZXJzFcgAZT8aBmFjdGluZxoGYWN0b3JzGgRvdmVyGgl2b2ljZW92ZXIaCnZvaWNlb3ZlcnMaDGFpdm9pY2VvdmVycxoKaXY7cDtvdmVycxoJdm9pY2VvdmVyGgp2b2ljZW92ZXJzMrwBL2dvdG8_dXJsPUNBRVNnQUVCeENKRjEyUkpYd2pkdnhaa1d1VWFZeVQ0Sm9RVE5pVHVvT3BBRl9DUk55V3Y4aGxUd19ncl9wWGdXbzJjSG81Vk4wVG0xS2lIdkNfY3dGSFAxa1Z2VWNJSlNmM0tuOENXaHh2OXhkd09kZVkwWmZjemgzeG1GU1FueGY3eU5GQ200VG9uQ1lzUVpvejZ5NktDV2Z2Y3MtXzZwNHFJRV94QVc5b0JNNXR1Q0E6REhvdyB0byBVc2UgPGI-QUkgVm9pY2VzPC9iPiBmb3IgPGI-WW91VHViZTwvYj46IDIwMjUgLSBOYXJyYXRpb24gQm94QpgBPGI-Qm9vc3QgWW91VHViZSByZXRlbnRpb24gYW5kIHJlYWNoIGluIDIwMjUgd2l0aCBBSSB2b2ljZXM8L2I-LiBMZWFybiBob3cgdG8gY3JlYXRlIGhpZ2gtcXVhbGl0eSB2aWRlb3MgdXNpbmcgTmFycmF0aW9uIEJveCBmb3IgZW5nYWdlbWVudCBhbmQmbmJzcDsuLi5SA2hhc1IDY2FuUgFhUgNhcmVSAmlzUgJvblICZG8iAhABSABYAGgA",
+    "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CrwBL2dvdG8_dXJsPUNBRVNnQUVCeENKRjEyUkpYd2pkdnhaa1d1VWFZeVQ0Sm9RVE5pVHVvT3BBRl9DUk55V3Y4aGxUd19ncl9wWGdXbzJjSG81Vk4wVG0xS2lIdkNfY3dGSFAxa1Z2VWNJSlNmM0tuOENXaHh2OXhkd09kZVkwWmZjemgzeG1GU1FueGY3eU5GQ200VG9uQ1lzUVpvejZ5NktDV2Z2Y3MtXzZwNHFJRV94QVc5b0JNNXR1Q0ESBBoCCAAatgYSABoAIgAqADIGCAMSAnVzOgBCBAgBEABKAFoAcgB6AIJAkgYIABAAGAAgACopCgRkb2VzFa_epT8aAWEaA2FyZRoDY2FuGgJkbxoDaGFzGgJpcxoCb24qDgoHeW91dHViZRW_5AJAKj0KBWFsbG93FXGNkT4aBmFjY2VwdBoHYWxsb3dlZBoIYWxsb3dpbmcaBmFsbG93cxoDbGV0GgdzdXBwb3J0KiAKAmFpFRKXwEAaB2Fpdm9pY2UaDGFpdm9pY2VvdmVycypCCgV2b2ljZRVsNiVAGgl2b2ljZW92ZXIaCnZvaWNlb3ZlcnMaBnZvaWNlcxoHYWl2b2ljZRoMYWl2b2ljZW92ZXJzKmoKBW92ZXJzFcgAZT8aBmFjdGluZxoGYWN0b3JzGgRvdmVyGgl2b2ljZW92ZXIaCnZvaWNlb3ZlcnMaDGFpdm9pY2VvdmVycxoKaXY7cDtvdmVycxoJdm9pY2VvdmVyGgp2b2ljZW92ZXJzMrwBL2dvdG8_dXJsPUNBRVNnQUVCeENKRjEyUkpYd2pkdnhaa1d1VWFZeVQ0Sm9RVE5pVHVvT3BBRl9DUk55V3Y4aGxUd19ncl9wWGdXbzJjSG81Vk4wVG0xS2lIdkNfY3dGSFAxa1Z2VWNJSlNmM0tuOENXaHh2OXhkd09kZVkwWmZjemgzeG1GU1FueGY3eU5GQ200VG9uQ1lzUVpvejZ5NktDV2Z2Y3MtXzZwNHFJRV94QVc5b0JNNXR1Q0E6REhvdyB0byBVc2UgPGI-QUkgVm9pY2VzPC9iPiBmb3IgPGI-WW91VHViZTwvYj46IDIwMjUgLSBOYXJyYXRpb24gQm94QpgBPGI-Qm9vc3QgWW91VHViZSByZXRlbnRpb24gYW5kIHJlYWNoIGluIDIwMjUgd2l0aCBBSSB2b2ljZXM8L2I-LiBMZWFybiBob3cgdG8gY3JlYXRlIGhpZ2gtcXVhbGl0eSB2aWRlb3MgdXNpbmcgTmFycmF0aW9uIEJveCBmb3IgZW5nYWdlbWVudCBhbmQmbmJzcDsuLi5SA2hhc1IDY2FuUgFhUgNhcmVSAmlzUgJvblICZG8iAhABSABYAGgA",
+    "source": "Narration Box"
+   },
+   {
+    "position": 4,
+    "title": "How to Create YouTube AI Voiceovers Without Recording ...",
+    "link": "https://www.google.com/goto?url=CAESoAEBxCJF18i99XeAH3t8OTmSszuPamtonbZZM83Rct6JuamaovSYsjG5lrYMUu8tMC7ckB-XZs1GHcODCDLkBh72AFZwJ9sbm9-6LyGB5d976xbmTIo0t6r3TIyQs__zscUrgeY3uRL22IBlanC4ErZusaufwPl8iPO37_SMwpiNvAdmCf-8XHrhtOMbVRqOK6rJv-pmdywU_O34rIYTgVFO",
+    "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=CAESoAEBxCJF1-CyYiLLNGX39j8RoHiIH1Q3l1nebdiQXAiaktq3mTNyPJjCkORCorTDUa1J1av7WKlCn46fk0A3yrzY7t39HJtC9OesBv3WtibJjYK7WSCm8ZglOHD7-zqLXxPn6-_NE6i89IJDcCFRB-u75xPQcouYYf0uFlyahHAKcCu5tiOU21kkcSIx-GS3A7CklxmQp5vbvOtalKQjNTf6&ved=2ahUKEwjHlrTKgJOYAxWCmCsGHfETHfkQFnoECD4QAQ&uoh=1",
+    "displayed_link": "https://pctechmag.com › 2026/08 › how-to-create-youtu...",
+    "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAMAAABEpIrGAAAAflBMVEUXOGULLFUIKFETM18WN2MfQnESMl0gRnYAHD0iVYslVo0cPmwkUYYZOWYmYZseTIIbQ3UfXJYgSHsiZ6Uqb6sTNWEugr4qeLUqh8z___8OLlkrkdorn-2fx-ng6vUfe8A5kMbR3enB0eJxqtygttD1-PuJnbhkfqFDYIgAD3VdcoFkAAAACnRSTlOKxrYmxU_FxQFQyq9CUQAAAghJREFUOI1dkot22jAQRE0SUiopekeyIJafmPT_f7CzK0jSDhw41lyPR_J2z0-Hwyvp5Vt8fSA9nbqn8_n8Dr39FC2cWV13-GFL6Y35F-m614ctvZfSCCVJlpE7cL9XCMEJ5BtlOIWAF7algq8gi6_FlbeNIIAzvRPGMgJ55S3WiADAtrXGCGFI3ntDKUYR0QBU8-pxu1KAcIVrEAxYp51o4n8gHpwQnoBf0godtIbpNMk5RgRShCTAWvhKkx1CIJbyQEBeEoBOfLcLIfK3EV6iKQEehEGLaVjXuGxEBO2M-Sz7-Z0T9n3bnNvqMgxDqVMahuj2Zf8s27a_U8m5XMu2lHIdhlrKVmqtO5ZuWCmflDDXP3UuSxgpYVnL9Vrmguplv92BspRlLvO8AriupQ7rVuYav4HrMse8YB2fuq61rgGN4nK7LXfAuJjHsf8YPqBLP445OIeNeN6FiTcXYk795fLBwKVPOWKnOApvASgVckpp7Ps70DNA56UbIDR8MC0CAf2YYwwOKZYAHHpOU54SIkgcEPnQTQMoIsY09UTgJ405x6xx-pirBji0RAgyyCY_YBvCN4Bfpo7T1KcJZfrEjTJeOAbxAQgX0oQHZ2qDLaecNQHyax4oA7UiumY8Lsd7QAMawROV-xS1jo7Gkke_6zrJhPqaSd1msvlvx-50JP3-X8em59NfgjNGpGcaoQwAAAAASUVORK5CYII.png",
+    "date": "Aug 14, 2026",
+    "snippet": "With an AI voiceover maker, creators can turn a finished script into clear spoken audio, test different voices, and download a file that drops ...",
+    "snippet_highlighted_words": [
+     "AI voiceover",
+     "can",
+     "a",
+     "a"
+    ],
+    "about_this_result": {
+     "source": {
+      "description": "With an AI voiceover maker, creators can turn a finished script into clear spoken audio, test different voices, and download a file that drops ...",
+      "source_info_link": "https://www.google.com/goto?url=CAESoAEBxCJF18i99XeAH3t8OTmSszuPamtonbZZM83Rct6JuamaovSYsjG5lrYMUu8tMC7ckB-XZs1GHcODCDLkBh72AFZwJ9sbm9-6LyGB5d976xbmTIo0t6r3TIyQs__zscUrgeY3uRL22IBlanC4ErZusaufwPl8iPO37_SMwpiNvAdmCf-8XHrhtOMbVRqOK6rJv-pmdywU_O34rIYTgVFO",
+      "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAMAAABEpIrGAAAAflBMVEUXOGULLFUIKFETM18WN2MfQnESMl0gRnYAHD0iVYslVo0cPmwkUYYZOWYmYZseTIIbQ3UfXJYgSHsiZ6Uqb6sTNWEugr4qeLUqh8z___8OLlkrkdorn-2fx-ng6vUfe8A5kMbR3enB0eJxqtygttD1-PuJnbhkfqFDYIgAD3VdcoFkAAAACnRSTlOKxrYmxU_FxQFQyq9CUQAAAghJREFUOI1dkot22jAQRE0SUiopekeyIJafmPT_f7CzK0jSDhw41lyPR_J2z0-Hwyvp5Vt8fSA9nbqn8_n8Dr39FC2cWV13-GFL6Y35F-m614ctvZfSCCVJlpE7cL9XCMEJ5BtlOIWAF7algq8gi6_FlbeNIIAzvRPGMgJ55S3WiADAtrXGCGFI3ntDKUYR0QBU8-pxu1KAcIVrEAxYp51o4n8gHpwQnoBf0godtIbpNMk5RgRShCTAWvhKkx1CIJbyQEBeEoBOfLcLIfK3EV6iKQEehEGLaVjXuGxEBO2M-Sz7-Z0T9n3bnNvqMgxDqVMahuj2Zf8s27a_U8m5XMu2lHIdhlrKVmqtO5ZuWCmflDDXP3UuSxgpYVnL9Vrmguplv92BspRlLvO8AriupQ7rVuYav4HrMse8YB2fuq61rgGN4nK7LXfAuJjHsf8YPqBLP445OIeNeN6FiTcXYk795fLBwKVPOWKnOApvASgVckpp7Ps70DNA56UbIDR8MC0CAf2YYwwOKZYAHHpOU54SIkgcEPnQTQMoIsY09UTgJ405x6xx-pirBji0RAgyyCY_YBvCN4Bfpo7T1KcJZfrEjTJeOAbxAQgX0oQHZ2qDLaecNQHyax4oA7UiumY8Lsd7QAMawROV-xS1jo7Gkke_6zrJhPqaSd1msvlvx-50JP3-X8em59NfgjNGpGcaoQwAAAAASUVORK5CYII.png"
+     },
+     "languages": [
+      "en"
+     ],
+     "regions": [
+      "US"
+     ]
+    },
+    "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CuYBL2dvdG8_dXJsPUNBRVNvQUVCeENKRjE4aTk5WGVBSDN0OE9UbVNzenVQYW10b25iWlpNODNSY3Q2SnVhbWFvdlNZc2pHNWxyWU1VdTh0TUM3Y2tCLVhaczFHSGNPRENETGtCaDcyQUZad0o5c2JtOS02THlHQjVkOTc2eGJtVElvMHQ2cjNUSXlRc19fenNjVXJnZVkzdVJMMjJJQmxhbkM0RXJadXNhdWZ3UGw4aVBPMzdfU013cGlOdkFkbUNmLThYSHJodE9NYlZScU9LNnJKdi1wbWR5d1VfTzM0cklZVGdWRk8SBBoCCAAa9wYSABoAIgAqADIGCAMSAnVzOgBCBAgBEABKAFoAcgB6AIJA0wYIABAAGAAgACopCgRkb2VzFaelAz4aAWEaA2FyZRoDY2FuGgJkbxoDaGFzGgJpcxoCb24qDgoHeW91dHViZRV-qc9AKj0KBWFsbG93FQAAAAAaBmFjY2VwdBoHYWxsb3dlZBoIYWxsb3dpbmcaBmFsbG93cxoDbGV0GgdzdXBwb3J0KiAKAmFpFWId8EAaB2Fpdm9pY2UaDGFpdm9pY2VvdmVycypCCgV2b2ljZRWW2r5AGgl2b2ljZW92ZXIaCnZvaWNlb3ZlcnMaBnZvaWNlcxoHYWl2b2ljZRoMYWl2b2ljZW92ZXJzKmoKBW92ZXJzFVjzhT8aBmFjdGluZxoGYWN0b3JzGgRvdmVyGgl2b2ljZW92ZXIaCnZvaWNlb3ZlcnMaDGFpdm9pY2VvdmVycxoKaXY7cDtvdmVycxoJdm9pY2VvdmVyGgp2b2ljZW92ZXJzMuYBL2dvdG8_dXJsPUNBRVNvQUVCeENKRjE4aTk5WGVBSDN0OE9UbVNzenVQYW10b25iWlpNODNSY3Q2SnVhbWFvdlNZc2pHNWxyWU1VdTh0TUM3Y2tCLVhaczFHSGNPRENETGtCaDcyQUZad0o5c2JtOS02THlHQjVkOTc2eGJtVElvMHQ2cjNUSXlRc19fenNjVXJnZVkzdVJMMjJJQmxhbkM0RXJadXNhdWZ3UGw4aVBPMzdfU013cGlOdkFkbUNmLThYSHJodE9NYlZScU9LNnJKdi1wbWR5d1VfTzM0cklZVGdWRk86QEhvdyB0byBDcmVhdGUgPGI-WW91VHViZSBBSSBWb2ljZW92ZXJzPC9iPiBXaXRob3V0IFJlY29yZGluZyAuLi5CswFXaXRoIGFuIDxiPkFJIHZvaWNlb3ZlcjwvYj4gbWFrZXIsIGNyZWF0b3JzIDxiPmNhbjwvYj4gdHVybiA8Yj5hPC9iPiBmaW5pc2hlZCBzY3JpcHQgaW50byBjbGVhciBzcG9rZW4gYXVkaW8sIHRlc3QgZGlmZmVyZW50IHZvaWNlcywgYW5kIGRvd25sb2FkIDxiPmE8L2I-IGZpbGUgdGhhdCBkcm9wcyZuYnNwOy4uLlICb25SA2FyZVIBYVIDY2FuUgJpc1IDaGFzUgJkbyICEAFIAFgAaAA",
+    "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CuYBL2dvdG8_dXJsPUNBRVNvQUVCeENKRjE4aTk5WGVBSDN0OE9UbVNzenVQYW10b25iWlpNODNSY3Q2SnVhbWFvdlNZc2pHNWxyWU1VdTh0TUM3Y2tCLVhaczFHSGNPRENETGtCaDcyQUZad0o5c2JtOS02THlHQjVkOTc2eGJtVElvMHQ2cjNUSXlRc19fenNjVXJnZVkzdVJMMjJJQmxhbkM0RXJadXNhdWZ3UGw4aVBPMzdfU013cGlOdkFkbUNmLThYSHJodE9NYlZScU9LNnJKdi1wbWR5d1VfTzM0cklZVGdWRk8SBBoCCAAa9wYSABoAIgAqADIGCAMSAnVzOgBCBAgBEABKAFoAcgB6AIJA0wYIABAAGAAgACopCgRkb2VzFaelAz4aAWEaA2FyZRoDY2FuGgJkbxoDaGFzGgJpcxoCb24qDgoHeW91dHViZRV-qc9AKj0KBWFsbG93FQAAAAAaBmFjY2VwdBoHYWxsb3dlZBoIYWxsb3dpbmcaBmFsbG93cxoDbGV0GgdzdXBwb3J0KiAKAmFpFWId8EAaB2Fpdm9pY2UaDGFpdm9pY2VvdmVycypCCgV2b2ljZRWW2r5AGgl2b2ljZW92ZXIaCnZvaWNlb3ZlcnMaBnZvaWNlcxoHYWl2b2ljZRoMYWl2b2ljZW92ZXJzKmoKBW92ZXJzFVjzhT8aBmFjdGluZxoGYWN0b3JzGgRvdmVyGgl2b2ljZW92ZXIaCnZvaWNlb3ZlcnMaDGFpdm9pY2VvdmVycxoKaXY7cDtvdmVycxoJdm9pY2VvdmVyGgp2b2ljZW92ZXJzMuYBL2dvdG8_dXJsPUNBRVNvQUVCeENKRjE4aTk5WGVBSDN0OE9UbVNzenVQYW10b25iWlpNODNSY3Q2SnVhbWFvdlNZc2pHNWxyWU1VdTh0TUM3Y2tCLVhaczFHSGNPRENETGtCaDcyQUZad0o5c2JtOS02THlHQjVkOTc2eGJtVElvMHQ2cjNUSXlRc19fenNjVXJnZVkzdVJMMjJJQmxhbkM0RXJadXNhdWZ3UGw4aVBPMzdfU013cGlOdkFkbUNmLThYSHJodE9NYlZScU9LNnJKdi1wbWR5d1VfTzM0cklZVGdWRk86QEhvdyB0byBDcmVhdGUgPGI-WW91VHViZSBBSSBWb2ljZW92ZXJzPC9iPiBXaXRob3V0IFJlY29yZGluZyAuLi5CswFXaXRoIGFuIDxiPkFJIHZvaWNlb3ZlcjwvYj4gbWFrZXIsIGNyZWF0b3JzIDxiPmNhbjwvYj4gdHVybiA8Yj5hPC9iPiBmaW5pc2hlZCBzY3JpcHQgaW50byBjbGVhciBzcG9rZW4gYXVkaW8sIHRlc3QgZGlmZmVyZW50IHZvaWNlcywgYW5kIGRvd25sb2FkIDxiPmE8L2I-IGZpbGUgdGhhdCBkcm9wcyZuYnNwOy4uLlICb25SA2FyZVIBYVIDY2FuUgJpc1IDaGFzUgJkbyICEAFIAFgAaAA",
+    "source": "PC Tech Magazine",
+    "read_more_link": "https://www.google.com/goto?url=CAES9AEBxCJF11stzrErml7cy_aD-0LYlx4vvkb_QyUWWNBa6vEJjwq0MIj1BUCF4vjM58xmvzg_my3AjVLOz5h1hl6s9B53OLwBcOkC3p6sqQgSrZc-dMMDWrQmVrSm0qreF2U7poBFp7-5iRN596RHNpgq-8NQf8qgy8OItRh2ySug42otL77LlMFiwXAMd_Dr7jrqOdqStWyfaA6HZzGEA3Jkya6quTHX2EnNUoJirbdBRYdG6Rdks5JTKkmDnKE7DJSIuWqYyEUN7wfOIa37w30C-0FAskwL-HWIpF2Mp_C26nUdAOaAxcGDf2NZk8j4iM8UYzRk&gsessionid=CiptGkU74ouyMumsWjRbn-IfhswXwDVwo9XbMj5SVsa_XjZY9iEyGA"
+   },
+   {
+    "position": 5,
+    "title": "Voiceover for YouTube Videos with Natural AI Voices",
+    "link": "https://www.google.com/goto?url=CAESegHEIkXXpGASA0dD5GDXGIKLuiAs8Tw4t73tOll13zLf8HyBV3onWskyfykYuIIniyg4izYQUTm1xh_Asa69xoWHIaQ9BGeNGvCHdLzGyGo6Pt6qIvk9BTQMDd8TY-8XVF4ArTRDvp3oD_Oe46MHf55Ovqi3dK0s-1gr",
+    "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=CAESegHEIkXX7Bk82qmpvMWXoOGF1PK-2hYFgIrg6MDlviXK4MWan63V8FX3xz33VblGVDPeMMrAJnGpcPnuD6JaBBWuEEVL_Z4WV8iFbj0RpF6Xf-6buavQ6DBrw-fGUElrA7koOu-yk6CvSFYonPBgkkRU-UIg8gWEahEO&ved=2ahUKEwjHlrTKgJOYAxWCmCsGHfETHfkQFnoECDoQAQ&uoh=1",
+    "displayed_link": "https://finevoice.ai › use-case › ai-voiceover-for-youtube...",
+    "favicon": "https://serpapi.com/searches/6afe615fd5fd74e66ef3eac5/images/FqVpol7FzY3JVMjbtT_-7nzYBPY3fagMpS5zPdfrflI.png",
+    "snippet": "Yes. You can use the same AI voice across videos, clone your own voice, or create a custom voice with Voice Design.",
+    "snippet_highlighted_words": [
+     "Yes"
+    ],
+    "rich_snippet": {
+     "top": {
+      "detected_extensions": {
+       "rating": 4.8,
+       "reviews": 2245
+      },
+      "extensions": [
+       "4.8(2,245)"
+      ]
+     }
+    },
+    "about_this_result": {
+     "source": {
+      "description": "Yes. You can use the same AI voice across videos, clone your own voice, or create a custom voice with Voice Design.",
+      "source_info_link": "https://www.google.com/goto?url=CAESegHEIkXXpGASA0dD5GDXGIKLuiAs8Tw4t73tOll13zLf8HyBV3onWskyfykYuIIniyg4izYQUTm1xh_Asa69xoWHIaQ9BGeNGvCHdLzGyGo6Pt6qIvk9BTQMDd8TY-8XVF4ArTRDvp3oD_Oe46MHf55Ovqi3dK0s-1gr",
+      "icon": "https://serpapi.com/searches/6afe615fd5fd74e66ef3eac5/images/FqVpol7FzY3JVMjbtT_-7haNdnxkBm0YAz7FiR7_PkcQv9UBzHCSFbyhl36gqUDz.png"
+     },
+     "languages": [
+      "en"
+     ],
+     "regions": [
+      "US"
+     ]
+    },
+    "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CrIBL2dvdG8_dXJsPUNBRVNlZ0hFSWtYWHBHQVNBMGRENUdEWEdJS0x1aUFzOFR3NHQ3M3RPbGwxM3pMZjhIeUJWM29uV3NreWZ5a1l1SUluaXlnNGl6WVFVVG0xeGhfQXNhNjl4b1dISWFROUJHZU5HdkNIZEx6R3lHbzZQdDZxSXZrOUJUUU1EZDhUWS04WFZGNEFyVFJEdnAzb0RfT2U0Nk1IZjU1T3ZxaTNkSzBzLTFnchIEGgIIABqRBhIAGgAiACoAMgYIAxICdXM6AEIECAEQAEoAWgByAHoAgkDtBQgAEAAYACAAKikKBGRvZXMVc2qXPxoBYRoDYXJlGgNjYW4aAmRvGgNoYXMaAmlzGgJvbioOCgd5b3V0dWJlFQjuyUAqPQoFYWxsb3cVAAAAABoGYWNjZXB0GgdhbGxvd2VkGghhbGxvd2luZxoGYWxsb3dzGgNsZXQaB3N1cHBvcnQqIAoCYWkVy6wDQRoHYWl2b2ljZRoMYWl2b2ljZW92ZXJzKkIKBXZvaWNlFbbq90AaCXZvaWNlb3ZlchoKdm9pY2VvdmVycxoGdm9pY2VzGgdhaXZvaWNlGgxhaXZvaWNlb3ZlcnMqagoFb3ZlcnMVAAAAABoGYWN0aW5nGgZhY3RvcnMaBG92ZXIaCXZvaWNlb3ZlchoKdm9pY2VvdmVycxoMYWl2b2ljZW92ZXJzGgppdjtwO292ZXJzGgl2b2ljZW92ZXIaCnZvaWNlb3ZlcnMysgEvZ290bz91cmw9Q0FFU2VnSEVJa1hYcEdBU0EwZEQ1R0RYR0lLTHVpQXM4VHc0dDczdE9sbDEzekxmOEh5QlYzb25Xc2t5ZnlrWXVJSW5peWc0aXpZUVVUbTF4aF9Bc2E2OXhvV0hJYVE5QkdlTkd2Q0hkTHpHeUdvNlB0NnFJdms5QlRRTURkOFRZLThYVkY0QXJUUkR2cDNvRF9PZTQ2TUhmNTVPdnFpM2RLMHMtMWdyOkg8Yj5Wb2ljZW92ZXI8L2I-IGZvciA8Yj5Zb3VUdWJlPC9iPiBWaWRlb3Mgd2l0aCBOYXR1cmFsIDxiPkFJPC9iPiBWb2ljZXNCejxiPlllczwvYj4uIFlvdSBjYW4gdXNlIHRoZSBzYW1lIEFJIHZvaWNlIGFjcm9zcyB2aWRlb3MsIGNsb25lIHlvdXIgb3duIHZvaWNlLCBvciBjcmVhdGUgYSBjdXN0b20gdm9pY2Ugd2l0aCBWb2ljZSBEZXNpZ24uUgJpc1IDY2FuUgFhUgNhcmVSA2hhc1ICb25SAmRvIgIQAUgAWABoAA",
+    "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CrIBL2dvdG8_dXJsPUNBRVNlZ0hFSWtYWHBHQVNBMGRENUdEWEdJS0x1aUFzOFR3NHQ3M3RPbGwxM3pMZjhIeUJWM29uV3NreWZ5a1l1SUluaXlnNGl6WVFVVG0xeGhfQXNhNjl4b1dISWFROUJHZU5HdkNIZEx6R3lHbzZQdDZxSXZrOUJUUU1EZDhUWS04WFZGNEFyVFJEdnAzb0RfT2U0Nk1IZjU1T3ZxaTNkSzBzLTFnchIEGgIIABqRBhIAGgAiACoAMgYIAxICdXM6AEIECAEQAEoAWgByAHoAgkDtBQgAEAAYACAAKikKBGRvZXMVc2qXPxoBYRoDYXJlGgNjYW4aAmRvGgNoYXMaAmlzGgJvbioOCgd5b3V0dWJlFQjuyUAqPQoFYWxsb3cVAAAAABoGYWNjZXB0GgdhbGxvd2VkGghhbGxvd2luZxoGYWxsb3dzGgNsZXQaB3N1cHBvcnQqIAoCYWkVy6wDQRoHYWl2b2ljZRoMYWl2b2ljZW92ZXJzKkIKBXZvaWNlFbbq90AaCXZvaWNlb3ZlchoKdm9pY2VvdmVycxoGdm9pY2VzGgdhaXZvaWNlGgxhaXZvaWNlb3ZlcnMqagoFb3ZlcnMVAAAAABoGYWN0aW5nGgZhY3RvcnMaBG92ZXIaCXZvaWNlb3ZlchoKdm9pY2VvdmVycxoMYWl2b2ljZW92ZXJzGgppdjtwO292ZXJzGgl2b2ljZW92ZXIaCnZvaWNlb3ZlcnMysgEvZ290bz91cmw9Q0FFU2VnSEVJa1hYcEdBU0EwZEQ1R0RYR0lLTHVpQXM4VHc0dDczdE9sbDEzekxmOEh5QlYzb25Xc2t5ZnlrWXVJSW5peWc0aXpZUVVUbTF4aF9Bc2E2OXhvV0hJYVE5QkdlTkd2Q0hkTHpHeUdvNlB0NnFJdms5QlRRTURkOFRZLThYVkY0QXJUUkR2cDNvRF9PZTQ2TUhmNTVPdnFpM2RLMHMtMWdyOkg8Yj5Wb2ljZW92ZXI8L2I-IGZvciA8Yj5Zb3VUdWJlPC9iPiBWaWRlb3Mgd2l0aCBOYXR1cmFsIDxiPkFJPC9iPiBWb2ljZXNCejxiPlllczwvYj4uIFlvdSBjYW4gdXNlIHRoZSBzYW1lIEFJIHZvaWNlIGFjcm9zcyB2aWRlb3MsIGNsb25lIHlvdXIgb3duIHZvaWNlLCBvciBjcmVhdGUgYSBjdXN0b20gdm9pY2Ugd2l0aCBWb2ljZSBEZXNpZ24uUgJpc1IDY2FuUgFhUgNhcmVSA2hhc1ICb25SAmRvIgIQAUgAWABoAA",
+    "source": "FineVoice AI"
+   },
+   {
+    "position": 6,
+    "title": "Can AI Voiceover Videos Be Monetized On YouTube? - AI Mode",
+    "link": "https://www.google.com/goto?url=CAESfwHEIkXXZt6YKx8WeaGP1PvbfOHMLAhRcoc_h4O-tmDMeCK6EVYUojm5kwPXoJyFJKKXfJTNTiTnMF6xgE3RFtYifuxlIGZHHbs8krfZvg6NofXo0kgkWSaiBaZaqhpzYqXSCacdwulKZ9gSW1QujCm1I17UI9r9eVLuUaspTYk",
+    "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=CAESfwHEIkXXOvQqU3Kxw5O2-ELK0jm4936ZbXZwG50tegF3sZ5LkQ1L94ZWpa2-mVDZ04KW9uumKKJrcyZ_ynUWvVgn0pa5-YuWt1ldQw_MqU2xqhTqVRjhtRy7NMXZB9GKnjp5XkRHsMmeX986DVgamX73WgUOvmVHG5GN8b8Os-g&ved=2ahUKEwjHlrTKgJOYAxWCmCsGHfETHfkQFnoECDsQAQ&uoh=1",
+    "displayed_link": "https://aimode.co › AI Blog › AI Writing",
+    "date": "Jun 24, 2024",
+    "snippet": "Yes, you can monetize your videos featuring AI voices on YouTube. The platform now allows creators to use AI-generated voices,",
+    "snippet_highlighted_words": [
+     "Yes, you can monetize your videos featuring AI voices on YouTube"
+    ],
+    "about_this_result": {
+     "source": {
+      "description": "Yes, you can monetize your videos featuring AI voices on YouTube. The platform now allows creators to use AI-generated voices",
+      "source_info_link": "https://www.google.com/goto?url=CAESfwHEIkXXZt6YKx8WeaGP1PvbfOHMLAhRcoc_h4O-tmDMeCK6EVYUojm5kwPXoJyFJKKXfJTNTiTnMF6xgE3RFtYifuxlIGZHHbs8krfZvg6NofXo0kgkWSaiBaZaqhpzYqXSCacdwulKZ9gSW1QujCm1I17UI9r9eVLuUaspTYk"
+     },
+     "languages": [
+      "en"
+     ],
+     "regions": [
+      "US"
+     ]
+    },
+    "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CrkBL2dvdG8_dXJsPUNBRVNmd0hFSWtYWFp0NllLeDhXZWFHUDFQdmJmT0hNTEFoUmNvY19oNE8tdG1ETWVDSzZFVllVb2ptNWt3UFhvSnlGSktLWGZKVE5UaVRuTUY2eGdFM1JGdFlpZnV4bElHWkhIYnM4a3JmWnZnNk5vZlhvMGtna1dTYWlCYVphcWhwellxWFNDYWNkd3VsS1o5Z1NXMVF1akNtMUkxN1VJOXI5ZVZMdVVhc3BUWWsSBBoCCAAapAYSABoAIgAqADIGCAMSAnVzOgBCBAgBEABKAFoAcgB6AIJAgAYIABAAGAAgACopCgRkb2VzFQAAAAAaAWEaA2FyZRoDY2FuGgJkbxoDaGFzGgJpcxoCb24qDgoHeW91dHViZRVmetRAKj0KBWFsbG93FR1fgz4aBmFjY2VwdBoHYWxsb3dlZBoIYWxsb3dpbmcaBmFsbG93cxoDbGV0GgdzdXBwb3J0KiAKAmFpFV105UAaB2Fpdm9pY2UaDGFpdm9pY2VvdmVycypCCgV2b2ljZRU4GqZAGgl2b2ljZW92ZXIaCnZvaWNlb3ZlcnMaBnZvaWNlcxoHYWl2b2ljZRoMYWl2b2ljZW92ZXJzKmoKBW92ZXJzFQAAAAAaBmFjdGluZxoGYWN0b3JzGgRvdmVyGgl2b2ljZW92ZXIaCnZvaWNlb3ZlcnMaDGFpdm9pY2VvdmVycxoKaXY7cDtvdmVycxoJdm9pY2VvdmVyGgp2b2ljZW92ZXJzMrkBL2dvdG8_dXJsPUNBRVNmd0hFSWtYWFp0NllLeDhXZWFHUDFQdmJmT0hNTEFoUmNvY19oNE8tdG1ETWVDSzZFVllVb2ptNWt3UFhvSnlGSktLWGZKVE5UaVRuTUY2eGdFM1JGdFlpZnV4bElHWkhIYnM4a3JmWnZnNk5vZlhvMGtna1dTYWlCYVphcWhwellxWFNDYWNkd3VsS1o5Z1NXMVF1akNtMUkxN1VJOXI5ZVZMdVVhc3BUWWs6SDxiPkNhbiBBSSBWb2ljZW92ZXI8L2I-IFZpZGVvcyBCZSBNb25ldGl6ZWQgPGI-T24gWW91VHViZTwvYj4_IC0gQUkgTW9kZUKFATxiPlllcywgeW91IGNhbiBtb25ldGl6ZSB5b3VyIHZpZGVvcyBmZWF0dXJpbmcgQUkgdm9pY2VzIG9uIFlvdVR1YmU8L2I-LiBUaGUgcGxhdGZvcm0gbm93IGFsbG93cyBjcmVhdG9ycyB0byB1c2UgQUktZ2VuZXJhdGVkIHZvaWNlcyxSAm9uUgNhcmVSAWFSA2NhblIDaGFzUgJpc1ICZG8iAhABSABYAGgA",
+    "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CrkBL2dvdG8_dXJsPUNBRVNmd0hFSWtYWFp0NllLeDhXZWFHUDFQdmJmT0hNTEFoUmNvY19oNE8tdG1ETWVDSzZFVllVb2ptNWt3UFhvSnlGSktLWGZKVE5UaVRuTUY2eGdFM1JGdFlpZnV4bElHWkhIYnM4a3JmWnZnNk5vZlhvMGtna1dTYWlCYVphcWhwellxWFNDYWNkd3VsS1o5Z1NXMVF1akNtMUkxN1VJOXI5ZVZMdVVhc3BUWWsSBBoCCAAapAYSABoAIgAqADIGCAMSAnVzOgBCBAgBEABKAFoAcgB6AIJAgAYIABAAGAAgACopCgRkb2VzFQAAAAAaAWEaA2FyZRoDY2FuGgJkbxoDaGFzGgJpcxoCb24qDgoHeW91dHViZRVmetRAKj0KBWFsbG93FR1fgz4aBmFjY2VwdBoHYWxsb3dlZBoIYWxsb3dpbmcaBmFsbG93cxoDbGV0GgdzdXBwb3J0KiAKAmFpFV105UAaB2Fpdm9pY2UaDGFpdm9pY2VvdmVycypCCgV2b2ljZRU4GqZAGgl2b2ljZW92ZXIaCnZvaWNlb3ZlcnMaBnZvaWNlcxoHYWl2b2ljZRoMYWl2b2ljZW92ZXJzKmoKBW92ZXJzFQAAAAAaBmFjdGluZxoGYWN0b3JzGgRvdmVyGgl2b2ljZW92ZXIaCnZvaWNlb3ZlcnMaDGFpdm9pY2VvdmVycxoKaXY7cDtvdmVycxoJdm9pY2VvdmVyGgp2b2ljZW92ZXJzMrkBL2dvdG8_dXJsPUNBRVNmd0hFSWtYWFp0NllLeDhXZWFHUDFQdmJmT0hNTEFoUmNvY19oNE8tdG1ETWVDSzZFVllVb2ptNWt3UFhvSnlGSktLWGZKVE5UaVRuTUY2eGdFM1JGdFlpZnV4bElHWkhIYnM4a3JmWnZnNk5vZlhvMGtna1dTYWlCYVphcWhwellxWFNDYWNkd3VsS1o5Z1NXMVF1akNtMUkxN1VJOXI5ZVZMdVVhc3BUWWs6SDxiPkNhbiBBSSBWb2ljZW92ZXI8L2I-IFZpZGVvcyBCZSBNb25ldGl6ZWQgPGI-T24gWW91VHViZTwvYj4_IC0gQUkgTW9kZUKFATxiPlllcywgeW91IGNhbiBtb25ldGl6ZSB5b3VyIHZpZGVvcyBmZWF0dXJpbmcgQUkgdm9pY2VzIG9uIFlvdVR1YmU8L2I-LiBUaGUgcGxhdGZvcm0gbm93IGFsbG93cyBjcmVhdG9ycyB0byB1c2UgQUktZ2VuZXJhdGVkIHZvaWNlcyxSAm9uUgNhcmVSAWFSA2NhblIDaGFzUgJpc1ICZG8iAhABSABYAGgA",
+    "source": "aimode.co"
+   },
+   {
+    "position": 7,
+    "title": "Best AI Voices for YouTube Videos (and How to Use Them)",
+    "link": "https://www.google.com/goto?url=CAESfwHEIkXXckG5re5zBttnKV81SIVNQ-M0OuVKvLvti_JE2UnmD2zXcHRfei4gOs73D66b22wwV6mLLbCAYvYqXZew6vWdv2Kj1FF_pyXogxYmLo3V0QoZDgrBc3HpHmx-q4h_tyKcVEyvbwaY9T4GLmPKo9qWGS7O-7unlzyrKQU",
+    "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=CAESfwHEIkXXaOoqQP-eGcGO6XaUU3mftXgLqqGkHF2fVVj3OTLrfHQVDF2JTMkyOJLrIQlqMQYnBGwK4vWLxQH3MN5DI__BzZS9zCc58vgsGD72jbN8pTWnD2GlgSV3Upz7SjS6T-OFMLr-X71NRNud3mjcn5zMuJM8YFoq14uygOA&ved=2ahUKEwjHlrTKgJOYAxWCmCsGHfETHfkQFnoECD8QAQ&uoh=1",
+    "displayed_link": "https://speakbreez.com › Blog",
+    "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAYAAAByDd-UAAABGElEQVR4Ae2WgQbCQBjHBwgCe4FATxAgBhIJB3qEEIj2ADF6giB6ggCIYMgAGBQIwfUOA_y786F9s5tuu4rsz8_B7Oe-3X3fvPFy-lV-K2yFAIaKUBGBVvERIb28MntnQgBXvJdM0WskBCCRS5ICwfyFIX4toS4TCrncAG-gGNF6f6As0loIwIchXgB0J1pauUthK4xgyOHEpf0Z7byQ2FYYA1Sy9Zaz2ZFICzVUXi3mJbYVSvbNghwkK0DPJakr4YjhWshLKlbAYsMpSmnnrKSZrTCEIcczPzR6TdLmh6YDQ5SEnVBDhnUuflTz4sdNWtu1rLWJFVGSzEXzjvFepKLjajwJhayYEuGnBrCv5Tl67T9NK_w_4RM6BWc6XXGWyQAAAABJRU5ErkJggg.png",
+    "date": "Jun 22, 2026",
+    "snippet": "No, not for the voice itself. YouTube targets mass-produced, low-effort content, so real scripts with AI narration are fine. Standard or neural ...",
+    "snippet_highlighted_words": [
+     "YouTube targets mass-produced, low-effort content"
+    ],
+    "about_this_result": {
+     "source": {
+      "description": "No, not for the voice itself. YouTube targets mass-produced, low-effort content, so real scripts with AI narration are fine. Standard or neural ...",
+      "source_info_link": "https://www.google.com/goto?url=CAESfwHEIkXXckG5re5zBttnKV81SIVNQ-M0OuVKvLvti_JE2UnmD2zXcHRfei4gOs73D66b22wwV6mLLbCAYvYqXZew6vWdv2Kj1FF_pyXogxYmLo3V0QoZDgrBc3HpHmx-q4h_tyKcVEyvbwaY9T4GLmPKo9qWGS7O-7unlzyrKQU",
+      "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAYAAAByDd-UAAABGElEQVR4Ae2WgQbCQBjHBwgCe4FATxAgBhIJB3qEEIj2ADF6giB6ggCIYMgAGBQIwfUOA_y786F9s5tuu4rsz8_B7Oe-3X3fvPFy-lV-K2yFAIaKUBGBVvERIb28MntnQgBXvJdM0WskBCCRS5ICwfyFIX4toS4TCrncAG-gGNF6f6As0loIwIchXgB0J1pauUthK4xgyOHEpf0Z7byQ2FYYA1Sy9Zaz2ZFICzVUXi3mJbYVSvbNghwkK0DPJakr4YjhWshLKlbAYsMpSmnnrKSZrTCEIcczPzR6TdLmh6YDQ5SEnVBDhnUuflTz4sdNWtu1rLWJFVGSzEXzjvFepKLjajwJhayYEuGnBrCv5Tl67T9NK_w_4RM6BWc6XXGWyQAAAABJRU5ErkJggg.png"
+     },
+     "languages": [
+      "en"
+     ],
+     "regions": [
+      "US"
+     ]
+    },
+    "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CrkBL2dvdG8_dXJsPUNBRVNmd0hFSWtYWGNrRzVyZTV6QnR0bktWODFTSVZOUS1NME91Vkt2THZ0aV9KRTJVbm1EMnpYY0hSZmVpNGdPczczRDY2YjIyd3dWNm1MTGJDQVl2WXFYWmV3NnZXZHYyS2oxRkZfcHlYb2d4WW1MbzNWMFFvWkRnckJjM0hwSG14LXE0aF90eUtjVkV5dmJ3YVk5VDRHTG1QS285cVdHUzdPLTd1bmx6eXJLUVUSBBoCCAAauwYSABoAIgAqADIGCAMSAnVzOgBCBAgBEABKAFoAcgB6AIJAlwYIABAAGAAgACopCgRkb2VzFYbFuD8aAWEaA2FyZRoDY2FuGgJkbxoDaGFzGgJpcxoCb24qDgoHeW91dHViZRV6Wb1AKj0KBWFsbG93FQAAAAAaBmFjY2VwdBoHYWxsb3dlZBoIYWxsb3dpbmcaBmFsbG93cxoDbGV0GgdzdXBwb3J0KiAKAmFpFROR50AaB2Fpdm9pY2UaDGFpdm9pY2VvdmVycypCCgV2b2ljZRVLStZAGgl2b2ljZW92ZXIaCnZvaWNlb3ZlcnMaBnZvaWNlcxoHYWl2b2ljZRoMYWl2b2ljZW92ZXJzKmoKBW92ZXJzFekXjz8aBmFjdGluZxoGYWN0b3JzGgRvdmVyGgl2b2ljZW92ZXIaCnZvaWNlb3ZlcnMaDGFpdm9pY2VvdmVycxoKaXY7cDtvdmVycxoJdm9pY2VvdmVyGgp2b2ljZW92ZXJzMrkBL2dvdG8_dXJsPUNBRVNmd0hFSWtYWGNrRzVyZTV6QnR0bktWODFTSVZOUS1NME91Vkt2THZ0aV9KRTJVbm1EMnpYY0hSZmVpNGdPczczRDY2YjIyd3dWNm1MTGJDQVl2WXFYWmV3NnZXZHYyS2oxRkZfcHlYb2d4WW1MbzNWMFFvWkRnckJjM0hwSG14LXE0aF90eUtjVkV5dmJ3YVk5VDRHTG1QS285cVdHUzdPLTd1bmx6eXJLUVU6RUJlc3QgPGI-QUkgVm9pY2VzPC9iPiBmb3IgPGI-WW91VHViZTwvYj4gVmlkZW9zIChhbmQgSG93IHRvIFVzZSBUaGVtKUKfAU5vLCBub3QgZm9yIHRoZSB2b2ljZSBpdHNlbGYuIDxiPllvdVR1YmUgdGFyZ2V0cyBtYXNzLXByb2R1Y2VkLCBsb3ctZWZmb3J0IGNvbnRlbnQ8L2I-LCBzbyByZWFsIHNjcmlwdHMgd2l0aCBBSSBuYXJyYXRpb24gYXJlIGZpbmUuIFN0YW5kYXJkIG9yIG5ldXJhbCZuYnNwOy4uLlICZG9SA2NhblIBYVIDYXJlUgNoYXNSAmlzUgJvbiICEAFIAFgAaAA",
+    "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CrkBL2dvdG8_dXJsPUNBRVNmd0hFSWtYWGNrRzVyZTV6QnR0bktWODFTSVZOUS1NME91Vkt2THZ0aV9KRTJVbm1EMnpYY0hSZmVpNGdPczczRDY2YjIyd3dWNm1MTGJDQVl2WXFYWmV3NnZXZHYyS2oxRkZfcHlYb2d4WW1MbzNWMFFvWkRnckJjM0hwSG14LXE0aF90eUtjVkV5dmJ3YVk5VDRHTG1QS285cVdHUzdPLTd1bmx6eXJLUVUSBBoCCAAauwYSABoAIgAqADIGCAMSAnVzOgBCBAgBEABKAFoAcgB6AIJAlwYIABAAGAAgACopCgRkb2VzFYbFuD8aAWEaA2FyZRoDY2FuGgJkbxoDaGFzGgJpcxoCb24qDgoHeW91dHViZRV6Wb1AKj0KBWFsbG93FQAAAAAaBmFjY2VwdBoHYWxsb3dlZBoIYWxsb3dpbmcaBmFsbG93cxoDbGV0GgdzdXBwb3J0KiAKAmFpFROR50AaB2Fpdm9pY2UaDGFpdm9pY2VvdmVycypCCgV2b2ljZRVLStZAGgl2b2ljZW92ZXIaCnZvaWNlb3ZlcnMaBnZvaWNlcxoHYWl2b2ljZRoMYWl2b2ljZW92ZXJzKmoKBW92ZXJzFekXjz8aBmFjdGluZxoGYWN0b3JzGgRvdmVyGgl2b2ljZW92ZXIaCnZvaWNlb3ZlcnMaDGFpdm9pY2VvdmVycxoKaXY7cDtvdmVycxoJdm9pY2VvdmVyGgp2b2ljZW92ZXJzMrkBL2dvdG8_dXJsPUNBRVNmd0hFSWtYWGNrRzVyZTV6QnR0bktWODFTSVZOUS1NME91Vkt2THZ0aV9KRTJVbm1EMnpYY0hSZmVpNGdPczczRDY2YjIyd3dWNm1MTGJDQVl2WXFYWmV3NnZXZHYyS2oxRkZfcHlYb2d4WW1MbzNWMFFvWkRnckJjM0hwSG14LXE0aF90eUtjVkV5dmJ3YVk5VDRHTG1QS285cVdHUzdPLTd1bmx6eXJLUVU6RUJlc3QgPGI-QUkgVm9pY2VzPC9iPiBmb3IgPGI-WW91VHViZTwvYj4gVmlkZW9zIChhbmQgSG93IHRvIFVzZSBUaGVtKUKfAU5vLCBub3QgZm9yIHRoZSB2b2ljZSBpdHNlbGYuIDxiPllvdVR1YmUgdGFyZ2V0cyBtYXNzLXByb2R1Y2VkLCBsb3ctZWZmb3J0IGNvbnRlbnQ8L2I-LCBzbyByZWFsIHNjcmlwdHMgd2l0aCBBSSBuYXJyYXRpb24gYXJlIGZpbmUuIFN0YW5kYXJkIG9yIG5ldXJhbCZuYnNwOy4uLlICZG9SA2NhblIBYVIDYXJlUgNoYXNSAmlzUgJvbiICEAFIAFgAaAA",
+    "source": "SpeakBreez",
+    "read_more_link": "https://www.google.com/goto?url=CAESzwEBxCJF1zBi57Q8Y21F_Bpju_LrKrU2xQN8QhXwoEDFVBk7BpQYzoGHp-MtbQFXWXZ2wUD7cX6973a-YdvLy91EADGaOC9MbWxpYnyZyGqJjEf_1wozLYv9m6Sn9-wUkRTAeUFels9wP7btpaQNQ85mry-LugPGIGPYRTLnx5rbcphyV-bjWHZcO6oCB42fzfApwFd1tdQ8zp3kyxzQkeBFmmWgpHNsJyLMO2svCSdQx47zEgvHSw_11ZHfRZSRh4ctpQBtoUkduSOnBu8jeLc&gsessionid=CiptGkU74ouyMumsWjRbn-IfhswXwDVwo9XbMj5SVsa_XjZY9iEyGA"
+   },
+   {
+    "position": 8,
+    "title": "Hi all, can the ai voice be legally used for YouTube? Thank ...",
+    "link": "https://www.google.com/goto?url=CAEShAEBxCJF17wUkbDJE3iiNsW_Pv9Qsgig4yXsYuYKvr0xiRjZ0MFBP9B4xUYwS7-mju-uyaPZ34-h0lW_lx4lvUisKFLyB-lpObnpcLSbGZTkFq9RIWk1Bml55csJSk4uDHSwpF0GCup33wz-ftT40y54giAW6_BCfQE0mmJ2MB5GEQ5kjfI",
+    "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=CAEShAEBxCJF14AnYU0QaBlI10lYby1_-cRGeAdgHzGcxLmYKnGaWDRNyWpHMQRQxq-G7iYFgCUcom3W_fJVcZ9pGyzh6Eq7gBw_poguOuXfrumjOfwyANYgdL3cloPx7LAq4Tktyd0T5rCLR57mHlxe65GU2M6now_O0i0aW48RTmQivn0Sk60&ved=2ahUKEwjHlrTKgJOYAxWCmCsGHfETHfkQFnoECD0QAQ&uoh=1",
+    "displayed_link": "2 comments",
+    "date": "1 year ago",
+    "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAXVBMVEVHcEwHZv8HaP8IZ_8IZ_8IZv8IaP8IZ_8HZv8Haf8IZ_8IaP8IZ_8AXv8AV_8AYv-SqP_P1__m6__e5f9wlP____-tvP9jiv82c_8IZ_8Iaf-fsf________8AW_-wrobhAAAAH3RSTlMAM4bC6v1h7v8Z3UL_______7_________wRiFwenBhp_Z0gAAAOhJREFUeAFtk0UWwzAMBWWHFHOZe_9bBn9Nr7Mdg5AiQjZt17WNFFTTDxwZ-kKNigvUmJw2XGF0dByx1jlnPTPDjiYqDofj8XQ4L9bsL6vozpedq13_3eJk4G-XXPIac8zBHUs5EIl48Q4Tws3ziiAZ5f7j3Vq7O5b0iOGE1Z0cRxpqS3mwSbbU4VHndukW8GwHiQ_BzUO2KceIw7MIqJBHyIZk_WwKSv6KcD_frlsqt_P5joBELJ-3iNZD8YDC_82zz1pWS5U1u5bmmY1JLdMQmVoaOIxmIdVYDXWUxVAD8Xp_FvnN1mEG0f0e5ixC4ikAAAAASUVORK5CYII.png",
+    "snippet": "Hi all, can the ai voice be legally used for YouTube? Thank you",
+    "about_this_result": {
+     "source": {
+      "description": "YouTube allows AI-generated voice, but won't monetize videos with synthetic voice narration lacking meaningful human input.",
+      "source_info_link": "https://www.google.com/goto?url=CAEShAEBxCJF17wUkbDJE3iiNsW_Pv9Qsgig4yXsYuYKvr0xiRjZ0MFBP9B4xUYwS7-mju-uyaPZ34-h0lW_lx4lvUisKFLyB-lpObnpcLSbGZTkFq9RIWk1Bml55csJSk4uDHSwpF0GCup33wz-ftT40y54giAW6_BCfQE0mmJ2MB5GEQ5kjfI",
+      "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAXVBMVEVHcEwHZv8HaP8IZ_8IZ_8IZv8IaP8IZ_8HZv8Haf8IZ_8IaP8IZ_8AXv8AV_8AYv-SqP_P1__m6__e5f9wlP____-tvP9jiv82c_8IZ_8Iaf-fsf________8AW_-wrobhAAAAH3RSTlMAM4bC6v1h7v8Z3UL_______7_________wRiFwenBhp_Z0gAAAOhJREFUeAFtk0UWwzAMBWWHFHOZe_9bBn9Nr7Mdg5AiQjZt17WNFFTTDxwZ-kKNigvUmJw2XGF0dByx1jlnPTPDjiYqDofj8XQ4L9bsL6vozpedq13_3eJk4G-XXPIac8zBHUs5EIl48Q4Tws3ziiAZ5f7j3Vq7O5b0iOGE1Z0cRxpqS3mwSbbU4VHndukW8GwHiQ_BzUO2KceIw7MIqJBHyIZk_WwKSv6KcD_frlsqt_P5joBELJ-3iNZD8YDC_82zz1pWS5U1u5bmmY1JLdMQmVoaOIxmIdVYDXWUxVAD8Xp_FvnN1mEG0f0e5ixC4ikAAAAASUVORK5CYII.png"
+     },
+     "languages": [
+      "en"
+     ],
+     "regions": [
+      "US"
+     ]
+    },
+    "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CsEBL2dvdG8_dXJsPUNBRVNoQUVCeENKRjE3d1VrYkRKRTNpaU5zV19QdjlRc2dpZzR5WHNZdVlLdnIweGlSalowTUZCUDlCNHhVWXdTNy1tanUtdXlhUFozNC1oMGxXX2x4NGx2VWlzS0ZMeUItbHBPYm5wY0xTYkdaVGtGcTlSSVdrMUJtbDU1Y3NKU2s0dURIU3dwRjBHQ3VwMzN3ei1mdFQ0MHk1NGdpQVc2X0JDZlFFMG1tSjJNQjVHRVE1a2pmSRIEGgIIABq5BhIAGgAiACoAMgYIAxICdXM6AEIECAEQAEoAWgByAHoAgkCVBggAEAAYACAAKikKBGRvZXMV3wb7PxoBYRoDYXJlGgNjYW4aAmRvGgNoYXMaAmlzGgJvbioOCgd5b3V0dWJlFTMCUkAqPQoFYWxsb3cVAAAAABoGYWNjZXB0GgdhbGxvd2VkGghhbGxvd2luZxoGYWxsb3dzGgNsZXQaB3N1cHBvcnQqIAoCYWkVWnQKQRoHYWl2b2ljZRoMYWl2b2ljZW92ZXJzKkIKBXZvaWNlFXPgqEAaCXZvaWNlb3ZlchoKdm9pY2VvdmVycxoGdm9pY2VzGgdhaXZvaWNlGgxhaXZvaWNlb3ZlcnMqagoFb3ZlcnMVAAAAABoGYWN0aW5nGgZhY3RvcnMaBG92ZXIaCXZvaWNlb3ZlchoKdm9pY2VvdmVycxoMYWl2b2ljZW92ZXJzGgppdjtwO292ZXJzGgl2b2ljZW92ZXIaCnZvaWNlb3ZlcnMywQEvZ290bz91cmw9Q0FFU2hBRUJ4Q0pGMTd3VWtiREpFM2lpTnNXX1B2OVFzZ2lnNHlYc1l1WUt2cjB4aVJqWjBNRkJQOUI0eFVZd1M3LW1qdS11eWFQWjM0LWgwbFdfbHg0bHZVaXNLRkx5Qi1scE9ibnBjTFNiR1pUa0ZxOVJJV2sxQm1sNTVjc0pTazR1REhTd3BGMEdDdXAzM3d6LWZ0VDQweTU0Z2lBVzZfQkNmUUUwbW1KMk1CNUdFUTVramZJOlRIaSBhbGwsIDxiPmNhbjwvYj4gdGhlIDxiPmFpIHZvaWNlPC9iPiBiZSBsZWdhbGx5IHVzZWQgZm9yIDxiPllvdVR1YmU8L2I-PyBUaGFuayB5b3VChgE8Yj5Zb3VUdWJlIGFsbG93cyBBSS1nZW5lcmF0ZWQgdm9pY2U8L2I-LCBidXQgd29uJiMzOTt0IG1vbmV0aXplIHZpZGVvcyB3aXRoIHN5bnRoZXRpYyB2b2ljZSBuYXJyYXRpb24gbGFja2luZyBtZWFuaW5nZnVsIGh1bWFuIGlucHV0LlIDaGFzUgNjYW5SAWFSA2FyZVICb25SAmlzUgJkbyICEAFIAFgAaAA",
+    "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CsEBL2dvdG8_dXJsPUNBRVNoQUVCeENKRjE3d1VrYkRKRTNpaU5zV19QdjlRc2dpZzR5WHNZdVlLdnIweGlSalowTUZCUDlCNHhVWXdTNy1tanUtdXlhUFozNC1oMGxXX2x4NGx2VWlzS0ZMeUItbHBPYm5wY0xTYkdaVGtGcTlSSVdrMUJtbDU1Y3NKU2s0dURIU3dwRjBHQ3VwMzN3ei1mdFQ0MHk1NGdpQVc2X0JDZlFFMG1tSjJNQjVHRVE1a2pmSRIEGgIIABq5BhIAGgAiACoAMgYIAxICdXM6AEIECAEQAEoAWgByAHoAgkCVBggAEAAYACAAKikKBGRvZXMV3wb7PxoBYRoDYXJlGgNjYW4aAmRvGgNoYXMaAmlzGgJvbioOCgd5b3V0dWJlFTMCUkAqPQoFYWxsb3cVAAAAABoGYWNjZXB0GgdhbGxvd2VkGghhbGxvd2luZxoGYWxsb3dzGgNsZXQaB3N1cHBvcnQqIAoCYWkVWnQKQRoHYWl2b2ljZRoMYWl2b2ljZW92ZXJzKkIKBXZvaWNlFXPgqEAaCXZvaWNlb3ZlchoKdm9pY2VvdmVycxoGdm9pY2VzGgdhaXZvaWNlGgxhaXZvaWNlb3ZlcnMqagoFb3ZlcnMVAAAAABoGYWN0aW5nGgZhY3RvcnMaBG92ZXIaCXZvaWNlb3ZlchoKdm9pY2VvdmVycxoMYWl2b2ljZW92ZXJzGgppdjtwO292ZXJzGgl2b2ljZW92ZXIaCnZvaWNlb3ZlcnMywQEvZ290bz91cmw9Q0FFU2hBRUJ4Q0pGMTd3VWtiREpFM2lpTnNXX1B2OVFzZ2lnNHlYc1l1WUt2cjB4aVJqWjBNRkJQOUI0eFVZd1M3LW1qdS11eWFQWjM0LWgwbFdfbHg0bHZVaXNLRkx5Qi1scE9ibnBjTFNiR1pUa0ZxOVJJV2sxQm1sNTVjc0pTazR1REhTd3BGMEdDdXAzM3d6LWZ0VDQweTU0Z2lBVzZfQkNmUUUwbW1KMk1CNUdFUTVramZJOlRIaSBhbGwsIDxiPmNhbjwvYj4gdGhlIDxiPmFpIHZvaWNlPC9iPiBiZSBsZWdhbGx5IHVzZWQgZm9yIDxiPllvdVR1YmU8L2I-PyBUaGFuayB5b3VChgE8Yj5Zb3VUdWJlIGFsbG93cyBBSS1nZW5lcmF0ZWQgdm9pY2U8L2I-LCBidXQgd29uJiMzOTt0IG1vbmV0aXplIHZpZGVvcyB3aXRoIHN5bnRoZXRpYyB2b2ljZSBuYXJyYXRpb24gbGFja2luZyBtZWFuaW5nZnVsIGh1bWFuIGlucHV0LlIDaGFzUgNjYW5SAWFSA2FyZVICb25SAmlzUgJkbyICEAFIAFgAaAA",
+    "source": "Facebook · YouTube Creators"
+   }
+  ],
+  "perspectives": [
+   {
+    "author": "r/NewTubers",
+    "source": "Reddit",
+    "extensions": [
+     "10+ comments "
+    ],
+    "title": "Planning to use AI voiceovers and AI-generated scenes for my YouTube documentaries. Could this affect future monetization?",
+    "link": "https://www.google.com/goto?url=CAESnwEBxCJF10rcN_taappoV_8tHxHoYnWg4Svkqt6hCN-njY9uQ4BTMkHwx_pHP0NnPt1fHwU6G_vbLjJkcM0xGUUlmB8DQp3LD8aLk8LJLuBzBAPDMYXpdQJdfOcDvTPMTnxop-BKrj0kaz7e8E3ShSU8ywtpMEIIQnqR_IZmiKeMyGGjT5X8X6JdpUVlNo8FsHW-VKLXI8cMi-IfrbaUKDM&gsessionid=CiptGkU74ouyMumsWjRbn-IfhswXwDVwo9XbMj5SVsa_XjZY9iEyGA",
+    "date": "4 days ago"
+   },
+   {
+    "author": "r/aitubers",
+    "source": "Reddit",
+    "extensions": [
+     "20+ comments "
+    ],
+    "title": "I tried to make AI voice sound 100% human for YouTube videos - can you tell the difference?",
+    "link": "https://www.google.com/goto?url=CAESnQEBxCJF16IAUz5E2glnrXL0_DNRIHQOfNhtaLA3U_AjwQ2LUjejC9qEfHJAyOC-MkeqY34A07TsstvHXZxZDQFHUxY7OL5GMxQxzy3wo_LMQcaf3BzhB4PvJYJDn5TTuCsiA6Yn_N8r6Ui0EHHixsTe1eVpjvG0Wl_-LKr_Q6ZqZ0mUJ253RdWXnF3etPRTPHBuWTROmyVNFOCIwlgM&gsessionid=CiptGkU74ouyMumsWjRbn-IfhswXwDVwo9XbMj5SVsa_XjZY9iEyGA",
+    "date": "5 days ago"
+   },
+   {
+    "author": "r/youtube",
+    "source": "Reddit",
+    "extensions": [
+     "30+ comments "
+    ],
+    "title": "Do you watch videos with AI voiceovers? Does it matter if it's a clone of the creator's real voice?",
+    "link": "https://www.google.com/goto?url=CAESngEBxCJF15JJrTxp8siRndtxvRITwj3cO4UubOL9qEheowrmsqXUQqlqPOP3rD7S8ztu5lZHVDv6YQSqaHkRWIrnOk34y8IVyoWFUYfA5GL5oWlspI_qgBa9oHII53UlwcT1qh68fL1VCDOAG_QRBTQpg7iTZI6m2MODNi7p7vd3LcpTPuw3pLHFx7dDrx-GUZ7ozkdIdFHNfJH0pvftcA&gsessionid=CiptGkU74ouyMumsWjRbn-IfhswXwDVwo9XbMj5SVsa_XjZY9iEyGA",
+    "date": "3 weeks ago"
+   },
+   {
+    "author": "TechnicalYogi",
+    "source": "Facebook",
+    "duration": "4:15",
+    "extensions": [
+     "40+ reactions "
+    ],
+    "thumbnails": [
+     "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSAgZR2tr6NBevWC8A1vfUoFwy2vgBYSLsjzn8HpvJaw2lLtHHErpBOXAFrqvpAkjdSnOmSrFd-l4gmmhkn-dCsbt-uX9qP6hlMywm8VQ6JCMFFnng&s"
+    ],
+    "title": "Technical Yogi. . Can AI Voice YouTube Channels Be Monetized in 2026? | YouTube AI Voice Monetization Rules Explained",
+    "link": "https://www.google.com/goto?url=CAESzgEBxCJF16slICEmLyW5HQ-rpbir7Nz9x9lXet74jA9Me7dHVHibLoFFlxWz8et71EUS2bTJfb7GaM_-udt0Qo5NnJ7Zc-IbNbd8DXjCzakYs7bVQgutnXG6aFcy7fmcAGzVs6OxXGX5Cn19AfeGv632Y8Zz1TiIMSStRJEvtdC17THvVUxgwgEomv4uSzW75evZgHMAJ4sD3Iha20aFccnliA5KGu4FyRYWGanHn4gfyG5mQtmVerS7ZfWEVS9VGqs_hUAU8gclfwIVnpL0Jg&gsessionid=CiptGkU74ouyMumsWjRbn-IfhswXwDVwo9XbMj5SVsa_XjZY9iEyGA",
+    "date": "3 weeks ago"
+   }
+  ],
+  "related_searches": [
+   {
+    "block_position": 1,
+    "query": "Does youtube allow ai voice overs reddit",
+    "link": "https://www.google.com/search?sca_esv=8497185c4cc8e04b&gl=us&hl=en&sxsrf=AKL5yDhS1uqkyLkyt_Z0aCTzPeUT7rUDkg:1795055967612&q=Does+youtube+allow+ai+voice+overs+reddit&sa=X&ved=2ahUKEwjHlrTKgJOYAxWCmCsGHfETHfkQ1QJ6BAg4EAE",
+    "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=United+States&q=Does+youtube+allow+ai+voice+overs+reddit"
+   },
+   {
+    "block_position": 1,
+    "query": "Does youtube allow ai voice overs ios",
+    "link": "https://www.google.com/search?sca_esv=8497185c4cc8e04b&gl=us&hl=en&sxsrf=AKL5yDhS1uqkyLkyt_Z0aCTzPeUT7rUDkg:1795055967612&q=Does+youtube+allow+ai+voice+overs+ios&sa=X&ved=2ahUKEwjHlrTKgJOYAxWCmCsGHfETHfkQ1QJ6BAg5EAE",
+    "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=United+States&q=Does+youtube+allow+ai+voice+overs+ios"
+   }
+  ],
+  "pagination": {
+   "current": 1,
+   "next": "https://www.google.com/search?q=Does+YouTube+allow+AI+voice+overs?&sca_esv=8497185c4cc8e04b&gl=us&hl=en&sxsrf=AKL5yDhS1uqkyLkyt_Z0aCTzPeUT7rUDkg:1795055967612&ei=X2H-aofrJIKxruEP8af0yA8&start=10&sa=N&sstk=AYl2yk_IvCdmErcD02IdKHT4bT6DGKn8LUukRZveOFHef-gWFIEccWsiiGy1pwx7EGgJkwoYL01M8GWjCpwn1SDkGlO5FUn5C9OQIA&ved=2ahUKEwjHlrTKgJOYAxWCmCsGHfETHfkQ8NMDegQINhAM",
+   "other_pages": {
+    "2": "https://www.google.com/search?q=Does+YouTube+allow+AI+voice+overs?&sca_esv=8497185c4cc8e04b&gl=us&hl=en&sxsrf=AKL5yDhS1uqkyLkyt_Z0aCTzPeUT7rUDkg:1795055967612&ei=X2H-aofrJIKxruEP8af0yA8&start=10&sa=N&sstk=AYl2yk_IvCdmErcD02IdKHT4bT6DGKn8LUukRZveOFHef-gWFIEccWsiiGy1pwx7EGgJkwoYL01M8GWjCpwn1SDkGlO5FUn5C9OQIA&ved=2ahUKEwjHlrTKgJOYAxWCmCsGHfETHfkQ8tMDegQINhAE",
+    "3": "https://www.google.com/search?q=Does+YouTube+allow+AI+voice+overs?&sca_esv=8497185c4cc8e04b&gl=us&hl=en&sxsrf=AKL5yDhS1uqkyLkyt_Z0aCTzPeUT7rUDkg:1795055967612&ei=X2H-aofrJIKxruEP8af0yA8&start=20&sa=N&sstk=AYl2yk_IvCdmErcD02IdKHT4bT6DGKn8LUukRZveOFHef-gWFIEccWsiiGy1pwx7EGgJkwoYL01M8GWjCpwn1SDkGlO5FUn5C9OQIA&ved=2ahUKEwjHlrTKgJOYAxWCmCsGHfETHfkQ8tMDegQINhAG",
+    "4": "https://www.google.com/search?q=Does+YouTube+allow+AI+voice+overs?&sca_esv=8497185c4cc8e04b&gl=us&hl=en&sxsrf=AKL5yDhS1uqkyLkyt_Z0aCTzPeUT7rUDkg:1795055967612&ei=X2H-aofrJIKxruEP8af0yA8&start=30&sa=N&sstk=AYl2yk_IvCdmErcD02IdKHT4bT6DGKn8LUukRZveOFHef-gWFIEccWsiiGy1pwx7EGgJkwoYL01M8GWjCpwn1SDkGlO5FUn5C9OQIA&ved=2ahUKEwjHlrTKgJOYAxWCmCsGHfETHfkQ8tMDegQINhAI",
+    "5": "https://www.google.com/search?q=Does+YouTube+allow+AI+voice+overs?&sca_esv=8497185c4cc8e04b&gl=us&hl=en&sxsrf=AKL5yDhS1uqkyLkyt_Z0aCTzPeUT7rUDkg:1795055967612&ei=X2H-aofrJIKxruEP8af0yA8&start=40&sa=N&sstk=AYl2yk_IvCdmErcD02IdKHT4bT6DGKn8LUukRZveOFHef-gWFIEccWsiiGy1pwx7EGgJkwoYL01M8GWjCpwn1SDkGlO5FUn5C9OQIA&ved=2ahUKEwjHlrTKgJOYAxWCmCsGHfETHfkQ8tMDegQINhAK"
+   }
+  },
+  "serpapi_pagination": {
+   "current": 1,
+   "next_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=United+States&q=Does+YouTube+allow+AI+voice+overs%3F&start=10",
+   "next": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=United+States&q=Does+YouTube+allow+AI+voice+overs%3F&start=10",
+   "other_pages": {
+    "2": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=United+States&q=Does+YouTube+allow+AI+voice+overs%3F&start=10",
+    "3": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=United+States&q=Does+YouTube+allow+AI+voice+overs%3F&start=20",
+    "4": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=United+States&q=Does+YouTube+allow+AI+voice+overs%3F&start=30",
+    "5": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=United+States&q=Does+YouTube+allow+AI+voice+overs%3F&start=40"
+   }
+  }
+ }
+}

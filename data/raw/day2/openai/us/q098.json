@@ -1,0 +1,278 @@
+{
+ "meta": {
+  "run_id": "day2",
+  "question_id": "q098",
+  "engine": "openai",
+  "market": "us",
+  "question": "how to clone my voice for video",
+  "checked_at": "2026-11-19T02:43:28+00:00",
+  "prompt": "how to clone my voice for video",
+  "location_setting": "user_location.country=US, tool_choice=required",
+  "model": "gpt-5-mini-2025-08-07"
+ },
+ "normalised": {
+  "location_setting": "user_location.country=US, tool_choice=required",
+  "model": "gpt-5-mini-2025-08-07",
+  "answer_text": "(Searching for up-to-date tool/docs and legal guidance — pulled current vendor & regulator pages to cite.)\n\nShort guide — how to clone your voice for a video (safe, practical steps)\n\n1) Pick a voice‑cloning service or tool\n- Popular, actively used services: ElevenLabs (Instant vs Professional cloning), Descript Overdub, Resemble.ai, etc. These platforms let you create a synthetic model of your voice and export TTS audio for use in video. ([elevenlabs.io](https://elevenlabs.io/docs/eleven-creative/voices/voice-cloning?utm_source=openai))\n\n2) Decide quality vs speed and required training audio\n- Quick demos/instant clones can work from very short samples (seconds–a few minutes) but produce lower fidelity. Professional/fine‑tuned models require many more minutes (typical guidance: 30 minutes+ for highest realism; some vendors say 30 min–3 hours). If you want broadcast‑quality, aim for 30–120+ minutes of varied speech. ([elevenlabs.io](https://elevenlabs.io/blog/instant-vs-professional-voice-cloning?utm_source=openai))\n\n3) Record good training audio\n- Use a quiet room, a decent USB/XLR mic, record WAV (44.1–48 kHz, 16/24 bit), mono. Read varied sentences (different emotions, speeds, pausing patterns) and keep consistent mic distance and tone across recordings. Remove background noise and avoid heavy processing before uploading. Vendors publish recording tips—follow the one for the tool you choose. ([descript.com](https://www.descript.com/blog/article/ai-voice-generator-tips?utm_source=openai))\n\n4) Create the clone in the tool\n- Upload or record the samples per the service’s workflow, follow identity/consent verification steps, and train the voice model. Many services have an “instant” mode for quick testing and a “professional” mode for higher quality. Keep your original recordings — they may be needed to retrain or verify later. ([elevenlabs.io](https://elevenlabs.io/docs/eleven-creative/voices/voice-cloning/?utm_source=openai))\n\n5) Generate speech and edit for your video\n- Type or paste your script, generate the audio, then refine (pronunciation, pacing, emphasis). Export WAV/MP3 and import into your video editor. Align waveforms, adjust timing, and if necessary, perform ADR (record small natural breaths or syllables and mix them in) and apply light EQ / de‑esser / limiter to match on‑camera audio. Descript and other editors let you do much of this inside the same app. ([portfolio-tools.s3.eu-west-2.amazonaws.com](https://portfolio-tools.s3.eu-west-2.amazonaws.com/wp-content/uploads/2024/09/23122743/Finished-guidebook.pdf?utm_source=openai))\n\n6) Quality checks and lip‑sync\n- If the clip must match visible lip movement, you’ll likely need fine manual timing or a lip‑sync tool; for full-face video, consider re-recording the actor (ADR) or using specialized visual lip‑sync software. For voice‑over (no visible speaker), timing the audio track is often sufficient.\n\n7) Legal & ethical rules (must‑read)\n- Never clone someone else’s voice without their explicit informed consent. Platforms enforce consent/verification; regulators and consumer agencies are investigating harms from voice cloning and recommend transparency and safeguards. Consider labeling synthetic audio, retaining consent records, and checking platform/content policies before publication. The FTC and national agencies have guidance and ongoing work on voice‑cloning harms and detection. ([elevenlabs.io](https://elevenlabs.io/blog/instant-vs-professional-voice-cloning?utm_source=openai))\n\nQuick practical checklist to get started\n- Choose: ElevenLabs, Descript, Resemble.ai (or local/offline open‑source if you prefer). ([elevenlabs.io](https://elevenlabs.io/docs/eleven-creative/voices/voice-cloning?utm_source=openai))\n- Record: 30+ minutes for high quality (or 1–2 minutes to prototype). WAV, mono, quiet room. ([elevenlabs.io](https://elevenlabs.io/blog/instant-vs-professional-voice-cloning?utm_source=openai))\n- Upload & verify: follow vendor consent/identity steps.\n- Generate: produce line(s) and test in your video editor.\n- Label/disclose: add a note in the video description or metadata if the voice is synthetic or not the on‑screen person.\n\nIf you want, I can:\n- Recommend 2–3 specific services for your exact needs (budget, fidelity, on‑screen vs VO).\n- Give a short recording script (10–30 minutes worth) and mic/equipment recommendations.\n- Walk through step‑by‑step for a chosen tool (e.g., exactly how to make an Overdub in Descript or an ElevenLabs PVC).\n\nWhich would you like next? And is this for your own voice or someone else’s?",
+  "citations": [
+   {
+    "url": "https://elevenlabs.io/docs/eleven-creative/voices/voice-cloning?utm_source=openai",
+    "title": "Voice Cloning overview | ElevenLabs Documentation",
+    "domain": "elevenlabs.io"
+   },
+   {
+    "url": "https://elevenlabs.io/blog/instant-vs-professional-voice-cloning?utm_source=openai",
+    "title": "What's the difference between Instant vs. Professional Voice Cloning?",
+    "domain": "elevenlabs.io"
+   },
+   {
+    "url": "https://www.descript.com/blog/article/ai-voice-generator-tips?utm_source=openai",
+    "title": "Overdub Speech Synthesis Tips for Better Output",
+    "domain": "descript.com"
+   },
+   {
+    "url": "https://elevenlabs.io/docs/eleven-creative/voices/voice-cloning/?utm_source=openai",
+    "title": "Voice Cloning overview | ElevenLabs Documentation",
+    "domain": "elevenlabs.io"
+   },
+   {
+    "url": "https://portfolio-tools.s3.eu-west-2.amazonaws.com/wp-content/uploads/2024/09/23122743/Finished-guidebook.pdf?utm_source=openai",
+    "title": "1ST STEP CREATE A NEW PROJECT AND UPLOAD THE VIDEO YOU WANT TO EDIT. WHETHER IT’S A SHORT PROMOTIONAL CLIP OR A LENGTHY INTERVIEW, THE POSSIBILITIES ARE ENDLESS—THERE ARE NO LIMITS.",
+    "domain": "portfolio-tools.s3.eu-west-2.amazonaws.com"
+   }
+  ],
+  "web_search_used": true
+ },
+ "score": {
+  "mentioned": false,
+  "cited": false,
+  "google_position": null,
+  "first_mention_rank": null,
+  "competitors": [
+   "Descript",
+   "ElevenLabs"
+  ],
+  "competitors_in_order": [
+   "ElevenLabs",
+   "Descript"
+  ],
+  "competitor_domains": [
+   "Descript",
+   "ElevenLabs"
+  ],
+  "cited_domains": [
+   "descript.com",
+   "elevenlabs.io",
+   "portfolio-tools.s3.eu-west-2.amazonaws.com"
+  ],
+  "answer_box_present": false,
+  "answer_box_domain": null,
+  "aio_present": false,
+  "aio_source_domains": [],
+  "score": 0
+ },
+ "response": {
+  "id": "resp_07ec246f99efa0a1006afe6251d7f487d0899f90170af10124",
+  "object": "response",
+  "created_at": 1795056209,
+  "status": "completed",
+  "access_programs": null,
+  "background": false,
+  "billing": {
+   "payer": "developer"
+  },
+  "completed_at": 1795056244,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "image": {
+   "context_compression": "disabled"
+  },
+  "incomplete_details": null,
+  "input_transformations": [],
+  "instructions": null,
+  "max_output_tokens": null,
+  "max_tool_calls": null,
+  "model": "gpt-5-mini-2025-08-07",
+  "moderation": null,
+  "output": [
+   {
+    "id": "rs_07ec246f99efa0a1006afe625284fc87d09a0304f0c1e4b283",
+    "type": "reasoning",
+    "content": [],
+    "encrypted_content": "gAAAAABq_mJ1KFB6yKCLY8jyNEYlp0Kc9Xp9VcesI1vDkEsqJ_gpf_Fn8O1nnIOhW9pU_A9_yBRLHaG1BKlwpPq8C9IU-Et4nabKbcUyYuqCTxv6V3OMQx_Yqq7BfoKyuE5akiuPWjEKB_bBTZ9nKhD9WvU0kU3vYB6NS0gPjmFC8sU1v5SWUX9dtoDMCc2c9n9qOfPlmYsfr8CKnasNUJzon88yuyqFif88JzvBigYZgTB4bPgI5l-OhZM9ulIzXu8_X-qFJsHN9YITsyDN1vNDO2GeifE8id9yUP0WUpQjeO7wTYMkfMGFgL5hAeTDytOwAfZdy41duIOXA1lEaQugW__tEX7LP6vRU7MQhfp9wQ47qGdQ72dpHFC-kYlrJNpYK7MHfdmWDd2yeyXjHHCVCTDxO7CIV1J4hRjcJpRjrlKKUdPscLJzfczdHoQjbZko_6wkre9pgAJuF8z5zjJW0s4QeLHFlUh3pWbTfL2-e92FpXtSVV8uzPuyv5e_lMaBVl7VY5QK4vt5xoVcAF77gGtesFyNLdcoEm0IYUjtKBcDRp1zf4Sl0d2KCIcQ_gcaED-kRVA_GyraqKa3GCrKqc2MomLoja4ynYjYEx2I5I12VvRma1ZpfXkCInLwfuZz1rVC4xVRm9U2blqkvqGymwmQWX7ythPCXJGKbDZbcsw-pj_iw2BVVXIunRUa5V4JJIkZuNcXUz5YTHTcRMqyR-ZxNdcR0eOdcfFCJeYwBSM4BqVqqg56_4vdJfCk46NNMEPUUW8UFBzyU3oDihYdWbujwSdgWmlmDMTB-wOYukQ9xkzDTKJ3GQITq88zZ_QvVG8xpEfUC9TUPmOSx-Bx4jHIbfafpv_zGxG6xMMcKY9Llqqo9sGKWia9eLjIJSzjUA9uMOE0vnMe33j4bFUWoiFfsZgakHGzkF5W1uW904lv5jQwc3aT-fbgbkW0Lr1T_letOf0kpnQMLGpLLJenmJ8rc-Trz_XfXk4DgFUBnzUqneod8vIUB2HnX-WB736TEH4XM55OvKVedB5u20_AEUH5fuIrLf_SFy6z99FziDvhP0Lbswferd0H_1K0j47H5M-4vEDtBR2zVM0eJPL_ulLEMal3ghi6Iv9qpHPBqTVC_zmWRKT52_d7DdVqhQnGoG7uKBTnhl9XQ8tRSc8eSQ54h7NzCRqdsXhW1T38DPiQFldkniDlpMN0XnrZLRKwI1QHqnm-tnTyXh1oo62rqnPciJHQuVPzC9vSzW6zuZ2PSOyygH_idHf-YGGHuoMkrecHeVyiBORJe0nI5w0B-JBrKhf1g0XTrRqYqqizbybRlvpAFqmzyVEXYpxb57ITvvJr48lWf36vcDD9jkiGHhJUYnRaQGy4iMRwUI9cefYOgdma31NaaM2xFnZbjql76-odkVaH0I6bbxzkc0bffdGQm0yrimFY4Hnt2AYTHlqfAXJbvITzJqY3qJLtIqiAN2TbwTp-yNKUNZFXwknRRZKDzZQF_E0oxbgGEDNaxU_UVpvqh58aeVP3hKs3SD7iV29VUvKljA6u-k_j91VZdJZKGeJPngBLwxiUEp5m7jm9AS1gjQ8lnnRV0K7NQmwToc3tGUe-kupeAL8INNXoPp-RetGapfgU2JvoYxE8CT9TjYppMbkeASY62yun-MPv29MG1-juS5QBgAyVsd6wGHVA5sCvQEU5AtoZnwNbF2fWJrwGOjaZQTCmrBiO7GcKS07o2_u9DJvXzIAvTqYC0Oqtl7KqRVxAtE65D9bmfqYWyuopZ-bkByo5lSjH85m69TONa6_YNp9D7QKBmfBM7dCwrIeYJ1MJFZgJr6hnO-B33V1nuWiKuGWtpGjo8pnQ1B5dtBq94Z4pnbp7A65bt39vG1gPJc4QrJlzSSAaoIYuz8bwa_wqMPrqBbmgVKvXgrKN9f7Z1vJmBjLmOyDgYMdAFLbBGFYQ1OvBg13g41nr3QCui6d2Njfa2bJLhVcOTC9zmVnzWdfanUI-txtw0LOPdcV59YnQRtyJHGbbSr-YpD6qYdZBxMjjTs8IluC_VEZv_uCbdpit7aqDRlJe_W_DgrBxWrmVEmAs5ZxtqDP2wzYoh4m30Fw35jIMeLIzJ35kf_kCFqM_A1D3sA8Ci5djEFl-DpIGww5NwgjYyySIQ-vtIzzSurXBWc09cIycJERQRSFGMMiUmhVxdwQBYcF5AVgq9kl99T4Z6fxSeMwUGFlUR8V8tTVBrxht4iAMJd_pq4QKk6BTADaG1glY6mnwpxc4qxr4Uo8dksF2huITn-FyUJlK-MQFYEE5Bjp9r5JdDNB2xeKeUPF5HLELGsSX_FvbvywOt914v7j5AG79WQC0vqhNizAAxC9XequmDcMeOF68Qh2jdDpS59VLHR5iRLDuhvUrO4GWW1YnOs1nWG-2z-ujSNKCZoh50RWyE2JuNidqSbf0jYL8WifYLoIujRWon7SpImHkmepC2OusyEgYARZSCnfmYGQLX7aLhuFD5ipiIB1DcQU4563_ScMaBJodEmcyPithzrOSVoLjInAutDiA5LoOqc1IaANpME9kf922PT2In1GpNSvuG0w2kK56oAJPzpwNavn3eGfEZIbTT4MOznUIWgMGheclSynmoSx4LQBfJL2pgznmIQp5JTllQIXMoq5Z20HGdTPDNV6Zd18mmImRWBpS6pUhoTqRBQ4hkcf2Gj8ByVAVZXgNd2p8fPnc8CdVjS-3xaUXlyLmJwfQjnGYb79anmUOpV2ysodutgFNtynI5L7w0V0ZXWZT_xjnSiVA_aEA0kReMqRY3M7dBzz5NeBONcV9bvbZE1G6XI48xu22hnyPOzqPa_Skpor_q420cCvA4LJOZVWiPFe5EqqKg4lyXuS6doupwKmYcEf_MlEi9xfTlFC0MyF6yMRrkdGtFwAIbRlee0cggcEERdY_GA1sPnBNXg5Sll70kZpGb4o0sJkaM8VYvwGTveR07eMKd1bvXR41u93dn2NHL_Z8dfSfWFXsniezvjQwDuDFCeAbTVBcDl24cRLJtugPb_qNOc3kUApTA3GFD-7go6VGEJbVsyXVWGWnNS5oD8igM9MQ7WKVz6CiqE7cVWHct6x6NLzBvfOYrpcbIQi3rg5rNxwf9HYVQu21fkh5Y7mB9tT1CoAnkj5nI0ZubJMVg1krEfoK5-eRlt402gAzN5fXGy_g8obJraOSE8CSwdWA0ujCalZQpizKUCUMD_xTrvklbZWB8zkGMtyR5QflI7e66Ol2geRjj_gDp8qd2ocCS_14VX1Vs0LkDUnyVqQSejVpKj6e_NdTMDBhQwbuGMgNS2fr3TA8HJ2cFBqas83dV_-ebx_KnbbBsLCz31AxVz2dC6kOSEgGrqUm8QUEgAe1-eSQPzkPqqoDDc6x8aBtNLDzG1XTJaf0AMU29MjJcjE88WurYkuKgh8HjQWQkK4O8QJylm4QW0z500jDWBOtDZ2RGRpjY3p6rOdbe5pFuQHiL-KCvYsUYewFJujqN5rWWCJshe7jcD6CQAt6_q5m8bsi4XxI4NA1eyJCCkh8937w2IMN6L75f0_iDDghD8ATtLOas_S8uFCDqL-3BGZIyOc_G7ihzgQRfKJoLkpsSFaiz8zkBRFvvehcuZopLalnyPJ5_9IFhBLJPnxFFc2MiukTFEz75mBHYuRgYQrxcA6o4QTFxspReQPDJyq_ooG6jyFMjboLNEFtCjCakPju-C_cnc74JzWdj-4tP5JF-b1xEVDzbrR2cfdeJ6i38PHTRofEgOivgmBnymzjBRzi5Eu31wdfcTTP_xjFsxgeEuKwlZMyKUwFuthBqZLXfJbBWspGdtuFjHcg0H1F2PgsenGeESjH4xxhJdVA0oGiHoFXchifNH3bxz6o5_-BLV62wvJNTGyPhC09PJyvKpzzs9aiBVFUR_9Q6gsEZFnU0DZdETbBVRfg4wNovG53KlIcYcfjgVruVH0_bnvs1VcSIAzZ9sTH--5Y_vLiuZ_ND1TtXJCdQ8zSm3thso8ki0v0dFQdnScmd7Dw7WQVLvK34jToFSXnt4wxeiZzbNRki-xfHTnBc63mW215EMn-M_DCnPcnBUCMnja01TV-SFq3Q0uHP35N3CvZs6paWMAVDHJkUvUYbui-5TB1bXiLpjhHdH6GI_aQQkmoVjB-anq4ILF2LvKwMK7AXmC7HA8mNKAlNgjaIIb653WNevCfXRFriTtI9ePXezCGwmcgexkJJp6JjNgD5Fzw9FnzNtJNqd0ghW6MPCxEkZ0CvWcBux10f4oX0gjHim3IDRRmZUtcnCwy3dC8Di_5Oktvsu-4WonuSAFlGaJgkRBN-a_r7GYpKG_ycXLO5jnvXD3eI4gGNdqrJvyeSo6WdFdmq6mR3xB7NE1-ICzXSZRCQ5oTr7v_na4IltQh9Xw7l0qyLCnRYl_NXlHsiKgvmj8HnGcse-l8d3HYTO6UrD_NosKcjOc5LyBVSiwkjvls99e540clG4JHCjjDlYCVgxjxzDYdrNhjtmPQcSyv7uoTahwf-XoqPH9mgbdsjCU0KVMRgm443NnoM3Ygy1Ru0KtyFpX8Z9fBIvC0QSLqGayxB5KLNhVvWwrcsbE_SO3tAzF5GZmyxyXjgZdsv3mPtaTYfUS1ShMXplYa2-ai7l8-gGjb6MVZD5IOjq0-1CefeUdCtk4ZPvNxMMHdQP0aXCidCOmiU9eBpfGWqO2eG0lhUQ27cIjqVHoqM_75LP45yNByoHCYgYkYGAesIo5hYw8a5xhknLHAvvUoyPvIEMAu6z9i8qtPtj6aCUevHYPS2wvW75fph2Q-WCILdDaVaT8BffnaniEuAIAhO56mzFmNJmyj8zk8-ccXuv8Um2MpzeuP-OtZkDSvwOjDUkaRb-PIoBcvcAG0jPK0aqeiKRIEqYxjOVNJSSwZ79ATEDaE69YlSLwG0YaH2dz1SvAgPFHZXg6ptWyapQrZpWI2u6lEV5daQjmvze02HLhgDSx9-XbxKgDDUn-Cdt7itROQk4TRSeioUZNACHAjJBX5-p98rYpDaWw3olIyGJt7No6-meO7Wt4rgwZ-SNWebzfSJEDp8Qp2WDqqjUp5ef76gNwc5eAjjWjhu8eqjBJKBmRulvdWos5RniORmq1YSsaas7NonV-T3hADSy1dVBgTLqHcloRipeN-ZBougfGaMRSpERqZ3nbFS6DMH8kJ6uDQ08wensrxasHE7RBSQcjfpQ4WkLhvdWZ-sHL0XTEOKXZg6NKBUtGaN1nEux1v85yPCPkcUh7BQ49ShvQ0r05KtOrblhJ-UikOsIf8gl0Rb3PIE5HAO0zKeecav_R7NCUXyLDgrHXR853L9RaztsD-ZFCOeKYiErFPP56Afq6nErdjdhcZMhmaotfs71mWoFpSmsvaZOfEb9vPwiowtBHcspcyJ-6JaUXtyeK1HA2q0jzzo60ETX8PK4rua12YYNtPWtoXJRCeH3Gb_i7ZlpFPbfGngDQ4PsKMPCJOW9vnInUnpChTxu9hlMSzdwocJEXoPyikWgRafStRKLRoSEH1pGDbew11fkK9lGk0mSZ9ocOjBl0xijG1fImYqoF9xWcaEzo_wNtyCXsNkhro3XLVBYZLw7WO8-4_jhiYqPE8KVIIR_2Fi1CQmb9TycrItQLNhY6S6DyPKIg2jncQCb6WFbHq8cBahkqJNSusAku12iCYkEvkbiEOC_HBeJ6wAwji5_ZeApI18Zw84GHZZ0eM3ZzUH31UGNRzUT0QmUTVCel1rQrJq9xQjC8D5SopjodpiEeA_bDHd7-i5OeinIJnPKzR1SFB559wXlF75klNhg2RC0nT4Imbjy53AwdsLJ0xR_ZuB3svBD2bc6XuJQHF65mEnnIVnyNhT7HV-uxbcvkvgCFOR4ky5ubNxVHpcj4zHs-hTJRuu7q_U21wfZ68XFL8jDJaGpejENaKoqhVMN1G81DoeCzUmG1PBDWffo9z4zavNLw5zHstgc8wB_fqFKx9UvWP0Ah0RokVxvYbmKA7RG5au5Dh2yNf_qUplqvhtt9ZoqMdz8EvhSghrtZa6_GX34bYn3OQn0J0Slw06fnuY4VNWjIBse7BWGoxJopEN8q11bEt3eQeNh6PXmqCuQZA_F0kfVVV6X9gowf8CZZWxHHQCA-dM7NnCNmSs2Bqi-0d1cQG4e4DKhYjNrxtqB6cWz0SSr65ifedYbYbrurY32KScufYV0e8Xemq7yp7PsOoEmOvMusQkg9cFPc-je2QU1K_1BlHVSxj-Oj3vngyZb25TcsLLS_-Zx4d_mL6VywJwtdLMEwQ2P7S9K_gctlKrqLKr0vu2T6PYb0wXaGlTO4XFawjNZQVQds1TZDnl2hz9i8Cip37154gAxwcOCrZRV3dCYfFw_e1o4H_wM2r8OUjEaOtbRti9ig7YwyH15IJXbjisoWebdoV4C761asbhYfqxGrvFETcixPgHsaJAgkEG5CpoUWbJwE8f3rCm7Tijtjt8yG5epUfhQ6gT959PSQzqnBgmUQ5lScJFQz90EaKooan66ertiY0SXtjndMpk6k8DETwFSpgkU9hRswxjSTO-9Mmn2U-9bO-6UE6IRGARAk4huV999Aw3a7Q-i1jid32TzMb0nHY9qaLwNk4MS66pjw8IQKhe-rv4GcbGx8RiO0Aa1tgM_2fxphYHIHCVFQOYBn22RgY0aFXsHEzNne0pV8Vfksq-sGSk1GVMOs-w0BESULANbU0bJ6JnF0aAIzfJPPowrf27q6UndebBGpHpEJMh3KbTjVykl5Awj5MMnU7yYh_n5WDE6UbZPc9WqCjhd2yJAN18Bs7Muy7EUfLB4R2FYBNxcG1A799E_42q71C5sBDQqkHgvzZ9RakvZb6baVruUHVQo52hI4UiJLFnCDWwDB3UVtbY8zU-Or3c8qr8GFb8SRXGdDewnAtd2urLAIlyp3o1VWhPa-pQ3IH0isQPYO0W8XWV5BtVUW9-gUmXmaDIeFZ3CP9rPk-BeY5G4CcWNYJBsGrpVuVaOI6GvgR0vWFIfokpSKSxVUbJMCt0yaFfgVI87IW_Gk0oI8wXPAP-V1pqUDxegRIFAGu5T_njvfvUb_P8K0zMFgV0_o-tWz76Q4bwvDJT-VAn8bkL55kn5426CJ68GRHulBmr-Ry9D6bp4fQVD-X3XrTsBieUzQs9rfedfibSF1RdQP7KP9I7qinpK_mt6d11o4O0eBTios-LXaDBl5T8f25ZfNYrIASWYqtxn7oMmk8y__LbkLbaCZth9amyIouQWxI_dJcd3_t7Vcl99BQ3q6ue4gyuZ-zenqfk-MrYodEQc5vynqhGbAPMqNQ3kRjQXypHEix-aA_kZIsEYq5qgtluIE1fisVDOM-3fDugP3yX-bssmr5HjfXLQxJfqKBMtp1kRTlbu2ri_98BhwOOpTzmjPru9JmfG7iMUq4VBZzbe7RbCCp0kXdrsgKyInrjyocCC0_ArKrZsohhX17cGBf1mbNyMZV8YdX_9XDrn5BQmoOpJvGSXCAwY2BALxUIEvJpgWkkJknG3KJpbkrpFouSq9w8obkn7GDw1a6gAH2zqpXTc9kS0cORH5jIiWUTOX7AHTSaEfc5O9Sq4bLWjCycv5ZWTOy9wilB6EAd1TpSMNTbXL9E5Kril7wUF7304dykAQhi8YW34OVZe_JJJJ-BipfwQAcv5Gs4qdkEWrTkdsH41lezMwiebl_pRIpRjpeDclp1JF-5i3mGpmBfpKJH8Tjja42D2vWP-PTuBVzNgjZhXTDbqPeTKI5PjdYMlb-Q4euxksi5qjlGcW1UEEMUZ8dzr3g50pk27g7d4pUiiJjhBgftU5peVSeXG0_ikHaHHTq0a-qI95CaSct3_gW-6Jr3I2Vq3N-U0nPGwb1XcBi-nxOgQgjCCt7inVG-orewik6HteHNDcwDz573p4hXQl17rP0LQboHg5zayWQln1nRLMHiSNfld_nn0M8obgc9HiReEvuDbNVU6vfmgMeao6umGk7sl4LqPmXLjCUt6paIULW_6UvJdzWepMMKEP5ShdMZn7c08ZPNVYnJLABYBgwyL45hYSKox6DP-yG4KCiCf2G4XMegnb8K3j3g8eDkEZFHtN3XJIdyuvKvOOv8_b_Nzf6BcvkaSxfwj55V2YBCXCJkvUF9GN-vPsbC7ZAkJ1Mu6FCbu2UgHxRjwGKbAXradFcljdRm4dfpelGg0l7Z_RL_wGuEqLoKBc2-YvZiOwarVtjeboN5CmKpdVkLIfdTmuLfxay4_V6H0gMX_XG3ZeWczahNULE-YANcIrLOyd4z2ASuBgI84IQQ8bx_yfhmZJJq5KRGqVdJt13T5P1NHdOib12sOz27AvKGNdlieRwzD94EfTymK6K7yaG0lWP5LJwrgGMtMhJHybdb2SpyOwbLwKA_cVpJDD9ahmMv72VXsTchIzST7SUY1P4mYuupodnWQxGY30buRBJAzhGND6YRuW1Q2J6mUkYNY6g2m7ePKRDnkMreDurDGWLbH2QaPrBbQA_bPURP8pp6WpAPI7igoQRdrpfKY_sFTzWInlAXj0GMU9B4DV0iJFWkHzhx0gRUvKNGaGmNtGBxMp124wjViE5q27HlETZuZplXytWXIRwQlijoonw3SNfc5_QE6Ouw3YntBcvUCl4kbf-NOEJAcPdnBEMjAbyj3XBTFonKRdK21PHRRhjbkUHDZcnwetwmhY-cSuiN0DtWXTwlCV-k24kf2rTiwF1RtDPLOnag8lZJgkQ210Q2XKTd-wexfNokLCEzROEYlDnMQjUtcFQ3qTwcnme767ZJp2c_21L9A151byozdzkRApavw4uZvR7KT1WwPhD5u9eX42a3ycSBEpzMAnWLDKm2u1_YvMNPYXoB6ETXPlXg6oTwjTO2ePgkCN3Vp9qpa_tlrYXLNAaOcshxIM4kM9MiE4W4WBSHH07z9vXlqrK1NH_D0iiKNZbDgnzUxdS4aiWoDSOJZ7WQhMbV9GMCB5y3vkMZleHEewTVge-wf-oenPmO5ANWyTeUhybRKlrH_QMYV67h3JOKcYRYc5f5Cczm7k2CqubhBTROq8LjZ1Q9DuLNvebHhi3rSRu77QCZQeP2WcHB-9q5G-O6m8OrhmlMETjUfq1DfFkuk3tgetri78_jjjmB0b8vvwx6RTH3olIzdVEYN_yfi2uDEVyY0rpjnE2RXSQl_1Xmat4LNzFsJ9DceWECtD6KrK4BtHtoWaR7seGXXQc3dqFwoLuRfVRaWRVrT7IwR464gr_P6qh7Pa1GsxDruILAXog1WECc0LiVNZskwPjUs9W05QBVoH_P4epPZqfY1e2A0uxdtl54WhWSG9a51dKiKEu-4pV1jyYewCrsGgxxReg-7PwaM9wtZylyaalzi7J6rBQ4DbLtmkRen5Kz_a6qfqm10up4sEqi7_7Dk33OSshdSwhDOKvrXQ9k1iLUphgew4-0XF9JA4uSRystX9F1XFVPhgiTmrPR5vgK4u0s51t_E4droEEY9Z9_XN0o9_I0t9U_QoiQ_QciptB8Wgl7mdsuUBtg1gTH6VLVvv5G0MuFXTedzOpuAtgX0JuDdrs_WWFVcvl1wglRrNSuGHoLrFAesjWtqjJJrDWmH7vern4FzaK9FcivYkhRw9z_UF21loEz6v87c8xy5BjEhigUxFfcpGc_ELQctTj3CZhR-dUwHwGSrTAxE9zBLLWsd5ZiHADxUFXdQmgEPl7yP3r-9Lu65S8W951NTfgmQd6Lq7h3pUwT6SIS7OqmCG5cQjy7eb32wDQ51OJNsQdmrt3c-O5D0_2aGDwRYJs9uKjIZn6EzTVBW_7p_nghjk9MMrt8e60SxrglKD59nhDXpc6eO0jHvVzu7bW4jQzdU41KtMRhRi7_VXgO26qvbwW0DZ0ST2igBwgar51jcs7VStzglvJGaKJG-n-iArcXbh81VzAbSnarKsvhzfWK3QbPLjEIHhKoCFqWoRL70i23RjR382357jgLeeM-e0BcNWXe7QmAet9cyHxUGpZ9n_zif2g8W89rUoKA2C_E_aCDMhRSyip4FEA-TzF_4WNszy19Y5x5sDkkbqooeH5LzeOMpu68Y6H4RSoXeUQRp4FpUMWRX3yjK0b3f_Qu1EbIWSrKp5S4RaYg7hp0aq33mONEAbkgTwe0BHppE94JNZBhGlVZ9CVo3_YCffzKAfnQaupO0X3HcJ6XCFXFXSmadyPAQBhjRX1KBPGPgE1gcqrELJ5lqP_WrbnSvX5u_u_BqVc28NV26px5TlB0BkMyZnjdMSGMw9w_khsjJu4i8JyzEsFuo56QInzKf-T1HLSYBKDi1lnZZg06WDCWMzegYu8fxOHmsuE0RjJVSPpiEVr_DOJsVPwfQSyzkcdOrEGAF2Vn5otviAMRYABTez_Fjg1Ps-YjAbW0yg7D4PamW4UKAqJOy9B1ieRSrY0X46-SBAuZe4iyyG8L8-gnT2hRW8WETy7LGdI2QAGwacNl-FBZjF2Tz-rnA3HC7ShONFErJl_9t5EUsQHhGYYMet99A5aqQS6RMHoh7_ewq9ZUdbUWhlAUj8fb2ax1NVTPi-HnSuUtcVQ6hkhgPUK7ooNMqsFiOIlMWivwesaB5T_4eV3k0DZXwOImr-K9lR1fYYuDVMYnRlFAMnRQNPINEoxc0h2XlR8hwxuG9PjgXSTrNtRIKo4V4F8ZDkSiGi6fg3rY2hGtPysHh8MEVNTtD8ii2FVdTCRBY0xO_UAl7d66NGG3bCl8lNy7pXMM3ZTY_xgM8vmJ5vvgJ9lT9-nZbgSVtFbuu0Q98h7EsXsebY17lIqXhMTZ_k1bZpD7Ks608mVz-iYuX6eUY6smjUITWDp3IIXwEwY2y7KRofjDmq35e1_Q1rwGGPMBpUp1hoSt3Y_cVSBiZlqikFXlwoKfhYVJuwVsiqiAg4kKaQs2zL_xeVn9916ulq3NyfBRFm2HYl3W9g-hvZImocQIIL8pV1epeMv5bbWb7T__5kpZOLsvtRRY09RRD5ckODWeftaoNfSnCRg4TJSrccRFgQe2sGBhWLdqMDM8jha1ZbCz7nmHHQ8Gsvm28MsQe-CDzVzNZyOpfEho-YKBiYvDj12Isa6SukG2fm7KPt3ZiQNHh8CUR2PfTktHcR4q3jPauWOpMVsm_D8IroMH5VbYKAtlvmwTfQL8Zl_k4NBf8_-aNlhFF48g1nhKmSdJ3GCDibNCk2jfA2FAw1vpJi_KLOXQ2GTghB97d1fCMqhI_aA_Q-fSi34m7iVUpMMhpRdRxGyMMNvfS1b54BHUci6MJLJ3tVAwFfY6aJgitUcnTxRysxjjflDFG1tTzD-Cb2yeWMLN3JycoBZmWF966BJ32ZKA-on4ngO-vV_u5A-iFGMI3vEzbO_Jra77ktjnmgxCgyqaLsQEN6h_0e2cSwe5fK3Micm_eQDRtmO5CGGijEyANuJ2y8iW0ULguMcCX8L_HXVlhaWchs5Ll7-vJjumvsOz0xr3K9WNmGQfDBP_Cp48JTELymrJKwFRriy9HSPd-99_ty_jSToVOSiI0CfmHjujze__be0L6MjIEDI81mrQzDF",
+    "summary": []
+   },
+   {
+    "id": "ws_07ec246f99efa0a1006afe625c8ec487d0bb41283439f577f8",
+    "type": "web_search_call",
+    "status": "completed",
+    "action": {
+     "type": "search",
+     "queries": [
+      "how to clone my voice for video guide",
+      "ElevenLabs voice cloning how many minutes required",
+      "Descript Overdub how to create overdub voice minutes required",
+      "legal issues deepfake voice consent FTC guidance synthetic audio"
+     ],
+     "query": "how to clone my voice for video guide"
+    }
+   },
+   {
+    "id": "rs_07ec246f99efa0a1006afe625ee2b887d0a0a9305d65c00d54",
+    "type": "reasoning",
+    "content": [],
+    "encrypted_content": "gAAAAABq_mJ1OmgC94qu-KrPMMLbhPun2z0xGZK7_3URLCWi0ckmFYCmm88rzr1iToUFYagmlpfuNLrIwyKvsvXkxKrAsHehD3OOCVO0ytQFXxpFoki_zSKc-niNva3eEXmlKg_TQALtcICm39qrvS5glUteBAlRI6xS2dDIfFKc0eA9SXZK2ZlLpI8jO30b1Qz9mGRvpbOYQDb5hQIv56VrYK8EgbBTclQrySsPrxeo0_30xHipJn1qUgcSTX06AR9oFCmRlaxFVB42uunmUq_e3uXi3C9yeal4ZeSHLvBbMRiz2hh_ZRVCrvCkPr8Almn9ghucVjHuBfpUWPp4Wv6nhP54XuQpgYaDqXHnyNz7u0uflQcNktY-zDZcN9Xxn6do7EX_n1oQNn4XHrkOqBGiIrkxT042z0tyXGk1TH0TsWHngvZlDwGwi1oajRWGqGTT11x3icVk1Xf24wuo89V3x8wQjlVxxHcEjLLEkbEX6RXjxZ-Jj87drXf1sSG84n4UvRX4j9kENipN8N3jEsaj3bQ-C6Lo3qblonJUQEfvCNuNIbPq-MMgNfMFAGoEFHYjJ9RBNm3dT9Ewbcz3lyoG1GxCPkhSPX18ePzRrYN5yxUp-9Vj6fY79vc78Fmb344rVFtreHYkkeDexvFHGtpBYjJhU0FqxOvSVi-fVJf4DhTFOlxGhynfjfcdqJAHJPdRl6s3GWsAYDSXRG-DDy8Y4_3I4PQOGyDxjYml_fNsAYJ2Ch8uSNHpwP-4FPjZiZYuON1kSLJPpPph4bJ-yXUPqfdaw2wamrHU52UDDeq351jk_LlfB17Jvzqyojilxv5991X3rkCaENNyi5VYIQSWg_OmfEMyV5okLMIa0oAEMKtXDAgjLtgg4gt1MboiOhRs_BXT2BcjQ-c6RlmtqJSwlw0GO5S-PQ3XUOX1tk4BeU4D3z5tT7HN3nuqXjbmslO_oe9re6FbYbVc3ETAN5fCYR0d0VPeb9DHmalqhDK4ohOdagzIfzq0ZY53CKW5G64wwv_3LdsxCnL74qBivT7jIu1AzXP__ag9QYRojq13xynRYSrphklLy03SkE8PrnJmNp17XAKTj_xV-EtA41lYOLL3I4YC7vKRSy6I5whOx9dy7opoqJJHqpoKITNY7-cLnTX16OtSXFn5TbJjWRY8gKTjPzO5dPMNBWjK7y6IJCn9_AK5aGRJQoxHRMrntowoVk8MwoStM4dQKJQzCvvUwLXxGV2slSVdoxJDGhcL6qcNauT5ym2ZCrK8hSZGEjwXtxnOM22Zw2H3Gi61vXz64uApuar_fKZSvGohdYkeTvAUfLUEfIkqzfHnYyJzlb5oVPKY_RY1frN512RqHT6fvOhZtwcVSl1t5LTkKd36HtQGUABpb-QBUK43jt0E6DJwH_M4UYxfL9yCnpS6Ivsgw2lDGRuPfxHwEPGw1qpz_EY6ptTgMPYoVUrFWo28-pzDovfbnYzqDr0pQoJ4ogUoCl6Th-XaOqje2DDbekimriSb9aOLJCC8WvaS85xFLiNYbT-1z0DRwtaAbxirVCbmQaT1BhcnRGLqVjUI6QcVNO5tvEtU5YUzZuOR652K_HRzuAPkNEC_0MF3bafC6YPBpRQPjaM4-GLkpeTWbXWfqFBjH5l62tTVywx1tM9-oQ5u4B9L9MGAVL-IT0jwvuFdMxFyGe3fKyoy224W2daJ5aBmupCvPw1jF3hw6-NknLI7UarD8CZs2-mohiKz0Th0cdvgt6qpInjOSU842N4Qcbw4ewhs56X9j2O53xmyrl-XHDHuBnHFqJ0L0Hl0pLzj5B_5LLgqsFxaWTOMr-IBNoLO8oWdbSZsjgR32vIY8s_J9wXu1ghRiJUUVRB1TghpKKaZeuD4zI0PXvI-5BBX1yjkz1i_aJuwMUIGb5F-V6SU8mlBMuWq8VL_LABTJsatPnUQxpW-1Lc8KCqOCimG93lsw394perN5VRIJ-HeCv_WmWxSl-q_YU2aCmrMLpXcGjC0eSFno_71dMnr8pYK5et3yuUF2UBfqgXyAIwsQ-OWkzTLbJQ81be59SsGlC6pkf4naFQf_TnaFIDuC946Xr8r18II-dOFHom-LPM7JDl8jvmOBntEKpdUEJEx5N-m--sTrdfAZzN2jSMhXq79QdFz_W9YIokRrY1y2TQaxbu4TeuOqg-VZ3AZvcKje-pQRV1uYA-ptPLUfQuufIKARWJuQ_KCxU4yZijY9qyHjhl9BUOLozKm5Rob7lmJcG0Bn80y6UxNlkFIGdToxcPeOyIY4LT3V5P5CN-tq1ICfhiX_cRk0Cjd22lT_ltWgdsyytW0n4EM_PU2exltg3xvCW9eM_x-Y9bp3btj2zpUXHmXLtrispfQjKBeSwzAzNnpERNzo81IBgdEcNKVjlzyt-0hfsdmdDPx1p8tEWeREGgdASbYI4l4N_RiNL9ThYjyqPwwBHddg1RsfULfqcBhN7wc0L-NMELNjdAmtgb6j9m117MBg70f1dbhZ1gR4MMyeBFsyO1uUMrIDZSHITOynKAVF8jsb4jOHqaM_4K2rhdpKFvMZkXRurKUi3orslLR-qwhydaxh6AD5RYCZK_pYY6S6yQGSiJowYMgWohAfwsCRo58sOt1OcEYbwCrdbROdI6sJpHyYDoVCnU9a_rF8KdDe5h-uNVVcXIM09lcMe3sxI8lIT6nA5nq0MG4XWUAsaCTLb5vhFm7aRqdp0Qhsdv7VCl_72E19d12EFSq7Y81G6t-NDoIdAo96up6MnLYCbqgEqvYzU-P46-5h9e1X68pk4Ou46pj6Uj6C3uIJi9_kYvvdg-Tc6PDfrlKxB5ecEzwSxTd1L0y59QiSo7CLcmUjQFk3_a_Q1SsmhvISXFJw06QF_ZvlvNzZoKbjxpybeccPBWhVJPGwTObSQpIQO0DnYS7UxtZaXQoqFQbGISpsEjMqLn_VdEbMcNKE5dvnWJ3Vvc_VudYiO55VVBlzLOolk5LzjTmB4sMCLEekwm2GJ6MstNxnAymUD-O2hXwH4NbdI3IkFK-hqnbNyVm0Zm09YUpCvK8oisMhIekbSzTAinYdCK_9oZCkOPWI0yzuVQ5QVwpXE1AKGYMXY7NC8P-nLHGmm9s7hvVWjP0eOoO3mM0yv8SPaLCAw1DbFFOrzL8Y_mdV_XwzPjuCZ3FDiahwOOn4YAOPTu7CFAP9TVztL2x0xxkkZ6SNUPlTS7r4E4XyJKNS9jcEE-5kPqSnpn4yusg6FiGR1slVv5wNrQA7PYmhyiyreArPHd34zUj7SSnw1DxS_MuI2e_UZP-s7Vr5wRw63NeY836G4ap41AJXwsjrZDKI3YOYwfLoYZTsrACpc-jbWW5Ddl1iMdl18HpRfQ9irns80dp8g-F7c2nnZwAkL86-DMgPvdld0kSrkcWYqd2B7ToOcH1Tiv3egoPR-0aTnc50w6Tft5L4W6XtwSzYCmDf0wpU5p9KqeVKmVS-0QLYlDAyGcoAa5qIhUNMtR9K-Y9p1Veq0qiOgj91-rMa_h1tpjosT8th-EOkFYgzd7EdL-GVa8LYtkH5mn2-UjVPEz0QMU5FmE-MKgpxfFV9b9aYXyE19lOhS_MiDhViyTNKe2Ll800uXsyA3hnjXptYHa82kO-oux_ntbtEt1HUn-MFsM80QoXZ-UYlj_HMzeICfhxOumJB9YTYYPMJ-Fg2pk-bApb9yw8SBA-mh_sVe6QYr2Q56V-Cp1UsJ5g6qyP_xNYG--PqFuHRjhxL9_58_B1xvwfSS-2FHE2fGvEOirNBW6Z3X1lH6Ebj1YMuRockNeqMMhLwfnVAc0Ll6e03pBr_Yw5d3RqmsBT1XwCvjPWMlpFGntfuaBoBLpe8oRivagwxjGc3Mb5HN47POrvoClHprVb_oBn92wvh2KcB3kZfEpG_g340AQ5yy-zjxfzDbVLWvrzKD7R6LKLtvojoqeOizgGWJx8hQ5sduqoS-_vAUjOl6gouSTS3YlZO55Ycsogr-u8z_wxFop-Lvj5mnfVW9W0dVtFQA6Fbkkn6d-BTBDtSPP-Y2p9pVfR2n34h054vDQ6iFQWcbga8XC3utCuPMrpTQFRDAlV_Mrlmq5cvpUXQ7A3v49nGRJneiL-ngrdgiF6uHAVvXFgBqTLKXyvrbFq9_vvIbPnWYgeIj_wCjQgwENYR83aWgt8k0iN6wkYQrisolpZAbRybLbsCvYSxopfb8O_VshJ2dQxxUD5pCZBsdUZ85GtNmHm_k1tnHbnZuuia7phNpHgT2MWHguuBaenekyksQDncaWYB1nrsAOQdEfmRckCmFP-V4gawU4lUasc4DpDMGee2lR1-TuR2jayVQbYjalZLNSeX4pPxr-fTqQHVqxG5WSML0qD0eimXlk0qMd4qHQFmZUtDyZsoTjfTu2PqdrwYjBDz9Gwhw2-OzSWa6W-Tu3CZavLIYQOtHWGOHGjNY_cA2JiyWHDyBpiV9oVGMrjWiXntCvGkEmQujySI3cTSdegW6ApJ6XY441S-O9pfVNtS_PO0iL4Exw-qGKU_rDFsHurrzbnLkz8fhrMUHec_z529_eNOSfMHxM0pGH7rezyplLX2fUqKdoxVmGJLJkCnhQucXI4PHJu36sD0pyqpvyDx8fgpDskD7IPJs2w190ONjPCfDn-4xFzPmvZ-yJqO4rXvhyhC2J6_c-Y-IKRqZnTqQNJJ5j0WyypxM5vMNcY6umsDg-Ki0gZ-zxjY4MmEWj-xVMUfUTMPk3SDTtOaKyPkCOKTdLaeCSAfDPa1TcI70RXIrwYLCmF24fW0-YOr5GdJFwAn65LTXFvRCDNH6UaVneoQ7qag-v1H0PlrDnOXa3BeVlPMMJ2aN_6R4MkVuQAezzveupTM2VXgZ31ufAb-cIADPqh93GBZMP860kfZlLX0YLNhj6qZh_iLfHhs3N7roJBOXYlLk5-mE9KpZjkP6-N0zBZKkzdY9xRW8OoZI3_VXQexnEACW6dbjI0O2WBWfeCQ0ZPkAYiJouoOKKOUeLwbRWzt5czXKRZzudUvbUnFh_4sl9d8EO1QjmNcyYOroj6te-Q19kmMKxQs6iQ8BGRTCFRfVLXqNEG_ov2tn_-4qBJEmZAeMlpQG97ytz701757Imv4Dbs6QQKCWzUNP5s0gfEL0a_MON8DsoWXpop3b8A1cUhTD26OY1WN1DDr2ndon2gQvhVddUSA93Yaoe9XOujzytcTcF48JAv-DGPRvJ8Y-_dd9wUI-M8kuQedBMLiWIdLc1axGw29cWFyC5Y-wse6Zj7u-dHnHLFhEGxJTHMMu_XSqH_bpJaab3RfuzQhGK6ZAizeI-DtbOuW3BYEX1NPZi2-aNKict8eQJzyKiJdHC4u4FuMLF4O0bbFEidpNoI5y1dcNDd4_peJDx794kdiCbPHgNg_la63aYkjJ-N1DSEkySqwNWYUPhMiurrCwh-4bkCwgId68kye8wK8pdx6N0WYLoiiwiULlZlyqRWdskNFmFbbBqvNp9hlUmvkU9NFblMzO6xITqkfctdAvbhz789uI3MxLhCvLMbTo7NNirMMhlyAKA-cw1GZEJES-1BHxuxVfC280xQ3IQ7MJf_L_RIax2zA9tGx9srAmqZKcc9Zt1TdiiWRFvpsVUnT72OjfuyBXPTf-foFFbTyBTDfXmZz14MdvBnnGdwEd7maXJazkYm1WDhIyEZxsmPa3GTuWWwMeRMsb1oWxshlH5cfFErPSCMuC2vplyTb8XKv0sJvLLbPkTnzWf6FXoTBGe-lRsROXLW4kt49w8L8HfgrDfQEopIf-61P6Xzb43y_PsCp4FdVD681k4O4o6wVYrgF6mLq-Yl3RzklKzqlo2UmaBCrH2yvT9TQuBe5zmBfRJuSktF3k-eW00zIevlDtA4X4jzzXp88X9gwBvHTrVslvwwvVQYkC9Bvam10DPcAyNo0N_l0khNnOIFig0plYv1uPSUCXQFcdJ-ja2etdyAUN_QoI-96qOssNY9tNHdzAQ5mE_6_GnLsIbBzn88bKK_5lC41GfJZGZOogZ4p2wvoJ0ZAqR3nEd9Iges5Vh38Yu2-kr1mpxn6ubH5tMmH73rbvkE8yCEiewYrOfqlmCSpHJUnY6X-P06taPUPxUo8xvN1nE7N0z9Ym48GQoorl09Qvn7XTg2pApjbxOd8Bv_w2STXwikD-K2JKQhDxzrnPsY7HdnQaWPFnf4dGUpuQ2_kXskG6jRNXzEUGCarXeOrTfTLJCZOXsnPLcwYK0hgSjY8FtmfnUNTbZ8OfL1rkoJBdHETyWFq72U5fDj6KfwC6SiIRo6djYcHUnXwG_idXlivyzd8rskWzjoW58GMq88HFd9QxTsQe0n-KusxuhqcSYKyEQ3hg5ezW3mBKE_jTJB1vcwSdVcp4vSkOa7Z4nufuHnxVZI35BEOPqLAMZiAMPKbt6x4-uYf2iytGvbVhjMrRw8VC4QE-jnBNNjMexj1LPbLvbowPJwjxlQRTrUhqQTM56TLJBm1sTnI0-o4ZvkV9GMomEoJKHcbYC0JQjpf2-ROIzzwuMgPQ0d-wIEriXpa_hBsTkXjjHuO5kWPs3rxryieqQvnbisaJMipeQOdxZkI0nuI1I7VRAJbWL8HuRVBTWYQ7MbgaugQrgR7mjh4xEiwTUV_glm_FcpXGKIvmbDA3qC5MnQ53kj4c_GtI2jQzecNN5KhWR1gYRp744D1ldESKuu4HhSbkynLkzcM8GNisPYqrLvdLDHK89nNsEBSzk-tm0wzemdH8aJUvnAWf7_SWb6p6ZCgPR_YWW3uDhMnEY62aP5B00JW_tRDWn98TckTpYbLpcpDc6wbfmm6ANxG4zm0Cx4i4YuIVd2nfiAN82LZcRHCnNbvENtlv_Ww3AJaTgb31hRtjNDGrEAhagvVCIeyYpn60t3GnVxxiFvf074DuihZigjDG1-YshA_y3SNKkeZEgFaxy40bytpE9cDDskiENWsNWzhIDim4gX7edHVH45OM1D1vL0oEmPbCi51IQy0mTkBkkKXXrNucN7oKebQdA5kdg63uwwVR5Naw9R-UbVGIj4ixLXvIPOKh5NzZOoRrZr2kGJzW--LmC6_1CBwN5I51yF_N9e8dTkttx-QMYlpb8PS_tJMwYBtPE_X5x49bPG_wr59MHsJaXeDhTfti5Aw5ylRz8aLX6a-DE2wiPrFUT0MyRPB4_i-XVQoFjA3qtIdiT8kG-Sr63QcnOE4MLuhhAgzTDD6fDglgSgb3AzLRgPUEvidru7NRzgPt8WBzfqDocKlZxLX1k5ls0lV8CE-ahtt8hMHhKSrq-nlTD-J3b1wj5Y5QHCVGIo8xfzwtEOEfGzuDY0Q4HkwQokgsp7z7GNOKFVe8-VjsPE6H3KvC_LnI7tTh5FXJmXJObEbRFwRJjCkf8f2Vw1n0GKVt8JaVnvuFr9OZRyWwv2YE6T2-tfhMa1jVkY1v2PpdvC_JQLUFy_F7g_mCd-gs8Z8vIIEpKxH6jtYaFWyUzdGCAWnWtfTcwLTHDjicK9FB1FFHT20oPVGNyUyGNduuFKqrFwNtOhmyMlbzJgXp2YBJZQiZSy0nYxkkcitN3Y868lii4lXosmFn31DsULRt2nBJGBFeQznc5hAJHxI7azqgLW7vtGtvWcVZb5TBFjTnsK53MKwf9SYWvcCpQrAbRz4RURcu-dKaAZJb3zqVSuux7vQRj4CIYKvoclwM5gPLBzl2EiNlFE40BA4rHKFnxvFgYVpkJ1H5TN8Nq3Px6gPKgQsK70nObsNH2a0LVku-r4l7DeY7TOAR4ApM8n7p5p9aPkO-mgCPQbMwk7MU8UbqV6cF41TsrrP8jdWYU3e4V9xPlfKZx1Aoj_nMiMAgMNmHdCoNlu73_ePKVm0WHnpv8cxpwPafldl_aJqBo01lopbZPdNWf-xKJhZizwVPt1mrDHdkygQEOvgGYAhLMseXespgFRnHyYAH8PhgvTLUHTPqgnVXdX9EPJUdYbYwYjVEa9hMCQ8Ufgjw9_GoiVnQXPQUD32kOAZuPb1Ds0DhllJd8DJZ1ai2HxvYnHa4BVLTS93_8kBKXWoS0YlX533ik3Kyukn5n1MfDcdusX8U1M0hQq1hyTfn1o75bMaY7mjmYS5jYWRcJGLJ439VdNnYa5XTJ48EwoG84-9veLZ664_PaxZM9WSwCLduorw5S6xJeEfvHPjQPVPXEF8t5p82KgNwAjTsycfJEi2zyd6TSMCshGNA-MDAQ2F5rJM-i61SEByXgTw-7hnc3yfRtMlWp5urp6AYjM0PyzucbluqavWJibmXXA_41IhxGzOB7ZYfFklBRPCgxFsIz_RctqWpBR5xvsKcSy5Sl3jSbE5WovySKdQ0TQjLmAnAtAwpN17gevKHdOr6ggUkbQPu6wl0RoplGxXupU18XDUE-6M8u-AKK2EBWy3Fqq0Md9c_uVOpZdDjXCont1mHAoiIXwRWT72vjGWPeLl8RbbMryxKeg8GtQ1XK65QyowDYS00j3V9VS3QhBFD4ThHF4I0bSDC1XSogOmfTQYpSXb1YaH-IpLdmgbU-03e4IVft9_pIyFC5b8EQ7tpMpPwehsDjI-5cLebRUIkBUj4XVJ2dJcBSEKVkZ5iIGF0USfdyTSCje-LgVEQAvFYkAhEGSX140MIYXWKxExshlIeW1Un_Ms9ZFGzCRjxqUEDFimolA2qKdK6Sz2tz7Lm8uW89L_TqSO4JKnSFWte_WlAxH0tps-zMalZ9rG6gt1HvB-_YFHLU49k83nfuzh0yduIXcCoEeORRHjQ-_XAU6vUsWbvCM1ziXHkmlneesG_SNb3xf3zGXaVU6u1724dAU6ReoIuKD4hfEjBPY33qntwfeT_O0d5_gsF5IqtqulqOqxeTj1jAEoRdsYtl41F3n14RVpHcRXLWFbMZS0btP4ref0xdwd6F_Qz7485BP6cj88_j6jB637IUesDiYBhqz5VPUVLgsL6Zlal8gBSKy-rWB6809XDDEvH4LGr62-mUAunO7ptjh0h1YR8HHKAZGYf2MGtTgkRN_nIEf1mZG2Zfvi21QE8rUDUVf17hJKaeQL2wn00KHKWAAYDLKaqxYTVAamgUfzPFXbRIA1V7Z4vXK4Rf2Z5UfgnP1dgqUjLs16NPA3w5QyYok8diAI2z5u81WbGSdHKpGTGj208v6NpMnKQNXAnGnjyjUtV3WcYav41G13xg1l7P2HMhvO7QOymezOATLVf5ATzmkp1evaRjsdmKrsxZ3BqS2qNJ9bjU4HYX6AmHuxVl4TiXurxPT8Da1hJq6VC-wq-JDPJvtg0_V-mKw3HBmFF72GVl1d_0bbEaXiRfohjTh4BTvg9kYH4CTl7sJj-cXlNOE3YqFlmPoYr5JUgFE_CYDPuh-cicWfb_zqUFLHsxhI4KL-l2IkvURFEPY8ABOrDzGSUgF4d79yMm7cLk9K7Egy2TyjX-BMblP8-o1r2mi692T4LWyY1si998woIX818yWeBir2wBdDQRYDztfI0X4eWItrnStuGPWSUcXUMkW3W6lxaCUV20mTz99Fp_i5qsTIJ-0EeEzJJi2dLHoneDKtOBZeBdr0aVziWfPdqw5RnOYNXZBfhw2VSeJTvCEt6LR7xUJk8UWvwNsxYvYAUBLd21BBlpt1HriHg9e6cTLfyJ34ipPXzVVpuxxrXzKeaaKqCani5K3LYwCz_JHjBuobFJKpHPa-A3GjVXS5xKCdfHRJSKIzJXcAEcpn9QmsKDcalQvTIaidpoyBzIAFa3AiByYo7pYATejx1Th8D7lgGWhxdcbeRZNgQ7HY4nk0PX0yAQ3lruUAl0Hc70dwYhPZgoEKgvjDmAerNcFoMwz6mTv7JMLZnaMlDHmTkH9ll6FjWTfHv45ee5l5BFxXKuXymGzhX0DrREDaDzBfJL4K-649JxH9gwwIkPUf3RdbYyAjA5idnt6qR63MMOF6HC4dIIyI_KrmPCWn5psfVk8MtO1oKP8omZkYR2gIk7bUksAd1xgpEoRw0WXuBS-b34smsq68rlVqQquJzdHKchLkPv-UQrQQmXS0gWQO-bsjAgxTRfEsDf5OHUBaC9Pz582t-umRQo5sM0LyR59bcCPgM3VEKQzM5H__mUczqha4T9K7W4_MISB9x8Vkocb571TKA-y_ealPE1g303ThB-TDzBezo7bQO-VI60f6t0goHDdyoYxX8rc4QYpP2VMxBTChINoq7HybO2D22DenDEL3O1gwRMb22jm8S-QMgnv5Kq9CZEv34fKBX_ZVN-_79YrEmh5Nv_UPOticyQ63id5gAh9faqNWR2Mho6l-gFpVxzNfLWqDCFydQjDSuj-nZQP1MwEJViSPNLIJ2m7_k_JIe4qxLi9l7oUJLyxbvy1Rv0zyFm0qfe3VlDDIhCW2IQ8tDyNWtAxh-1TrNfRqnQU0g2APtdkJ3kxpLaS7bMoXwqJnoLKs9xPjySkRPcQNBwTXksa4nXzEtmQj9_KR5WbKSm0gCq7pLYfHruxzDa_p898Hbx55Y3ACUeZDG3H9hrHTIWCPbaAoq0ZB6LPgov7TS2oiqhM5wmrMuW99Tb6A8zNY16F7NDRX0GQbU3_SW1HcWfUOqlIboeGnFM6R8yiWXLLJnCcx4ZTq_EGB5q5eAsx1KuesKoXGnL6p7-9J2PiwohahXik6284d_tRvFfYDztIf79gD1IPeZpWdDcWGcb-1nC-cZOdFmOIwgn1nYXf2QyhihACl6L1hJp76WcIAKf3kMsfbV9ZvB3E2QlWusE-eI_wJxPI_Qky_xvVPxh0-KXrAh7NiL5g33xGmDeGroR-wE8bcLNPb30beyPyr8J1vmoZq4mdqwt8-qU04nOrvh-Zx7d1cv99DiLy_dxqe4yzQI4OXOcBmTzeKu8AovwufPIxgFVleAEbN8DGIL3fTzmv7-aF4e-1GyiDBzSgyJ0I81LFNjxLbKJQ2LGX6rHlkPGHJeWaJfCdjlcQgyRnRHqqcf4_BguLespiLOLXcDfaW-koxEjiV4noOltcHnNFTJA3WhL6FlgfZfpMOrlshsI54NHxxmhTL_j8hUlUrLCxmPBRqiiYVMVFrI8hkRVzzSF3x5OhUmV4HeqSrbVE-J5tbJCY1RhqGPcg-DVbHmaqkiJDqdBDfojdWeZrz6CvbSzzYTertQJa7Qi2ODSl2P_fLcBDjjM4hdLIEIIsWpnN7el9LubKCs6FH0S7h-K189vIUimgnNqE6kcfAtJaId_nYBfDa4sHd1X6Ez5r81pEaNnDDiUvY7IH9QsFFAxjd_hQNDTOzaxxxu1fbVpHp9hnsqlmB2R_RoSZg0bvWoGISZ5G5ezp_xGSxCRLVxrvMMd4XWlUKfO_KeO7XVOvduqf2DcUawOT2Y2xXWlOfte9ZLRouJirFqE6ThDXyRaWHthTqYBkFbOG9mbuPwMALgbZ4GKTevtriuyr0xXVc_AhE9GRJUQYhjjFihkG39aRhAtAXYOY3tEDPJvzVd4EFaniz70LrkGbuYfY6Vjht2gYHRI-5eTOHIi4CQFuOrSUEVLMWuBS5xuuC8fvyFqpGSqhj7Ljxq0-VW93sIkH6jGnPLoThrI6AfLKDMMMgZG7Utwrq0Y9ZHTU12YZh6mEYSlbHpARny-PpAXC53cgIHw2XFVLzmKRHNiXssVbuZbETcgLnL5Q4jsK2x7_HpUG1MaxsMhjTrgTSIaA_7SwZJ_GeqcKsSc4OlbxNr-9p2cYAyuP2wCtUbbk5snUTtCegx5k9fyMpEDDOiPqm-pU8Od_riENcwbklTwjVp5kKOtAxvD6Ip8sUbfQ2uHkXfIHHazS6OrMxuWKtR3bnyRNeDKHxBBzimO64ByuHcmnnqa-TgMx9oN1N-4L7tDHCpNXNqdQfjHcAqHfilZTdx27kgbTv-0ztG64br5oIK6_zTV-hHNjoacTvl0Aua3vWcnbrohIhpPQi4Css8ONPW2xWME4168T4fM5_Vr3IMLqUy0zuo01P7tFePy_Z62RjzgdCqgXGYJePGMIXkgAo4lDsb9Ev0-uzz3KBRZxPCPrj0u2MVfpk5VA2cKZ6CGXzlreK87wAb1YwnxY-5vmKZX1DwwyExXuZndX2Gz7oetIFSZWPicthwKpI24bp47N7FPRWDNV2L9J_HbjgMYEkbBRJWgL0MNw4l2AsvFLgIKfBsdkEZS_DLwdQlPwByqazxgAbXzu3daTp1nPBTDnbm5LBvhiMLxmijRARx5eYJVMQ-zzvs8V9rsk9T-hAc0SS5fDjtIOWTBA2r5t5l4sMQvpxkeaBtcNUnBuDWFRCP0YsqZ-pA==",
+    "summary": []
+   },
+   {
+    "id": "msg_07ec246f99efa0a1006afe6267f4d087d0b02417e59aef8434",
+    "type": "message",
+    "status": "completed",
+    "content": [
+     {
+      "type": "output_text",
+      "annotations": [
+       {
+        "type": "url_citation",
+        "end_index": 542,
+        "start_index": 442,
+        "title": "Voice Cloning overview | ElevenLabs Documentation",
+        "url": "https://elevenlabs.io/docs/eleven-creative/voices/voice-cloning?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 1030,
+        "start_index": 929,
+        "title": "What's the difference between Instant vs. Professional Voice Cloning?",
+        "url": "https://elevenlabs.io/blog/instant-vs-professional-voice-cloning?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 1514,
+        "start_index": 1417,
+        "title": "Overdub Speech Synthesis Tips for Better Output",
+        "url": "https://www.descript.com/blog/article/ai-voice-generator-tips?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 1959,
+        "start_index": 1858,
+        "title": "Voice Cloning overview | ElevenLabs Documentation",
+        "url": "https://elevenlabs.io/docs/eleven-creative/voices/voice-cloning/?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 2585,
+        "start_index": 2410,
+        "title": "1ST STEP CREATE A NEW PROJECT AND UPLOAD THE VIDEO YOU WANT TO EDIT. WHETHER IT’S A SHORT PROMOTIONAL CLIP OR A LENGTHY INTERVIEW, THE POSSIBILITIES ARE ENDLESS—THERE ARE NO LIMITS.",
+        "url": "https://portfolio-tools.s3.eu-west-2.amazonaws.com/wp-content/uploads/2024/09/23122743/Finished-guidebook.pdf?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 3504,
+        "start_index": 3403,
+        "title": "What's the difference between Instant vs. Professional Voice Cloning?",
+        "url": "https://elevenlabs.io/blog/instant-vs-professional-voice-cloning?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 3737,
+        "start_index": 3637,
+        "title": "Voice Cloning overview | ElevenLabs Documentation",
+        "url": "https://elevenlabs.io/docs/eleven-creative/voices/voice-cloning?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 3932,
+        "start_index": 3831,
+        "title": "What's the difference between Instant vs. Professional Voice Cloning?",
+        "url": "https://elevenlabs.io/blog/instant-vs-professional-voice-cloning?utm_source=openai"
+       }
+      ],
+      "logprobs": [],
+      "text": "(Searching for up-to-date tool/docs and legal guidance — pulled current vendor & regulator pages to cite.)\n\nShort guide — how to clone your voice for a video (safe, practical steps)\n\n1) Pick a voice‑cloning service or tool\n- Popular, actively used services: ElevenLabs (Instant vs Professional cloning), Descript Overdub, Resemble.ai, etc. These platforms let you create a synthetic model of your voice and export TTS audio for use in video. ([elevenlabs.io](https://elevenlabs.io/docs/eleven-creative/voices/voice-cloning?utm_source=openai))\n\n2) Decide quality vs speed and required training audio\n- Quick demos/instant clones can work from very short samples (seconds–a few minutes) but produce lower fidelity. Professional/fine‑tuned models require many more minutes (typical guidance: 30 minutes+ for highest realism; some vendors say 30 min–3 hours). If you want broadcast‑quality, aim for 30–120+ minutes of varied speech. ([elevenlabs.io](https://elevenlabs.io/blog/instant-vs-professional-voice-cloning?utm_source=openai))\n\n3) Record good training audio\n- Use a quiet room, a decent USB/XLR mic, record WAV (44.1–48 kHz, 16/24 bit), mono. Read varied sentences (different emotions, speeds, pausing patterns) and keep consistent mic distance and tone across recordings. Remove background noise and avoid heavy processing before uploading. Vendors publish recording tips—follow the one for the tool you choose. ([descript.com](https://www.descript.com/blog/article/ai-voice-generator-tips?utm_source=openai))\n\n4) Create the clone in the tool\n- Upload or record the samples per the service’s workflow, follow identity/consent verification steps, and train the voice model. Many services have an “instant” mode for quick testing and a “professional” mode for higher quality. Keep your original recordings — they may be needed to retrain or verify later. ([elevenlabs.io](https://elevenlabs.io/docs/eleven-creative/voices/voice-cloning/?utm_source=openai))\n\n5) Generate speech and edit for your video\n- Type or paste your script, generate the audio, then refine (pronunciation, pacing, emphasis). Export WAV/MP3 and import into your video editor. Align waveforms, adjust timing, and if necessary, perform ADR (record small natural breaths or syllables and mix them in) and apply light EQ / de‑esser / limiter to match on‑camera audio. Descript and other editors let you do much of this inside the same app. ([portfolio-tools.s3.eu-west-2.amazonaws.com](https://portfolio-tools.s3.eu-west-2.amazonaws.com/wp-content/uploads/2024/09/23122743/Finished-guidebook.pdf?utm_source=openai))\n\n6) Quality checks and lip‑sync\n- If the clip must match visible lip movement, you’ll likely need fine manual timing or a lip‑sync tool; for full-face video, consider re-recording the actor (ADR) or using specialized visual lip‑sync software. For voice‑over (no visible speaker), timing the audio track is often sufficient.\n\n7) Legal & ethical rules (must‑read)\n- Never clone someone else’s voice without their explicit informed consent. Platforms enforce consent/verification; regulators and consumer agencies are investigating harms from voice cloning and recommend transparency and safeguards. Consider labeling synthetic audio, retaining consent records, and checking platform/content policies before publication. The FTC and national agencies have guidance and ongoing work on voice‑cloning harms and detection. ([elevenlabs.io](https://elevenlabs.io/blog/instant-vs-professional-voice-cloning?utm_source=openai))\n\nQuick practical checklist to get started\n- Choose: ElevenLabs, Descript, Resemble.ai (or local/offline open‑source if you prefer). ([elevenlabs.io](https://elevenlabs.io/docs/eleven-creative/voices/voice-cloning?utm_source=openai))\n- Record: 30+ minutes for high quality (or 1–2 minutes to prototype). WAV, mono, quiet room. ([elevenlabs.io](https://elevenlabs.io/blog/instant-vs-professional-voice-cloning?utm_source=openai))\n- Upload & verify: follow vendor consent/identity steps.\n- Generate: produce line(s) and test in your video editor.\n- Label/disclose: add a note in the video description or metadata if the voice is synthetic or not the on‑screen person.\n\nIf you want, I can:\n- Recommend 2–3 specific services for your exact needs (budget, fidelity, on‑screen vs VO).\n- Give a short recording script (10–30 minutes worth) and mic/equipment recommendations.\n- Walk through step‑by‑step for a chosen tool (e.g., exactly how to make an Overdub in Descript or an ElevenLabs PVC).\n\nWhich would you like next? And is this for your own voice or someone else’s?"
+     }
+    ],
+    "role": "assistant"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "in_memory",
+  "reasoning": {
+   "context": "current_turn",
+   "effort": "medium",
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "store": true,
+  "temperature": 1.0,
+  "text": {
+   "format": {
+    "type": "text"
+   },
+   "verbosity": "medium"
+  },
+  "tool_choice": "required",
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "total_tokens": 0
+   },
+   "web_search": {
+    "num_requests": 1
+   }
+  },
+  "tools": [
+   {
+    "type": "web_search",
+    "return_token_budget": "default",
+    "search_content_types": [
+     "text"
+    ],
+    "search_context_size": "medium",
+    "user_location": {
+     "type": "approximate",
+     "city": null,
+     "country": "US",
+     "region": null,
+     "timezone": null
+    }
+   }
+  ],
+  "top_logprobs": 0,
+  "top_p": 1.0,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 9481,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    },
+    "cached_tokens": 3456
+   },
+   "output_tokens": 2667,
+   "output_tokens_details": {
+    "reasoning_tokens": 1536
+   },
+   "total_tokens": 12148
+  },
+  "user": null,
+  "metadata": {}
+ }
+}

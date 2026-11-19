@@ -1,0 +1,69 @@
+{
+ "meta": {
+  "run_id": "day2",
+  "question_id": "q049",
+  "engine": "groq",
+  "market": "us",
+  "question": "How to generate auto subtitles for free?",
+  "checked_at": "2026-11-19T03:35:06+00:00",
+  "prompt": "How to generate auto subtitles for free?",
+  "location_setting": "none (no web access; model knowledge only; max_tokens=800)",
+  "model": "qwen/qwen3.8-27b"
+ },
+ "normalised": {
+  "location_setting": "none (no web access; model knowledge only; max_tokens=800)",
+  "model": "qwen/qwen3.8-27b",
+  "answer_text": "Generating auto-subtitles for free is entirely possible, though the quality and convenience depend on your technical skill level and the platform you use. Most \"free\" options involve local software or platform-native features rather than paid SaaS services.\n\nHere are the best methods, categorized by approach:\n\n### 1. Platform-Native Features (Easiest)\nIf you're uploading to major video platforms, they often generate subtitles for you.\n\n*   **YouTube**:\n    *   Upload your video.\n    *   Go to **Subtitles** in the YouTube Studio.\n    *   Click **Add** → **Auto-sync** or **Upload file** (it will even transcribe audio automatically).\n    *   You can then export the `.srt` file and use it elsewhere if needed.\n*   **TikTok**:\n    *   TikTok has a built-in auto-caption feature for all videos. It’s not exported as a file, but it’s displayed on the video.\n*   **Instagram Reels**:\n    *   You can add captions manually or use the \"Sticker\" > \"Captions\" feature (though manual editing is often required).\n\n### 2. Free Transcription Websites (No Install)\nSeveral websites offer free tiers for limited minutes per day/month.\n\n*   **macOS VoiceToText (Part of your OS)**:\n    *   If you have a Mac, you can use the **Transcribe & Translate** feature in the Shortcuts app or simply use the built-in dictation to transcribe audio files.\n*   **Scribe (scribestudio.com)**:\n    *   Offers a free tier with limited minutes.\n*   **AssemblyAI or Deepgram**:\n    *   These are AI APIs, but they often provide free trial credits (e.g., $5–$10 worth of usage) which can cover many minutes of audio. You’d need to use their web interface or a simple script.\n*   **Whisper (via Hugging Face)**:\n    *   You can run OpenAI’s Whisper model for free via Hugging Face’s free tier (if available in your region). Search for \"Whisper large-v3\" on Hugging Face and use the demo space. This is one of the most accurate free options.\n\n### 3. Desktop Software (Best for Privacy & Accuracy)\nThis method uses **OpenAI Whisper**, a state-of-the-art open-source AI model that runs locally on your computer. It’s free, private, and highly accurate.\n\n*   **MacWhisper** (Mac only):\n    *   Download the app from the Mac App Store (free).\n    *   Drag and drop your video/audio file.\n    *   It will generate a `.srt` or `.txt` file.\n*   **Buzz (buzz.frombrian.com)**:\n    *   A free, cross-platform (Windows, Mac, Linux) desktop app.\n    *   Powered by Whisper.\n    *   Very simple: select your file, choose a language, and click \"Transcribe.\"\n*   **Whisper.cpp**:\n    *   For power users. You run it from the command line.\n    *   Install `whisper.cpp` via Homebrew (Mac) or compile it for Windows/Linux.\n    *   Command: `make -j && ./main -f input.mp3`\n    *   This gives you the highest performance on CPU-only systems.\n\n### 4. OBS Studio (For Screen Recordings)\nIf you’re recording a screen or presentation:\n\n*   Install **OBS Studio** (free and open-source).\n*   Use the **Auto-Subtitle** plugin (search for \"OBS AutoSubtitle\" or similar community plugins).\n*   Alternatively, record your audio",
+  "citations": [],
+  "web_search_used": false,
+  "truncated": true
+ },
+ "score": {
+  "mentioned": false,
+  "cited": false,
+  "google_position": null,
+  "first_mention_rank": null,
+  "competitors": [],
+  "competitors_in_order": [],
+  "competitor_domains": [],
+  "cited_domains": [],
+  "answer_box_present": false,
+  "answer_box_domain": null,
+  "aio_present": false,
+  "aio_source_domains": [],
+  "score": 0
+ },
+ "response": {
+  "id": "chatcmpl-ac44a10a-330c-43c7-857a-59eb60fd2b26",
+  "object": "chat.completion",
+  "created": 1795059309,
+  "model": "qwen/qwen3.8-27b",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "Generating auto-subtitles for free is entirely possible, though the quality and convenience depend on your technical skill level and the platform you use. Most \"free\" options involve local software or platform-native features rather than paid SaaS services.\n\nHere are the best methods, categorized by approach:\n\n### 1. Platform-Native Features (Easiest)\nIf you're uploading to major video platforms, they often generate subtitles for you.\n\n*   **YouTube**:\n    *   Upload your video.\n    *   Go to **Subtitles** in the YouTube Studio.\n    *   Click **Add** → **Auto-sync** or **Upload file** (it will even transcribe audio automatically).\n    *   You can then export the `.srt` file and use it elsewhere if needed.\n*   **TikTok**:\n    *   TikTok has a built-in auto-caption feature for all videos. It’s not exported as a file, but it’s displayed on the video.\n*   **Instagram Reels**:\n    *   You can add captions manually or use the \"Sticker\" > \"Captions\" feature (though manual editing is often required).\n\n### 2. Free Transcription Websites (No Install)\nSeveral websites offer free tiers for limited minutes per day/month.\n\n*   **macOS VoiceToText (Part of your OS)**:\n    *   If you have a Mac, you can use the **Transcribe & Translate** feature in the Shortcuts app or simply use the built-in dictation to transcribe audio files.\n*   **Scribe (scribestudio.com)**:\n    *   Offers a free tier with limited minutes.\n*   **AssemblyAI or Deepgram**:\n    *   These are AI APIs, but they often provide free trial credits (e.g., $5–$10 worth of usage) which can cover many minutes of audio. You’d need to use their web interface or a simple script.\n*   **Whisper (via Hugging Face)**:\n    *   You can run OpenAI’s Whisper model for free via Hugging Face’s free tier (if available in your region). Search for \"Whisper large-v3\" on Hugging Face and use the demo space. This is one of the most accurate free options.\n\n### 3. Desktop Software (Best for Privacy & Accuracy)\nThis method uses **OpenAI Whisper**, a state-of-the-art open-source AI model that runs locally on your computer. It’s free, private, and highly accurate.\n\n*   **MacWhisper** (Mac only):\n    *   Download the app from the Mac App Store (free).\n    *   Drag and drop your video/audio file.\n    *   It will generate a `.srt` or `.txt` file.\n*   **Buzz (buzz.frombrian.com)**:\n    *   A free, cross-platform (Windows, Mac, Linux) desktop app.\n    *   Powered by Whisper.\n    *   Very simple: select your file, choose a language, and click \"Transcribe.\"\n*   **Whisper.cpp**:\n    *   For power users. You run it from the command line.\n    *   Install `whisper.cpp` via Homebrew (Mac) or compile it for Windows/Linux.\n    *   Command: `make -j && ./main -f input.mp3`\n    *   This gives you the highest performance on CPU-only systems.\n\n### 4. OBS Studio (For Screen Recordings)\nIf you’re recording a screen or presentation:\n\n*   Install **OBS Studio** (free and open-source).\n*   Use the **Auto-Subtitle** plugin (search for \"OBS AutoSubtitle\" or similar community plugins).\n*   Alternatively, record your audio"
+    },
+    "logprobs": null,
+    "finish_reason": "length"
+   }
+  ],
+  "usage": {
+   "queue_time": 0.048331667,
+   "prompt_tokens": 20,
+   "prompt_time": 0.001088242,
+   "completion_tokens": 800,
+   "completion_time": 1.5455694439999998,
+   "total_tokens": 820,
+   "total_time": 1.546657686
+  },
+  "usage_breakdown": null,
+  "system_fingerprint": "fp_424cb89518",
+  "x_groq": {
+   "id": "req_01m7rxynj9e91t4zx2ntzbevg8",
+   "seed": 600213123
+  },
+  "service_tier": "on_demand"
+ }
+}

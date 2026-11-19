@@ -1,0 +1,323 @@
+{
+ "meta": {
+  "run_id": "day1",
+  "question_id": "q056",
+  "engine": "openai",
+  "market": "us",
+  "question": "How to use AI to write a YouTube script?",
+  "checked_at": "2026-11-18T08:51:18+00:00",
+  "prompt": "How to use AI to write a YouTube script?",
+  "location_setting": "user_location.country=US, tool_choice=required",
+  "model": "gpt-5-mini-2025-08-07"
+ },
+ "normalised": {
+  "location_setting": "user_location.country=US, tool_choice=required",
+  "model": "gpt-5-mini-2025-08-07",
+  "answer_text": "(Calling a quick web lookup to pull best-practice sources I’ll cite for the steps and prompts...) ([vidiq.com](https://vidiq.com/blog/post/write-youtube-video-script/?utm_source=openai))\n\nHere’s a practical, copy‑pasteable workflow and prompt set you can use to get AI to write YouTube scripts that actually perform.\n\n1) Workflow (what to do, step‑by‑step)\n- Pick one clear video idea & audience (very specific: e.g., “beginners who want to learn Premiere Pro keyboard shortcuts”). This helps craft a tight hook. ([vidiq.com](https://vidiq.com/blog/post/write-youtube-video-script/?utm_source=openai))  \n- Ask AI for a one‑line hook + 2–3 sentence value promise (first 5–15 seconds). Test several hooks and pick the strongest. ([passivearray.com](https://passivearray.com/blog/how-to-write-a-youtube-script/?utm_source=openai))  \n- Generate a short outline (3–5 main points or beats). Use the outline to plan visuals and timestamps. ([techtippr.com](https://techtippr.com/chatgpt-youtube-scripting-workflow/?utm_source=openai))  \n- Expand outline into a full script in sections (hook → intro → body points → payoff → CTA / end screen). Keep each section snappy and add visual/shot notes. ([vidiq.com](https://vidiq.com/blog/post/write-youtube-video-script/?utm_source=openai))  \n- Edit the draft into your voice, fact‑check, and time it (aim for appropriate length for your content). AI drafts need human trimming and personalization. ([chat-got.ai](https://chat-got.ai/use-cases/youtube-script-writing/?utm_source=openai))  \n- Add metadata: title + 2–3 keyword phrases, optimized description with chapters, and tags — these help indexing and discoverability. ([thinkwithgoogle.com](https://www.thinkwithgoogle.com/_qs/documents/1601/youtube-playbook.pdf?utm_source=openai))\n\n2) Structure & timing rules (brief)\n- Hook: first 5–15 seconds (promise what viewer will get). ([vidiq.com](https://vidiq.com/blog/post/write-youtube-video-script/?utm_source=openai))  \n- Setup: 10–30 seconds (why it matters).  \n- Main content: 60%–80% of runtime — 3–5 concise points. ([passivearray.com](https://passivearray.com/blog/how-to-write-a-youtube-script/?utm_source=openai))  \n- Payoff + CTA + end screen: last 10–20 seconds. ([vidiq.com](https://vidiq.com/blog/post/write-youtube-video-script/?utm_source=openai))\n\n3) How to prompt an LLM (three staged prompts — idea → outline → full script)\n- Stage A — Hook + angle (use first to refine focus)\n  Prompt:\n  \"You’re a YouTube growth writer. Topic: [insert topic]. Audience: [who]. Give 8 attention‑grabbing hooks (single sentences) that promise a clear result. Keep hooks under 15 words.\"\n- Stage B — Outline (after selecting a hook)\n  Prompt:\n  \"Using this hook: '[chosen hook]', write a short video outline for a [length in minutes] video aimed at [audience]. Include: 3–5 main points, suggested visuals for each point (on-screen text, B‑roll, cutaways), and approximate timestamps.\"\n- Stage C — Full script (sectional generation)\n  Prompt:\n  \"Write a [length]-minute conversational YouTube script for [audience] using the outline below. Requirements: start with the hook, then a 20–30s setup, then each main point with a clear example or demo, add a mid‑video re‑hook, and finish with a payoff + single CTA (subscribe/watch next). Include visual notes in brackets and put timestamps at the start of each section. Tone: [friendly/energetic/educational/etc.]. Target speaking rate ≈140 wpm. Outline: [paste outline].\"\n\n4) Prompt to rewrite into your voice\n- If you have past scripts or a transcript, feed 1–2 short examples and ask the model to \"Rewrite the script above in the same style and cadence as these examples\" — give constraints (word count or minutes, emoji usage, filler words to avoid, etc.). This improves authenticity. ([chat-got.ai](https://chat-got.ai/use-cases/youtube-script-writing/?utm_source=openai))\n\n5) Quick example prompt + expected output size\n- Example: \"Write a 6‑minute YouTube script about '5 quick productivity habits for remote workers' for beginners. Tone: friendly and actionable. Format: Hook (≤15s), 6 numbered points condensed into 3–4 main sections, mid‑video re‑hook, CTA to like & subscribe. Include visual cues in brackets and timestamps.\"\n- Guidance: 6 minutes ≈ 700–900 words (adjust speaking rate). Ask the AI to produce timestamps so you can map to footage.\n\n6) Editing and fact‑checking\n- Always verify facts, stats, quotes, and how‑to steps that could be outdated or harmful. AI can hallucinate specifics—double‑check URLs, dates, product names and technical steps. ([arxiv.org](https://arxiv.org/abs/2503.03134?utm_source=openai))\n\n7) SEO & upload tips (short)\n- Put your main keyword phrase in the title and first 1–2 lines of the description, and add chapters in the description using timestamps. Use 1–2 strong tags/phrases. Follow YouTube metadata best practices for discoverability. ([thinkwithgoogle.com](https://www.thinkwithgoogle.com/_qs/documents/1601/youtube-playbook.pdf?utm_source=openai))\n\n8) Ethics / monetization note\n- Using AI to draft scripts is common and acceptable, but personalize and disclose AI use if required by platform rules or sponsorship agreements. Fact‑checking and original value keep you monetizable and trusted. ([chat-got.ai](https://chat-got.ai/use-cases/youtube-script-writing/?utm_source=openai))\n\n9) Ready‑to‑use prompt pack (copy/paste)\n- Hook generator:\n  \"You are a creative YouTube writer. Topic: [topic]. Audience: [audience]. Produce 8 short hooks (≤15 words) that make one strong promise. Rank them 1–8 by likely retention.\"\n- Outline maker:\n  \"Using hook: '[hook]', make a clear outline for a [X]-minute video: Hook, Setup, 3–5 Main Points, Mid‑video re‑hook, Payoff, CTA. Add [visual note] for each point and estimated timestamps.\"\n- Full script:\n  \"Write a conversational YouTube script for [audience], length [X] minutes, tone [tone]. Use this outline: [paste]. Include timestamps, bracketed visual cues, and one clear CTA. Keep sentences short and punchy for spoken delivery.\"\n\n10) Offer\nIf you want, tell me:\n- your topic, target length, channel niche, and tone — and I’ll generate a full hook + outline + 1–2 minute script sample you can record or iterate on.\n\nWould you like me to write a sample script now? If so: give topic, length, and tone.",
+  "citations": [
+   {
+    "url": "https://vidiq.com/blog/post/write-youtube-video-script/?utm_source=openai",
+    "title": "How to Write a YouTube Video Script (Template + Examples)",
+    "domain": "vidiq.com"
+   },
+   {
+    "url": "https://passivearray.com/blog/how-to-write-a-youtube-script/?utm_source=openai",
+    "title": "How to write a YouTube script (with a template) | Passive Array",
+    "domain": "passivearray.com"
+   },
+   {
+    "url": "https://techtippr.com/chatgpt-youtube-scripting-workflow/?utm_source=openai",
+    "title": "ChatGPT YouTube Scripting Workflow in 2026 — From Idea to Upload-Ready Script | Techtippr",
+    "domain": "techtippr.com"
+   },
+   {
+    "url": "https://chat-got.ai/use-cases/youtube-script-writing/?utm_source=openai",
+    "title": "ChatGPT for YouTube Scripts: Prompts and Workflow",
+    "domain": "chat-got.ai"
+   },
+   {
+    "url": "https://www.thinkwithgoogle.com/_qs/documents/1601/youtube-playbook.pdf?utm_source=openai",
+    "title": "Metadata\n\nKey Concept\n\nMetadata\n\nYouTube is the wo",
+    "domain": "thinkwithgoogle.com"
+   },
+   {
+    "url": "https://arxiv.org/abs/2503.03134?utm_source=openai",
+    "title": "Making AI-Enhanced Videos: Analyzing Generative AI Use Cases in YouTube Content Creation",
+    "domain": "arxiv.org"
+   }
+  ],
+  "web_search_used": true
+ },
+ "score": {
+  "mentioned": false,
+  "cited": false,
+  "google_position": null,
+  "first_mention_rank": null,
+  "competitors": [
+   "Adobe Premiere"
+  ],
+  "competitors_in_order": [
+   "Adobe Premiere"
+  ],
+  "competitor_domains": [],
+  "cited_domains": [
+   "arxiv.org",
+   "chat-got.ai",
+   "passivearray.com",
+   "techtippr.com",
+   "thinkwithgoogle.com",
+   "vidiq.com"
+  ],
+  "answer_box_present": false,
+  "answer_box_domain": null,
+  "aio_present": false,
+  "aio_source_domains": [],
+  "score": 0
+ },
+ "response": {
+  "id": "resp_01636d8081495f65006afd6707718087d0b9043ff37e855cc9",
+  "object": "response",
+  "created_at": 1794991879,
+  "status": "completed",
+  "access_programs": null,
+  "background": false,
+  "billing": {
+   "payer": "developer"
+  },
+  "completed_at": 1794991916,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "image": {
+   "context_compression": "disabled"
+  },
+  "incomplete_details": null,
+  "input_transformations": [],
+  "instructions": null,
+  "max_output_tokens": null,
+  "max_tool_calls": null,
+  "model": "gpt-5-mini-2025-08-07",
+  "moderation": null,
+  "output": [
+   {
+    "id": "rs_01636d8081495f65006afd6707e5e487d0a5a0c828976bb9a3",
+    "type": "reasoning",
+    "content": [],
+    "encrypted_content": "gAAAAABq_WcuxK_1ASJlbTExyn6KZ5zkK5sjYLs6t_9rRloZdlhLdhs4HGix50ibC8xoY9nhvBm0hb6FmYI63oo4vwypme4MjW2jaRoJAGE4ZYV1UJGmUbR1s51xP7eMxWDuMHfIRhbfbHY858WuqjTD0sVi34yEJqkmelO7fKlogNwXd8eSuBVLREfEQk6a_GTaR0Q0w7EGXbxUUUsGpAGHGRzDwyVuIzXGWHBrOB0BQtxaEcDq2tntI1ZHDeOl_djsd9_2aTiZqUaCJSaES0w0Un9NQfhoJ9xEQiwsn9YYXXgxhTVtvr4cj6reFBFDeFdeiN0fokDCBsAf2YrjWyG8x4bTBFRvIe6YxD17wapIL4XM3-RTK9uAKAFyOcCAEOZDxmNSj2dgtoarm45Xh5qSPd0KUsnKDQiSZUcioq-4NQ8vh0EZQb9gXe13sUWoygTaVeXmJXE9rzIeART1N1IHXPtOw22NQKIKE9vReN5Iv6v95gEQIyyKpLgZDc4vF-otKalRFZ5I9w4IcnCs5wsHnUq5SkX9FLX8K5lsTCqxvxkcPMBZxm74rBcqkA8OWPSN4GD82qpdrJVCKlo9Kz69lHOnVXkZFAbofZilp9MqtjphiRpCnRWXpLdpruCcqr0lPVSGa8q_4kXdPkKZwGR-aubuQ2DAVAf4GcVz7Nwo6dVz7_mfCrdubv7xOgOUgAGv3JNa4ybYyC6UocMU4A1ZMsxtz9iiyzcgRsXBmLtGCoVpAkkHVp-ATxLr0T3P_6MjvreCPghQTtnVbOtdHwCi4EogbVhQcp5wtUCwRvRxbwIrOGzT9yGZgpfdbFmB6uZU62hiIcbgTOFYyyCcyFAar27NOsCJAxtAHGlBFjY6KPpq6GbqyOc3q9YkVIX4ctFl7_RdhWPELcRcLU46F_qHAb9a6detn-jEWsMNYQG2Tn0gNjMsv1mJ3wXAD52-i-XTVVivPezsKshLvNwBOP1PNBUu2uB7ewi_tjGiuuV9T1ch1oBD2SzyOY-ElT8Y89_MNDv_SvZ7PuIESsQ9z9Ir5QlBiMbms2utn394pfBLmE1wQiIE3eORFkFlzp4tv6FycK89IbHH4Cbqa7zwnt5xJeiPywzjbZBSkOQ5Gw2ZGFczHxoO5lburaf7Mnmz0NKG5zQJaezW2iRQlo_ZeFRINTNaeGRX9l3Kc66XA5cceGZ3zybv46lzuhOG90tMyYEN8aswV4v5rBD6w8mMy-t0El-DN97YJfyo5et0hfhgexme3LglHpIY9wmH5C_2gUcqvEvqOo9tBUvACpltWjzXvL3bsKVDTxfSp2jR1-AZo1o44-VpXYESoODvWO-wQfVL2TlLYu5fnNFEzypxmiAvX6baQDgDQ2-JHoLiG8mRTieIr_ZrU_qxFfOhW1WmguN7a4RjvryqC42krNbxMI53ptkqpppyskxd7gVHPLyg4_3VgKaOjSGRVYTPeSJzFMUmoOkkQ6LeOYEUO0FNXRQSqvZvNiEgHA5MOU-pVjcPSy5geuxCQ5eVbSPfSr0lFuw5wWYluGy4CXaPYnrdQRWR5Yh_8onRZnaC_pSGyLXjLf1HD10iuLy_w5gNsiU9J4e3eAuijnmWNgJhxln0tdf95c5jnmQIA3BpSlLcmCOu3oHA47_NjX-xl9RzNLplH1rtUjY7_P25j91Y2GL9oCMSsxsaWX-Gfk62PAuiWOUsYe0ir1oOMEwaj7vNWOS0stot3O1r_Ot0_ucuxKJqSOQCP1su-zbVRaOwR84GamoINxNP_LBeld2jy063WCjtnqXh-vOFg5ywFCDVaXRCmHzDEq0j45dUM6X5OtOqvsZljx6f1PlfKVnjnWxYo1qaUEFPp5R_DB5LOR1N57K6n4BL2XGvSGMct7D5PE2eFeIsJncgmOkeC91w94SoCRpq5UkX6kCoiPQobyb6RtCQMCYf_xo-tobyyiLdQLUS6XkvY-plLwRWyAZoMNrLqVSN0ZBQUj-2oUZXrkrrbHikkW7cAFr_Ct5T_pOOqJZywjN4wCdlxYf8XFs5v5Y5MYlZyX14jgfeMX_m1B-JE_ONSVXY_zQAZTQIHiawJcohkMpGWQT3e-vbXkoteCyneYMtKxWv-il8SUAWCHiGUASODuOgA63_RdazI4uBa1lfCKuGnoPuZijM9EKA0Fqes6YXq-PVPV_VUTaMw8-56cXdMM8lP_5zysRA15plILMLJ9HG9Xi3ZshQqo1FwXDUq3SkpDciVjWq_kmqR0HLUe1uT8oh86CuW_vA34aMu17kVvjHHbqtGKa2oaWO_7780xcfimPSzqddMq6gzp4h_x7FuTFXMAfgSMIybYsIod8mah7FoOycOFugCIOTZHJdeNjR5PNGgDhZJrsT5S3txYdGo_FvyE5vJkVxoZRwbV7mdxz38I51MYshNKbBLIvc2P4eD3KqmgDIZUaXL3CtPebqh1oS4Hhq4ZIqiobz8rmO_CNa7Fkln5z70YaSEQcpWM1VYhvXLjMNaeL969risr5O17Q5Wrmjy-aSIJTYqydSty-Xtg527OrwLovc1JkBRs5XEYYEaRafunUg--rQp0ETMR9ZFrPM0CJyZHNePxHtRSDB5P-gDdLOIY6YSjAsON9Wn7LIkLjo3feMJpWXWQ01h-xvLMS53pJhhgU-PDdiy_OJrD6u4eZGucBvhQIonASC6X_eLU0__0KOt-qKoV6aP2SnHRXhb1H7GN2vg50dPMX1MitgHNsrRUnWtfEniu9nP-WIJw8hZxI4z0fczkMpdmuSD-iuMR7JzckhGlf5oE2B5P9H8loiNQT-O01iTLzaK6IyVq8v7kwtz1hgTIA_7-NpIV4cTJgffQMpsgM9ZrSGbQurLatbsNdCqfAGdRiqD1tXpFn6PzwvwfmHCpag8VNerYfq5if8xnP2Pu77JFULjQlxO1F8Ux8KOaINIgTc5oFLDgZYWPxrZLiN6UaReAJtp1JdPvQGWSouE0NqtlTY23zAMAcJRRUGGDswOkmfMLpOySPVX6Ji4We4CYGZXvX7HvUHOUBE-NhItktGdTSkonAXjQzpX-82xsNCHswL8ZIXJfcgqeh402D4xfmH4Y9GZGO4j2tlPBWE5po2wYmtb5qva0KH6Zk1tocndT4LqNr2o4r242cee4a2TYrOjYGCiuZrvsLX9UdouFLwFoKaTXhWprGcjgBheE7JO-fi_hdeWuQuOoQmGgSJBgdaKzUE3p3j0nXlBwRJ1X_8b5FvTQZp4-pJN3APei3lKYlH7vVZAnHfVmRqAkK41vX5PL_sF5YsXOQEVcOkB-MBVjULEkOzBjG1DZRH8suaO7x-1SSQKIrv6Hi2m-v4MPNrlAhRO5EEWLQqF2AjPOUzSy-OyCrY9Vu1DDzRpBN6eRsZFlLpcYXbyvLur_B-2UhdjNKHCy1bpB6h7nz87Em81ANs4mJ5U7MzC-A5fupCfFJiX4nan9leHOm7cjbYayvyxBBVZVzF8UGOnkqvWm-pqZNvzDGxdBA_YMDerHpC20dQAWC6Flms3k8usjaL3jU8rRYsbjEpmC2qL9U7KoZyJUMcm9dKZtqOW1M9CaSunH_6gTwlOpGUEoatYEr2alJDyW2Ei7f5tfLYEEyBznE6ntzqAIaGkxbauo6P9bZcuXk6Yc3R6cUIiws_kKQHfMvlDUsnrpflgtTznTAE5eVD6xwsafEoS2UJLKGnRE5VxjYs3Gwr-I3x--qCOYw_PC0QJjgnZEcMJHqdLM-1ItMfY89HV3t7ixnVNvAhYhYvBoTydQ1r4M8TI77BpVkx-ImXwoqCkjpMOCuISehFd_8dRkTdS2SaGxKqajl5jZT9_kL2OMKWfRd2XOgCVUBxmCaATB_GpoBydQk3frjUufcpJvKKnwdZKiLy10b-G4ywR_sYjvXRgY-6F-ZZMZEaOnfg--4PVsa6DTyimuseVtTtNPyS4zyASRqI9ZSxcU4kwo7Pa-BUbQGpfU0qJJQa3tD4kqaN6ZvT3OrPAOT0b21GOfUYkAXWL8eVImBPUwcF3Gj9kN0fcjhT5amRdHw1K675CRjcMq4pVl6J67xfWtnEQeTneV7xe5lxGpHqX2azEKw62lncJMOYbVt0r9RvrL01UDG1WXQdEAXvqUhbK_emiX2Cru_6gP_bnA7WAmEaY5wQxaF25NISdOs3uRvYnNPHob0e45KJCkgJyOGzbWpSJu1naxiSV4Xc0z8OJ88gXbk_eavHdOYY6w8fR5YD1s0XZ7BNrtwOkYqQb6E6PSLEsvBRL81aXE3i_ciMzB5Mduv5HuPadWfSxcZwQQu-p08Z4rcBhta0jcY-j9rRdo0K09CkFJ3o-OcgFc7XioxS1BB-j_IwlrxzLAVxrpex9J-DL29SZaGsMsaNWN0WGQewmAAeYzub480zsmOX1VoeqLA0X8aFWldtY2gzHB4O0vHc-QTCd61ChcrKG68uuPaEGCcvUdcD_s0cyWDK_5WmYOGQVPMNGuVberKtnYIZmu2gVgJ9CpZEXUtiTvfEqNMzRg2UamvbzoRI7hRcRc2C-ktC6ZS5A7Jr4r-ultOAZhMgf49OHVcVI7IaxI-IyNr5lZtlShRPwUB82aYX-eqHT1_KXP_odDkvP-1fea2v6SvhUIgMk2NMDxEZnuPwNeLYlmYAsNauRspL_4XaEuDUgawV45LKMWq92ZJVLNoBexSoCkKCqCG99WyuTJezwXwETDWhoFSC3pqIInh20SR473YCR1PjgkZhxo4mMOO0WEeSGX_WG8BlSQLzrucUJJX7knpkZkYA1Z62dUlJJgMCG8xbkvLga-xN2cSxgNmqYBe_V0XE0SnS7RokSUrKtZtt1urqCyp0wvJEhualDNlhnnZVmkCbQDZfQ9KFQcwAZdCTKtxiXDU0GEYBU2sJ9hrgMdeQS4vEri-yCmN0Cz8lqCtt3_UIaM8KN-P2Pt5S2i4MNoC1eWRtixgjIfenWWC1norKRObt98iBXP7XWqzn4p29Wwu-9TyJLSeEyH0wJJaiMzycKOsrImj_5OO6ilASnpuPaBNaH_CAWHWHRBc4qbaVQhN0p6dY4Y6TqA_4REHWsnmuitmtFt0AfUIH0OQ-F7I-Bm-q2b7t23TDgYBnbnGw7wM631SnYsCMSNQGgFz2iZxqio3B1mr860ajjE3TQQWmOp7JwpL4OvYkor7IwBPqnd8jCcIxckDbPCa-jPsQ2XVBMcn-fycsG_6SzwTrXm_wJTLcda5Zff2S_aKhK9Xy49ODC_X1Ce1L38IFLRkssqRaSSK5CZZaKv1CQ1MbA2osHZhaqneWvt4pNjOEhjngq8LZkynXb8MS7-KHYRU8aPGAOPcym8NIIzi8z9vFJuSzl5oldEnTIDIjD-jkypMTKgTQA2QoFqE3l28377JXETj-CcN9oc_KPtKcOvyLNv7WWx5cS_S5QRu8sD44RYG7bUrklNnB3ULBww7NVH0hIosl_RG1Edb_L7CPkSRm-7wd-Bm9SX9d-o6EutfBJ64oakjG37hq1IemhCcJzTZOzu79uJGarq7Yr5NB5W4Amd6L7k7ZV_ZouXMH_QLaB6e_pJ8T6sDZYNj--ebIG9IXMyuNgryGITm0l1So_JG0XmVBJEP2LDfjP-dFBNp9uheJY9lp4HwnC5L5hnmASzHxyZgMjbpqTztAuWObxdT_Ye3-EUvKi834tEj98VbuG95FyxeGUzgR2B6Bf0YJMdy2Nliz8I933L4HuDDcdS1sYm0QepsHeAkpT_inFVtaiTVwLwCyWEcg-88f",
+    "summary": []
+   },
+   {
+    "id": "ws_01636d8081495f65006afd670af90887d09ae992c5e14162e8",
+    "type": "web_search_call",
+    "status": "completed",
+    "action": {
+     "type": "search",
+     "queries": [
+      "how to write a YouTube script structure hook intro body outro CTA",
+      "using AI to write YouTube scripts ChatGPT prompt template",
+      "YouTube SEO best practices title description tags 2026",
+      "YouTube video script template examples hook storytelling length"
+     ],
+     "query": "how to write a YouTube script structure hook intro body outro CTA"
+    }
+   },
+   {
+    "id": "rs_01636d8081495f65006afd670db5ac87d0b3cdfde8ae40092a",
+    "type": "reasoning",
+    "content": [],
+    "encrypted_content": "gAAAAABq_Wcu-S59uSRJ4XgQhGJknKM_z0YFOjre5ArvMllvNGqlM_5JjfTKT66_VAaLe6Y3r44DlSgwj7z7iUg1STSQL9mI1mPjTehkY2-i233-9p-Xoy2mfM6TXCac6mweHF02LpwgUG533Yqsy4rHg-EFAiOXjAD-mc-FAWvKYQtQJWVdhhdaGT9wN3pWCIDNlhkrnaPUM-ptVKbPj90ZiYk1hQjp_urizjx-ykjNT53CCkmPx_ms8r2de0adgVp4_4Kc0aZ2pXo3pOhKEPHR3ygtDFTjzpDUyZ3WazREIyijt7M71H1oICtLo_cAaTxdU-qhelwYAapFZCqzrXiXrnWKPLS8CRGTH31V1fK_8NBiWlpRPtI-W4vSUJt-jLCagNcRvQfwOrPktZQXB0o2hHB7ZeB4zy3thE1ZBGlt3CGrmFRdXUaVNB_kyC-HWFlghFj1TuDMpYG_kpDKYVJ_hNk2YYQZ-jhPE4_0kJP7qQ4s8fPlCM_kDlGkVAqgRY9MgTuwML8sAh-hSAsEuO5DqKL2PbhxHEeEbDHpE1SZu0gYmdwcaM6xSnIR2vtVFkC7q3M9f8Xh0pB5QlGMbMbkzGV0-YgAdEg3V0ZMOsTsVH-iloKxThpW4d4LASw2ZR4PDKEh_6AbCAVmcR4WJA06R7j-Ai2ErlynvSNYB71pbXTuQiBcT2OyVM5Ob2LllFfSXkxvnvQBNIQnxI15SPtD2cyeitGjzc_Z7m9fOs-6PYLfoEj4U2_3SaaiXqtSyzyGNcbCitPAb6Zpj8hBtjGlmnfRGvIr2C8zzyVlAcKq00goznBGOUyJLUDag7WrRmVfmfdNGi0wTudxs9ultVOAG5QalXXXfPbosL5SgrK4oWg2nCN2YyBWYZGVfTnbe5S31PE8SGaMpU1AUHkhqxsNv_x6lnzKHubfKFCt8LCNwQLUFo3aYGD_fCmXdUt8Rq-rkEkQ1a-7NIX0HRzPblsXSquYrrUNr9RRthOMG97n3WeiAAaHSKZfEk8C7ryu5HIBV4jAvo-oxbX-1VY7GuNWfBOQGemDNpLBuNzHcge7okagsq5Yy41IGA9vjD59ssuNewXqngP0oIQbU5rAZGfWpp_8UF_ERK-UE68RlzBxmLuBCAqEHSDgH1pksOM0xRyn6Q_Pk-12GCPvn11Jw_TrcJl45zaQq25fBeRSeltJA2yGOXUUMMFeXMvdQNVE61KypsHbF9WEK_CS_LheikgYm5RCEibhr2ElafF3ixxNRHtR1IAvFhCc_eC0de2yumR5mdRYrXN_-L2TMb-fVJiLWRgS2Uxzp-U3zcuvrYkVygJn8Q6GdGfM26Gm37ZVP-IJ4ZWeHCnCOLQBO-j7UGZBoM_D70j0m2kJ51LXHKtVxRhkIANkWsVVtowMERRKvneR8mEVRtwLYZrpAMiCAtcDx12IXM2GloDxu0fs0JyMvnwGK_m3bh9wHQ54OcehtfEnb1MC7KMeYOXT_c2dV066PJQhiVMSkmPt-JG4GSUqfADciean9VRsui1gGwlMIcjQI-0YbYieJCHeibvJgyvzXxbZvyXWkHet7HmVKG7S5kvLr5S23CHjf5e7jEnoGzW352uAf-77jYnkYsHqalwSz2L0FOfgUTU6xV4gqBZoviB7hGyQbgT0A0A5-qkmmnWW-jNWXF752KEHP3ArdeA7Ochtt7bPdnbghOKbXEVb9r18jEpBNRAprgymON-ChNnTcu0UREN_pWZAt3xpWeaEJo1P4tx6dKEMdbcKGbfbtK0lWiWCRKHmbzNrMq-jEpfEBvjNt7VjzdL-d-SYUbkS0FGmVln3mEB-hww9g6xgZBNTTjZJN4dbdlBNyyxo7rBHzVVuX_BHVprhQe_1V9NeJDQ7FyzGNfmHBDXAPP1HY_UWcn33zLBR2SemvNu2sazB05eVxnyDakRKQB0T0_8yI5YbR1sODOTE0iA7x9ihe4kbIPtlv0hHUtsKDYbqXWeNAFus5YtW9YKiOFn8wA0SZk-CgsThMCzYDX1XqSw0cUtn0zFu_VzSVZs2fdqZtXIbA7B4-thmeyyy2RW74lmWksgne7zB4hAtGB0VJUaJY8SCgkyFwBmBTanm6gikThf4oxO1HUHFgFZs_yrPB5-0OJi7ZpUqDkn-yCzLWDdkAd-ADFBjPKmQgvmSi9gefZs0b3_0_TRDbiSXGOMQukfoVJmIf5FFhOihxz6nzxPIUsrbLUJdAU9UbDGDCUqM93HPckle4XIJI2gcEfIexQejFAEdjviKVaTkPSZXRcEtpn_MUQpN_ahKRQI8O1Tx4fhMh6Um4VXS9FIjPFLFQDboJ1EpyXJZdCBWHmR7Z-Ynz5VKvmK3cBsHR_2JZmMw-SKh1gC8RlVQY2HGRC7mYljyNV8dniF9cEXZTyWcNYD0nD2fqPahM4YY3mD8EuDR7-5SXSh7z70nD7o3gynO8h7qfab9NZW0eMA8lk-dT7_OeS8ETv-R_LTPM_apNWL9-R-NyhXimSVwVBqK_sOuvyD901yUHhKDhrmF366T4ehSIAMnfBVWDwaPdImgTeRNKt8PBf7BQfH4GBsurQ2pZU-9md9EObHiVRW2W-4mrH0QNmAUoySFDvCuECDCAk6piGSKAi2cmuAvYZCFe0kGiDu4tuHElBlKiCx1ZKW3kBoJsVrk30zrJeC9Thmrdv4626tI1SbL3e3Gb51fstzMbWHhqlXeKfJifQEezHg6yYdSWM1igw-txMCokq5GLjFaV3369dP_4m0j8wS63UOzhtokyAQf1G5dHfoc3OgzyN5BXSm8tSinl8AI4-Tv6m_B51XEQELRoo-0Hi5cTqdlqt8KY0hgF9Y7nczvdiFQ-iPz8lGuscFF_j6FTUHR_YtTTBQX4rjDuecyMwKyM8IGZDLci0Lz-U91Z2DYb9kDRZIm7Vxv-rrpwiHr7I-PAszRk5fWS76E34_5Z0yKx_yiJYLjA_RbfDtbMayHf16QK7iIK1IqvE4mF2FDx6TwUXj21-VnsiNCXIW3suWPwhbTBYs5P0sh4cGxey3zZofLLwgbVu0JQO0_pqWFvJrxpAWJcJnAWue7MM_wvBO4-06Sqttp-ZxDitQ8pT6nVx0j4RKABAxi6rrgS3B5NbkOKoFG0n22RS0QPwGHOK3IzikPleFUpQg8OORQHad6p5s414nGpl8YFZGE_Y-Xp6c6gtNE1bi14ywin-vbALp8UDMNqibSVbzNo8wQiSUqZVE5RZcjlWwr_R3q5h3L-wH386UGE9kqGhxvhJ2XXxcx2DAqRcx9G09sjD4SwjUmVt0cCiEAPGmeZhYbAkt0p3Thl3agXkGmSxU049uYgs0UfYhoW4W3TFrGsGlUrMmM0vuH9mIEKk6BdtFVa5gRvAC4OzzxjLZFuIbx7fEEHVfELM0YGepWhzHXSRugjqZkCV8gz5hTHm2P3LmWGc7xXJYoiChgU67gL-DE2kxZ7SQrOPawXKImlzkY9mRsgUNZ6XLso6qOaMfWmOobAH396sTQcLH86KzMfE_tS0ajs7agFgSyqWFqScL5aodPj3fOiESf8fnsjnIA2FgXX5C1_zSr5oGHBpGYrDUJiz1htXexoy35Hl-ipE78-6HeCfA48bootVhgwY74r63wtag9en6QHWLa5-VPYkLoiaSl8jFiCmy_BV6lZlazbpxQEKdsMg9eXru3AISxqIbPzIzN4faymzI6CUOEXtUJ4WEES55v9cDVvnhgdaZ62-w42vhT1GRV-Gfhqcfmm-X2Zv5HlNPkMzSdyFzT6SWvzi27jQl_VEWQcN1S47VQW1jfXqtIncDOXWHGF9_JwBUizrdqkSekiDhaYBJh7Jzfg1_HayL-fF-mBxOlbjR2py-RzwOnf_HB5FaJZlnffYVUgL0LQgYiqOc1qEtzzM4tL2AlAoYfEV0-jYntM27qZlkT0yc8ZEOGzA9yYEWSQcdclPVbPKh7nL2nFxCKLqE1bLwFkG__83McPLAlx_qmc1lQDMWJrCmFT-P2Qj57oEvkVmUiy8N6AQbLEB3itMNibfMfASSbyYq8zqWdWi0NvwgoLhbnZQofX2TtYBYPO2Sg3M0lFSUDjFVxwXGBY1-EZzdJ7Zb_FSmn-_G72Ob2jeeoB0NeFpi2su_3JIp-w2RbmInzb6baX0aWkoS-X0vDbleo7cH03oAwvGp1qz4r1TlJfoUffZmsUWZ820HcHLHhWPdU-jw6N5svVuJ6zspe_GhLoVI3OEZCBds_TmScxHfeu7GFm52lHlygix9YXyca1N67XqkIgGkirD7TopeE5loEXHvbQqf2TUnjmMl_ZsFPYs1kOFlwV_c-a5mNPVdPRNM5Njhvl2rbKpG-Mg_mpaLWELnPuDt7jpXELSQJSVXsTcK8AO_3f3MzL-NCy8YqeFIKDY6ElNOc42GHkNTk3NWXc5d17lJc-5I44HK3g6agjgPmuZdfIMi6Tgo_IKhoKyHWT3x5ifunmhsGZLch5ryAoDn-1uUfMkZXawE48f8U46GJCXhuOeQC1ODmbZz71vEq4879ZIxpj5yYiMbWJCQWJk204wvCYkYmoxVOfYeOxqz9X9hryy-h458DfD-xGreg7I9KvAhJpFYiMnZltLP91gRr-hk1n_H3WeOSFNBctbWRyE4GaWzqzvxPQpxkVgdEBMb963nFjOobtRBIqwS20sRNIw-n1jD6ZVIS2sRnf8qSaMh-H6gWot4z99htlasbkO-nEAfCdztAFLXRIL7DpOHx-TFvXcGvDSZRm4yr4JiKYqyiXTIpnPct4NqjihRgzi-lZxqTf-h_9LdjvW1Ga4BYdObSOj56MNvMRqnF7uvghC6tI5nSG6ueYlBNq1w2PqwWvepMDWlOFcVghAAhvitqmF3YgvidU0MjxGKM7qzPccHcjfL8BatSXhXg1F6lO4LuXJdhx-fEto2h4whTFjFr7RitYY7oyIAhxyJL3jVAZyXOBySwVAQeDYQYo2WTPTojrKlzPVHkcsnfzY5MnpPGvZq0TqdbZ8eMydCWd7q4Lzt27pH_wnnXl1bnYcfVcyk5VnVV7V0SfXJXfA_KBmHpz7wUcusL9d9Z_r0iCTsAM5KKiFYOShXOsQOxfO-bK5yMcoCnU0xNuGQlqu3tIEIoGXfPob1DI3wi-HgOFvcIi0Dhp2mHVoBwz47qUhryo3B-v1TphTmVTn5wwd5CxUSRe_uRgXhL5F9-wMlEsHM26E-wcLD2LYZIYJIhRGVUhhMf8ufUzpeTRcB1vwYHwFhqEv1I38KSCsfiwlXujvpE2MhZhg1960G450S9BMzQavP5wicWBPypa-_a46SqND6XjPjrjsAqjkRVsfV6ki_OU2HBvr-Dyn_s80BHDMIX3Z7qBeas4kgCsqFdW0JITafNVSNi09SAhiM7eqQ6Vnrpc8Y7Vfpa4X-zFHgIqKAExyUXgc1W-CphaU99yR2wgjWUN-8k7Z0UPk4GhPC3IDAct9khnjoB3qi-9DBCCbHwODIY0JG8T95D-hGnnrNl1U0l2jeCJ9N-l8qs9NFXSaXNajLnrOo-kPDFPwOd5kOXwqJgCkFhNMleI_iqk9RzjkqU09XbAobJ5bw647fz2zFQ3C4FsYnYHOJpDt4h70hCxqmT-PMOhyMZomJF3oB1cU--MtiW6GTEEmWyOZubXLSrZPbaTXjW_0525XQ5inTP-g2ImivtSFIwWzu9N2Q7SkD2je9RDUzlBLKRu5rLC-lJMmaWnq1CYbh3zBrlbdJwfivY42vN8I9FF5kOi9C2SasXxaTVGaPhKzg9e4yW1DTBSzA2RuoXyHvBPhe6Z0rgg71sgc9vMtFEvSyYcU0M3NM6RmywUu_pD7X7RtWedk3uRUaTHBw4dDU1LdmlP5JdlZvAp5r9wIkF5ACXCM9HnYhfJMpkaewYcSm26a0tr0ju77RJ56Q-4vwZs5fGIv_MVaGJRg29W0dZPbkJ2sAvzsrfH7QwSoBu2aqHJgATduF5fFrJXX16_ecuumGqK7TuMKGLbvcZ-0W0zEfmvh8GcwK7LmSHNgPknITZyZBGppW_hqlJvGq7X6yBtZIuvHBzM7nepfqo87l9r7a1Is2H18ulgtLSlI4zcpVGvesiJ6Peqeged7OYBalh_v86x-TjMv9CSvQZdYLaof2WjO_uw3zg3xmTjw_UsjvxqOSQ8Det3TUOWgTxFFc5azu5-8OTrn8ryzNvn0MzYfj4qVj9qnaIzv8RbFOKMR4zzmNDJJvzmJTIU8V2pbUemGyRZG0AtRW8UxYzypIDoFOMfuVDvntXnlgA_y-iMtfdByUWsivJyi2J-7tcA1BU0VMtBNypCpwGXSNM0mSVrjHQgHsl68T60qsS0n56wJI-Kf0QQmPIyNU_7tw3-kqBBKGb_V6x5SkbCcfzsdkg8RnVjm8ZYIbX0NGM4KvUxfr02xzsYvvgOM7fJpHB-v2cEWkgf-Me9Iiplcflc_H1_JcDQt_7UESBaNdVCATyf6Dh-zpjU75Y6KjGZvdErVNq4bSHuIQu3d-CeeoDmhmBB_eOfCJlTWoY4sd8rtNOP1nLX9EqrTv_6vuyjQZ55gqjiGS_s0FN7DJRgI8_BgMJmXk8-MI8pkgwYI29oMNvsMuKQeyBr6aimN1uFvcyVcT_odlO9hS2T4G4I9uuYDUi2RurSl2KT_GfFUCs3jUTw9MnkYcombprJLFU4YINteAbG_CivvX3KhGb8F2-T9YvUSnq932qwvfiLNbHDa8yV4mDGlk4RGx8s6nBwqVA77FYIrpVyL_k9IqY2XhqOSpYKsGVa0du13hyIs7RPpjz2OOBWyuMSreQXH9lCdqUImtq59eXKumMfq26nC8U-ON7E0TodIB9w_ApcUVhmRX4YI0q8v4ron_LXcHvCRPH_s-vnPxNEuIyHUbr4iMZ0a0A61gHaOhMtPo-5nPEPz9qodpFST1hJoYnmkntocnC3HACO-Cgaqhpgq5bvWnhomRdelzx6vH8lCJ13p2DNwRzTcQNcbQC-UKwYwFEeRlFieSL00REK1f26WLIJnE3hBUbulE-BbJIIAAsg7bfxBXf24dowWMmk4NGrYv5L65Bi4myn7qvxcfBT0GAwyPESCdTA1J_DvAoN5h1OegEX_NH-2g1YzcxuIjIGs36j289pUIu36M8mPf0Dc6BUB7bBdbTBsI-l8rSp_57oi3PlYnVrepedUvka-wxb4zWi-VExFR8qkoAHrHwLMvXet9yA3gCe5yz5Ih4qtRBFklMLDrsU1hucBI1bDMiZ5YJ46jsN2gmARNdYcRGxV_BFMbB6cshS2OzNsdVB1aI-1VQVvXZogD4Rg0Q_aqB22Hzl0fkrCAXPiScYWWc3DpxGb7mBg9Y2iw9kcdpaXcV46lLh-zfROebmsLVn-m2CQ6LCMTLsN_BE7PctqpMxSY8VY17oTxzVmPADT8-Sw09LqwIvi6JS9lJXV4jj-UGEBBxnx39mj-Vb_TtK6reSX_VcV2EHjA9tnhDJK8eRmpUGmFCpYAByCOzOyEh5AlwXdTNH0SRagAaUBGmHgl7lQ2bAxJl9CglWTBGr4pW6hecmeddalbN_ajfSKuqhaffyXfQ7dfu3_iA9tkNp8eW7CkKXTV8bRrpfV7U5ppIimXxU_WIPDSy6VoJDVSYahcNfWQgtHd5eEhuICuv0qUhhBHkgqH7FG7VDjoO9majviurPAO0AnvPQvwlq877N1Wcm_VACicMKK9N0tzNZNF50PqWX6jA2CgpHxONTgr4F9klecKwUlS0pd32gqqbvIQLiaSLj_mhZK8Azda9Kq5C5l2p8vtxQGvM0u6IZ42D-TQzVGmnb_rxAK1-oAXH1h3BEzxn5S-K2EoBY3l8OIZrLlNMAVrIh7MShHBO_hjAPYi8gboq7EYatLgTWknlDJCn7ZT9mFbrwABZIy4jWJEa8gG4I02qTTgpgoBvyU_qQhiT-_93II4Tk9Uh4rPky7mQYLbLSxb4LRpL1FJuWxr5gzjXyIJXv0P6H_EU-3lzFCuAeCDKK0iFY4eZOkFi7RKLNfKVx1dyYuejsvBrxUyIgrWkFpnrFJwVbzhSL55uHtwwRybdLyTNG-BAD97mO4TZw7VvZ4ZQM9ojaSSMYT46KRsmMCNqhYOwLHLowixye2m0v_ZPEQnwHmRgjD6gIKpHxwKJOL1RcYlRDNoX6sXGY3-Lzf3L_oOEGCSu6WjDBzsysabKla6xTK0Kb87ssioR1cx_Zy7UyipqrmRU-Fo7uI7gkPimsvKrN5VdfZNT-5lb3UuVsKAMi_AsI-Z_Bj77LU6RE85AuzQrsIRbwqlLN7RnxQRGMrewcbIQ_qRHIDrTn6NrbrHYyNvlAUbrZCr0G2J-n7z7rRlKyr3jUDmzwFp7hI3XzyGTliAzf-dff5W7kDLeK80Zuv8OB5MJsk0jB0fcxPnDuwtTAckNSYnZL_vVOt3EkFEwCAZiPQ8iZp50AQLbzvwn9etvJTzeJ2Mlldtct75wAGNSbvFkVBzwuN91JcCWnqzXGyQaEJSGa7ZTFTCvexR7TGlEgRon8t-HyWBRha2ErrNnglsCfRzBzCctisrsEwHjAodjnLhKqbnLdUnD37d260rn_WSaQ5j_mXh75u2pbxDgTVevq85nNnzybeFRja4b-4hv7Nw5gbWbrle8e6ZaeKoSjwY_TIgNgEQMs4NGi1vGLiUnPL_-xAbSX6XKi3s6oZpMQEfjH4MMLY1uXJAazsKcZ_mZ68B8R7s7BcyHtle4HjzlvOktD63zL4kp51fo1WYuGrYDAI9yO9RKiJwPqrnT40XrIZBrF1Y8tfu1NpSqOBGR7_RjA3GRiRnfDKikadX0338oPI0maAH-pWZWkjMadGCCls4YiRXn7ZUdI4y2UhLIgsZD3U33GORoVDiedyxsrdK1qUkY2MHmPWzHV1TUi84TCrEDAKuVQ4xedmH0nxtWKQl6FQkx4phr_ykisDFVsD-mDyPXC8cP_FOtqCKy_eqe4ZMdMIprEefjYSJ9oIhnHFRdMvoshlyqcc3egm5IbhcC5-F-VLzusjtBL1Ps2K4J1qXbKJJXZ7msdrzZKFUH4Wack9RquJeXNEheSrll-auCoZobnY_qK_zHf5lZfCZoj_m1HUXQKDYLOgnL6-8lWlDYpNvHIGspyDvR7xZoxI4mSLn6Z3r1d2FmoEtM2u4cemJLaomZlz7-GIGuxeeuvrMsqa29ast4ThD8d653EXLVj0QWafPSXBrphsAtk4erZ03Q6t9Nv0Ik2eB964ZVYIykOHqnVwz_AaX6HM5aEnH3rseeXQknYtQO4moASWA9iAtKKTTaiIjbde3Mmq7MxcBbCU1WZB28iHLIFiPGiv7mmwAJi6DKKe0gh8ZuCzG_PGTO_rchMyzGZ75QHDtCERxbqABdPsnq_0pwu8KXtVY4wML77EZ5DhZxP_l38QGSPzzN6mKZZhEUHbjNk7TFu1972GW0cQz6gl8RcFNfV99igLdPGQfLlk7ATWdpzU8vHzBTDf7j4fl5nJc56S8_Z8bdZt0jLi0jNNy8iBEcn0IWewdKZM98dVxEzdFLKNkdklV65547v-Z6Ovt1VeXLt8VqaOuOuWunQb4L9EhMtA1nnmu90fsyxoux3pH4SmKzuIO6fiCD_MEYV9ExA9r-rMbizfEdnuIoudJWwOM9wFMRFzDyhMczoX7hGCFNVagAJsKdsTZ4NbvDTT9ltaohYI4=",
+    "summary": []
+   },
+   {
+    "id": "msg_01636d8081495f65006afd671e1df887d0995ba09e24d81094",
+    "type": "message",
+    "status": "completed",
+    "content": [
+     {
+      "type": "output_text",
+      "annotations": [
+       {
+        "type": "url_citation",
+        "end_index": 186,
+        "start_index": 98,
+        "title": "How to Write a YouTube Video Script (Template + Examples)",
+        "url": "https://vidiq.com/blog/post/write-youtube-video-script/?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 601,
+        "start_index": 513,
+        "title": "How to Write a YouTube Video Script (Template + Examples)",
+        "url": "https://vidiq.com/blog/post/write-youtube-video-script/?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 827,
+        "start_index": 727,
+        "title": "How to write a YouTube script (with a template) | Passive Array",
+        "url": "https://passivearray.com/blog/how-to-write-a-youtube-script/?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 1027,
+        "start_index": 933,
+        "title": "ChatGPT YouTube Scripting Workflow in 2026 — From Idea to Upload-Ready Script | Techtippr",
+        "url": "https://techtippr.com/chatgpt-youtube-scripting-workflow/?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 1276,
+        "start_index": 1188,
+        "title": "How to Write a YouTube Video Script (Template + Examples)",
+        "url": "https://vidiq.com/blog/post/write-youtube-video-script/?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 1523,
+        "start_index": 1435,
+        "title": "ChatGPT for YouTube Scripts: Prompts and Workflow",
+        "url": "https://chat-got.ai/use-cases/youtube-script-writing/?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 1774,
+        "start_index": 1660,
+        "title": "Metadata\n\nKey Concept\n\nMetadata\n\nYouTube is the wo",
+        "url": "https://www.thinkwithgoogle.com/_qs/documents/1601/youtube-playbook.pdf?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 1959,
+        "start_index": 1871,
+        "title": "How to Write a YouTube Video Script (Template + Examples)",
+        "url": "https://vidiq.com/blog/post/write-youtube-video-script/?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 2162,
+        "start_index": 2062,
+        "title": "How to write a YouTube script (with a template) | Passive Array",
+        "url": "https://passivearray.com/blog/how-to-write-a-youtube-script/?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 2302,
+        "start_index": 2214,
+        "title": "How to Write a YouTube Video Script (Template + Examples)",
+        "url": "https://vidiq.com/blog/post/write-youtube-video-script/?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 3862,
+        "start_index": 3774,
+        "title": "ChatGPT for YouTube Scripts: Prompts and Workflow",
+        "url": "https://chat-got.ai/use-cases/youtube-script-writing/?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 4619,
+        "start_index": 4554,
+        "title": "Making AI-Enhanced Videos: Analyzing Generative AI Use Cases in YouTube Content Creation",
+        "url": "https://arxiv.org/abs/2503.03134?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 4991,
+        "start_index": 4877,
+        "title": "Metadata\n\nKey Concept\n\nMetadata\n\nYouTube is the wo",
+        "url": "https://www.thinkwithgoogle.com/_qs/documents/1601/youtube-playbook.pdf?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 5325,
+        "start_index": 5237,
+        "title": "ChatGPT for YouTube Scripts: Prompts and Workflow",
+        "url": "https://chat-got.ai/use-cases/youtube-script-writing/?utm_source=openai"
+       }
+      ],
+      "logprobs": [],
+      "text": "(Calling a quick web lookup to pull best-practice sources I’ll cite for the steps and prompts...) ([vidiq.com](https://vidiq.com/blog/post/write-youtube-video-script/?utm_source=openai))\n\nHere’s a practical, copy‑pasteable workflow and prompt set you can use to get AI to write YouTube scripts that actually perform.\n\n1) Workflow (what to do, step‑by‑step)\n- Pick one clear video idea & audience (very specific: e.g., “beginners who want to learn Premiere Pro keyboard shortcuts”). This helps craft a tight hook. ([vidiq.com](https://vidiq.com/blog/post/write-youtube-video-script/?utm_source=openai))  \n- Ask AI for a one‑line hook + 2–3 sentence value promise (first 5–15 seconds). Test several hooks and pick the strongest. ([passivearray.com](https://passivearray.com/blog/how-to-write-a-youtube-script/?utm_source=openai))  \n- Generate a short outline (3–5 main points or beats). Use the outline to plan visuals and timestamps. ([techtippr.com](https://techtippr.com/chatgpt-youtube-scripting-workflow/?utm_source=openai))  \n- Expand outline into a full script in sections (hook → intro → body points → payoff → CTA / end screen). Keep each section snappy and add visual/shot notes. ([vidiq.com](https://vidiq.com/blog/post/write-youtube-video-script/?utm_source=openai))  \n- Edit the draft into your voice, fact‑check, and time it (aim for appropriate length for your content). AI drafts need human trimming and personalization. ([chat-got.ai](https://chat-got.ai/use-cases/youtube-script-writing/?utm_source=openai))  \n- Add metadata: title + 2–3 keyword phrases, optimized description with chapters, and tags — these help indexing and discoverability. ([thinkwithgoogle.com](https://www.thinkwithgoogle.com/_qs/documents/1601/youtube-playbook.pdf?utm_source=openai))\n\n2) Structure & timing rules (brief)\n- Hook: first 5–15 seconds (promise what viewer will get). ([vidiq.com](https://vidiq.com/blog/post/write-youtube-video-script/?utm_source=openai))  \n- Setup: 10–30 seconds (why it matters).  \n- Main content: 60%–80% of runtime — 3–5 concise points. ([passivearray.com](https://passivearray.com/blog/how-to-write-a-youtube-script/?utm_source=openai))  \n- Payoff + CTA + end screen: last 10–20 seconds. ([vidiq.com](https://vidiq.com/blog/post/write-youtube-video-script/?utm_source=openai))\n\n3) How to prompt an LLM (three staged prompts — idea → outline → full script)\n- Stage A — Hook + angle (use first to refine focus)\n  Prompt:\n  \"You’re a YouTube growth writer. Topic: [insert topic]. Audience: [who]. Give 8 attention‑grabbing hooks (single sentences) that promise a clear result. Keep hooks under 15 words.\"\n- Stage B — Outline (after selecting a hook)\n  Prompt:\n  \"Using this hook: '[chosen hook]', write a short video outline for a [length in minutes] video aimed at [audience]. Include: 3–5 main points, suggested visuals for each point (on-screen text, B‑roll, cutaways), and approximate timestamps.\"\n- Stage C — Full script (sectional generation)\n  Prompt:\n  \"Write a [length]-minute conversational YouTube script for [audience] using the outline below. Requirements: start with the hook, then a 20–30s setup, then each main point with a clear example or demo, add a mid‑video re‑hook, and finish with a payoff + single CTA (subscribe/watch next). Include visual notes in brackets and put timestamps at the start of each section. Tone: [friendly/energetic/educational/etc.]. Target speaking rate ≈140 wpm. Outline: [paste outline].\"\n\n4) Prompt to rewrite into your voice\n- If you have past scripts or a transcript, feed 1–2 short examples and ask the model to \"Rewrite the script above in the same style and cadence as these examples\" — give constraints (word count or minutes, emoji usage, filler words to avoid, etc.). This improves authenticity. ([chat-got.ai](https://chat-got.ai/use-cases/youtube-script-writing/?utm_source=openai))\n\n5) Quick example prompt + expected output size\n- Example: \"Write a 6‑minute YouTube script about '5 quick productivity habits for remote workers' for beginners. Tone: friendly and actionable. Format: Hook (≤15s), 6 numbered points condensed into 3–4 main sections, mid‑video re‑hook, CTA to like & subscribe. Include visual cues in brackets and timestamps.\"\n- Guidance: 6 minutes ≈ 700–900 words (adjust speaking rate). Ask the AI to produce timestamps so you can map to footage.\n\n6) Editing and fact‑checking\n- Always verify facts, stats, quotes, and how‑to steps that could be outdated or harmful. AI can hallucinate specifics—double‑check URLs, dates, product names and technical steps. ([arxiv.org](https://arxiv.org/abs/2503.03134?utm_source=openai))\n\n7) SEO & upload tips (short)\n- Put your main keyword phrase in the title and first 1–2 lines of the description, and add chapters in the description using timestamps. Use 1–2 strong tags/phrases. Follow YouTube metadata best practices for discoverability. ([thinkwithgoogle.com](https://www.thinkwithgoogle.com/_qs/documents/1601/youtube-playbook.pdf?utm_source=openai))\n\n8) Ethics / monetization note\n- Using AI to draft scripts is common and acceptable, but personalize and disclose AI use if required by platform rules or sponsorship agreements. Fact‑checking and original value keep you monetizable and trusted. ([chat-got.ai](https://chat-got.ai/use-cases/youtube-script-writing/?utm_source=openai))\n\n9) Ready‑to‑use prompt pack (copy/paste)\n- Hook generator:\n  \"You are a creative YouTube writer. Topic: [topic]. Audience: [audience]. Produce 8 short hooks (≤15 words) that make one strong promise. Rank them 1–8 by likely retention.\"\n- Outline maker:\n  \"Using hook: '[hook]', make a clear outline for a [X]-minute video: Hook, Setup, 3–5 Main Points, Mid‑video re‑hook, Payoff, CTA. Add [visual note] for each point and estimated timestamps.\"\n- Full script:\n  \"Write a conversational YouTube script for [audience], length [X] minutes, tone [tone]. Use this outline: [paste]. Include timestamps, bracketed visual cues, and one clear CTA. Keep sentences short and punchy for spoken delivery.\"\n\n10) Offer\nIf you want, tell me:\n- your topic, target length, channel niche, and tone — and I’ll generate a full hook + outline + 1–2 minute script sample you can record or iterate on.\n\nWould you like me to write a sample script now? If so: give topic, length, and tone."
+     }
+    ],
+    "role": "assistant"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "in_memory",
+  "reasoning": {
+   "context": "current_turn",
+   "effort": "medium",
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "store": true,
+  "temperature": 1.0,
+  "text": {
+   "format": {
+    "type": "text"
+   },
+   "verbosity": "medium"
+  },
+  "tool_choice": "required",
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "total_tokens": 0
+   },
+   "web_search": {
+    "num_requests": 1
+   }
+  },
+  "tools": [
+   {
+    "type": "web_search",
+    "return_token_budget": "default",
+    "search_content_types": [
+     "text"
+    ],
+    "search_context_size": "medium",
+    "user_location": {
+     "type": "approximate",
+     "city": null,
+     "country": "US",
+     "region": null,
+     "timezone": null
+    }
+   }
+  ],
+  "top_logprobs": 0,
+  "top_p": 1.0,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 9085,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    },
+    "cached_tokens": 3456
+   },
+   "output_tokens": 2512,
+   "output_tokens_details": {
+    "reasoning_tokens": 960
+   },
+   "total_tokens": 11597
+  },
+  "user": null,
+  "metadata": {}
+ }
+}

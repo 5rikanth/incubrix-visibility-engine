@@ -1,0 +1,75 @@
+{
+ "meta": {
+  "run_id": "day1",
+  "question_id": "q054",
+  "engine": "groq",
+  "market": "us",
+  "question": "How do I clone my voice from a video?",
+  "checked_at": "2026-11-18T09:51:09+00:00",
+  "prompt": "How do I clone my voice from a video?",
+  "location_setting": "none (no web access; model knowledge only; max_tokens=800)",
+  "model": "qwen/qwen3.8-27b"
+ },
+ "normalised": {
+  "location_setting": "none (no web access; model knowledge only; max_tokens=800)",
+  "model": "qwen/qwen3.8-27b",
+  "answer_text": "Cloning your voice from a video involves extracting the audio track and using AI-powered voice cloning technology. Here’s a step-by-step guide to do this safely and ethically:\n\n### ⚠️ Important Ethical & Legal Note\n- **Use only your own voice** or voices for which you have explicit permission.\n- **Do not misuse** voice clones to impersonate others, spread disinformation, or commit fraud.\n- Many jurisdictions are implementing laws against non-consensual deepfakes and voice impersonation.\n\n---\n\n### Step 1: Extract Audio from the Video\nYou need a clean audio file (WAV or MP3) of your voice.\n\n**Tools:**\n- **Audacity** (Free, desktop)\n- **FFmpeg** (Command-line, free)\n- **Online converters** (e.g., CloudConvert, Zamzar)\n\n**Example with FFmpeg:**\n```bash\nffmpeg -i input_video.mp4 -vn -ar 44100 -acodec pcm_s16le voice.wav\n```\n- `-vn`: No video\n- `-ar 44100`: Audio sampling rate\n- `-acodec pcm_s16le`: High-quality WAV format (recommended for better cloning results)\n\n> ✅ **Tip:** Use a sample rate of 44.1 kHz or higher and mono or stereo WAV format for best results.\n\n---\n\n### Step 2: Choose a Voice Cloning Platform\nSeveral AI platforms allow you to clone a voice from a short audio sample.\n\n#### 🟢 Free or Freemium Options:\n1. **ElevenLabs**\n   - Upload 1–5 minutes of clean audio.\n   - Creates a custom voice model.\n   - Free tier limits monthly characters.\n\n2. **Play.ht**\n   - Offers voice cloning with sample upload.\n   - Free trial available.\n\n3. **Coqui TTS (Open Source)**\n   - Free, local, open-source framework.\n   - Uses models like `VITS` or `XTTS`.\n   - Requires technical setup (Python, GPU recommended).\n\n4. **Respeecher**\n   - High-quality cloning; free trial with limited use.\n\n5. **MuLab** or **Wav2Lip** (for specific use cases)\n   - More focused on lip-sync or speech synthesis.\n\n#### 🔵 Paid/Professional Options:\n- **Descript** – Integrates voice cloning with video editing.\n- **Aivox** – Strong English support.\n- **Speechify** – Now offers private voice cloning.\n\n---\n\n### Step 3: Prepare Your Audio\n- **Length:** 1–5 minutes of clear speech.\n- **Quality:** No background noise, music, pauses, or overlaps.\n- **Consistency:** Speak in a natural tone, avoid shouting or whispering.\n- **Format:** WAV, 16-bit or 24-bit, 44.1 kHz or 48 kHz.\n- **Mono or Stereo:** Mono is often sufficient; stereo can help if the platform supports it.\n\n> 🎯 **Pro Tip:** Record in a quiet room. Use a decent microphone. Narrate a neutral text (e.g., a news article or book passage) to give the AI varied phonemes.\n\n---\n\n### Step 4: Clone the Voice\n1. Go to your chosen platform (e.g., ElevenLabs).\n2. Sign up and navigate to **Voice Customization** or **Voice Cloning**.\n3. Upload your audio file.\n4. Follow the platform’s prompts (may ask you to verify consent).\n5. Wait for processing (usually minutes).\n6. Test the cloned voice by typing text or uploading a transcript.",
+  "citations": [],
+  "web_search_used": false,
+  "truncated": true
+ },
+ "score": {
+  "mentioned": false,
+  "cited": false,
+  "google_position": null,
+  "first_mention_rank": null,
+  "competitors": [
+   "Descript",
+   "ElevenLabs"
+  ],
+  "competitors_in_order": [
+   "ElevenLabs",
+   "Descript"
+  ],
+  "competitor_domains": [],
+  "cited_domains": [],
+  "answer_box_present": false,
+  "answer_box_domain": null,
+  "aio_present": false,
+  "aio_source_domains": [],
+  "score": 0
+ },
+ "response": {
+  "id": "chatcmpl-baa9441d-1d1e-4419-b501-0698c77bc8ee",
+  "object": "chat.completion",
+  "created": 1794995472,
+  "model": "qwen/qwen3.8-27b",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "Cloning your voice from a video involves extracting the audio track and using AI-powered voice cloning technology. Here’s a step-by-step guide to do this safely and ethically:\n\n### ⚠️ Important Ethical & Legal Note\n- **Use only your own voice** or voices for which you have explicit permission.\n- **Do not misuse** voice clones to impersonate others, spread disinformation, or commit fraud.\n- Many jurisdictions are implementing laws against non-consensual deepfakes and voice impersonation.\n\n---\n\n### Step 1: Extract Audio from the Video\nYou need a clean audio file (WAV or MP3) of your voice.\n\n**Tools:**\n- **Audacity** (Free, desktop)\n- **FFmpeg** (Command-line, free)\n- **Online converters** (e.g., CloudConvert, Zamzar)\n\n**Example with FFmpeg:**\n```bash\nffmpeg -i input_video.mp4 -vn -ar 44100 -acodec pcm_s16le voice.wav\n```\n- `-vn`: No video\n- `-ar 44100`: Audio sampling rate\n- `-acodec pcm_s16le`: High-quality WAV format (recommended for better cloning results)\n\n> ✅ **Tip:** Use a sample rate of 44.1 kHz or higher and mono or stereo WAV format for best results.\n\n---\n\n### Step 2: Choose a Voice Cloning Platform\nSeveral AI platforms allow you to clone a voice from a short audio sample.\n\n#### 🟢 Free or Freemium Options:\n1. **ElevenLabs**\n   - Upload 1–5 minutes of clean audio.\n   - Creates a custom voice model.\n   - Free tier limits monthly characters.\n\n2. **Play.ht**\n   - Offers voice cloning with sample upload.\n   - Free trial available.\n\n3. **Coqui TTS (Open Source)**\n   - Free, local, open-source framework.\n   - Uses models like `VITS` or `XTTS`.\n   - Requires technical setup (Python, GPU recommended).\n\n4. **Respeecher**\n   - High-quality cloning; free trial with limited use.\n\n5. **MuLab** or **Wav2Lip** (for specific use cases)\n   - More focused on lip-sync or speech synthesis.\n\n#### 🔵 Paid/Professional Options:\n- **Descript** – Integrates voice cloning with video editing.\n- **Aivox** – Strong English support.\n- **Speechify** – Now offers private voice cloning.\n\n---\n\n### Step 3: Prepare Your Audio\n- **Length:** 1–5 minutes of clear speech.\n- **Quality:** No background noise, music, pauses, or overlaps.\n- **Consistency:** Speak in a natural tone, avoid shouting or whispering.\n- **Format:** WAV, 16-bit or 24-bit, 44.1 kHz or 48 kHz.\n- **Mono or Stereo:** Mono is often sufficient; stereo can help if the platform supports it.\n\n> 🎯 **Pro Tip:** Record in a quiet room. Use a decent microphone. Narrate a neutral text (e.g., a news article or book passage) to give the AI varied phonemes.\n\n---\n\n### Step 4: Clone the Voice\n1. Go to your chosen platform (e.g., ElevenLabs).\n2. Sign up and navigate to **Voice Customization** or **Voice Cloning**.\n3. Upload your audio file.\n4. Follow the platform’s prompts (may ask you to verify consent).\n5. Wait for processing (usually minutes).\n6. Test the cloned voice by typing text or uploading a transcript."
+    },
+    "logprobs": null,
+    "finish_reason": "length"
+   }
+  ],
+  "usage": {
+   "queue_time": 0.51360339,
+   "prompt_tokens": 22,
+   "prompt_time": 0.001601015,
+   "completion_tokens": 800,
+   "completion_time": 1.750736316,
+   "total_tokens": 822,
+   "total_time": 1.752337331
+  },
+  "usage_breakdown": null,
+  "system_fingerprint": "fp_a1293f40b5",
+  "x_groq": {
+   "id": "req_01m7q12g7qe2yapv5w4zc6041y",
+   "seed": 409348177
+  },
+  "service_tier": "on_demand"
+ }
+}

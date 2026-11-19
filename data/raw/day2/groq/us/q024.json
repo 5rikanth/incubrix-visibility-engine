@@ -1,0 +1,79 @@
+{
+ "meta": {
+  "run_id": "day2",
+  "question_id": "q024",
+  "engine": "groq",
+  "market": "us",
+  "question": "How to put an AI voice over a video on YouTube?",
+  "checked_at": "2026-11-19T03:14:16+00:00",
+  "prompt": "How to put an AI voice over a video on YouTube?",
+  "location_setting": "none (no web access; model knowledge only; max_tokens=800)",
+  "model": "qwen/qwen3.8-27b"
+ },
+ "normalised": {
+  "location_setting": "none (no web access; model knowledge only; max_tokens=800)",
+  "model": "qwen/qwen3.8-27b",
+  "answer_text": "Adding an AI voiceover to a YouTube video is a straightforward process that involves generating the audio externally and then importing it into your video editing software. Since YouTube does not have a built-in AI text-to-speech generator within its standard upload flow, you will need to combine tools.\n\nHere’s a step-by-step guide:\n\n### Step 1: Generate the AI Voiceover\nYou need to create the audio file first. Several popular AI voiceover tools are available:\n\n**Popular Tools:**\n- **ElevenLabs**: Known for highly realistic and expressive voices.\n- **Murf.ai**: Good for marketing and corporate videos, with multiple voice styles.\n- **Play.ht**: Offers a wide range of voices and languages.\n- **WellSaid Labs**: Professional-grade voices for business use.\n- **Adobe Podcast (Enhanced Speech)**: Not a TTS tool, but great for cleaning up your own recorded voice.\n- **CapCut**: Has built-in free TTS tools (limited but easy for beginners).\n\n**Process:**\n1. Choose a tool and sign up.\n2. Paste your script/text into the interface.\n3. Select a voice (gender, accent, tone, speaking rate).\n4. Preview and adjust as needed.\n5. **Export the audio** as an **MP3** or **WAV** file (WAV is preferred for higher quality in editing).\n\n---\n\n### Step 2: Import the Audio into Video Editing Software\nUse any video editor you’re comfortable with (e.g., **Premiere Pro**, **Final Cut Pro**, **DaVinci Resolve**, **CapCut**, or **iMovie**).\n\n1. **Create a new project** and import your video file.\n2. **Import the AI voiceover audio file** (MP3/WAV).\n3. **Drag the audio file** onto the timeline, underneath your video track.\n4. **Sync the audio** with the video visuals:\n   - If you have no existing narration, align the voiceover to match scene changes or text on screen.\n   - If you’re replacing an existing voice, mute or delete the original audio track.\n\n---\n\n### Step 3: Edit and Polish\n1. **Trim**: Cut out pauses or awkward parts of the AI narration.\n2. **Adjust Levels**: Use the audio mixer to ensure the voiceover is clear and consistent in volume.\n3. **Add Background Music** (optional): Lower the music volume (10–20%) so it doesn’t overpower the voice.\n4. **Add Sound Effects** (optional): Enhance engagement with subtle SFX.\n\n---\n\n### Step 4: Export the Final Video\n1. Export the video in **H.264** format with **MP4** container (recommended for YouTube).\n2. Use high-bitrate settings (e.g., 16–20 Mbps for 1080p, higher for 4K).\n3. Export the final file.\n\n---\n\n### Step 5: Upload to YouTube\n1. Go to **YouTube Studio** → **Create** → **Upload Videos**.\n2. Upload your final edited video file.\n3. Add a title, description, tags, and thumbnail.\n4. **Important**: In the description, you may want to add a note like *“Voiceover generated with [Tool Name]”* for transparency, as YouTube encourages disclosure of AI-generated content.\n\n---\n\n### Tips for Best Results\n- **Script for the Ear**: Write conversational, short sentences. AI voices can sound robotic if the text is too complex.\n- **Pacing**: Most AI tools let you adjust speaking rate. Slightly slower speeds often sound more natural.\n- **Consistency**: Use the same AI voice throughout the video.\n",
+  "citations": [],
+  "web_search_used": false,
+  "truncated": true
+ },
+ "score": {
+  "mentioned": false,
+  "cited": false,
+  "google_position": null,
+  "first_mention_rank": null,
+  "competitors": [
+   "Adobe Premiere",
+   "CapCut",
+   "DaVinci Resolve",
+   "ElevenLabs"
+  ],
+  "competitors_in_order": [
+   "ElevenLabs",
+   "CapCut",
+   "Adobe Premiere",
+   "DaVinci Resolve"
+  ],
+  "competitor_domains": [],
+  "cited_domains": [],
+  "answer_box_present": false,
+  "answer_box_domain": null,
+  "aio_present": false,
+  "aio_source_domains": [],
+  "score": 0
+ },
+ "response": {
+  "id": "chatcmpl-511ccb9a-4b00-4d16-94fc-7142a4b78067",
+  "object": "chat.completion",
+  "created": 1795058059,
+  "model": "qwen/qwen3.8-27b",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "Adding an AI voiceover to a YouTube video is a straightforward process that involves generating the audio externally and then importing it into your video editing software. Since YouTube does not have a built-in AI text-to-speech generator within its standard upload flow, you will need to combine tools.\n\nHere’s a step-by-step guide:\n\n### Step 1: Generate the AI Voiceover\nYou need to create the audio file first. Several popular AI voiceover tools are available:\n\n**Popular Tools:**\n- **ElevenLabs**: Known for highly realistic and expressive voices.\n- **Murf.ai**: Good for marketing and corporate videos, with multiple voice styles.\n- **Play.ht**: Offers a wide range of voices and languages.\n- **WellSaid Labs**: Professional-grade voices for business use.\n- **Adobe Podcast (Enhanced Speech)**: Not a TTS tool, but great for cleaning up your own recorded voice.\n- **CapCut**: Has built-in free TTS tools (limited but easy for beginners).\n\n**Process:**\n1. Choose a tool and sign up.\n2. Paste your script/text into the interface.\n3. Select a voice (gender, accent, tone, speaking rate).\n4. Preview and adjust as needed.\n5. **Export the audio** as an **MP3** or **WAV** file (WAV is preferred for higher quality in editing).\n\n---\n\n### Step 2: Import the Audio into Video Editing Software\nUse any video editor you’re comfortable with (e.g., **Premiere Pro**, **Final Cut Pro**, **DaVinci Resolve**, **CapCut**, or **iMovie**).\n\n1. **Create a new project** and import your video file.\n2. **Import the AI voiceover audio file** (MP3/WAV).\n3. **Drag the audio file** onto the timeline, underneath your video track.\n4. **Sync the audio** with the video visuals:\n   - If you have no existing narration, align the voiceover to match scene changes or text on screen.\n   - If you’re replacing an existing voice, mute or delete the original audio track.\n\n---\n\n### Step 3: Edit and Polish\n1. **Trim**: Cut out pauses or awkward parts of the AI narration.\n2. **Adjust Levels**: Use the audio mixer to ensure the voiceover is clear and consistent in volume.\n3. **Add Background Music** (optional): Lower the music volume (10–20%) so it doesn’t overpower the voice.\n4. **Add Sound Effects** (optional): Enhance engagement with subtle SFX.\n\n---\n\n### Step 4: Export the Final Video\n1. Export the video in **H.264** format with **MP4** container (recommended for YouTube).\n2. Use high-bitrate settings (e.g., 16–20 Mbps for 1080p, higher for 4K).\n3. Export the final file.\n\n---\n\n### Step 5: Upload to YouTube\n1. Go to **YouTube Studio** → **Create** → **Upload Videos**.\n2. Upload your final edited video file.\n3. Add a title, description, tags, and thumbnail.\n4. **Important**: In the description, you may want to add a note like *“Voiceover generated with [Tool Name]”* for transparency, as YouTube encourages disclosure of AI-generated content.\n\n---\n\n### Tips for Best Results\n- **Script for the Ear**: Write conversational, short sentences. AI voices can sound robotic if the text is too complex.\n- **Pacing**: Most AI tools let you adjust speaking rate. Slightly slower speeds often sound more natural.\n- **Consistency**: Use the same AI voice throughout the video.\n"
+    },
+    "logprobs": null,
+    "finish_reason": "length"
+   }
+  ],
+  "usage": {
+   "queue_time": 0.048903659,
+   "prompt_tokens": 24,
+   "prompt_time": 0.00141121,
+   "completion_tokens": 800,
+   "completion_time": 1.588157724,
+   "total_tokens": 824,
+   "total_time": 1.5895689339999999
+  },
+  "usage_breakdown": null,
+  "system_fingerprint": "fp_21e59ac2de",
+  "x_groq": {
+   "id": "req_01m7rwrgqwez88dprsrakkbkg6",
+   "seed": 806378373
+  },
+  "service_tier": "on_demand"
+ }
+}

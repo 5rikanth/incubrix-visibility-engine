@@ -1,0 +1,73 @@
+{
+ "meta": {
+  "run_id": "day1",
+  "question_id": "q047",
+  "engine": "gemini",
+  "market": "us",
+  "question": "how to ai enhance video",
+  "checked_at": "2026-11-18T09:00:16+00:00",
+  "prompt": "how to ai enhance video",
+  "location_setting": "none (Search grounding off: model knowledge only)",
+  "model": "gemini-3.5-flash-lite"
+ },
+ "normalised": {
+  "location_setting": "none (Search grounding off: model knowledge only)",
+  "model": "gemini-3.5-flash-lite",
+  "answer_text": "AI video enhancement uses machine learning models to upscale resolution, fix blurry footage, increase frame rate (smoothness), stabilize shaky cameras, and reduce noise. \n\nDepending on your technical skill and budget, here are the best ways to AI-enhance your videos, ranging from simple one-click software to advanced developer tools.\n\n---\n\n### Method 1: Dedicated AI Video Enhancement Software (Best Quality & Easiest)\nThese are standalone desktop applications designed specifically for video enhancement. They do most of the heavy lifting, though they usually require a powerful computer (specifically a dedicated NVIDIA or AMD graphics card).\n\n#### 1. **Topaz Video AI (Industry Standard)**\n*   **Best for:** Professionals and enthusiasts wanting the absolute highest quality.\n*   **Features:** Upscaling up to 8K, face recovery, frame interpolation (making choppy video smooth), motion stabilization, and noise reduction.\n*   **How to use:** Download the software, import your video, select an AI model (like *Proteus* for general enhancement or *Iris* for faces), choose your output resolution, and export.\n*   **Cost:** Paid (one-time license with free updates for a year; free trial available).\n\n#### 2. **Wondershare Filmora / CapCut Desktop**\n*   **Best for:** Quick edits, social media creators, and budget-conscious users.\n*   **Features:** Built-in AI upscaling, AI face smoothing, smart denoising, and motion blur reduction.\n*   **How to use:** Open the video editor, drop your clip into the timeline, and look for the \"AI Tools\" or \"Video Enhancement\" tab.\n*   **Cost:** Subscription-based (free tiers available with limitations).\n\n---\n\n### Method 2: Online AI Video Enhancers (No Good GPU Required)\nIf your computer isn't powerful enough to run local software, cloud-based web tools do the processing on their servers.\n\n*   **Top Tools:** **Veed.io**, **Cutout.pro**, **Remini** (web version), and **HitPaw Online**.\n*   **How to use:** \n    1. Go to the website.\n    2. Upload your video file (note: large files may take a while to upload/process).\n    3. Select the enhancement options (e.g., \"Upscale to 4K\" or \"Enhance Quality\").\n    4. Process and download the result.\n*   **Pros:** Works on any computer, phone, or tablet; no installation required.\n*   **Cons:** Often have file size or length limits; usually require a subscription for full, watermark-free exports.\n\n---\n\n### Method 3: Free & Open-Source Tools (For Tech-Savvy Users)\nIf you don't want to pay for software and have some technical know-how, you can use open-source AI models run via Python or specialized GUI interfaces.\n\n*   **Real-ESRGAN / ChaiNNer:** \n    *   **ChaiNNer** is a node-based GUI that lets you chain together various AI models to upscale videos and images locally for free.\n*   **Google Colab:** \n    *   You can run open-source video enhancement notebooks (like *BasicVSR++* or *RIFE* for frame interpolation) using Google's cloud GPUs for free or very cheap.\n\n---\n\n### Step-by-Step Guide: What to Expect When Enhancing\nRegardless of the tool you choose, the general workflow is always the same:\n\n1.  **Analyze the Footage:** Determine what the video lacks. Is it low resolution (blurry), low frame rate (stuttery), shaky, or noisy (grainy in low light)?\n2.  **Select the Right AI Model:** \n    *   *For low resolution:* Use upscaling models (e.g., GAN-based models that invent realistic textures).\n    *   *For old/blurry faces:* Use face-recovery models (great for old home videos).\n    *   *For choppy video:* Use frame interpolation to add intermediate frames.\n3.  **Preview:** Always render a short 5-to-10-second preview first. AI can sometimes introduce \"artifacts\" (weird flickering, plastic-looking skin, or warped edges). Adjust the settings if necessary.\n4.  **Export:** Render the final video. *Note: AI video processing is extremely heavy and can take anywhere from a few minutes to several hours depending on your hardware and video length.*\n\n### Tips for Best Results\n*   **Garbage in, garbage out:** AI can enhance what’s there and hallucinate plausible details, but it cannot magically reveal text or objects that are completely obscured by extreme blur or darkness.\n*   **Don't overdo it:** Setting enhancement sliders to 100% often makes human faces look like plastic or watercolor paintings. Find a sweet spot (usually 40–70%).",
+  "citations": [],
+  "web_search_used": false,
+  "search_queries": []
+ },
+ "score": {
+  "mentioned": false,
+  "cited": false,
+  "google_position": null,
+  "first_mention_rank": null,
+  "competitors": [
+   "CapCut",
+   "VEED"
+  ],
+  "competitors_in_order": [
+   "CapCut",
+   "VEED"
+  ],
+  "competitor_domains": [],
+  "cited_domains": [],
+  "answer_box_present": false,
+  "answer_box_domain": null,
+  "aio_present": false,
+  "aio_source_domains": [],
+  "score": 0
+ },
+ "response": {
+  "candidates": [
+   {
+    "content": {
+     "parts": [
+      {
+       "text": "AI video enhancement uses machine learning models to upscale resolution, fix blurry footage, increase frame rate (smoothness), stabilize shaky cameras, and reduce noise. \n\nDepending on your technical skill and budget, here are the best ways to AI-enhance your videos, ranging from simple one-click software to advanced developer tools.\n\n---\n\n### Method 1: Dedicated AI Video Enhancement Software (Best Quality & Easiest)\nThese are standalone desktop applications designed specifically for video enhancement. They do most of the heavy lifting, though they usually require a powerful computer (specifically a dedicated NVIDIA or AMD graphics card).\n\n#### 1. **Topaz Video AI (Industry Standard)**\n*   **Best for:** Professionals and enthusiasts wanting the absolute highest quality.\n*   **Features:** Upscaling up to 8K, face recovery, frame interpolation (making choppy video smooth), motion stabilization, and noise reduction.\n*   **How to use:** Download the software, import your video, select an AI model (like *Proteus* for general enhancement or *Iris* for faces), choose your output resolution, and export.\n*   **Cost:** Paid (one-time license with free updates for a year; free trial available).\n\n#### 2. **Wondershare Filmora / CapCut Desktop**\n*   **Best for:** Quick edits, social media creators, and budget-conscious users.\n*   **Features:** Built-in AI upscaling, AI face smoothing, smart denoising, and motion blur reduction.\n*   **How to use:** Open the video editor, drop your clip into the timeline, and look for the \"AI Tools\" or \"Video Enhancement\" tab.\n*   **Cost:** Subscription-based (free tiers available with limitations).\n\n---\n\n### Method 2: Online AI Video Enhancers (No Good GPU Required)\nIf your computer isn't powerful enough to run local software, cloud-based web tools do the processing on their servers.\n\n*   **Top Tools:** **Veed.io**, **Cutout.pro**, **Remini** (web version), and **HitPaw Online**.\n*   **How to use:** \n    1. Go to the website.\n    2. Upload your video file (note: large files may take a while to upload/process).\n    3. Select the enhancement options (e.g., \"Upscale to 4K\" or \"Enhance Quality\").\n    4. Process and download the result.\n*   **Pros:** Works on any computer, phone, or tablet; no installation required.\n*   **Cons:** Often have file size or length limits; usually require a subscription for full, watermark-free exports.\n\n---\n\n### Method 3: Free & Open-Source Tools (For Tech-Savvy Users)\nIf you don't want to pay for software and have some technical know-how, you can use open-source AI models run via Python or specialized GUI interfaces.\n\n*   **Real-ESRGAN / ChaiNNer:** \n    *   **ChaiNNer** is a node-based GUI that lets you chain together various AI models to upscale videos and images locally for free.\n*   **Google Colab:** \n    *   You can run open-source video enhancement notebooks (like *BasicVSR++* or *RIFE* for frame interpolation) using Google's cloud GPUs for free or very cheap.\n\n---\n\n### Step-by-Step Guide: What to Expect When Enhancing\nRegardless of the tool you choose, the general workflow is always the same:\n\n1.  **Analyze the Footage:** Determine what the video lacks. Is it low resolution (blurry), low frame rate (stuttery), shaky, or noisy (grainy in low light)?\n2.  **Select the Right AI Model:** \n    *   *For low resolution:* Use upscaling models (e.g., GAN-based models that invent realistic textures).\n    *   *For old/blurry faces:* Use face-recovery models (great for old home videos).\n    *   *For choppy video:* Use frame interpolation to add intermediate frames.\n3.  **Preview:** Always render a short 5-to-10-second preview first. AI can sometimes introduce \"artifacts\" (weird flickering, plastic-looking skin, or warped edges). Adjust the settings if necessary.\n4.  **Export:** Render the final video. *Note: AI video processing is extremely heavy and can take anywhere from a few minutes to several hours depending on your hardware and video length.*\n\n### Tips for Best Results\n*   **Garbage in, garbage out:** AI can enhance what’s there and hallucinate plausible details, but it cannot magically reveal text or objects that are completely obscured by extreme blur or darkness.\n*   **Don't overdo it:** Setting enhancement sliders to 100% often makes human faces look like plastic or watercolor paintings. Find a sweet spot (usually 40–70%).",
+       "thoughtSignature": "EokBCoYBAWkUfRO1ZFxhfmvsZHvNmTY57WqGi0kI1UYXqHnhT8rnK9uhOfp3uNmkBEtOUvF/XtxeHyWOBRkkZG9G9supY51VBqU8hi9RomkFZ9uywIEPOTEGsOKoiQnPww3TllVnJ+XTC+yMCygNfKG7mRQGY+k6skVrYfryEyXkmighRLPCgMR7T7E="
+      }
+     ],
+     "role": "model"
+    },
+    "finishReason": "STOP",
+    "index": 0
+   }
+  ],
+  "usageMetadata": {
+   "promptTokenCount": 6,
+   "candidatesTokenCount": 1057,
+   "totalTokenCount": 1063,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 6
+    }
+   ],
+   "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.5-flash-lite",
+  "responseId": "IWn9aqeOM-TMmNMPsNbKsAQ"
+ }
+}

@@ -1,0 +1,77 @@
+{
+ "meta": {
+  "run_id": "day2",
+  "question_id": "q078",
+  "engine": "groq",
+  "market": "us",
+  "question": "how to create subtitles automatically",
+  "checked_at": "2026-11-19T03:59:16+00:00",
+  "prompt": "how to create subtitles automatically",
+  "location_setting": "none (no web access; model knowledge only; max_tokens=800)",
+  "model": "qwen/qwen3.8-27b"
+ },
+ "normalised": {
+  "location_setting": "none (no web access; model knowledge only; max_tokens=800)",
+  "model": "qwen/qwen3.8-27b",
+  "answer_text": "Creating automatic subtitles (often called auto-captioning or ASR - Automatic Speech Recognition) has become much easier thanks to AI and cloud services. Here are the most common and effective methods, depending on your needs:\n\n### 1. Using Google Docs (Free & Simple for Text)\nBest for: Converting audio/video to text quickly for editing.\n1. Upload your audio or video to **YouTube** (set to \"Unlisted\" so no one can find it).\n2. Go to **YouTube Studio** → **Subtitles** → **Auto-sync** or select the auto-generated transcript.\n3. Click **Show transcript**.\n4. Copy the timestamps and text.\n5. Paste into **Google Docs** → **Tools** → **Speech-to-text** (or just paste the transcript). You can clean it up and export as SRT.\n   - *Note: This is manual but free.*\n\n### 2. Using Descript (Best for Content Creators)\n**Descript** is a powerful tool that edits video by editing text.\n1. Record or upload your video.\n2. Descript automatically generates a transcript.\n3. Edit the transcript (delete \"ums\", fix errors).\n4. Click **Subtitles** → **Auto-Create Subtitles**.\n5. Customise font, size, and style.\n6. Export the video with embedded subtitles or download an **.SRT** file.\n\n### 3. Using CapCut (Free & Popular for Social Media)\nBest for: TikTok, Instagram Reels, YouTube Shorts.\n1. Import your video into **CapCut** (mobile or desktop).\n2. Click **Text** → **Auto Captions**.\n3. Choose language. CapCut uses AI to generate subtitles.\n4. Edit any misrecognised words.\n5. Apply styles (animations, fonts).\n6. Export the video.\n\n### 4. Using Adobe Premiere Pro (Professional)\nBest for: Professional video editors.\n1. Open your project in **Premiere Pro** (version 2022 or later).\n2. Go to **Window** → **Text**.\n3. Select **Auto-Generate Captions**.\n4. Choose your language and source (audio/video track).\n5. Wait for Adobe’s cloud to process the captions.\n6. Review and edit any errors in the Text panel.\n7. Export as an **.SRT** file or burn them into the video.\n\n### 5. Using Whisper (by OpenAI) via API or Local Tools (High Accuracy)\n**Whisper** is a state-of-the-art open-source model for speech recognition. It’s highly accurate but requires some technical knowledge.\n\n#### Option A: Use a Local Tool (Free)\n- **Whisper Web UI**: Install [whisper-webui](https://github.com/farizraamat/whisper-webui) or use Python.\n- **Bubbleuppt**: A simple GUI for Whisper.\n- **MacWhisper**: For macOS users.\n- **Steps**:\n  1. Install Python and install `openai-whisper` (`pip install openai-whisper`).\n  2. Run: `whisper audio.mp3 --model medium --language English -o output.srt`\n  3. This generates an `.srt` file you can import into any video editor.\n\n#### Option B: Use a Web Service (Easy)\n- **Mubeng Whisper**\n- **Krikey**\n- **Noteflight**\n- **Otter.ai** (for meeting notes, can export to SRT)\n\n### 6. Using Microsoft Azure or Google Cloud (Enterprise/High Volume)\nIf you need batch processing or very high accuracy:\n- **Azure Speech Service**:",
+  "citations": [],
+  "web_search_used": false,
+  "truncated": true
+ },
+ "score": {
+  "mentioned": false,
+  "cited": false,
+  "google_position": null,
+  "first_mention_rank": null,
+  "competitors": [
+   "Adobe Premiere",
+   "CapCut",
+   "Descript"
+  ],
+  "competitors_in_order": [
+   "Descript",
+   "CapCut",
+   "Adobe Premiere"
+  ],
+  "competitor_domains": [],
+  "cited_domains": [],
+  "answer_box_present": false,
+  "answer_box_domain": null,
+  "aio_present": false,
+  "aio_source_domains": [],
+  "score": 0
+ },
+ "response": {
+  "id": "chatcmpl-9b8aeb7d-0645-45c9-bfb9-52bfcfd2e29f",
+  "object": "chat.completion",
+  "created": 1795060759,
+  "model": "qwen/qwen3.8-27b",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "Creating automatic subtitles (often called auto-captioning or ASR - Automatic Speech Recognition) has become much easier thanks to AI and cloud services. Here are the most common and effective methods, depending on your needs:\n\n### 1. Using Google Docs (Free & Simple for Text)\nBest for: Converting audio/video to text quickly for editing.\n1. Upload your audio or video to **YouTube** (set to \"Unlisted\" so no one can find it).\n2. Go to **YouTube Studio** → **Subtitles** → **Auto-sync** or select the auto-generated transcript.\n3. Click **Show transcript**.\n4. Copy the timestamps and text.\n5. Paste into **Google Docs** → **Tools** → **Speech-to-text** (or just paste the transcript). You can clean it up and export as SRT.\n   - *Note: This is manual but free.*\n\n### 2. Using Descript (Best for Content Creators)\n**Descript** is a powerful tool that edits video by editing text.\n1. Record or upload your video.\n2. Descript automatically generates a transcript.\n3. Edit the transcript (delete \"ums\", fix errors).\n4. Click **Subtitles** → **Auto-Create Subtitles**.\n5. Customise font, size, and style.\n6. Export the video with embedded subtitles or download an **.SRT** file.\n\n### 3. Using CapCut (Free & Popular for Social Media)\nBest for: TikTok, Instagram Reels, YouTube Shorts.\n1. Import your video into **CapCut** (mobile or desktop).\n2. Click **Text** → **Auto Captions**.\n3. Choose language. CapCut uses AI to generate subtitles.\n4. Edit any misrecognised words.\n5. Apply styles (animations, fonts).\n6. Export the video.\n\n### 4. Using Adobe Premiere Pro (Professional)\nBest for: Professional video editors.\n1. Open your project in **Premiere Pro** (version 2022 or later).\n2. Go to **Window** → **Text**.\n3. Select **Auto-Generate Captions**.\n4. Choose your language and source (audio/video track).\n5. Wait for Adobe’s cloud to process the captions.\n6. Review and edit any errors in the Text panel.\n7. Export as an **.SRT** file or burn them into the video.\n\n### 5. Using Whisper (by OpenAI) via API or Local Tools (High Accuracy)\n**Whisper** is a state-of-the-art open-source model for speech recognition. It’s highly accurate but requires some technical knowledge.\n\n#### Option A: Use a Local Tool (Free)\n- **Whisper Web UI**: Install [whisper-webui](https://github.com/farizraamat/whisper-webui) or use Python.\n- **Bubbleuppt**: A simple GUI for Whisper.\n- **MacWhisper**: For macOS users.\n- **Steps**:\n  1. Install Python and install `openai-whisper` (`pip install openai-whisper`).\n  2. Run: `whisper audio.mp3 --model medium --language English -o output.srt`\n  3. This generates an `.srt` file you can import into any video editor.\n\n#### Option B: Use a Web Service (Easy)\n- **Mubeng Whisper**\n- **Krikey**\n- **Noteflight**\n- **Otter.ai** (for meeting notes, can export to SRT)\n\n### 6. Using Microsoft Azure or Google Cloud (Enterprise/High Volume)\nIf you need batch processing or very high accuracy:\n- **Azure Speech Service**:"
+    },
+    "logprobs": null,
+    "finish_reason": "length"
+   }
+  ],
+  "usage": {
+   "queue_time": 0.05196306,
+   "prompt_tokens": 17,
+   "prompt_time": 0.000879588,
+   "completion_tokens": 800,
+   "completion_time": 1.5420237829999999,
+   "total_tokens": 817,
+   "total_time": 1.542903371
+  },
+  "usage_breakdown": null,
+  "system_fingerprint": "fp_21e59ac2de",
+  "x_groq": {
+   "id": "req_01m7rzaxp8e87t4ztdmxq7menq",
+   "seed": 1886558116
+  },
+  "service_tier": "on_demand"
+ }
+}

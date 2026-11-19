@@ -1,0 +1,73 @@
+{
+ "meta": {
+  "run_id": "day2",
+  "question_id": "q034",
+  "engine": "groq",
+  "market": "us",
+  "question": "How can I clone my own voice?",
+  "checked_at": "2026-11-19T03:22:36+00:00",
+  "prompt": "How can I clone my own voice?",
+  "location_setting": "none (no web access; model knowledge only; max_tokens=800)",
+  "model": "qwen/qwen3.8-27b"
+ },
+ "normalised": {
+  "location_setting": "none (no web access; model knowledge only; max_tokens=800)",
+  "model": "qwen/qwen3.8-27b",
+  "answer_text": "Cloning your own voice is a rapidly evolving field in AI, and while it's technically possible, it comes with significant ethical, legal, and security considerations. Here’s a balanced overview of how it works, tools available, and important warnings.\n\n### ⚠️ Important Warnings First\n1. **Legal & Ethical Responsibility**: Never use voice cloning to impersonate anyone else, create fake content, or commit fraud. Unauthorized use of someone’s voice (including yours in a misleading context) can be illegal in many jurisdictions.\n2. **Security Risk**: Voice clones can be used for deepfake audio scams (e.g., fake calls to family or business partners). Keep your cloned voice files secure.\n3. **Consent**: Only clone your own voice. Do not attempt to clone others’ voices without explicit, documented consent.\n4. **Disclosure**: If you share content using your cloned voice, be transparent that it is AI-generated.\n\n---\n\n### What You’ll Need\n- **High-quality audio samples** of your voice (5–30 minutes, ideally in a quiet environment with minimal background noise or reverb).\n- **A computer** with a decent GPU (for local models) or access to cloud-based AI services.\n- **Software or APIs** for voice cloning (see below).\n\n---\n\n### Popular Methods & Tools\n\n#### 1. **Cloud-Based AI Voice Services (Easy & Fast)**\nThese are user-friendly, often have free tiers, and require minimal technical setup.\n\n- **ElevenLabs**: One of the most popular and high-fidelity voice cloning platforms.\n  - Requires ~30 minutes of clean audio for \"Professional\" cloning (or 1–3 minutes for \"Instant\" cloning).\n  - Offers easy-to-use web interface.\n  - *Note: Personal use may have terms; commercial use requires paid plans.*\n- **PlayHT**: Similar to ElevenLabs, allows you to upload audio and generate a cloned voice.\n- **Amazon Polly / Azure Cognitive Services**: Enterprise-grade options with voice cloning features (typically require business accounts).\n\n#### 2. **Open-Source Local Models (More Control, No Uploads)**\nIf you’re privacy-conscious or want full control, you can run models locally.\n\n- **Coqui TTS (XTTS v2)**:\n  - Highly regarded open-source model for zero-shot and few-shot voice cloning.\n  - Can clone a voice from just 6 seconds of audio.\n  - Requires Python, PyTorch, and a decent GPU (NVIDIA recommended).\n  - *Note: Coqui’s company ceased operations, but the models and community forks remain active.*\n- **Bark (by Suno AI)**:\n  - Open-source text-to-speech model that can clone voices and generate non-speech audio (laughs, sighs).\n  - Less precise than XTTS for pure voice cloning but highly expressive.\n- **RVC (Retrieval-based Voice Conversion)**:\n  - Widely used in the AI singing/voice community.\n  - Can convert real-time audio to your cloned voice.\n  - Requires training a custom model on your voice (5–20 minutes of audio).\n  - Tools: **RVC WebUI** or **Applio**.\n\n#### 3. **Mobile Apps (For Casual Use)**\n- **Clownfish Voice Changer** (basic, real-time, not AI cloning)\n- **Voice Changer with Effects** (iOS/Android, often uses pre-recorded effects, not true AI cloning)\n- *Note: True AI voice cloning on mobile is less common due to computational limits. Cloud-based services are preferred.*\n\n---\n\n### Basic Steps to Clone Your Voice (Example with XTTS v2)\n1. **Record High-Quality",
+  "citations": [],
+  "web_search_used": false,
+  "truncated": true
+ },
+ "score": {
+  "mentioned": false,
+  "cited": false,
+  "google_position": null,
+  "first_mention_rank": null,
+  "competitors": [
+   "ElevenLabs"
+  ],
+  "competitors_in_order": [
+   "ElevenLabs"
+  ],
+  "competitor_domains": [],
+  "cited_domains": [],
+  "answer_box_present": false,
+  "answer_box_domain": null,
+  "aio_present": false,
+  "aio_source_domains": [],
+  "score": 0
+ },
+ "response": {
+  "id": "chatcmpl-233b04af-9992-41a0-9cfb-9725ef5a427e",
+  "object": "chat.completion",
+  "created": 1795058559,
+  "model": "qwen/qwen3.8-27b",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "Cloning your own voice is a rapidly evolving field in AI, and while it's technically possible, it comes with significant ethical, legal, and security considerations. Here’s a balanced overview of how it works, tools available, and important warnings.\n\n### ⚠️ Important Warnings First\n1. **Legal & Ethical Responsibility**: Never use voice cloning to impersonate anyone else, create fake content, or commit fraud. Unauthorized use of someone’s voice (including yours in a misleading context) can be illegal in many jurisdictions.\n2. **Security Risk**: Voice clones can be used for deepfake audio scams (e.g., fake calls to family or business partners). Keep your cloned voice files secure.\n3. **Consent**: Only clone your own voice. Do not attempt to clone others’ voices without explicit, documented consent.\n4. **Disclosure**: If you share content using your cloned voice, be transparent that it is AI-generated.\n\n---\n\n### What You’ll Need\n- **High-quality audio samples** of your voice (5–30 minutes, ideally in a quiet environment with minimal background noise or reverb).\n- **A computer** with a decent GPU (for local models) or access to cloud-based AI services.\n- **Software or APIs** for voice cloning (see below).\n\n---\n\n### Popular Methods & Tools\n\n#### 1. **Cloud-Based AI Voice Services (Easy & Fast)**\nThese are user-friendly, often have free tiers, and require minimal technical setup.\n\n- **ElevenLabs**: One of the most popular and high-fidelity voice cloning platforms.\n  - Requires ~30 minutes of clean audio for \"Professional\" cloning (or 1–3 minutes for \"Instant\" cloning).\n  - Offers easy-to-use web interface.\n  - *Note: Personal use may have terms; commercial use requires paid plans.*\n- **PlayHT**: Similar to ElevenLabs, allows you to upload audio and generate a cloned voice.\n- **Amazon Polly / Azure Cognitive Services**: Enterprise-grade options with voice cloning features (typically require business accounts).\n\n#### 2. **Open-Source Local Models (More Control, No Uploads)**\nIf you’re privacy-conscious or want full control, you can run models locally.\n\n- **Coqui TTS (XTTS v2)**:\n  - Highly regarded open-source model for zero-shot and few-shot voice cloning.\n  - Can clone a voice from just 6 seconds of audio.\n  - Requires Python, PyTorch, and a decent GPU (NVIDIA recommended).\n  - *Note: Coqui’s company ceased operations, but the models and community forks remain active.*\n- **Bark (by Suno AI)**:\n  - Open-source text-to-speech model that can clone voices and generate non-speech audio (laughs, sighs).\n  - Less precise than XTTS for pure voice cloning but highly expressive.\n- **RVC (Retrieval-based Voice Conversion)**:\n  - Widely used in the AI singing/voice community.\n  - Can convert real-time audio to your cloned voice.\n  - Requires training a custom model on your voice (5–20 minutes of audio).\n  - Tools: **RVC WebUI** or **Applio**.\n\n#### 3. **Mobile Apps (For Casual Use)**\n- **Clownfish Voice Changer** (basic, real-time, not AI cloning)\n- **Voice Changer with Effects** (iOS/Android, often uses pre-recorded effects, not true AI cloning)\n- *Note: True AI voice cloning on mobile is less common due to computational limits. Cloud-based services are preferred.*\n\n---\n\n### Basic Steps to Clone Your Voice (Example with XTTS v2)\n1. **Record High-Quality"
+    },
+    "logprobs": null,
+    "finish_reason": "length"
+   }
+  ],
+  "usage": {
+   "queue_time": 0.052034025,
+   "prompt_tokens": 20,
+   "prompt_time": 0.001142014,
+   "completion_tokens": 800,
+   "completion_time": 1.62037533,
+   "total_tokens": 820,
+   "total_time": 1.621517344
+  },
+  "usage_breakdown": null,
+  "system_fingerprint": "fp_21e59ac2de",
+  "x_groq": {
+   "id": "req_01m7rx7rzaef28z97674pffjsk",
+   "seed": 970836203
+  },
+  "service_tier": "on_demand"
+ }
+}

@@ -1,0 +1,369 @@
+{
+ "meta": {
+  "run_id": "day1",
+  "question_id": "q003",
+  "engine": "claude",
+  "market": "us",
+  "question": "Does TikTok have a schedule post feature?",
+  "checked_at": "2026-11-18T08:52:19+00:00",
+  "prompt": "Does TikTok have a schedule post feature?",
+  "location_setting": "user_location.country=US, tool_choice=any (search required)",
+  "model": "claude-haiku-5-5"
+ },
+ "normalised": {
+  "location_setting": "user_location.country=US, tool_choice=any (search required)",
+  "model": "claude-haiku-5-5",
+  "answer_text": "Yes, TikTok has a built-in scheduler, but it's limited, and the sources I found disagree on some details.\n\n- **Where it works:** The main option is on desktop. You upload a video in TikTok Studio, scroll to Settings, and turn on Schedule. On desktop, upload your video in TikTok Studio, scroll to Settings, and turn on Schedule.\n- **Mobile:** Sources conflict. One says in the TikTok Studio app on iPhone or Android, it's the Schedule post option in the upload flow. Others say the main TikTok app has no scheduling and that the feature is not available on TikTok mobile web.\n- **How far ahead:** Most sources say you can schedule between 15 minutes and 10 days ahead. One Buffer article says from 15 minutes to 30 days ahead, so the 10-day figure is the more commonly reported one. For longer lead times, up to 365 days with the Upload-Post API is one third-party option.\n- **Who can use it:** Accounts are not treated the same across sources. Buffer says all accounts, with no follower minimum can schedule, while Metricool says only Creator and Business accounts can schedule.\n- **Editing:** You generally can't change a scheduled post. Once a post is scheduled on TikTok, you can't edit it (only delete it). To change it, you delete it and upload again.\n\nSince TikTok's features change, check the in-app options on your account or TikTok's Help Center for what's available to you.",
+  "citations": [
+   {
+    "url": "https://buffer.com/resources/how-to-schedule-tiktok-posts/",
+    "title": "How to Schedule TikTok Posts on Desktop and Mobile (Free Guide)",
+    "domain": "buffer.com"
+   },
+   {
+    "url": "https://www.upload-post.com/how-to/schedule-tiktok-posts/",
+    "title": "How to Schedule a Post on TikTok (Desktop, Phone & API)",
+    "domain": "upload-post.com"
+   },
+   {
+    "url": "https://metricool.com/schedule-tiktok-videos/",
+    "title": "How to Schedule TikTok Posts on Mobile and Desktop",
+    "domain": "metricool.com"
+   }
+  ],
+  "sources_consulted": [
+   {
+    "url": "https://buffer.com/resources/how-to-schedule-tiktok-posts/",
+    "title": "How to Schedule TikTok Posts on Desktop and Mobile (Free Guide)",
+    "domain": "buffer.com"
+   },
+   {
+    "url": "https://metricool.com/schedule-tiktok-videos/",
+    "title": "How to Schedule TikTok Posts on Mobile and Desktop",
+    "domain": "metricool.com"
+   },
+   {
+    "url": "https://coinis.com/how-to/schedule-post-on-tiktok",
+    "title": "How to Schedule Post on TikTok",
+    "domain": "coinis.com"
+   },
+   {
+    "url": "https://www.upload-post.com/how-to/schedule-tiktok-posts/",
+    "title": "How to Schedule a Post on TikTok (Desktop, Phone & API)",
+    "domain": "upload-post.com"
+   },
+   {
+    "url": "https://posteverywhere.ai/blog/how-to-schedule-tiktoks",
+    "title": "Can You Schedule TikTok Posts? How to Schedule TikToks",
+    "domain": "posteverywhere.ai"
+   },
+   {
+    "url": "https://schedulenchill.com/blog/can-you-schedule-posts-on-tiktok",
+    "title": "Can You Schedule Posts on TikTok? Yes, Up to 10 Days Ahead",
+    "domain": "schedulenchill.com"
+   },
+   {
+    "url": "https://seller-us.tiktok.com/university/essay?knowledge_id=1929072592013111&lang=en",
+    "title": "How to Schedule Shoppable Videos",
+    "domain": "seller-us.tiktok.com"
+   },
+   {
+    "url": "https://multilogin.com/blog/mobile/can-you-schedule-tiktok-posts/",
+    "title": "Can You Schedule TikTok Posts? How to Plan TikTok Content in Advance 2026",
+    "domain": "multilogin.com"
+   },
+   {
+    "url": "https://turrboo.com/blog/can-you-schedule-posts-on-tiktok",
+    "title": "Can You Schedule Posts on TikTok in 2026? How It Works",
+    "domain": "turrboo.com"
+   }
+  ],
+  "web_search_used": true
+ },
+ "score": {
+  "mentioned": false,
+  "cited": false,
+  "google_position": null,
+  "first_mention_rank": null,
+  "competitors": [
+   "Buffer",
+   "Metricool"
+  ],
+  "competitors_in_order": [
+   "Buffer",
+   "Metricool"
+  ],
+  "competitor_domains": [
+   "Buffer",
+   "Metricool"
+  ],
+  "cited_domains": [
+   "buffer.com",
+   "metricool.com",
+   "upload-post.com"
+  ],
+  "answer_box_present": false,
+  "answer_box_domain": null,
+  "aio_present": false,
+  "aio_source_domains": [],
+  "score": 0
+ },
+ "response": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011ChA7JWgDTbydu2KFY3FEA",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "server_tool_use",
+    "id": "srvtoolu_01CmyJM3Kz4hLXKF76WrnvyP",
+    "name": "web_search",
+    "input": {
+     "query": "TikTok schedule post feature"
+    }
+   },
+   {
+    "type": "web_search_tool_result",
+    "tool_use_id": "srvtoolu_01CmyJM3Kz4hLXKF76WrnvyP",
+    "content": [
+     {
+      "type": "web_search_result",
+      "title": "How to Schedule TikTok Posts on Desktop and Mobile (Free Guide)",
+      "url": "https://buffer.com/resources/how-to-schedule-tiktok-posts/",
+      "encrypted_content": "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",
+      "page_age": "29 days ago"
+     },
+     {
+      "type": "web_search_result",
+      "title": "How to Schedule TikTok Posts on Mobile and Desktop",
+      "url": "https://metricool.com/schedule-tiktok-videos/",
+      "encrypted_content": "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",
+      "page_age": "245 days ago"
+     },
+     {
+      "type": "web_search_result",
+      "title": "How to Schedule Post on TikTok",
+      "url": "https://coinis.com/how-to/schedule-post-on-tiktok",
+      "encrypted_content": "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",
+      "page_age": "207 days ago"
+     },
+     {
+      "type": "web_search_result",
+      "title": "How to Schedule a Post on TikTok (Desktop, Phone & API)",
+      "url": "https://www.upload-post.com/how-to/schedule-tiktok-posts/",
+      "encrypted_content": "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",
+      "page_age": "50 days ago"
+     },
+     {
+      "type": "web_search_result",
+      "title": "Can You Schedule TikTok Posts? How to Schedule TikToks",
+      "url": "https://posteverywhere.ai/blog/how-to-schedule-tiktoks",
+      "encrypted_content": "Es8NCioIFRgCIiRiMjZiZmU3NS1iZTU5LTQxZDctYTE0Yi1lNDNhMzAwNWM2MTkSDDSc34CmvhW/dIY2KhoM7rmaQ4FFlCUR24mHIjD1GOunRFqR9Kl+QG6hU3cRmSqGBp2sQXQSOOmyo7efSO9wJcRhbakaTaXoQd/SbA0q0gxPJrINfjkNBqhTwl17n9LZQ9FVIepFTaPZ7XkfLfWJNgjfycI0OZyIZyJC2ng2I5QYcwXo0wG2ApNWFjCuwF1HAgHN6E2MQlQISpl9p9Re3Y17fI87iyyRQQYUkGAXpKYKva0Oa3J+xjHIhs91C5IjIAQjTH/L8hhbLLdF32dCtV2puM49yfGDZdssTAL8i3tLKsTehjdcQWz2YyM09IXyLGGZKfIbxgEUXL0i5f7Jz2Wrc/AIay5QDVdYmnpfe+qWjaEUdYHlQREAl2iQaZBOIiD+OLJk5jAcdnvv8nR3ils+vq5ap7Cl2nFEkn0o0DoasrtF+Lvrp6emcF+tw2Jh9C+LN/9j7SWg7WS1vE/23sYjoAZjs3x7JlG8hQPtlnBmz5TP1QDXX0t0WnFpdst2VqB/ISYXUBiBW7xjBTxQ/pEgDPTzjcQNiQTAdnb9Qzplm8OULue6Dioy8YCO1hsbjTkqVKAVGLllKU0ED2hwxoq9agIK41hav8Dchga1iFCBhP4VKYx3r4XDwKq6f1z/AbCnsLV3xM5gutlVV0P1Mt02vGTrDIQaGlITU/odesTpWRhbRDOPe19enxME3T6g2LYO81w5IQ6bHzg3CR4cJvUKgSSThK+UJ8EK5uw1YvBUeW+46nwhaBsRg02VKG3J0H4VFdSIioed4FvZcakbLmiNoxfQfWwGvz7jpAtkHTm5tggjxPBzVFOOQBPRBlH5iHkoCjsEXyxIuG9Kk4UQElwBb/ZJ9KJ0OQQK+qqcFjzqU/nKVVe/UuS+Bcte9mntEFPntpGQBIZBucWxpgPS9TFDRfl1yvnuXJL2pyB0wO0FYUMfgMagxQ0Hls0Sl/uS4O5K7IIwNcUFcmZFUfqyQ6MlK0R2y9xf9I5Q5umOc/caAo/YiWJPSuUYGtpBZBm+fjwadJIvOXF8IU3+xNY/YS6bjJEZlU8JEzdqEd+48lRhFPJ4qbnkjrIKY497OnyNOFWfpbyluh/1snaLTq1057mgFDTOWQnAJwGHnM/huj+ekYNfEHI99mDdiOSkXS91vyax3hLWZ36LaH579Cvhl7/+XrdT849K2XhA8v6nE5o2bf2rD0D5al0llhA1L1w8qLMd0yTt5g5aE3gcq3AAmwyCum33DHpSrel8ET6dagow9D9N+m+xBX6Y2gRICEih6LZahnSwdmTEXkMN9gClbKZTpjrY4F6mW460sv8TmfQmGfN5bLCVC0ohedyllAaW95jHri7KGZvp9GFi35/UoU65vnDOIbUfhQZnb6rH5rLZSEZzw6KLDVjV78XB0iu0e/Um7VdQ9RKhqjXcNejWZlG1gqtuuObVrdBSblbCHgmJ056rpRXFOxZB3pWzZNB0DAmnn1BjXOiPRT6mnOX0F2oBrIHASMrlwww0YVDYKi0Xrm4ShfH7iW6saG41qJmBvmIKJniLe2KNpEMIJe3GNgLekWbM6jxHQ/xO2eiEN/pFsPn0b5c0b5C7/YxFlaa94JNzeptpkFRW5BBMwgRLln32MWkE1hmhR0y7QPRevtIKYoP8FLw7tGx9pe35FVOfZo8P3L3rWtmM/tDnMR1YWSUde9sCD+5jibtqoy1ZDkiMhgUmV3ycDHiqlKUKJFbxhkJOGuVCCMDQ8EL33SVuGb3ohCOZfyix4wKNCok7dciA2Jsv2RuBRySybz4FPd3ZBs6YYuifokjs8gTKcWusbc0OuQVKb7pJ+HBDNrEXDbeTq1FKYo9t4xFf52AE926mV2Oht6Yo0ap9CWmQkNbGlam24MAJpBfuqMUK6O5S8BdHUPLfdkTM/K3RkLe8HYV5XZMhLBSoY8Ocw1m7TbThi1YXleFlgVjbAmdQQma5noJVWnsdYNM963QSdCrg5YADIEQ1Bt+9joygw68/NnPw9rBwapmZJoO4f5zgNSNFN6zsiQR5niK7qxoSl8oQ0NqsbVznuPvVcwA5C/sQ9W24A1Q8BT5jfLZMEuOAkiypr+AaOayWWwFMOMJbtPggRsnENEAIp4Q7GPMeRl6LwdpCL0qiX3DSciYwsMZB6R3DE/+WOemQpOuvp6lXicgNw+8Ev4VAbDbjWDP9I3xETq5TVJDuVMRPZ3HsZ8Tr+LsEBLzHv1jc4USYHI2MLtlxpEAD1kMN3z9kT4q4IypXWdDW2rsvGAM=",
+      "page_age": "24 days ago"
+     },
+     {
+      "type": "web_search_result",
+      "title": "Can You Schedule Posts on TikTok? Yes, Up to 10 Days Ahead",
+      "url": "https://schedulenchill.com/blog/can-you-schedule-posts-on-tiktok",
+      "encrypted_content": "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",
+      "page_age": "30 days ago"
+     },
+     {
+      "type": "web_search_result",
+      "title": "How to Schedule Shoppable Videos",
+      "url": "https://seller-us.tiktok.com/university/essay?knowledge_id=1929072592013111&lang=en",
+      "encrypted_content": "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",
+      "page_age": "189 days ago"
+     },
+     {
+      "type": "web_search_result",
+      "title": "Can You Schedule TikTok Posts? How to Plan TikTok Content in Advance 2026",
+      "url": "https://multilogin.com/blog/mobile/can-you-schedule-tiktok-posts/",
+      "encrypted_content": "EtsNCioIFRgCIiRiMjZiZmU3NS1iZTU5LTQxZDctYTE0Yi1lNDNhMzAwNWM2MTkSDLO96QiUHpL2Qs/9GxoM4zDgmGT5g5VntlEGIjDXJ2SbEL4+RlygPVYL/qdamofRAeteULpPLuO9OQj7dSKuQepOI3UDN8VC7B4TnhEq3gxeLeykFj+2BDH7pcN0AgaO9h5ZaEvS1GAl8cITm1AImapSVBtYOwgBIRKM7HEEQZnGVoIlywq+459ITnpGgVcBArHTa0FYDFmHUigU7WQs50WdKxIizo+O7AN4SrcfFlUdzchmr4zA33G6X5lJnRw33y5DUK1HsdevX5gW03b126cxqSyD7gRVYmLlljFOmc7rCYKU7AG9x0/4aWHKOyHdgGkEOn/qp6KcGn9ZvIfLQGKcIIF+4Z3vIOonyTFEHF6zmepPZYyuFEpcgFUbEBEdX/c6GJpeZVENGP1bgfcGJQyCBG/whlkBZwHn/wuqe8pq+7o3Feej9pEA2obeJ3oQqYN/fi80Hd+zFsp2f8Ls1VctLFmn3kKqUG/C9RLNanFYqD+Up9Xil0BxOrnl49wNjRQTv6XXfL26KtRWnFbZ48VvCu+RPPLz4q5SLqC+ksh06zD+xIWY2b71r5YWqWNFDjvDEz/dKeJi+9rinybejn9FYYs+nb3TCOFdXGsQd4oID6JZJTpnJb940U+0HtXemAaUsuaivfgNSi81AIJcy67xqB4YZ3iCiZnwnXDhsn/S87Zp7lME18XkImmACH2nSK/JEOsnW8pEVQQpAK5yjMGt45a1IRL3/RlLLE9cnN8v+Q0riWhICW2Tl9KW0glLx/CyLe1jcrVTWbKeIa6i4rPGT1WAz71ncmfJZb9s8TIoxUKxI54bO9laUTvixSIe8C+GL7KSEyqAlu9RkbeK1ZelVzVIfbdGJv1aDCtkbE/OXIQI9xipAQQ5uNpci7Q87yeNSpCtEFt2Oa8nYSBDFRmL113quakD/3MsysA/0bpFfhnP4bSyyyQnJGcQjzj7GAg0elBIk2SwvsgApWLpKapnRLQ7VliyJQw9k6lIDt75EM9KP9d3r3Qg4nrPy1P6Sng1MSxaU4mcvhoEht2UhJ2Ps/x8P+dGh+h1N4AYrSg2XFA6nkk/6xba73201NV9La0EW49oPYsH9H5KXLJWlc0YERanuHsEcx3FN5ONRNGWcmHeK7n/HEQVqQUKYuWyfJcVjcrGrbgmGZbq4q211IO+pvG7Z4XaXIeiNB2GCaInmkZUyHZCtRwl6zPjwjXwHslwjGUUZ8PMJUgd1CRI4RQp3ilkjOCtwr9/udTA7KfMOjmgC8Nw87XjpBFvmkjULb80/Jp8phynKFK1kBNZVwQmbmoGoIWYmG70rbPFlYk2i8Zgd6MEb0XlCRIg8KyHgo4lt0pjVy3uY1QF1mdRO6EsSE6mhAoUwb6xQzW32jLP/SNhYw3ZRXHVmhiR4v484JjBEmnLChu+/LVMrUXa9PgNUGfMDRSeHhjTAhkuUhTlssZ9auQwBF/wlRUc9OFnZZiKHjMAP6ILP9s3P2qNQRnhAr2kKyADzFGD/A301EmArcsOQK0NWvXIPbxIFqAiukBY4NUeeuIb8y39j509oCex1ChiYIs+ibiK4J5sLi8Oew61p0TTzDeANgCVorK60KfUS0I2W/4pirNO3/+m0+kf3/xGx3XaQG3CNUiinQTegVcym2R4X8T/0lZVV1Z56m2lnsqZZCrRX1BL2k2dtYRI4DXWgq7D1eoDpQh2ZXp372m4k+KKMl4uMdZ7nchMSN+4E15QadhwWGcXeAr/NBJlI0OWEOVP2pdnmihscTj3vpmRDq0dfpyFMYOdtQRpn/aDPjDP3Wk8Yzg7jEXSvnf4bNCJm6rrdq9UlEl4x8ooaClLzbEVQD7R2PcxkDTSHSYdEFpCgpOuNi7jTDF5y2NAbrT4pZRrt/e8ndVY98/PrEntWSAwcEg6l9SUflmACyNFsZX2qn+cPVUynaKkEK+CEM99J9FR17J1G4xNBNmxK8YFBdAKLPTd/wsgKoHm7m6Afac3NvsB1aDXH5liq0YPHofLis6umS/QmKL794wGy6xcFV7pPGMWxGB9B+jYz5lU/UGfReLmH88yVXWVz8jbj88F/x7PrFlC56LZJV01UPqDWr0uzb1o0PExNJWtKkfFuGMu0D1bscbWUMu8cWken52mChke77y7VYJir39Zy1F6C9lXHwBr95vJFmJmnIfpnp/9EvGwwPjuI2QY7tfDfOzeUFMra4byqtQO5oVgDcyVf7R7fGXjNqFFkAHL5E+F29ocDlIRbLkajQ9InVksKDF3O+hWJwDna9KOGAM=",
+      "page_age": "70 days ago"
+     },
+     {
+      "type": "web_search_result",
+      "title": "Can You Schedule Posts on TikTok in 2026? How It Works",
+      "url": "https://turrboo.com/blog/can-you-schedule-posts-on-tiktok",
+      "encrypted_content": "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",
+      "page_age": "298 days ago"
+     }
+    ],
+    "caller": {
+     "type": "direct"
+    }
+   },
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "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"
+   },
+   {
+    "type": "text",
+    "text": "Yes, TikTok has a built-in scheduler, but it's limited, and the sources I found disagree on some details.\n\n- **Where it works:** The main option is on desktop. You upload a video in TikTok Studio, scroll to Settings, and turn on Schedule. "
+   },
+   {
+    "citations": [
+     {
+      "type": "web_search_result_location",
+      "cited_text": "On desktop, upload your video in TikTok Studio, scroll to **Settings**, and turn on **Schedule**. ",
+      "url": "https://buffer.com/resources/how-to-schedule-tiktok-posts/",
+      "title": "How to Schedule TikTok Posts on Desktop and Mobile (Free Guide)",
+      "encrypted_index": "EpABCioIFRgCIiRiMjZiZmU3NS1iZTU5LTQxZDctYTE0Yi1lNDNhMzAwNWM2MTkSDPxPFmzzV9fN2dj2phoMrZK7RrZU7rLiTZ1PIjBBISV6ERlMx3io4R7Vat3C/rKgUKQ1G5KWccteFybjOsNOooasbz2ZGupUxsXInKgqFMuNGWbeXcY9cCc3ik6ue50THqrmGAQ="
+     }
+    ],
+    "type": "text",
+    "text": "On desktop, upload your video in TikTok Studio, scroll to Settings, and turn on Schedule."
+   },
+   {
+    "type": "text",
+    "text": "\n- **Mobile:** Sources conflict. One says "
+   },
+   {
+    "citations": [
+     {
+      "type": "web_search_result_location",
+      "cited_text": "In the TikTok Studio app on iPhone or Android, it's the **Schedule post** option in the upload flow.",
+      "url": "https://buffer.com/resources/how-to-schedule-tiktok-posts/",
+      "title": "How to Schedule TikTok Posts on Desktop and Mobile (Free Guide)",
+      "encrypted_index": "EpABCioIFRgCIiRiMjZiZmU3NS1iZTU5LTQxZDctYTE0Yi1lNDNhMzAwNWM2MTkSDC3Cx+/+POCw/q2kHBoMSCuuy4ejGJLcOSywIjD2SZrWS2oVkYIViT+6lI8nS4g+5JPkenOWGk+JNRl+LMsFZRLRahB9ZjR/9t6k6GcqFCw/21y1q5Y/qCglhgr/FyZt9CtpGAQ="
+     }
+    ],
+    "type": "text",
+    "text": "in the TikTok Studio app on iPhone or Android, it's the Schedule post option in the upload flow."
+   },
+   {
+    "type": "text",
+    "text": " Others say the main TikTok app has no scheduling and that "
+   },
+   {
+    "citations": [
+     {
+      "type": "web_search_result_location",
+      "cited_text": "TikTok only documents scheduling on the desktop website and states that the feature is not available on TikTok mobile web.\n\n",
+      "url": "https://www.upload-post.com/how-to/schedule-tiktok-posts/",
+      "title": "How to Schedule a Post on TikTok (Desktop, Phone & API)",
+      "encrypted_index": "Eo8BCioIFRgCIiRiMjZiZmU3NS1iZTU5LTQxZDctYTE0Yi1lNDNhMzAwNWM2MTkSDK8L6jzPl7DRREp6bBoMVdunRGbKzIoQYraeIjCI5ez9mAcKmnqXMpJ9bJBdCjQd5ni6N360OKGg3NZeSg7xJNXJmm2SW9YJG/qLSN4qE357TN/lQ2hwsybCOQXVVEI10ygYBA=="
+     }
+    ],
+    "type": "text",
+    "text": "the feature is not available on TikTok mobile web."
+   },
+   {
+    "type": "text",
+    "text": "\n- **How far ahead:** Most sources say you can schedule between 15 minutes and 10 days ahead. One Buffer article says "
+   },
+   {
+    "citations": [
+     {
+      "type": "web_search_result_location",
+      "cited_text": "On desktop, TikTok lets you schedule a video from 15 minutes to 30 days ahead, and the TikTok Studio app on mobile has a schedule option too.\n\n",
+      "url": "https://buffer.com/resources/how-to-schedule-tiktok-posts/",
+      "title": "How to Schedule TikTok Posts on Desktop and Mobile (Free Guide)",
+      "encrypted_index": "Eo8BCioIFRgCIiRiMjZiZmU3NS1iZTU5LTQxZDctYTE0Yi1lNDNhMzAwNWM2MTkSDIRms3OQFT4qA4W6GRoMeZZ4c+jqcJiYXHcIIjCgSV6b/EziNu2Pq1NB9IflFhrMLrU7njR/aicpEYJ2gbyTjdP4YfxZff+SO1z7ECEqE8+OmJ5b3MKtRUMJxahjj7zgfOgYBA=="
+     }
+    ],
+    "type": "text",
+    "text": "from 15 minutes to 30 days ahead"
+   },
+   {
+    "type": "text",
+    "text": ", so the 10-day figure is the more commonly reported one. For longer lead times, "
+   },
+   {
+    "citations": [
+     {
+      "type": "web_search_result_location",
+      "cited_text": "Up to 10 days with TikTok’s built-in scheduler, and up to 365 days with the Upload-Post API.\n\n",
+      "url": "https://www.upload-post.com/how-to/schedule-tiktok-posts/",
+      "title": "How to Schedule a Post on TikTok (Desktop, Phone & API)",
+      "encrypted_index": "Eo8BCioIFRgCIiRiMjZiZmU3NS1iZTU5LTQxZDctYTE0Yi1lNDNhMzAwNWM2MTkSDIDxEx5gZJr80L1iABoMM0KB99+XZ2pL8Ho4IjC0aanrvkbmguakn4sQVU5MYMoJoTE/MgbIIXek6Fzx3374bogbfiiED1nz91LwYf0qEyl6l+8E5pmDu+YVcgmKtAGBw9EYBA=="
+     }
+    ],
+    "type": "text",
+    "text": "up to 365 days with the Upload-Post API"
+   },
+   {
+    "type": "text",
+    "text": " is one third-party option.\n- **Who can use it:** Accounts are not treated the same across sources. Buffer says "
+   },
+   {
+    "citations": [
+     {
+      "type": "web_search_result_location",
+      "cited_text": "| Who can schedule | All accounts, with no follower minimum |\n\nDelete the post and upload it again |\n\n## How to schedule TikTok posts on mobile\n### Ho...",
+      "url": "https://buffer.com/resources/how-to-schedule-tiktok-posts/",
+      "title": "How to Schedule TikTok Posts on Desktop and Mobile (Free Guide)",
+      "encrypted_index": "Eo8BCioIFRgCIiRiMjZiZmU3NS1iZTU5LTQxZDctYTE0Yi1lNDNhMzAwNWM2MTkSDMPiqqmC1l0o/g2RxxoMZFPhVAShMGq4IlpQIjD6B0RrE6SwZSVudBcuJb9QmOQkBEr/AftQsI5/0cp2owhnKCvEk2gIuY09o9D/qWUqE3uye0oVGoK0kG/aRL3gyzXV6/QYBA=="
+     }
+    ],
+    "type": "text",
+    "text": "all accounts, with no follower minimum"
+   },
+   {
+    "type": "text",
+    "text": " can schedule, while Metricool says "
+   },
+   {
+    "citations": [
+     {
+      "type": "web_search_result_location",
+      "cited_text": "### Limitations of TikTok Studio to Keep in Mind\n- Only Creator and Business accounts can schedule.\n",
+      "url": "https://metricool.com/schedule-tiktok-videos/",
+      "title": "How to Schedule TikTok Posts on Mobile and Desktop",
+      "encrypted_index": "EpABCioIFRgCIiRiMjZiZmU3NS1iZTU5LTQxZDctYTE0Yi1lNDNhMzAwNWM2MTkSDJMSdqhK0i/jWBQkeRoMfuus+UFGtkTfABS8IjDdekh0NfaAtEe3lKhskpN8ZtHLjQ+mnHWX/y30UmgGPfF+yFFKD/6s94MTzc8uKn4qFKQ9uakA0uwODe4v1eWP0MA+0v9IGAQ="
+     }
+    ],
+    "type": "text",
+    "text": "only Creator and Business accounts can schedule."
+   },
+   {
+    "type": "text",
+    "text": "\n- **Editing:** You generally can't change a scheduled post. "
+   },
+   {
+    "citations": [
+     {
+      "type": "web_search_result_location",
+      "cited_text": "Once a post is scheduled on TikTok, you can't edit it (only delete it).\n\n",
+      "url": "https://buffer.com/resources/how-to-schedule-tiktok-posts/",
+      "title": "How to Schedule TikTok Posts on Desktop and Mobile (Free Guide)",
+      "encrypted_index": "Eo8BCioIFRgCIiRiMjZiZmU3NS1iZTU5LTQxZDctYTE0Yi1lNDNhMzAwNWM2MTkSDH/UmVBZXZM/f1sRPxoMKYnDImNzYs5fTg+nIjB+79Cncvs0OiOyZoH3QPCyqvlVV13J1XhTgZBDTL1/ctv4+Cv4qfNJWf2DClgNQ/MqExkpRpncXP7atvuy6Eel3H2aY40YBA=="
+     }
+    ],
+    "type": "text",
+    "text": "Once a post is scheduled on TikTok, you can't edit it (only delete it)."
+   },
+   {
+    "type": "text",
+    "text": " To change it, you delete it and upload again.\n\nSince TikTok's features change, check the in-app options on your account or TikTok's Help Center for what's available to you."
+   }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 15025,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 1170,
+   "output_tokens_details": {
+    "thinking_tokens": 491
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard",
+   "server_tool_use": {
+    "web_search_requests": 1,
+    "web_fetch_requests": 0
+   }
+  },
+  "diagnostics": null
+ }
+}

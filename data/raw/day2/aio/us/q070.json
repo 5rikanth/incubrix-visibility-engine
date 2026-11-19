@@ -1,0 +1,771 @@
+{
+ "meta": {
+  "run_id": "day2",
+  "question_id": "q070",
+  "engine": "aio",
+  "market": "us",
+  "question": "ai tool to cut videos into shorts",
+  "checked_at": "2026-11-19T02:40:21+00:00",
+  "prompt": "ai tool to cut videos into shorts",
+  "location_setting": "serpapi gl=us hl=en location=United States",
+  "model": "google-ai-overview"
+ },
+ "normalised": {
+  "location_setting": "serpapi gl=us hl=en location=United States",
+  "model": "google-ai-overview",
+  "aio": {
+   "present": true,
+   "text": "AI clipping tools automatically detect key moments in long videos, reframe them to vertical (9:16), and add captions for platforms like YouTube Shorts, TikTok, and Instagram Reels.\nPopular AI Shorts Makers\n-  OpusClip: Finds highlights, scores virality (0–99), tracks speakers for 9:16 reframing, adds animated captions, and exports XML for Premiere Pro or DaVinci Resolve.\n-  Canva: Scans key moments, trims clips, resizes layouts, and offers built-in design and social editing tools.\n-  Klap: Converts YouTube or Vimeo videos into vertical clips with speaker/layout reframing, topic extraction, captions, and direct scheduling.\n-  Vizard.ai: Cuts highlight clips, keeps faces centered in vertical formats, adds captions and emojis, removes filler words/silence, and generates auto B-roll.\n-  Choppity: Finds highlight moments from links or file uploads, reframes to 9:16, adds animated word-by-word captions, and lets you edit via transcript.\n-  quso.ai: Generates scored short clips, removes filler words, supports text-based editing, and schedules posts across multiple social platforms.\nWhat to Look For\n-  Input & limits: Support for direct uploads or YouTube/Zoom/Vimeo links, plus max file size or video length limits.\n-  Reframing & captions: Active-speaker tracking for 9:16 and editable word-by-word captions.\n-  Export & workflow: Free-tier watermarks/credit limits, batch exports, or editor exports (like XML).\nSee how AI tools find clips, reframe video, and generate captions in action:\nShare your source video type (such as podcasts, streams, or tutorials), target clip length, and whether you need a free plan to narrow down the best fit.",
+   "sources": [
+    {
+     "url": "https://www.google.com/goto?url=CAESZwHEIkXXB97mhlQTGCrPn0rHnqmX5o2AuL0KVpDVZAxbEMDJCJjqyI0lxXGS7j6ZNsFBozz58bDvTNmOBe2RvJEi-Wv_wbPqLuexEI_gB-F-5hCwRQw6Py7CBpG5qgc9fCk1ZGl_D6A",
+     "title": "Vizard.ai: Long Video → 10 Shorts in Minutes",
+     "domain": "youtube.com",
+     "source_name": "YouTube"
+    },
+    {
+     "url": "https://www.google.com/goto?url=CAESbAHEIkXXAjQZ0cBta2k9G1-Nqa6G5u6m1B1wWICQ8uavU-c81G0t1pcet3P1dySCjCvdcY2iDcXi5AZLA1OhuAm2cWzs-yo5Qa9Wupkl2FFnKrqYvkPEn83CDFsvQ5MiLXnzNjAMUzou-VjzrQ",
+     "title": "YouTube Shorts Maker - Create Shorts Free with AI",
+     "domain": "opus.pro",
+     "source_name": "OpusClip"
+    },
+    {
+     "url": "https://www.google.com/goto?url=CAESbwHEIkXXX2qVmztxKGDrkzlX-kuSvjsKhiVJIEEQFmTYWBn4i2V845Eqdr-nkbo2EPX5d_oZSkIOw9RdogqT_j0Av3RDuVDoEKyyB6LIGYIi3mvrbgn1VOJ51SHQhQwTjQIoNO5ycRk3NPV_vMNh7w",
+     "title": "Free AI Clip Maker & AI Shorts Maker — Turn Long Videos into Viral Clips",
+     "domain": "choppity.com",
+     "source_name": "Choppity"
+    },
+    {
+     "url": "https://www.google.com/goto?url=CAESdgHEIkXXZkmBfBIbRcLtFDb1tRu0YDR4KGIUyd1rh4Yi7wF_x2q3hhomsnDf538Doc1K7AZ0xQ9fkKF1eei-DKXwHGfO85zhRVZ4vWgtrFK0XHbo2hiAeGRR1YFEElPTzbDcdgFgVf7Pm2T37thAQLK6CoEYFpg",
+     "title": "Free Long Video to Short Video AI Converter",
+     "domain": "vmaker.com",
+     "source_name": "Vmaker AI"
+    },
+    {
+     "url": "https://www.google.com/goto?url=CAESeQHEIkXXD--lKpwuOc_pibs2kM9Kt4EKNIrAejbJpgZn1QmM_QXLBJN79F2H8T1kBHc5S0VTcyAWfWTigWxI5QK8DOQIMaIjrBntk-JkOoxoLGcIbzQVBJgb2ftn3KbxwalJO8V4vCVasA1ojbmNwqGcFvyBhKzdaLY",
+     "title": "Convert long videos to short videos with AI | Canva",
+     "domain": "canva.com",
+     "source_name": "Canva"
+    },
+    {
+     "url": "https://www.google.com/goto?url=CAESTgHEIkXXp60yJUxl5pEYgldLgnx_uH08w92S5Fy027GhxT7EDOFibqEJfeLp9KcZD30nRWQXNu_QFtalqMD5c8yCgDPah9pAVErG0-TBRw",
+     "title": "Klap | Turn videos into viral TikToks, Reels & Shorts",
+     "domain": "klap.app",
+     "source_name": "Klap"
+    },
+    {
+     "url": "https://www.google.com/goto?url=CAESaAHEIkXX3048GmQG7OB0HGmNDcu9ZhsVHEagYETZj0DzEZC-_mrdJsWcoW17Eyt7d1QWuSNLixVkMrb-O-mFQRKhJx8RRdUnKtZ4l4DCRYRcUJIzxH5eXqxUb51hxkfcDSCF9Djkhgmh",
+     "title": "How to Turn Long YouTube Videos Into VIRAL Shorts with AI (Klap Tutorial ...",
+     "domain": "google.com",
+     "source_name": "YouTube"
+    },
+    {
+     "url": "https://www.google.com/goto?url=CAESTwHEIkXXuIdbCLNi4ybVFUvQt3WjI8rGD8otSP3GqioJe0ZA5TwmjwH_nIv9HuiJmJAgMqnOdeDJ2Gy0Vqo0mTGakVQcBrF6kuX0cwylE-4",
+     "title": "Vizard.ai",
+     "domain": "vizard.ai",
+     "source_name": "Vizard.ai"
+    },
+    {
+     "url": "https://www.google.com/goto?url=CAESTQHEIkXX00J3RaGGFBUgk22nOJOukgmfxO3mOGhr_MOuVNL8bXWfYHcO-yqLm9eHTGZgZgW-45fdqcKYQmTvoK7XS5YGPn-KpG4Ioys5",
+     "title": "Turn Long Videos Into Short Clips with AI | quso.ai",
+     "domain": "quso.ai",
+     "source_name": "quso.ai"
+    }
+   ],
+   "followup_call": false
+  },
+  "answer_box": {
+   "present": false
+  },
+  "answer_text": "AI clipping tools automatically detect key moments in long videos, reframe them to vertical (9:16), and add captions for platforms like YouTube Shorts, TikTok, and Instagram Reels.\nPopular AI Shorts Makers\n-  OpusClip: Finds highlights, scores virality (0–99), tracks speakers for 9:16 reframing, adds animated captions, and exports XML for Premiere Pro or DaVinci Resolve.\n-  Canva: Scans key moments, trims clips, resizes layouts, and offers built-in design and social editing tools.\n-  Klap: Converts YouTube or Vimeo videos into vertical clips with speaker/layout reframing, topic extraction, captions, and direct scheduling.\n-  Vizard.ai: Cuts highlight clips, keeps faces centered in vertical formats, adds captions and emojis, removes filler words/silence, and generates auto B-roll.\n-  Choppity: Finds highlight moments from links or file uploads, reframes to 9:16, adds animated word-by-word captions, and lets you edit via transcript.\n-  quso.ai: Generates scored short clips, removes filler words, supports text-based editing, and schedules posts across multiple social platforms.\nWhat to Look For\n-  Input & limits: Support for direct uploads or YouTube/Zoom/Vimeo links, plus max file size or video length limits.\n-  Reframing & captions: Active-speaker tracking for 9:16 and editable word-by-word captions.\n-  Export & workflow: Free-tier watermarks/credit limits, batch exports, or editor exports (like XML).\nSee how AI tools find clips, reframe video, and generate captions in action:\nShare your source video type (such as podcasts, streams, or tutorials), target clip length, and whether you need a free plan to narrow down the best fit.",
+  "citations": [
+   {
+    "url": "https://www.google.com/goto?url=CAESZwHEIkXXB97mhlQTGCrPn0rHnqmX5o2AuL0KVpDVZAxbEMDJCJjqyI0lxXGS7j6ZNsFBozz58bDvTNmOBe2RvJEi-Wv_wbPqLuexEI_gB-F-5hCwRQw6Py7CBpG5qgc9fCk1ZGl_D6A",
+    "title": "Vizard.ai: Long Video → 10 Shorts in Minutes",
+    "domain": "youtube.com",
+    "source_name": "YouTube"
+   },
+   {
+    "url": "https://www.google.com/goto?url=CAESbAHEIkXXAjQZ0cBta2k9G1-Nqa6G5u6m1B1wWICQ8uavU-c81G0t1pcet3P1dySCjCvdcY2iDcXi5AZLA1OhuAm2cWzs-yo5Qa9Wupkl2FFnKrqYvkPEn83CDFsvQ5MiLXnzNjAMUzou-VjzrQ",
+    "title": "YouTube Shorts Maker - Create Shorts Free with AI",
+    "domain": "opus.pro",
+    "source_name": "OpusClip"
+   },
+   {
+    "url": "https://www.google.com/goto?url=CAESbwHEIkXXX2qVmztxKGDrkzlX-kuSvjsKhiVJIEEQFmTYWBn4i2V845Eqdr-nkbo2EPX5d_oZSkIOw9RdogqT_j0Av3RDuVDoEKyyB6LIGYIi3mvrbgn1VOJ51SHQhQwTjQIoNO5ycRk3NPV_vMNh7w",
+    "title": "Free AI Clip Maker & AI Shorts Maker — Turn Long Videos into Viral Clips",
+    "domain": "choppity.com",
+    "source_name": "Choppity"
+   },
+   {
+    "url": "https://www.google.com/goto?url=CAESdgHEIkXXZkmBfBIbRcLtFDb1tRu0YDR4KGIUyd1rh4Yi7wF_x2q3hhomsnDf538Doc1K7AZ0xQ9fkKF1eei-DKXwHGfO85zhRVZ4vWgtrFK0XHbo2hiAeGRR1YFEElPTzbDcdgFgVf7Pm2T37thAQLK6CoEYFpg",
+    "title": "Free Long Video to Short Video AI Converter",
+    "domain": "vmaker.com",
+    "source_name": "Vmaker AI"
+   },
+   {
+    "url": "https://www.google.com/goto?url=CAESeQHEIkXXD--lKpwuOc_pibs2kM9Kt4EKNIrAejbJpgZn1QmM_QXLBJN79F2H8T1kBHc5S0VTcyAWfWTigWxI5QK8DOQIMaIjrBntk-JkOoxoLGcIbzQVBJgb2ftn3KbxwalJO8V4vCVasA1ojbmNwqGcFvyBhKzdaLY",
+    "title": "Convert long videos to short videos with AI | Canva",
+    "domain": "canva.com",
+    "source_name": "Canva"
+   },
+   {
+    "url": "https://www.google.com/goto?url=CAESTgHEIkXXp60yJUxl5pEYgldLgnx_uH08w92S5Fy027GhxT7EDOFibqEJfeLp9KcZD30nRWQXNu_QFtalqMD5c8yCgDPah9pAVErG0-TBRw",
+    "title": "Klap | Turn videos into viral TikToks, Reels & Shorts",
+    "domain": "klap.app",
+    "source_name": "Klap"
+   },
+   {
+    "url": "https://www.google.com/goto?url=CAESaAHEIkXX3048GmQG7OB0HGmNDcu9ZhsVHEagYETZj0DzEZC-_mrdJsWcoW17Eyt7d1QWuSNLixVkMrb-O-mFQRKhJx8RRdUnKtZ4l4DCRYRcUJIzxH5eXqxUb51hxkfcDSCF9Djkhgmh",
+    "title": "How to Turn Long YouTube Videos Into VIRAL Shorts with AI (Klap Tutorial ...",
+    "domain": "google.com",
+    "source_name": "YouTube"
+   },
+   {
+    "url": "https://www.google.com/goto?url=CAESTwHEIkXXuIdbCLNi4ybVFUvQt3WjI8rGD8otSP3GqioJe0ZA5TwmjwH_nIv9HuiJmJAgMqnOdeDJ2Gy0Vqo0mTGakVQcBrF6kuX0cwylE-4",
+    "title": "Vizard.ai",
+    "domain": "vizard.ai",
+    "source_name": "Vizard.ai"
+   },
+   {
+    "url": "https://www.google.com/goto?url=CAESTQHEIkXX00J3RaGGFBUgk22nOJOukgmfxO3mOGhr_MOuVNL8bXWfYHcO-yqLm9eHTGZgZgW-45fdqcKYQmTvoK7XS5YGPn-KpG4Ioys5",
+    "title": "Turn Long Videos Into Short Clips with AI | quso.ai",
+    "domain": "quso.ai",
+    "source_name": "quso.ai"
+   }
+  ],
+  "extra_calls": 0
+ },
+ "score": {
+  "mentioned": false,
+  "cited": false,
+  "google_position": null,
+  "first_mention_rank": null,
+  "competitors": [
+   "Adobe Premiere",
+   "Canva",
+   "Choppity",
+   "DaVinci Resolve",
+   "Klap",
+   "OpusClip",
+   "Vizard"
+  ],
+  "competitors_in_order": [
+   "OpusClip",
+   "Adobe Premiere",
+   "DaVinci Resolve",
+   "Canva",
+   "Klap",
+   "Vizard",
+   "Choppity"
+  ],
+  "competitor_domains": [
+   "Canva",
+   "Choppity",
+   "Klap",
+   "OpusClip",
+   "Vizard"
+  ],
+  "cited_domains": [
+   "canva.com",
+   "choppity.com",
+   "google.com",
+   "klap.app",
+   "opus.pro",
+   "quso.ai",
+   "vizard.ai",
+   "vmaker.com",
+   "youtube.com"
+  ],
+  "answer_box_present": false,
+  "answer_box_domain": null,
+  "aio_present": true,
+  "aio_source_domains": [
+   "canva.com",
+   "choppity.com",
+   "google.com",
+   "klap.app",
+   "opus.pro",
+   "quso.ai",
+   "vizard.ai",
+   "vmaker.com",
+   "youtube.com"
+  ],
+  "score": 0
+ },
+ "response": {
+  "search_metadata": {
+   "id": "6afe619746ce6713d49e704b",
+   "status": "Success",
+   "json_endpoint": "https://serpapi.com/searches/xAncxMeeqc4EyL2kc8qGxGg1JSSxSQAy97S9lASGpv8/6afe619746ce6713d49e704b.json",
+   "markdown_endpoint": "https://serpapi.com/searches/xAncxMeeqc4EyL2kc8qGxGg1JSSxSQAy97S9lASGpv8/6afe619746ce6713d49e704b.md",
+   "pixel_position_endpoint": "https://serpapi.com/searches/xAncxMeeqc4EyL2kc8qGxGg1JSSxSQAy97S9lASGpv8/6afe619746ce6713d49e704b.json_with_pixel_position",
+   "created_at": "2026-11-19 02:40:23 UTC",
+   "processed_at": "2026-11-19 02:40:23 UTC",
+   "google_url": "https://www.google.com/search?q=ai+tool+to+cut+videos+into+shorts&oq=ai+tool+to+cut+videos+into+shorts&hl=en&gl=us&sourceid=chrome&ie=UTF-8&uule=w+CAIQICINVW5pdGVkIFN0YXRlcw",
+   "raw_html_file": "https://serpapi.com/searches/xAncxMeeqc4EyL2kc8qGxGg1JSSxSQAy97S9lASGpv8/6afe619746ce6713d49e704b.html",
+   "total_time_taken": 0.6
+  },
+  "search_parameters": {
+   "engine": "google",
+   "q": "ai tool to cut videos into shorts",
+   "location_requested": "United States",
+   "location_used": "United States",
+   "google_domain": "google.com",
+   "hl": "en",
+   "gl": "us",
+   "device": "desktop"
+  },
+  "search_information": {
+   "query_displayed": "ai tool to cut videos into shorts",
+   "total_results": 81,
+   "time_taken_displayed": 0.2,
+   "organic_results_state": "Results for exact spelling"
+  },
+  "ai_overview": {
+   "text_blocks": [
+    {
+     "type": "paragraph",
+     "snippet": "AI clipping tools automatically detect key moments in long videos, reframe them to vertical (9:16), and add captions for platforms like YouTube Shorts, TikTok, and Instagram Reels.",
+     "snippet_highlighted_words": [
+      "AI clipping tools"
+     ],
+     "reference_indexes": [
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "type": "heading",
+     "snippet": "Popular AI Shorts Makers"
+    },
+    {
+     "type": "list",
+     "list": [
+      {
+       "snippet": "OpusClip: Finds highlights, scores virality (0–99), tracks speakers for 9:16 reframing, adds animated captions, and exports XML for Premiere Pro or DaVinci Resolve.",
+       "snippet_links": [
+        {
+         "text": "OpusClip",
+         "link": "https://www.opus.pro/tools/youtube-shorts-maker"
+        }
+       ],
+       "reference_indexes": [
+        1
+       ]
+      },
+      {
+       "snippet": "Canva: Scans key moments, trims clips, resizes layouts, and offers built-in design and social editing tools.",
+       "snippet_links": [
+        {
+         "text": "Canva",
+         "link": "https://www.canva.com/features/long-video-to-short-video-AI/"
+        }
+       ],
+       "reference_indexes": [
+        4
+       ]
+      },
+      {
+       "snippet": "Klap: Converts YouTube or Vimeo videos into vertical clips with speaker/layout reframing, topic extraction, captions, and direct scheduling.",
+       "reference_indexes": [
+        5,
+        6
+       ]
+      },
+      {
+       "snippet": "Vizard.ai: Cuts highlight clips, keeps faces centered in vertical formats, adds captions and emojis, removes filler words/silence, and generates auto B-roll.",
+       "reference_indexes": [
+        0,
+        7
+       ]
+      },
+      {
+       "snippet": "Choppity: Finds highlight moments from links or file uploads, reframes to 9:16, adds animated word-by-word captions, and lets you edit via transcript.",
+       "reference_indexes": [
+        2
+       ]
+      },
+      {
+       "snippet": "quso.ai: Generates scored short clips, removes filler words, supports text-based editing, and schedules posts across multiple social platforms.",
+       "reference_indexes": [
+        8
+       ]
+      }
+     ]
+    },
+    {
+     "type": "heading",
+     "snippet": "What to Look For"
+    },
+    {
+     "type": "list",
+     "list": [
+      {
+       "snippet": "Input & limits: Support for direct uploads or YouTube/Zoom/Vimeo links, plus max file size or video length limits.",
+       "reference_indexes": [
+        1,
+        2
+       ]
+      },
+      {
+       "snippet": "Reframing & captions: Active-speaker tracking for 9:16 and editable word-by-word captions.",
+       "reference_indexes": [
+        1,
+        2
+       ]
+      },
+      {
+       "snippet": "Export & workflow: Free-tier watermarks/credit limits, batch exports, or editor exports (like XML).",
+       "reference_indexes": [
+        0,
+        1,
+        2
+       ]
+      }
+     ]
+    },
+    {
+     "type": "paragraph",
+     "snippet": "See how AI tools find clips, reframe video, and generate captions in action:"
+    },
+    {
+     "type": "paragraph",
+     "snippet": "Share your source video type (such as podcasts, streams, or tutorials), target clip length, and whether you need a free plan to narrow down the best fit."
+    }
+   ],
+   "references": [
+    {
+     "index": 0,
+     "title": "Vizard.ai: Long Video → 10 Shorts in Minutes",
+     "link": "https://www.google.com/goto?url=CAESZwHEIkXXB97mhlQTGCrPn0rHnqmX5o2AuL0KVpDVZAxbEMDJCJjqyI0lxXGS7j6ZNsFBozz58bDvTNmOBe2RvJEi-Wv_wbPqLuexEI_gB-F-5hCwRQw6Py7CBpG5qgc9fCk1ZGl_D6A",
+     "snippet": "Vizard.ai: Long Video → 10 Shorts in Minutes got a webinar or podcast turn it into scroll stopping clips with Vizard.ai. vizard finds the best moments cuts them au",
+     "source": "YouTube",
+     "source_icon": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://www.youtube.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+     "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSZ2hVYw4dc3BRbz98FFaXtxb4DkofiLB4Rij2ijHKDo5YnsC319ZUdePc3KAH2nMSAt_9EPOBAa9J85VpSAIVKOK9LQdkUR3Qx1tcIqw7tAvXblx1NfXf9mOAtJe_vJX_hqvgsJZffLQPZuMfqGwfn4mE"
+    },
+    {
+     "index": 1,
+     "title": "YouTube Shorts Maker - Create Shorts Free with AI",
+     "link": "https://www.google.com/goto?url=CAESbAHEIkXXAjQZ0cBta2k9G1-Nqa6G5u6m1B1wWICQ8uavU-c81G0t1pcet3P1dySCjCvdcY2iDcXi5AZLA1OhuAm2cWzs-yo5Qa9Wupkl2FFnKrqYvkPEn83CDFsvQ5MiLXnzNjAMUzou-VjzrQ",
+     "snippet": "# YouTube Shorts Maker OpusClip turns long videos into vertical YouTube Shorts with AI by picking the strongest moments, reframing them to 9:16 and adding captions...",
+     "source": "OpusClip",
+     "source_icon": "https://encrypted-tbn1.gstatic.com/faviconV2?url=https://www.opus.pro&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+     "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQfnIrI2ZVzhyvcAOXtJUan_h7DrSEODFl4TN0BWz1IIHRudQJGIQsH2YO8K3W-pVzXH1_IXOT4fiOJ3C-HulPmXdDV90THHhGk_ftZeJSpvDOwmR-PtJduU_B-lleWxr8LsrDsxd_73hLG81-q2vREYFM"
+    },
+    {
+     "index": 2,
+     "title": "Free AI Clip Maker & AI Shorts Maker — Turn Long Videos into Viral Clips",
+     "link": "https://www.google.com/goto?url=CAESbwHEIkXXX2qVmztxKGDrkzlX-kuSvjsKhiVJIEEQFmTYWBn4i2V845Eqdr-nkbo2EPX5d_oZSkIOw9RdogqT_j0Av3RDuVDoEKyyB6LIGYIi3mvrbgn1VOJ51SHQhQwTjQIoNO5ycRk3NPV_vMNh7w",
+     "snippet": "# Free AI Clip Maker & AI Shorts Maker — Turn Long Videos into Short Clips FAQs * How is an AI clip generator different from a clip maker? The terms are used inter...",
+     "source": "Choppity",
+     "source_icon": "https://encrypted-tbn0.gstatic.com/faviconV2?url=https://www.choppity.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+     "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQVVru77N9fw34XnBCGSA3gESLalsxnA8Lr2u726bk7ozWLBtjgCWZz0WqNS-w--iZ_EvM903FCU0Ogohwe96-H0oTCEbkl4oYkC_1TPjue_53HBsmQsdIDRTLMTb4mXtpvtkswBS1V0fMynSXVwgfswX8"
+    },
+    {
+     "index": 3,
+     "title": "Free Long Video to Short Video AI Converter",
+     "link": "https://www.google.com/goto?url=CAESdgHEIkXXZkmBfBIbRcLtFDb1tRu0YDR4KGIUyd1rh4Yi7wF_x2q3hhomsnDf538Doc1K7AZ0xQ9fkKF1eei-DKXwHGfO85zhRVZ4vWgtrFK0XHbo2hiAeGRR1YFEElPTzbDcdgFgVf7Pm2T37thAQLK6CoEYFpg",
+     "snippet": "# What Is Long Video to Short Video AI? Long video to short video AI is a video to shorts converter that analyzes a full-length recording, finds the moments most l...",
+     "source": "Vmaker AI",
+     "source_icon": "https://encrypted-tbn0.gstatic.com/faviconV2?url=https://www.vmaker.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+     "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ85cif8lEn8pAPjfgCrc59ZPPCeqmiW-N2QfqgS-VdY_VrAWY3v7hrV3GkoKste3S04cSw3fCUvz7YkW-4qOkBl-P0cbaTsTyFxfhr_HEDojmZNyqqXunHEMHSW5sHFVFhYubi0xcuIUIjJTA1UJYbJNQ"
+    },
+    {
+     "index": 4,
+     "title": "Convert long videos to short videos with AI | Canva",
+     "link": "https://www.google.com/goto?url=CAESeQHEIkXXD--lKpwuOc_pibs2kM9Kt4EKNIrAejbJpgZn1QmM_QXLBJN79F2H8T1kBHc5S0VTcyAWfWTigWxI5QK8DOQIMaIjrBntk-JkOoxoLGcIbzQVBJgb2ftn3KbxwalJO8V4vCVasA1ojbmNwqGcFvyBhKzdaLY",
+     "snippet": "Core Function: Convert long videos into short clips (Shorts, Reels) using AI tools. Key Features: Highlights (Pro) for scanning key moments, Auto-trim (Pro) for sp...",
+     "source": "Canva",
+     "source_icon": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://www.canva.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+     "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQkECFCBewNXwAmw47dQ2uRTYUL_ADu1eTW6waQqR3Fk_I50zNN0mCwciLpHjaAaj_k4rPmlnyTz-LM7prxiQiXb-d9VgI4axHsY96_pDM1qk29oS1lRb_j1Hgfu9Z6M4DdAbREbWGKox7TkRUUVcoeW3A"
+    },
+    {
+     "index": 5,
+     "title": "Klap | Turn videos into viral TikToks, Reels & Shorts",
+     "link": "https://www.google.com/goto?url=CAESTgHEIkXXp60yJUxl5pEYgldLgnx_uH08w92S5Fy027GhxT7EDOFibqEJfeLp9KcZD30nRWQXNu_QFtalqMD5c8yCgDPah9pAVErG0-TBRw",
+     "snippet": "Klap is an AI-powered video editor trusted by 3.5M users and 8.5M clips made. It converts long videos (from YouTube or Vimeo) into multiple vertical viral-worthy T...",
+     "source": "Klap",
+     "source_icon": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://klap.app&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+     "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQYs1IsaGrp1jOeqd65EX7R6yLE1inEfO_562i0haMrCd7ja5c35xP2TB30_uCRBWTVgm5GNHLw4PKVYSbn-h8mF_Ow4BzHTuoV3NkG4Fug_CLwfG1AW4iTEUDbKMlZW9CxgH2OogYmbod32a43T3UNQVU"
+    },
+    {
+     "index": 6,
+     "title": "How to Turn Long YouTube Videos Into VIRAL Shorts with AI (Klap Tutorial ...",
+     "link": "https://www.google.com/goto?url=CAESaAHEIkXX3048GmQG7OB0HGmNDcu9ZhsVHEagYETZj0DzEZC-_mrdJsWcoW17Eyt7d1QWuSNLixVkMrb-O-mFQRKhJx8RRdUnKtZ4l4DCRYRcUJIzxH5eXqxUb51hxkfcDSCF9Djkhgmh",
+     "snippet": "How to Turn Long YouTube Videos Into VIRAL Shorts with AI (Klap Tutorial 2026) hey guys welcome back to a new video. i think I found an app that could help us busy",
+     "source": "YouTube",
+     "source_icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8_9hAAAAhUlEQVR4AWNwL_ChCFPHgP8MxqxA7ArEKVBcCcUNIAznI-RdQXrABgAZpv8ZjP6Tg0F6QQbsosCAXSADHmGVVPIC0jKEDHgAMuAbmgRE445D___feYzXIJBeBigH04BVW_9DAcgwqEGYaik2gGIvUByIlEbjDooTEiwps5GRlNmolpkowgBVP9wMSzSKGAAAAABJRU5ErkJggg.png",
+     "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSnHFhr0raRDN9o70uFwKPQlAW4tUOqI9aG5IZiW6vK0uFwm10TzVvslDysr1ZsOI1tIeZBCEZaKBZPyiTAW0mhsKgqE76I5N5mSEogPVtr2ex_9VLEpaOeGdxl2RkZuABFJqF5V08rmaCmD5ev37dQ-kA"
+    },
+    {
+     "index": 7,
+     "title": "Vizard.ai",
+     "link": "https://www.google.com/goto?url=CAESTwHEIkXXuIdbCLNi4ybVFUvQt3WjI8rGD8otSP3GqioJe0ZA5TwmjwH_nIv9HuiJmJAgMqnOdeDJ2Gy0Vqo0mTGakVQcBrF6kuX0cwylE-4",
+     "snippet": "# AI features that actually work * AI Clipping Let AI find highlights and reframe for TikTok, Reels and Shorts Vizard automatically identify engaging moments, cut ...",
+     "source": "Vizard.ai",
+     "source_icon": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://vizard.ai&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+     "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT5uBjGPJnpPXMqj0EfhcibgDARW5ZQUIjo1YeYeerCYtPwbknVoRSz7rtEqpv8yTPJT-mi7CARjQyldUaK_3OfEfCw_Mk-gBUphQNFpa9dCayqUhI34b8P4m02kGXrQ4GE6_M7iTZzYp7tmMjRls2ppOw"
+    },
+    {
+     "index": 8,
+     "title": "Turn Long Videos Into Short Clips with AI | quso.ai",
+     "link": "https://www.google.com/goto?url=CAESTQHEIkXX00J3RaGGFBUgk22nOJOukgmfxO3mOGhr_MOuVNL8bXWfYHcO-yqLm9eHTGZgZgW-45fdqcKYQmTvoK7XS5YGPn-KpG4Ioys5",
+     "snippet": "Core Function: AI platform converting long videos, podcasts, and streams into viral short clips (auto-scored for virality). Inputs: YouTube, Vimeo, X, Facebook, Tw...",
+     "source": "quso.ai",
+     "source_icon": "https://encrypted-tbn3.gstatic.com/faviconV2?url=https://quso.ai&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+     "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR0qOeUXYOoCOorNpmfSqmdS4E6CWNHSAbkUG1Gwxzt505UXE19RrCOZcqW0TORqDiIWEeepnGGSEMJcQr_7bv9MPFlEfptnYKr9XmQcHKOqfx0BVm8rFLGDuDpIR3A9CfBnjJt8k7y0xab7V7Vq8GCfhI"
+    }
+   ]
+  },
+  "organic_results": [
+   {
+    "position": 1,
+    "title": "https://blog.spikes.studio/shorts-maker/",
+    "link": "https://blog.spikes.studio/shorts-maker/",
+    "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=CAESZQHEIkXXeSVO3QMpOOlFqxrneKZkvV8GS4F6U1StPO34EOY_ER9qfePV6ZxCdpH4wS5RFmOkOwbzPXSVviUgrKRS0FA9GPUXSehAbPZsqzPRZAtF1k_3T3CTMcUBClrB3EZ8OMsZ&ved=2ahUKEwi_pYPlgJOYAxXukokEHbWDKx4QFnoECCAQAQ&uoh=1",
+    "displayed_link": "https://blog.spikes.studio › shorts-maker",
+    "about_this_result": {
+     "source": {
+      "source_info_link": "https://blog.spikes.studio/shorts-maker/"
+     },
+     "languages": [
+      "en"
+     ],
+     "regions": [
+      "US"
+     ]
+    },
+    "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CpYBL2dvdG8_dXJsPUNBRVNaUUhFSWtYWGNnbzd2UG5odnBGY3hMTWczN0tZd2ExOWswZkk0bjVaaV9YMm5jZ21uV3ZvSmUxOXFQS1ZIM2dyY0l6aG5vaW56ejJrVGVmY1FzclpfWmRsUHM5am1oaG5yU0JaYS1JQjFzdy0zbGFia0hyUHpqazVpS3lzWmNHcnk0OG9xbmxvEgQaAggAGqADEgIIABoAIgAqADIGCAMSAnVzOgBCBAgBEABKAFoAcgB6AIJA-gIIABAAGAAgACoqCgJhaRXTh8hAGhdhcnRpZmljaWFsIGludGVsbGlnZW5jZRoGYWl0b29sKhoKBHRvb2wVYDe6PxoFdG9vbHMaBmFpdG9vbCoJCgJ0bxUAAAAAKjwKA2N1dBUAAAAAGgRjaG9wGgRjbGlwGgRjcm9wGgdjdXR0aW5nGgRlZGl0GgVzcGxpdBoIdHJpbW1pbmcqHQoGdmlkZW9zFX5lGEAaB2Zvb3RhZ2UaBXZpZGVvKgsKBGludG8VucA2PyoNCgZzaG9ydHMVbny0QDKWAS9nb3RvP3VybD1DQUVTWlFIRUlrWFhjZ283dlBuaHZwRmN4TE1nMzdLWXdhMTlrMGZJNG41WmlfWDJuY2dtbld2b0plMTlxUEtWSDNncmNJemhub2luenoya1RlZmNRc3JaX1pkbFBzOWptaGhuclNCWmEtSUIxc3ctM2xhYmtIclB6ams1aUt5c1pjR3J5NDhvcW5sbzoASgJ0b1IFdmlkZW8iAhABSABYAGgA",
+    "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CpYBL2dvdG8_dXJsPUNBRVNaUUhFSWtYWGNnbzd2UG5odnBGY3hMTWczN0tZd2ExOWswZkk0bjVaaV9YMm5jZ21uV3ZvSmUxOXFQS1ZIM2dyY0l6aG5vaW56ejJrVGVmY1FzclpfWmRsUHM5am1oaG5yU0JaYS1JQjFzdy0zbGFia0hyUHpqazVpS3lzWmNHcnk0OG9xbmxvEgQaAggAGqADEgIIABoAIgAqADIGCAMSAnVzOgBCBAgBEABKAFoAcgB6AIJA-gIIABAAGAAgACoqCgJhaRXTh8hAGhdhcnRpZmljaWFsIGludGVsbGlnZW5jZRoGYWl0b29sKhoKBHRvb2wVYDe6PxoFdG9vbHMaBmFpdG9vbCoJCgJ0bxUAAAAAKjwKA2N1dBUAAAAAGgRjaG9wGgRjbGlwGgRjcm9wGgdjdXR0aW5nGgRlZGl0GgVzcGxpdBoIdHJpbW1pbmcqHQoGdmlkZW9zFX5lGEAaB2Zvb3RhZ2UaBXZpZGVvKgsKBGludG8VucA2PyoNCgZzaG9ydHMVbny0QDKWAS9nb3RvP3VybD1DQUVTWlFIRUlrWFhjZ283dlBuaHZwRmN4TE1nMzdLWXdhMTlrMGZJNG41WmlfWDJuY2dtbld2b0plMTlxUEtWSDNncmNJemhub2luenoya1RlZmNRc3JaX1pkbFBzOWptaGhuclNCWmEtSUIxc3ctM2xhYmtIclB6ams1aUt5c1pjR3J5NDhvcW5sbzoASgJ0b1IFdmlkZW8iAhABSABYAGgA",
+    "source": "Spikes Studio"
+   },
+   {
+    "position": 2,
+    "title": "Top 5 AI Shorts Tools [September 2026]",
+    "link": "https://minvo.pro/blog/top-5-ai-shorts-tools",
+    "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=CAESaQHEIkXX5B2i7Lfs7VDiEntJhsD4veUQWqrFyP7dpVgKxarjWBTM3X7Z-1ruIj1TiHSnci_uiqxaM5uBsQbK6w49l5tdaCZwxPkMyaIRfBlSfD6kH3ur94IX-18Rji5sXJvHVJRPOFShyA&ved=2ahUKEwi_pYPlgJOYAxXukokEHbWDKx4QFnoECCQQAQ&uoh=1",
+    "displayed_link": "https://minvo.pro › blog › top-5-ai-shorts-tools",
+    "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAYAAAByDd-UAAAAfklEQVR4AWNwL_ChKx7iFo5aOGqhgpLsfyCOJdYwkFqQHooshOJOYi2j3EIE3k3IMupZiMB3FRWkOPBZRrmFmPgPEKtA5TtBYjS2EBHEIJqeFv4ftZCaiUYVlGKRxWmeLYDsI-jyNMv4NLYQUbTRwUJE4U0zC0cr4FELRy0EAHUkRXrGVN_PAAAAAElFTkSuQmCC.png",
+    "snippet": "AI video editing tools can transform your existing content into a stream of engaging short-form videos, maximizing your reach and audience engagement.",
+    "snippet_highlighted_words": [
+     "AI video editing tools"
+    ],
+    "about_this_result": {
+     "source": {
+      "description": "AI video editing tools can transform your existing content into a stream of engaging short-form videos, maximizing your reach and audience engagement.",
+      "source_info_link": "https://minvo.pro/blog/top-5-ai-shorts-tools",
+      "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAYAAAByDd-UAAAAfklEQVR4AWNwL_ChKx7iFo5aOGqhgpLsfyCOJdYwkFqQHooshOJOYi2j3EIE3k3IMupZiMB3FRWkOPBZRrmFmPgPEKtA5TtBYjS2EBHEIJqeFv4ftZCaiUYVlGKRxWmeLYDsI-jyNMv4NLYQUbTRwUJE4U0zC0cr4FELRy0EAHUkRXrGVN_PAAAAAElFTkSuQmCC.png"
+     },
+     "languages": [
+      "en"
+     ],
+     "regions": [
+      "US"
+     ]
+    },
+    "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CpwBL2dvdG8_dXJsPUNBRVNhUUhFSWtYWDlPbDJGY3plbjZ0RWdCektSeGhCOHZGZ3U5RkxOQTlZVXp6QkVrRGVNeW5xWGZpZ0o5dW1SbnFROUJZaXdyWkkzRDlaamFteHhGeGcxZzhUa2pXc3RHbXRJakJQV2pkakVrTGNEdkhCMkRzZ2ZYS1FqcGhnSFZpVTM1Q1dFRk8zRjY2Z0ZnEgQaAggAGvsEEgIIARoAIgAqADIGCAMSAnVzOgBCBAgBEABKAFoAcgB6AIJA1QQIABAAGAAgACoqCgJhaRXRJHxAGhdhcnRpZmljaWFsIGludGVsbGlnZW5jZRoGYWl0b29sKhoKBHRvb2wVAAAAABoFdG9vbHMaBmFpdG9vbCoJCgJ0bxUAAAAAKjwKA2N1dBUucr4-GgRjaG9wGgRjbGlwGgRjcm9wGgdjdXR0aW5nGgRlZGl0GgVzcGxpdBoIdHJpbW1pbmcqHQoGdmlkZW9zFV5yGkAaB2Zvb3RhZ2UaBXZpZGVvKgsKBGludG8Vw9oBQCoNCgZzaG9ydHMVYkgkPjKcAS9nb3RvP3VybD1DQUVTYVFIRUlrWFg5T2wyRmN6ZW42dEVnQnpLUnhoQjh2Rmd1OUZMTkE5WVV6ekJFa0RlTXlucVhmaWdKOXVtUm5xUTlCWWl3clpJM0Q5WmphbXh4RnhnMWc4VGtqV3N0R210SWpCUFdqZGpFa0xjRHZIQjJEc2dmWEtRanBoZ0hWaVUzNUNXRUZPM0Y2NmdGZzo1VG9wIDUgPGI-QUkgU2hvcnRzIFRvb2xzPC9iPiBbU2VwdGVtYmVyIDIwMjZdIC0gTWludm9CnQE8Yj5BSSB2aWRlbyBlZGl0aW5nIHRvb2xzPC9iPiBjYW4gdHJhbnNmb3JtIHlvdXIgZXhpc3RpbmcgY29udGVudCBpbnRvIGEgc3RyZWFtIG9mIGVuZ2FnaW5nIHNob3J0LWZvcm0gdmlkZW9zLCBtYXhpbWl6aW5nIHlvdXIgcmVhY2ggYW5kIGF1ZGllbmNlIGVuZ2FnZW1lbnQuSgJ0b1IFdmlkZW8iAhABSABYAGgA",
+    "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CpwBL2dvdG8_dXJsPUNBRVNhUUhFSWtYWDlPbDJGY3plbjZ0RWdCektSeGhCOHZGZ3U5RkxOQTlZVXp6QkVrRGVNeW5xWGZpZ0o5dW1SbnFROUJZaXdyWkkzRDlaamFteHhGeGcxZzhUa2pXc3RHbXRJakJQV2pkakVrTGNEdkhCMkRzZ2ZYS1FqcGhnSFZpVTM1Q1dFRk8zRjY2Z0ZnEgQaAggAGvsEEgIIARoAIgAqADIGCAMSAnVzOgBCBAgBEABKAFoAcgB6AIJA1QQIABAAGAAgACoqCgJhaRXRJHxAGhdhcnRpZmljaWFsIGludGVsbGlnZW5jZRoGYWl0b29sKhoKBHRvb2wVAAAAABoFdG9vbHMaBmFpdG9vbCoJCgJ0bxUAAAAAKjwKA2N1dBUucr4-GgRjaG9wGgRjbGlwGgRjcm9wGgdjdXR0aW5nGgRlZGl0GgVzcGxpdBoIdHJpbW1pbmcqHQoGdmlkZW9zFV5yGkAaB2Zvb3RhZ2UaBXZpZGVvKgsKBGludG8Vw9oBQCoNCgZzaG9ydHMVYkgkPjKcAS9nb3RvP3VybD1DQUVTYVFIRUlrWFg5T2wyRmN6ZW42dEVnQnpLUnhoQjh2Rmd1OUZMTkE5WVV6ekJFa0RlTXlucVhmaWdKOXVtUm5xUTlCWWl3clpJM0Q5WmphbXh4RnhnMWc4VGtqV3N0R210SWpCUFdqZGpFa0xjRHZIQjJEc2dmWEtRanBoZ0hWaVUzNUNXRUZPM0Y2NmdGZzo1VG9wIDUgPGI-QUkgU2hvcnRzIFRvb2xzPC9iPiBbU2VwdGVtYmVyIDIwMjZdIC0gTWludm9CnQE8Yj5BSSB2aWRlbyBlZGl0aW5nIHRvb2xzPC9iPiBjYW4gdHJhbnNmb3JtIHlvdXIgZXhpc3RpbmcgY29udGVudCBpbnRvIGEgc3RyZWFtIG9mIGVuZ2FnaW5nIHNob3J0LWZvcm0gdmlkZW9zLCBtYXhpbWl6aW5nIHlvdXIgcmVhY2ggYW5kIGF1ZGllbmNlIGVuZ2FnZW1lbnQuSgJ0b1IFdmlkZW8iAhABSABYAGgA",
+    "source": "Minvo Pro",
+    "read_more_link": "https://www.google.com/goto?url=CAESwQEBxCJF19JaMTY7Tgr7wKjogPCD3z7vGFjKM3kW1lV_6J--FrBNNpnJFefUnFYpXQCf514UuJwDIJdE6YjZvZtmpLAr3MDpks7Sl9H0k6-899-khzg7drwhAV_dq2hPZFpglRs58wWVIOwyLM3CM0BHIK56GcaDky8YNNGRGY2O5qzrCerQCD53rNIAoWBtrpi4vE1evQPYf0hDf3ryWvuZaPiIS9svaEX4PIisUGLMrc4b1EUghHmQ3gkVO2kJz1fk&gsessionid=nxtGki02LajmBN-A1PaAKw4CLyhGkjUfE6_gnP-7_MjrDTq7A4RN6Q"
+   },
+   {
+    "position": 3,
+    "title": "https://www.quora.com/Whats-the-best-AI-tool-for-s...",
+    "link": "https://www.quora.com/Whats-the-best-AI-tool-for-short-form-video",
+    "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=CAESfgHEIkXXFczSNv36gfOfZ9DNX0f-Iy3FlByWmclNC7mYVUF9TCMgWD2oUdaIfXTUPBQQYa4g4KD6Bjvi-IbknGWkAd4ddgbfrg9ewdb9-sYUp_FZl7MML2bfWV83jTBWmr_DdsFypjPMvLtdd-pliHAFIuZiclvt0YH54VOw7A&ved=2ahUKEwi_pYPlgJOYAxXukokEHbWDKx4QFnoECCIQAQ&uoh=1",
+    "displayed_link": "160+ answers",
+    "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcBAMAAACAI8KnAAAAMFBMVEVHcEy4Kia5Kie5Kie5Kia5Kie5Kye5Kya5Kia5Kya5Kye5Kye5Kia5Kie5Kye4KybpLYg9AAAAEHRSTlMADBsoY5-1xoDS-f_mdeg3NaD4rAAAALBJREFUeAFjIAIwKhsJIHjMrullIQZwuc7Vu3fvmgGTFwfygPxCqOTs3WCwUwAiuXv3ntirp3fvhkh37d7XyMAg8Xr3CrCxs3cfAdF-u3eCDGdZvbsBxOXYvcsBSInu3iMANvH07kAgpbZ7K8SG6N1JQNJ8914I9_buYjQummI0o9AsgjjjCcwZEEfugToS1QuJKB7cPR_mfaiHP8ADBwyS4EFXDgKN8IA1BgEBAuEPAM0eYq2VgXsvAAAAAElFTkSuQmCC.png",
+    "snippet": "No information is available for this page.",
+    "about_this_result": {
+     "source": {
+      "source_info_link": "https://www.quora.com/Whats-the-best-AI-tool-for-short-form-video",
+      "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcBAMAAACAI8KnAAAAMFBMVEVHcEy4Kia5Kie5Kie5Kia5Kie5Kye5Kya5Kia5Kya5Kye5Kye5Kia5Kie5Kye4KybpLYg9AAAAEHRSTlMADBsoY5-1xoDS-f_mdeg3NaD4rAAAALBJREFUeAFjIAIwKhsJIHjMrullIQZwuc7Vu3fvmgGTFwfygPxCqOTs3WCwUwAiuXv3ntirp3fvhkh37d7XyMAg8Xr3CrCxs3cfAdF-u3eCDGdZvbsBxOXYvcsBSInu3iMANvH07kAgpbZ7K8SG6N1JQNJ8914I9_buYjQummI0o9AsgjjjCcwZEEfugToS1QuJKB7cPR_mfaiHP8ADBwyS4EFXDgKN8IA1BgEBAuEPAM0eYq2VgXsvAAAAAElFTkSuQmCC.png"
+     },
+     "languages": [
+      "en"
+     ],
+     "regions": [
+      "US"
+     ]
+    },
+    "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CrgBL2dvdG8_dXJsPUNBRVNmZ0hFSWtYWG9mbFRNbXE2cTVxZkdDc3VQcFBwU1lDNWtCM0hrNGtmRzd0LW5RaXpuMUNpMm1EVXZzR0IyaUhDYVJUaWtXNkJ1MHMxNG95MGVtOURBV1RMY2JkUzFxcm1SRXgzeHl6S1ZqYmxFeUZDdWEySjFvVGkxZWd0NUlSeFpPa3lEZDNJLWdrRnMxTmhIY0diYkdDaWFNSjlsRzFhQ3FQek1kOWdPQRIEGgIIABrCAxICCAAaACIAKgAyBggDEgJ1czoAQgQIARAASgBaAHIAegCCQJwDCAAQABgAIAAqKgoCYWkVQNSTQBoXYXJ0aWZpY2lhbCBpbnRlbGxpZ2VuY2UaBmFpdG9vbCoaCgR0b29sFetGbD8aBXRvb2xzGgZhaXRvb2wqCQoCdG8VAAAAACo8CgNjdXQVAAAAABoEY2hvcBoEY2xpcBoEY3JvcBoHY3V0dGluZxoEZWRpdBoFc3BsaXQaCHRyaW1taW5nKh0KBnZpZGVvcxWkTXlAGgdmb290YWdlGgV2aWRlbyoLCgRpbnRvFZQoAT4qDQoGc2hvcnRzFchlSz8yuAEvZ290bz91cmw9Q0FFU2ZnSEVJa1hYb2ZsVE1tcTZxNXFmR0NzdVBwUHBTWUM1a0IzSGs0a2ZHN3QtblFpem4xQ2kybURVdnNHQjJpSENhUlRpa1c2QnUwczE0b3kwZW05REFXVExjYmRTMXFybVJFeDN4eXpLVmpibEV5RkN1YTJKMW9UaTFlZ3Q1SVJ4Wk9reURkM0ktZ2tGczFOaEhjR2JiR0NpYU1KOWxHMWFDcVB6TWQ5Z09BOgBKAnRvUgV2aWRlbyICEAFIAFgAaAA",
+    "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CrgBL2dvdG8_dXJsPUNBRVNmZ0hFSWtYWG9mbFRNbXE2cTVxZkdDc3VQcFBwU1lDNWtCM0hrNGtmRzd0LW5RaXpuMUNpMm1EVXZzR0IyaUhDYVJUaWtXNkJ1MHMxNG95MGVtOURBV1RMY2JkUzFxcm1SRXgzeHl6S1ZqYmxFeUZDdWEySjFvVGkxZWd0NUlSeFpPa3lEZDNJLWdrRnMxTmhIY0diYkdDaWFNSjlsRzFhQ3FQek1kOWdPQRIEGgIIABrCAxICCAAaACIAKgAyBggDEgJ1czoAQgQIARAASgBaAHIAegCCQJwDCAAQABgAIAAqKgoCYWkVQNSTQBoXYXJ0aWZpY2lhbCBpbnRlbGxpZ2VuY2UaBmFpdG9vbCoaCgR0b29sFetGbD8aBXRvb2xzGgZhaXRvb2wqCQoCdG8VAAAAACo8CgNjdXQVAAAAABoEY2hvcBoEY2xpcBoEY3JvcBoHY3V0dGluZxoEZWRpdBoFc3BsaXQaCHRyaW1taW5nKh0KBnZpZGVvcxWkTXlAGgdmb290YWdlGgV2aWRlbyoLCgRpbnRvFZQoAT4qDQoGc2hvcnRzFchlSz8yuAEvZ290bz91cmw9Q0FFU2ZnSEVJa1hYb2ZsVE1tcTZxNXFmR0NzdVBwUHBTWUM1a0IzSGs0a2ZHN3QtblFpem4xQ2kybURVdnNHQjJpSENhUlRpa1c2QnUwczE0b3kwZW05REFXVExjYmRTMXFybVJFeDN4eXpLVmpibEV5RkN1YTJKMW9UaTFlZ3Q1SVJ4Wk9reURkM0ktZ2tGczFOaEhjR2JiR0NpYU1KOWxHMWFDcVB6TWQ5Z09BOgBKAnRvUgV2aWRlbyICEAFIAFgAaAA",
+    "source": "Quora · صناع محتوى يوتيوب الشركاء"
+   },
+   {
+    "position": 4,
+    "title": "11 AI-Powered Shorts Editing Tools to Elevate Your Videos",
+    "link": "https://www.google.com/goto?url=CAESmgEBxCJF15EJsT7FRDkoi_-48JHqDKeI5xiTBg3OuF_iHYHMzkbegTyXUd7hwBPL7dHpXjnTfTqnPzkitPeomQz6vi6GRL9iTQ3AqnSF1SEIbgdHvWQZE8LD8mPnzTQkvfYLQ_92UgAttD1Iv5R5xsBOIoDMKJ9695aU0_hvnuZyEjXev1BOuI-KOQzWjIqpLA7c9hwvLlk8RDJA",
+    "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=CAESmgEBxCJF17AL8xSjIDB7VvZ1FPxpWFRqSW3r2ADbSQadSs6l1RiBVDjXD9jre0bCbsZME_5hKsxuSqOxgC3TzygDrGE3f6TI2xnoRwOPMnofN65PAmu4cc1Fw-07eZtGMu8VCMV13g7_-UXpkq5vE96L032EAZOMENFZElfF6S8Mqdr5tVYYBxsbp6J9PH1eyOZ6dGaa6-U_HnRg&ved=2ahUKEwi_pYPlgJOYAxXukokEHbWDKx4QFnoECCgQAQ&uoh=1",
+    "displayed_link": "https://www.toolify.ai › Top AI Tools",
+    "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAMAAABEpIrGAAAALVBMVEVHcExkOtdjOddjOdZjOdZjOdZjOdZjOddjOdZjOdZkO9hjOdZjOdZjOdZjOdYANjbLAAAADnRSTlMAF0zkodN7K_SOCsFms4hDf8oAAAEvSURBVDiNjVNJkgQhCERx3_7_3BYUlwonYjh0K6SQJBTAtuSqRcQcPfxhbdoLUCL9jHjtR23ueG6N_pzEwTZURxy7n--qOL-q-SvezgcA4XRVuiAzMTlXR35DvjD5CXMjXWQFiQ-Dqe4VrAffDtOQet7gjqKqtRvxNWbVQq04EItzGqe433mGWImWIcz1CkUF12kaBmtyFcnKfCOntSRyz8wab0KWeuVWA58jS4AbMK76f4BnCTxKRJ4vk1y6-XlzRLIQ3dmmzHeNsvQ2U2If1xiNao7nOYGrLAlo20dqFjQ9hyWY0lOiBoVH3IOyex_kiZOwkYRxyzLWS0dTI490r6FI_1laTpCu4TDAx5GAAOF8YobQZq1KnhuzTLulFmukHTxsN_m21L8ba7NxZ_EfZDUWzzX61LcAAAAASUVORK5CYII.png",
+    "date": "Jun 16, 2024",
+    "snippet": "Snapy AI is the first AI Video Editor online. It allows you to explore features like automatic silence removal, video editing, automatic shorts ...",
+    "snippet_highlighted_words": [
+     "Snapy AI"
+    ],
+    "about_this_result": {
+     "source": {
+      "description": "Snapy AI is the first AI Video Editor online. It allows you to explore features like automatic silence removal, video editing, automatic shorts ...",
+      "source_info_link": "https://www.google.com/goto?url=CAESmgEBxCJF15EJsT7FRDkoi_-48JHqDKeI5xiTBg3OuF_iHYHMzkbegTyXUd7hwBPL7dHpXjnTfTqnPzkitPeomQz6vi6GRL9iTQ3AqnSF1SEIbgdHvWQZE8LD8mPnzTQkvfYLQ_92UgAttD1Iv5R5xsBOIoDMKJ9695aU0_hvnuZyEjXev1BOuI-KOQzWjIqpLA7c9hwvLlk8RDJA",
+      "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAMAAABEpIrGAAAALVBMVEVHcExkOtdjOddjOdZjOdZjOdZjOdZjOddjOdZjOdZkO9hjOdZjOdZjOdZjOdYANjbLAAAADnRSTlMAF0zkodN7K_SOCsFms4hDf8oAAAEvSURBVDiNjVNJkgQhCERx3_7_3BYUlwonYjh0K6SQJBTAtuSqRcQcPfxhbdoLUCL9jHjtR23ueG6N_pzEwTZURxy7n--qOL-q-SvezgcA4XRVuiAzMTlXR35DvjD5CXMjXWQFiQ-Dqe4VrAffDtOQet7gjqKqtRvxNWbVQq04EItzGqe433mGWImWIcz1CkUF12kaBmtyFcnKfCOntSRyz8wab0KWeuVWA58jS4AbMK76f4BnCTxKRJ4vk1y6-XlzRLIQ3dmmzHeNsvQ2U2If1xiNao7nOYGrLAlo20dqFjQ9hyWY0lOiBoVH3IOyex_kiZOwkYRxyzLWS0dTI490r6FI_1laTpCu4TDAx5GAAOF8YobQZq1KnhuzTLulFmukHTxsN_m21L8ba7NxZ_EfZDUWzzX61LcAAAAASUVORK5CYII.png"
+     },
+     "languages": [
+      "en"
+     ],
+     "regions": [
+      "US"
+     ]
+    },
+    "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=Ct4BL2dvdG8_dXJsPUNBRVNtZ0VCeENKRjE1RUpzVDdGUkRrb2lfLTQ4SkhxREtlSTV4aVRCZzNPdUZfaUhZSE16a2JlZ1R5WFVkN2h3QlBMN2RIcFhqblRmVHFuUHpraXRQZW9tUXo2dmk2R1JMOWlUUTNBcW5TRjFTRUliZ2RIdldRWkU4TEQ4bVBuelRRa3ZmWUxRXzkyVWdBdHREMUl2NVI1eHNCT0lvRE1LSjk2OTVhVTBfaHZudVp5RWpYZXYxQk91SS1LT1F6V2pJcXBMQTdjOWh3dkxsazhSREpBEgQaAggAGt8FEgIIABoAIgAqADIGCAMSAnVzOgBCBAgBEABKAFoAcgB6AIJAuQUIABAAGAAgACoqCgJhaRWaP3dAGhdhcnRpZmljaWFsIGludGVsbGlnZW5jZRoGYWl0b29sKhoKBHRvb2wVAAAAABoFdG9vbHMaBmFpdG9vbCoJCgJ0bxUAAAAAKjwKA2N1dBXTZp09GgRjaG9wGgRjbGlwGgRjcm9wGgdjdXR0aW5nGgRlZGl0GgVzcGxpdBoIdHJpbW1pbmcqHQoGdmlkZW9zFd9mCj8aB2Zvb3RhZ2UaBXZpZGVvKgsKBGludG8Vt4cTPioNCgZzaG9ydHMVPLRIQDLeAS9nb3RvP3VybD1DQUVTbWdFQnhDSkYxNUVKc1Q3RlJEa29pXy00OEpIcURLZUk1eGlUQmczT3VGX2lIWUhNemtiZWdUeVhVZDdod0JQTDdkSHBYam5UZlRxblB6a2l0UGVvbVF6NnZpNkdSTDlpVFEzQXFuU0YxU0VJYmdkSHZXUVpFOExEOG1QbnpUUWt2ZllMUV85MlVnQXR0RDFJdjVSNXhzQk9Jb0RNS0o5Njk1YVUwX2h2bnVaeUVqWGV2MUJPdUktS09ReldqSXFwTEE3Yzlod3ZMbGs4UkRKQTpVMTEgPGI-QUk8L2I-LVBvd2VyZWQgPGI-U2hvcnRzPC9iPiBFZGl0aW5nIDxiPlRvb2xzPC9iPiB0byBFbGV2YXRlIFlvdXIgPGI-VmlkZW9zPC9iPkKfATxiPlNuYXB5IEFJPC9iPiBpcyB0aGUgZmlyc3QgQUkgVmlkZW8gRWRpdG9yIG9ubGluZS4gSXQgYWxsb3dzIHlvdSB0byBleHBsb3JlIGZlYXR1cmVzIGxpa2UgYXV0b21hdGljIHNpbGVuY2UgcmVtb3ZhbCwgdmlkZW8gZWRpdGluZywgYXV0b21hdGljIHNob3J0cyZuYnNwOy4uLkoCdG9SBXZpZGVvIgIQAUgAWABoAA",
+    "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=Ct4BL2dvdG8_dXJsPUNBRVNtZ0VCeENKRjE1RUpzVDdGUkRrb2lfLTQ4SkhxREtlSTV4aVRCZzNPdUZfaUhZSE16a2JlZ1R5WFVkN2h3QlBMN2RIcFhqblRmVHFuUHpraXRQZW9tUXo2dmk2R1JMOWlUUTNBcW5TRjFTRUliZ2RIdldRWkU4TEQ4bVBuelRRa3ZmWUxRXzkyVWdBdHREMUl2NVI1eHNCT0lvRE1LSjk2OTVhVTBfaHZudVp5RWpYZXYxQk91SS1LT1F6V2pJcXBMQTdjOWh3dkxsazhSREpBEgQaAggAGt8FEgIIABoAIgAqADIGCAMSAnVzOgBCBAgBEABKAFoAcgB6AIJAuQUIABAAGAAgACoqCgJhaRWaP3dAGhdhcnRpZmljaWFsIGludGVsbGlnZW5jZRoGYWl0b29sKhoKBHRvb2wVAAAAABoFdG9vbHMaBmFpdG9vbCoJCgJ0bxUAAAAAKjwKA2N1dBXTZp09GgRjaG9wGgRjbGlwGgRjcm9wGgdjdXR0aW5nGgRlZGl0GgVzcGxpdBoIdHJpbW1pbmcqHQoGdmlkZW9zFd9mCj8aB2Zvb3RhZ2UaBXZpZGVvKgsKBGludG8Vt4cTPioNCgZzaG9ydHMVPLRIQDLeAS9nb3RvP3VybD1DQUVTbWdFQnhDSkYxNUVKc1Q3RlJEa29pXy00OEpIcURLZUk1eGlUQmczT3VGX2lIWUhNemtiZWdUeVhVZDdod0JQTDdkSHBYam5UZlRxblB6a2l0UGVvbVF6NnZpNkdSTDlpVFEzQXFuU0YxU0VJYmdkSHZXUVpFOExEOG1QbnpUUWt2ZllMUV85MlVnQXR0RDFJdjVSNXhzQk9Jb0RNS0o5Njk1YVUwX2h2bnVaeUVqWGV2MUJPdUktS09ReldqSXFwTEE3Yzlod3ZMbGs4UkRKQTpVMTEgPGI-QUk8L2I-LVBvd2VyZWQgPGI-U2hvcnRzPC9iPiBFZGl0aW5nIDxiPlRvb2xzPC9iPiB0byBFbGV2YXRlIFlvdXIgPGI-VmlkZW9zPC9iPkKfATxiPlNuYXB5IEFJPC9iPiBpcyB0aGUgZmlyc3QgQUkgVmlkZW8gRWRpdG9yIG9ubGluZS4gSXQgYWxsb3dzIHlvdSB0byBleHBsb3JlIGZlYXR1cmVzIGxpa2UgYXV0b21hdGljIHNpbGVuY2UgcmVtb3ZhbCwgdmlkZW8gZWRpdGluZywgYXV0b21hdGljIHNob3J0cyZuYnNwOy4uLkoCdG9SBXZpZGVvIgIQAUgAWABoAA",
+    "source": "Toolify AI",
+    "read_more_link": "https://www.google.com/goto?url=CAES4wEBxCJF15o3vyPswAaE-gkHRNIk-D-nCK0zC8dJ56tMsOtGSGxnRZMAkqTa92hSeFQH6PM769i48E_s1ErxQAIH-wilFZGdWxo81p4xIHPZ2p-gBZxY9Xf8eUj4iTet7Im2Ya1Oi5W66gIRqwk0dBgk8RSWDO7wQMtwVZz_4S5tPIWSGT8ys-_xhkWnWoL3WgzgNyEtyra6qwTq1ayzmtghmoJRjxvx0vZwYBh8-cWuiDZ4vSQ6DOm8ngnevBRudp7BgM-reVqTUC3wXMWHnJWppAwN1Dus70X2DQkFKMqfD7lFqQ&gsessionid=nxtGki02LajmBN-A1PaAKw4CLyhGkjUfE6_gnP-7_MjrDTq7A4RN6Q"
+   },
+   {
+    "position": 5,
+    "title": "HOW TO CUT YOUR LONG VIDEOS INTO SEVERAL ...",
+    "link": "https://www.google.com/goto?url=CAESaAHEIkXXM_nOOrvFa892tXLc9V__AXZMERiaq9C08LJhpKkUWFYW7kZFz4_9ZD2vadcn6yOBZacju6_VHIcee6omJ89_5jQRYzhRCdd2_kY2h4mLLFjoxcvEqENPzwZmrXg2PvSjrik6",
+    "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=CAESaAHEIkXXdMZ7QOvbWQ3yEZbAM5LpKqJWPgCoE7rZ7cZxbpFnaQrdQbf_-ZgTnu6VZKbHrAvYLRVCooW7FglPIonRwS_slpJ3ZbOLqEVgUU1mY5bjv91dFqODL1ZnkPGi8yPyy0CvdFe3&ved=2ahUKEwi_pYPlgJOYAxXukokEHbWDKx4QFnoECDkQAQ&uoh=1",
+    "displayed_link": "30+ views",
+    "date": "3 years ago",
+    "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8_9hAAAAhUlEQVR4AWNwL_ChCFPHgP8MxqxA7ArEKVBcCcUNIAznI-RdQXrABgAZpv8ZjP6Tg0F6QQbsosCAXSADHmGVVPIC0jKEDHgAMuAbmgRE445D___feYzXIJBeBigH04BVW_9DAcgwqEGYaik2gGIvUByIlEbjDooTEiwps5GRlNmolpkowgBVP9wMSzSKGAAAAABJRU5ErkJggg.png",
+    "snippet": "HOW TO CUT YOUR LONG VIDEOS INTO SHORT VIDEOS? Discover how to maximize the impact of your videos with the OPUS app!",
+    "snippet_highlighted_words": [
+     "OPUS app"
+    ],
+    "about_this_result": {
+     "source": {
+      "description": "HOW TO CUT YOUR LONG VIDEOS INTO SHORT VIDEOS? Discover how to maximize the impact of your videos with the OPUS app!",
+      "source_info_link": "https://www.google.com/goto?url=CAESaAHEIkXXM_nOOrvFa892tXLc9V__AXZMERiaq9C08LJhpKkUWFYW7kZFz4_9ZD2vadcn6yOBZacju6_VHIcee6omJ89_5jQRYzhRCdd2_kY2h4mLLFjoxcvEqENPzwZmrXg2PvSjrik6",
+      "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8_9hAAAAhUlEQVR4AWNwL_ChCFPHgP8MxqxA7ArEKVBcCcUNIAznI-RdQXrABgAZpv8ZjP6Tg0F6QQbsosCAXSADHmGVVPIC0jKEDHgAMuAbmgRE445D___feYzXIJBeBigH04BVW_9DAcgwqEGYaik2gGIvUByIlEbjDooTEiwps5GRlNmolpkowgBVP9wMSzSKGAAAAABJRU5ErkJggg.png"
+     },
+     "languages": [
+      "en"
+     ],
+     "regions": [
+      "US"
+     ]
+    },
+    "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CpoBL2dvdG8_dXJsPUNBRVNhQUhFSWtYWE1fbk9PcnZGYTg5MnRYTGM5Vl9fQVhaTUVSaWFxOUMwOExKaHBLa1VXRllXN2taRno0XzlaRDJ2YWRjbjZ5T0JaYWNqdTZfVkhJY2VlNm9tSjg5XzVqUVJZemhSQ2RkMl9rWTJoNG1MTEZqb3hjdkVxRU5QendabXJYZzJQdlNqcmlrNhIEGgIIABrkBBIAGgAiACoAMgYIAxICdXM6AEIECAEQAEoAWgByAHoAgkDABAgAEAAYACAAKioKAmFpFRHFyEAaF2FydGlmaWNpYWwgaW50ZWxsaWdlbmNlGgZhaXRvb2wqGgoEdG9vbBUhKpRAGgV0b29scxoGYWl0b29sKgkKAnRvFQAAAAAqPAoDY3V0Fc0OGT8aBGNob3AaBGNsaXAaBGNyb3AaB2N1dHRpbmcaBGVkaXQaBXNwbGl0Ggh0cmltbWluZyodCgZ2aWRlb3MVdt-1QBoHZm9vdGFnZRoFdmlkZW8qCwoEaW50bxVXp8lAKg0KBnNob3J0cxW-ZIRAMpoBL2dvdG8_dXJsPUNBRVNhQUhFSWtYWE1fbk9PcnZGYTg5MnRYTGM5Vl9fQVhaTUVSaWFxOUMwOExKaHBLa1VXRllXN2taRno0XzlaRDJ2YWRjbjZ5T0JaYWNqdTZfVkhJY2VlNm9tSjg5XzVqUVJZemhSQ2RkMl9rWTJoNG1MTEZqb3hjdkVxRU5QendabXJYZzJQdlNqcmlrNjpFSE9XIFRPIDxiPkNVVDwvYj4gWU9VUiBMT05HIDxiPlZJREVPUyBJTlRPPC9iPiBTRVZFUkFMIDxiPlNIT1JUUzwvYj4_QntIT1cgVE8gQ1VUIFlPVVIgTE9ORyBWSURFT1MgSU5UTyBTSE9SVCBWSURFT1M_IERpc2NvdmVyIGhvdyB0byBtYXhpbWl6ZSB0aGUgaW1wYWN0IG9mIHlvdXIgdmlkZW9zIHdpdGggdGhlIDxiPk9QVVMgYXBwPC9iPiFKAnRvUgV2aWRlbyICEAFIAFgAaAA",
+    "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CpoBL2dvdG8_dXJsPUNBRVNhQUhFSWtYWE1fbk9PcnZGYTg5MnRYTGM5Vl9fQVhaTUVSaWFxOUMwOExKaHBLa1VXRllXN2taRno0XzlaRDJ2YWRjbjZ5T0JaYWNqdTZfVkhJY2VlNm9tSjg5XzVqUVJZemhSQ2RkMl9rWTJoNG1MTEZqb3hjdkVxRU5QendabXJYZzJQdlNqcmlrNhIEGgIIABrkBBIAGgAiACoAMgYIAxICdXM6AEIECAEQAEoAWgByAHoAgkDABAgAEAAYACAAKioKAmFpFRHFyEAaF2FydGlmaWNpYWwgaW50ZWxsaWdlbmNlGgZhaXRvb2wqGgoEdG9vbBUhKpRAGgV0b29scxoGYWl0b29sKgkKAnRvFQAAAAAqPAoDY3V0Fc0OGT8aBGNob3AaBGNsaXAaBGNyb3AaB2N1dHRpbmcaBGVkaXQaBXNwbGl0Ggh0cmltbWluZyodCgZ2aWRlb3MVdt-1QBoHZm9vdGFnZRoFdmlkZW8qCwoEaW50bxVXp8lAKg0KBnNob3J0cxW-ZIRAMpoBL2dvdG8_dXJsPUNBRVNhQUhFSWtYWE1fbk9PcnZGYTg5MnRYTGM5Vl9fQVhaTUVSaWFxOUMwOExKaHBLa1VXRllXN2taRno0XzlaRDJ2YWRjbjZ5T0JaYWNqdTZfVkhJY2VlNm9tSjg5XzVqUVJZemhSQ2RkMl9rWTJoNG1MTEZqb3hjdkVxRU5QendabXJYZzJQdlNqcmlrNjpFSE9XIFRPIDxiPkNVVDwvYj4gWU9VUiBMT05HIDxiPlZJREVPUyBJTlRPPC9iPiBTRVZFUkFMIDxiPlNIT1JUUzwvYj4_QntIT1cgVE8gQ1VUIFlPVVIgTE9ORyBWSURFT1MgSU5UTyBTSE9SVCBWSURFT1M_IERpc2NvdmVyIGhvdyB0byBtYXhpbWl6ZSB0aGUgaW1wYWN0IG9mIHlvdXIgdmlkZW9zIHdpdGggdGhlIDxiPk9QVVMgYXBwPC9iPiFKAnRvUgV2aWRlbyICEAFIAFgAaAA",
+    "source": "YouTube · Jonathan Acuna Doctor AI",
+    "read_more_link": "https://www.google.com/goto?url=CAESjQEBxCJF1ylSD950_J3SHa0CWUZ3WCPgI2IwucefonSplWlaYyFUY49bHZZ2bvWN2Zv7f5ZwP-hE6KYB_jIvLcYJctku7UDLAz2JvzKWrJ5ZUw8UIv7RhRpDDTjqW6gHj-z8S4zj1orwtmvYJErTEZjX8-R2lHA0YNpzUNBd7Vbmq72v0aMhJ7c6Yhyfvi8&gsessionid=nxtGki02LajmBN-A1PaAKw4CLyhGkjUfE6_gnP-7_MjrDTq7A4RN6Q"
+   },
+   {
+    "position": 6,
+    "title": "YouTube Clip Maker | Generate Viral Clips from Any Video",
+    "link": "https://www.google.com/goto?url=CAESawHEIkXXTsBjRZO2HXQZILrwgKmMNEVUpMx7L3pV2bKhAKVJPLaEi4k0FUCiSm7umvZcOJjaD4KVq7QCs5UzcYGPPl9c6xyJ-DnWWS9YPElXGgY_xZJnagB-iNMluIBCz6KHtUBPgYdufQ7s",
+    "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=CAESawHEIkXXoFI-yf89nYT_wObPlsTeAAZDcqu1vXzK17zcDqBuyxN3v-th5fvLcKOpf_uQz78FKk1mmu6QSTudt9Gaw9Ga9aNTQbZNzB1jl2ktXUwaWn38Sj1Z77j0NjhVNaoMu0JtQSACEN2O&ved=2ahUKEwi_pYPlgJOYAxXukokEHbWDKx4QFnoECDsQAQ&uoh=1",
+    "displayed_link": "https://sendshort.ai › Tools",
+    "favicon": "https://serpapi.com/images/i/_9j_4AAQSkZJRgABAQAAAQABAAD_2wCEAAkGBwgHBgkIBwgKCgkLDRYPDQwMDRsUFRAWIB0iIiAdHx8kKDQsJCYxJx8fLT0tMSk3Ojo6Iys_RD84QzQ5OjcBCgoKDQwNGg8PGjclHyU3Nzc3Nzc3ODc3Nzc3Nzc3Nzc3Ni0tMzgtNzg3LTc3Nzc3MC03OCstNTcrKzcuNCs2OP_AABEIABwAHAMBEQACEQEDEQH_xAAaAAABBQEAAAAAAAAAAAAAAAAHAgMEBQYB_8QAKhAAAgEDAQYFBQAAAAAAAAAAAQIDAAQRBQYSITFhkVFScYGhExQjQUL_xAAZAQADAQEBAAAAAAAAAAAAAAACBAUDBwb_xAAiEQACAQQCAQUAAAAAAAAAAAAAAQIDESExBBIFFDJhsfD_2gAMAwEAAhEDEQA_ACjI6opZ2CqBkknAArneXopojQXVvdIXtZ4plHAmNwwHahqQnDElYKLT0IFzBJK0Uc0bSLzRXBI9qzlCSV2sBpo6TWQZVbd_UOzdwY84Dxl8eXeGar-Pa9Sr_P0KVfaDqG7nspRLauUfGGweDDwPSr0qcai6zQum1o1mlyC5uLKaAY3nVh0H9DtkVE5K6RnGQ1DNmjWGobGh-4ijuIZIZkDxyKVdTyIPMU0puLUltGNrqwN9V2T1GznKWcTXdsT-N1I3lHgwP76j4r0FDyVGcbzfV_tC0qMlo1OzWkvpthELnH3AU5AOQmSTj1qJz-Uq1R9NDVKn1WS2J41ONyU1MswQ2aBhobas2EhFZsM__9k.jpg",
+    "snippet": "Why use our AI Clip Generator from YouTube? SendShort makes it ridiculously easy to turn your YouTube videos into viral clips for Shorts, Reels, and TikToks.",
+    "snippet_highlighted_words": [
+     "AI Clip",
+     "videos into",
+     "Shorts"
+    ],
+    "about_this_result": {
+     "source": {
+      "description": "Why use our AI Clip Generator from YouTube? SendShort makes it ridiculously easy to turn your YouTube videos into viral clips for Shorts, Reels, and TikToks.",
+      "source_info_link": "https://www.google.com/goto?url=CAESawHEIkXXTsBjRZO2HXQZILrwgKmMNEVUpMx7L3pV2bKhAKVJPLaEi4k0FUCiSm7umvZcOJjaD4KVq7QCs5UzcYGPPl9c6xyJ-DnWWS9YPElXGgY_xZJnagB-iNMluIBCz6KHtUBPgYdufQ7s",
+      "icon": "https://serpapi.com/images/i/_9j_4AAQSkZJRgABAQAAAQABAAD_2wCEAAkGBwgHBgkIBwgKCgkLDRYPDQwMDRsUFRAWIB0iIiAdHx8kKDQsJCYxJx8fLT0tMSk3Ojo6Iys_RD84QzQ5OjcBCgoKDQwNGg8PGjclHyU3Nzc3Nzc3ODc3Nzc3Nzc3Nzc3Ni0tMzgtNzg3LTc3Nzc3MC03OCstNTcrKzcuNCs2OP_AABEIABwAHAMBEQACEQEDEQH_xAAaAAABBQEAAAAAAAAAAAAAAAAHAgMEBQYB_8QAKhAAAgEDAQYFBQAAAAAAAAAAAQIDAAQRBQYSITFhkVFScYGhExQjQUL_xAAZAQADAQEBAAAAAAAAAAAAAAACBAUDBwb_xAAiEQACAQQCAQUAAAAAAAAAAAAAAQIDESExBBIFFDJhsfD_2gAMAwEAAhEDEQA_ACjI6opZ2CqBkknAArneXopojQXVvdIXtZ4plHAmNwwHahqQnDElYKLT0IFzBJK0Uc0bSLzRXBI9qzlCSV2sBpo6TWQZVbd_UOzdwY84Dxl8eXeGar-Pa9Sr_P0KVfaDqG7nspRLauUfGGweDDwPSr0qcai6zQum1o1mlyC5uLKaAY3nVh0H9DtkVE5K6RnGQ1DNmjWGobGh-4ijuIZIZkDxyKVdTyIPMU0puLUltGNrqwN9V2T1GznKWcTXdsT-N1I3lHgwP76j4r0FDyVGcbzfV_tC0qMlo1OzWkvpthELnH3AU5AOQmSTj1qJz-Uq1R9NDVKn1WS2J41ONyU1MswQ2aBhobas2EhFZsM__9k.jpg"
+     },
+     "languages": [
+      "en"
+     ],
+     "regions": [
+      "US"
+     ]
+    },
+    "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=Cp4BL2dvdG8_dXJsPUNBRVNhd0hFSWtYWFRzQmpSWk8ySFhRWklMcndnS21NTkVWVXBNeDdMM3BWMmJLaEFLVkpQTGFFaTRrMEZVQ2lTbTd1bXZaY09KamFENEtWcTdRQ3M1VXpjWUdQUGw5YzZ4eUotRG5XV1M5WVBFbFhHZ1lfeFpKbmFnQi1pTk1sdUlCQ3o2S0h0VUJQZ1lkdWZRN3MSBBoCCAAaoQUSABoAIgAqADIGCAMSAnVzOgBCBAgBEABKAFoAcgB6AIJA_QQIABAAGAAgACoqCgJhaRWSbfdAGhdhcnRpZmljaWFsIGludGVsbGlnZW5jZRoGYWl0b29sKhoKBHRvb2wVfBa6QBoFdG9vbHMaBmFpdG9vbCoJCgJ0bxUAAAAAKjwKA2N1dBUqykU_GgRjaG9wGgRjbGlwGgRjcm9wGgdjdXR0aW5nGgRlZGl0GgVzcGxpdBoIdHJpbW1pbmcqHQoGdmlkZW9zFcDqqEAaB2Zvb3RhZ2UaBXZpZGVvKgsKBGludG8VbgLeQCoNCgZzaG9ydHMV6vidQDKeAS9nb3RvP3VybD1DQUVTYXdIRUlrWFhUc0JqUlpPMkhYUVpJTHJ3Z0ttTU5FVlVwTXg3TDNwVjJiS2hBS1ZKUExhRWk0azBGVUNpU203dW12WmNPSmphRDRLVnE3UUNzNVV6Y1lHUFBsOWM2eHlKLURuV1dTOVlQRWxYR2dZX3haSm5hZ0ItaU5NbHVJQkN6NktIdFVCUGdZZHVmUTdzOkZZb3VUdWJlIDxiPkNsaXA8L2I-IE1ha2VyIHwgR2VuZXJhdGUgVmlyYWwgQ2xpcHMgZnJvbSBBbnkgPGI-VmlkZW88L2I-QrIBV2h5IHVzZSBvdXIgPGI-QUkgQ2xpcDwvYj4gR2VuZXJhdG9yIGZyb20gWW91VHViZT8gU2VuZFNob3J0IG1ha2VzIGl0IHJpZGljdWxvdXNseSBlYXN5IHRvIHR1cm4geW91ciBZb3VUdWJlIDxiPnZpZGVvcyBpbnRvPC9iPiB2aXJhbCBjbGlwcyBmb3IgPGI-U2hvcnRzPC9iPiwgUmVlbHMsIGFuZCBUaWtUb2tzLkoCdG9SBXZpZGVvIgIQAUgAWABoAA",
+    "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=Cp4BL2dvdG8_dXJsPUNBRVNhd0hFSWtYWFRzQmpSWk8ySFhRWklMcndnS21NTkVWVXBNeDdMM3BWMmJLaEFLVkpQTGFFaTRrMEZVQ2lTbTd1bXZaY09KamFENEtWcTdRQ3M1VXpjWUdQUGw5YzZ4eUotRG5XV1M5WVBFbFhHZ1lfeFpKbmFnQi1pTk1sdUlCQ3o2S0h0VUJQZ1lkdWZRN3MSBBoCCAAaoQUSABoAIgAqADIGCAMSAnVzOgBCBAgBEABKAFoAcgB6AIJA_QQIABAAGAAgACoqCgJhaRWSbfdAGhdhcnRpZmljaWFsIGludGVsbGlnZW5jZRoGYWl0b29sKhoKBHRvb2wVfBa6QBoFdG9vbHMaBmFpdG9vbCoJCgJ0bxUAAAAAKjwKA2N1dBUqykU_GgRjaG9wGgRjbGlwGgRjcm9wGgdjdXR0aW5nGgRlZGl0GgVzcGxpdBoIdHJpbW1pbmcqHQoGdmlkZW9zFcDqqEAaB2Zvb3RhZ2UaBXZpZGVvKgsKBGludG8VbgLeQCoNCgZzaG9ydHMV6vidQDKeAS9nb3RvP3VybD1DQUVTYXdIRUlrWFhUc0JqUlpPMkhYUVpJTHJ3Z0ttTU5FVlVwTXg3TDNwVjJiS2hBS1ZKUExhRWk0azBGVUNpU203dW12WmNPSmphRDRLVnE3UUNzNVV6Y1lHUFBsOWM2eHlKLURuV1dTOVlQRWxYR2dZX3haSm5hZ0ItaU5NbHVJQkN6NktIdFVCUGdZZHVmUTdzOkZZb3VUdWJlIDxiPkNsaXA8L2I-IE1ha2VyIHwgR2VuZXJhdGUgVmlyYWwgQ2xpcHMgZnJvbSBBbnkgPGI-VmlkZW88L2I-QrIBV2h5IHVzZSBvdXIgPGI-QUkgQ2xpcDwvYj4gR2VuZXJhdG9yIGZyb20gWW91VHViZT8gU2VuZFNob3J0IG1ha2VzIGl0IHJpZGljdWxvdXNseSBlYXN5IHRvIHR1cm4geW91ciBZb3VUdWJlIDxiPnZpZGVvcyBpbnRvPC9iPiB2aXJhbCBjbGlwcyBmb3IgPGI-U2hvcnRzPC9iPiwgUmVlbHMsIGFuZCBUaWtUb2tzLkoCdG9SBXZpZGVvIgIQAUgAWABoAA",
+    "source": "SendShort",
+    "read_more_link": "https://www.google.com/goto?url=CAESuwEBxCJF18x8PrLrYBKqgfmDppi9ICKNmOVtxND7scGciBdUpN1Onvxv8EbSmQkVSWhhFHj4EJ4k5jJ0sa7sgGxo-_4shsLNjLMFJtgVFVihZlyvIDs0okXTQErwfo0_rzye2KD968BYWNatzEMcoLsMnk5zBdS1QBFErp2CfEt2EJJ45eH5uDlqsw3e6uYkchz4u7ltoEmzzAdTcBjWVuDzgPsOBe5ahaQrbXeTX226WhB8_um78IAsfpbe&gsessionid=nxtGki02LajmBN-A1PaAKw4CLyhGkjUfE6_gnP-7_MjrDTq7A4RN6Q"
+   },
+   {
+    "position": 7,
+    "title": "Fastclip — Turn a Long Video into Shorts with AI | Demo",
+    "link": "https://www.google.com/goto?url=CAESaAHEIkXXAnuAdUIJeqJxvGt7mp01jPfmir8giddNk7J3nXYJ7e19F1nZ-725bdALTt7l7HlJhYrX47w3aA_5d5c5NKnrONWcAU_C5BOoh6I-ni5pkAFqQiJv6TrFfKgNJ-aXbtuUZf31",
+    "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=CAESaAHEIkXXR2TkUi4aTHnEKHihJyrQWN_amQfGJ-ehVBtvzjte0wTDZFgYGQN9T4aOpmQXUxzVYE4JxAzvL_0JpE6Aa41QzpljlBxzNLYHjd810Hkqu6LS9Pp9zyY8osea9RdP59BFDoKe&ved=2ahUKEwi_pYPlgJOYAxXukokEHbWDKx4QFnoECDgQAQ&uoh=1",
+    "displayed_link": "https://www.youtube.com › watch",
+    "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAABJklEQVR4Ae2WpVaFQRSFcaeS4QVwIjTiLbgk7D1w9xeg4FQcOu6acHeXtNnDmsFd7in_WetLI-f7dbYDAFEsAUvgoeAQ5k5iSQFpIH1kkMyQFXJMTsgpwTuc6jlHes2M3qNP71mge7g76DLNg8gygZ1QckGmuSdZJ7Azq8RDCSQTCJGgBCoFBWqVQLegQJcSmPnWIr9oICMXcIr4C4FJJbD9rUX-NtzX-CIQlfVbgS0lcP4jAVNt_UCA7acCZ0oAPxfQdXMLFNUBvpHflvgbAVM7h0B6zrfeD3kB-Ucg_xLKf4biPyLJX3GH9GFUogRSBQUSTSBZEwskQpFs1USyl6E0gRSRJtJPhsnci1B69oVQeqzXzOo9-kmj3juBeDw2BkSxBCyBO-9s03HRLVCoAAAAAElFTkSuQmCC.png",
+    "date": "Sep 6, 2026",
+    "snippet": "Fastclip transforms a long video into vertical Shorts with subtitles, ready to post. You upload a video, Fastclip extracts the audio, ...",
+    "snippet_highlighted_words": [
+     "Fastclip transforms a long video into vertical Shorts"
+    ],
+    "about_this_result": {
+     "source": {
+      "description": "Fastclip transforms a long video into vertical Shorts with subtitles, ready to post. You upload a video, Fastclip extracts the audio, ...",
+      "source_info_link": "https://www.google.com/goto?url=CAESaAHEIkXXAnuAdUIJeqJxvGt7mp01jPfmir8giddNk7J3nXYJ7e19F1nZ-725bdALTt7l7HlJhYrX47w3aA_5d5c5NKnrONWcAU_C5BOoh6I-ni5pkAFqQiJv6TrFfKgNJ-aXbtuUZf31",
+      "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAABJklEQVR4Ae2WpVaFQRSFcaeS4QVwIjTiLbgk7D1w9xeg4FQcOu6acHeXtNnDmsFd7in_WetLI-f7dbYDAFEsAUvgoeAQ5k5iSQFpIH1kkMyQFXJMTsgpwTuc6jlHes2M3qNP71mge7g76DLNg8gygZ1QckGmuSdZJ7Azq8RDCSQTCJGgBCoFBWqVQLegQJcSmPnWIr9oICMXcIr4C4FJJbD9rUX-NtzX-CIQlfVbgS0lcP4jAVNt_UCA7acCZ0oAPxfQdXMLFNUBvpHflvgbAVM7h0B6zrfeD3kB-Ucg_xLKf4biPyLJX3GH9GFUogRSBQUSTSBZEwskQpFs1USyl6E0gRSRJtJPhsnci1B69oVQeqzXzOo9-kmj3juBeDw2BkSxBCyBO-9s03HRLVCoAAAAAElFTkSuQmCC.png"
+     },
+     "languages": [
+      "en"
+     ],
+     "regions": [
+      "US"
+     ]
+    },
+    "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CpoBL2dvdG8_dXJsPUNBRVNhQUhFSWtYWEFudUFkVUlKZXFKeHZHdDdtcDAxalBmbWlyOGdpZGROazdKM25YWUo3ZTE5RjFuWi03MjViZEFMVHQ3bDdIbEpoWXJYNDd3M2FBXzVkNWM1Tktuck9OV2NBVV9DNUJPb2g2SS1uaTVwa0FGcVFpSnY2VHJGZktnTkotYVhidHVVWmYzMRIEGgIIABqDBRICCAAaACIAKgAyBggDEgJ1czoAQgQIARAASgBaAHIAegCCQN0ECAAQABgAIAAqKgoCYWkVEEOmQBoXYXJ0aWZpY2lhbCBpbnRlbGxpZ2VuY2UaBmFpdG9vbCoaCgR0b29sFQAAAAAaBXRvb2xzGgZhaXRvb2wqCQoCdG8VAAAAACo8CgNjdXQVAAAAABoEY2hvcBoEY2xpcBoEY3JvcBoHY3V0dGluZxoEZWRpdBoFc3BsaXQaCHRyaW1taW5nKh0KBnZpZGVvcxVl1cs_Ggdmb290YWdlGgV2aWRlbyoLCgRpbnRvFYTWPT8qDQoGc2hvcnRzFZU-gkAymgEvZ290bz91cmw9Q0FFU2FBSEVJa1hYQW51QWRVSUplcUp4dkd0N21wMDFqUGZtaXI4Z2lkZE5rN0ozblhZSjdlMTlGMW5aLTcyNWJkQUxUdDdsN0hsSmhZclg0N3czYUFfNWQ1YzVOS25yT05XY0FVX0M1Qk9vaDZJLW5pNXBrQUZxUWlKdjZUckZmS2dOSi1hWGJ0dVVaZjMxOkdGYXN0Y2xpcCDigJQgVHVybiBhIExvbmcgPGI-VmlkZW8gaW50byBTaG9ydHM8L2I-IHdpdGggPGI-QUk8L2I-IHwgRGVtb0KVATxiPkZhc3RjbGlwIHRyYW5zZm9ybXMgYSBsb25nIHZpZGVvIGludG8gdmVydGljYWwgU2hvcnRzPC9iPiB3aXRoIHN1YnRpdGxlcywgcmVhZHkgdG8gcG9zdC4gWW91IHVwbG9hZCBhIHZpZGVvLCBGYXN0Y2xpcCBleHRyYWN0cyB0aGUgYXVkaW8sJm5ic3A7Li4uSgJ0b1IFdmlkZW8iAhABSABYAGgA",
+    "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CpoBL2dvdG8_dXJsPUNBRVNhQUhFSWtYWEFudUFkVUlKZXFKeHZHdDdtcDAxalBmbWlyOGdpZGROazdKM25YWUo3ZTE5RjFuWi03MjViZEFMVHQ3bDdIbEpoWXJYNDd3M2FBXzVkNWM1Tktuck9OV2NBVV9DNUJPb2g2SS1uaTVwa0FGcVFpSnY2VHJGZktnTkotYVhidHVVWmYzMRIEGgIIABqDBRICCAAaACIAKgAyBggDEgJ1czoAQgQIARAASgBaAHIAegCCQN0ECAAQABgAIAAqKgoCYWkVEEOmQBoXYXJ0aWZpY2lhbCBpbnRlbGxpZ2VuY2UaBmFpdG9vbCoaCgR0b29sFQAAAAAaBXRvb2xzGgZhaXRvb2wqCQoCdG8VAAAAACo8CgNjdXQVAAAAABoEY2hvcBoEY2xpcBoEY3JvcBoHY3V0dGluZxoEZWRpdBoFc3BsaXQaCHRyaW1taW5nKh0KBnZpZGVvcxVl1cs_Ggdmb290YWdlGgV2aWRlbyoLCgRpbnRvFYTWPT8qDQoGc2hvcnRzFZU-gkAymgEvZ290bz91cmw9Q0FFU2FBSEVJa1hYQW51QWRVSUplcUp4dkd0N21wMDFqUGZtaXI4Z2lkZE5rN0ozblhZSjdlMTlGMW5aLTcyNWJkQUxUdDdsN0hsSmhZclg0N3czYUFfNWQ1YzVOS25yT05XY0FVX0M1Qk9vaDZJLW5pNXBrQUZxUWlKdjZUckZmS2dOSi1hWGJ0dVVaZjMxOkdGYXN0Y2xpcCDigJQgVHVybiBhIExvbmcgPGI-VmlkZW8gaW50byBTaG9ydHM8L2I-IHdpdGggPGI-QUk8L2I-IHwgRGVtb0KVATxiPkZhc3RjbGlwIHRyYW5zZm9ybXMgYSBsb25nIHZpZGVvIGludG8gdmVydGljYWwgU2hvcnRzPC9iPiB3aXRoIHN1YnRpdGxlcywgcmVhZHkgdG8gcG9zdC4gWW91IHVwbG9hZCBhIHZpZGVvLCBGYXN0Y2xpcCBleHRyYWN0cyB0aGUgYXVkaW8sJm5ic3A7Li4uSgJ0b1IFdmlkZW8iAhABSABYAGgA",
+    "source": "YouTube"
+   },
+   {
+    "position": 8,
+    "title": "Top 10 Best AI Tools to Create YouTube Shorts ...",
+    "link": "https://www.google.com/goto?url=CAESmgEBxCJF14pGvGWVvYFcInOchj_8Tf5KX18VohtVlM3Cmj78rdPQ-iSTg5lnF0wm8gasSPwzRNZnBJLVlVSAmn6HaqKsOEGIiioAwvA1A09WuS4UqsH2xoASPej8PKBgZLYcHHHe3ZtLnalKBzSKjLKBjJJEy8vsswUjl0nFKL6RTNpJRB0rtcsw6Kzt1qiVGpOHFGLD0rgJDOgl",
+    "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=CAESmgEBxCJF12bBkZyLyQ7K2eoeWgjW8SdAJvTD8DigvRuyk9eICe9rQmi2i5y6MfubMsbUXLpKKMVMbO0zlBFrePQ7GRu0GN1B5tEO1ohaIHxZvti-Tui7CQ_PJGy6WfZl-SqnMblErxSfmuo8MJ6Znta0GN8DAhgKXb6JnOMySA-3iSyyEfor2HuyukHjz5MrrsO70z79mYYk9Ear&ved=2ahUKEwi_pYPlgJOYAxXukokEHbWDKx4QFnoECDUQAQ&uoh=1",
+    "displayed_link": "https://www.brewmyidea.com › AI Powered",
+    "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAPFBMVEVHcEwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACHr_7WAAAAFHRSTlMABywcj3Y5U2eCn1vAskUR1__17DYDCQQAAADpSURBVHgBYhgIACCLKhIkiEFgpINFiPz_rxvGWrYuSOH48M8TY_yqR7rQEZD4EJH8sblUJmxoIMKgXhV7_ia3xAkbhHiW5nRrHeKGqvqNSKz-JHHM1UupIgenwxrBybZxwxwdzkydd_ZG-vr2FSkf8rp_Mk99dVgvNV5IMI9C3wFiKu9q522s3JywqmnW0uuj7vLUgrWXk_i1msGpqoyV72SsRjYoJfnRo7uDrS7ZNZyNfUfr1gvmADeae0JsSh_UrX7za9ygZSeCvEZW-8-H80AstayNOcaawokynJkBkPIP9nl1f6MRAAB4bw-7BZGLagAAAABJRU5ErkJggg.png",
+    "date": "Nov 14, 2024",
+    "snippet": "With various built-in templates and key moments identifier, Invideo is a good AI tool to convert your YouTube videos into YouTube Shorts. You ...",
+    "snippet_highlighted_words": [
+     "Invideo"
+    ],
+    "rich_snippet": {
+     "top": {
+      "detected_extensions": {
+       "rating": 5.0,
+       "reviews": 5,
+       "price_from": 20000.0,
+       "price_to": 40000.0,
+       "currency": "₹"
+      },
+      "extensions": [
+       "5.0(5)",
+       "₹20,000.00 to ₹40,000.00"
+      ]
+     }
+    },
+    "about_this_result": {
+     "source": {
+      "description": "With various built-in templates and key moments identifier, Invideo is a good AI tool to convert your YouTube videos into YouTube Shorts. You ...",
+      "source_info_link": "https://www.google.com/goto?url=CAESmgEBxCJF14pGvGWVvYFcInOchj_8Tf5KX18VohtVlM3Cmj78rdPQ-iSTg5lnF0wm8gasSPwzRNZnBJLVlVSAmn6HaqKsOEGIiioAwvA1A09WuS4UqsH2xoASPej8PKBgZLYcHHHe3ZtLnalKBzSKjLKBjJJEy8vsswUjl0nFKL6RTNpJRB0rtcsw6Kzt1qiVGpOHFGLD0rgJDOgl",
+      "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAPFBMVEVHcEwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACHr_7WAAAAFHRSTlMABywcj3Y5U2eCn1vAskUR1__17DYDCQQAAADpSURBVHgBYhgIACCLKhIkiEFgpINFiPz_rxvGWrYuSOH48M8TY_yqR7rQEZD4EJH8sblUJmxoIMKgXhV7_ia3xAkbhHiW5nRrHeKGqvqNSKz-JHHM1UupIgenwxrBybZxwxwdzkydd_ZG-vr2FSkf8rp_Mk99dVgvNV5IMI9C3wFiKu9q522s3JywqmnW0uuj7vLUgrWXk_i1msGpqoyV72SsRjYoJfnRo7uDrS7ZNZyNfUfr1gvmADeae0JsSh_UrX7za9ygZSeCvEZW-8-H80AstayNOcaawokynJkBkPIP9nl1f6MRAAB4bw-7BZGLagAAAABJRU5ErkJggg.png"
+     },
+     "languages": [
+      "en"
+     ],
+     "regions": [
+      "US"
+     ]
+    },
+    "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=Ct4BL2dvdG8_dXJsPUNBRVNtZ0VCeENKRjE0cEd2R1dWdllGY0luT2Noal84VGY1S1gxOFZvaHRWbE0zQ21qNzhyZFBRLWlTVGc1bG5GMHdtOGdhc1NQd3pSTlpuQkpMVmxWU0FtbjZIYXFLc09FR0lpaW9Bd3ZBMUEwOVd1UzRVcXNIMnhvQVNQZWo4UEtCZ1pMWWNISEhlM1p0TG5hbEtCelNLakxLQmpKSkV5OHZzc3dVamwwbkZLTDZSVE5wSlJCMHJ0Y3N3Nkt6dDFxaVZHcE9IRkdMRDByZ0pET2dsEgQaAggAGtMFEgAaACIAKgAyBggDEgJ1czoAQgQIARAASgBaAHIAegCCQK8FCAAQABgAIAAqKgoCYWkV4S3wQBoXYXJ0aWZpY2lhbCBpbnRlbGxpZ2VuY2UaBmFpdG9vbCoaCgR0b29sFdI7F0AaBXRvb2xzGgZhaXRvb2wqCQoCdG8VAAAAACo8CgNjdXQVCMkKPhoEY2hvcBoEY2xpcBoEY3JvcBoHY3V0dGluZxoEZWRpdBoFc3BsaXQaCHRyaW1taW5nKh0KBnZpZGVvcxX42MhAGgdmb290YWdlGgV2aWRlbyoLCgRpbnRvFUzKvUAqDQoGc2hvcnRzFYj7xUAy3gEvZ290bz91cmw9Q0FFU21nRUJ4Q0pGMTRwR3ZHV1Z2WUZjSW5PY2hqXzhUZjVLWDE4Vm9odFZsTTNDbWo3OHJkUFEtaVNUZzVsbkYwd204Z2FzU1B3elJOWm5CSkxWbFZTQW1uNkhhcUtzT0VHSWlpb0F3dkExQTA5V3VTNFVxc0gyeG9BU1BlajhQS0JnWkxZY0hISGUzWnRMbmFsS0J6U0tqTEtCakpKRXk4dnNzd1VqbDBuRktMNlJUTnBKUkIwcnRjc3c2S3p0MXFpVkdwT0hGR0xEMHJnSkRPZ2w6TVRvcCAxMCBCZXN0IDxiPkFJIFRvb2xzPC9iPiB0byBDcmVhdGUgWW91VHViZSA8Yj5TaG9ydHM8L2I-IGZyb20gRXhpc3RpbmcgLi4uQp0BV2l0aCB2YXJpb3VzIGJ1aWx0LWluIHRlbXBsYXRlcyBhbmQga2V5IG1vbWVudHMgaWRlbnRpZmllciwgPGI-SW52aWRlbzwvYj4gaXMgYSBnb29kIEFJIHRvb2wgdG8gY29udmVydCB5b3VyIFlvdVR1YmUgdmlkZW9zIGludG8gWW91VHViZSBTaG9ydHMuIFlvdSZuYnNwOy4uLkoCdG9SBXZpZGVvIgIQAUgAWABoAA",
+    "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=Ct4BL2dvdG8_dXJsPUNBRVNtZ0VCeENKRjE0cEd2R1dWdllGY0luT2Noal84VGY1S1gxOFZvaHRWbE0zQ21qNzhyZFBRLWlTVGc1bG5GMHdtOGdhc1NQd3pSTlpuQkpMVmxWU0FtbjZIYXFLc09FR0lpaW9Bd3ZBMUEwOVd1UzRVcXNIMnhvQVNQZWo4UEtCZ1pMWWNISEhlM1p0TG5hbEtCelNLakxLQmpKSkV5OHZzc3dVamwwbkZLTDZSVE5wSlJCMHJ0Y3N3Nkt6dDFxaVZHcE9IRkdMRDByZ0pET2dsEgQaAggAGtMFEgAaACIAKgAyBggDEgJ1czoAQgQIARAASgBaAHIAegCCQK8FCAAQABgAIAAqKgoCYWkV4S3wQBoXYXJ0aWZpY2lhbCBpbnRlbGxpZ2VuY2UaBmFpdG9vbCoaCgR0b29sFdI7F0AaBXRvb2xzGgZhaXRvb2wqCQoCdG8VAAAAACo8CgNjdXQVCMkKPhoEY2hvcBoEY2xpcBoEY3JvcBoHY3V0dGluZxoEZWRpdBoFc3BsaXQaCHRyaW1taW5nKh0KBnZpZGVvcxX42MhAGgdmb290YWdlGgV2aWRlbyoLCgRpbnRvFUzKvUAqDQoGc2hvcnRzFYj7xUAy3gEvZ290bz91cmw9Q0FFU21nRUJ4Q0pGMTRwR3ZHV1Z2WUZjSW5PY2hqXzhUZjVLWDE4Vm9odFZsTTNDbWo3OHJkUFEtaVNUZzVsbkYwd204Z2FzU1B3elJOWm5CSkxWbFZTQW1uNkhhcUtzT0VHSWlpb0F3dkExQTA5V3VTNFVxc0gyeG9BU1BlajhQS0JnWkxZY0hISGUzWnRMbmFsS0J6U0tqTEtCakpKRXk4dnNzd1VqbDBuRktMNlJUTnBKUkIwcnRjc3c2S3p0MXFpVkdwT0hGR0xEMHJnSkRPZ2w6TVRvcCAxMCBCZXN0IDxiPkFJIFRvb2xzPC9iPiB0byBDcmVhdGUgWW91VHViZSA8Yj5TaG9ydHM8L2I-IGZyb20gRXhpc3RpbmcgLi4uQp0BV2l0aCB2YXJpb3VzIGJ1aWx0LWluIHRlbXBsYXRlcyBhbmQga2V5IG1vbWVudHMgaWRlbnRpZmllciwgPGI-SW52aWRlbzwvYj4gaXMgYSBnb29kIEFJIHRvb2wgdG8gY29udmVydCB5b3VyIFlvdVR1YmUgdmlkZW9zIGludG8gWW91VHViZSBTaG9ydHMuIFlvdSZuYnNwOy4uLkoCdG9SBXZpZGVvIgIQAUgAWABoAA",
+    "source": "Brew My Idea",
+    "read_more_link": "https://www.google.com/goto?url=CAESgAIBxCJF10gKeJiC7T0XWVltrEyGw0FuB8QM0RJSgn0ohH8RXIbAwAC6gntRZVjgDLkj15fGRTJuPM_9TWPY9wPzx6FoQ0b9wNJD32kCyoCsC7DfkAy3vArmG6S2AWP0v8GlUpSt_1r13CB2wx6x83OZolvqoVvrNogqGU-ATsc9-2HTlFFhUR4OEhBzNommxcc9nWKjZKh5OFTaQl4QtRIZF0zCkVY1logf6MUdxCIkcfd2D_fjQWUbO9CoVcmQGrVbTpvosJkws4ajIaZsZpcXq3A9pTPtqfkEB1szL4EcvR_ytFbAbBZNqOstQWUT3-fAe3lyRuqc9tgRo_lSIwgZ&gsessionid=nxtGki02LajmBN-A1PaAKw4CLyhGkjUfE6_gnP-7_MjrDTq7A4RN6Q"
+   },
+   {
+    "position": 9,
+    "title": "How to Use AI To Easily Make Short-Form TikTok and Reels ...",
+    "link": "https://www.google.com/goto?url=CAESbgHEIkXXm8dYa7x5L6TTyw2R9L6ZIdGdhat2tFljL45yBu8fga9yzW7I9LDIPWZL1ECCrf3MQu1nSa_q555b0X6uwTvEw7k_KPhDfrMzEYA5FHzdT6zVch81-S_934sPDvXz0LeoA_IxEyGZV5l-",
+    "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=CAESbgHEIkXXc57L-cs6djwSx6fWP5qS-g1ckYE9hRogRm2WPwAKCm-Cmvj6RFn8qQrjkfZcsDgL3QgU48u6_b28TOG2R8Q4bcVGEP3vWVgI-EzxLgRwskjUmAp0tgHlxhSFVWX3R3uAKmtasvcKeutx&ved=2ahUKEwi_pYPlgJOYAxXukokEHbWDKx4QFnoECDYQAQ&uoh=1",
+    "displayed_link": "https://tech.co › News",
+    "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAPFBMVEVHcEwQZncCDxIVgZQdsMscrccRbX0Wip8et9MeutYds84ScYEUeo0GMjkADREBCw0UfpEAAAAYlawYlq1jPOGLAAAAFHRSTlMALQd1_vkxjv___zJ2LTEhgRieoJSl3tgAAABgSURBVHgB1dHFEcQwEABBMbPyj_X4vFDlvz3fFktcOIlSzLSBrKPmQ4RSppbiKZYAcVS1QYEiqd8AlSLosBVjB0KvkHX7Gj3_GBb9rReG_sctaD4ZL75VL1jKSQVHu2xP4gQF4N3s-gQAAAAASUVORK5CYII.png",
+    "date": "Jan 4, 2024",
+    "snippet": "How to Use AI Tools to Easily Make Short-Form TikTok and Reels Videos · 1. Invideo · 2. Synthesia · 3. Pictory · 4. VEED.io · 5. Vidyo.ai.",
+    "snippet_highlighted_words": [
+     "1. Invideo"
+    ],
+    "about_this_result": {
+     "source": {
+      "description": "How to Use AI Tools to Easily Make Short-Form TikTok and Reels Videos · 1. Invideo · 2. Synthesia · 3. Pictory · 4. VEED.io · 5. Vidyo.ai.",
+      "source_info_link": "https://www.google.com/goto?url=CAESbgHEIkXXm8dYa7x5L6TTyw2R9L6ZIdGdhat2tFljL45yBu8fga9yzW7I9LDIPWZL1ECCrf3MQu1nSa_q555b0X6uwTvEw7k_KPhDfrMzEYA5FHzdT6zVch81-S_934sPDvXz0LeoA_IxEyGZV5l-",
+      "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAPFBMVEVHcEwQZncCDxIVgZQdsMscrccRbX0Wip8et9MeutYds84ScYEUeo0GMjkADREBCw0UfpEAAAAYlawYlq1jPOGLAAAAFHRSTlMALQd1_vkxjv___zJ2LTEhgRieoJSl3tgAAABgSURBVHgB1dHFEcQwEABBMbPyj_X4vFDlvz3fFktcOIlSzLSBrKPmQ4RSppbiKZYAcVS1QYEiqd8AlSLosBVjB0KvkHX7Gj3_GBb9rReG_sctaD4ZL75VL1jKSQVHu2xP4gQF4N3s-gQAAAAASUVORK5CYII.png"
+     },
+     "languages": [
+      "en"
+     ],
+     "regions": [
+      "US"
+     ]
+    },
+    "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CqIBL2dvdG8_dXJsPUNBRVNiZ0hFSWtYWG04ZFlhN3g1TDZUVHl3MlI5TDZaSWRHZGhhdDJ0RmxqTDQ1eUJ1OGZnYTl5elc3STlMRElQV1pMMUVDQ3JmM01RdTFuU2FfcTU1NWIwWDZ1d1R2RXc3a19LUGhEZnJNekVZQTVGSHpkVDZ6VmNoODEtU185MzRzUER2WHowTGVvQV9JeEV5R1pWNWwtEgQaAggAGqYFEgIIABoAIgAqADIGCAMSAnVzOgBCBAgBEABKAFoAcgB6AIJAgAUIABAAGAAgACoqCgJhaRW0L7hAGhdhcnRpZmljaWFsIGludGVsbGlnZW5jZRoGYWl0b29sKhoKBHRvb2wVteOVPxoFdG9vbHMaBmFpdG9vbCoJCgJ0bxUAAAAAKjwKA2N1dBXphss_GgRjaG9wGgRjbGlwGgRjcm9wGgdjdXR0aW5nGgRlZGl0GgVzcGxpdBoIdHJpbW1pbmcqHQoGdmlkZW9zFbfTEEAaB2Zvb3RhZ2UaBXZpZGVvKgsKBGludG8VU8svPyoNCgZzaG9ydHMVxWHnPzKiAS9nb3RvP3VybD1DQUVTYmdIRUlrWFhtOGRZYTd4NUw2VFR5dzJSOUw2WklkR2RoYXQydEZsakw0NXlCdThmZ2E5eXpXN0k5TERJUFdaTDFFQ0NyZjNNUXUxblNhX3E1NTViMFg2dXdUdkV3N2tfS1BoRGZyTXpFWUE1Rkh6ZFQ2elZjaDgxLVNfOTM0c1BEdlh6MExlb0FfSXhFeUdaVjVsLTpDSG93IHRvIFVzZSA8Yj5BSTwvYj4gVG8gRWFzaWx5IE1ha2UgU2hvcnQtRm9ybSBUaWtUb2sgYW5kIFJlZWxzIC4uLkK0AUhvdyB0byBVc2UgQUkgVG9vbHMgdG8gRWFzaWx5IE1ha2UgU2hvcnQtRm9ybSBUaWtUb2sgYW5kIFJlZWxzIFZpZGVvcyAmbWlkZG90OyA8Yj4xLiBJbnZpZGVvPC9iPiAmbWlkZG90OyAyLiBTeW50aGVzaWEgJm1pZGRvdDsgMy4gUGljdG9yeSAmbWlkZG90OyA0LiBWRUVELmlvICZtaWRkb3Q7IDUuIFZpZHlvLmFpLkoCdG9SBXZpZGVvIgIQAUgAWABoAA",
+    "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CqIBL2dvdG8_dXJsPUNBRVNiZ0hFSWtYWG04ZFlhN3g1TDZUVHl3MlI5TDZaSWRHZGhhdDJ0RmxqTDQ1eUJ1OGZnYTl5elc3STlMRElQV1pMMUVDQ3JmM01RdTFuU2FfcTU1NWIwWDZ1d1R2RXc3a19LUGhEZnJNekVZQTVGSHpkVDZ6VmNoODEtU185MzRzUER2WHowTGVvQV9JeEV5R1pWNWwtEgQaAggAGqYFEgIIABoAIgAqADIGCAMSAnVzOgBCBAgBEABKAFoAcgB6AIJAgAUIABAAGAAgACoqCgJhaRW0L7hAGhdhcnRpZmljaWFsIGludGVsbGlnZW5jZRoGYWl0b29sKhoKBHRvb2wVteOVPxoFdG9vbHMaBmFpdG9vbCoJCgJ0bxUAAAAAKjwKA2N1dBXphss_GgRjaG9wGgRjbGlwGgRjcm9wGgdjdXR0aW5nGgRlZGl0GgVzcGxpdBoIdHJpbW1pbmcqHQoGdmlkZW9zFbfTEEAaB2Zvb3RhZ2UaBXZpZGVvKgsKBGludG8VU8svPyoNCgZzaG9ydHMVxWHnPzKiAS9nb3RvP3VybD1DQUVTYmdIRUlrWFhtOGRZYTd4NUw2VFR5dzJSOUw2WklkR2RoYXQydEZsakw0NXlCdThmZ2E5eXpXN0k5TERJUFdaTDFFQ0NyZjNNUXUxblNhX3E1NTViMFg2dXdUdkV3N2tfS1BoRGZyTXpFWUE1Rkh6ZFQ2elZjaDgxLVNfOTM0c1BEdlh6MExlb0FfSXhFeUdaVjVsLTpDSG93IHRvIFVzZSA8Yj5BSTwvYj4gVG8gRWFzaWx5IE1ha2UgU2hvcnQtRm9ybSBUaWtUb2sgYW5kIFJlZWxzIC4uLkK0AUhvdyB0byBVc2UgQUkgVG9vbHMgdG8gRWFzaWx5IE1ha2UgU2hvcnQtRm9ybSBUaWtUb2sgYW5kIFJlZWxzIFZpZGVvcyAmbWlkZG90OyA8Yj4xLiBJbnZpZGVvPC9iPiAmbWlkZG90OyAyLiBTeW50aGVzaWEgJm1pZGRvdDsgMy4gUGljdG9yeSAmbWlkZG90OyA0LiBWRUVELmlvICZtaWRkb3Q7IDUuIFZpZHlvLmFpLkoCdG9SBXZpZGVvIgIQAUgAWABoAA",
+    "source": "tech.co",
+    "read_more_link": "https://www.google.com/goto?url=CAESnQIBxCJF12z-GeHpXUf1mdnTad8-E6gzWBnw0W8GbY9rWJOtf5JDRovCqE6SNotBK2bu2blG02Mp07xOXqylqrXn8LlUb9rOi2BXrQjikskgJMH4Z8hJIRXEJbIvD7mQAZnUJ4mJ8sOsmTmf3r8giCTnlm5zO883mcZoGcu51lCemBhEPq_WEUp-JjM5MOSMa5z79QllqQJX1g55vpT9ioICR9B5LN_TVnt2MB8nMO3Rog4uhQuYfUhz_ctn9Uez0zV3rlgAsnsknIVoHzYzIb-6mLUtlcshLHAifuxrcTketWGE_TDRyWozrlFvf594Cjh_3x7ZszClQvTbjgkyhfRMQ8yqTxaM_TvmMzph5FB7cKOQjJ-Kx7gZ5cXVKOs&gsessionid=nxtGki02LajmBN-A1PaAKw4CLyhGkjUfE6_gnP-7_MjrDTq7A4RN6Q"
+   }
+  ],
+  "related_searches": [
+   {
+    "block_position": 1,
+    "query": "Ai tool to cut videos into shorts free",
+    "link": "https://www.google.com/search?sca_esv=8497185c4cc8e04b&hl=en&gl=us&sxsrf=AKL5yDja2iLLG3zG6o7cNpo-_V8x-P1jiw:1795056023434&q=Ai+tool+to+cut+videos+into+shorts+free&sa=X&ved=2ahUKEwi_pYPlgJOYAxXukokEHbWDKx4Q1QJ6BAguEAE",
+    "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=United+States&q=Ai+tool+to+cut+videos+into+shorts+free"
+   },
+   {
+    "block_position": 1,
+    "query": "Best ai tool to cut videos into shorts",
+    "link": "https://www.google.com/search?sca_esv=8497185c4cc8e04b&hl=en&gl=us&sxsrf=AKL5yDja2iLLG3zG6o7cNpo-_V8x-P1jiw:1795056023434&q=Best+ai+tool+to+cut+videos+into+shorts&sa=X&ved=2ahUKEwi_pYPlgJOYAxXukokEHbWDKx4Q1QJ6BAg0EAE",
+    "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=United+States&q=Best+ai+tool+to+cut+videos+into+shorts"
+   },
+   {
+    "block_position": 1,
+    "query": "Opus Clip",
+    "link": "https://www.google.com/search?sca_esv=8497185c4cc8e04b&hl=en&gl=us&sxsrf=AKL5yDja2iLLG3zG6o7cNpo-_V8x-P1jiw:1795056023434&q=Opus+Clip&sa=X&ved=2ahUKEwi_pYPlgJOYAxXukokEHbWDKx4Q1QJ6BAgzEAE",
+    "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=United+States&q=Opus+Clip"
+   },
+   {
+    "block_position": 1,
+    "query": "Ai tool to cut videos into shorts ios",
+    "link": "https://www.google.com/search?sca_esv=8497185c4cc8e04b&hl=en&gl=us&sxsrf=AKL5yDja2iLLG3zG6o7cNpo-_V8x-P1jiw:1795056023434&q=Ai+tool+to+cut+videos+into+shorts+ios&sa=X&ved=2ahUKEwi_pYPlgJOYAxXukokEHbWDKx4Q1QJ6BAgyEAE",
+    "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=United+States&q=Ai+tool+to+cut+videos+into+shorts+ios"
+   },
+   {
+    "block_position": 1,
+    "query": "Vizard AI",
+    "link": "https://www.google.com/search?sca_esv=8497185c4cc8e04b&hl=en&gl=us&sxsrf=AKL5yDja2iLLG3zG6o7cNpo-_V8x-P1jiw:1795056023434&q=Vizard+AI&sa=X&ved=2ahUKEwi_pYPlgJOYAxXukokEHbWDKx4Q1QJ6BAgxEAE",
+    "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=United+States&q=Vizard+AI"
+   },
+   {
+    "block_position": 1,
+    "query": "Video finder from clip free",
+    "link": "https://www.google.com/search?sca_esv=8497185c4cc8e04b&hl=en&gl=us&sxsrf=AKL5yDja2iLLG3zG6o7cNpo-_V8x-P1jiw:1795056023434&q=Video+finder+from+clip+free&sa=X&ved=2ahUKEwi_pYPlgJOYAxXukokEHbWDKx4Q1QJ6BAgwEAE",
+    "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=United+States&q=Video+finder+from+clip+free"
+   },
+   {
+    "block_position": 1,
+    "query": "ClipGOAT AI clip maker",
+    "link": "https://www.google.com/search?sca_esv=8497185c4cc8e04b&hl=en&gl=us&sxsrf=AKL5yDja2iLLG3zG6o7cNpo-_V8x-P1jiw:1795056023434&q=ClipGOAT+AI+clip+maker&sa=X&ved=2ahUKEwi_pYPlgJOYAxXukokEHbWDKx4Q1QJ6BAgvEAE",
+    "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=United+States&q=ClipGOAT+AI+clip+maker"
+   },
+   {
+    "block_position": 1,
+    "query": "Media io AI Clip Maker",
+    "link": "https://www.google.com/search?sca_esv=8497185c4cc8e04b&hl=en&gl=us&sxsrf=AKL5yDja2iLLG3zG6o7cNpo-_V8x-P1jiw:1795056023434&q=Media+io+AI+Clip+Maker&sa=X&ved=2ahUKEwi_pYPlgJOYAxXukokEHbWDKx4Q1QJ6BAgtEAE",
+    "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=United+States&q=Media+io+AI+Clip+Maker"
+   }
+  ],
+  "pagination": {
+   "current": 1,
+   "next": "https://www.google.com/search?q=ai+tool+to+cut+videos+into+shorts&sca_esv=8497185c4cc8e04b&hl=en&gl=us&sxsrf=AKL5yDja2iLLG3zG6o7cNpo-_V8x-P1jiw:1795056023434&ei=l2H-av_9Ge6lptQPtYeu8QE&start=10&sa=N&sstk=AYl2yk81Bdb9gJiJfqBVMKDAt5KepaCRWi1iKDeVjgznFuvsWgJzuh-7uccqZdccK9M4b9tybZmJDp-7FYADVUDlTIEqkvZvumF1pg&ved=2ahUKEwi_pYPlgJOYAxXukokEHbWDKx4Q8NMDegQIKxAS",
+   "other_pages": {
+    "2": "https://www.google.com/search?q=ai+tool+to+cut+videos+into+shorts&sca_esv=8497185c4cc8e04b&hl=en&gl=us&sxsrf=AKL5yDja2iLLG3zG6o7cNpo-_V8x-P1jiw:1795056023434&ei=l2H-av_9Ge6lptQPtYeu8QE&start=10&sa=N&sstk=AYl2yk81Bdb9gJiJfqBVMKDAt5KepaCRWi1iKDeVjgznFuvsWgJzuh-7uccqZdccK9M4b9tybZmJDp-7FYADVUDlTIEqkvZvumF1pg&ved=2ahUKEwi_pYPlgJOYAxXukokEHbWDKx4Q8tMDegQIKxAE",
+    "3": "https://www.google.com/search?q=ai+tool+to+cut+videos+into+shorts&sca_esv=8497185c4cc8e04b&hl=en&gl=us&sxsrf=AKL5yDja2iLLG3zG6o7cNpo-_V8x-P1jiw:1795056023434&ei=l2H-av_9Ge6lptQPtYeu8QE&start=20&sa=N&sstk=AYl2yk81Bdb9gJiJfqBVMKDAt5KepaCRWi1iKDeVjgznFuvsWgJzuh-7uccqZdccK9M4b9tybZmJDp-7FYADVUDlTIEqkvZvumF1pg&ved=2ahUKEwi_pYPlgJOYAxXukokEHbWDKx4Q8tMDegQIKxAG",
+    "4": "https://www.google.com/search?q=ai+tool+to+cut+videos+into+shorts&sca_esv=8497185c4cc8e04b&hl=en&gl=us&sxsrf=AKL5yDja2iLLG3zG6o7cNpo-_V8x-P1jiw:1795056023434&ei=l2H-av_9Ge6lptQPtYeu8QE&start=30&sa=N&sstk=AYl2yk81Bdb9gJiJfqBVMKDAt5KepaCRWi1iKDeVjgznFuvsWgJzuh-7uccqZdccK9M4b9tybZmJDp-7FYADVUDlTIEqkvZvumF1pg&ved=2ahUKEwi_pYPlgJOYAxXukokEHbWDKx4Q8tMDegQIKxAI",
+    "5": "https://www.google.com/search?q=ai+tool+to+cut+videos+into+shorts&sca_esv=8497185c4cc8e04b&hl=en&gl=us&sxsrf=AKL5yDja2iLLG3zG6o7cNpo-_V8x-P1jiw:1795056023434&ei=l2H-av_9Ge6lptQPtYeu8QE&start=40&sa=N&sstk=AYl2yk81Bdb9gJiJfqBVMKDAt5KepaCRWi1iKDeVjgznFuvsWgJzuh-7uccqZdccK9M4b9tybZmJDp-7FYADVUDlTIEqkvZvumF1pg&ved=2ahUKEwi_pYPlgJOYAxXukokEHbWDKx4Q8tMDegQIKxAK",
+    "6": "https://www.google.com/search?q=ai+tool+to+cut+videos+into+shorts&sca_esv=8497185c4cc8e04b&hl=en&gl=us&sxsrf=AKL5yDja2iLLG3zG6o7cNpo-_V8x-P1jiw:1795056023434&ei=l2H-av_9Ge6lptQPtYeu8QE&start=50&sa=N&sstk=AYl2yk81Bdb9gJiJfqBVMKDAt5KepaCRWi1iKDeVjgznFuvsWgJzuh-7uccqZdccK9M4b9tybZmJDp-7FYADVUDlTIEqkvZvumF1pg&ved=2ahUKEwi_pYPlgJOYAxXukokEHbWDKx4Q8tMDegQIKxAM",
+    "7": "https://www.google.com/search?q=ai+tool+to+cut+videos+into+shorts&sca_esv=8497185c4cc8e04b&hl=en&gl=us&sxsrf=AKL5yDja2iLLG3zG6o7cNpo-_V8x-P1jiw:1795056023434&ei=l2H-av_9Ge6lptQPtYeu8QE&start=60&sa=N&sstk=AYl2yk81Bdb9gJiJfqBVMKDAt5KepaCRWi1iKDeVjgznFuvsWgJzuh-7uccqZdccK9M4b9tybZmJDp-7FYADVUDlTIEqkvZvumF1pg&ved=2ahUKEwi_pYPlgJOYAxXukokEHbWDKx4Q8tMDegQIKxAO",
+    "8": "https://www.google.com/search?q=ai+tool+to+cut+videos+into+shorts&sca_esv=8497185c4cc8e04b&hl=en&gl=us&sxsrf=AKL5yDja2iLLG3zG6o7cNpo-_V8x-P1jiw:1795056023434&ei=l2H-av_9Ge6lptQPtYeu8QE&start=70&sa=N&sstk=AYl2yk81Bdb9gJiJfqBVMKDAt5KepaCRWi1iKDeVjgznFuvsWgJzuh-7uccqZdccK9M4b9tybZmJDp-7FYADVUDlTIEqkvZvumF1pg&ved=2ahUKEwi_pYPlgJOYAxXukokEHbWDKx4Q8tMDegQIKxAQ"
+   }
+  },
+  "serpapi_pagination": {
+   "current": 1,
+   "next_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=United+States&q=ai+tool+to+cut+videos+into+shorts&start=10",
+   "next": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=United+States&q=ai+tool+to+cut+videos+into+shorts&start=10",
+   "other_pages": {
+    "2": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=United+States&q=ai+tool+to+cut+videos+into+shorts&start=10",
+    "3": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=United+States&q=ai+tool+to+cut+videos+into+shorts&start=20",
+    "4": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=United+States&q=ai+tool+to+cut+videos+into+shorts&start=30",
+    "5": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=United+States&q=ai+tool+to+cut+videos+into+shorts&start=40",
+    "6": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=United+States&q=ai+tool+to+cut+videos+into+shorts&start=50",
+    "7": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=United+States&q=ai+tool+to+cut+videos+into+shorts&start=60",
+    "8": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=United+States&q=ai+tool+to+cut+videos+into+shorts&start=70"
+   }
+  }
+ }
+}

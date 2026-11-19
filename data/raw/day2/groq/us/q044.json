@@ -1,0 +1,81 @@
+{
+ "meta": {
+  "run_id": "day2",
+  "question_id": "q044",
+  "engine": "groq",
+  "market": "us",
+  "question": "How can I convert my voice into a video?",
+  "checked_at": "2026-11-19T03:30:56+00:00",
+  "prompt": "How can I convert my voice into a video?",
+  "location_setting": "none (no web access; model knowledge only; max_tokens=800)",
+  "model": "qwen/qwen3.8-27b"
+ },
+ "normalised": {
+  "location_setting": "none (no web access; model knowledge only; max_tokens=800)",
+  "model": "qwen/qwen3.8-27b",
+  "answer_text": "Converting voice into a video typically involves two distinct processes, depending on what you mean by \"voice into video\":\n\n### 1. **Voicing an AI Avatar (Text-to-Speech + Avatar Animation)**\nIf you want to **speak with your own voice** but **animate a digital avatar** (like a virtual presenter) to lip-sync and move naturally, here’s how:\n\n#### 🔧 Tools You Can Use:\n| Platform | Description | Voice Option |\n|----------|-------------|--------------|\n| **HeyGen** | AI video generator with custom avatars. Upload your voice or record directly. | ✅ Custom voice upload |\n| **D-ID** | Animates photos/avatars with your voice for realistic lip-sync. | ✅ Audio upload |\n| **Synthesia** | Professional AI avatars; supports custom voices. | ✅ Custom voice (Pro plan) |\n| **Elai.io** | AI video creation with text-to-speech and avatars. | ✅ Audio upload |\n| **Descript** | Edit audio/video like a doc; generates video from audio with captions. | ✅ Your recorded voice |\n\n#### 🛠 Step-by-Step (Example with D-ID):\n1. **Prepare your avatar**: Upload a clear, front-facing portrait or choose a pre-made AI avatar.\n2. **Record/upload your voice**: Record a voiceover or upload an audio file (MP3/WAV).\n3. **Generate video**: The AI syncs your voice to the avatar’s mouth and adds natural head/gesture movements.\n4. **Export**: Download the final video (MP4).\n\n---\n\n### 2. **Creating a Video from Just Voice + Background**\nIf you want a **slideshow or text-based video** that plays while your voice narrates:\n\n#### 🔧 Tools:\n- **Canva** / **VistaCreate**: Upload audio, add images/text, export as video.\n- **CapCut** / **iMovie**: Import audio, sync with visuals, add captions.\n- **Descript**: Transcribe your voice, edit text to edit video, auto-add captions.\n- **OBS Studio**: Record screen + audio, then edit in PostProducer.\n\n#### 🛠 Step-by-Step (Example with CapCut):\n1. **Record your voice** (smartphone, mic, or app like Audacity).\n2. **Open CapCut** → Create new project → Add audio.\n3. **Add visuals**: Backgrounds, images, B-roll, or text animations.\n4. **Sync**: Adjust timeline so visuals match your speech.\n5. **Export**: Save as MP4.\n\n---\n\n### 🎯 Which One Do You Want?\n- **AI Avatar speaking in your voice?** → Use **HeyGen**, **D-ID**, or **Synthesia**.\n- **Narration over slides/text?** → Use **Canva**, **CapCut**, or **Descript**.\n\nLet me know your goal (e.g., \"I want an AI avatar,\" or \"I want a simple narrated explainer video\"), and I’ll give you a tailored recommendation! 🎥🎙️",
+  "citations": [],
+  "web_search_used": false,
+  "truncated": false
+ },
+ "score": {
+  "mentioned": false,
+  "cited": false,
+  "google_position": null,
+  "first_mention_rank": null,
+  "competitors": [
+   "Canva",
+   "CapCut",
+   "Descript",
+   "HeyGen",
+   "Synthesia"
+  ],
+  "competitors_in_order": [
+   "HeyGen",
+   "Synthesia",
+   "Descript",
+   "Canva",
+   "CapCut"
+  ],
+  "competitor_domains": [],
+  "cited_domains": [],
+  "answer_box_present": false,
+  "answer_box_domain": null,
+  "aio_present": false,
+  "aio_source_domains": [],
+  "score": 0
+ },
+ "response": {
+  "id": "chatcmpl-b76fc11b-d9f6-4703-b675-91388e375cd0",
+  "object": "chat.completion",
+  "created": 1795059059,
+  "model": "qwen/qwen3.8-27b",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "Converting voice into a video typically involves two distinct processes, depending on what you mean by \"voice into video\":\n\n### 1. **Voicing an AI Avatar (Text-to-Speech + Avatar Animation)**\nIf you want to **speak with your own voice** but **animate a digital avatar** (like a virtual presenter) to lip-sync and move naturally, here’s how:\n\n#### 🔧 Tools You Can Use:\n| Platform | Description | Voice Option |\n|----------|-------------|--------------|\n| **HeyGen** | AI video generator with custom avatars. Upload your voice or record directly. | ✅ Custom voice upload |\n| **D-ID** | Animates photos/avatars with your voice for realistic lip-sync. | ✅ Audio upload |\n| **Synthesia** | Professional AI avatars; supports custom voices. | ✅ Custom voice (Pro plan) |\n| **Elai.io** | AI video creation with text-to-speech and avatars. | ✅ Audio upload |\n| **Descript** | Edit audio/video like a doc; generates video from audio with captions. | ✅ Your recorded voice |\n\n#### 🛠 Step-by-Step (Example with D-ID):\n1. **Prepare your avatar**: Upload a clear, front-facing portrait or choose a pre-made AI avatar.\n2. **Record/upload your voice**: Record a voiceover or upload an audio file (MP3/WAV).\n3. **Generate video**: The AI syncs your voice to the avatar’s mouth and adds natural head/gesture movements.\n4. **Export**: Download the final video (MP4).\n\n---\n\n### 2. **Creating a Video from Just Voice + Background**\nIf you want a **slideshow or text-based video** that plays while your voice narrates:\n\n#### 🔧 Tools:\n- **Canva** / **VistaCreate**: Upload audio, add images/text, export as video.\n- **CapCut** / **iMovie**: Import audio, sync with visuals, add captions.\n- **Descript**: Transcribe your voice, edit text to edit video, auto-add captions.\n- **OBS Studio**: Record screen + audio, then edit in PostProducer.\n\n#### 🛠 Step-by-Step (Example with CapCut):\n1. **Record your voice** (smartphone, mic, or app like Audacity).\n2. **Open CapCut** → Create new project → Add audio.\n3. **Add visuals**: Backgrounds, images, B-roll, or text animations.\n4. **Sync**: Adjust timeline so visuals match your speech.\n5. **Export**: Save as MP4.\n\n---\n\n### 🎯 Which One Do You Want?\n- **AI Avatar speaking in your voice?** → Use **HeyGen**, **D-ID**, or **Synthesia**.\n- **Narration over slides/text?** → Use **Canva**, **CapCut**, or **Descript**.\n\nLet me know your goal (e.g., \"I want an AI avatar,\" or \"I want a simple narrated explainer video\"), and I’ll give you a tailored recommendation! 🎥🎙️"
+    },
+    "logprobs": null,
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "queue_time": 0.047530649,
+   "prompt_tokens": 22,
+   "prompt_time": 0.001223471,
+   "completion_tokens": 670,
+   "completion_time": 1.30738854,
+   "total_tokens": 692,
+   "total_time": 1.3086120110000001
+  },
+  "usage_breakdown": null,
+  "system_fingerprint": "fp_a1293f40b5",
+  "x_groq": {
+   "id": "req_01m7rxq1atekba7x7zwmnnqh5r",
+   "seed": 380934089
+  },
+  "service_tier": "on_demand"
+ }
+}

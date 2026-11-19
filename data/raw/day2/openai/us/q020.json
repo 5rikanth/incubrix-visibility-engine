@@ -1,0 +1,348 @@
+{
+ "meta": {
+  "run_id": "day2",
+  "question_id": "q020",
+  "engine": "openai",
+  "market": "us",
+  "question": "What's the best way to track social media analytics?",
+  "checked_at": "2026-11-19T02:41:33+00:00",
+  "prompt": "What's the best way to track social media analytics?",
+  "location_setting": "user_location.country=US, tool_choice=required",
+  "model": "gpt-5-mini-2025-08-07"
+ },
+ "normalised": {
+  "location_setting": "user_location.country=US, tool_choice=required",
+  "model": "gpt-5-mini-2025-08-07",
+  "answer_text": "(Calling a quick web lookup to make sure tool and metric recommendations are current.) ([buffer.com](https://buffer.com/resources/best-social-media-analytics-tools/?utm_source=openai))\n\nShort answer\nThe best way is a goal‑driven measurement system: 1) define business goals and KPIs, 2) track the right metrics for those goals, 3) capture attribution (UTMs + web analytics), 4) combine native platform data with a central dashboard, and 5) add social listening and competitive benchmarks. Use native analytics for platform‑specific detail and a third‑party tool or BI dashboard to consolidate, automate and report. ([sproutsocial.com](https://sproutsocial.com/insights/social-media-metrics/?noamp=mobile&utm_source=openai))\n\nPractical step‑by‑step (actionable)\n1) Set goals + KPIs\n- Pick 1–3 business goals (awareness, traffic, leads, sales, customer care) and 1–2 KPIs per goal (e.g., awareness → reach/impressions; traffic → clicks/sessions; leads → conversions). ([blog.hootsuite.com](https://blog.hootsuite.com/social-media-metrics/?utm_source=openai))\n\n2) Choose the metrics that map to those KPIs\n- Awareness: reach, impressions, follower growth.  \n- Engagement: engagement rate (engagements ÷ reach or impressions), saves/shares/comments.  \n- Traffic: link clicks, CTR, sessions (via GA4).  \n- Conversions/revenue: conversion rate, lead volume, revenue per campaign.  \n- Brand health: sentiment, share of voice, mentions. ([blog.hootsuite.com](https://blog.hootsuite.com/social-media-metrics/?utm_source=openai))\n\n3) Capture reliable attribution\n- Tag all social links with UTM parameters and send them to Google Analytics 4 or your analytics tool so clicks → sessions → conversions are measurable. Don’t rely only on “clicks” inside the platform. ([blog.hootsuite.com](https://blog.hootsuite.com/social-media-data-collection/?utm_source=openai))\n\n4) Use native analytics + a consolidation layer\n- Native dashboards (Meta Business Suite, TikTok/YouTube/LinkedIn analytics, X/Twitter analytics) give post‑level and audience details. Use them for creative and audience insights.  \n- Consolidate with a reporting tool or BI dashboard (Looker Studio/Power BI) or a social analytics platform so you can compare platforms, automate reports, and share executive summaries. ([analytify.io](https://analytify.io/social-media-analytics-tools/?utm_source=openai))\n\n5) Add listening & benchmarking\n- Use social listening to track sentiment, trending topics, crisis signals and share‑of‑voice versus competitors. Benchmarking tools help identify gaps and opportunities. ([dashsocial.com](https://www.dashsocial.com/blog/social-media-analytics-tools?utm_source=openai))\n\n6) Reporting cadence & automation\n- Weekly operational dashboard (top posts, urgent issues).  \n- Monthly performance report (KPIs, learnings, recommended actions).  \n- Quarterly strategy review (audience shifts, budget recommendations, tests). Automate data pulls and alerts where possible. ([buffer.com](https://buffer.com/resources/best-social-media-analytics-tools/?utm_source=openai))\n\nTool suggestions (by need)\n- Free / beginner: platform native analytics (Meta Business Suite, TikTok Analytics, YouTube Studio) + GA4 + Looker Studio. ([analytify.io](https://analytify.io/social-media-analytics-tools/?utm_source=openai))\n- Small teams / SMBs: Buffer, Later, Metricool, Hootsuite for consolidated reporting and modest budgets. ([buffer.com](https://buffer.com/resources/best-social-media-analytics-tools/?utm_source=openai))\n- Mid‑market / agencies: Sprout Social, Rival IQ, Socialinsider for richer reporting, team workflows and competitive benchmarking. ([sproutsocial.com](https://sproutsocial.com/insights/social-media-metrics/?noamp=mobile&utm_source=openai))\n- Enterprise / listening & intelligence: Brandwatch, Talkwalker, Sprinklr for full listening, sentiment and large‑scale integrations. ([dashsocial.com](https://www.dashsocial.com/blog/social-media-analytics-tools?utm_source=openai))\n\nQuick measurement hygiene checklist\n- Add UTMs to all social links. ([blog.hootsuite.com](https://blog.hootsuite.com/social-media-data-collection/?utm_source=openai))  \n- Keep a single source of truth for follower counts and revenue attribution (don’t mix unverified exports). ([buffer.com](https://buffer.com/resources/best-social-media-analytics-tools/?utm_source=openai))  \n- Track engagement rate (not just raw likes) and normalize by audience size. ([sproutsocial.com](https://sproutsocial.com/insights/social-media-metrics/?noamp=mobile&utm_source=openai))  \n- Archive raw data monthly in CSV/warehouse for audits and trend analysis. ([blog.hootsuite.com](https://blog.hootsuite.com/social-media-analytics-tools/?utm_source=openai))\n\nIf you want, I can:\n- Recommend a specific stack for your budget and platforms (tell me which platforms you use and your monthly budget), or  \n- Build a sample Looker Studio dashboard layout (I can describe the data sources, metrics and visuals) or  \n- Create a one‑page KPI template for weekly/monthly reporting.\n\nWhich would you prefer? (Also tell me which platforms you run and whether you need listening/competitive benchmarking.)",
+  "citations": [
+   {
+    "url": "https://buffer.com/resources/best-social-media-analytics-tools/?utm_source=openai",
+    "title": "The 11 Best Social Media Analytics + Reporting Tools in 2026",
+    "domain": "buffer.com"
+   },
+   {
+    "url": "https://sproutsocial.com/insights/social-media-metrics/?noamp=mobile&utm_source=openai",
+    "title": "The Social Media Metrics to Track in 2026 [Cheatsheet] | Sprout Social",
+    "domain": "sproutsocial.com"
+   },
+   {
+    "url": "https://blog.hootsuite.com/social-media-metrics/?utm_source=openai",
+    "title": "Social media metrics to track in 2026 (25 that matter)",
+    "domain": "blog.hootsuite.com"
+   },
+   {
+    "url": "https://blog.hootsuite.com/social-media-data-collection/?utm_source=openai",
+    "title": "Social media data collection: A 2026 guide",
+    "domain": "blog.hootsuite.com"
+   },
+   {
+    "url": "https://analytify.io/social-media-analytics-tools/?utm_source=openai",
+    "title": "12 Best Social Media Analytics Tools In 2026 (Free + Paid)",
+    "domain": "analytify.io"
+   },
+   {
+    "url": "https://www.dashsocial.com/blog/social-media-analytics-tools?utm_source=openai",
+    "title": "28 Best Social Media Analytics Tools 2026 | Dash Social",
+    "domain": "dashsocial.com"
+   },
+   {
+    "url": "https://blog.hootsuite.com/social-media-analytics-tools/?utm_source=openai",
+    "title": "Best social media analytics tools for 2026: 21 picks",
+    "domain": "blog.hootsuite.com"
+   }
+  ],
+  "web_search_used": true
+ },
+ "score": {
+  "mentioned": false,
+  "cited": false,
+  "google_position": null,
+  "first_mention_rank": null,
+  "competitors": [
+   "Buffer",
+   "Hootsuite",
+   "Metricool"
+  ],
+  "competitors_in_order": [
+   "Buffer",
+   "Hootsuite",
+   "Metricool"
+  ],
+  "competitor_domains": [
+   "Buffer",
+   "Hootsuite"
+  ],
+  "cited_domains": [
+   "analytify.io",
+   "blog.hootsuite.com",
+   "buffer.com",
+   "dashsocial.com",
+   "sproutsocial.com"
+  ],
+  "answer_box_present": false,
+  "answer_box_domain": null,
+  "aio_present": false,
+  "aio_source_domains": [],
+  "score": 0
+ },
+ "response": {
+  "id": "resp_0e5769fd097a2fee006afe61df6fc487d0b7ea2b8fa1493488",
+  "object": "response",
+  "created_at": 1795056095,
+  "status": "completed",
+  "access_programs": null,
+  "background": false,
+  "billing": {
+   "payer": "developer"
+  },
+  "completed_at": 1795056130,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "image": {
+   "context_compression": "disabled"
+  },
+  "incomplete_details": null,
+  "input_transformations": [],
+  "instructions": null,
+  "max_output_tokens": null,
+  "max_tool_calls": null,
+  "model": "gpt-5-mini-2025-08-07",
+  "moderation": null,
+  "output": [
+   {
+    "id": "rs_0e5769fd097a2fee006afe61e0302c87d08e0aa26635a41b9c",
+    "type": "reasoning",
+    "content": [],
+    "encrypted_content": "gAAAAABq_mIDln4zqXx2unhMJoQ144l2g1NknNbTm7JdJWTtd0hRT4D9rdi6hCGNI4z1JmFDbFyNcMa-_sATEN5flG86Xd3ScnKki4ntND68jDioMMnYCj3V51yT5y9mvPtkFyymcUpKa5W19xIDcNQF-07-rOMfWkRWth2it41KGgVdU_JJ1MsS9-UsVuNqds6Jt0jXFWMzTaAs1_u2U-eaQ77-SCR7B19xxBAJLf5MDONDbq_2KExdTe76phGwzQloPVuhQGQvNWuPNFo785vtiHwXxz-3yN4172uOq_byqW3_xiFsHdmJWhz0zXh6dbXUo7M3mzQRozmi6sFxC6qmUgTOdgSQJ-5C_YCGCaWUQa1Xwekn7O0l-l6DukRtNIN_M6GG1TN8AXBGAIddSpZXHQ_itSVvfCNOxELFTxrI4qNcWQGAcI6Ib2nDgl5Y9dcGoNsNlLEwBkKv9vYeT7xrD3zoknzCGB1QrLFKY1OrvqT5JbQ3Smirda8mUEQEAGSruyjR5ZHBGNfM4XRoWxhllnbPU_Fb4rTbnIshVC8jyDVFAv6VYDbhZEf5gtklKvX2SUIHAgAW3RkkbHPEQYD1AN7iStcnkwtyR8OmxW8A_AqS_RhsmaG5uVc8VxDTr9AlMfp-Cch3Jw6oH8e3Yq1tAv3VuVuFhe4aR7KFhJx60tTfNmRKwuM3gYqcRufoFdTB3rXBI5hrVyrh_4EUQdY9Qoh2B-C-T4sLJZe76uJOXlf0sDvrxkPJ0kaj3Umd7RJaLoXUjFPE5QnzX7kpLwhI2mEkkwXwbJHNPYPA7ixbxnDDceX8I-w52ZIiheAL0VQeNvWAD6GHWMC1alfHUm-2wVG2pAUtthghH5X7tFrnoilE_Z2j5_f86qnu-LpUh9b9IKyWMXxrg5VAqJlFleJYZXYWngdemambQxEfbuwDekwLuKqyU_iyRsdBCM6rBa353G1TIzh17EiaacHniYAZOh_AgF7LWKiszT9TDzP6mP2ev9lwnA9EEmRAZX8mcaU4zfzrWHcclcuRG7VG20HXbyG6uV3qUnfkeMpiGA8asiG3nXaTKg5_lwv2NpJBKn_uRCDWxZhXL7VXNoQ-Ah6lc0km59Ii20KwawVbheewtVef5Ly2woLWE3UmBzdsSyMu0nlk7KXaIOksZe28zcvHh7ppSoX-aCD7cVqFZ6uMeRm6dYBOcTAIJzlqecHZgkhplx1Yd-KdXKoem8pShX61mKCp8CDSOUl-nQuz4izRHbWWEUHTxTrpUysWq0QyfLPUavFwO4UbX6yfxHNRA_QBG4tVdOGFmIDlxx3HIrLrBcfEMcfWmS-8b-5GVCHBkGMc4ZJd2ZmLYs00MhWGYKZOSk2uXLptBBfk447ikZu1DlGYc6oNr3ysde7TlRQqzv8_K7cHLZsT7qf7wXlcyZ7v5nKtypvdl5uKXDDZSAE0BsumD_sFcAVtDUtQT7ItyYLifw1xRrFn-IrdzSi4mfORi8DFqqjdNOmsAhuAk9wVzAr6MxBhmzyW_d4_03TkyGlT0yfs8oeCN8nMf1miRyY-zolth6N8d6tO60zPO6rKwXcV2jwIrcAOIHo0_amRo5kd7cPFMbHgCrhmLpO4Pkc_4E7_Wn99LzXlbzxt_wXhXTNB1h3x0eZRPdWd4lFf8X5hdq8S1dmOANv1IpWUgZwByEhe6vZV8wDW5IM0pt2axHwjHtPR48lQmpAlrx3V5ZK4op4GeaXMdJfLAOIDbkaw_4BderNUCa22LMGPfGmjwpnN2cjgdl0facNFOrTs8f9ZgunHCDNR-42nbu2bPcdwvE5R1RRvusGO0ac7-eJlkwfZPzGvoPiLp0xMEnev8NzPsVrqEXBRH49ZW_94fEgF5rtryZOb6ATr9NiJjeJp46PvhBbywUL9CgaI54TDU7qBn8a3AiLnUBhDmEBjcSlM9UzsIlX0dxcmq8icxCBrSuaErquzzDNbbZBgGVA5WZmYqcavqV91fQpB9sBt-xuXlwPADtfaosW05oB1ypELLrrdrZeEWK0De-Fd7acJZ8sScgJH_HsnsWAn7k7o_S8xJ19o9I0sXkXSb4V1eSAL_doAq_6vPWMMJTPCDa5YXH1QmYeXbHpnpIhRZmYdv3bU5FOuNo_VDzZhPgEve-3mJrDzpOEANXaWVHlnrgyEr7tGqxbWDouF1P6ma2AdMHbF-clix0SgOCqF4HyPptyDm_4yqPqyZh8ZFGCTjq-PbhVBBd54S-3EMAMhOx53BWBxQBJW-DdCkhVvsV4TOaKymql-X0_GUikWzfwqIpWO1eM_BRUoiGmZrHEee_kDbodwWn7aFkUj20MRlAp46bOlBKm1ahP0mnbzSmwbXRAkq2ahuwGrxnwfBmOexUGI67BntlznltuEofCwdMGG8V1vSElqjI7yNsOnGpIyfMUumJqO9_l9Pl8_JQBbvOcCHzrXItSBMrpLSkmaKJOUYFOBU4rSC034SAjYBNxiDCHp8MpoKoEYFu3n-VgiBqpSH05EebcAWSwbTvxTqJgJ-hhpthdN7ATS7JQND12pKyHMlTgi8_DTDPNX-0Bh7XZjow4zruR2wOG7pRKguJc3Fb9Zww6RfebH8UPWOW2on0LhD3TWYQQ0J-LfHt_YyKpedMdAyuyuUm-Z72OjW-u0Seo9SDeJWOv-R1-gWz8ikrvgCBhzhLQCmg8iWjmszHE4k3N7mznwoC4Vnq1HRBE7iJ34R26pYHb8F_qNhOfsO9QBp1cZZXtzbt-5-of_91LgBs6X3Us9OAxWouzAMVGGnND-PbGHxghYjqUAQ2_pFzUcFZw-voL1IoOJV9xIqOmKfzETqxwM7UWBN3HF0ZevKoxZ26z21QAVogIblrXBm6PIk9nannhKxz9F19lHDqH3DXcOZEOaJDjVZtNps7ZdpITOUWcD5KRrP5R9SKq1rTxRXEma0pptVqOIutLJ8aPFcImMk6_oz5z7Jl3fkmjASCbiNBCtGQpRZOvelcBEGmrTgFeuzTDWByd5Bde6eic8GtId9fEgpofMKjjm2_foCMJhIcqT2MBseChMzZzf_Qr8EFmnmkTOjOZQ2Xn2Zo52kJ1UyfdhpSAQYbRjRGg2OsLDfBDv8r3q7YStjWX6GChUMsxLhWQhL0JBWbFOpkgjPA-khN80d6U5-oH2h6Wa26f7hZLrc-sJUj0IsEVeKldq9CPyrE6c1PY6oknC6Midf0zFT3om8tbGVWSg9NE2cs6egAx0fIc8cfgApUeshpqbSqMU_4CE3fGLza-liPmtALnrxsOvvEPSQ-U5TwWIzktBQ85G1LeeaymlUfylvYqDMsKsfYuT3nft5FA0_yjhmfu937bV4Ri-QF_t-_IYpdo275LbF-iafK1rW7Hgm2uOrZjnpXAa7JskZ6d-YDoM6J76iYT0ueaf5x2s-IlIKkmPeEbdd6NYlkh12-B1IQJv4gACjHLoR7rLxYiG-Wz_FE44e7yIvptdTivkcjr6B5WMK042tOWPOW0DR3rWi_Dc1TV1ttND0U9L7ZV_YcCLAUksW0JUT8dgfKbd2noYrvJsLTgv3O2hUIYDl3lfliYrQxYPnc3qwSCH4Mu_uQkn58HcWwzOng1daHi-KAypyEENO1d2cX43mapyFPNTAPSVTQIRoydNv3SLA7FY_RJ2JCNjLyEgoB1gnkFBXgkiB84tsGoyGlotcfDNTR2B7tqUHKRLfGa-XglYqaHcKMQKTI1SxbCTUUioUfBX7DmdeSRjipKVg8NcJhoanpGKhpOKu142oBrby3bbmXX8HvmxVrINIa86t0YXc5xRPJawjlpBugeU74ZdUUQxXVyGB4Xt85Dm9fWRJso_MazR1zr1aU_qfVtpEt7yxkbTrTri3I-pIqvPw7kKDaDtkxLWJkNteJcCtaO8B-X3GJwVhDREnLM3dSxVwyWvK87lI89UE2M7rIZ27R8na_k9YNcX34Q7ft7jYQYZFRZzxM14qStxjMlgBB5Eq6-E35DdZUoGg-G9sLk4WqDShPK-VmkVr0AYCHSMFsNLWfyGyyQOp0yaPHUOyOM8WDDSVlmQmm--8WlgCD21G8DLoVOXUe2GxIHcM2UOVj8EX9-ATah0qKyg-NP-W8Yezn-db_37u4v-2xGNbaVBwvPvvJL_86ZZ2vAVpB2bXTlKP6G3mSA4Ubm_hUHFMTRALKSh0bgDTP6DpSOxd5gUb-t-aviBz1fL9zx1S0ob-KgneC0K7gKcVnG7BTvSIyvlIRghreccl8zLfrLzZremLq0MczwKn55rRxKXkpZVVN-7uIOU_FD1bQyLSUIfytw2PsUBlUxkt5GA5xMh_kSEjq6uueoNVwOK0KqtM30k-XOy3__OIMqLuaT6SokQBqGDwv-zAIrSHB5vjTFy1tTB_3CMM1oGDMAzMa1Zv0oM-vu1oja6u1Q2Z8WBjupC0A6yZGvk5EV1cSLUTP9A185x36qKAuSjAgQzbPNRT5dwmWFCeqekOiKaLt_WzFXujbRbc85crB45gRvjB5Xz1Wem4JzFSkswLnd3l5DkWZcbQq6MshnPSS0pIyAYoCmYZzjpW2xosc_sVbeMBa6hksyJK_90SdFu98sSyJTgtOkiVIE83pvLjjJz2RTGfBwUHGICoNvFSsQXD5p4lF2egopRTC-w5viUWQWVZ9PPUbihASIUOXtQ_F_xZidZsX7xj3UjLN8J_GcBDfRDp3YOyoUB-NsVdGWfyXLYnVF5Rq8CQfbPgLwpj5F8j_hrc3rxxjDkY0GtZ9uh2W7Jlzgns6poOlPLcfjGeJsmHF7JDQOtWmbUVTCA7yhK5M4j7EYPrVmJGSlc3L9xLJMXWvqVFaRfI9WUQ5M85tVcbYbP5tmxYHtKsVt4vaU2nQXlZ-JcRTaQYQXhRw_HxHwvgtmGBwDZ_vJ2c58KXUpP0R_9TURu4E3MHtpYEPaLys7nIblw0zuXfV5cOVdd_fLayeOg-l4iqaI4w9qyMsQIVBrMXqCNzw_6cm7t8FvOJ72_C1D9wFz4_c81-XYMhFLpFOh8adlwJ0Bz7oKFx5xP9kF8JlvyCSOG-R1dT7aeQJoMN1Ig0xgw3hWz2A==",
+    "summary": []
+   },
+   {
+    "id": "ws_0e5769fd097a2fee006afe61e33fa087d0968f39919984ff94",
+    "type": "web_search_call",
+    "status": "completed",
+    "action": {
+     "type": "search",
+     "queries": [
+      "best social media analytics tools 2026",
+      "key social media metrics to track 2026 guide",
+      "how to track social media analytics strategy step by step",
+      "comparison Sprout Social Hootsuite Brandwatch Rival IQ 2025 review"
+     ],
+     "query": "best social media analytics tools 2026"
+    }
+   },
+   {
+    "id": "rs_0e5769fd097a2fee006afe61e56bd087d0b7f3dc1f66e1512e",
+    "type": "reasoning",
+    "content": [],
+    "encrypted_content": "gAAAAABq_mIDgZnJOFAXQA1xue4gq8HGLZGSNxkMO__-kDev00m75aYbxmjsyef1y_DuB2NFuLsAevB0omsiv08yhGOdmdNutKnBIz2T7eYrAtJKsMQgVSG55QiR41xpYrYPdlINGVluuqVd_uXLfxrn4KK2Avj_K5_JZLRT4aoT1aivbaqJTCZ3VLwNz1MQMeOkUSagAoOtxDwHD4VH_NPyDWagUXr1nq3E52A9WCyZVmelbpNY9kzTgiy3Ag26OWC15rFPeokVcIy7a05aBJL4VQZaNGwNpVlDGgtDlh2sCFLdCp2BIUKItpNUco71MJXiskScwuRF6RpS1hGRKixxkMyzpmL3YWbl7lmP6f8JQ6pqIeLIMuFGuCySMcfoqwuXbAaCN8RAp5EmekC9J6Qw22vJrJbDIByZQQSpL72PJQ09i2lPngAOmj8D6jaZ_GTx2mKgTs_6ErbsZDLTetVZaZqNLGSr4tGT71UqdBSPE5ZqjTNWifj33WvGPpyfROchj_6yzK_pAnFae08GQT23JHou9Mow7QGbHG1gXHSjZiXV6rtKNZGyPDNnnZMD3rSMuqMdt8cgtA1TBREOM07DE7ugBTEUwcgEUv5ln2JS7VJou3_u5Kxg2assW9dK36_6Yx32nRnA3AZ7pPHvJudXLInK_ZuWdnW4ff62V_jlSlXssO-jV1EA75R5EqmMjLqZ7cb7HKr8sy9Y6iCiU-ouPJgXgyTSrmg551GSphSALCvDfM_gXeAfL_35rodwxHqTs82GgBaJEi8oZvXPXFspxZkgjLfGaxr-rR-WdzM_F6AiFF8hV_wWiDop4wKnbQoBQQoka--wvPRnv4wM5m2_7M0Q6cBsP4kP_XA_aBHfIZK9bHChY5E1UGJtsSCjwi2kQVXRxKa20Xr_ucnPoPcQDzxuBJbncEDWQ_cNqetGbTa3gC58UFIhyAN_F9HKtOJW3E_tyIIrQvLF87niTMYyQX4Bkf2E2oAWf8zTTX7Qs1t8eIddIakeb3BoQX73050tgpAr717fLF_cJv986VY9BYudljAhuE9a4sxlFmxyItIxoRmH8ByYQKnThgCcFYy0hhary8JbAAReDA8qm72-dVIbUP5GUMl11Yv_Ns82fpYXod7nZzYMHri8KayBTd6wcw9qW5S9biS4hfygMPEMwZteCELDbXma40gZQ7eiVtgSbpRMXAYqBv0F18Sd46z3qu0ASK6CRlsNNEPlTja2yg_fxYDVPTH-lewJxX8KZ5AkwVIw8v9eJGsOwbNSyeoGOThgCT6E6LA04U8-Z9dmkttPU1kPcIOBYUJFjp7C7xMRrbnOCPsCSSi9qD4BugyhWYUJtGDBIlndBH-HljnCBxm7REj85ruYrX6AVanuqCw6xGIvfyTFFtosuFNoFpRZPaaxOXGXJgMP1GP8i_etdZEO1mGlG3GBAMEXiUcvcQ0hqt7d9NWW-2rnIrEWgDa2Tz0V66GP2QzxKQynwHHPsICROONIDOkYTvzOSgcErsrlSPpjWo34Gfiqk0OrYP68HJXPsRrn0A8b8CaZTJ0m2QKDfvm-zWvCYquyZuAzG3JMi1nbkA3zTx6G8RN-7ikxPIGnmC4F-s1jFtcWJinTHQN7y30Jyjz8ukFc6-gPN6IUBpeSVgRfMAulsUN4m_K34M83W6bUxgypq5NcVATsCOcO8x3Y682nadTHlFcKuFOBxQJnjy6xQ8YXxWPA3UhEExXtk1DrLl3SoCUtWRx2N_F28q7XLjYDlEohRik6dKUzOJ0m-63MpLqF1-zO-M1huOWer1FqfGiinQBF0MaVW-WAfjmUhMq6rZ2kTutRXUqc2NKR3qoN2oL2RajnAE024yEUEW8WTAbR3OTsVrrKttUKwfDT_ZnTzRBiOolGuMeuFSQ5_a76AdL_FR4NB6RGlGOvckFH9bOrdWCQIa8Iltu9zYjr40P3zbIl8A9r9WrwYouXFmZ8G1j7xlhbquJkGoNFaFiCeAYzFpoEdoybBuV5W4IZ5pBgAjf2siTlRk-DY4ZMJZmpmm2wdM7Hs8UNopGpHGZVUaZFANT6QmgjCKXyXy68a1i1SI3tvLbPpqR5TBBjGInH5FlfiHCP_QyVp6jV02xkAWuWyLHFsfrqtJFaj9R-JzeBiDYKMDVaeipqZzZAaqe-pjgEi8k9tqT66en0U7-CMnFgBknQZIwuEtntuFU8Qc0WynWBKZDB1xo8HTrQucW-QIm_Uhv6wWrn1DXiXN9e832uxooCJ2BpK2xbDs-JNopIVTkuGoaPXMpCBrFz6tvBx6WYzjZP6JOoa5FIgx0fe5hrUx1GFFTIhfSNddd889IqTT1ABTnCZ2fbxGbyQ0HpnEhNbDa11TTi7v4jFMx1ULcKXDEK1eOOR0gR31LTns6NEaaVgST-XkTCwRX1Wp-yjrqEAjOkIo4g2aaLoZqlardc1YVvTjo8s5OYBJNHQZkT8p-OeD2AYXqB_2u9f2JyKyloya3w7WGGhlkph8Zcf_awUwkUUIZvrMJD690T5r3Bu-RX0addG48hJO5w4vHgUijwQQUgJaBufutkFGHB9fEWZOXSwi3xkvor5TUS7KT_YxaM7K_jVWuxjbNCfpBpP9ESwztLy1vvKPePwY_8rOmCEta5rLJAltvPTXYcFYiHwHA1hEoce708AOmZB8k2XbyFDYjR0enYXerGQ3OXUhsnfWpkooWyU9ED0gcr_3aYYX5-dhUclU9JMOKjsk0SHe1uttukl-l9Q_V5c840Cjo5T3Co64wPVOxr_765hNDSWbZrjTnT8NiFc6ns4rqNcqi038eP7RUPCH8n0ykkqG8-k_5yy5_NjRd8CUO755vHyMnEOQSjs6vCa7xAAWt7VnmZAh_AE1UszuvpkF7QAunf0uJqHHNQPocvek7U2il0S8yCjuL-J0H_bcBywljnHlPJ6crPLpWEcEgcKkguK9uR8eGNmKK1MIjONPG841gMVI8OshcBnxWsyiX_QzrdT4yiu0OKhF9veZ0IYafUpFAfFRwVDTkG5SeZdCnBBaIgpOorRL1aQdIAGPRq0SfmFZ2E0yi24iqxpoxpA3zP4fjuT7KphayVDILQkavTQYa7JcLgk1g2GGEstDiu3KRdos2ywLS1lxkVQP-d9yRKyt9nqZTsCZT6E45_L5X3L6_7rl-caUFTWvQgYneBXE9YFu1pV8XoYvgSNYiaG4vi6VORMN5t52BQqkMOfbDgNxKLHjmFxgJWKuPy0Z4N2zQdQGKzx-_X0tBx61UjLCLM7ta_9FrtxqJ6XsctCjE8F-wdwLPb5fiwqi72Oq7Hx32u5viNGdBoZU-ilwNr_OSeKoKr6Ew4WbiZBwMhSdaT8rTPQ6AhEN-KW7lHiRniugkTYC78UQFWbIg953on7FMiM8HsdEKcpOqMqoj7fVuZ1tJv0EIVnTKjiNLS9WfF0U7TP9toNGOektAsB_1gvY9d-PaToXXUi7l_7aCVr6dQxc0YXh_qGRKnTW_cttIgDJbFWxlRXIJoP8VAQjMayxqTDV9vAGShsx0Jzqlu_IkEnl_zIUCJPy5BHyzf0fVOBFJVlBy8jzam8X0Lg7z2VkvvdH7vcIk9-FDryat_4ZB7tjnj41cSvEjbGzl1Epbl6I5i8j5tPzCEYJy37cPxnBDDvsV_xsZwfmsR12lKonynWzz_S1D-bLuRdXAGg5YoO-FId-tSK1pUErCDoySz52CXTAvKJ7QEfgmq_BRO78qrhPrzoMWt0_D4s53E5y5hEiiEpIFGv5KgQqUBLN5R1wOqxmj0BWMWuqwx40JpVxY7INvT_FGR8UNStvidNxWprs66hmdDnoBhLFMx9O50ROZDS1CjuBNTeXGCGaIHTGng-kpmvYntdRxBxgzGpBOasoBAFdBxqVIlnvykjNVyWpBNIlmpkFrQpVlUZRNXCCcengknxsjwNqXhTCC8d3NaA8GnWdcHhsRyhn5Gb2tuzAO7Pbing2ANDjbU_yc-oLYdgsnA3VGn7iJ9Q9enqyTOhRxB3VZAp8K0bxo5M6x7RLVT92Wkreg2DAd3TwvOD2grO87K0BGLZUzMDdS883Z_AdKTftwOhH8DasEizs5ID5wkZa4RcSgED5NDjxxt3AWbGfVVTqqRjY-_QW0TL5TqIZaibylaOl9xyI3brHvhVf3wKeaSI2aaIV8an7yDBnaBENOLfQImbcxlijaQ_Y-7tbmeM8mXM5Ld9raDmisZKKyWljGZ9eT2DPGfG8163yi2lvAvQJrTA7nX3GwOo3zqyZ4YuqNr3M9GOhFjQiNxyxKIKm_7X26ugblxJFGfD_z7qyM5_ARVowA1cytQ67ocQPAV0UitbY2EPfOJF9Wg1U7XCNKgEOguyskw7owtPNhU0KTI-TERnajfEi359tmUFcFhwIl9MpxeVI6OOETN2SZ98zSQN95RDV2CGx6fjOdSVJ6U2-0wf7c9P-pFr4mq33jwmldjhm02NVef_7yVpOppgXMPBPqkzQLEu1lRy10M9u5e14vXbU4_lRxaFPT9duq0TDTo4JmSqdjRNk7Ka30hCsv0VTWEgrrR3Nt09wP-8RuQOXfP3joFCFlBUiWptRo_JMB32N0jn6kFv4wkoOLDMKdNOZnK0SlNWyrCa4rTRGdxu5kPI_UQGhFpGQ4sEpUDF_CYMx7SnLnVZpK6JiEMti9FnODKbra8so6Kzfh5UTqOtRAJApqdabE2hnL3uDanIi00Fji2Xy9Db_XBaz0TFAv5Z8_TPXufgPKr4sNOnEy0rAMlgz-4lv1Odd_3hOto8T1o_rK77AHcqnH_vfQ_eGtZ2xBi3JTLBbCddenb1-hH5RKs8TIbhIqgRPFT3CuaZvqK1MZ2oW0BdrFNJfWqyOcovwfVmvArXQ2MAHnbc4IHB73q8wRvwbUCDNBc2o6_z-IL8bozXvaaxprB2sOc-OJui2FZZ6_vw-PUALeJrlE7RKnIHeOQh3XTGM0ULDOK7muIoDUYJoQgXDSlfcS-oFGk5UCVHP6V3gtqOLXY7TrZ0_KZthyIIEQfMMs5JzYYmR3g9mZbYcBC18TTaykW7i_mSX_rQAmvcKMh8rt6RoUkWTzQU7Kqv9FcEuzwPZaknvd_3NZbBvpGb1iCuZ4Su6XJnBIfJrxSLM-rbYtN_xZYrFsVOcZINS_JNYp3XvuB8dzqFWwfa-EzQ1c9JdyEG-4L66TMkpARB2BAFh_xr-8BdpEU2ktQLrXJCTEQj3HcVChIXM5O378J7CKr4MlKznlPXVQLHRUq17BFE0JopMQFZ1mjRRtYs5jaRQeGx8tuKwgxT4SVo-kznertJ8bVtuzl0vRwzh4D227imuxEH0_OrRCgS1R3pFRjeSB0bi4fCd6WYf-kiF8FR0RLCtgsrxjOqHC4f7g1n3tBzIqwJCptdWhpbD-TlVi8zvz8Rk5bK-umYALUBFm6M4k4MMVGN0LY4EsP63mwmFV9zDeeXvr6d1WZw48U8CXSfJXxPSysFZNFATFq6t19jLo9pX3yKgTAE2_svGcEaOqC_PWcn8mkuZvAwZS0xtHutXykBuBSCFIzgJwYXtEVgVXRKeLij1G9mjH-WJn6P8VDW-U57DBvrj1lKgnVQbVpgpbY2QkonhjiMBqHx40NihRJa0GC1PKFwMSHGsaCEWgFhkbGIBmf2UF9qRy0C2sRYolhrr1NzMOzh28ikDCRg0f09BSKAxDoaDzmwHWKdM-6irp3p5Php4CxE4LnaUphcdbwMXkawuRPE9jpWj6svHhIeINo63HkNI1WqEJJ2pnoibsRONNT1H4aFkVYS6dnABcZBHvmwu_A_8trh1SB8litEXjQHK0177hxhQ4-6c_djDQgTEpArCtWH0pav_Tz52WJxnCCsJyjWxUgwUbU3JM5F1EPTJRnAVTNxLu4V_mUzTRuGH4OQ6J9KOWoHBD1ycfzHb8XdY1ra0ZGJmPKT_VMclBv-_dzQWS-WA-KqtGOItnn_u-lZQnMEbKo7xiTTwIdCMRAcHvrfV1mR7g44kST0p1sEBwIcAS_Dh9kNWIoe-P2F1BJMaKkQeYT_3rbgI9sFJze64sxyzHD0n0WktvTMjwNSlY7s6Jz_Rus-6nGZsribsb-hB1zaNeAjp2iv3dgxpmR0LUtQvLUgcQbKJ7KDRS3a-5zyareMulMGmiFjjCb_JSOORFDJIcaUiUeWTXH8CZf2edKvEqwcLDupG1VtA5Lzqa08oao8qQgTzbFLzpEcCEbUGIKbgnGWvsaJ1OMM3P5hd5n2B7CrlBpErX-kk0_RG7tEica-39jUj6lLdFij5MBo8QG57i9gv0Hc5i9dgHB4zpMC5FHzA3jiRazEEqQQWjQ0yOdMh61Ttc0DouOonvfKj5KJPP0fiG8FOZ960kQLDtaae-9TEf7KFPhy3gDFLPMNnNmWSsl2a8GTKK-zILQzcPquuxFBwNAVMUTjXYBz6awPouqbN3_Cp5lxus8a5TJx4jpkLKagAlqIE4k4zKHbAVs9vETQ3Wa7GNCOjzXsxciHhRz0uOMJzuAkNgPiIn2_eroMDL3IQCUJjPhnXZvoMJEds569Xw58psoiV6-_lZmg3rzBy6kVG8IuXbAIVIt9-qVmDbfNaqJrUZEl_MkIQSQjgieEktnLfO7SMb3w9rkvPoEVMCN6vmB3wu7KUchLmtsq9cLwr40MqwWQHDAlIOi8NbOb2t4PDoCfl9wagoeDXPeINqF004WWHHYt3eNkK97I06Ez9bd5zzVCzPUAmIVjjQKM2Pk76ZuZFrHS_PKUoETic9f1p9jAAzBon8nS4vek4M6Z-FSqkrQaGYV5P_nV3igPbaWjUgPREFTuFQFgdOg1laIJPtzMGtOBjNmgXg3vttvh4VHvSAtaofgjzvoPrICEH0FNiSLMZyomNuqKq_qlXx9jwDXglfx4A7IuNcRww1cAL3cceemtTtkfmaFEOpeRqsbRf_oHIk6La-_1v5ji09trzB-Sccu_2MuRQ_TmNNGx9IZnBQbR3A1ws7DF4sMBKeMOHu1w_ispMyin_SJ4nChNcqzPpv3kEtYaoJKBcYN6c3OAP6rkG6yP8zylflPxJwcw5oP43Sw9yyfZ9Pkl3C_V49g67ZGK7UAWZ6YUo2ebjZLJ0XVZW_CORN0kiSzwsZztxY78JFH8OkVC0z048E2rGu-SiPcpRUmgopPGH4KFHsL3i_Qp5a5IDXy2Y51kNlhjqokrK6kHQfnH6yB5FSK2FpXBtgqxTym864SkQCO8VaOYTNppCjTuRl8BnlrqP4j8Xx9YFmdAIuqd2GS9EYORXPGqcEl0QNFHlQuBzRcXOQy10uHOFgCISAjwRRTvQ1wy_2jhR1_oJY-8dLItqWIuTo5E41z27rf6Q9qXDZwzJAh4d-8ipvNHtLlXBCtZUNZXuXUbLt-y716y_AlPRDxNKjUjfkH-N3Bk9ThqEnq6xZg4zOxnbSgewgtBMdjMiUwGMtYZeRgc5rj7uNBQi0GorPDwJf1q4Fo3Jj9I5_bgpVQOysLHcKS9RT1xX1-jhxBUv1alPye_vGhsHJeoqQvD2T0QzvEgOIb8Ed5zr3yS-DQ23GJksy-BzMJEkWhC4_X-h0tcT_G19q2XAjg_YeMCRbdy39NZPITgAa7ufOpYFA7Iqxdv1RAKYBkOqm7go02CDcvSwYrUWyApuwevDSv6Se4t57wJCQwxXCGcMEIbdim2HY8-Y2zASXQ0wmDRNTdvmaG8usZ8dD-v-YQLWU5icHjehrw6RXLZjh7MiR06jso2AlzAX06YglAK-hSx5x1KYbkIOs21KTa80RDw13r8wJg65glq8Rfd8ogNh-YVudA_mhQfsFaQcaI2I7NXDVrGSZ8K-_a1G9ALsyLVId-lsFghuTM29N5xcHtC7PAN6bq2q1xagZkKDD1GHwWYMdyqBQBRi0AmIrPKyPIeR7xE0rtj5raZxDcLma_fuhLZIl93f6Fq6XvCJFrnWMOKtHKUndW86-KwDJ5fYdpRfQa3lZizgftrv5WbKvpy9B3znDH94eIiCQ5J2Z0Ao17x1DyOdvZnoUolF_qmQkunJZ_HD-J2bwE6Ckwuw02zmw-bs5BUmC9c5xaOPdWwAL7Sfm22HEmN-n4k8SZ7fpsr35_17GI4Yzc_LT03nWvD-ex4LBFLgTeHdQE_ZHujN7qqf81BM0WYUY8PtM8VCdbSZyoqHTSMCr8E7LrLi2wmJjoOrbufiRm6yDQyQHn7WWUXdw4mOzIJj0SjDk6gy4Gz8P0HC-4Y3wYN0IZsMJ0DRAHcwcA9irrOVg9hf4LfwbTYFN6RuwH3jQqWcpHbOBbtwiM2iCnAGG24TNprz36ji1po111mVb96Iuu7GJpb1aqYviaB3neGTRpimVdKkic7-vsADNFSzDyExLUcaF1MkihQqrV5M1gCMUqlkVHPKOHwri9TANefYXiMVRZxl42RgpmoWn3POTXBPLJ17bnpEZ-CguryLeOHOnShr0tZkIBYzhJz4u2wseEXVAti3goowTI1_Z5Is1lZsIfz6Avrz-MaLpRFTtwYiY0oEJkWnjDthw9YS06-zbmJeFemtSXFjYCJCWkrhmrHP3voO4JSpOgDujAXqLOblE3FUCtgqd0o-BcBs_f3by31yFj-O-6BVQxsi5oPW7oFhpnJ68GPb4deH9FiCmkARH2AHHvDiOTb7Pqzh7zDdZQuaRq5Tn2ZHv1390TMW35naRFs66XvTHiLgcca6N4HY1o-Xm8mjnCbahrQ0J3SC0Zjs6SF6P_dVqycvddMoPBlOzUheNld3yvUxEwUnQk7PVwnNljAD5jIzRut3-UeDzxOJWUokkWZUU9DjdB-gVwEPYWFi1FuH8IsQHz7pPPAr-vwvZkIBD1V1_RXZi_N2ZU5U9TKKq99MUXR-zyAjuwOyLCe9fbjT3ZoM9iwps2WCib4KUzqvSYtNYqdTfyYppCDy1sy6MxGwl9zd7VS6QXh_3Vf583-9BFWz8MsvZtGLs2krvVKv2-ke2Pf_fvuIJBhCfh9Ik38NvHrvdlU_FFqebtRxCsPnjy_ztEVSys1dK4PKJZxWkHbhw8PwLcCY7cx4mjv8KadY43etDOze6jB4pH7yAzP3gEg3vn1NVu8MK5QnvbYG_HbfYm7GTkylKuyOYcaaKMS8Pk_2a-DXWenAFBsirGfiK2n351YYcGUCuJYh2EiNczr5xziYWTKM8iNGsivPOInQ4FQ-TXhjsbTXDYznne2DRl0LuFhsErjvQpZdXOKyEl7b4o4FiWny7D6Kt0TqMyJ8RA9--pM9ODwPyOTPLOuUA3RIUsarNxYuCNFyNRTo-jUg-7wzmQvjAhrACDmNdnGr4NMZZQj81tAnqAKOrrIHPX9D241LHF11dnSiHnhNbs1FJ49Hmz6x3aSFsyx6oqyG-mQdD4nXQyT5wahUlAhnr_9jWHgQBfBJORSI-6sACc8An7Sk37IvpnBsZwJr5nYO49l_GSMdtkkQhHRO9eXqFl4M4ex7lzxZCMWyYhFRzz2vxq0Suzv72vO8OjuydCSEpuWEAB6yj4ALF0Nr1eyxIprQ-5hMIwK-_Jsbf83MmOWi1q94PCmoY8tMRWvAlNcA6Xd-7gU9aYvhcHWmzNru24O8sZ2-D-QSqArwSKSKh-VkQsAO_fdsXDPrG2U6sz8Jh_0XoxAwqVvAPa3lKLBRJQV45zukmMjuY1I_09ziZBioy9HKy8gc6O52buXobqzQcaNhgZzXsjvf7o6eZHdOP6kxsOWg8wAW4AlUojFoqVBh5bGZ9PTIcfbWbjZFBo4mMOKcU1pp08GXNRbqlnxhGHA2MTeVV_q1N4DEg0quNrN2VOUC-3hcJ4eqamHSs_nhCXkCvDO3wRCQQTXwt-jObpGGjVY4CxN5vYjjHASvQlsZuARAmBA-D3Yx6zdqTtCXCTJ30sgHhwT_oBK066KeKMya0nuZzIv84DNcDeMn-SkroByaC8E4eflAxoQ8Va2JiLOtoBX6PggD96H8P1CtHVhnF0_-z8FnRQR-8FySUnn1J-5-H4JNWS2KwyU3WOFDL9Pn4uRWCWK45ivPG9By9mL-UwhcoSgQmqoaoiQhqhr_RwPhQd-OCQJa5UTLqs-HZv9hoPFwnfYNMVwjs0ZMJ7Oc5W9Qm4Vudr9FoaUsN5p97N60HGmyFyAPyXwKHbLe7x8tNayzxuIbwObZfWypHqKgIP__RQvpGeY2l2U2T8D-_dLmP0yzAWE0dXL9P89to2mcjU9ZLSDZ0sDXb6g9d2g6yo8qrN8ky3pUMttlhUylUb0-Ga9r6uiLxdICVDisDLnVFeyTtBME5ehjAt_b6CEpddyZvtqBxLYU-zLFSbzeKoxtvgjErmtB-H_U6ed3SO4fENNFC_aTvWVvHABA26TQGSfpHeg6e1VllTF8PdvW1UNDFj3fJvVQNSzTtgC03bqJgaebFGBxHZJ-w0cnMoPLFl_ZhFvjCr-u3rgPJFTQWSFrFYIko5kH2tGvuSVAGf9Y221v0Rgh9McScv1B1dXi-1n__ILNmRnnyPo8BOSr3uVHQUM1StFFmaeC2aiI64pxS00ve8jvMvzub-c7D7yLtjMglpkVC5qjJsRhJjHvHK6-r0D-oj1cKPW5uXGX3utgZmAHIGTmgwHolRH3qUqqmC8OyKU9VMMN1XAKazx0V1DTVmihygGXleORJ7JXk4B-x8laJZUziV6UImrMNlxVChuSv4L3lugUcpF7Tjsji86zFcVT7i3Z-RYr1HmRDFUS-DQieGDzNxe3ZaUqh9Tw4G7dWt8ED7Nv5Ye9LOK07dtSymrSncFmU3XuAd60atPRm4dx0-69VnOyIwgPf0L72AdXbS1nBL1s0IwjsEXeiPYQrnUyB22eyJnQLrNn5VEJXybvdwnNjG9HU5k_wQCvI2cMLH1eZ08758hR19ppBgTGMzhC1bkWqRntp4RhDZCvxksLokqkiRm2WZzInh1x0_iS7WvSYXrXfS2Olb-lh20fYydG8Nkp4EYj3QYnbWRISWAV8IJOvND-D_VvrqU4Iy8t_A2ZEcIVWO_jV2MydlWpqbUiwHltC4HgsCPjTNaR_zvC19Y1sKROOb6y95Uq5Wz9C4WlemNOh5_nH8eLKyuqKchRmdZl-jS4YE4VTrf5eoi95ZkjLZ6Uhet31PJTIyh29eQxyORri65If8LnD-l7ygbwXtDEBlUFHS8wKxrMbdbg0Q9lo_iiYohWZg1DfotDAQc1T_gCdo8aNBcbHsrPebNDamNLoQxPNdLq9yT7yATJUdXvxALlXxlj8YI4f14FLgRYgAJIkXIiM8b9zSn0zb-wnSLg512Tu2-gK7DbUrV5yoJUv4gX4jHe8WKwNLaUGjrDGooI1aMB-6sRXEt93hcCSR1IWiWhbCujwcTN3Eu9_btl_znXaUq4MpftevJix7GnXLccREBT9oyPb2muOt1UszjVFMC-BoXcTSC_1XiOQ9PnR_VmE69m3XkpkZ9yMFzgmmWoGHwJj7QM0NKlpI1OTjb3yh-poPR-f32xUgJ4Jrgu68KSet12EizcPwWTrsCykllfZTB03wprnIWBpdKyGusFChjxLUgmGJWb0wb9EmeILTg2vX8HmxhFgXs-43otLVqzgo5M11WJqSsxLrtjUIcnylHlmRRSak2Ap6W7xPeF5QHrxkLpcWp75Ml1CLt1fyT4rGKPhLmQLiZiQ3dDPii8uZKNGr_OllrrhUhkVYeF6ExymQtHCEEXW9Xm8MAnGhNkly6jmzNiLMfiDhoc34SgWA5cfdKr4vyRVVL9QnYOrYEzEbqwxUuYyw9y2DcDi7xk0Bg2K2APGJ-RViRsDOpKmEuHrWW1McbOXv6ZlDpAhEeW30Io4vS2fa04nfXNy2ijxQb1NrsDb06HLze3mTTJ28NbopVd0WYESa2ua2szZV6xh6nyngQ2W4ocwyghXRjJ0T8vPmCw8ZbGAlkqYjz-uZ_HSMRQ6fmaj_-B06mOd1y0QFEbtOOKujc8AAruqVvNkk6i6Cbdl2bfERvnGmVvWcUokCxWIB2NZK9ZJYXUBPqzjMqPdzXgj2thVALPqIR85oNo8PLcCDYLSuimwl3G_KzVIJbtl3zhVaakVL2VGT-b9sUEswty-VMuTtjwYZJRKSbugVsDz6ZsDwEucLp529wJ_5LJRPmYkoTBNOry0X5F_wffaY98jxocXRtrCjCvAt0IvT1_W8VI4s3EoNx32r5jteWzhaLbafdnK8lMpR3rOoBhZ_Kb5i81SYC3oj2QNHLUw6IrilA2UfYxGjuyUvmiGBW6EmkDcTAymZgx43sH8ozTHZ2k6n8OF84iVjg6ZKxr0GNYykZex9AFSSS7RJlkEoktgJ8_-vrJLqb7ReI5Sr37ojYdGymF07J7i1sI9UyJU79CM21JsihFDicWCpK0XDcfp7Lkw1AC1yIDvw57GGEEWyg6sm_6mja5f3p-y1Td-RUn2TfFjfuBbRUgQ-OKrvwfilRhrfgWuZace851DQvPBCwmTdtqVNJ-dfGLs_x1Ywx1Pnt3MjdoCNchDc_LLmGENhgXYNj8hrlCSI1e1vbQfRHuGj6pMipjm_ozBQdoU-ISB0E9NjXuRvzjPan4LEUlbd8_i_-T5ItPZQNflPKZ5k8UQzgAJu6l2c4qtBhuw2P-Fmxlw8H9fs58aNOm35NdvWARyJBrvxfbrigFxyRv-8s6rzfzuKRWnMEePKrjxMkY_E2JZMvpKDj8_G2hahijq2epMdL8NO3H82hPtV2CjQLYJ8ec88UQI-lWgNUzKKPEnCLKPaFS_fmbdpACT-EB2XyN8eYHjKPmPLzsuAnh1mTwMwfsiuF_RCKYoTvMa0IUZvbQnVJdn7R8RkwpRt2ldi_6k3rrHyhGW7zhbKXXpNs0ryOiekHlQYPrGERIzTd7G-OFdtf5LoHS_1xLjMFTu5rJ9uFeZoEE34Yurim1Neqhsibe8JSgXzt83vzIPPUTdUWkyTN6IL5FN_genD4OqJVLhSTw2whVy1viKBgIS_ynCvNwEqsdnmNIRi_E0IVJXTopS4OYQmc_Okc6H6E_1AN2XpTDi-gqOpWfeOVtuP_GcciYJa7zL5mDSHpc2yNIYsdm3F3NbdEJGsgfonPuW-QGW_ysGfp6Eo3cepjKkkGMdsVNKlRTIkThGQU2grHmZkniBKq8CzB3nO_MpyQrV5mCrRru6R-1in-XH0l_lfPdU9FxAnnfD0e3zeSwGo-L9UFY_HWHeGENFh3kHR94Fn3G1lt8VDfCjjHWgA-bhtEA1_XopAVkb6H8jjB9f5Bpg8FfYC0bUtlkX_dqHaeINL5FAtJXENe18Hvs5X0WUqurb8ZXOPlQ==",
+    "summary": []
+   },
+   {
+    "id": "msg_0e5769fd097a2fee006afe61f22b0c87d0b3e205ed574bf8c4",
+    "type": "message",
+    "status": "completed",
+    "content": [
+     {
+      "type": "output_text",
+      "annotations": [
+       {
+        "type": "url_citation",
+        "end_index": 184,
+        "start_index": 87,
+        "title": "The 11 Best Social Media Analytics + Reporting Tools in 2026",
+        "url": "https://buffer.com/resources/best-social-media-analytics-tools/?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 723,
+        "start_index": 615,
+        "title": "The Social Media Metrics to Track in 2026 [Cheatsheet] | Sprout Social",
+        "url": "https://sproutsocial.com/insights/social-media-metrics/?noamp=mobile&utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 1056,
+        "start_index": 966,
+        "title": "Social media metrics to track in 2026 (25 that matter)",
+        "url": "https://blog.hootsuite.com/social-media-metrics/?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 1519,
+        "start_index": 1429,
+        "title": "Social media metrics to track in 2026 (25 that matter)",
+        "url": "https://blog.hootsuite.com/social-media-metrics/?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 1853,
+        "start_index": 1755,
+        "title": "Social media data collection: A 2026 guide",
+        "url": "https://blog.hootsuite.com/social-media-data-collection/?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 2359,
+        "start_index": 2273,
+        "title": "12 Best Social Media Analytics Tools In 2026 (Free + Paid)",
+        "url": "https://analytify.io/social-media-analytics-tools/?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 2662,
+        "start_index": 2564,
+        "title": "28 Best Social Media Analytics Tools 2026 | Dash Social",
+        "url": "https://www.dashsocial.com/blog/social-media-analytics-tools?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 3052,
+        "start_index": 2955,
+        "title": "The 11 Best Social Media Analytics + Reporting Tools in 2026",
+        "url": "https://buffer.com/resources/best-social-media-analytics-tools/?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 3291,
+        "start_index": 3205,
+        "title": "12 Best Social Media Analytics Tools In 2026 (Free + Paid)",
+        "url": "https://analytify.io/social-media-analytics-tools/?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 3494,
+        "start_index": 3397,
+        "title": "The 11 Best Social Media Analytics + Reporting Tools in 2026",
+        "url": "https://buffer.com/resources/best-social-media-analytics-tools/?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 3734,
+        "start_index": 3626,
+        "title": "The Social Media Metrics to Track in 2026 [Cheatsheet] | Sprout Social",
+        "url": "https://sproutsocial.com/insights/social-media-metrics/?noamp=mobile&utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 3967,
+        "start_index": 3869,
+        "title": "28 Best Social Media Analytics Tools 2026 | Dash Social",
+        "url": "https://www.dashsocial.com/blog/social-media-analytics-tools?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 4135,
+        "start_index": 4037,
+        "title": "Social media data collection: A 2026 guide",
+        "url": "https://blog.hootsuite.com/social-media-data-collection/?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 4343,
+        "start_index": 4246,
+        "title": "The 11 Best Social Media Analytics + Reporting Tools in 2026",
+        "url": "https://buffer.com/resources/best-social-media-analytics-tools/?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 4531,
+        "start_index": 4423,
+        "title": "The Social Media Metrics to Track in 2026 [Cheatsheet] | Sprout Social",
+        "url": "https://sproutsocial.com/insights/social-media-metrics/?noamp=mobile&utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 4707,
+        "start_index": 4609,
+        "title": "Best social media analytics tools for 2026: 21 picks",
+        "url": "https://blog.hootsuite.com/social-media-analytics-tools/?utm_source=openai"
+       }
+      ],
+      "logprobs": [],
+      "text": "(Calling a quick web lookup to make sure tool and metric recommendations are current.) ([buffer.com](https://buffer.com/resources/best-social-media-analytics-tools/?utm_source=openai))\n\nShort answer\nThe best way is a goal‑driven measurement system: 1) define business goals and KPIs, 2) track the right metrics for those goals, 3) capture attribution (UTMs + web analytics), 4) combine native platform data with a central dashboard, and 5) add social listening and competitive benchmarks. Use native analytics for platform‑specific detail and a third‑party tool or BI dashboard to consolidate, automate and report. ([sproutsocial.com](https://sproutsocial.com/insights/social-media-metrics/?noamp=mobile&utm_source=openai))\n\nPractical step‑by‑step (actionable)\n1) Set goals + KPIs\n- Pick 1–3 business goals (awareness, traffic, leads, sales, customer care) and 1–2 KPIs per goal (e.g., awareness → reach/impressions; traffic → clicks/sessions; leads → conversions). ([blog.hootsuite.com](https://blog.hootsuite.com/social-media-metrics/?utm_source=openai))\n\n2) Choose the metrics that map to those KPIs\n- Awareness: reach, impressions, follower growth.  \n- Engagement: engagement rate (engagements ÷ reach or impressions), saves/shares/comments.  \n- Traffic: link clicks, CTR, sessions (via GA4).  \n- Conversions/revenue: conversion rate, lead volume, revenue per campaign.  \n- Brand health: sentiment, share of voice, mentions. ([blog.hootsuite.com](https://blog.hootsuite.com/social-media-metrics/?utm_source=openai))\n\n3) Capture reliable attribution\n- Tag all social links with UTM parameters and send them to Google Analytics 4 or your analytics tool so clicks → sessions → conversions are measurable. Don’t rely only on “clicks” inside the platform. ([blog.hootsuite.com](https://blog.hootsuite.com/social-media-data-collection/?utm_source=openai))\n\n4) Use native analytics + a consolidation layer\n- Native dashboards (Meta Business Suite, TikTok/YouTube/LinkedIn analytics, X/Twitter analytics) give post‑level and audience details. Use them for creative and audience insights.  \n- Consolidate with a reporting tool or BI dashboard (Looker Studio/Power BI) or a social analytics platform so you can compare platforms, automate reports, and share executive summaries. ([analytify.io](https://analytify.io/social-media-analytics-tools/?utm_source=openai))\n\n5) Add listening & benchmarking\n- Use social listening to track sentiment, trending topics, crisis signals and share‑of‑voice versus competitors. Benchmarking tools help identify gaps and opportunities. ([dashsocial.com](https://www.dashsocial.com/blog/social-media-analytics-tools?utm_source=openai))\n\n6) Reporting cadence & automation\n- Weekly operational dashboard (top posts, urgent issues).  \n- Monthly performance report (KPIs, learnings, recommended actions).  \n- Quarterly strategy review (audience shifts, budget recommendations, tests). Automate data pulls and alerts where possible. ([buffer.com](https://buffer.com/resources/best-social-media-analytics-tools/?utm_source=openai))\n\nTool suggestions (by need)\n- Free / beginner: platform native analytics (Meta Business Suite, TikTok Analytics, YouTube Studio) + GA4 + Looker Studio. ([analytify.io](https://analytify.io/social-media-analytics-tools/?utm_source=openai))\n- Small teams / SMBs: Buffer, Later, Metricool, Hootsuite for consolidated reporting and modest budgets. ([buffer.com](https://buffer.com/resources/best-social-media-analytics-tools/?utm_source=openai))\n- Mid‑market / agencies: Sprout Social, Rival IQ, Socialinsider for richer reporting, team workflows and competitive benchmarking. ([sproutsocial.com](https://sproutsocial.com/insights/social-media-metrics/?noamp=mobile&utm_source=openai))\n- Enterprise / listening & intelligence: Brandwatch, Talkwalker, Sprinklr for full listening, sentiment and large‑scale integrations. ([dashsocial.com](https://www.dashsocial.com/blog/social-media-analytics-tools?utm_source=openai))\n\nQuick measurement hygiene checklist\n- Add UTMs to all social links. ([blog.hootsuite.com](https://blog.hootsuite.com/social-media-data-collection/?utm_source=openai))  \n- Keep a single source of truth for follower counts and revenue attribution (don’t mix unverified exports). ([buffer.com](https://buffer.com/resources/best-social-media-analytics-tools/?utm_source=openai))  \n- Track engagement rate (not just raw likes) and normalize by audience size. ([sproutsocial.com](https://sproutsocial.com/insights/social-media-metrics/?noamp=mobile&utm_source=openai))  \n- Archive raw data monthly in CSV/warehouse for audits and trend analysis. ([blog.hootsuite.com](https://blog.hootsuite.com/social-media-analytics-tools/?utm_source=openai))\n\nIf you want, I can:\n- Recommend a specific stack for your budget and platforms (tell me which platforms you use and your monthly budget), or  \n- Build a sample Looker Studio dashboard layout (I can describe the data sources, metrics and visuals) or  \n- Create a one‑page KPI template for weekly/monthly reporting.\n\nWhich would you prefer? (Also tell me which platforms you run and whether you need listening/competitive benchmarking.)"
+     }
+    ],
+    "role": "assistant"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "in_memory",
+  "reasoning": {
+   "context": "current_turn",
+   "effort": "medium",
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "store": true,
+  "temperature": 1.0,
+  "text": {
+   "format": {
+    "type": "text"
+   },
+   "verbosity": "medium"
+  },
+  "tool_choice": "required",
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "total_tokens": 0
+   },
+   "web_search": {
+    "num_requests": 1
+   }
+  },
+  "tools": [
+   {
+    "type": "web_search",
+    "return_token_budget": "default",
+    "search_content_types": [
+     "text"
+    ],
+    "search_context_size": "medium",
+    "user_location": {
+     "type": "approximate",
+     "city": null,
+     "country": "US",
+     "region": null,
+     "timezone": null
+    }
+   }
+  ],
+  "top_logprobs": 0,
+  "top_p": 1.0,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 9029,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    },
+    "cached_tokens": 3456
+   },
+   "output_tokens": 2384,
+   "output_tokens_details": {
+    "reasoning_tokens": 1216
+   },
+   "total_tokens": 11413
+  },
+  "user": null,
+  "metadata": {}
+ }
+}

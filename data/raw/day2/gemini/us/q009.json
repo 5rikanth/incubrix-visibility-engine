@@ -1,0 +1,77 @@
+{
+ "meta": {
+  "run_id": "day2",
+  "question_id": "q009",
+  "engine": "gemini",
+  "market": "us",
+  "question": "How can I add subtitles to a video?",
+  "checked_at": "2026-11-19T02:47:06+00:00",
+  "prompt": "How can I add subtitles to a video?",
+  "location_setting": "none (Search grounding off: model knowledge only)",
+  "model": "gemini-3.5-flash-lite"
+ },
+ "normalised": {
+  "location_setting": "none (Search grounding off: model knowledge only)",
+  "model": "gemini-3.5-flash-lite",
+  "answer_text": "Adding subtitles to a video depends on whether you want **\"open captions\"** (permanently burned into the video so they can’t be turned off, like TikTok/Reels) or **\"closed captions\"** (separate files like `.srt` that viewers can turn on/off, like on YouTube or Netflix).\n\nHere are the three easiest ways to do it, depending on your needs.\n\n---\n\n### Method 1: The Easiest & Fastest Way (Free AI Tool - CapCut)\nIf you want stylish, auto-generated subtitles quickly (great for social media, YouTube, or tutorials):\n\n1. Download and open **CapCut** (Free on PC, Mac, iOS, and Android).\n2. Create a **New Project** and import your video.\n3. Click on **Text** in the top menu, then select **Auto Captions**.\n4. Choose your language and click **Create**.\n5. CapCut will automatically transcribe the audio. You can then change the font, color, size, and fix any spelling mistakes.\n6. Export and save your video.\n\n---\n\n### Method 2: The Professional Way (For YouTube, Vimeo, or VLC)\nIf you want to upload a video to YouTube and include an optional subtitle file:\n\n**Step 1: Create the Subtitle File (The `.srt` file)**\nYou can write one in Notepad (Windows) or TextEdit (Mac) using this format:\n```text\n1\n00:00:01,000 --> 00:00:04,000\nHello and welcome to this video.\n\n2\n00:00:04,500 --> 00:00:08,000\nToday we are learning how to add subtitles.\n```\n*(Tip: It's much easier to use a free online generator like **Veed.io** or **HappyScribe** to auto-generate the `.srt` file for you, then download it).*\n\n**Step 2: Upload to your platform**\n* **YouTube:** Upload your video, go to YouTube Studio, click **Subtitles** on the left menu, and upload your `.srt` file.\n* **Local Playback (VLC):** Put your video file and your `.srt` file in the same folder, give them the exact same file name (e.g., `myvideo.mp4` and `myvideo.srt`), and open it in VLC. The subtitles will play automatically.\n\n---\n\n### Method 3: Traditional Video Editors (Premiere Pro, DaVinci Resolve)\nIf you are already editing a video in professional software:\n\n* **DaVinci Resolve (Free):** Go to the menu bar and select `Timeline` > `Create Subtitles from Audio` (Studio version required for auto-subtitles, otherwise you type them manually using the \"Text+\" tool).\n* **Adobe Premiere Pro:** Go to the **Text** panel, click **Transcribe**, and then click **Create Captions**. You can style them using the Essential Graphics panel.\n\n---\n\n### Summary: Which should you choose?\n* **For TikTok/Reels/Shorts:** Use **CapCut** (Method 1).\n* **For YouTube:** Upload the video and let YouTube auto-caption it, then edit the mistakes in YouTube Studio (Method 2).\n* **For a movie/offline file:** Create an `.srt` file and match the name to your video file (Method 2).",
+  "citations": [],
+  "web_search_used": false,
+  "search_queries": []
+ },
+ "score": {
+  "mentioned": false,
+  "cited": false,
+  "google_position": null,
+  "first_mention_rank": null,
+  "competitors": [
+   "Adobe Premiere",
+   "CapCut",
+   "DaVinci Resolve",
+   "VEED"
+  ],
+  "competitors_in_order": [
+   "CapCut",
+   "VEED",
+   "Adobe Premiere",
+   "DaVinci Resolve"
+  ],
+  "competitor_domains": [],
+  "cited_domains": [],
+  "answer_box_present": false,
+  "answer_box_domain": null,
+  "aio_present": false,
+  "aio_source_domains": [],
+  "score": 0
+ },
+ "response": {
+  "candidates": [
+   {
+    "content": {
+     "parts": [
+      {
+       "text": "Adding subtitles to a video depends on whether you want **\"open captions\"** (permanently burned into the video so they can’t be turned off, like TikTok/Reels) or **\"closed captions\"** (separate files like `.srt` that viewers can turn on/off, like on YouTube or Netflix).\n\nHere are the three easiest ways to do it, depending on your needs.\n\n---\n\n### Method 1: The Easiest & Fastest Way (Free AI Tool - CapCut)\nIf you want stylish, auto-generated subtitles quickly (great for social media, YouTube, or tutorials):\n\n1. Download and open **CapCut** (Free on PC, Mac, iOS, and Android).\n2. Create a **New Project** and import your video.\n3. Click on **Text** in the top menu, then select **Auto Captions**.\n4. Choose your language and click **Create**.\n5. CapCut will automatically transcribe the audio. You can then change the font, color, size, and fix any spelling mistakes.\n6. Export and save your video.\n\n---\n\n### Method 2: The Professional Way (For YouTube, Vimeo, or VLC)\nIf you want to upload a video to YouTube and include an optional subtitle file:\n\n**Step 1: Create the Subtitle File (The `.srt` file)**\nYou can write one in Notepad (Windows) or TextEdit (Mac) using this format:\n```text\n1\n00:00:01,000 --> 00:00:04,000\nHello and welcome to this video.\n\n2\n00:00:04,500 --> 00:00:08,000\nToday we are learning how to add subtitles.\n```\n*(Tip: It's much easier to use a free online generator like **Veed.io** or **HappyScribe** to auto-generate the `.srt` file for you, then download it).*\n\n**Step 2: Upload to your platform**\n* **YouTube:** Upload your video, go to YouTube Studio, click **Subtitles** on the left menu, and upload your `.srt` file.\n* **Local Playback (VLC):** Put your video file and your `.srt` file in the same folder, give them the exact same file name (e.g., `myvideo.mp4` and `myvideo.srt`), and open it in VLC. The subtitles will play automatically.\n\n---\n\n### Method 3: Traditional Video Editors (Premiere Pro, DaVinci Resolve)\nIf you are already editing a video in professional software:\n\n* **DaVinci Resolve (Free):** Go to the menu bar and select `Timeline` > `Create Subtitles from Audio` (Studio version required for auto-subtitles, otherwise you type them manually using the \"Text+\" tool).\n* **Adobe Premiere Pro:** Go to the **Text** panel, click **Transcribe**, and then click **Create Captions**. You can style them using the Essential Graphics panel.\n\n---\n\n### Summary: Which should you choose?\n* **For TikTok/Reels/Shorts:** Use **CapCut** (Method 1).\n* **For YouTube:** Upload the video and let YouTube auto-caption it, then edit the mistakes in YouTube Studio (Method 2).\n* **For a movie/offline file:** Create an `.srt` file and match the name to your video file (Method 2).",
+       "thoughtSignature": "EnsKeQFpFH0TWE3LtqhTHDaF1N+1aLPdFQTjlhmbfryUxbjFx1v+NP9J5r1ICsqXSmuPeRlMyMZim3nQfxqUsEHyKZtkB1y51TNFAdwJjSYLIoLuJDBF72uX80xtXCqsifPpV2YZmPitLCrwraRUio9HqSxb/x+sJUu0TTc="
+      }
+     ],
+     "role": "model"
+    },
+    "finishReason": "STOP",
+    "index": 0
+   }
+  ],
+  "usageMetadata": {
+   "promptTokenCount": 10,
+   "candidatesTokenCount": 751,
+   "totalTokenCount": 761,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 10
+    }
+   ],
+   "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.5-flash-lite",
+  "responseId": "K2P-aua3MLuL694Pqsux-Aw"
+ }
+}

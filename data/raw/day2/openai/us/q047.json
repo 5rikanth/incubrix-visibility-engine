@@ -1,0 +1,368 @@
+{
+ "meta": {
+  "run_id": "day2",
+  "question_id": "q047",
+  "engine": "openai",
+  "market": "us",
+  "question": "how to ai enhance video",
+  "checked_at": "2026-11-19T02:42:14+00:00",
+  "prompt": "how to ai enhance video",
+  "location_setting": "user_location.country=US, tool_choice=required",
+  "model": "gpt-5-mini-2025-08-07"
+ },
+ "normalised": {
+  "location_setting": "user_location.country=US, tool_choice=required",
+  "model": "gpt-5-mini-2025-08-07",
+  "answer_text": "I'll outline what \"AI-enhancing\" video means, the main techniques, a practical step‑by‑step workflow you can follow, recommended tools (beginner → pro → open source), hardware tips, common pitfalls, and an offer to help tailor a plan to your footage.\n\nShort definition\n- AI video enhancement uses trained ML models to improve existing footage (resolution, sharpness, noise/artifacts, color, motion smoothness, and audio). ([d-id.com](https://www.d-id.com/resources/glossary/ai-video-enhancement/?utm_source=openai))\n\nMain techniques (what each does)\n- Super‑resolution / upscaling: creates higher‑resolution frames (HD→4K, 4K→8K) by predicting extra detail. Temporal models reduce shimmer between frames. ([theairankings.com](https://theairankings.com/best-ai-video-upscalers/?utm_source=openai))  \n- Denoising / deblocking: removes film grain or compression artifacts while preserving detail. ([skillveris.com](https://www.skillveris.com/blog/ai-video-upscaling-restoration?utm_source=openai))  \n- Frame interpolation (motion smoothing): synthesizes in‑between frames to increase frame rate (e.g., 24→60 fps). Open models like RIFE are common for this. ([forasoft.com](https://www.forasoft.com/blog/article/ai-video-enhancement-tools?utm_source=openai))  \n- Deblur / motion deblur: reduces motion blur and recovers edges. ([skillveris.com](https://www.skillveris.com/blog/ai-video-upscaling-restoration?utm_source=openai))  \n- Color restoration / grading and colorization: fixes faded colors or creatively recolors footage. ([skillveris.com](https://www.skillveris.com/blog/ai-video-upscaling-restoration?utm_source=openai))  \n- Inpainting / repair: removes scratches, stabilizes flicker, and repairs damaged frames (archival). ([skillveris.com](https://www.skillveris.com/blog/ai-video-upscaling-restoration?utm_source=openai))  \n- Audio enhancement (separate but often paired): denoise/denormalize dialogue and resync if frame rate changes.\n\nPractical step‑by‑step workflow\n1. Inspect and back up originals. Note resolution, codec, frame rate, noise, and damage. (Always keep originals.)  \n2. Stabilize & de‑flicker (if needed) — do before heavy upscaling so motion models work on steadier frames. ([skillveris.com](https://www.skillveris.com/blog/ai-video-upscaling-restoration?utm_source=openai))  \n3. Denoise / deblock — moderate strengths; aggressive denoising can remove fine detail. ([skillveris.com](https://www.skillveris.com/blog/ai-video-upscaling-restoration?utm_source=openai))  \n4. Repair/inpaint scratches or missing frames (archival work). ([skillveris.com](https://www.skillveris.com/blog/ai-video-upscaling-restoration?utm_source=openai))  \n5. Frame interpolation (optional) — if you want higher FPS, do this before final sharpening/upscaling so motion is smooth. ([forasoft.com](https://www.forasoft.com/blog/article/ai-video-enhancement-tools?utm_source=openai))  \n6. Upscale / super‑resolution — use a temporal video model when available to avoid shimmering between frames. ([theairankings.com](https://theairankings.com/best-ai-video-upscalers/?utm_source=openai))  \n7. Sharpen and final local corrections (masks for faces or text to avoid AI hallucination).  \n8. Color grade / restore.  \n9. Audio cleanup and final encode (choose an appropriate codec and bitrate).  \n10. Quality‑check the whole clip (look for temporal artifacts and \"popping\" details).\n\nRecommended tools (examples by skill level)\n- Beginner / fast: CapCut, HitPaw, VideoProc — one‑click enhancements and easy UI. (Good for social clips.)  \n- Pro / desktop: Topaz Video (leading for video restoration/upscaling and temporally consistent models), DaVinci Resolve Studio (Super Scale + editorial tools), Adobe Premiere/Firefly for integrated workflows. ([theairankings.com](https://theairankings.com/best-ai-video-upscalers/?utm_source=openai))  \n- Cloud / managed: Pixop, Topaz cloud render — useful if you lack a fast GPU.  \n- Open source / advanced DIY: Real‑ESRGAN (upscaling), RIFE (frame interpolation), Video2X wrappers, ComfyUI pipelines — gives flexibility but needs GPU and assembly. ([forasoft.com](https://www.forasoft.com/blog/article/ai-video-enhancement-tools?utm_source=openai))\n\nHardware and performance tips\n- A good GPU speeds everything: modern NVIDIA/AMD GPUs with lots of VRAM are recommended; some models run in real‑time for smaller resolutions but upscaling 4K/8K is GPU‑heavy. NVIDIA whitepapers and SDKs show real‑time is possible for some video super‑resolution models but depends on model and hardware. ([images.nvidia.com](https://images.nvidia.com/aem-dam/Solutions/design-visualization/technologies/turing-architecture/NVIDIA-Turing-Architecture-Whitepaper.pdf?ncid=no-ncid&utm_source=openai))  \n- Work in sequences/tiles for long videos to avoid RAM limits; use proxies for edits and final passes for enhancement. ([ars.electronica.art](https://ars.electronica.art/futurelab2023/files/2023/04/immersify_guideline_ai-based_super_resolution_upscaling.pdf?utm_source=openai))\n\nCommon pitfalls and how to avoid them\n- Over‑processing: too‑strong denoise/upscale makes footage look plastic — dial strengths back and compare to original. ([skillveris.com](https://www.skillveris.com/blog/ai-video-upscaling-restoration?utm_source=openai))  \n- Temporal flicker/shimmer: using single‑image upscalers frame‑by‑frame creates inconsistent detail; prefer video‑aware temporal models when possible. ([theairankings.com](https://theairankings.com/best-ai-video-upscalers/?utm_source=openai))  \n- Hallucinated details: faces and small text can be “invented” by some AI; use masks or conservative settings for critical regions. ([d-id.com](https://www.d-id.com/resources/glossary/ai-video-enhancement/?utm_source=openai))  \n- Legal/ethical: don’t enhance copyrighted or private footage without permission; be careful when restoring or colorizing archival material for accuracy.\n\nQuick example: upscaling an old HD interview to 4K (concise)\n- Stabilize if handheld → denoise (gentle) → repair scratches/flicker → face‑aware restoration (if available) → upscale with a temporal video upscaler → subtle sharpen → color grade → encode to HEVC/AV1 for delivery. ([skillveris.com](https://www.skillveris.com/blog/ai-video-upscaling-restoration?utm_source=openai))\n\nWant a tailored plan?\nIf you tell me: source resolution/frame rate, footage type (interview, action, animation, archival), your OS, and whether you have a GPU (model + VRAM) or prefer cloud tools, I’ll suggest a specific toolchain, settings, and estimated processing time.",
+  "citations": [
+   {
+    "url": "https://www.d-id.com/resources/glossary/ai-video-enhancement/?utm_source=openai",
+    "title": "AI Video Enhancement: Techniques, Limits & Uses | D-ID",
+    "domain": "d-id.com"
+   },
+   {
+    "url": "https://theairankings.com/best-ai-video-upscalers/?utm_source=openai",
+    "title": "Best AI Video Upscalers in 2026: Tested and Ranked | The AI Rankings",
+    "domain": "theairankings.com"
+   },
+   {
+    "url": "https://www.skillveris.com/blog/ai-video-upscaling-restoration?utm_source=openai",
+    "title": "AI Video Upscaling and Restoration: A Practical Overview | SkillVeris",
+    "domain": "skillveris.com"
+   },
+   {
+    "url": "https://www.forasoft.com/blog/article/ai-video-enhancement-tools?utm_source=openai",
+    "title": "Best AI Video Enhancement Software 2026: 8 Tools Compared",
+    "domain": "forasoft.com"
+   },
+   {
+    "url": "https://images.nvidia.com/aem-dam/Solutions/design-visualization/technologies/turing-architecture/NVIDIA-Turing-Architecture-Whitepaper.pdf?ncid=no-ncid&utm_source=openai",
+    "title": "NVIDIA NGX Technology",
+    "domain": "images.nvidia.com"
+   },
+   {
+    "url": "https://ars.electronica.art/futurelab2023/files/2023/04/immersify_guideline_ai-based_super_resolution_upscaling.pdf?utm_source=openai",
+    "title": "Guideline \n \nDocument name \nContent production gui",
+    "domain": "ars.electronica.art"
+   }
+  ],
+  "web_search_used": true
+ },
+ "score": {
+  "mentioned": false,
+  "cited": false,
+  "google_position": null,
+  "first_mention_rank": null,
+  "competitors": [
+   "Adobe Premiere",
+   "CapCut",
+   "DaVinci Resolve"
+  ],
+  "competitors_in_order": [
+   "CapCut",
+   "DaVinci Resolve",
+   "Adobe Premiere"
+  ],
+  "competitor_domains": [],
+  "cited_domains": [
+   "ars.electronica.art",
+   "d-id.com",
+   "forasoft.com",
+   "images.nvidia.com",
+   "skillveris.com",
+   "theairankings.com"
+  ],
+  "answer_box_present": false,
+  "answer_box_domain": null,
+  "aio_present": false,
+  "aio_source_domains": [],
+  "score": 0
+ },
+ "response": {
+  "id": "resp_0efaeabf416796c1006afe6207924887d080cbc3eb3088c968",
+  "object": "response",
+  "created_at": 1795056135,
+  "status": "completed",
+  "access_programs": null,
+  "background": false,
+  "billing": {
+   "payer": "developer"
+  },
+  "completed_at": 1795056172,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "image": {
+   "context_compression": "disabled"
+  },
+  "incomplete_details": null,
+  "input_transformations": [],
+  "instructions": null,
+  "max_output_tokens": null,
+  "max_tool_calls": null,
+  "model": "gpt-5-mini-2025-08-07",
+  "moderation": null,
+  "output": [
+   {
+    "id": "rs_0efaeabf416796c1006afe6208211087d0992a8532d6564f18",
+    "type": "reasoning",
+    "content": [],
+    "encrypted_content": "gAAAAABq_mItjCDpBlyncRDpUlwb5XjI8ck5BW_GVgZGisYVBIs_JDzfKL5s_jdnfqscEEyj13_IzWcbl8DF8PopaHWrTp3jsYnW_0rlVhbF-WGFX8QyOMOtXwHYW98rMjkTbUuYrI3n-t-jj4-l-Pwc5HQCuUZXHMVVJ0KprSHRRDFvS65Ztx9R3p6Aw2ewBax25xfSSe2c1THm4t3ZLtcwtjR8u3aKX1s-jNzcXaa91maHSXZ04FAvbvRxdSZ1rgi3B8U8MRo3HBmgTsPwMJk-KU-vV30OHoQ5Lfa0zoTK902mLAdOrOiDP8OGnSxE5pr5bDgVFzz8-IrqknDT6MIhdJFvYEKn9iwePjx91_72-E_R_gVPJRjNRUwMZh6zngEBqjck1_eZrXykK6ikO9FPbI7f_MTQG0Z7ZMDCDP75Zkc9U0VqBB3qE5XLqzcOIiDgdoTpXVHPYEtckWm3QS7p0zhaN1CuUX5ZI0nuMUW-zagUlcbR4PNFbl2rQ1Ojy8NNKH4r24W1Abh_EQZaTDLMu9eynu4l9jbrGKa94IpQrinApuqjRMqI5adCrwYtrN2fnp8kG7F1uLo_2_n8p0B0C-4wF_Ayd-bel0URwOwm3lK5Rzm3V3S-VhtOZoRjjDuuBFjM9azpSqA_NSIRWbKkcWD8rDXi_po8xXpqA4y1Dqcd8aFoByzz3F_eDsXl3trtqU86CT3fb5tniGdhYn1Q_C0X7UywbPwk8y6FFF1OLWuBAZQ0CV-rbuNMS14vG3-A8PJoUkJEQg2eumHkivFtYihjfncOBMgE0zYvx_X3VssRzQ4tUyBkXOAYisw-5o5nVBW_8cmqh2jq1yARZN8Fyt-DtC2jos50DyfhwZoewbDxli2kwfUIhOrlABDr28fO7L686IHefCujFqbX4Eccs0jpXO9UZHYMvi2dZR4WAsAUwJ01GklJiWlgzo-hbMwLZL3KL73Fd3EduE5wANVnd34vrcovHONy85G2dPgZkXRwfhdqHECuaQvfjorIkvhLfeLZb3n9utxUnTK8O1jMqVkKxIS1wFyNKrIcR1u4VSxeiLuB10-pgSoaX1C_OWTk_ghTY5BB4_x04Yj2rGBXPPYIW0gQtmgWPp4zNEOwHGwrXnPCZ7N8n8UXGZGP1P2Sx0-DfFYJmKX5S74UpclHn1hpyPTNLz3OvqaiOeLRLQb3Vwc7bwliIXagxDI_ZtYlM_E8vF3TZMBwgLhRReacuQ6S9w4rYN6XdtIDnXYh_UOLYJvE_AthTfgLS86yfMfiXDP5x948PpGafRfEHdonCZiZ65j4pnFB8rmEhVuhl5fMGUx5BCFFt_vgxq8H9mXXL9BKfNvi-Y2RqY0xyvKF0PONT1C_stPx-BNH7CVpmc8Ox6J0qAq0A0RhJH74lFQOgfjUGSQvOkJoNNyciGIjMS0yGyue1K6cz4ZOfX5Pj2iXg3cz6GvMd7oE9CyyqNa-Vqll07OtP5lRZPt9WLh2sfVlbfLvVWtawpskl5lnYrocsXlFY4jDawddK8a1mnl0FQdaB16jH8sCjVTgGJT-JTzWzKweoFAVPJVAjpXSRtEOaFZXZ0kSR-0YvrnkUrPYUsm74D9coZ1IcSwHDq6T-DyWjYoGQpSjZsm5gtruf8MPZ9y1ccFj5HBKreF3Ns0rYL3QoBrFnUTjoY2UTSDTbIdzbGcMckVa8D8Tbk36fIDiEWqIOpKn0JVlQaWoBeBNlPYYEfS4XsfwjAySKZcEgVpI6ScXse4NfC8QvnYKQd4wC6zEfp1AikrFWjK96osUQ0t3hIo5e1DRgHPOYUZ6rCMG1PdxLky3VBpoX7Mu93ourkZi0Q0Nvo5DIc9v3GjFun_c-6w_Lsk1qYt8zGiaiLhHEWxCNpEI1fu0DasHvYXqi-Ma00LLL6x9SXMEoZOpdBykSxgXhP0VVe6ppO7-0ogMhh_u6T4mx6GrT7D4Am13qYJpBrjDgfNREqAdXiHzmmtf1pNNwUxOUyje5USh3J7PW9vVfaizkMUIdwaSOdWKX1MxCKeJaZilrgP9C6RbOueEx3rKxsnsgbs4DeUb6gJsyMb_y9wlHKvq8J3vn-U2K0Jhke1OcwcmU7uyp_0-PiJRo2sYB6rsvq0WUaFYQbFMpiIVkd22YOBRD5sC_BIQGPd7-EAHZiPKrP0-NYBREXqHQLhjrROR-qc1QtSFN3ghwnmu-rZszwT0ZB9Yu7pkRplzfva4qMPpTaYFRg8PdUcQsJOtEy8OGVUW-QVW7AT32TdnD-1ChmaBCixqccheNOhcsKDyeH1pM_oUpKAg9Z9mIRcUV8lPal6rNcsuLhanxYk-aSgV6Xt3jIj1OwfqinxmPY5IsaDMS3IRVWwOG7mAbqdWqxTnVMdnY5l9WNL7lCxnhmwPFt3W5zQRhFbkmEXTBXWOgSpoUs8MNaOg7Zf5QHsAz3eL-4YASnC3k9_Xpe9ZN1h5-CLp62GsbBLxo1n50ZwOfgbWyYHXN49V3HtOGMvuqqqqWUFaxlJbiCs3rn73nXLA08ax3XIACmAigPj6Q3GqkpaqinOQuPkWcEfXBaDIBiXrPe8B01QYdze7GYXXa4rv0Wv82BGxbahc1-EpHfv3qg4BnJ7d9GJAhRVk4w3IyIcwkvhwiaPcIkeANK-U3MVnw3arnpBICy4idKhGLrJYiDT-xyux3ceSm44KiqPqFfruCkUIRhYTVuOy-ljMTzj0JqedeqGeuUQqloUPG5qJCvSoGM6XlY0HV4WtBR9CINel-G5_dVKw9xCDx_6pNr-fwGqjOHZdmPC7WLAcIXCsgD8Sr9WjDKVqLSXhoCr7yUfSjX5RmgJIhvxomLGCdvjsbGfpaQ6JJZly5nynXHWZgiajFxF9jTnSfFmMkbs-sEIFtBcSfe678QYJegsFVMusQLIoUSrIsrbmAkU-fVz6LHAIZqYXnWv3ZxoixdvzBXJWE4F4qtOd9OPyGQxSArMdLmcE3czfDIIDzLq4bzQqeuQxG3nvIdK95QUt-hIfrEL5HoB2_0rDDJZCHNMote2cO5ZUXbWmw-T1tWIXyJtIiq5KrjAbaG4vzHigZey1hmpEEwjcUryMjalY2cVNPZ7ybZsmXWrUDFfbxNK87GmML5nSzIA7syZEU3JjlWIBzIAxuRZefhAjqbtsLDFctF9a6Bl852ant1g0rEJRmUf3u5JeMsp9tD7hWshSU2dZyymutUfcKYjENRhK39dWAKR_uaN0lKtf2XCajTmuCLv9JWrHo2MIZpPelOx2wlY71Un0QmjE-MyU-331S9cjqVNx9keBPYyqTWZTkNOpqHGNouIQhklmw9fh0cTZi-xCHPR5SMQUeN3HYnDH3xBVaKWtE828GDcr1HhZYrXoG-m_4urzCgw36FuPCC6tikEWPoX6h8Wyd1vbskvfwZ42bAC6IfRUH55tG2MdxD5tqPxlk-nt2IFP8mb992mzCbgfq9DssXwHRnaWeLsne77uDeO84DPGL2vrenvLikgtsMx4SsVaXabMkTKKdz3Dh6lICb5u5w4xxpDC9AEUOsMvNilqNIa6s3xBpLk3D_X1clOxZxg0MVhJ8BQTCuQ663pz8q12M-QPDoVPl4n7lQ5TAtMU-ChbUet_jOKNOyS0q-n9tMEj5w-T1Ac5VO_ZcSrLQdDhoBKguP69fN0QRq5xizp13FD8FxKC9N1Hmcnx_Ogfsyw_llTqrJfjEE-nvD0HJb7U1T9ymRVCfRIXWmZ54u8n7ytk1PN8DHKuJVJ5d7cZelEbBxsVtL80qBVHYlBbQl3f9vL3nU6BPgUFKtYl9mEFbPHlUJQ4g7rBS3i9q8gryRCQiJ6YPz8sIRHrJ3MOVA7nacW3Zu-rADMOdL2wNb2iu2UHP6x4omCJi__wBYgabjxJq3YBZ2NN-Ir0gx9oc75qy6YYBphGztdG1BsviX2pXvVyyIqnL_592pEortXNPtLkhKzgKNj32VgiYU75HTi9bC2Gh1BZ8sSxSoVcHNOUOWHWuFKYe2bgHkjGRWPs_62ALZr6sIKy6UxN3RZy8kaMtbba9GYGorQKG0bs8ivUsdF4UHP4Q7IJDst6hN7vWa2TbLdCpPq_zz9w8xJqb5phvWAE58X4rZAGJ5edU40daVmn4iOQl9BjdHTDo74moTWiOIiMXriMb57eFVfX2JlDL5qtWE3ULh916dHWQCm_WlabuO_UKipp9KLd7l4UFSyaniITV6Y-M4uSKm7rhjBzqBf9tfdh7gCnpjVaFmG3y9ssaqeKN95jEErRcqjUWeKnOAfMrZEfavfteDl4dfZ5OKzZHFdBXNmLhvFw21Q3fbmfB1Rs912m1Z12jfYl4Ncw8fk7ccCsn7q5HWHiZawaTCr8NBbVFsQvBO7L9Ig4AhMKcRZloD6mHxpHXEZWZ7QkPH8a3GERgDXk9ynyHehjNuV80kw2clQL3NJDFfCouvm7ZH6_uLRhwx8Hpo-ll9AW1DkU3fNFlYB2NChGlHC1tIRs8uNFScP6TlmcS4VD47Z8J5mxwc_2a3rFdkgimIfp9TjS3A_rGcdH6oQcb9C7FrGBR-8BpnUwo9KYTBLMBAj3dGATZ9Ip-iv0RNKIT-DoSljrSDvFDmfAe_LqXr4pl4G8w5kbCVzcN9bNtZuAcjjpvPTDaUCHNVfR6hxUPzyr-PYpJAVq2Ej4WQIlkTHDnqqbED5Aq676U7qo34lXRyFFesbaXN5khFD-I_NmiFL9dfyxc5SU1LToqdYEYDhyxeZlYtW_N6Ld6zF3cc5PQ9AkxKIeay7S0t7WRj2nB4sorKwnqtmPtTr3TBJFDrDaKxbNs8IIdKw_Ug1eb8mmxavNg8XS382xKyr-ePkmcIPq-RFcKarZTFa5E5ZQ4wCvtEF777wr897H8j9ioBh_iTsaJWXSivt-6spwuBytKpd-jiGwieZondhotqvOW11iW-tupmSMkBoedDhPAA==",
+    "summary": []
+   },
+   {
+    "id": "ws_0efaeabf416796c1006afe620b3a9c87d0b67db3462d6e312c",
+    "type": "web_search_call",
+    "status": "completed",
+    "action": {
+     "type": "search",
+     "queries": [
+      "AI video enhancement techniques upscaling denoising frame interpolation color grading",
+      "Top AI video enhancement tools 2026 Topaz Video AI Adobe After Effects Premiere Pro RIFE DAIN Real-ESRGAN",
+      "how to use AI for video upscaling and restoration tutorial workflow denoise stabilize frame interpolation"
+     ],
+     "query": "AI video enhancement techniques upscaling denoising frame interpolation color grading"
+    }
+   },
+   {
+    "id": "rs_0efaeabf416796c1006afe620d75a887d0bac78dd2b3a936a2",
+    "type": "reasoning",
+    "content": [],
+    "encrypted_content": "gAAAAABq_mIt3gO0pdSSC4bZa6ibGcKp8YQp2IgiOtVtVV_1DD6xKBNToaJGzbyRlRNal-3ADcBs9njbxazenI4ObPuJpagzuXvZx6rZJMTk2QKJGe_rnhMhAEwUFRtWhyd6UxPtQyc3SC_YejKN2iEcwcd8t3y6rqbQQOx96U6_wjSAQqPxtDUMdRUYM0xjVMf0yQACS5epSiHPP4g8f8Rk05QUwca_kJ_UcI6TPEe4cA5h0bvFBkbLGGC-THNn4Oa4x34Zv9Eju-MY2b24fufoeX38gSD4uwo-kiwu27lRqxuMPKRPxkFsflmYJe9OQANgActiovWbjwuTl1emdE2tHwmeL-YchTd97523ED2Ly5pb9gZfIEnZ4qDgD8vAbq2JbivWmYZantxvAdVeTBCGH5yWrC0b4WBGb0BTKe0DOS6n711ZY_ok7p5ZG1fHEpdE6hLdU3gEnJwudkKOOaKGz2uwrQr0f46TNaSdGNPuheVM2V67FA0C5KsAsDPFqBnvTcJi7sXapAo1S7_rIabM5hC9FiyjG45nKTIzzMvPldVAltF49MxNA6BegMjG2wl1nT-1gAnXYJ6-YxfpjaDqqzj3krcnPIZOkqQDIfpBuWIsMoK8U3WYczXxMnNtfzpBwJAN52ysAklSuEwRf1kI-65_jT9YJlclCLVRvHX52mmDpcq0xRlD4IFQ05tHI8EOl-vmwXMBt76idLv3dnj1-z9KsNTSf2RydmFfGVOLaKZLiDzrWOnhqM-EGzz0bQEsI2quzCDCh8f2tTr4gDb0mSPZ_9K9MwV8XnnwCEbZ3a-FEL78_Vy_XVyy_-BRVe0iY7Nds_vAN55P7EXXMi2-LtQ17zGGmLB5eJYldVuLomtG0Ez3fyHum-dXFS9Xt8AP5mBqoPD-kI8t8eKelvgkpLAKaeDh0yYQ_5eeERXx0e2rx-iA6YzjPivKyJWh92TuO461ZMRthmO437s1vVpV7RZdfrtSIXtmoIPJBFzOqPuN8yn8oigeo7L1M86nrgp5wpPSyTnzZgZdejvwn_jKtdgvTC6bgRDf9iryVNDEHS0k3fZoANvhiiV3-4CzbCJ6pGXzSs9CzwGxPIGbh23rwhXyk5KxNJggCAT8ol1GUlEthpohCl82EuzzCYEixyvVwKnEs057G0upQ78SwIgUALR0pLdIq1GO-F_S7Ra7ijOjajHs-bH4AfHp8pbcxEstWVFN4XDPSVopggoWljXOIx4eK9wNPWzx2u5-w9e9gjRB_PwrqCs1MYcZ3z5Jm6HPAIbqZnBnoXV7HYysG4tCoYlKUVaNO7ydAqlpZz35eWFT2HXv_JiPazVWiWvYgvj2LSvENpGB6nWez9atRM2ZucZlsHLcRcj2GRrirrNuGqC44mqoq9s8yxqr15bSuUJkUgu7kq4PTgINVCZ2MOgNOW3MUhai3qYRphXbxwwBrcsYcFOOZ80ZKUNvy_7uYr0niRAT_H9vIsUhn3xJSpyfculWUd_1EbnImrWfdiYFfzoHk8HCGowgzqMB8awMGPFXaF3TAJcd5GiOgfO-uM_C6zxC_EEI3m5yJqg8q_wrXwFaVL2AZWdpeCzr_nlS1Dzh-laCoa7fXIJPobyc_R5PdCDN90um2qnmvtxx7zK1tdqereiLDLWx4j1mLsPeJ3U1wKjTfnMSBYz24fAb9JFW7wRRT-O7wBGeMHi0vJMq6ZOiN0cMNhDroNYRySvSyXbFuE99yKMA9LGj0kEdwkNolzfGORMcLkpMAjnyC-YWCKdFDxFx9geiiBwYfszZHyPdLK2H-iryJvdawXpjlHkPdUsl6SSsHtQ2eelL6_3FOI0CQUdaDqXlZzMfjtd-0jI-M4En6TIJpS_4eeXtVbHDyB0cU2WsxDPQWgp05kIwQWDlPJC9gRmndynfBpQmyBoVNVeVeLSe-j0nc2_aUqVoJnlTS4zb2awZ24zrveSN5GBiDkqlArYWArYaXiVqvmVI3x4RJxYv23Jfz9yhz_2RYMKQdbRIPz2MVxX3T-r7blM-r96qg5D3R_epY6XknG79hSgDc6wJaHke_3uVdXwtEynqM5j_WmlF5FZ7vBlOAjJsNNEV4gZ5QISsxKk0svj0jA0ie3hFeRY01GNAqsnoO8inUHIs8UnuU03hREaPLVQ2Y7q2YpR7OmOxUBnBYhTFQkq1kuiwgW-EWhGdb1wwFWp5mNn96tzB95Wn7mG8POewmsYBziWBFEEusVhZQOnzrBNuwalPUERrj9l9dDsypZFHJyEhvsxoulRL5bhZRhJhEX1RniJ1iEGRPWGj_BsJem6662ALAvYADNcF4_TOq4xWuX7aOmmO15L5yTaVNH0w2mV5ybhzd7rvyxqZyMHpF01fqGVSONfocR3lKcowgAw6a2veknb6j18SF1EW3blX7DzUtwbIb8uWADwqZPgR8QcZNcGLszLgL2im_kc0ELjgIM_ctG_MTXtwyMYfAsr2jV_yOa9SMn943xWi9oGhUF1ISSEuPmq4aopAGMQLwP37nY5y_a0_-xzayZzZ_nOjL3YZuCoj7NCSiX6iHTR28aP7vNrCJYZbUWIXZBf_MLJULJ2jDUwPjnRyGCCY1JXM6_bpHuaW1jufSOLWwr9d9rjlMC1YZQFLkg2v0G9Bli06FXingEQvY3TiQ0qDCZ5Ravb8wK3chP39WZlmnb5RoeZzQfmFmBIHVOLuxDHn1UVvRb2PflkZTWZulyUtK5Is8camSc6WQf9a3Uv070vwnmMC842bZK-nWqm1HHhzl3XDBD76i8saDVQJN-jVPEjWNH4V-jdfe88Csnre6_ysU4cwFRtEqdgkQENRE1j0MNpL71Fw177oa40CDDulGFCwQLuoMr37okdYFRQRHwPxcOeKZwH-AjSqfWomdhWdxofonuEcNo0NwhErgFPpPbaeQAfLKvH0XfrQZqFRyfLaC_cWrPBlp0UuPYctjq37fiuUIT5wWd2Q2xlQOkipx3xbEoWtfyWP2X_agOhWC-n7DaXBbOISO635SSVr1pX-b2xmwo3EaitHu4cawc0TbXy6sVvqa6y_er1Rbc0yx1rPTsqXreRsYdG6z2rwbMcf2YCwyem8abZVWwubaLO7iXlMtjnI6r8qwGL8gC9MC1Sq6rIyUlMbptI2R7SVjLk3r-5yctn6-wnKW6SRljuSaqhT9chLcTmkSe6k8je9eGUs40Q8nstJsOJKM5plY6gkLKg5yBKxamHfo2luz7L9KmyobMpm-aeapSILJhu2R5DUrcD4oPWqyZtGTczbAaIGp0x0p43DNlNLKhPuFs_0XXpcoc4KehfDy8PirdHn2qZHCRBMTZv990YFdG0Sp9cq88ilaqsRxzsWmSjgEidZpiUE40bpeV_op7RTauF41JXKCfYozHXW-USOoqdIWrAVDb6qkhzpMgre6A_v2QMMaC9-so6JeLgct4KXi3uLUipowE7VLBBbeXPCNrdbRV-TQgk-zRJM3fvrhwSIJ52YK3I3pZ_w5lHwlhJfi34kX9AqLOQIROBZI0VDRvlDoIGsYkwVRs_wNk4riM5VH9g_qZ5jfMdEsJFa3P6B5aH_1Axo7g7NIllphF1k4WNaxMi6QOHhGGB-nUqEhhUC8jnaT4H3mGKpRpN22RGsgDNbOHowH9yVLs_8H51z89C2gyxMUVb6rpZP0ujCbo8gc8moIbv7Tz1GQqtytmrQ3A5IueJtySEr1VULW42KBORSASEZ5ScbI494YvyNcGv9i4WNAXhOCpeSno5shh9OcXsSwdKF-D-Ut21BnPa8ivLKofQfNeCevV59o4Bm_rkc5tnnb2OGODX4OLU2tD_CIyTHdeu45h3FmGVBGh1XCbZLvO5UUnyDd7GwgCyNwWOedsdjfmX8ITOUhfiH9n6oX6bSmimQnfmrK4SW0wlJNX-Ms7jSlAIJWZHkbQWJvha_AzsmjWIjh9P6-maegfn9siUMiao5sfQQbPJdzrHOSDnmu1U3lKZeAPademw_zC59zwxEityZd9XxptCrrLZWDKuYTP1d2acz4d0A1Uajdoib86FYXzAIY_LfpoV_zWkvsz4b1WRXCKQf8qz9s8U7PgG2ExYegBAdMh3jWC6TsAJuwxxJciHCl99IRvkREHtywhFXqn8LqWV5oCUQj_2VkCB96WZIHBKxEMqaVb7GknrQgj5Fl7FKYbLpGv-2rusN7rq9ihBd2CvB5pQbmxNvs02J5P4Ll6A3bI03_y9zZ7dxm7RIyQ2pIyMvoTXsLLDHxLi2w85cwa0OMR_FCPLdjJgrTVWKnzdfItHvlwDpFnSQuqgoBQcW1s7qs3NZhWGfnbjN6kFTuhttwf_jeFWtXSTgVrHivRzkBz0MLxc8tICrcK_H38o2KK03ff8rDlC9DQ2iqoTHNwreuDKcXwRmDgAxBkm5yqLMLf5HdDXnO0yBjRohp-z6vrlLlDFEO4txPTHYwS3tv4ZbVcUuNE3PBKroINEXh-b-6zmI5FXilpDQtlAC6Lov32aHx8KwIghmE-B7ESMhq6d_QsAISPk7G8086XAKruLfGC5_mvRS4eRuLbTHVtMoldXrC7M0sgXPME5A3bUo2d2tG8GWgMQzqWInqlhKmBGF8Noz9y2qFdQsvqYLgP10tw4VGJ87zpdkCwbZhYVe-AdPoBYGvle4rdIC15PFkp3CDAGiInCBzavIuEkmI7Q4kRCpOYpUIlNnpjYWNWR4gwRvdbuBiIOqQJjK7B832PPf9jj5KrNjjj-L7KOJbv-M_8hVg0tVnIoubArXAqCTEbyhnyHCs-G8f51LFyAnnAkykflQk4xjQmrIiYDisLjNr-fczWXd85Vi1-bLEqlhePQSVsvJKxYjNZWsCRE0DnUOYpEAQopLp1ehu_lZfgRpsJy2raTHfuS0Q9ZM_1WohlOipUMO7QbBVliXhIXVTO3jnzvcfgTIeFnNIsRC2xyHpW2EVCQGwcu1uXemyAldj3vFiAY7mIIxb4qFogI_HRjI6PpHP103xtd9Bv2HAbllU-EZPg6JzbmmZZgfn2cFsc1P3dav08Y2UOpyg3_JNohft_gzzecyq7_TheFmijn53NmevgVIQbseXzRhyWS1mEBMntWOlmlLhMYquCDocyjAK67TNU7hKbJK-lA2_WpD8Z10h90DWh94WTsyNP7snisaJaQNcT_alm3KMb1fv2WbYPohC9IcG2DFCt0jtQuUYyDcK4lBXj_w7gQHZ1yVCF9-8dRqxikf7bFeSqgizu3GoiXJDN7BiqTl22qsof8cKKhQ8dJSsvvcGbD9kCbHWSwN9mRIxHvuOw7HstrW2kYVBeVIEGuj_NtbsQDHY0wzw-RqT3mHjej41ffLVKzNYHtaaiCLduV7WD12-ecSvTkIC_e4BA60B-5k9ahv-35xl1BcWun9pUESrKWLQBOyJjhTbqN1dqZqqn7ddWCp5sVeaq8Fnj5CstGL2SBpd9MU_yA6hWPmFQSthgbBYzQqRsGt62easq7RzG86XlqkR_VSz-I5pFdTq9Qi1dNJctuj9JxVmpV6DXTjxg9bmDMYZftrSatnSk5yPioFJJwDnL43ODHXTOlc8yCiD_io0csF7Fww7AwlhDWf78fBnHUHKY0xPyLylKM3c4E468Ps_CRChi6a6ADjR04eWKo_PVaJbPAgembtaSzaWr6DkNF_mZuzSlvU26yTkrIuuSrktWejccWOhZzXmj6mjVmbDczhkfXqholYFpSRiSWyyykSarvzkrxNek7lv3hGaIUL5OXG51GVQ68RNLK8C0-cChh-brcJbwuWlsg4sA1KEPeDQo6pSgzD3jmUK0vRjRTDRhSvHsuD0snnctFzIHp9iPbmL_W5MxQ1Xm90_26Td25LL-Qjz3NN6a6DNQgjOrdAcy_2eaUBuNLC3srOKjh7KTliy5G2SlaHbZF7KLReFO6zcs564BcsySZw18dfaZCuP-DP2YTXx58PjiKQdfhJOjBe3dsPXktitSpHxO3ToGzsQ7DrG-XFAsOMrJP7oG3c8EXdx9bfYZ4lfONjctJc2oHnSq252p0ov-4N3kjRs-YTUgyAeUA9_430duYDUKaEDF4e8ZnKTyUNhilaFg8so7rGPCyFTCJxSnq7eo2mSjpDuBoA_yHKPwKX8YiZEpDMLu9EE_aeoNCyKWnkm5XS5pTiSjTeRsQV4tnekqbdYgSh7ivDGSNbURSD1suu2FS399JmCJcfMlXwiqdxuG3AtmIVp6JsGM6WDFwZ7AxX0HxeiMToJInnWS9a8xdhTr8FR8YWwB8TzBUuyJTlCcd6K3dPf_X9DyfgbNGg8tObOSyaL_Vp6N-2Kyn1AycZqlDSwiNAJoHfPH19XZORpdHWvnum81inOBULq8yfeueFUWgFvq_RDMC6eZvj21jZwoqO1o_bAcscafmkLPG9aKh1WG7NqYyK4PEHFKTGUqvi7cUwZC_IEKySw-bnEg4NInQrS4polNY37cnWEJg04wzDsF6XZy5KD6QJRUfEOJ0RyXrYeIW64ljS5iV_yxcilxm4TUsajOSh6YeQIy2i0-7fSbGldiEv_JuNd1TOnEiYG8GAu0JvOJKPy6VQHAPB6r0PLDyT2E2rmnzrDQfcxLkwWz-FjtWZz5xL-yGLxE-j3dAV-m-vdH8a2CeUZQQj6r6zwQTeQsjDaS93CR75ebWMN8N0dFLx-Nw-yUt0XWnJzRu79lTKbAHJXfRE-QgR39BvHZtMf823ym9N3lOCtVXUFYzgQ1mZoUbuQVP49V1H7_Ob2IY5346DanfsX5Rr3Blsph65RkdNvy09D2kAYa6r2ZRvKl7uzl2mW6knu3PhKO-HmO-UlEAYh6xyWuEQDkhLrmO-cF_Sf8gQlvfc-QCJUzbb-JTga03Xw5ZST38iuFDl8fLuBlqSAETHyLoZZxbrXikB2EA4i8LQnRvUjkM8NCjoDhGqRW8bXumHtinOwFLb6mqVOqbXTAyig-fCX2VkHYb-uHzB8cAx6DU3fFf8WJ3EFBjQEFXsDLbGYJmcu1dMOkE6RxLLP3wMcDFW8se_DUkVVuP9GpW6S0jVeC7ytgJmqo9YKh4M_yoXEzqJJiExmfiKELU69GLhKRq8MU3MoxLpJH7G0__tRu6NA8Ba3_bDhQPPaBtqJ9d4Ol1tVjGYctmTzHsC0rq1G0HfW2AwS-Z-haZj0uK4nC2caE-pgGXJju7h7AhNU8XtUZevFThu1TMhsul63InGouS_SiILqGa0SnAkmYmRln3GsYBVlQMPwQaUcGU2oNzpKcdGBeuL4K5ok3g8w7Wmlg0UkP5-HNcDYczw02uG2Es1VHtf5BwVFX5FH0WkKikCdHogAhRVnJio_W0kSLxTys5YnBMsjqyVETocWNAf5IwQ6jT_s-NxezqjUheCE7b9JVsG_w7mseEQIJw1QOpXVBXdqcYRhivITErj57lvpL2nWNrObMGRArtAZIs5-IyoIBB37iRuaosqgYWE4Ih_S63xCh6GntgvKDn4UCr9sr_o4CSlZ9sMck4o2o14ZmrPe44jKKtslF7zjRdF4B1rIL8RfNEelS9fANyWMKKNTIwOk9SVOA1jrlPl9bUIm5ffs9fEufP-N_kZytkKMRvLWb2A3hS9VjSND5xTaKwMKO4Ib55pZXz51XYxzcOu1BEs2xoLSdqD_1vSo0DSidD4L4SfraevPRTMeGmAhlJGyVDA3eaO7_in35d5oGDtyDuaL8UWEaiigoZSrKq9y4F5lxYQ9OAGqPYPI28-bbnJH7HkX9mIXfXHg2lgMEuIj_uXaZ4k5w_8ftsy6hY6GVV59FXqQkH5X7VtxEa-568LlJnMv7ZaJywVfeVzNMEEA14JBrIPQ0Z1VabxXFn8BFvT5wmBFWHSEIO3eDBFS5NtB3V_yaaHc-aF20fGzfnKFcJqthWZglev1YdX2RQHP7zso4pHmxzQVe4W2zcD70tTR2wIBAmKnRf0_qzYSmKXZ-gtPrBRtwi1g7ACufjEyVhaeECxoQ97LcnNLrYqa9jacqCrsHwEFOEfWNJqr5gGQAZnDgTVo2-bDDAz4K_lKBak6Sd3uHJmEdAYVGD5i_V_0ycNcyD71xdF_BbEznR94YDUr0UIisRc8dIAWeBac6anbvBYZhaLSItSXtt33lXWYg5AM4ILLlxvh_q0M2rSA-xRwUiXwwSV9Ipunam2u0dkCZs82w6cI8KtiC9M-u5YzFNoSo13gHxzerK2LLi8pWRyxeyN0p4RnItuDeWlq2GREKX69QCJItxHbofcdUMLB4NjuNchSs0AfAEmp1HPFoknmqqt7A0_25qChNBT2UeKHzvmI8VLJ5wBLaiGVT2gmMdib4gB9iQFLx0bpsisq0e_nzyyNekYn-l5d65whteEoq7Lar6sQQM9BgqDFFJn0exu7gKqq-EeCItodWGzx7fFR0nrzerzvnST4dOF_J1JGO5bLik66EJcKDjZurQpkc-PF7s9FzUf00A-RSfq_SbLbjTiYY2tzv6tbu8z_bAn3vrryeBCl3ccoyXEgu4rRtHFFZ1wXp9AEKr5mWNkRJYAQi4VBS1wQ636t55KQLkknvZG7azHYZ_Z6B_0eC7Sk8yeG2RPLwCUa4M09j75RWeFJWZvA05R9lpLTL4GoIiZjnmM1ix5Ieqy4hDpOGUFfN4FT6WMM3bivrwvPQiRMircTwoSJ7BlszhGTPtcj_xL1sdfn7B99-Bc5ijDaMx93JMoLCwVvpQqu5R4HcScGEdJTekzGNR4yY6SFx_uvKKqwuXLJbO0snoAzZf0E0_sctHKlGpOhfwzBq693gllV4aYSzAdougrulqluGFchqdGp2kjfmfaFpsKJUca1iytfTilw6A4vbWXZ1To7NAtLM2MMrTkh24rDEmutYGvTL4IzWuDXTrhe7c8m5rzawNyaeXPKFX7bPeX2i-MiyMd0UBNvBkpwB18xGYP5lNn1sBl-3DzAtUkkM2vRQ7c3IfVlKA-gSaID4ZwNiM0nZJZ1W3w21GDftcWsbofz6zKPD2QCxrlCh6ociuGVB7o4FgcRu3rqChBPyLWn5zQl4sIfWatNb6kmC-ViWnvTEhTNluKBqo7M4iUojCdmctJYS3xBYta7we4RrMPAKPV2ccgMqLY2S6yZCHT82M1ZlJGvmogbAMRMR_wOJDTatzUvFzWxzokb80UC1kmw-Bm31-GANCMhkYuXqGC1TyMhBa4T4e-tLn0_Gr5JGzM82b2DR1B6MlOykJCipt6NVAkO_GkC8eKqVryzq7Uik19z7GJEJArjnqhz7olI9Cx8kZCVPI4M69w8SOzRli9Yu1u7m1ivpcge6J29-g_SJ4o5sFciWQdOwMbJ4UbFSo74wCws380t8sw0XoLSBSMtD7a0eOuyqPnquu8YNak9l12T6sS7jdYkohE3-TmNfsYNHkZMESjngRKDjCBydYD4GH2WNMvYu1JfOaTvjjte5VNfZYjiU9M8xUcI7dkTm5LMzUhqBB4BN121WgkeDugBpHmutCOUQSH3ukUJnas3JX9bd_3jSZAvyu-gN83TnDRrP5uuigiu-NlG_w08nvvgsMEcgT6AykWE0nQHC4KV6CUwchlPViyKaQlvQ9ezX1unIlkI44U6xdHABZf5MW8bXTGWvkjiSclBIeZgC3WRPj85seXJCa3XRRT47Jweq4_WAB-Po9cS8u_cLx_99VfP6CFmku7EiLKeIH7yMee2yVD8paFx81lmpUnZXu2dG9tV_tOhEL0N8kgD-_CEgu1Dytg0VexOdxfG5KKYC203pLABKIT2UJepvBpuxjJl3CEgYyl7GvqkDdmRq04Sj_xjuHmjhvk2D9KkuZ6pz-ULgoHTW84rQRL-fsEi7ui_kLigcVdGxQYR10OWtmZCWKC1alZO-Qw_LAMcDOLxVe_PWKcjBt7qZGX_fXp-osj18OZVl1RNBTjKmZxswvuBX04VM2uf3eaGoqlP6iR7AJ8oXF44fgRsr5E_Xun9WChMLxVaFE7VBeNWzC81NAc98efCDqJNkHChHdjWKHxK5n7r0jzGJrhqWm_aUL98N_ReW4lHITNaSUp_51LzRJJcd08Fj9qn14wwKO4YWeQDasfhC41ml07Z4HDCTTTcTB9DI07UZgBGom44kVbGW7-HiX5_JyLmVx7MAyNp5wzR5cE7UovuBB2zhj3LyY0VRslICaS2fO0UGsTfVgBxZAzFCO6Qx1EQOoxITXbSo2bJs8nnykpJazWrn5WDsjQHPjE7rEjr19biviOf4XXsbO_VnRcPaiRhK22guAo_rFgGMkpX5CFNjG850WlV6JYrVUcrPbQ1r47eS7WV7_9ZUn1jDKTEqQeT-aBvVO8EjR_I1qXDg0pWrNY-ttPA1cjaycfySlNcwMJdXUE8EbMdhAbI3OXrrIDID35OEqohxN6QNa-A_IACHLKfdgE-I-VG5LSt7urU1YrKbY5D27PBITEfI2lug7LSsCfTCLlRCp7t2TEoPRCf-6CZGo5mArKL005an6pTpPbRzo_UJ0Cm9BbrecWzGgQ7JAuESZja-X6q3l48Ppy0hZPO2TExMQxYu5sw0SaAk6yoWnqvKbqr94-qh6t2GtJ0xEVZMT9bmtBiNiBNRd3VbR5KNrLkL5SGMdyOkXc4bdx655l3oFQZSJVL2CxUgK2i7fBMQtQWYoMKRhVncyDxB9P_0rViYBxp6QQpNN6YnGkax3j08MyhM18vvl5tzrkUvXski1Ki-9DWrE3PLAEQC7xnAzQmA0M1obH4I7W7NGwNAGHftONbucwK4z9kIkSLSNCCbhJ_-7RPyN7VDaboZz5TXXD8j8tlUTN6xbB7j9C89Ba1fsy7unH7EP8vIckAUOZfKcoWl6scRgOPXesfLBvka8MMwrLIAWmd8f-le0Dyen4mtyF-jGtTOFxaS5pFLVMcmjrGYTUGof-W9gueQGwfXMY-w7KWazs5e5OExiOlVWJv07xfwSNcD_PSD8LMydqYgrBAQt8HaJjSQvFg-PXGpdewwO7KWN29U-KDiX1K9LqdWwUg-M_CrHNGr9zxySzWZ2koP7UByRuf_rWDoMNkau6oZ-9yqLMMHWwmU3pw3s36nUf_exwX8Ony2fN8cXbaN0MIFisiKpCpwkDbuDCvMjy0RkTZCrIUOWygjG6Q07kTiv8m8pMpQWr1uV5uWo1xS3RfDWNW3vfjHCKEnwrz9EAA_YAfIUQ0_2p1uX29PPc9nqUsuCAsdVYZnNVitoErmLN7kB_5sx2qDM0Y5OYZvI3b2R5LvQrr2SLaivSb2_T9Z74xTStoiQGl8H10rg3xM3dQ2AyqiqVdZydYgJY1d2OlepUB25XD8rDak39zGtHPPfmJXosA83U8MqrJTSBZLMWM_2-_0z_b6DQfsYW59fGlGC3XROexzG_v3yc0Cv9pWa2gnt0wGpmx5kPBSZZWZgVaXUVXYtxlKU4yChWQ_D9f4V_1TxZP6__KK5__lDjBYZrnr6G4MaKoFRKJnWPFSmOBzQc_BK01daq4Fnd-vIk5C1gV7yYoSonD0Io4D3MUET6_oHs0eoYJripa55FKD4sFM4188esDWFVQLI-OoTbjCOEnNMheTeHQUaTpUxGYg_nU7zu1GX-fZtniptrXAb3YZl-yuuuHB6yHL9FgLvIwf-d--QJoCAmn4zWVrd-vIZF4Q_i44MJS_fhcWBJxLd9rO_TtcK8BDJy0D_Lu4Zv83wLtp5XlkV_38-IpycSNLb5W7GhH1H2fzoBvjBduZzMb9e8iVGZwoS32WQQf6W5FZqpZIo92b41oeGDQIydJuzj0PJGNPpkoFlaRDaC7iKuW6xdwpnprKrDU8HOB1oyx3qXP4Q3AjHnOpHGiPwPFJ_ALEMyFc1BKV46o--LdLABfCVBn9Xytl-zckfAzcO2V76RWre1eC3mjVxXWtvxhCcoRrv5KLvG82WydyzPc__5sCKwt2XKdtkZOY2hChV24322dfI1zjEVfUW5xdvWFaS17gf-gyngS9rctHbcgtUGTrBBXoT26WppHB6OgpnrYC7KVq5TIGvHlP9N72Nv_zzucm8dXx_OWlDR_MItUdJU2y2wYon8Lvsfbxy_rN3oFsTl9b4-EfpK2rVopwUdEQ9bsAqwSV0sZK0B9wlu32ju9dRzXlGex729N_z5-T4IWKiszYrkAzcWiQqS8WQbrmncz7Bk_B8pj55WMJADyvQvkHiX5arZX14sccMeDg1FYMFBi5AM1WPXpbCiAa5FKUS9N9VI-N5Io-OhdZd8bDBKgyjvomvE3UFXZJTTZyWyPbx_q7cjecbMUhpe8geekREzzGoebW2DeFkc7ZrGog00rD5-SbzR1DbyprOSdcTfbFNN0pwmGKtNv1HEr-rppV8euhglafETi2osyc4PiyJSkjAqwNwN1sdQin7vXMUzkYaHVS6wYpGpRDls-rRlaiKDd7P2yEl0aXPByuP9xXgPtas36z8l0MXwDUTVPI180RKKx1NmoEkY3MPm6K91CXgzKEZT3Aw84Epk7WbFxNrsv0DfblE6HvUap7tgTP-hLPzLDg1e_88hezlGWR8FI6hVDcY3y1lotWIpzwzc-4v8Bu2YAVHxTxEO1r69n1Kbm6TTrUBg0zH9tIvpbhT4OW7Hl6zOLrtQgL3nz6HR1jibDSdzlFKvUibXaPau0UTqkZA4HwYurg-Obnl_iVVlxpplsMkdRWp7aOfK2Wd9y0SfcySThite6BG1an4KlfY_c-9X14vVI6ZrEcAyLGn3JR8rcAw-I74B-fjHhZ60A4SX-LVlh0zAAwKPtnCkBtbiRwVM8vvBpILZMOSb__NSdUgbPy_Ghrs8Pbn6McG-vOaz4s8QHQFT_ldN_W1mFtiCeBVpG3iL7PM2ygnGgu78gw50_phaXA6sH6AQYbL-HkrX5ctusP-Dh4qIzrKkeM6fLTUtMbqFGmD8x9Av5lXL-PnYn_3QPLy8Wo0ag2yVM5z73XWS7UXOFD0Qkab1pUIvOeWI5MmbjNx_yv42NVgpqlMR1ny0w9bjgW9Vq9V8edxX-1GRPhR6B-ZkZxPR2p6zdzmtSPMtvaaIGHXVSFOe9Tx5lgY2Xmq9uzS5srzmWLCkwRlYlYpKPSJZVUmWKKacBRduuKZfQOK2PXe6LEKEXNkrjxQf4jhyxInUnKlviFBPKJ3Nd6DEt8Vb9Pdk0fV2yMHI8W4H-5U_H6gdyB6ad2q_bJfgQoyQnTS_9pKLGE7sw-DaIpC9XGLf3_5PpNuIJez4Zs2lVhXzNtgJZKR9Uzac3hrTutf980uuyUrzQbQMr7Agb_h8QoHJJmPG8HXsDwq6DvUy55V3Owsbb0i0x-tt58NUXyhX8p4gin5j4MukLodqDQxCQ4QuVQvhRNQJ_HKZ9Z9lgaw4tJKk_skWZDRCDwP3rgC5JsCr4X8HmECe9DYzDw5PFRFjtghn5hLLW7l29rU-QQDnhG7X-ojZ7zHlZpq92Q7wuDVgm_pYnqr1qddhS5PucxFfr-YlbXS0HUtwMwP3hTmwzgg76ng5a-NjQCqESDBV3dLtaN_vWjb3cmhOR0uGFkPBAsSRD_X2s6mlQlFQbQ-PR-d9cwxumkup2HaIiurpG9JDt5uOqfIHPJR4xGYaXaRAUUmBQDYccV_8bZjobt83I1jB59AWHdmqrkM7FSrsnsm-x0DiOFC315JaFsuJqfLqteAKEcAbvc1lsIYasaDdwYKGR5u6ESQSFP2JC-6BpCRWrK9g1DvGzNtpklphw6OFSK247cA0E7WM0ErhFYsNJTNlY1RRnYatImAGhvn1qv0eVabd-GkbCfRS6XZIb4wNZUeQaogFLcdlAr76Pc4_1SsieL1DwcN69q3nFwLGYHG2OUm0MakJeMt3IJ6ZQlZsEVPmCT4M0FaYXxg7HeL7ipa-A5agS0J3Qv_IDhcDOtnlYcUP2n7jNHWVTtECR21LvurtSm-TPpYvrysWstc_5RaVFyOFFuLKJmne3pnfgHdyYjaZmBFACmWSzIoD6_HjUH2Id0h-iY2bNCt0ZFWc0LnxzNvfc_L8gHBUk-gy1Q3WDsaDBwaXnDwwigCvjfyPuBjpHWANAk02qg0mjZRrRHTe28HigFrgOHo5WfUaIRcoXwnngYyDNOFh93YLUZ6o9OJpjoOQN4JB5bzEV44ykz8SVfPgPYRS3XonQc_g3kAj7mhEsKYed_-ouRPfnUM6b6_dJs8YKq0UzLgO0kizj7AtL3qyO3z_OcYJ1nddOE-aTB2Lkk-h7VrqEnLhdb8axWq5FpgSUgGLCxS2Al_DMBgh8VoIbeu_6S-XdZUg3I8rPNcrNbhuIzaK3h1Tu2qVnM4Limq0ix545v2itFrJgrl2DxWbgTkZeiN65i8Jp3gR4Rm4ezGaQtjjI4hjfkptsm4dFgjWDeQl-Cy-uIB6K_GLu0uU2O37hP1kxhjAK2opyK8t5Gzl4FTKXZbhwCvCjqFseGvGxtMdCipLQN5PHA5mpk6zkbBNen72L-KTR376CZdyTI_CBMyehBqaaCx7V6b_BPKIfk8oR76uC25GhmZcqxcvp-u74VcE_oWNtYVyyHl1ne9r-oBlAPWKL2TEE-KLfwUIT2rsYXRq6XNBYdYXesFMhxZ4xy5YOtJ_lr4WyH0lcOupGSZpv4j7lG1NbOFmTdwohfHReWHXQ3v5Jtxo5mvg1dpJm8l2K80JBzp2Oy7tIFduFIqqE7Cb8YtHt2fYzctgB2jNTC6Mr9AirzKjQHL8a-ADhfHpmWWJl54OSysPzBks2SGh-3ZK5seg3m01HDxWSzRVilh4WSNNZrT304ZzH4I54H2OBiySfCYFgia3h9s_qvcIQYslJqjeIHy1IqZari1btE9VwXwcX1kDHB7OJOEsqOm2RUplOSjToeIGDL24jTPpkfMfwO_4RJjryKhpZczCmY76KFzLa0lUUn0rnJ0xsJ967gY014L3kLJ_ocdYttskWQ3Rdn9k_M6J1NKDYZgJQRfUk38uqKqIcEf_fAFfKAAYtJLFwGb1oEHJGdOGkDb_QCiyE2VNvoch8BrQX4MYDqATWOfnWzN2ZjWuQDw6QFaMtHB4xsmbfScfEwRM60dloW66BnJFkK3QZl5fmWEaEXMGTbayvajx9lgOfyKn4qnJtr9MlVbbhwIR5kbMmIZnV2PFjz2cNMEE8ASK_yyXV8GdXHR6m4snxhBRDBcI2oDwIJ22Z-eSTLZhdaGcmnbQnnDgKITb2_w=",
+    "summary": []
+   },
+   {
+    "id": "msg_0efaeabf416796c1006afe621adb3c87d0b84aaf2956b90cf4",
+    "type": "message",
+    "status": "completed",
+    "content": [
+     {
+      "type": "output_text",
+      "annotations": [
+       {
+        "type": "url_citation",
+        "end_index": 515,
+        "start_index": 422,
+        "title": "AI Video Enhancement: Techniques, Limits & Uses | D-ID",
+        "url": "https://www.d-id.com/resources/glossary/ai-video-enhancement/?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 796,
+        "start_index": 705,
+        "title": "Best AI Video Upscalers in 2026: Tested and Ranked | The AI Rankings",
+        "url": "https://theairankings.com/best-ai-video-upscalers/?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 994,
+        "start_index": 894,
+        "title": "AI Video Upscaling and Restoration: A Practical Overview | SkillVeris",
+        "url": "https://www.skillveris.com/blog/ai-video-upscaling-restoration?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 1254,
+        "start_index": 1154,
+        "title": "Best AI Video Enhancement Software 2026: 8 Tools Compared",
+        "url": "https://www.forasoft.com/blog/article/ai-video-enhancement-tools?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 1423,
+        "start_index": 1323,
+        "title": "AI Video Upscaling and Restoration: A Practical Overview | SkillVeris",
+        "url": "https://www.skillveris.com/blog/ai-video-upscaling-restoration?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 1625,
+        "start_index": 1525,
+        "title": "AI Video Upscaling and Restoration: A Practical Overview | SkillVeris",
+        "url": "https://www.skillveris.com/blog/ai-video-upscaling-restoration?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 1829,
+        "start_index": 1729,
+        "title": "AI Video Upscaling and Restoration: A Practical Overview | SkillVeris",
+        "url": "https://www.skillveris.com/blog/ai-video-upscaling-restoration?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 2301,
+        "start_index": 2201,
+        "title": "AI Video Upscaling and Restoration: A Practical Overview | SkillVeris",
+        "url": "https://www.skillveris.com/blog/ai-video-upscaling-restoration?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 2492,
+        "start_index": 2392,
+        "title": "AI Video Upscaling and Restoration: A Practical Overview | SkillVeris",
+        "url": "https://www.skillveris.com/blog/ai-video-upscaling-restoration?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 2658,
+        "start_index": 2558,
+        "title": "AI Video Upscaling and Restoration: A Practical Overview | SkillVeris",
+        "url": "https://www.skillveris.com/blog/ai-video-upscaling-restoration?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 2884,
+        "start_index": 2784,
+        "title": "Best AI Video Enhancement Software 2026: 8 Tools Compared",
+        "url": "https://www.forasoft.com/blog/article/ai-video-enhancement-tools?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 3088,
+        "start_index": 2997,
+        "title": "Best AI Video Upscalers in 2026: Tested and Ranked | The AI Rankings",
+        "url": "https://theairankings.com/best-ai-video-upscalers/?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 3834,
+        "start_index": 3743,
+        "title": "Best AI Video Upscalers in 2026: Tested and Ranked | The AI Rankings",
+        "url": "https://theairankings.com/best-ai-video-upscalers/?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 4184,
+        "start_index": 4084,
+        "title": "Best AI Video Enhancement Software 2026: 8 Tools Compared",
+        "url": "https://www.forasoft.com/blog/article/ai-video-enhancement-tools?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 4715,
+        "start_index": 4522,
+        "title": "NVIDIA NGX Technology",
+        "url": "https://images.nvidia.com/aem-dam/Solutions/design-visualization/technologies/turing-architecture/NVIDIA-Turing-Architecture-Whitepaper.pdf?ncid=no-ncid&utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 4995,
+        "start_index": 4837,
+        "title": "Guideline \n \nDocument name \nContent production gui",
+        "url": "https://ars.electronica.art/futurelab2023/files/2023/04/immersify_guideline_ai-based_super_resolution_upscaling.pdf?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 5255,
+        "start_index": 5155,
+        "title": "AI Video Upscaling and Restoration: A Practical Overview | SkillVeris",
+        "url": "https://www.skillveris.com/blog/ai-video-upscaling-restoration?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 5500,
+        "start_index": 5409,
+        "title": "Best AI Video Upscalers in 2026: Tested and Ranked | The AI Rankings",
+        "url": "https://theairankings.com/best-ai-video-upscalers/?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 5728,
+        "start_index": 5635,
+        "title": "AI Video Enhancement: Techniques, Limits & Uses | D-ID",
+        "url": "https://www.d-id.com/resources/glossary/ai-video-enhancement/?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 6264,
+        "start_index": 6164,
+        "title": "AI Video Upscaling and Restoration: A Practical Overview | SkillVeris",
+        "url": "https://www.skillveris.com/blog/ai-video-upscaling-restoration?utm_source=openai"
+       }
+      ],
+      "logprobs": [],
+      "text": "I'll outline what \"AI-enhancing\" video means, the main techniques, a practical step‑by‑step workflow you can follow, recommended tools (beginner → pro → open source), hardware tips, common pitfalls, and an offer to help tailor a plan to your footage.\n\nShort definition\n- AI video enhancement uses trained ML models to improve existing footage (resolution, sharpness, noise/artifacts, color, motion smoothness, and audio). ([d-id.com](https://www.d-id.com/resources/glossary/ai-video-enhancement/?utm_source=openai))\n\nMain techniques (what each does)\n- Super‑resolution / upscaling: creates higher‑resolution frames (HD→4K, 4K→8K) by predicting extra detail. Temporal models reduce shimmer between frames. ([theairankings.com](https://theairankings.com/best-ai-video-upscalers/?utm_source=openai))  \n- Denoising / deblocking: removes film grain or compression artifacts while preserving detail. ([skillveris.com](https://www.skillveris.com/blog/ai-video-upscaling-restoration?utm_source=openai))  \n- Frame interpolation (motion smoothing): synthesizes in‑between frames to increase frame rate (e.g., 24→60 fps). Open models like RIFE are common for this. ([forasoft.com](https://www.forasoft.com/blog/article/ai-video-enhancement-tools?utm_source=openai))  \n- Deblur / motion deblur: reduces motion blur and recovers edges. ([skillveris.com](https://www.skillveris.com/blog/ai-video-upscaling-restoration?utm_source=openai))  \n- Color restoration / grading and colorization: fixes faded colors or creatively recolors footage. ([skillveris.com](https://www.skillveris.com/blog/ai-video-upscaling-restoration?utm_source=openai))  \n- Inpainting / repair: removes scratches, stabilizes flicker, and repairs damaged frames (archival). ([skillveris.com](https://www.skillveris.com/blog/ai-video-upscaling-restoration?utm_source=openai))  \n- Audio enhancement (separate but often paired): denoise/denormalize dialogue and resync if frame rate changes.\n\nPractical step‑by‑step workflow\n1. Inspect and back up originals. Note resolution, codec, frame rate, noise, and damage. (Always keep originals.)  \n2. Stabilize & de‑flicker (if needed) — do before heavy upscaling so motion models work on steadier frames. ([skillveris.com](https://www.skillveris.com/blog/ai-video-upscaling-restoration?utm_source=openai))  \n3. Denoise / deblock — moderate strengths; aggressive denoising can remove fine detail. ([skillveris.com](https://www.skillveris.com/blog/ai-video-upscaling-restoration?utm_source=openai))  \n4. Repair/inpaint scratches or missing frames (archival work). ([skillveris.com](https://www.skillveris.com/blog/ai-video-upscaling-restoration?utm_source=openai))  \n5. Frame interpolation (optional) — if you want higher FPS, do this before final sharpening/upscaling so motion is smooth. ([forasoft.com](https://www.forasoft.com/blog/article/ai-video-enhancement-tools?utm_source=openai))  \n6. Upscale / super‑resolution — use a temporal video model when available to avoid shimmering between frames. ([theairankings.com](https://theairankings.com/best-ai-video-upscalers/?utm_source=openai))  \n7. Sharpen and final local corrections (masks for faces or text to avoid AI hallucination).  \n8. Color grade / restore.  \n9. Audio cleanup and final encode (choose an appropriate codec and bitrate).  \n10. Quality‑check the whole clip (look for temporal artifacts and \"popping\" details).\n\nRecommended tools (examples by skill level)\n- Beginner / fast: CapCut, HitPaw, VideoProc — one‑click enhancements and easy UI. (Good for social clips.)  \n- Pro / desktop: Topaz Video (leading for video restoration/upscaling and temporally consistent models), DaVinci Resolve Studio (Super Scale + editorial tools), Adobe Premiere/Firefly for integrated workflows. ([theairankings.com](https://theairankings.com/best-ai-video-upscalers/?utm_source=openai))  \n- Cloud / managed: Pixop, Topaz cloud render — useful if you lack a fast GPU.  \n- Open source / advanced DIY: Real‑ESRGAN (upscaling), RIFE (frame interpolation), Video2X wrappers, ComfyUI pipelines — gives flexibility but needs GPU and assembly. ([forasoft.com](https://www.forasoft.com/blog/article/ai-video-enhancement-tools?utm_source=openai))\n\nHardware and performance tips\n- A good GPU speeds everything: modern NVIDIA/AMD GPUs with lots of VRAM are recommended; some models run in real‑time for smaller resolutions but upscaling 4K/8K is GPU‑heavy. NVIDIA whitepapers and SDKs show real‑time is possible for some video super‑resolution models but depends on model and hardware. ([images.nvidia.com](https://images.nvidia.com/aem-dam/Solutions/design-visualization/technologies/turing-architecture/NVIDIA-Turing-Architecture-Whitepaper.pdf?ncid=no-ncid&utm_source=openai))  \n- Work in sequences/tiles for long videos to avoid RAM limits; use proxies for edits and final passes for enhancement. ([ars.electronica.art](https://ars.electronica.art/futurelab2023/files/2023/04/immersify_guideline_ai-based_super_resolution_upscaling.pdf?utm_source=openai))\n\nCommon pitfalls and how to avoid them\n- Over‑processing: too‑strong denoise/upscale makes footage look plastic — dial strengths back and compare to original. ([skillveris.com](https://www.skillveris.com/blog/ai-video-upscaling-restoration?utm_source=openai))  \n- Temporal flicker/shimmer: using single‑image upscalers frame‑by‑frame creates inconsistent detail; prefer video‑aware temporal models when possible. ([theairankings.com](https://theairankings.com/best-ai-video-upscalers/?utm_source=openai))  \n- Hallucinated details: faces and small text can be “invented” by some AI; use masks or conservative settings for critical regions. ([d-id.com](https://www.d-id.com/resources/glossary/ai-video-enhancement/?utm_source=openai))  \n- Legal/ethical: don’t enhance copyrighted or private footage without permission; be careful when restoring or colorizing archival material for accuracy.\n\nQuick example: upscaling an old HD interview to 4K (concise)\n- Stabilize if handheld → denoise (gentle) → repair scratches/flicker → face‑aware restoration (if available) → upscale with a temporal video upscaler → subtle sharpen → color grade → encode to HEVC/AV1 for delivery. ([skillveris.com](https://www.skillveris.com/blog/ai-video-upscaling-restoration?utm_source=openai))\n\nWant a tailored plan?\nIf you tell me: source resolution/frame rate, footage type (interview, action, animation, archival), your OS, and whether you have a GPU (model + VRAM) or prefer cloud tools, I’ll suggest a specific toolchain, settings, and estimated processing time."
+     }
+    ],
+    "role": "assistant"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "in_memory",
+  "reasoning": {
+   "context": "current_turn",
+   "effort": "medium",
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "store": true,
+  "temperature": 1.0,
+  "text": {
+   "format": {
+    "type": "text"
+   },
+   "verbosity": "medium"
+  },
+  "tool_choice": "required",
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "total_tokens": 0
+   },
+   "web_search": {
+    "num_requests": 1
+   }
+  },
+  "tools": [
+   {
+    "type": "web_search",
+    "return_token_budget": "default",
+    "search_content_types": [
+     "text"
+    ],
+    "search_context_size": "medium",
+    "user_location": {
+     "type": "approximate",
+     "city": null,
+     "country": "US",
+     "region": null,
+     "timezone": null
+    }
+   }
+  ],
+  "top_logprobs": 0,
+  "top_p": 1.0,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 8983,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    },
+    "cached_tokens": 3456
+   },
+   "output_tokens": 2753,
+   "output_tokens_details": {
+    "reasoning_tokens": 1408
+   },
+   "total_tokens": 11736
+  },
+  "user": null,
+  "metadata": {}
+ }
+}

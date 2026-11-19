@@ -1,0 +1,69 @@
+{
+ "meta": {
+  "run_id": "day1",
+  "question_id": "q014",
+  "engine": "groq",
+  "market": "us",
+  "question": "Does YouTube allow AI voice overs?",
+  "checked_at": "2026-11-18T09:18:39+00:00",
+  "prompt": "Does YouTube allow AI voice overs?",
+  "location_setting": "none (no web access; model knowledge only; max_tokens=800)",
+  "model": "qwen/qwen3.8-27b"
+ },
+ "normalised": {
+  "location_setting": "none (no web access; model knowledge only; max_tokens=800)",
+  "model": "qwen/qwen3.8-27b",
+  "answer_text": "Yes, YouTube generally **allows** AI-generated voiceovers, but with important conditions and recent policy updates to address concerns about authenticity and misleading content.\n\n### Key Points from YouTube’s Policy (as of 2024–2025):\n\n1. **Disclosure Requirements for Synthetic Media**  \n   - YouTube requires creators to **disclose** when content contains synthetic or materially altered footage, audio, or other elements that could be mistaken for real events or people.\n   - This applies to AI-generated voiceovers if they mimic a real person’s voice (e.g., a celebrity, news anchor, or public figure) in a way that could be misleading.\n   - For non-deceptive uses (e.g., AI voices for narrating documentaries, tutorials, or fictional content), disclosure is **not always mandatory** if the context makes it clear the voice is synthetic.\n\n2. **No Misleading or Deceptive Content**  \n   - Using AI voiceovers that intentionally impersonate real individuals to deceive viewers is against YouTube’s Terms of Service and Community Guidelines.\n   - Deepfake audio or voice-cloning without consent is prohibited.\n\n3. **Monetization Eligibility**  \n   - AI-generated voiceovers alone do **not** automatically disqualify a video from monetization.\n   - However, if the content is deemed “repetitious,” “mass-produced,” or lacking originality (e.g., generic AI voices over stock footage with no creative input), it may be rejected under YouTube’s **reused content** or **inauthentic content** policies.\n\n4. **Best Practices**  \n   - Clearly label AI-generated audio if it could be confused with real speech.\n   - Add creative value (scriptwriting, editing, visual storytelling) to avoid flags for “low-effort” content.\n   - Obtain consent if replicating a real person’s voice.\n\n### In Summary:\n✅ **Allowed**: AI voiceovers for narration, entertainment, education, etc., especially if original or clearly fictional.  \n⚠️ **Restricted**: Impersonation of real people, deceptive use, or mass-produced low-quality content.  \n📝 **Disclose** when content is synthetic and could mislead viewers.\n\nAlways refer to YouTube’s latest [Policy on Synthetic Media](https://support.google.com/youtube/answer/1311392) for updates, as policies may evolve.",
+  "citations": [],
+  "web_search_used": false,
+  "truncated": false
+ },
+ "score": {
+  "mentioned": false,
+  "cited": false,
+  "google_position": null,
+  "first_mention_rank": null,
+  "competitors": [],
+  "competitors_in_order": [],
+  "competitor_domains": [],
+  "cited_domains": [],
+  "answer_box_present": false,
+  "answer_box_domain": null,
+  "aio_present": false,
+  "aio_source_domains": [],
+  "score": 0
+ },
+ "response": {
+  "id": "chatcmpl-37250dec-3a87-4757-8ac6-05ee35b1f579",
+  "object": "chat.completion",
+  "created": 1794993522,
+  "model": "qwen/qwen3.8-27b",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "Yes, YouTube generally **allows** AI-generated voiceovers, but with important conditions and recent policy updates to address concerns about authenticity and misleading content.\n\n### Key Points from YouTube’s Policy (as of 2024–2025):\n\n1. **Disclosure Requirements for Synthetic Media**  \n   - YouTube requires creators to **disclose** when content contains synthetic or materially altered footage, audio, or other elements that could be mistaken for real events or people.\n   - This applies to AI-generated voiceovers if they mimic a real person’s voice (e.g., a celebrity, news anchor, or public figure) in a way that could be misleading.\n   - For non-deceptive uses (e.g., AI voices for narrating documentaries, tutorials, or fictional content), disclosure is **not always mandatory** if the context makes it clear the voice is synthetic.\n\n2. **No Misleading or Deceptive Content**  \n   - Using AI voiceovers that intentionally impersonate real individuals to deceive viewers is against YouTube’s Terms of Service and Community Guidelines.\n   - Deepfake audio or voice-cloning without consent is prohibited.\n\n3. **Monetization Eligibility**  \n   - AI-generated voiceovers alone do **not** automatically disqualify a video from monetization.\n   - However, if the content is deemed “repetitious,” “mass-produced,” or lacking originality (e.g., generic AI voices over stock footage with no creative input), it may be rejected under YouTube’s **reused content** or **inauthentic content** policies.\n\n4. **Best Practices**  \n   - Clearly label AI-generated audio if it could be confused with real speech.\n   - Add creative value (scriptwriting, editing, visual storytelling) to avoid flags for “low-effort” content.\n   - Obtain consent if replicating a real person’s voice.\n\n### In Summary:\n✅ **Allowed**: AI voiceovers for narration, entertainment, education, etc., especially if original or clearly fictional.  \n⚠️ **Restricted**: Impersonation of real people, deceptive use, or mass-produced low-quality content.  \n📝 **Disclose** when content is synthetic and could mislead viewers.\n\nAlways refer to YouTube’s latest [Policy on Synthetic Media](https://support.google.com/youtube/answer/1311392) for updates, as policies may evolve."
+    },
+    "logprobs": null,
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "queue_time": 0.521540592,
+   "prompt_tokens": 19,
+   "prompt_time": 0.001374506,
+   "completion_tokens": 500,
+   "completion_time": 1.032953093,
+   "total_tokens": 519,
+   "total_time": 1.034327599
+  },
+  "usage_breakdown": null,
+  "system_fingerprint": "fp_424cb89518",
+  "x_groq": {
+   "id": "req_01m7pz6zy2ezwt2rk293rphp12",
+   "seed": 1537603981
+  },
+  "service_tier": "on_demand"
+ }
+}

@@ -1,0 +1,378 @@
+{
+ "meta": {
+  "run_id": "day1",
+  "question_id": "q021",
+  "engine": "openai",
+  "market": "us",
+  "question": "How do I clip audio from a podcast?",
+  "checked_at": "2026-11-18T08:50:32+00:00",
+  "prompt": "How do I clip audio from a podcast?",
+  "location_setting": "user_location.country=US, tool_choice=required",
+  "model": "gpt-5-mini-2025-08-07"
+ },
+ "normalised": {
+  "location_setting": "user_location.country=US, tool_choice=required",
+  "model": "gpt-5-mini-2025-08-07",
+  "answer_text": "Good question — there are several ways depending on whether you’re clipping your own episode (you own the file) or clipping someone else’s (legal concerns), and whether you want an audio file or a social-media video (audiogram). A quick roadmap and concrete options:\n\nQuick checklist first\n- If it’s not your show, get permission or confirm fair-use applies — fair use is decided case-by-case (see U.S. Copyright Office guidance). ([copyright.gov](https://www.copyright.gov/fair-use/more-info.html?utm_source=openai))\n- Decide output: audio clip (MP3/M4A) or video/audiogram (MP4 with waveform + captions).\n- Choose a tool: podcast app (easy), desktop editor (precise), command line (fast/reproducible), or web/mobile audiogram services (social-ready).\n\nOptions and short how‑tos\n\n1) Use a podcast app that can share clips (fast; listener-friendly)\n- Example: Overcast (iOS) has a “Share Clip” tool that lets you pick up to ~1 minute, export audio or a video with the show art, and share/save. Open the episode → tap Share → Share Clip → trim → export. ([macrumors.com](https://www.macrumors.com/2019/04/29/OVERCAST-PODCAST-PLAYER-AUDIO-VIDEO-CLIP-SHARING/?utm_source=openai))\n\n2) Desktop (best for accuracy and quality) — Audacity (free)\n- Steps: import the episode file (File → Import), click-and-drag to select the range you want, use Trim (Edit → Remove Special → Trim) or Ctrl+T to keep selection, add fades if needed (Effect → Fade In/Fade Out), then Export Selected Audio → choose MP3/M4A/WAV. Audacity keeps trimmed audio recoverable if you need to undo. ([audacityteam.org](https://www.audacityteam.org/manual/getting-started/basic-audio-editing/?utm_source=openai))\n\n3) Command line (fast, good for batch) — ffmpeg\n- Simple example to extract 30 seconds starting at 1:23:\n  ffmpeg -ss 00:01:23 -t 00:00:30 -i input.mp3 -c copy output.mp3\n- You can change -ss (start) and -t (duration) or use -to to set an end time. This is fast and keeps original encoding if you use -c copy. ([coders-hub.com](https://www.coders-hub.com/tools/dev-utils/ffmpeg-cheatsheet?utm_source=openai))\n\n4) Mobile editing apps (recording/editing on phone/tablet)\n- iOS: Ferrite Recording Studio is popular for podcast-style edits (split, trim, fades, export). GarageBand can also trim and export regions. On iPhone, Voice Memos provides quick trim for short clips. ([apps.apple.com](https://apps.apple.com/us/app/ferrite-recording-studio/id1018780185?utm_source=openai))\n\n5) Make a social-ready audiogram/video (audiogram + captions)\n- Tools like Headliner let you upload or link your audio, trim the clip in their editor, add waveform, captions and aspect ratios for IG/TikTok/YouTube, then export an MP4. Good if you want a shareable visual clip. ([learn.headliner.app](https://learn.headliner.app/hc/en-us/articles/360003924753-How-to-Create-a-Manual-Audiogram?utm_source=openai))\n\nQuick practical tips (quality + distribution)\n- Pick a clip that works independently (people should understand it without the full episode).\n- Add short fade in/out to avoid pops; normalize loudness for consistent playback.\n- For social videos, add captions (many viewers watch muted).\n- If you don’t own the episode, getting explicit permission is safest; short length alone doesn’t guarantee fair use. ([copyright.gov](https://www.copyright.gov/fair-use/more-info.html?utm_source=openai))\n\nWhich method do you want step‑by‑step help with?\nTell me:\n- Do you own the audio file or is it someone else’s episode?\n- Which device or OS are you on (Windows, macOS, iPhone, Android)?\n- Do you want audio only or a video/audiogram for social?\n\nI’ll give exact, step‑by‑step instructions (and commands/screenshots if you want) for the tool you prefer.",
+  "citations": [
+   {
+    "url": "https://www.copyright.gov/fair-use/more-info.html?utm_source=openai",
+    "title": "More Information on Fair Use | U.S. Copyright Office",
+    "domain": "copyright.gov"
+   },
+   {
+    "url": "https://www.macrumors.com/2019/04/29/OVERCAST-PODCAST-PLAYER-AUDIO-VIDEO-CLIP-SHARING/?utm_source=openai",
+    "title": "Overcast Podcast Player Gains Audio and Video Clip-Sharing Feature",
+    "domain": "macrumors.com"
+   },
+   {
+    "url": "https://www.audacityteam.org/manual/getting-started/basic-audio-editing/?utm_source=openai",
+    "title": "Basic audio editing | Audacity Manual",
+    "domain": "audacityteam.org"
+   },
+   {
+    "url": "https://www.coders-hub.com/tools/dev-utils/ffmpeg-cheatsheet?utm_source=openai",
+    "title": "FFmpeg Cheatsheet — Command Examples for Video & Audio",
+    "domain": "coders-hub.com"
+   },
+   {
+    "url": "https://apps.apple.com/us/app/ferrite-recording-studio/id1018780185?utm_source=openai",
+    "title": "‎Ferrite Recording Studio App - App Store",
+    "domain": "apps.apple.com"
+   },
+   {
+    "url": "https://learn.headliner.app/hc/en-us/articles/360003924753-How-to-Create-a-Manual-Audiogram?utm_source=openai",
+    "title": "How to Create a Manual Audiogram – Headliner by SpareMin",
+    "domain": "learn.headliner.app"
+   }
+  ],
+  "web_search_used": true
+ },
+ "score": {
+  "mentioned": false,
+  "cited": false,
+  "google_position": null,
+  "first_mention_rank": null,
+  "competitors": [
+   "Headliner"
+  ],
+  "competitors_in_order": [
+   "Headliner"
+  ],
+  "competitor_domains": [
+   "Headliner"
+  ],
+  "cited_domains": [
+   "apps.apple.com",
+   "audacityteam.org",
+   "coders-hub.com",
+   "copyright.gov",
+   "learn.headliner.app",
+   "macrumors.com"
+  ],
+  "answer_box_present": false,
+  "answer_box_domain": null,
+  "aio_present": false,
+  "aio_source_domains": [],
+  "score": 0
+ },
+ "response": {
+  "id": "resp_02e94512354bf279006afd66d8e51087d08c47a412fd5c6316",
+  "object": "response",
+  "created_at": 1794991832,
+  "status": "completed",
+  "access_programs": null,
+  "background": false,
+  "billing": {
+   "payer": "developer"
+  },
+  "completed_at": 1794991875,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "image": {
+   "context_compression": "disabled"
+  },
+  "incomplete_details": null,
+  "input_transformations": [],
+  "instructions": null,
+  "max_output_tokens": null,
+  "max_tool_calls": null,
+  "model": "gpt-5-mini-2025-08-07",
+  "moderation": null,
+  "output": [
+   {
+    "id": "rs_02e94512354bf279006afd66da509887d0a100dfd8bc415ec3",
+    "type": "reasoning",
+    "content": [],
+    "encrypted_content": "gAAAAABq_WcHfV3C82IVMJaRxPbn5pMqnSpAambPu-PSLYoLNhbQz8BTaaAPSFiADMScjUTm5eqk8aZHulDicI6Db_80RumJS2x4GzHO15pbnQRmykFHg86FeNgMSdZBJdiay0mQNfjG2nHYAjmN4CgDmn839IK6KMp4zp-Xu8l0iwiPVGs03v_7nMoN_72jOH6rWW8dg22L4XvzVfLfezTdq2VvxnhZZERDnf3GG_M9SO1ZCi_EU3mJbIBkaNX6qXJQasm19GkyOxf6eeYqvcOwtVlb01r1Ra5I0CtLhA48XxvRuTquGqlDAvjXSq8wlH90t6nTdw0p8yP2G-RpIdTWj2sZ3YKopJqmgGdbeAoYI1TKxff8svhCpAqPmj_XdwHAN7Dno2ZJJmEHS2TgodCTzIW88q2FqbwMp86tPFr_WdC_S05jQ0UljJXsdxO5GIztZyOW_96ShebNecmVzEO7tSot-_7E4mfq-tqXCtuUwlICgoZnxgMUR21LXE0Ex16AqD1D_NK9sHeo8YyQmlepPLkyA7bFTarWlBJhttOlXr9YL7lMCQa88cxLWdmDF8oJOs63UqLe1q_1J88hAvN4V8Wj3NrfTC4D9MRQgsVprgZhhAJId3ULDClP0MF1EgMnxTrFx2SV4vYT-NhKxMu3PAl-R0sQZOCCVVb-q4gQT8FQxvIQf2EJBN9xsSpC9ZWZ26sD8RkAgB__Q1q9A2Ga6yPTYAkNnawJ1RdPAiOQTeEer5gh-f0Y_wOnl6Zmt-OQiWBdDe33heJc-89bYNCPfZ23zUkAGkWKTLHwOIR-D59pI0YzKm-xEk5_oOTFZ8GZ5v6Qt4iDUUZWy6UFMggGcLgIKejRhVStnbpEb3mWx5dOIg85Ec8YvDjIXDXHVrZB-ph6fOFt0QG0nq5P4RV2iaUaBIjxjf-hoVBxNi8MV9v0tjYzQ3HRrKm75TIYET-JbmNfFpjPOa_Pxq4TJVzGS5VCk8PSW476XQ4nNGg82TASfAEdOGMRcFxzdbpx2Qt5WT1MJ1d5Dda4wigm5BDGt5u_gnpLLU2Ua_XBnjIFbZTC2SHlGD6XHR1BJKcbRyes0ScxEj0PgfC11tHI7yIsCVbF7lGSRVLS6RPSe0uIhbQo1Z-udRJ5nGtUlu-75EAE3aAsEm-NmQ-cBwa9BbR7CYSfDmzVklKKV5P9fnOkmuJqkMCGsQEHAgvaVtUr1v0UJ8ptMTlcIFPQpOmYnfw2RTT9hbQcSANrne2fy1VroDoaI4Dmlwboexhn4emhrtQNk8JLQYobsLrMvzXVjk-z9rOKqPiYKEW4s2UZUq423TwbKi7PmAIbBBTXG1iO9dkKyguHdfOZLG_Wwb9x9kw5k-g9_7xogGQDTODnn0DNc_8_wchh4sVCFzzNFbtZ6iXw1uvPPjsIMUA1nvc_MyNUVaeRCek5rNkTR_LskmP6yOGHaqi-5KGu0Ec-0L19EA6q7kUnTfu-2cMVpzWLVN6vMZ-t2RPX6pQhT-ioYiqPOQj4Xdt3aaRG3pfr9VSbeI_wv7nZ3ThsgZlAT6Dq8dD2n143NGhstLWLk3m8JXQdSsqjisqOdnq6YEk9H5z8_YEt7IzxtWVnD1Vin2_VdxiPiLDAfmT8buukeBeRF38fqBsMnDDNMBOmOb0WwtVFF0QSsHKQ6N1Hd9sS7Gq4ZYERW80zwWHZWO8w35YoJKTHh3N_UdEeDvznnRTwmRIDiscF74-xCNqx4MU3OkC61JnbcoYa4OfeFr0k4c2xDx7XcFAAOEfVpepTdL3Zw21tGOKMRRhPY8FAttrEfHwG46fJFWzo44GoWA57yxJidzflxuCESuboFl1ruM10RbCuGfL8HHw0SDBjVTK0NgilZvZG6FyGy73VYxyyjn4elW5rLLdpJljQVQP25_HAya7irdQ9aQFBmNCT4Bj544qlXOGwHKcDCCeo9hF6-k08sgcJ2aXXu9Yaujrg8VkHAK2RGzPpHQ1Z98oOsZGg0dBdLz8VQwsZTVSaL-R35lhiCcE5VKNAp11CMxb7HLFwauTZ6-R4IqdB-RZ3BzShuRJnCZygjo3akaA_jIDpL2n_QlqzpO7wzCBxuMmY8zx4DbDouRSW_R4aMH0qY3dqUvITWgbEwuY_RGhMLSnU8nqUHwhEg1sF0K3WRGdrmeWhHqEZeifBZnYVw1R5_nrnWeMQyroXS6u1L3q-26BqRay-K4SjWYDHJzIUpqexho8eFNugZscjbydeObIHBiz98pJzrToMXbB6FGALX3Vr2ErksloROWUlr0MCNhN2dtugH_JTgmvlCSw89uwBGcNa20tlZYO4iBj-zD7w9Cje_W8VlgJeauhHqqgUU1iMW6xy6YwXndhW6t-TtxwB4WPBFPygsHYHrUZGfkUVRwU2XsWtpB75iCmuUK54dq3srSagSYGS5sXe4QI6YGyK4slVtXvkpCnDxIH6iwGTZ_ADwK44zwAdsxLGaDypgjN6V11-AN-xlexUhKSqOqyWgWrV_NVtZQ2yvPaCXnUSj1gO3BY8Pa4aAiWYEmrFGD1zDv33kiHqjYUV2FzzQLkLVY9Qs1z4OW9rinDvJJlUpf88z-X1jNyZS5HoRW7PvhiyBRvEY2JBQGx78O2oGm-rh2zuHVWL4Bvp23RiIWmZr_4ytwQ1vAYZZMOeHdIy0PwyswJxEjlPpNwYqRBcb7E_m85tdfHXC5WAS1iq6-0zaoPk9VTk1q2lUMvELgL5RC-3Yxbo2WCKzPn6iV_fu6hy27iV67x37JxUN2KXHnieKo-mHJZaAIdDDhDJaThIknHcquIe2e_Hfwqjm5ogGOpZsRaJNEnSNbtSEglhbfe8402nhzWnw7PyzwEFDrk_Pg8yUoDAePRr4uh4U8Sf3jIE1QwPbEXVXhyFKEEsMNhWhcwKK0q9s1fAFtxhVhMfKuTwSa_7vDRuFo4HtqxCfrSdShUEuecPyJIWrBQ9sQU3ysn--bhgVvhDlcckVyvR9tiPDa1GYBu0VQ7WhXwFAC9zAfWgjcd4Swg2JWHjbG4YqxuRnOFeXApJblQ3uMODhxvog1Jzcg7FBf2PjKM8RrZY7aT2BNjZoEd_QpZ4TyUAWbQZYt70fFa1Tq8Y57kjiaRe1YwowAf19_v8pxdsPMklO8KDOcQvhPTKc5TDRV4pWewIsGJvneKvmnctZ2VzzDwDUnzYkU4luIN8TgZzFQeHxQxdNfNXXadb2LVZ2hYC8WxV9nqKNqr50M6McziW7mSJJpnUZEiF3LfI3wdmbuyuU7dPoraXUd9iuB5QISjxnMM7sKeguRSW82O5ijnt4_mkSQU-C3SQhZ04kydruHDcQC1FAPu-FVAOe_4F5zpRokN_2HdvCUtnKgHs8qQkNJ1mEklPVpnvWH8kJ6rAcVMJWH3kJM6R92hQ9blI5EXmreWiZushpJxUVB_0As-lKtiQ9kwCFYkSXfsi76KwvG8QHnS7qmoJDAENHcANtZxT76IFYVHTqeFEsbBPesbaIaCiRkpCPHLUZ47LwnrhqwelWUcbYaZfAVH2PgQY6FxxbUKsjoS8ay4UwEOA8JkQ3NLcXb27Yg-UqIAXlrjfR4cIRw_yirRv8hmJB5-vIkWmBfui1GfcOk-arOOnVtrtjAhZMMlEnrEvYb3pUtC5i6Wwi70vvMM_QoNiUO8bk_hXzGtvPb6VZ-iEOwa8x-ot1jyNRwvjpzGp-uSmkpybJ66u0u0JqEdClNoo7FEoaBQ4eU6WptpeWKFq7R-GEubRNzsRRe3sX_pvE_-42t1wCYeExVhwEj107F272QG7u3k0NC4QSFhmciB_JaB_fhODg-nOld3bP7CcnF-1LTv3cAlEkKjdAjMkLY5n3rUsjAIriqmdvP3roJ3rbAYmcntfdHrpYGv9xVRekNOasEUp2MmJX8K8b2tgpIaVdCXNOx0ZwdLl6JTdpIZkXkVUrvBxmewKSUMAqU_mjfEw4cj6YAOIYtju3DtuS0Mpgo1UGbQYzzQmF0NXZqDNKrC8FLStJSISgEMRLg0qVsaAKUUoPRZJaF2dKsCSpFyX0vWlmB4-60qNOeeVb4wV6IVbkoO0oxhUAr8etA9vePewI6bjDMKtzKsnpbmTyW7LlintrENNm2iOjPN9uO9YPjj0tD5U0jTAxhxOZgDG78eLQDAP3mt9Yihh7nnpQXDDLtRYphCC8bwn_YcYQ_uk2QcLHij2g0fu8z1qF0cSeSWgWEL9Mi2n4YQXdZZzP8uwWtM4vraaLxMjdyNRve8cXd5WX8yghBSAItL1FiQpUnCwGPvFCueHOukD1EdvnzJ7SJ6KlVJxb_aPf5Rbsx-rVD01qHI1xkHqxjmG0zeX431AjeLSqEUZY7kf4yBcyq7gHWVewel60pJqzTjMQAiRC3A-pTfKHDv6hg6ywVQneaWFTAP2fkVpmttdl1_f4gC_b-1hOHZv19ik496h19Ixkm8FSplBjJsZov3lqIsjKUcQVEupsL9o1gQ-MHBnnvt70sPsF2bft3GzaBzpYcPfgXEXwvvfP0g9jF42sNuoxb6eXuC8lVm1L6wgnbLIRAIC4FEg9ZyZe12Xfkv6FVO9oI1NEel1EMoXBF52NLM-uWwexlsas1UqXvatmtDANF98SdILhJokCcRUooqhFBfqvC6kY4iFRPXTn_7LkyLFJbFQ3jRAKRxMTfg0L0sZ5Q5QxwjfszOnEvxJl6GbEcXkoLNFArW6qnZvb5SBHZebIRjrQIyzO8MIH0e-W1Tx49iGrvVF4AXmivL40DnJTe1lGClQCVVzHJjB85tYcTy-HeCqL7WkH-zf8nQOgPrPysZvQVLC1ieXQsVu-HG7QjS0S8G7x2CgJQmo1ggxPAXMqNMdwEr4h4Gb5wkVe6IvZ0m3XpMki-aSwas1AG_vVi0RKLnRAOXdAEBAnv_JMO_N-opcUR3mEbZqpDtz5TN9u8_r2f757tzPRZWoOX2UJPv5EO9MmKk33r1v0VoK0B1qrnL7PShOOhSo-5zn3XHEYzUjNkRRzIYtutAVhPNBFh2gzEIcQ0ulwV0zzY0s9Tit-VIVdWqO56n7hW8FBe1gWbQIkMDd6DB3rqom4L1GWy1Dn5kwDK0R9kgYACcraOTfHpTll7yqY7-kUHv6X3Vj58tou5mWhqiw320-Clx3XNeWeqSNJsLkOB0oiL9o54Izb2GoP9bqookHutyzBiIw-7zu41eRoQlXlO3sTzecl34msr4Sgzz6e62yT2DTgBOBY5LY55rtsnYQwgBi0A95jdhur6MAAGol9bQPv7mv39aIKhUQXO8oFzgFH7tqvRd8JrNpJYnx42abgvPhgqdroaKUZPZstwFsGHR5X8gTBYBBw92GcJaAjPOy3wbjbyYss0igEPKaK5PUgmEAznTcMgow8sKZeT69CtW6DGWqHaNlkg81m1yNLbypRFSIhGFnaUS5u1-3K7yA489BnjsxZiU_w-NYn50N9DUEAw3xci7x_s2pXDqK7afzRduBCST4-cOFd5zXeSLwvWGMc_izDVnYAlBpO3p_Fe9jM92vulqwJYWrD-q9gQ33dGVgwGpH2DGOFsB86B7sVOLAZUfxIAjPeEUDaUUoB9cp7xP6bqqEhm2MLZ8dtyEpxl2ViPBBYHhvLlCEYGXdzlqmMKCMXBG1j3g_gDJnV8seodI8nTlRpWeLIBucxy7Gk3CyTFKu9_9_AGzg2rniSBmYFPF_VFj_weoMeUkPCRfPAS0bsUzxgeJSK00a8I2zaf8MXjHem_tVmdylLR60qxYPIAo1ysSb575FN6oFEmlFF8xAq6LcCttiGY5DZPbjgAPOVZXrtJKpSFZus_n0obalfH4ipt8-CiumNThVkmDLlLrGtG9qsyMJWhwXyE4bwXwo_87bayHuF7CxRarq53wyJKDnIEUYM0fSJGd7-r3Khnrew9OySb9yFl6IqVkZVv_qXW_E0xa3DdlHnBljheLBw_LQHqI-e7vCha2nJnLwo5Pqt8283BwEAsCYqnCAIT941Uw7j9Jf0LtI1o2Vb9c0Z83RvhGIr77akVwoMnnKUw2_BpTl6xDGeIlAvu3h50ncJK2vIhYMhoc-tpRB-RRvrQLIGrcr_9mzfnIB1ZdxWNfrItva4_I4rQz1_GPNON1-Qj7TxiXQaE9S1Sj5M6sDzIKCM6I4Zs4Gn4hGkjdzTStilUzg7bbNvF88X-gPft3aYYfeoQ1uOtVLts9PSvCvwMKM8M5QU_Vw5x_5R8Kq4y3L6MrWv_hGfwZ_gP6PVckXZGhg_XQzg3syPrD_8uj-whTePgFc9anrZ7RvhcNFW1gGXgzmPn9FiZ6tAXAGPZFpTGOi3bdHn0PNVX2BWhDvmoORrvuMbMcrUfnNzKEhML_vig9ssCwWiKrSh5Dq3wVwXZ8Z2CbqvRDKvWstEEbVP5Lu-gdSM5lgDelFDcLpjlk7gvzJ9C4LbGdKWYRm62X1cC7wZ_oWfSxB5F-eS52TEBjZz4sBt_6XTo1rQ8l8ml30wBmRChuc6cRAgQEYI_ihPQxL7GstozTX4cB7E_Vmn2uI28gmS8ZTE0U7YzuGOBs_LfYXu6d4Yjjudg9eW_7ND1UuHIl20Q685sg5pfvRoOvg_vEx8b-xXJ4qZAsvCriW3vRhLVBXXJn9vsw=",
+    "summary": []
+   },
+   {
+    "id": "ws_02e94512354bf279006afd66df4e5c87d08ce042f5b5e7cbd5",
+    "type": "web_search_call",
+    "status": "completed",
+    "action": {
+     "type": "search",
+     "queries": [
+      "how to clip audio in Audacity trim export selection audacity manual",
+      "ffmpeg clip audio command example -ss -t trim audio",
+      "GarageBand trim audio region export Apple Support",
+      "Ferrite audio editor iOS split trim export ferrite.fm",
+      "Headliner create audiograms clip podcast headliner.app how to",
+      "U.S. Copyright Office fair use podcasts clipping guidance"
+     ],
+     "query": "how to clip audio in Audacity trim export selection audacity manual"
+    }
+   },
+   {
+    "id": "rs_02e94512354bf279006afd66e2047487d0b1707ac9a8410939",
+    "type": "reasoning",
+    "content": [],
+    "encrypted_content": "gAAAAABq_WcH01_loDG7LH4m1s51fZuEiVnXuF2S48Q163nYGlFi3xKyWfwFiumL7_JmBGdDgAj7tZdKZWZcrJj2wKSnhTHOBwI4ANvMKadO0Yn0Yfk_AgINDURYgBDncO8_A7uhhUSheJhZO9IWLWKTA0a_qE5zPzxLG5S3QDs73FAvGqIkU2BE4dAh-YXqlc1WvVAClmz-Dr6khI2Fman5h2oLyoaB4byj3pVBrq7LlpP6CbWam0SV3v484emIWm_BFwQ12HwHKDifdJxjJRddbYp5KaKdDzpeDbqauzLlqp2muNx5vnxxOpX6wXqop7MFU6xHw7J7B0cybvzNr5DbUFWEvKRmlxMTWQMwEwyLa88Tu0BJzxDfiU11WjEFC5BGXCNH8gsy8s8GJ0ZsSHusyFThm2lkpbHXhjQID-P9uz8h_SrEvFrD6TZILyJVh6cL2uyAxlloUsfbU0YIMOzGVoBcUlTPxtpoiDOUTRQl_1l7jDLpGbjSziLgZOXzQFz6Ubhb9yuwwTuTg3dBYVbDmePbEafpzdPRKh6LfdxWQAOWWKe6g9rEWK55KH-jHzHv8U8EvuzZkWmgrkSGaTScDFpb7fovhGAHxoq5vpyYopqj-Qo5E3y7mJjtRWIqB-8-EpR1rV3QTC6rSp7IvvkCPK-nQxu5lWiCXIXvoN_GQh3QLqZnNegEX0-n-hMbs_f_3TTS2ExQ9NrsNX5xAW7jWy5axF1Z0aydJstCayNcOwdEUVA5RZlBUYvjbpo3hWh52PtvuJBV6fZdVetWD2uSpq22JQNWtIQJJ3mHIW1eJw7W2N7qAuyE80dsrhIEMloYDQKRc17dnzAQK2IiUb620XtkBqmmsarDSOuYbWNtYsFRyr2rqOyavmPTmJ9eEwhwTjZCIxy1nDqIdubxwJeEuScAh4SGSa208_cRJZBtYn9QCUg07sbKaikELw5wgVgHlh4eo-kWqlfa_noEiNiQbvhpnCvsga_LeCEEAGd3lcCyLTP7eNMzvJ01awwF01W1QRDKIaCqunyHNB25YUklknlxg8V4qQktADsI3sjDiraL6dLp1rpRUFQfb2qrtWNLQoo1eIk3f7l5Zq0nazKf9Uko3va3AT7SeMcG-btAruLRrQ7WhMZplwJQAT0gTnU-zDeT6qJb_u8XzuEsNXNQXXGx8qEr7RbOw9b3InGdrtYGW-tLhq8Ex5NkFicaE4Z6dSZ2E1eMCxhq3zx1ENXhW5zkyL5EBUOeLjgccgN75eI968RvDJXjPHmodB4699KD5PdxcZEDh2iMU-B7CNu1vXkxAHkoyWY4z9QkU98vSB0yigtY1Tt3fh_nks-RZzWdERz6Q_rGcEUGKr81RgFC6P7aAOwVvV6oNko1Xy11zfBzASq-ps9hduQqbvK_0fxEKp1hwXryXc9v6r4-7AcmNs-TfAQ-brgp1T1WQvQ_P05KJGhQhgTU9OiKQ8cypVf_kYrDwAlvrQvqZEhbJlpTwz6JL2zh96S4qbqfejtNxV3C0QH6wK7SHYSI79xjjIuS-pi0M1QPbHjm5aO5Ldzix8BByRa-9qNl4vjh3cDRMNkalNn60E_psRqgC0R4wm0c5coY1s97vCWHH2RK5Bmoth2wykhcMBUhJBKDhbJ1IPl0WXcSyj9skN8rTWsFGEYgvctIeZtxN_g1twquHVMZzxPLQW8OR4YVbuLMw19GgJd9T_5KuOrsv5L_55Czc29sTdC8HOSibOo-gXeUmOLaXRHo9pvCYAFJ8v4hB1lJw8TS3FUsYTg834KHNHnypnyH1x4BrWxQekZWpf1UZf6oFr8qA9aIqrSJthFKJqHOCgSnxDzB_4WQywuguIX3BrIOmXq3kSKUVcE2_HHl-GxMuZF3e4sWqq_0mfoPvgRwPC6KMJrx2-KXcwWFlILP13jcPeFNn_gIO887Cnh3T00d7DK9G-0Vjbxj5Vg-7JFr4nTzaRd-kK5hjVz33RFZ9fZW3Mw8eVqGPm2q0l4B2vMVj-Ynrjr1bFLjAOYwp9k5yNTEcBVTxTkrHnskzOhG2RwvqBTXTtrUIlhgF8il11AQQiIheBk03xtxwoeDPlnWwS1_l8AwL7AymtqRnEESqSqLUmYJ--AY5RGl9HsSYWvkWAWlkTWCtK5Ot7NfEjjDfFfP0dNMUTmTwNHVn1o5Z-O1ZBWl1-3_sGZe6e-hVvvSA7baOqjEqe7IQiuDmINuirETV11c3xnbAgEooQm55-1QsID16Q7rM63OjQsytFPtghTtriDQCHr2BfC_px6jHXiQ8h0t-d2qP1akyuq0h9Tte5ERRLEs7W07-N2ZkU0T5cU0sahD6vpUIIhq2lQniCY5m3hugBWHCyAhUyg0_JBkP9GXJvwI_0NzGlieMz3kyiYxqibIfv0dyDDJ04XLcp1qun5fHWbpsEB9ZqFOogriuE0f6HzoefcYEh5gFKWEDmTD_mhvuxIDzXWP4fDyMy4rFwB5MXmopfL0BPNRZaP8R9EAOb39kXILurV7lhSyzSLUTL9_3p3mVSlWncqROq6NAiCISxDQ-arlBJF5uqUV2gz5_RmjdODD49SSm_0XZzLzENfuCZkWQmJqudIXqt-1hXiOtNYQyJcw4voqarn1he9Aemly8d4FYvJQNlrpux0K3e5JZ5upfoj5HEpo8nslvhxPPr1LUff8Yxem3cD50PeW5SdQLatqxWmvIXtkis2Yzcazkw==",
+    "summary": []
+   },
+   {
+    "id": "ws_02e94512354bf279006afd66e2dc0887d0af107843f74c94c6",
+    "type": "web_search_call",
+    "status": "completed",
+    "action": {
+     "type": "search",
+     "queries": [
+      "ffmpeg trim audio -ss -t example 'ffmpeg -ss 00:01:23 -t 00:00:30 -i input.mp3 -c copy output.mp3' ffmpeg.org",
+      "How to clip audio on iPhone Ferrite app split trim ferrite.fm tutorial"
+     ],
+     "query": "ffmpeg trim audio -ss -t example 'ffmpeg -ss 00:01:23 -t 00:00:30 -i input.mp3 -c copy output.mp3' ffmpeg.org"
+    }
+   },
+   {
+    "id": "rs_02e94512354bf279006afd66e5b0f087d0a2cde07f35bd8bbb",
+    "type": "reasoning",
+    "content": [],
+    "encrypted_content": "gAAAAABq_WcHXZkScBBGXt2kbmN9DrngD2hJly3yDFxJ9zRknYdNJzNV7cPCwba6ZaCeJxnDcwDoxTu-cW1nOjqTK7K4L1z8jfo0bbD-42aubv6CO9tCuqfBtJw-ctdJ1J0SgJxB95DMpr3cAFAGrvDvfZbt8oACFSkOMSP9N2pGDerCk7NUUvK10QhYT0g9i9AFv36Ufh_YTfQqeA49AKL5qGMVpwGw4SFACLvh8AZB6uqqWoNOXapZ6a9Voyuof9rOkeiZf6YjpfXwBV0qhhL6Y9yx0d5nSC1qr7QxQYnGK6Q34qMXKs16YTMQCGqtPFS1dlWZq-UHf2jKcR6KtREH0a0Zg_4vECsaf6UaPYfdZHEcoVxOdizhLNj34wZpFsMQ-9RgrGafHRhtCDTILwvDNxGls73ZeZgGywCdJ_vIuKeHT8Xk2HCWoDN9UJD2E3AbIi6jjqdmvoK1ntfQNMZpHEQ66KH9Yk6kD2p2-tJKjZycVKgoTQ0WPPaQUDVgBKSzn6j9BVL56-iBPVL2eNdFW0BEosRBIEPM5NrXkufMHGAQDxW2ir1NFdb6TuO1Kx3vfDA3Xpb9y7J2GwU2Y9vQCldh4u_BVvVS01cLJffY4xXV0Z6eKkpYPFR9WcBzHV9yNy-qCWM4tvrFk6aqf_TgWURXQfXVnB96__ibpCFDpqYrKjwcXSCfbS7O-ymUt7hxC9BoiOPVFsk3UvmqiBuLATdn30VakaZzFtVEZ-aeHx37I2X8b4HcyuQ2k74OG8BP2OANdEpOx_Wz1Yelm0pZveuYjgjqebAkUyqqi4iUExBUqIbTO7cRBNfpL16yvFKBbHp4hcq3_85WvzIUBe1eFXcVRIeDfVR1j5r7eqcpG5Q4Ski47bz99Pt67m3KqhRlv-erK-XZ5Rx5Z_uIHmXZa7S-DmfWHszLq4WY5EATS7CO1ECWyl1n_DfhRzm0p0c64pGCvRO1lpZJ6EJw5hf4a6UN0QGpNqrfB1FZCULPy3U7S1IdUViJOE05lNGoDziv978Y8ejEuXniuASx61I5g9_eRkzN4Nnb3f6EsHPoCTZFQuczpOtK_G8miZcf69umxz14NgtAMck3kyMCDWiog1MqXC3czMOngyFbjpYzsoVXaMuoxed_UIqPjP9teSFpbjk8JXScc10JLR97E87P-9CygyaFda_Qxa1yyk6c-Ye9smE_UJy_mtj631AJhGXiCxMYPADuEcIRGeEmj3SFIUYFF1lGY-qBAmqprMjXYnBbewYd5yNbBlfGuMSwllwFJqWp-V-mXmU2cGrqGUECg7xWgTZ7gm3xnvxU4l0d0-lABC8pVzwvwtEid4iwJ5-syRO-D7XQpOKTXX-F00EShsP0blr2VVfm0Cd6S-H6a2G9JY5QsPnk3B1rcLboNnSbweDebQve2fFn_Y4TmUD4gXQ3z_f_4tCcdwmjH4ynu7X2JypuB3oz1hQr-_VQ2GsIL-3zrJKaT91EuNp012Qb1wJi3gp-5Xg-XEM9m87BoXFuzOOShCKovHNFe5VauRGBxY0QvvDmNb1z-UrI4gO4DpeaFYWueOwE-YMGs67sKL8VdZhnhC3eJNva8Mni5S0gxZTgV-b5sJEMJ6aNnBTMRz380StK7Rk7vPEIruGz6JYLo2oXd-q5xa1nRo9uEdKAKo8ezSI85B7DmmmdLaJ09YifIwsQP6C5nAi-3BdNxtReeG7NnftLl6T83ZgGKViJewF7HihqTPizR3FRjGl0w3nUzROXuzrgmqlI8vMrOmDCT1pLpvMs33_ch2cWmxM3VaGPiFxssXWS_T_RawrxLWn19ydIH8SmQDbjY13NJGZa7Ou_rnN3RLiO29Uc-LH-HGVs0TYBbI_fn0u0dz0jXIHA1bl1VnaeqivVM9YdL62BvA0-4tBwhtKL-CVMTegPCzagm294AdIhcGQj_eMTIXff5jLJaiFG3sP2hUUNQl3b8CuYY1CpcTrQEalp46UIZysPoEHrOBg1xZYBYS0mOSPIrABaGW-U3cEIX1gsn4BRwMT8oP-f9S_W7pJJ_TTBmDAQOqFimtc1SlE8GfB0-Ay_04pPeYm_A_3IwwAC24rA5PTCa3q2DM4czYCiBWz5uUJFtJsTkBr8uDaMxHmE3l1ltqHFykE1-chpAjZTYeKCLnF7LPsCGijvflwEqgJS3BvoJx_4Wn2Po00kHJLOLeEX0iVZTVu7vTUmWNVzzM3QHH33tBjCZqgca-mhjHJAfQAQfyHKXLmFVZcYqA9Bc_c5LQPHAsNpr7jWKuLBodDLvPukfHT23Kz9oG2u1TTsZIxQ7KpW7Q260IvExUOden5UtBlk9jLrTDoJ2-E3RBtj-hc9RT0avDpv1L9wlnY4EQI7dJvqcL2hIDJ2O0aJcWxCVkeONP2u1dkx9QuTo5pl1NByOt29ZlDY0VkjQ5UlFl3YHbHHw3Q7dibZ9AwADoU6oR-VxVQDP1boUy3q9U9-lm103k6h2z8YzUhHMuBAcLvGHIWn3g8Z5J14Mvkvsjv7f3zvYFhSpi5givIogjqODkdYdrYPYOJ4NJov8UzJrEUw_0v0wXYo2itt5VyqbZWIqbmnrjHvquj-kK9qyG9t1ekgbILZuymWY6JwFrErKZosZoXHqzWu_OYQfTzIU16NJ6CqqdClxV0b7BIm7NGo7eeZQTtDFa0i-2j4FYZGOpSw88Wy0cHD0-cRiDpw3Gh05V5izw==",
+    "summary": []
+   },
+   {
+    "id": "ws_02e94512354bf279006afd66e6cf2087d0b953cc2a00833617",
+    "type": "web_search_call",
+    "status": "completed",
+    "action": {
+     "type": "search",
+     "queries": [
+      "Overcast share clip feature create clips from podcasts Overcast 'Share Clip' 'Overcast 2020' 'Marco Arment'",
+      "How to clip podcasts in Spotify or Apple Podcasts 'create clip' feature Apple Podcasts clips 'share clip' 'Apple Podcasts Clips'"
+     ],
+     "query": "Overcast share clip feature create clips from podcasts Overcast 'Share Clip' 'Overcast 2020' 'Marco Arment'"
+    }
+   },
+   {
+    "id": "rs_02e94512354bf279006afd66e8844087d0ba491eabda353782",
+    "type": "reasoning",
+    "content": [],
+    "encrypted_content": "gAAAAABq_WcHA9dWw7fIW8xiHuyxyy4bRG6Zro_5vgjOm727fh_Zd_w9x5tbRrpZrm5gPBYMjTVwPmP1LVIggb5Hk-zv8Uh-tszwaqObwW1jUJfZssUZodouGwJ_Sxm8iYkYn84xrBVh8tKkD4tcCY6ogv2WZBFg7NPYSYG4yU3gMjZCpEalnNF4VTDJwgfRl7diSyC8qhWwsAwJnByBcY_UZunAHz821V05vhhaBdP9kRQ_5fixFSx3r6pnVvBKQL90LSDz-18ToeiA7JwT0fRaOAvbbhWvm9oQr4goPYPS6GWTU6LF3qzE4rdSVZUEqoBYtVWbv_yRhBoWeeuPC9FB2nHRcKlEaU-XOi4bwm4UYSs3WtpkyrGf7MHwfoSN7epqRE_qeoa6DJhoHbpNpL7ysIUWJC1wls2bHy0Cjec5qN4TXLXDxO2nfRXlpe2nEXuvvo-mNe2xLXflqpR-Sz4NTU03UraMfy13zcxm7u90ffVdUqdhKQ9fOG0K_hbDtAS6dhFdP7O5CZTjyFa2nH9V3FP2UllBl_zhnDrUxsqCs0WuEoZKJs15Cs0bhpu2YduL3Xa4KM79fwkU_ORzu2cSbjwX5FDNpquEc7s6lSqyN42uthOFEqRm7N6h5XZVjK8GWxsUbKu6gVAACvoYOGRJbmcfmPvYVqkB_mw7z8GglxI6XIMUK9GUluWmwMz_O1XqB4uxjUlmOullpx8lfCrbMQDuhlmsA_S7LwjMhsNGsxWIOM2lLtO1xNAG98YRkGsZh3fiujS8UT1cDnQtiPOOFi3xGwvoVE_qwB3RRRC3m8Mwg_aek4GPVny8XBj07eWOlb3oNFP0KkPCIgF5bP56n4F8J2QhLCh1uvOu8gxI5iu9yun6hNPyY1YRrCUJtZx8FUozGWs00McnbXRMKd3tVRSFzVtNzJpiSMZ0TIkWvD7V4Au_tQeeaSohYRBdEYRrF-VF2AFbReaM_8OXUtCXKh9uMW7bW7T9vPal-_tXHprEV7mF0IKQOSkAVYiJ6-e0CDVDq3el8fHFATPsOW8No5f-xiDl8ggKX8SppG3k_3Nxqujuj9xD26cKZgChYqIIDVDxKCBwx4NTaxo5MKTsMj8TBL8wFgByeaiJiPpp4XDJckM8ynKtBFWWSdhNsvdkED2eIOMDUOnTdlxTjKvDwF7tEcbjilVrNydQUjq3PIHZEAwuYfrt-uhSsvDOiXPAJ-EXhaD-3-K_1vmMzeNNlFgsbr-PbyiXM8Mb_cACx0dt0i6xs0oTOvKBAASNYKu_BOX8KPoJ3RhuoKvgnulzCMUjsjjCszJ3VncGPa_ZZEFmNif5Yc7TtQa-3qQsPDGfkEnzjDYf3G8gAGI-XDaHkQ4Wl-t8O0Kw4gOlCi7b3-oCEZOaKGEK1VzWO5R2KiG4bXnT6NIjHQ9tDXESwQotO53r8P-IJTWWkKDztB7bGr_vuZHcUV-70Mrj_Tqvv1ZUfoz8m53_61GmKd1ti2fjJ5sPF-0GExDn7A5OfUURzZeeRa3V2KRBmZeCzkeG12RGZ8tS2tJuscyAw6RADDqt7kg3QU1Ogij7bBJyY0B4tIY98xF-NSTFtLhDexQiKr0udICZQrtmkqf-2CThwz3ZzS5203u3sbi7QWTmAwRyt3aD4GZCbgx2g51u62soqYj5q2Y9fGGEDgTILCLk8jiswxla8iagbpxPYYyf4joUQQnAJgn2nAGEB-_jhAXAa-lJUPDwjkt3AYSugn9Ue7Ub7tujmP0pjm4zkmAZKQikXfcETfenuzqFM2pyMpJbW3ejDVPdmc3u_oObwoGQVqt8G_u8pW0nXD4yKa-N2Cjz83y_mDGvj7LaHl8X0jTtXN3bN7SiEkvVbubCOmmFJNkozJ37_YLyfdDc0b-CQ0SoWNi9R3WKBSJHwb4-f8YSs2IcH8uIzOMifSb3Ccdr91TdVyprR0AWDf_U7hgXhKp9-CglqOshEXoJr9tgMva1mmHhgz_ysnKIvtYh96swQCLSQGjtLWW6uY-oFHlzhK_1H0KOGa3qjMiXGYmYJXCRZZRM0f0U6QFYH5dKzfgTju_l1UEDVrFyteyEV8gPs4fHwqJHf2fcKatCtwYJbHXkdImYahPqvSoD85y-S65iZboDRf3zBYkhFv0tIQwEoCPUn0d4LY22emI=",
+    "summary": []
+   },
+   {
+    "id": "ws_02e94512354bf279006afd66e8e2bc87d0bd5da344014ee906",
+    "type": "web_search_call",
+    "status": "completed",
+    "action": {
+     "type": "search",
+     "queries": [
+      "Overcast 'Share Clip' feature how to create clip from podcast Overcast help 'Share Clip' 'Overcast clips' Marco Arment",
+      "Apple Podcasts create clip share clip feature 'Share a Clip' 'Apple Podcasts 2022 feature' support.apple.com"
+     ],
+     "query": "Overcast 'Share Clip' feature how to create clip from podcast Overcast help 'Share Clip' 'Overcast clips' Marco Arment"
+    }
+   },
+   {
+    "id": "rs_02e94512354bf279006afd66ebcca887d085eb91ae275d4354",
+    "type": "reasoning",
+    "content": [],
+    "encrypted_content": "gAAAAABq_WcHlGbimKFDBVRtyfuI26KrMM8UBqoT2ZDSY0j3DT5YIOE_kRhRf72bdAZlK18SkeTj4voW0JyFq83MFK8eQJPKuL-a6qv4QYgh8ICkVVR5XJWHOxxF-iA0NDs8pU8JMSvmKHidcS6PTRoPy2xCf4TlNhuxOPIpUV-Op2IP5_mJzQvg3NzLS-vtMhOEtQVCm9n1l-rW_tnR4m8medRp5wAen6jofE4k-s8m__x1jW4PHyKxYnJ93MMU-lMpd6_pRdcXxbVjJwEdDUGa57LPTbWhlbTT1GsuRFNl2HTDw2uHAYsaJip1Aq4KowwcHbDxs7ngByBnIZivEgPh42NgQJ7RX221tXb5-hzrtadGm3eTLbVQMWHj9gDT-6BlUA7XWQJRezpR8nwmLQCQc6i_Or6MZwsePrZ7PhLVsn8QAsIEza2oXTB8Gl0B6bYLgMj4Lchw3WIrtBMDomE6hrGhKNif8rlaeJooinK84F1zOgIy7KG2fkcv3bWnu4yo8YNYU6l9Ak5TOfEGaSVkcjzMtkrH8UbV8XnyNCgUKNgsnLSr7HKgrwWeDUDDAW5R-2uFw5M_m0Ikuzqi4jZmfjrUCz_ILZRthAkLUCEZQxTSImy8FEcwT7y72Y9SMtgDY5FizLNAbsEDc9ko9hv3R-BOYQLsQj3uYPxQg5n1c4fLMnB_8ao3YQoxb_5vo-Wbldu4osQ0N9-n55IfDeTYHeonlp5FORC_MfBDMWtiZMKQIxAcMCf_boA_bJzVXP7tT2SNBg2-AfaCfatmot6w_KaZTcSskIA5dhKN3_41QYas8hFceADgmTXGjKqGD92ZWj7_cWa78bgMzd59wx42yLL-NGh7IiNH8NHAtdMrVzWFEFtkL1tdfmAD1ZMM6kKLKtA7nG2DlppCRR12AHTQVSVx_kamJjlQVC8DFf7eX8zkbbvuyifEW6QbDNzZ9LrwvuDqXYMdftiG6BTrlOmc_eEfJssKu2UMPBBaz1kbBXsSs8T9hth-r89rECdQOiPcVEzIRMPWEB9uYQTCACRkC_CFkOfzkSspMshOvQz_h6e6BN4tKFa2ximOW55_CPP6L1WrygCkWdBncqIDt8iT7YoDO-Yaj-EzPRRQz1BBkwNow6hKJv91gNC_5WzshQbaqyECt9cs0My53jdKusyW8Xf97fGkytW0v4s4OE-u4Ig_agHbgrSVDDpXDyYppk2q4oVNExUuxMcQJI_GlLi8KuiMkg8PhvKoeCiD04phajrCBueMoH4L767oQxY004i1NbDR-Xw_-ftATC6tycJ9ISioWbQgsFMmrmLTDcAXn8ZTPLsPfVvxFXZKjGYwt-qt2M5LYA_K6xtSDql10kRpRKkJl3bZNfC-fKPYXTYr5B_ib2NrjwJEPEBrRKAyXoZV7jAK7qxtAHmQjAM97OXC09ETeSscmvF0ML7gGIZ1-_pfMBACtu8czkl2AKqap9CtRCRBLe9KDlAqkXA5rkzoAuXJ4vsjxyNeSV0d11hW6ylAdXWy_W0lsjeFjJ3DCH0Fyfzv0ZtkD5Icl9xGzvnCWZE4U7pJCbWeFgVfXnpynuk0LCQZ31LFKFTcUCGq1rnZkyPRALCFwH_0aknfRImQBAfyM5AEEu61kXQLn96oH1DH21p1KmbYoUnraZkVWAtnfTJTq6rM1DWCiFWheXhJL2hrIvhqUFmmj1IQI122S3zLLmzpbSJ_9Qd9t0kNHIPnLvvdqzhc5hKQyh9djGlOYgktzHi4_SdflugztnFzNtz_mRbuI6EkghrTXT8Klx2S8FIhYwN_AcX1Ctua3xaho7Fy6TtdSg1XlGXOvzPkCz-YlPrmE0JQbxaaVgX8cmSmCP7U7udRKnsmIaa5o0ASBNoNbcinUsInht8xfsBZ5pgKcjPnT27JRC6oOU8JUFmegA_M-SQT28NcaLvO0WAMU1eC_3tIJePxTuT5TOCLTZAB1r4vV1nhdMkPUQAoOyHZssxL86hlBdm8HFItc-jM917k6goEyqZUjB5jnKUOF8Ete16beNzdSpw0S72a_4hRl6O-OwL7e9U8ZdXsNk7RSumisAuuIfQ9So7UzrqGrl_BCSQDerIu9u1E283Bawk7Hw0S9IRVBCxcnDXhOoUBG9WQ2FcZ-tUIM5jxuauApYNNp1J2wFxLzNnEB4PBbCJpFTSR8vGv5mbSMebLz7TLGC4vpXbQ0JtXziXQ0gyrnQzJnPQQP-pqXH6YR0Uc8fP5VEd_KtUbfY_b9sDjBehbnFa1AivjnOWC8TwmBAkSJtiMgWS9HiPAoRrTDjOihaukwewz6_F9r5Gb0dHKic21LPUdankKLYFYBNCI220834AHNIfIH20hEZ1HzRwm_yjOzBc63y-6YZ5W0jlpdeKv3IGdSKi0qnxrQSLb6RKoG39Hsj_u1aOZIRcAxar4yY34q9sRHr0LekCjcuqHpOi6J0oOQv2Ej-MEG2YNtEGEyfJt12drxeGbpKLjLIZuZppvIDFEbVMhNjlY_MAWVvfh4FCkuoHzsb9eKAAw-NAl2oijXfUvzkxSswudABex21GaowKZmqrYZ4X-KBLroLI71UTQ1A954HGcjJCTGw7sTIOkGIWB36KKaVRq2VlDwH6Sm8808f7D0RS9LxvKFbVZqIsSS7M9_p3oz385b_KvRrGOP_vmjpVh3-wrMsN7i6MGcyfdqr8GQqBqPwd4Be9xEQkRb_FdZL8DvLnnuqW4f4Dhu-B8ZMO4ls7fsKi9qQiI6qkl3CnqSNetwNOwIUAbznjGuPf78Poamqq9-3q85Ty9yBF5eJqGTLOcf6oAWj42eALdj_TdNmKuwpApljqkctI-4tyeiJA27xORkjX0AU5xGEsPLkoupYSD2PvLpP1EQCHP71CSC6yRQMzdw-W6anRCFp8x1gRahTmQDMiWVRNA6QWYtr2fxMw-4mPW_5ohYhCTrwpT9OMPwRyzwnCTxxNKsCh8abBBPg3V_kQ8JJUAJsRbImAii17-WDq4JChdwtP6dly5-7seYxX7ya5N3LauX8e3CVnloqmmvXqSY1KWbPFnC3k8Pan8cSSStWJ2BCtOV0ETMEGwSbCpFCX9h4tf-dmzYkfYs3rnLpJlRuT4aY7EFWhhOPm0uH9fMLsfwZKCZe9rn5iNEP2tPMPu3gPTPEJr-3tU2tnJICuxQbkudQK-5S3RrUPjJYD5ttc39Wjrjebiia6LYY6mVC82RlBJHB61sHPCItTfvrpEuomlC7wcgU-kqTMNhaHgkrx-B41lebJRxwlFEipQwpnUnSH4g054rOxrTusGo_jRmygjfleKUkcApGkiMtCcE_gD73FkDHR7L1-pVERqMsABTZeZRVj5W-r7UpTbtBSg0ZjGdjhtqT-lyZSgM8Cs_x7m39WaWEG1pLFq4xR2YB3Ps9SsS1BRUrbtYVey45xCP2apn_gQKqspitqtkP9F976vglKTBYBqhgp2mFcFdv_7x0EiJ-sAkQ56FutMK_w7HCZCEuNB2mkr0VAZ9wH3yWa1AymSVcmC6MJ0GdRseF3prZVO7mZrOKiVp28sJ9csLyvxWZamgf-9srXErXb3Wx6_26Gkm2qv2u7tA9psC2QoE8nLsKaNMEuhkzUh9jsoPWPgSVlcQZm5MdIftKGwy2I2el_CCtT9KrvC-Q0ziJnXyEeZVW4tUdomqJdvfvjo2eNq51fqX0YPRR_wcz7s0bumLUTQjzjay2gcRSTnNaoQ23T7VG0DTHAo76W3eQtH1OvWmt_i4jUZhSaOMvf2jy4nFNqWca95ivMA_fb6EPMsR_YPZW8MGPaPxOVU5vmMR13k2slmB7U=",
+    "summary": []
+   },
+   {
+    "id": "ws_02e94512354bf279006afd66edb53087d08ba3efb66729d7cc",
+    "type": "web_search_call",
+    "status": "completed",
+    "action": {
+     "type": "search",
+     "queries": [
+      "U.S. Copyright Office fair use guidance 'fair use' copyright.gov 'four factors'",
+      "copyright fair use podcast clipping guidance 'podcast clip' 'fair use' 'copyright'"
+     ],
+     "query": "U.S. Copyright Office fair use guidance 'fair use' copyright.gov 'four factors'"
+    }
+   },
+   {
+    "id": "rs_02e94512354bf279006afd66f096c487d0abacfb004ce5bd81",
+    "type": "reasoning",
+    "content": [],
+    "encrypted_content": "gAAAAABq_WcHxFURtG9aBWTzS01_jIM2dnBhxrTCc8ZiVPtsZ_F4xhp9SSAXZXEJ0p2LDjkwQ8Qt9KzxAxzgCp3LdiYERDRTdNHIXZktn3fqB8s8Q9jUqRbRfAhh2L_myFwXuBkb864c5UqTu0zcGTptg_93BGg6pN62a1pEAvtA26O7YWYgnN30WYlFp7uU1gQ76eQirrdYCY_tze1yOeEZIMn_xttLeAv2MvFq9g2Odq6zE7qg2-NoBwOrqfszfW1v_P9A6NcZjiUvRrGKhJLOKY_p6cdIwFz5vrYEM_u2RSVXT3n3zOgpf4tM7SmjUjz52d6SkBYeXaEwRVvWPxvb-KyshI2d67n_a8Px8Llmhiuaugy0BJ1mjGgbG7u857L9NR2XG38DahcAxFX9g6ltJShQ7LgmdSejOglVM8Co7JW87xNOIIHa2lHInyC3AYqiAf0l4671RB1BBl5RGhjepHIkHvRqdqRb5slFbjCkYPy9zZnY8MGTIYIBn8Owcw4Umaavc-dIXcVvBb8QtKN6k0NKvhzJ-d9i-qqncyf8_-eYWKXlZII9XKsqw1ju5QR7adWiH5732locZ4--wuYP4M7uIvl7LmU9A1mFucoKRiaVwX_pklU14eXvypIcNnTm6U2Pl1vFBi966K62JcATPZzsQ5PDW2WoIoaLwXY133a5TmIJSJUPz5kVXY_NUZuumU3CCCM7lPL2OwD8MOhUp4uf_H7O3_dyIkvNjoZ3smeWxAkKqimhup2qdQ036eEbFhnzHrzmm4cG1R7DkUtZRzRmkiZQpoaEVInRzarAggNdysdLM5Jc4JJN31YchCucI6sokDWcXYhlyY7J3ADnEOlQJm5nP37NBzqfarvwzwb4KhDvAY0uXKpVLCJg06nUXdpSP-QlvXeOKavrcvHtT1GMky9BJRGfhgDzqAnwTpQnd_AAN6YNi6ss43EcxcFHzOVHQnkBlNuFWtg-eSJPSMClmZTV_Q6WEwwEUFi5MK_HdKYsqYPuKoTySZhJw0hivkDFEvohkjIA1xiHon8wS9f_ReYR33-p9AzyuDf4ejNyOnihOcH9HmOWnZ3ZSDyVngsWZA8cDz0tZkC-Smnl7uC4XZzWBhOkEz7piScJj9SxAxwedWQTuY9XPNn2YsrDaLh01o5haerVxSH6b7EGLtztTh2YJ4_oEiswWBLcrijw25ibOiX4ktXki9c-ofuWkR_Kkl8aUfRGOy4rhjzWZTqidyWM3qSR3rhal-cRFMwrskDDQ6oK_mQFOvgTZnQfUZFNY8O6e2q3d8mzMDo00j3K9Sa6I2qDrID0TkVArUQFDoASQ3DODp6aASUHR89xIkd6qiAtN704Ef57owzrtuisf32XZRNqmzk1QpE2exh5FxSxlgHlYzQ1THlB8qNb4pAzMPdwgC6OobaPlcTIR0CMIZAC3VvtRdUHGbQaM74ejCODH6ZvfovnPGJHXshTPI0OQuj4zNl6D0O59kYMiTi2IkY919cj3xobDI3itUru7kfUW8fWePmTJG5eIYXzgJ87IfMVCKqqXZxvdOL1cE0VH14aGBx0ACXkVpLimONuryyJfqf0OPyYsJzId7DR1i6Gf1Td2wH_g-OqTEmeEn8PWvVMmtREK4-GW1Q0XoXAH2xes45j9ByOV2VvwJwo0MAPaAeYNu_uqaNSCtnaPymiyWS96E8ggydwfKzNV5ne3BiT5PzYOxmQu4q9cMaY3GQzCFBAEKetjFu1B2TjhRe9AO0yIjyckCgbEVWQUukEteYSHs-4aKD06G9vh0-kqiMuETUAm_MEsSNaBG5eFbXe3ajvYGuZWv3xVp2T331k2M-kqxS4YG-RlGuTAcFUOj1fkNYLSjjkGxBRYSgEPYgNjDc9qJOoPZpJegMBaa7wt_wTakzPg6oQdVQ8eIAB1c6ianJ12ug6bQtJD5-Ql3vtYARDLiRg6DVh9cqXaI7f-QM3h2iW1giFBnlkg2H0Glwc_rXBMlTqS05M6JvDMS3OQuryeZVuCd1dBjB71bpf2slAUpMkuZ3UBh6__wIraMxbvJBn4wV9STIriO0aj6DQH2o7Cpj6F8iXSy7-Meuuj8mOy9XMe97_jZkW9_RGpUEuL08aG9Fn7DGDngf9psbQJdc0aK5bywWopXw9diucXG0mK1wmItWc4jVJORChvkW-1N7VzuN0R-tabJv4I9zCWREpdN05DtUl2Lc-Zvc3lWpiaHd0ds_uA3zQH1Fm5UlOvsa57OblgK36naHyXop6s9PYQa-0Vr1gxiJGLEM8pQ5th9nLfsgWmOY_IoWA5zuq-nrH80EjKR70nmxfYknydg2elhChzE9DQVtj_uXGOjt35e48id91bNGBdoAD6c6gK17zcwwltGn4y35qjYoOdiG0cj1lC1MXnzufi1j-eT_ZZ1XhDv8fwZJ3-yGjiUE5nLIWfUm1rQlOy7g-rE0MakOOSvcs6d4xMLnod2xHA9VZdetQ4wpEUUIxv9eMtHJO5rgBMWS7YxC15u7dZVcfoW0ymOBBO8uwKEcURY7DMBUfQevCCM36_MX8I3Zkfnc7ZsPHZ6P2Ke7dtA7hiJ59FcDp_6UOgE3Vovum31GobOelFaJAuCng7q6N3sftOsN4qLSoMlvFOeT8pd5eQteyueySP-FanadxM4Rl8MBmBlKJalxpQwmtjPu9dofVlLG2MJew8Uc8cTt_GUU4_Z50BOe_NHj9T3Zs2sWgUDMuyKu0KQAfsovUHpJ23XrNAklqiON7tAs6BwenqXmjw7fFSkiwNePUXTKnH8g8AsJCkyf53BPFc35T29SfLWWHxIpBAYZniIIKMKUKcf7V-eTSvpw9NTvHZTT-6ZD4_TEKacW_BWBHoRhDeSsZPEW7ju0OI4grNvmvSQdtIxxV58rD2McTEwZ-X34QYbSIq4GTmzgXKeYufJ6iyxZBwBTKiTXwr4B0Msx92Sq75ba1VD-1k72QlUHaVNU8RXNRcmvXHFHB-npXqGNcdzTY0T4WbX9jXaT6FEFCxKYgkMAl0EZgimFbFxC-Y01MkWv4zDZmuDpEeH-mUlYzewjLnxo_5esRLfaNhvISrK7ke8pptmGSHR2NEkDXWtHBeDEYwF9ORbHNRhQoUlhw6m7m76wZlGGc6kPYu1b5MQsWaByT-lu8eJTY-BzVaamniXpEPiP2U69x1EWO-WN6l880BeNeS5tUm05DxUS_Cp_TJCsokJGcgW3ig9BJKMARtlAHxbL3fiT2EN465KrV4ZHIt16-MbmXARFzhKzgCnTQ61pTPKyLHCwSF7861gMqiLmS6JENV-W3iyZRO--ZBr6EI0lFxFoOGhWu7xI_mIh9OAYjI5vf1Wl3Tgu01crr6fPGl2k7cVwnfTCdQhMXoTKtoH5OT3Xl5e07EwOGeeaW0M25qIw5J0KJ4CvP2n-8DPgI8BaNDMIPNGdJjRqPaceFpTd6Cc0BLWRgphRuuDNh8jaOLSYK3VV-0w==",
+    "summary": []
+   },
+   {
+    "id": "ws_02e94512354bf279006afd66f16de087d08312c7b6e1e9c2b9",
+    "type": "web_search_call",
+    "status": "completed",
+    "action": {
+     "type": "search",
+     "queries": [
+      "ffmpeg documentation '-ss -t' seeking 'ffmpeg -ss -t -i' site:ffmpeg.org",
+      "ffmpeg wiki seeking 'seeking to exact frame' 'ffmpeg -ss usage' 'ffmpeg documentation -ss -to' site:trac.ffmpeg.org"
+     ],
+     "query": "ffmpeg documentation '-ss -t' seeking 'ffmpeg -ss -t -i' site:ffmpeg.org"
+    }
+   },
+   {
+    "id": "rs_02e94512354bf279006afd66f3099087d0a05ad1fa7d74cf43",
+    "type": "reasoning",
+    "content": [],
+    "encrypted_content": "gAAAAABq_WcHibRZVz32LUVx_aSn2B7NaFmWfx8CoSyimjkEmHB_vB3MIol6Pi11dRZAy2Vh4l1H_6d51TR-033C82fbBx9NfXHr9BbM9Tjo5rJo-wMgS2p4vDbQssL5M7HYDPu44Z8tySToHKIdRxA3LsTN7o2wtAEmQ4AYamt70GaYLlzqO660XWxfcER1HtLDayWERlaK9YhEcxG07gXSNHbFabw2E6NlhBdILaGKD9d8ZXJjjFAKtm0hBBfo7Cw4AYgBZiNx9_7qUCwvcuP00eEGWhLGlw46LB33S4mlHEeCepe-mdkbh6M9KbW3UseV6EVbsEwbP9haWdzZautuzDFjYi_qDp349rKDoAcoI_SvMOKlnL6Y8K5NesAi4flyYVCW1C0fi55rxbmIisKLSNHbfa1DlDBX05MfM4FzTjLoqkM7EFYBCm1Fi-xkltO4K6_3CNyZbOxuE7KGUuP41sjmIgks6sxGn51FfiBfUxWyR9FoYKVzuYokiNhC_0VUGvGgp78zcdKpXE49SqkE0Xy4M0BKpKbxPCV5ymr7Kd3xZE9mjKuR0whVAkiVC0daXm79n-6WufkubLSHG4uXydUMMp1WBnnQ1LOlrYjEwnBv0ky7To6lSAbB-naTzAEaNOy7RGPKQl0_gTZt03Gf05V2S9aPw4Cepy-HGWQ-AQ5adtW7FC3iK3bt5hO22dB3gjeplv7V4zRFqpBDslal0RV3PXvLUDAMjNc-EYwy9VdhVhZScPyVWS3JGMeDithNsuExmFXkAp5S5uakUJ4UKJ_iwvIIaxPY7sAnt_p4mc8GABJ8dNxYF8NdehZdISgh8EifFsIWJqeJwEo11aAtfKKTEIxOcgo_-w93F3Ki0uRIuoEsKr8JzPT0I83IE_qmfOpuuAZF12SP1TaZa0ScSloArExY0haMXH229rEPZQk1TuyKTXOYD5w-zPEsltUuTaw8Lje5gLSHnVLgjXeZPOImDr44Y2mH2iBm6xBxq47ZHPvJlVR37mk12KGVWvEHntN5kt2w_2c5vOoAI5cq0CpxDbZfDmd6TX3d0WwgSIJ2EB0SwizjqYG2slcPfoYwFSz9fyCtx9JRT0H9W_IRDFmfSxwPsN65JI3wmhnSD0gbC6kRHQEPNRQKZSsRZP0Uh-FrL03CKK6NphXSw81kHsmckwrUgRL_wNqdq-2R8fAWqmWudNcugYH5Qw65d9YgWOezjmdPw2DGrWWmgRrZhBCXJ98_zh-h9bm_q3-CZ2qbsxuj0qYj5RwWgflkqgjkbkOhzsronPDpJMRmvDyJyI3kbXuCsT3PEo9-Ud2AfLdqq-1Km3mRMGUfxs8N1fTy9MecB6rt1lUAGgb2x8HaEJlI_N1zMXtdAbRXG4HlVZUC8GJ2rUB3RBLo3oPw9UoU4iQn_rtCksmU05L1nTQO6qa6CMADhjD2AAb_iS_lHwYTkH5foweEXeZpMg_jzs_Jv9c5peWOdB--wl4-SnAoTFgf7wV1ifLV9-lc591k7FkbRYpwoSB9M6XuQhyGeZGf1VR8cQ2QXyQ5SjSjCtJuwGF3-3oY7c1vASWYJpWMNk3Us92lXdaOT8F4xdbn665-Jii2ccDuNN33PPcljMpzSSYBNuCrvP1qAGb6p4XeeO2tFq5zo_XdAeimRuAqWEl9UfTVAxrcSC4JYh_6Lns4V-WQokB4V1A0hURhMZXJrJs0CwvtwbB_luXZDQQR4UPc-2Yk-g9vuKQ9wZhpjB4QJEowx_Y70OXFgxkh9NbQtvsMv24o7SykW9cT50KGs3uXooJunrU_szfXX9Vrdf6h9GzNHEOMkDK2CZJEvsQZdqU5_TpF5yvdPI0EcTG8NW4nXxJqsfIpMJ2H1XYFuEKSaTO4zoRtnMpoCegg_7NMS6wn9Am7CDH9dlI1bGzK_TRNLRvBAyIhvmcgL2gy5Ie_W3KxAC4e9j8he-TN6xbBNUORuglNO1M-4T-UoyFObN05zxcEp0NCIEgoQKStnTqVMLTHVx2J36w_7toeDdYIT2C-9QxRYpEMBJXq0iuRU1gZ_Qqa1SLs6d8AnBjD3Al_3bdyLpPyGAopLTrzaAlhyO7q6zsWM4FUpW-TDLjEjbj6mL5s4BXNofv6_ZoKLrBI6n9GzYkY9pUvgDuq-sKMJjxbG8npDthnxHL_lDAZmwo0dZH7pzDVCiDCPrygt8Q-yIWdqyOVmndwsmsbqxrpI1dZIv9Ob5E7jHEHwxWGy1kfGUeVVuvBjV591teUlQdbpb27Ar1MCq_6td2aOtyYk6iRwshkz21sioBSZn6WbDPA46tatwGV4Pu65DfvKySTsoDh8zG5BelBwjz3CIr8JwaMNqMrKCvmpsY2hFFQqbwAgxESslNk7W1c8LQ-K4jxnjsrADcvoxyId4jA0pTy4FzZg1MJA8sVBGOe_b-g3oJlJncYrhGJROMTDwltEF4EWXuJxwYC_esPrKbGWL5HsVEsFqbZ5nwgTcHnZv35wRMBiyjMz891yGJwnECXhl8dEaf1nAtNPdSsCi7mQQ7aCiCpQ3nK5XvhM7YhJ62TRqWz8qQeg7hKmFdfO0CT4q3Hz5z5DSQKRX0pjFBmK8x1zcDpPi9ViEKckyL6Vu-suCjJn2FHY7TbvzALzQyBZlZPoSqWMD-CX3MzdhSJdBMr5FalXrniDQsc_s1SdYTZzBTeHgKJeFzGj-UZAB6v45_IMSRDoZQOJpt1HLTcU_lQxgdswT22IIdJjTLM3CvpPITjOrnQzQnC52Efc55Dj32KwKrkVEQmaX7kDr-5ZXrgxnwMf5tqJhq5CjbZVg0irKUeutsxh73zvFX0epj-Y39_SjJGO0ECxAJ6z9rSjPcoTgKE0YotnLGaXWwUMVpkDFzYgEw5FWmiLPOiuDK9ESeqmS7V50B-dKkB3-qp4xENHgsbt1aauLZXiEh7l8r3aQcLfnWaB0lFUYVWoqjsJg-7ZtlgfyvoEFxKbxW4-mgkTG1pdfgQAVjIV13iOnZ_Zsjzv5HL4GYw3vWXT42ydjxan3N9y2jm-nvwDVW-A4uJJTC8m2R3cRxa9IJYkKIYwDkbgc43PTkVwJA5h-sNyG1fel1Hi2xWi8XXmN9nji3f5NgFDsX86PAlJp8eA1IrajYnIX64R4XR31bjTioZAK9wDCOzzTGEtdvQQYO8MjtknVYNWudXqMmKnhIVhLY2CD4tCLENMNWUgZRmd9-iDZCou7g5_wX-yohGk8nZMKQW5vG55kWF0vyEtOESEW8TsvG6EDO9Ui2jYSUCm_oOZR_J-xSSIVDxpt4W0ilZUfXQdkETcl_XVXu-J_PnV4YxoifnBak6GVxJ9PhFeSYU_A09w0T9pT-1cp1tn6lcysC8btnOo7yMyI4bif2P_UaIOGAMSJjQNbS53lDw41apS6_N1sE2H6RJkHd1m3V-8M8Nd4smCnfayFH3HvEJP6D8K9JBIFPuwZKjjSO96tiUhVB3eTGQ3_T5r7XgZiipSQ8XS-L3QygrVV6A5rHTJ37MTKg4aEhg7lJH7ZOc86STnH0g33E5gK0tbkthygvOGgkrGcSrnf3LdLSx2B4ubwlC8OAFvCeK3DfDtGtkfxlDcwPnzxfDwqfQsixaJoHwqoMuWH8UxFhojsIgCM71WcFwzGO-ZkS8OHgYEqCeLRjS5cBv0QUwjXX6XSUJqCUNtmx8GdmJeX7Nx0fP6Vd2dzkAUjSKVWG_5lilgF3TCcaxNn4btnudNTKcjZfV7B4dAIqzuHWtkkCSCQofY9VBLFiMfHdUk4Uz1-ViQ9wfSKPd4G8uGAFYetnh4xUfsU6ENoFJMl5TyLd3XjSf9qnhXdZi3PHHUB8vUSpdWg-dN0G9vyUAc-ohg2aHroMFy_I542iDznfK5E4nmEFuiLXLSOAxNej3v7YWZICK9dGv5tRXeQwsmJQ4MiqYtINjSPrwbaunK1_yJN5tHhrVwo0HoXMUF6cgQ2H0YjpapBFqziaIHKkiFBz5zWg-AUnXOIcXiak3j2kVoQLYYNNpnweuaJaSIM-oxbFWUe-OelelNAh0olGKFqItoy0Xr56bJRKkYUArwCSo1VUF-2jRZjZTBgSW-SDGbQxStdPEsUNCNoaZuSZIcc54UfRx4w6MGH2erYluayPd8drSOlKHFQqW2CKpgQZtJt1CM1cbIjLT9f4YxC3cUCbSEM84n3sDkDIOEz18F_elNGnjuz8SZsh6UQ2Hb_w2_Z98YremR7yFGPrUrqQ2KtrkfOEGXzJBpkavD6R_FdmpD2DODfR6HceVass52j54a82-YDfslthMWuY9zRU0ZT8VOsVb_tViYeS1yUBNnFTP5vqHB-u6y2fDoRiJNoQKkVRrTXhrNESaBmZ09mq6vC8mt5CoKMvVK2ynxCXaEK0RxDSjIhpLFCniBqJqGirJnrvBXA99H-wtMTM6UhSfj095kYDoxEglEfq_2gW1WiPr1ggVMJEGgTwL4PqFmSgL4mTpSs23UmgXRig_t-4ZP3MEWWeX99WSr4Sty0KF6fKEdVJ1eHlP3QoxkFB1VechL4xMwhCUs-84eoeOh3o6k7O0p_PzjnyIYSB-jrRYOxItz9rqYPoQGvSqjILHR4fzA5sAgIGOWQsLJFF0ZmS-ut_BetVEah3CXrwGd2-N7AqWxV11FltWr_1JJFjuYRiADk63udOxMXGS8gZRqNAdblDEIGw0GpGPLHLGtm9CT0NWF9oqYnq-sEbA2ubKdH9yTHO1SSG3vt_XmazEzvZThMWSV8DZuIf0Zft0ILSOp4GobZQCPmaDLP3c3zvQn8IJ7igsGZ26a_5XLjnlcoRKDMQDvL0ePlLKkanRnR4BLA1J6KN7hs4-ShuzY54O87lX_uBo_NaMtR1BVEtZy_p0RFHgQjABvL6LZcDco_BG6JnEqxlcttDOihPw1_UwGi1Bd8Wdv0mU0yM3nASIf-h6tn8Z9HV5GAI5XyJHc8QVdxeSixvQG3LdlFeBGUpidUbeiP4v_mK4yVnNgKWAYh65EaWs4gjyebFOxr59ouSWGSCPNbDbAS1lxOJ-acIEHFjHt0obTcEgYxuR4L0TdszFTzvTnhM3UZOae5fVHhBuEyT_LW9jj6J3V3EIsmhApWPs-SiUkgd8Xm1Ey7CJYTo3ENrYzMupA2eEkBfcGV0PG0DY0RE1kaZKVKFxZAX2r6L6QcKBEO2M0GVXROZO2bgNNfbb0lcgpzCUMN5xJtC2MzaJSjCXV-2Gux52RkWVlYP1KIww0Jimghyfqk7XqX3X9fvsVPKBF7bZpqLK5BX3LdGuzlPjnYZr55qjXU9yR0he7ccvYzqB96fh_TO9SdLNSbMmYmcqYecxwnpDm1ZUU_M_N47-9c2g8CibYB1JqyPlOt8lzoAiDpTsLPhc99-bQ19McVG4mTztKEC26IHidj0E4UeBCPo742JZ8mrx-4qr_1IN6H6bTtnvCmiiMGOXQ9hKw0IAoLtIrWWNcAhK5xtOEjB9qAqUcfUOm03rcj8fbCjDo8mRw08u3bGyDWPRbL8QCGbhY-HNoVLdYT1ZDWk1W4kyHgks2mLO5w-gJ0zoMk-Eo0ZxFX1yQwaL6eFtnch95LNwce3izRiywcQaHC9YnYA_KvkCygmSZbpbYsQlDl7DGFwfW9-uJ0-yW-YrC1ZatRkrNFwM9N0-wwz0FZLYh6qtAe7enCMmCiJ8HaaqUjXYcAJTXc6eRPF7-rS0k_JJG7tEUmHCa3ST1aZqjVCABur8FI6lZiGrKgMXxLSgZhGJzzkvUqdY_3QuEspqCHmKngUW4a6TPZySWIVYDAiqsWk_KLUmfXpYSjiFq6hcP-oNg0m0pue-YhxzBSWJ2rpbQxKZdcmpbiNFqrrb6pqGybwxIMWpWeRBqxcvmW0qq09Z73ELQ5PDe33F1Tm9-drK_XRyfSxbP2ONLEk4hNK53JNe7pN6vuk3vTE1VFWk5KmRnJV1s9C3WMrFmgR5FUfE-AG290l2N_ThT2sn5mtBOI-JAefl6Rg728WeTVVwOBR6ywxI5ITf8xX_3Z1AtJscjYmimub6QiaedCZCtA_pM1w1i5R2pJRjpfQYgoRmbSRB1Yo3I6ECEt-8g0ZlSiJkHJezN9vDxi_F2UWgJKZf_Ji9yT6ZnFKrPUfsaxlon5aM0GUA-JASF7DTv0OUYNxZ5Asxq9uFtCovlX9IkeuaMXRjqhNAtjgQo7z5eSe4r6nIcIeDSZLUaLfyrCeGn5BT0S5F6wrVlxaBQ4MOxBcj8LA1x6OVfm1K6UA7CTU47xNOTl90drnCJrVNm4YoeN1QsVMdKDaMJtwV-YiFOGdSUilwMDkVGac6_MPhKbWePdYYDG-vKFwXAp4ejBNhIe2zkLJ51jyhuOvkOLxzumNjk6TtqVNU0Fm2t7TXbe335GAc5RgDZnamYWq3xjxcKO6G7J5rBpijJVlp7daR5WFqFPeKqgd76j72WRV9wkYgWkcxd6zvNAwKsd7vKaawWO9GZC6xmlQie3tM8WKcaMDVSfeZbxhPGmqPAr4iNmmX6u-ebx-HZS2_3CTVGaMCZbuwSYI4vcKSi2ZHJZji05lOeovr7XpVb6QDGqFClJO2JjuhX-l1pxpZbplUzjRmHSYmNzlRQPDCbq01-XdmAe840GJKFuttVlejo4hqxIxgkEnD-FzePVxuZHne0hl4_7EK50fXEMIeQEIMfMMYc796fCV0-1pDw_K6RPHx4wlnYt5wSGm-LJT9NLyuRWPkePndV9O6N1RaKHXJpFsaY6lF4r_mjYVt0gxZwpLU-Kwj425Xi71gDfx0By1RDMIue03vxsVbxsBiay0S5HCG5dNZCQW0biyoXeiPTbeeyBsoxIyDjnZJQlT2o_pgbTxiHLbJY1xeK94FP1eO7YJx__CKACJwiZ5I2hgfV4SQExt-ddC7MjOR4RoY-lx1Ox6jUHZugo7bSUBlmQBZBG90xk4pQDHjzBNQ1JVJCzG3fV2eA2GOoqFTWR1ayzU9UhgvdYfVwDTYSQ67H83dAykvcOuBmxSpgq4nZiMK-stxOD5FEiTu2mOir7wHVmlwaVWFyEyCA8iB98IshHfJhBecK4ulICX5m9L6Zr6KwhYzyUA3JqjnngZH-0xk7H2nOLEQWYjzFWrGvbNCaAlw5smbFv1c_4uACXaR5HWACHewpLTtCFtKuLBMjIvZqDWn4vOTA32yYJwsl4y5jj9egEfmozjJVz7bWTzQoaCAxWGOAzhjaY7di3e8pAogNYPk2dI0MhlhT6qI4WTr2z0Dag3E03Q3_dAL1FXI68AGVah4fwPZw6VHiV3dnkm-REXaWTZ6qlYukcwnlzMOqlQrZWtJm0wHYFuGwkaUueOz1u48h-CN0Tud3HMlBPSfVSe9f_Eer31PLXB8E7WBJaxYqH7rq34ch2vf_v7FKjTrZ8YbmV-MNJuHP5Tmg68yLNg9d6qVZZ3cXBzqt6ojHZMH3g4pEN3tCcu5VybsKWkTw3Zfe4eiOe2zfWMPgXN-CBXAcoZrbOY40DYQsepECxEaf28FXLNwUYyJXKrfmefwvB_QEkrxpdDdWXGUNyIxCtQauDI_WcxHKrc4ReeOLHHRu8hG2L_fCXoLFKRG6nFr1fB5rbOEjVqi553277gnPtWvYJDLRRX060rbWAJDJG2zjJxLHH3hCrbS9kQxm1QDOQnNUcyas2ZG_4N-sNF402pC2LZ_ZXs86SYe4lJLjUWE7_wYwJik7LZopWRoJ_z01ZcjhTfxStSo_NwmOy91EKowU4VNhJxsMgDLJRRtXE6g_75BgLBOEFsor4w1y5d26jWf1kgVfdOLQ1AhKxq0nuVw5O5EGi4O5Uh1iO-njdgBz_RQlYpXSVkoClBH5Ii5gY04G3vGb8J7uHCiha0NT-Xrc9Eh_C2gVku1CIMUAgCBniJwFJmgbBU9b354HZK_1oHhE3Bpr7Imxwnd0cLjnCv7aPQ_oYRVFUHRV6DHOb7uwhckcNKegndO4jH7kPIO3Y8t3napCOGLynasMDukpqKhgStoKFijfGVyo8i6_ka6KJ_hRrBwmOAtIGYAWMxIqE1qua2e9EbnHj_36DQSTmBfvQiAK9_Z7tKd9EDWEVf1igHULB9pernD3S4PhcHRoRRGMiroMndvQG-e_ybTWsmOPgr-VfclcPQlTk7kLxY3X9V4qUP72_i5MONkB7gVTwgti2bJMvxyCYJq1jpgRbaEryKfteF89T3LCFvkJuG1VO-dqZzIxQmE9hEwMrkxESAh_DyV1uFSfh2YaQeypcBwKRIARv0DawKtgF6pdw7DC3BEBhg1rNCKGMjvaj7nawzKRAjT-Y6qEQEmN9xb8XU60MEhHWg6q8mpp0bdqJoH6KmM284vI-q4fTk5V6Kxd-6RMQUxs5KzpQClh6f4s5VG807gIz9e7G1LsaeeTYNn6-6ixDL9MObmV2stXWh6i5ePQRDLFKNwwjDgAlJlZwqkyOXTtHTssepid9kCu3Ah26VlXd8udqexCtGB5hs2Lb5NtCErzOwPWpfqXXu0qPvWgll7H2dHj6V-miPFtSJ_eKzP88qXwuO8sPnKGOG5EJpvTsWCwwqZM-MNgoDeipzlJKmQA_mbYIfcSG-z-VyKQBXaf68qgkjOilqmsGzwl_-PvDB-j10vjwpZgxWtkuOGy__3qNBHbPg0nt6yZOx7OShax8pHpyBjQtbkhaInzKMM2JOPtaqxG9FCozmzfuI4KWpkn_Zvp98omDp439JuXB05yK6kdw2Gsw-S7e6TrVfHVrEHJkQGF5ZD6CS0FaDmpSzs5YSr4gXKCQCyi59WjU7ZTdCQwnf0L1cJP7bDoNkCsvaImRZC9Hx5BA20qyP0_m9Ixbrg8iZAltuqEriwDjSS9squEzrbreKGAXEnwVT-NXuUyRXsjRnWGtB3cWoNr260udFjJQXKqX3PYLgY2Qtx8k_OIhy6aR87-fG2B-QvFbP88cxrbQQ6YdTT34PCmsVrsS2kBljVxAmsZUX1qDEMiZeH-q8QMKk8V547KzGqyfFY2rJV4cqnjSOAejCeKK08DD0C665tu-mgYdiofCEnrE4uZgPhd0t7KIqgaVl9spr2WMkhJCKoC1nTf_qNwSexIB8_YRw8rZWHu_TOSBPCkXXmzfRDfIF2sdfkvc5vZtlbbGv7q3NAar7ouPg2gjZjIMpx77YdfR3OjCalXFmbzX6P_Avuqp2LGuTU4ojWnaWEoZakBskP-4gdZBXI5W-BKvHgq3FzmLB3lkYq_gYV0RsACWMoK3r2RL4Y7ptz-x7iUe7uM7T_i98KbtzCdwiiCWpAXdtpZryrbpW4gGyeJgS3BeyCHZcKH1Ba9FHVp1N43xqIE3BBkwwp3_AD77Qm5ONTYT5V8d2xtANAhWQ4z9tywSTQsMUsZPPKMiWEh2FUFuUxxJK13FS9mprMPKn_fw2QvS2invqLmRBYrvG3cKFwHtwIADhKM9O-Ktgzv8VGL4ikdAiw91dAFnNDrJC0sbnkHTqn0dD_X3D3dAt38Ku_lq7ZWMxZyxiCaRnAocwm8zxMeqETHEsge22TZFvcHn1FQfz8a_UpFZ5BKuFir-DFmQdHZzvJCvU1U3omtKvv29pIZdfoRMr-fKhbgZdT88eS-6dbE-7MgN5-08LHuIPwHIMqwPLiwOmn1aTtSlX6PLEClGOlqPDQl2mQk177tT_g6qM9VUI95aPOC0-Piz8XpbTQMgdMRe6G7fw1cxZI3PlLOfHCux_8vL5ZoSgO0cD2p4aijEEoSqNPWQqYwtrgjiSPbnhYIDvaGS_n2FzG3Swwy20Ic3Cmqr9_OUJGbPPp0p5GPGy-apHQGGTjKBjsSfHYl6T3wOK0RsKsF3oZYCIiifsy_4X0H5kFbyZ8ITphb-JaXwMtSfL6ULdegSH2ZmkGzje1zhPG3nVyNi15KIV6F1OXw_Q7vNUoHEetgb4Ls_WiRslnEg70TU7KLRcrgCaU2XtaYedJW394T0sXjZkWhJjgmOPm0WlZ6GtuSH6fyj-hX39k8TVwwfgPAoW7rVR4Hln4S_UEv9WzAQyXF1ArIkKeEo1ZK1WDVBVPlkBwbUI1xFhbbyCcMpHfv2OhVCD-d3x-kVYRcDWxChhElk_79JU7a9RbQX5sU_9cjdeV5UBQn1IVBBFV5pC4Ju5rXfN4jG7ApygRHp9MawCstRXP7MQfH1O446XdW0yj8TV2kn92_V_TxctQuXoD7yl9PMdqwkgmyeWfpGFNL2o9NPpkKE1ZKk7FFI8sNZ4BPQMJmThN7aacPEjjbvOAFguDzJBCA_uDdaL-Bp8yIFQHbQeChBdZ6yNK2p-IB9Suz83c0yqlK3hGu-ZourVbu4HmyrAJubX7rJLLDwj-d55kt2GEtCcmzDLIBoKlZ0AE08T8Ob16Tc1chvbPGilos_Dxp_T1-zWamB8jcX-7zMnjKSUyQqe-THhXImUSGcHiFMZ3x9pxRL22oUeBTsQ3exVwpSLDYDkcbLZ3MfTl2pREmfBUzR2aC1lEXDxHiWVAk-RGdQg_VZRBr49_OKkFaU9_LV9mUWbUxLCj-01wsC4dHKd3axmn6Dlj1Mj-MZZYtM6dFSxApQQtHZjFW_4_ujnfHXiq5Ru7JANfNYDOv-AH0ncw6ijizrWGrXOzZDRIk_ps1cLQAq3uR-6xV7utu96SBvekxac8SzHpNUWyR_89JMApa1Q4x6d4l9GjcBMt7iTUxZqXuwx4BRj28sIqX-Jrdwy-N9IbgU-JksPzTQBEXRnLhGtQ3ZJibVgdXSFW-WMsIX25ego5eyFCrUYnrT0rv4YJ0bap6RjAgTUEkGG_2G0whvrn7TZxQOhhdamM9S2et39LBEgbw9gGFHBbsV8q_maaw-itQO6N1tkzZHxhAdbmq_MFT2eS9eSesfjAwO8PiRwjn8oCDMBzco7c1dJXz4rIGKH3nZUK1vV_Z-ANSvKgW83WOoBj4rJvZGNf-ZQIo7ivqu5AeBeK1u42kF1Uoc1HQ0QtCQrb9PeLFEAfnIPWSK_Bd_5pGTWIapGB33JGgrLdigrkgKJZNyHG6hTImUluJisOWcIZmvFY9h4jc6bKE0fXXtxmBZrT4eUOhO00CVClNle6X0ffOUgo5i2nNjnsILsAfmldXaxWSrwffJzHwdvLkF0Vx6vp1C9piHYhCv4TvVQAeA5hi92PwGGuxOWG1GO_Zlto8Mlksm31HJx4eVS-aKQMlEPD1v7w4OSxXG0W_5HVYB0NtQ1gscLdq12rtjtCZxYh4maEg7UbCOGxb2-RsHDXdZ9HNVI9pszKYSAx_QsoDXVSQy7ynQqf51LFrfD3y4n1vEMgiXEwFZQ292PynJCCVizLV2PevMevRklUOR2hT-m-KgQ5EInRP1FABhKJin469Zd9pkTJg39q7INAUfFFfA4jkJd4gEbVec-GxIjkvbIi8HL-dpT_sE2YXLS9dMFxpBlRKmk-Y2cxsRRkbiT4Z_PalLUiuSWA6szGHwrheQ1OGpa0MZh-KXkk4KlZhN2ue5zrwt3y41W-sIK15uVLg-dK4OZIvHq1XJ_5E8MX_Jh2xdOaBwn4JOYT3l5oZiHGt0SzsA1MZcHTaLM0_kFCZ6Hr2MlfcQYBvqbfWVuW0kZiHTEOQUMeAIK_M0qp5lyfKJH4OrFWmYBLfE84Mtceqa0Mu4NLba0KiZlND_CrO-gd2_CeepHgiY5V7JR9KqesAGhkosMIWqQtUp1Ej9MJzuzl20XM3GIwYJP34od7sRm-k3XLQ2wr2I3nsuZ8hkzbnbmrhGpha0omvPzVZ4u_xMp2BT1eIKMtawKwh8EBZYNtigcAFLfhk2q2M5sr-QUh55oRT38G2fBOpSV07aaMH8nQbWwAxr1VECb28rBC0KCc3e7hyFcsQ2ioVAC1wGSKxbeNmiEcMutLKdsQ9ys7J8agxK8IBLf7oTzI9Fq7LoseWXDaaKX9NcTZkrFAEAAyclJx9zEzDtfIZ_g7ZpSQYH2f9RezgsxIBWKvtKDwsYFHszJUd-Kg_o41ijAtdx5yc-dM4QjjSr2xLI2aivpZyySjHXBA1F9PUrDeQ54KTV7FwX-Z--OCcSlTfzBaEmJ8Wt_bGA3YVHO2EocO1nIM3L5t5inxTxU3AYW0HBUkURR36BXZlLTNPWc5uNjoobN-Hd4_FpXvm3l-EgpZyrH_Pd0C-FYhbtwcHA_6aEWcr2L3qWFlPx5Khpgq6j50MB-DIqcb5_fby7a1PFP-D3xQriBmVvKhEIf74nw_5PHEV9ZcQOIFrDgyQArAiBl308ttNiIEBESJArumCWW16qmoLwix9bbNV888qU5HlJCCCGowxSJwXMX7hfgVYoBpvnCsEfxEklK-3p5QtnMRQoolAD7SgSaTaViT5AkcxL7is_FsHMQKsOS853MUKVwRXqo-AkC4ngrRQGPGsOI_2RJcal6YN_nmc80j5wTYH7UJKc1vyh6vmdsFcTpDz6LnpxozD8QT71aQXe0uuYnbl1OqGdlco0OgiJJbqNkL4-1nL9OliJMqvC2ZAF1xy1zzaKLHUZHj6TdNbbfqfGV_COdw7NJNVjbbsPI2j9EftW32MLLC0kcNi87fyMKxPyr5sk6qXv8oQxnu87--2IOpeB5-vDArSt--G8t8lyx4-DBLXR1j1nhffK467BtX0YAvJ2iJffUloNYVc93tQ521Dpa3_67AtZ2d50L2U95pNnVgMY5fmnIFrvUXipVuwJGIjqMlXgtBRODh_Dt1Mihv3isemxHg_Fgam-p0yRev-RV-0-DQTYdA2ERo9mz3ptfEqVwFQnvK-NEhqHQ-CJAGL-vX1aCLW8TORZ35Ni6sJZJPHTbpN_8v2HJGEagnD0X7UW4ofkvMBDvsm5j_FwC9pAQTwuRR5LOb4NWn8yqq9XZg0iN96Edf5BTirJcCgxMTNl1Y2NSA3A1SLKw2viaH5U_OQWNwGLl7hyWZrNnWGKpbcBB2cO0xO7u6sdWoxvm2n1Y1iq0IQACfcOdvQcm51lZuvUFvYYnEEZKMTNQjt2iwajsSM746FE1XZc24awVtRbFv1AJDIJ0REE9Z-BJ-HG0qWceYWlB3aIXoNmNSS2uuS0FAfpM5kI9YZQMWiJK-8gjs-mJ8eoId1z9_CX26oHRN4t2M9Sq0PnNcB7D_6gIaocQuFe4aPfKxJ_qrndx4RMRGejU3Jr9du1npuvR0jzJPweydnqVwig6Btvbqhadghbvb-WED09Id8vkcxUxJOTnueuqreJeO2LhVZgxcKzdJiOVmM5da0ixhnsDDLYb-8j1q6JwlS_ljK_sbSqmrbecGwgwtnp-xX7z7CC4AtQwgxY9hncSW4631pliGRP-T2QVf91gBBfvvCG1ZpfhCnJL6i-sRBEjmQdZ-x3z1NDCWhlCefjYjD1-5iQ62L4TCUstB2YWWRK-gy87kANYJXZvMSXYgkrTZ2qYw-gTIpHPOzHT6cPOwEpmiZ5cP_CDvMvtO6zFFl7xAfqVp1qrAeCLOVN1dWCY0NJznZmwysbfam_aMh_jzusysNFMHBHHL2CzIgPvu0zxZQDaGlcYkqS1HUpIz5tgx0hz1GAcxT2sYJS_p_46PCF2sOl6N5oNTWjpTSpvWB3FYcQ8pLfBVQ25xCNsaaiCgFDms2mlN179AJvsUMYA0YorpA7An1A==",
+    "summary": []
+   },
+   {
+    "id": "msg_02e94512354bf279006afd66fa78a887d0b516a3714c7b1420",
+    "type": "message",
+    "status": "completed",
+    "content": [
+     {
+      "type": "output_text",
+      "annotations": [
+       {
+        "type": "url_citation",
+        "end_index": 517,
+        "start_index": 431,
+        "title": "More Information on Fair Use | U.S. Copyright Office",
+        "url": "https://www.copyright.gov/fair-use/more-info.html?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 1176,
+        "start_index": 1053,
+        "title": "Overcast Podcast Player Gains Audio and Video Clip-Sharing Feature",
+        "url": "https://www.macrumors.com/2019/04/29/OVERCAST-PODCAST-PLAYER-AUDIO-VIDEO-CLIP-SHARING/?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 1675,
+        "start_index": 1563,
+        "title": "Basic audio editing | Audacity Manual",
+        "url": "https://www.audacityteam.org/manual/getting-started/basic-audio-editing/?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 2085,
+        "start_index": 1987,
+        "title": "FFmpeg Cheatsheet — Command Examples for Video & Audio",
+        "url": "https://www.coders-hub.com/tools/dev-utils/ffmpeg-cheatsheet?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 2453,
+        "start_index": 2348,
+        "title": "‎Ferrite Recording Studio App - App Store",
+        "url": "https://apps.apple.com/us/app/ferrite-recording-studio/id1018780185?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 2866,
+        "start_index": 2732,
+        "title": "How to Create a Manual Audiogram – Headliner by SpareMin",
+        "url": "https://learn.headliner.app/hc/en-us/articles/360003924753-How-to-Create-a-Manual-Audiogram?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 3358,
+        "start_index": 3272,
+        "title": "More Information on Fair Use | U.S. Copyright Office",
+        "url": "https://www.copyright.gov/fair-use/more-info.html?utm_source=openai"
+       }
+      ],
+      "logprobs": [],
+      "text": "Good question — there are several ways depending on whether you’re clipping your own episode (you own the file) or clipping someone else’s (legal concerns), and whether you want an audio file or a social-media video (audiogram). A quick roadmap and concrete options:\n\nQuick checklist first\n- If it’s not your show, get permission or confirm fair-use applies — fair use is decided case-by-case (see U.S. Copyright Office guidance). ([copyright.gov](https://www.copyright.gov/fair-use/more-info.html?utm_source=openai))\n- Decide output: audio clip (MP3/M4A) or video/audiogram (MP4 with waveform + captions).\n- Choose a tool: podcast app (easy), desktop editor (precise), command line (fast/reproducible), or web/mobile audiogram services (social-ready).\n\nOptions and short how‑tos\n\n1) Use a podcast app that can share clips (fast; listener-friendly)\n- Example: Overcast (iOS) has a “Share Clip” tool that lets you pick up to ~1 minute, export audio or a video with the show art, and share/save. Open the episode → tap Share → Share Clip → trim → export. ([macrumors.com](https://www.macrumors.com/2019/04/29/OVERCAST-PODCAST-PLAYER-AUDIO-VIDEO-CLIP-SHARING/?utm_source=openai))\n\n2) Desktop (best for accuracy and quality) — Audacity (free)\n- Steps: import the episode file (File → Import), click-and-drag to select the range you want, use Trim (Edit → Remove Special → Trim) or Ctrl+T to keep selection, add fades if needed (Effect → Fade In/Fade Out), then Export Selected Audio → choose MP3/M4A/WAV. Audacity keeps trimmed audio recoverable if you need to undo. ([audacityteam.org](https://www.audacityteam.org/manual/getting-started/basic-audio-editing/?utm_source=openai))\n\n3) Command line (fast, good for batch) — ffmpeg\n- Simple example to extract 30 seconds starting at 1:23:\n  ffmpeg -ss 00:01:23 -t 00:00:30 -i input.mp3 -c copy output.mp3\n- You can change -ss (start) and -t (duration) or use -to to set an end time. This is fast and keeps original encoding if you use -c copy. ([coders-hub.com](https://www.coders-hub.com/tools/dev-utils/ffmpeg-cheatsheet?utm_source=openai))\n\n4) Mobile editing apps (recording/editing on phone/tablet)\n- iOS: Ferrite Recording Studio is popular for podcast-style edits (split, trim, fades, export). GarageBand can also trim and export regions. On iPhone, Voice Memos provides quick trim for short clips. ([apps.apple.com](https://apps.apple.com/us/app/ferrite-recording-studio/id1018780185?utm_source=openai))\n\n5) Make a social-ready audiogram/video (audiogram + captions)\n- Tools like Headliner let you upload or link your audio, trim the clip in their editor, add waveform, captions and aspect ratios for IG/TikTok/YouTube, then export an MP4. Good if you want a shareable visual clip. ([learn.headliner.app](https://learn.headliner.app/hc/en-us/articles/360003924753-How-to-Create-a-Manual-Audiogram?utm_source=openai))\n\nQuick practical tips (quality + distribution)\n- Pick a clip that works independently (people should understand it without the full episode).\n- Add short fade in/out to avoid pops; normalize loudness for consistent playback.\n- For social videos, add captions (many viewers watch muted).\n- If you don’t own the episode, getting explicit permission is safest; short length alone doesn’t guarantee fair use. ([copyright.gov](https://www.copyright.gov/fair-use/more-info.html?utm_source=openai))\n\nWhich method do you want step‑by‑step help with?\nTell me:\n- Do you own the audio file or is it someone else’s episode?\n- Which device or OS are you on (Windows, macOS, iPhone, Android)?\n- Do you want audio only or a video/audiogram for social?\n\nI’ll give exact, step‑by‑step instructions (and commands/screenshots if you want) for the tool you prefer."
+     }
+    ],
+    "role": "assistant"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "in_memory",
+  "reasoning": {
+   "context": "current_turn",
+   "effort": "medium",
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "store": true,
+  "temperature": 1.0,
+  "text": {
+   "format": {
+    "type": "text"
+   },
+   "verbosity": "medium"
+  },
+  "tool_choice": "required",
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "total_tokens": 0
+   },
+   "web_search": {
+    "num_requests": 6
+   }
+  },
+  "tools": [
+   {
+    "type": "web_search",
+    "return_token_budget": "default",
+    "search_content_types": [
+     "text"
+    ],
+    "search_context_size": "medium",
+    "user_location": {
+     "type": "approximate",
+     "city": null,
+     "country": "US",
+     "region": null,
+     "timezone": null
+    }
+   }
+  ],
+  "top_logprobs": 0,
+  "top_p": 1.0,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 26753,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    },
+    "cached_tokens": 3456
+   },
+   "output_tokens": 3113,
+   "output_tokens_details": {
+    "reasoning_tokens": 2048
+   },
+   "total_tokens": 29866
+  },
+  "user": null,
+  "metadata": {}
+ }
+}

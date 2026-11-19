@@ -1,0 +1,73 @@
+{
+ "meta": {
+  "run_id": "day1",
+  "question_id": "q039",
+  "engine": "groq",
+  "market": "us",
+  "question": "How to add subtitles manually?",
+  "checked_at": "2026-11-18T09:38:39+00:00",
+  "prompt": "How to add subtitles manually?",
+  "location_setting": "none (no web access; model knowledge only; max_tokens=800)",
+  "model": "qwen/qwen3.8-27b"
+ },
+ "normalised": {
+  "location_setting": "none (no web access; model knowledge only; max_tokens=800)",
+  "model": "qwen/qwen3.8-27b",
+  "answer_text": "The method for adding subtitles manually depends entirely on **what software or platform** you are using. Below are the most common scenarios:\n\n### 1. Adding Subtitles to a Video File (e.g., MP4, MKV, AVI)\nThis is usually done by creating a separate subtitle file and associating it with the video.\n\n#### Step 1: Create a Subtitle File\nYou need to create a text file in a standard subtitle format. The most common is **SRT** (SubRip Subtitle).\n- Open a plain text editor (like Notepad, TextEdit, or VS Code).\n- Write your subtitles in this format:\n  ```\n  1\n  00:00:01,000 --> 00:00:04,000\n  Hello, world!\n\n  2\n  00:00:05,000 --> 00:00:08,000\n  This is a manual subtitle.\n  ```\n  - `1`, `2`, `...` = Subtitle numbers\n  - `-->` = Start time `-->` End time (24-hour format with milliseconds)\n  - Text = The actual subtitle line\n- Save the file as **subtitles.srt** (extension must be `.srt`).\n\n#### Step 2: Play the Video with Subtitles\n- **If playing locally:**\n  - Place the `.srt` file in the **same folder** as your video file.\n  - Give the subtitle file the **same name** as the video (e.g., `movie.mp4` and `movie.srt`).\n  - Most players (VLC, MPV, PotPlayer) will auto-load it.\n  - Or, during playback, go to **Subtitles → Load Subtitle File** in your player.\n- **Burn-in (Hardcode) Subtitles:** If you want the subtitles to be permanently part of the video (can’t be turned off), use a tool like:\n  - **HandBrake**: Advanced → Subtitles → Burn In.\n  - **Adobe Premiere Pro**: Edit → Subtitles → Burn In.\n  - **ffmpeg** (command line):\n    ```bash\n    ffmpeg -i input.mp4 -vf subtitles=subtitles.srt -c:a copy output.mp4\n    ```\n\n---\n\n### 2. Adding Subtitles to YouTube\nYou can upload a SRT/VTT file or type manually in YouTube Studio.\n\n1. Go to **YouTube Studio** → **Content** → Select your video.\n2. Click **Subtitles** on the left menu.\n3. Click **Add language** → **Upload file** (for SRT/VTT) or **Manual** (to type).\n4. If manual:\n   - Click **Clock icon** to set start/end times.\n   - Type the subtitle text.\n   - Repeat for each line.\n5. Click **Publish**.\n\n---\n\n### 3. Adding Subtitles in Adobe Premiere Pro\n1. Go to **Window → Text**.\n2. Select the **Text Tool** (`T`).\n3. Click on the video clip in the timeline where you want the subtitle.\n4. Type your text in the source monitor.\n5. Adjust the duration by dragging the clip in the timeline.\n6. Create a new text layer for each line.\n\n> 💡 **Pro Tip**: Use **Speech-to-Text** in Premiere (Sequence → Auto-Generate Captions) as a base, then edit manually for accuracy.\n\n---\n\n### 4. Adding Subtitles in Final Cut Pro\n1. Go to **Audio → Create Subtitles from Speech** (if generating)",
+  "citations": [],
+  "web_search_used": false,
+  "truncated": true
+ },
+ "score": {
+  "mentioned": false,
+  "cited": false,
+  "google_position": null,
+  "first_mention_rank": null,
+  "competitors": [
+   "Adobe Premiere"
+  ],
+  "competitors_in_order": [
+   "Adobe Premiere"
+  ],
+  "competitor_domains": [],
+  "cited_domains": [],
+  "answer_box_present": false,
+  "answer_box_domain": null,
+  "aio_present": false,
+  "aio_source_domains": [],
+  "score": 0
+ },
+ "response": {
+  "id": "chatcmpl-cafebc48-f88b-4c95-82cc-ce4421c49fb8",
+  "object": "chat.completion",
+  "created": 1794994722,
+  "model": "qwen/qwen3.8-27b",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "The method for adding subtitles manually depends entirely on **what software or platform** you are using. Below are the most common scenarios:\n\n### 1. Adding Subtitles to a Video File (e.g., MP4, MKV, AVI)\nThis is usually done by creating a separate subtitle file and associating it with the video.\n\n#### Step 1: Create a Subtitle File\nYou need to create a text file in a standard subtitle format. The most common is **SRT** (SubRip Subtitle).\n- Open a plain text editor (like Notepad, TextEdit, or VS Code).\n- Write your subtitles in this format:\n  ```\n  1\n  00:00:01,000 --> 00:00:04,000\n  Hello, world!\n\n  2\n  00:00:05,000 --> 00:00:08,000\n  This is a manual subtitle.\n  ```\n  - `1`, `2`, `...` = Subtitle numbers\n  - `-->` = Start time `-->` End time (24-hour format with milliseconds)\n  - Text = The actual subtitle line\n- Save the file as **subtitles.srt** (extension must be `.srt`).\n\n#### Step 2: Play the Video with Subtitles\n- **If playing locally:**\n  - Place the `.srt` file in the **same folder** as your video file.\n  - Give the subtitle file the **same name** as the video (e.g., `movie.mp4` and `movie.srt`).\n  - Most players (VLC, MPV, PotPlayer) will auto-load it.\n  - Or, during playback, go to **Subtitles → Load Subtitle File** in your player.\n- **Burn-in (Hardcode) Subtitles:** If you want the subtitles to be permanently part of the video (can’t be turned off), use a tool like:\n  - **HandBrake**: Advanced → Subtitles → Burn In.\n  - **Adobe Premiere Pro**: Edit → Subtitles → Burn In.\n  - **ffmpeg** (command line):\n    ```bash\n    ffmpeg -i input.mp4 -vf subtitles=subtitles.srt -c:a copy output.mp4\n    ```\n\n---\n\n### 2. Adding Subtitles to YouTube\nYou can upload a SRT/VTT file or type manually in YouTube Studio.\n\n1. Go to **YouTube Studio** → **Content** → Select your video.\n2. Click **Subtitles** on the left menu.\n3. Click **Add language** → **Upload file** (for SRT/VTT) or **Manual** (to type).\n4. If manual:\n   - Click **Clock icon** to set start/end times.\n   - Type the subtitle text.\n   - Repeat for each line.\n5. Click **Publish**.\n\n---\n\n### 3. Adding Subtitles in Adobe Premiere Pro\n1. Go to **Window → Text**.\n2. Select the **Text Tool** (`T`).\n3. Click on the video clip in the timeline where you want the subtitle.\n4. Type your text in the source monitor.\n5. Adjust the duration by dragging the clip in the timeline.\n6. Create a new text layer for each line.\n\n> 💡 **Pro Tip**: Use **Speech-to-Text** in Premiere (Sequence → Auto-Generate Captions) as a base, then edit manually for accuracy.\n\n---\n\n### 4. Adding Subtitles in Final Cut Pro\n1. Go to **Audio → Create Subtitles from Speech** (if generating)"
+    },
+    "logprobs": null,
+    "finish_reason": "length"
+   }
+  ],
+  "usage": {
+   "queue_time": 0.179545599,
+   "prompt_tokens": 18,
+   "prompt_time": 0.001304271,
+   "completion_tokens": 800,
+   "completion_time": 1.663246075,
+   "total_tokens": 818,
+   "total_time": 1.664550346
+  },
+  "usage_breakdown": null,
+  "system_fingerprint": "fp_424cb89518",
+  "x_groq": {
+   "id": "req_01m7q0bktcec9adppd20eeqqna",
+   "seed": 794682930
+  },
+  "service_tier": "on_demand"
+ }
+}

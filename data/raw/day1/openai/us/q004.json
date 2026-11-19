@@ -1,0 +1,314 @@
+{
+ "meta": {
+  "run_id": "day1",
+  "question_id": "q004",
+  "engine": "openai",
+  "market": "us",
+  "question": "How do I make my own AI avatar for videos?",
+  "checked_at": "2026-11-18T08:50:11+00:00",
+  "prompt": "How do I make my own AI avatar for videos?",
+  "location_setting": "user_location.country=US, tool_choice=required",
+  "model": "gpt-5-mini-2025-08-07"
+ },
+ "normalised": {
+  "location_setting": "user_location.country=US, tool_choice=required",
+  "model": "gpt-5-mini-2025-08-07",
+  "answer_text": "(Quick note: I pulled up current docs and tool pages to make the recommendations below accurate.)\n\nShort answer\n- Two practical routes: (A) use a hosted AI‑video/avatar platform (fast, no code) or (B) build a custom avatar pipeline with open‑source models (more control, more work). If you want a quick working video, use a hosted tool such as Synthesia or D‑ID; if you want full custom behavior, use an open pipeline (image/video → animation model → lip‑sync → TTS/voice‑clone → editor). ([help.synthesia.io](https://help.synthesia.io/en/articles/8662981-how-do-i-create-an-avatar-with-avatar-builder?utm_source=openai))\n\nStep‑by‑step workflow (one general pipeline you can follow)\n1. Decide style and scope\n   - Photoreal digital twin, stylized 2D/3D character, or simple “talking head” from a photo. That decides the tools and effort.\n\n2. Pick a tool or approach\n   - Hosted, easy: Synthesia (create avatars from video/photo, lots of templates) or D‑ID (image→talking head; also supports interactive agents). These are fastest for production. ([help.synthesia.io](https://help.synthesia.io/en/articles/8662981-how-do-i-create-an-avatar-with-avatar-builder?utm_source=openai))\n   - DIY/open source: combine image/video generation, a motion transfer model (to animate a still), lip‑sync tools, and a TTS/voice‑clone system if you need a matched voice.\n\n3. Prepare assets\n   - For a photoreal avatar: record a short consenting video/selfie per the service guidelines (many services require a live consent video when creating a digital twin). For stylized avatars you may only need a few images or prompts. ([docs.synthesia.io](https://docs.synthesia.io/docs/personal-avatars?utm_source=openai))\n\n4. Create the avatar\n   - Hosted platforms: upload your photo/video or use the builder, pick appearance/expressions and provide the script or audio. For image→video services you usually paste text or upload audio and the system animates the face. ([help.d-id.com](https://help.d-id.com/hc/en-us/articles/30782586495633-How-do-I-generate-a-video-in-D-ID-s-studio?utm_source=openai))\n\n5. Add voice and motion\n   - Use built‑in TTS or upload/clone a voice. Many platforms let you choose voices and tweak pacing/expressions; for pro results you might run a dedicated voice‑cloning or TTS model and import the audio. ([help.d-id.com](https://help.d-id.com/hc/en-us/articles/30782586495633-How-do-I-generate-a-video-in-D-ID-s-studio?utm_source=openai))\n\n6. Edit and polish\n   - Add backgrounds, b‑roll, captions, cuts and color grading in the platform or export and finish in a video editor. Hosted services often include media generation and simple editing panels. ([docs.synthesia.io](https://docs.synthesia.io/docs/media?utm_source=openai))\n\n7. Export, test, and mind the legal/privacy bits\n   - Export in the size/aspect ratio you need. If the avatar uses a real person’s likeness, keep written consent and follow the provider’s rules and local laws. Pricing varies by provider and feature level — compare options before committing. ([docs.synthesia.io](https://docs.synthesia.io/docs/personal-avatars?utm_source=openai))\n\nStarter recipes\n- Easiest (5–30 minutes): Sign up for Synthesia or D‑ID → upload a headshot or record the quick consent clip → paste your script or upload audio → select voice and template → generate → download. Good for business explainers & training. ([help.synthesia.io](https://help.synthesia.io/en/articles/8662981-how-do-i-create-an-avatar-with-avatar-builder?utm_source=openai))\n- More advanced (a few days–weeks): Generate a base avatar image (or 3D model), use motion‑transfer/lip‑sync models to animate, create or clone a voice with a TTS/voice‑cloning model, then composite and edit in Premiere/DaVinci/Blender. This gives the most control but requires model knowledge and compute.\n\nTools and learning resources\n- Synthesia — avatar builder, business‑oriented, templates and media tools. ([help.synthesia.io](https://help.synthesia.io/en/articles/8662981-how-do-i-create-an-avatar-with-avatar-builder?utm_source=openai))\n- D‑ID — strong for image→talking‑head and interactive agents. ([docs.d-id.com](https://docs.d-id.com/docs/v2-photo-avatar-quickstart?utm_source=openai))\n- Comparison lists and roundups — good place to compare pricing/features for multiple generators. ([shopify.com](https://www.shopify.com/blog/best-ai-avatar-generator?utm_source=openai))\n\nPrivacy, safety, and costs (short)\n- Expect subscription pricing for pro features and custom avatars. Read the provider’s consent and personal‑avatar rules before uploading someone else’s likeness. Back up any cloned voice and permission records. ([docs.synthesia.io](https://docs.synthesia.io/docs/personal-avatars?utm_source=openai))\n\nIf you want, I can:\n- Recommend 2–3 exact tools for your target (YouTube explainer, TikTok shorts, training videos) based on your budget; or\n- Walk you through creating a first avatar step‑by‑step (I can give exact prompts, recording specs, or screen‑by‑screen instructions for Synthesia or D‑ID).\n\nWhich do you want — quick/easy (hosted) or custom/DIY? And what style and budget are you aiming for?",
+  "citations": [
+   {
+    "url": "https://help.synthesia.io/en/articles/8662981-how-do-i-create-an-avatar-with-avatar-builder?utm_source=openai",
+    "title": "How do I create an avatar with Avatar Builder? | Synthesia Knowledge Base",
+    "domain": "help.synthesia.io"
+   },
+   {
+    "url": "https://docs.synthesia.io/docs/personal-avatars?utm_source=openai",
+    "title": "Personal Avatars in Synthesia: Create, Customize, and Secure AI Avatars",
+    "domain": "docs.synthesia.io"
+   },
+   {
+    "url": "https://help.d-id.com/hc/en-us/articles/30782586495633-How-do-I-generate-a-video-in-D-ID-s-studio?utm_source=openai",
+    "title": "How do I generate a video in D-ID's studio? – D-ID Help Center",
+    "domain": "help.d-id.com"
+   },
+   {
+    "url": "https://docs.synthesia.io/docs/media?utm_source=openai",
+    "title": "Adding and Editing Media in Synthesia | Synthesia Docs",
+    "domain": "docs.synthesia.io"
+   },
+   {
+    "url": "https://docs.d-id.com/docs/v2-photo-avatar-quickstart?utm_source=openai",
+    "title": "Quickstart",
+    "domain": "docs.d-id.com"
+   },
+   {
+    "url": "https://www.shopify.com/blog/best-ai-avatar-generator?utm_source=openai",
+    "title": "9 AI Avatar Generators for Business (2026) - Shopify",
+    "domain": "shopify.com"
+   }
+  ],
+  "web_search_used": true
+ },
+ "score": {
+  "mentioned": false,
+  "cited": false,
+  "google_position": null,
+  "first_mention_rank": null,
+  "competitors": [
+   "Adobe Premiere",
+   "DaVinci Resolve",
+   "Synthesia"
+  ],
+  "competitors_in_order": [
+   "Synthesia",
+   "Adobe Premiere",
+   "DaVinci Resolve"
+  ],
+  "competitor_domains": [
+   "Synthesia"
+  ],
+  "cited_domains": [
+   "docs.d-id.com",
+   "docs.synthesia.io",
+   "help.d-id.com",
+   "help.synthesia.io",
+   "shopify.com"
+  ],
+  "answer_box_present": false,
+  "answer_box_domain": null,
+  "aio_present": false,
+  "aio_source_domains": [],
+  "score": 0
+ },
+ "response": {
+  "id": "resp_040eabcba07ba473006afd66c4102087d095807ce1258431d5",
+  "object": "response",
+  "created_at": 1794991812,
+  "status": "completed",
+  "access_programs": null,
+  "background": false,
+  "billing": {
+   "payer": "developer"
+  },
+  "completed_at": 1794991844,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "image": {
+   "context_compression": "disabled"
+  },
+  "incomplete_details": null,
+  "input_transformations": [],
+  "instructions": null,
+  "max_output_tokens": null,
+  "max_tool_calls": null,
+  "model": "gpt-5-mini-2025-08-07",
+  "moderation": null,
+  "output": [
+   {
+    "id": "rs_040eabcba07ba473006afd66c5649887d0b102a43f0ba73908",
+    "type": "reasoning",
+    "content": [],
+    "encrypted_content": "gAAAAABq_WblelnNNqC_xM6h5LPOmNrA8OdnJvB_xkPlE9pyTWYiME1y6iMvpK5cDu6-zOit-skZX2G8SBfVRnqGQCx2HOUcakiRSLwyy1KumapNOC3qLfsq3ViD_RdqYe-qDE2uGHjrDK49K15nI7nfEzo-mIQ2kMeCUp1kzCiQOWiL_SVKVHfdfU5a2yisfg0r5rP7hSoAF587Qo5An3kBMSBxoeAQngDaO_jkHkzT8GUfbLzf7O_N3KJ0bJci75i-YVz5AQyFWVf0VULO21WxrGduW_fmjZ7wJ6OsbThWoGgy-45XYWIy8OQxKU51wCoDQwXo_zlwIRnpfACMPbVGB58FkJlEgZbhPaz8v0-1ZMiqxHb-f1fRuR2-a6IYxygFdC6dXgEv2Ov3kCZxUxnSTD6Fkzz7e5l0rNSBnL3FPFX9Xj4Wd0NX-aevqcPLu3ApZwwY3B0CgqsVPQWUXcaGQvzpq8qtsYV1epaEhHwDcokL7l2Er8HNcqRopl9tSqLBDBJrJ6w_cNR_vcJibrdXIYgzHgVE39nVixmYlw1ERyhXxFBGjy39ISW4aPtIltEg5ps4092G7LcsWabx_iXpg81bbdOMRuk2DKJ4R58z6r8qWQoeQGjL22cF4HhndNSG-_MHvqAeedSuKkwOUaIosfTPoPu4O4Wz9Moj5qjyg8Vdvjzqm_d6APQbQz4XE7KD8HH1yBQi-e838_QKe_QqrYANJ98EZU2LdMGVLeFhabLh43hzC_PrjO5uQ6wXl-_AblOdGlvMa83e8p-tL5Z8fplMSbS3L1G3YeOyvmknA9e-Nn5dGQPU6RmTk0m5IF41ESOlxXoDyiPyOwq_cuiSC1ba5YyJ1ka9X38KkfTHFoJkFaafHcmG_13gMe2r_89uu8SOKzdlvubjTexvKmjqA2ye46VuEeh2ySKnQFIHp0zcd7fEd6VnD7fb6lkn2FoCeqEU6R2degKtDS8jxcIrA_R3dAAbV_CxxCU30h8MYbRSpnows9VaOs7knSjV1HkRz4drld8hVYVtVTftY7LttnldVd_xUZH7-veAGHFGBpvlhZAUU5iq0eUef-fMzbF_3TEEE4bAriRFj7ZR9px2vJCpZEQogs-8QNixdwb3l0gIxXPrgS_O9-fdkBh3_wkDxhs2wOViQAQrL-5QfX2kmN8FAyLPprk952A5FkR_tVgc8mVayvy_9GA8PS0ltI5MTvFFymSM6FvIDFvPQKPS37noCPCOinyifFcgIg4YePV3wsNNntEPqhlfsJnWJ_r6F3S4VbWVrBsGFUZR7fhQCnD73M39MfW4pKBAXp2V16E-CnA_biPPe5KJjmq_SdUOcuiTFCsjhysrTufY-lRcjQLR2ohiQVCyI1n1XE0LFXE5XAvnpe-lbWhaeWD_yuSjzvuGp2wKJ4PdaALfMv7UxLg466nFgBW1d4hO4We9HRHTciMvQA1A3yq_gpzQ-CdcdeBnQtbptxbOnILh_KeMrS9Xbk6sespMWSij4BgaM-U9sp6F4BZZDDojgr2kf7TNaW-SQdmMAa6K9mClImNRRqi-XHSSGje-RtYL7V-fCy9crpv_JMrJFr4_2f2fPgR9Tp0yzGTTl6udc3EIduWJRtl50dNp_CzOWnJ6y9EXrfNbUG092AL_lFp6H04vGdq6Ka6O10euPKvGDJlqBRjbVwV-uR7qy9hSXoWRlYzcfnTbKbFxyFbNayfu4BRqs4pImaIYZSomlLjbtnacQB0Vp5xAgw9HJkajEl4frAQrpMT78g5KofU4FSWyrQCE44v0ESaqV2CHWY8b9cr0FOOQHnqGgdoL1pQpjmX4KnDrVb3xDVZmx6xpSk9b34dBu_YQsu-giUhAfPHeqzyIKhz_U8oyVg3D9XWmGoVLt3C9CTrZAhfQLjZI9nht2GHLMNbRJH5ns-5XvKz1Q9_QkprRwYysnmJZwUr00i9EuLm99u6LvFNVPRHe_SJWBNtkatMpn1wJE2KcJlYWlDZLhN10ZzZ7AqaLtT-8UF-Ymhw5htLAF8OeKMfdaIJdjlgYwefnXZB8IoLRu4Ga1YFnnpbgUw1WkDao-kSqOe7-_rTcxxCdDr4tR9y06GltFFPcH0LC6AEH59rI0iUdoJ0Q8rZQCeu0xCn_d3U7Aftzhjq57T--8Chp9RIE3u8Vvki2JO56y5y2Wsr2pQ3wtAnxInORuvcv2oZ6ift3qgZESJNhe5hqO0XYKCiGTcATZnbUvKH1Lu-3R7MOp4D5m9SLpw4SzXSLQb-CvqNILNNsrB484XLVThR2JbK_R-n67gG0UHLcemVGEsfQeZdwjpp802GyTIz8F4qlKpwgwBNzzhggMSvLmewMZfexv_pFYTD_ssDCohRWqDkbF9Ob5XntzOSVaEJmi2vYBuvzheZErF-iUdVQxvnixIhoXjNBiDzWvwi8oOqD42FmVEq-Suluh8FAjYz-vhGy1fI1KJLrkonpMnmUr5LVoDdX4O_s_yIOPTQ1-cQx1otcLiMElymhadHy2PofvULzYjFNSQCNwzxh-QFWEO62p1hQ4s4kvQKMtoOnUDxrIAvrlP5_eUq_4S03QA80nvc40IHcnEiC7CyyFmpXFPxG4jIXOCVRkf8fsiDMi5FM0vxN04aD_tWPRlKxMPPjoa-ipGHMarIsrJYAbNh2uytrshcvsxwdlStRtVUTiRgiDDH9tEYXUVzzBIP72fYtwUVcbBkK6C2dlaiFEV6m21WNt3Hmi5jRuqbJTgSqZRuQRKyhafeoqu8xJ6Xm7ERbUrIiSUzsIbP-JqOJob8JfYaPxSUb-iEhpGLihxDLOg-j2k75Z9QtbLKit47GtCPIeFyJR1fgXPs-dHLhoBW74KeNPMbZ1eVuLRPw7toT58mQP22Ys8k4e-kMUEg22G84BNX082etPbGH0aDDC97Q8whUPZvPbrLis97OluZG2eDTnzeYDMPh-rNz9nw4spoXe0owRZ-85Yzj6DcQ0QP2PFhAWQGocVpzfH70vzswNOU5mDC00Jd2tOmyjmyrLKQ121PmATCdx3AoKN3uo39C6M-uMixjp4tRGCc6UgwuxnG9LklaBk9vdqEUZOOGTdJTB9PT8oBx1KyI-xT-YnGTBT1A5niqcSSpig4cF9PB9BrgyxyN8jctL6Ld9x2dPMinH8VY3Cx3etqMFTEsmg1EOzk2rDwex9SsQPFJryD06MbwIa6fdPGu1Q2bFQxOYvqC0gogerk51PK5eCTi6X8U6GmLbl2FRwWKh3y5TfkC1Ll1i9oeDxijRgXlz2noHfUpOH35HkPYgwrjyhilPVhp-uxAzS13Rq4npbZ8YzN1OfTiYHE0XOIyjC4LC9WKtrFbqpImPnP7DyRKIJG2GdIn4zoaFgPl2yGoKD6OBwsLGdHSOwfU5gNKnERGMRy08Ty_XHkW6ou_Mc0Ficyc5HR8-PMWMAebvxo3IMh2gLpf04EfPbMRBHlyFcQR2WBj1URKODvPv3005l3gFrHC81bPFbB_t23nPSOFyoSw_XGYDgI_MwyIBjcXoO-atQC8bKHn2Y4_znghvBNQG6Z2K9BaCAT_rAoP_D-2jN4dCkcKcuicXj1A4bZlJ3HE75NkUMxQJpaztZmMqpaIxAA9kDwXpXtwYP_frxCE5Ptf1kknqr6XA2UnJ_DJTiARbSmkv29Rhgc1k6_AQksf66Cd4YPwDAdpkXB2_PDJ7QaHDrfwQZM9aaeNWwaO3SWHw_mHVd1QDfoARj4PC3Yst2pB3Be4KEQGThIWD23zUBmJwIB-AojnfJPgb0cHueubxM5lX_pvBQBZ-klQbgsFoZ-WSz_TVdAqLTJqTVBlC1PgYBJXoq8crsaiOEW1UDO-Di06WMQ7aNk3GHtwv7DQrTDlZRl9YlAlE-CbaUT0u3NaFTpMx0NXqZkfS57uzKOZU9W02XK2hQNEYIuEw50dld7AD6GAL0uJ06Ev82WGDVHroHSCK929cdTQysDkCPkHX5aBn-iMN1WWsmVduMsBEkUmn8xoVpl5L5Q2sKvRdgcICbEmZNGqozYeVqukT1VHYvmj8MdFzalhRf9-E2nI5Ju2WphVnhm4bCnWAXaa2z_xuF75kYC47F0wLWOk2_Dqd3qiKfcmlCLUtVzFh1hVXud4JEp1i9MIJHdz93gdnXuiJ1dBO6JspqGSr5yZ1Fq8Iw81takMJoF2jeQqr79eshKOjKbNJPfwxKVFfR8-EfDLjkBMA2z2VaKwykAwcdqIX4h9du0j-6sXYnyoUGf29dX4qDiSUppGNsDgOdZ6dgDjHdjzSHNkSA_0pwleBbLIVGtwAU9ZcsAsaRqMrFtlKxk1TFMcUA2eNJi_yMHncSjTClR3yfoTX9g6MNaG_dPktG0pa7Dh3jWnMBMqisAE-C9C54Pig2nZK1yPA2_UBm8Zjgenj7okWJbBNukRuHbdA52yLaDuxTMtlIGkPhpKyyDINgBefPNXWGhMlP56jzhBtLEfok4DH7ihjyz7RDrp24PgBH9oyB7C0BCgofpJy8obPOCkqI3cHfTKs2oO6_aS_rtnZHk8el8lTZyWZfbHgEtdTo4z3xAosQZsiFOd6OAgd86fN8h0zgPUt1vRxYhDPikv3JdLM9M1GNNynWuxcynLLuANwcReNV-O-663EHrkP0_5auZlZap84_Sh8BrOri-fr5zzlMPXkCjBOV-j0whBIQ0HyTpEnXHae2BoIz0LYoNunhG3E29QiWVOOAFEQelvWaj13LF2rqbz7SCRHpwvqkybdvLbiPM1g-MtpftdSUF_doV-fgm0RPAptMHpb73J8dM125qc9CZD889Z9JtIhgz_wj-do8YLcRPQZrJC7jeyErN4wsnRt9rAlRcpHWRzrcABos8rjUvev1jxBPxc4FlHrhmDtbmD0MV0Z5BCDHxjPBxRYKZBT6w2Z0rW8I835JM0ZAZv_O3a3WZ-jbXPiZh-yUG01C3gG9CJV2Y00ngYo3hTgRsDylEFUu0m2tCKINE8liFO3QuwaJm4iHYjmFWhP51wcHVpvSZPxJUbeROtKlmhCZjGXY90N4hddY0JA4gM3sVB0VHB3Q22oz2shorLFRgqhhaGcLTarihnJzH1l19piSdK4eMln_IzoknBIjWtvRxQt41Sc48uo2wR5ifmean8MS9Ti9ErMTDoVNIpD8j1rhgJsr8aumhXwV7IClI_zLSsNm_sjfd7sEUMzAbE4NIkV62bGBbFUsJIqg-CvxWif_H_xFWcRpu4ixVsPhOqtsJjqmxOGjHkc6Vv_zylCID3CGWvyAksCb8kduxDD5q9Zh906KHqacIqglMV9pRrfVQSstY11vBw0WhgnD3sq5RLYVR3ZjMlN74fRNKIOCjkTyNKYEY4OIIcyVy4vySc9I3NspYwrrvJQk4iktWnwYGOkPiM-RZzJXXgkYj0LsFVp3421_91QFIJFnTpOmxtET7H0K2PV-hPz5V9UErOzu1IHFmIKgjVDyvOFxEa4aU6dGmJ_01kCpxk7i75iuBMeEXEmEPdN8Uump5apWQryBCllWdCbtw7h7PsVm7zE-lUaHMesxgMtY8MIbwXBVHT1OATIh7cg8oGuZsPvNWWadENgsFaP55sjX2X4iuNblcoHUiE0XhGLdYiWczCdeKrRLC0fs3z675Ftle2Z53WnsQYqhVRW14HN2THG1FCol2vTKfueMVtdFwavILboKKHflHzhCFUdLPgq5QyMi40V-57g_i29KwUDCwjV4jJP2FnuhTtIUGii8e0WOzLGPQHm8daPlbVrQpmK5Chv3Upqj78QUCKJVyEF76BMBcrq7uBZ6MHdWSnkbrlOYoWtS5JNb8l6lYKf7DFfFKHa_yoTYLvx1XX6r_O-XH_4qyr6DLK7C_xKmwiIbML4buh4qPD4LXfw9ICsXgDCDg2rgCeqgs0jf4JSOx2cXjhTJkAZLC4Li0BDYYe97UarkAwz6H7FnNgzbQdToM7QSCFLpY-jopVsOV7XnZ_sOfGE_UrHt-UG0tGcJpzUqw3f5la0mJiTL57tlo12VEgTQcAcwLz9y_zPDjFzineLGIZWO-NqP-6GPHwAO0iC5whQ4Fcmf9p2avQ4jFAlFAbhmvRsmKF5Wn9a3wWz37l8xyDxSsiTmsBJhkGHZ99q8MXFD0ueFcZ782p12zOd66pxjl-fwwmRP8hrjeqfgKIGWGcIHzOnq9xnm8aTyqQUhq6xcTPtiggOtMca4LxMA2XJ9wYNP0fjDoR9AM_aWyY3cG3AiPPlKSMFRyUzLkt1Dr_gRkCc-Walfu_ig8qHtKgyuX1DMCYZ4HbyiT1vJYoFeUOVtmzsbdjQa3DhX4nZKhP5Q0vkNKbVB8TVzOZ1eeoEqBOqrZQ3DFL5tklHlQ27rhd0J1YnTIsRARE4PYREx-5nEVIM7UmGxw-UBtvSG8rhi_CEN772ORzJRAgzM7rRaX0jclU8mBDmeK1xfnW_7-l14s7X7ax9mvB_UlAH9L4cS3yoWRpt49WwYIG12ynUEmlL7fGQz8g3X1JJVdKUlfQzNTvqcC8UogsagBErhqlLGxbCPYmeTiTYDNT5rGsqBRBrdPYc2oMhN1nyXppdIsOKDdRTA1IoODH6Sv8TDwiKTCE4qe5wuyPOady0fcGIzZlUjaR_dE_aEtiu7KExk19pzLcQtYqxmSsPQ9Qk87vF2WF6OjPVdxA56v5kcdUkXlRXggrm9Ya0xZSlqMLhocZmoDW5ekjw6qpP6lf_XGpCD0Y3mbIvyuUR09QgiLAYe3LEGTuTOsG-5YK_hdJvcInYt7Nyyg55OPHfA2nakfG-WTRqZlG8G8Xjw==",
+    "summary": []
+   },
+   {
+    "id": "ws_040eabcba07ba473006afd66c8cef487d08ff700e20cb2478b",
+    "type": "web_search_call",
+    "status": "completed",
+    "action": {
+     "type": "search",
+     "queries": [
+      "how to make an AI avatar for videos tutorial",
+      "Synthesia create AI avatar video",
+      "D-ID create talking head from image",
+      "tools to create AI avatars 2026"
+     ],
+     "query": "how to make an AI avatar for videos tutorial"
+    }
+   },
+   {
+    "id": "rs_040eabcba07ba473006afd66cabed487d0a1712eb54196587c",
+    "type": "reasoning",
+    "content": [],
+    "encrypted_content": "gAAAAABq_Wbl9IeoeIBYe3aJrxh0hZz3Cg0p4a62mnJ_BtyDxxQbEyDRNZp6EBu-PdvyiSgJ4LzUWzQ2RxoTSpP72Yf99tafz2sFOhjtuRqqh3Yzcuy3IY24gJXF6QmPNA6YMJkhE9uZ5_3iAuU2cXLXdI_T7yyMedqxSbMVMWxGbMsjXJUw85atDIH6z1kcC8wKE1OoCOvtpfvQeqAYxJ8QTYMWKtEGVvxdnBW2Yv1NnXp1t0Ti10mnf11L0siOgUorJ_0zXIUR7uu8HObi9upm3TjFJylGhZIpweQleuM0SxHo5hCC9DFDGoYgGU_s6a-XliNLNfSWByEb0xS0mWCHLsUo6csTvAfbPktW4Hb61fCb7oK3Ui0ZDNKIK1BBCla_ovTb7qRYVE4ksBNT1yZOUhn7otDCuM7DgCrfF6OKy-fgaM01lvc6t-YSxz5SBAQTrE2I9FvIS61KSqwtGSALXXG7YlbyMRul_19BElvF8oy-pinos9NxbWbGFbszbf3ZmkBuK199ZXjfdkXgUeIFFMz95kmnh13yLwJUyCYfJ8HqNFEWPdpnfVKcIBCHr15NTCy2rrwUTm_3MrJFFLckZeLpXxJYK0SGVB1gVCATNlq-cd_DS2QkJtoeSA-xV4RHvLhg7BEGBajd855s3yC_QE5IBVA-p6knLV4YGetGDe9wi6Suau0uClntWn0WsDEUihzTaFQ4aFho0PBkeX0iYSGB1GdpbLwF0_WA9nxtTAMKmYXJO-LQKl03q-byvmltb4t36wAC5cvF-p9Lq9UFQ2CsLrsrr3aKXuQtroXCkPzfy750nwALlLdG2Jc470cmlZvHtdrI5r_9SrDoTrD3utLqoSW6RXRBoCC-jN8jk5pcXz2aO9f6FDNQv3mUhksN-BG3rMwHqPbugMqVk_3KZvOAeeUj01GHUjPn5aDRJq2Dpj7rb_Vj_97eRWUDXPqa-YDGzBhCP9V3GDnBUogIfuRxgMR3odrGE8KEPxvzgEzM5J9mhPKvz3rQy68_HJlyI7l5fUaw6CG7zOHsTi_tXQOYEV4xr5FtrZC90HYvBw1mYmMCa5p07PBG99bgHaf8eGf8E9CLcYglqFZIoa42hIs_b7QUX3JRbNyLdh1tgG9lxB3kIB3nI78ENUtTIbKCEX-5Q1JPLOMMetMh5dBaUvKM_qlFQom_FdWVdPZ-52pfwzSG57k85jhhukJdT1nA19wu5TyL9L91ZnXQXWuUIBiYsCNSJqduhHM0cyotfG4YJzceEzUERBYyj9DEjpQVA1bfLeFiudiheWdW7gpGzBGVVYd1kQJLncMr1tqCAl_ujMuy4gdB6xMmqEtVRrUyBnmEl045SiKa9QbZRcrif2Oyoqa78oH-TFD2BEjx-ZtyFrDeCfdTJabVs3e3VZ-BUmfCxI5m91_hrLGUmiarYpxtVJ7Dn4fin9UMUkTwnpPVF1T1T2xLzHTLORB6awwDluwUm_12XoSHRnGZ4lpEkS359WgpOHtbfYdYRsgPXAXOqxroLKpx0BZ9CZYrGmVbNqwzOYakL2PWmtY0Vop46m9tvb8zt3kF4rESi7WBqw0pyO9gphdebwX2hgu3VpkpKKQIhrT6_dPBDnxglhP_OaSYXGsJN-kkKNKb_cBsoX7Rk1ToR3wvP-SoWQ57yN4ezFfLisNnRiMHXDjMsRWCVSSoObrvUk7PwKHd0zCZvzxvgOJmw-5kEAJGMZA0Z0dH_j_5_e6UNeXkitjAY964vKE0afcmDwFThrfAf1Vi6O_MQennSGgLs42AMdscdbPd5KLfTEJNRybRUCOYldD06EpaaTQKq-iZFd4NRZyEXBTQBZqK7YWo3kMwWn4TTyGKkRpQh_7MC4MC_gbR3k3jYxhhPvg2t_-xcUnItbLEImVZJzxgbg8SAMUeSrCnsy5G5ZR1yrRrC4ND8WXOOPpBDWVcy0nNG3KkwFVlUjp3L_uhY35J-q3bvuJ2jd5MQIPFLdvBR8PNgq3OMKGo3KnpYU6XAIqJaXAyzpM6VVUnX2tTzgVctUGBMhL0Yjbr3-ZTzgAHzT7LpC6gtds1l0wKmOEbPOCiixPTgq6r8jKmsciTSWnBSCOP7WYYklYSn6RQbGiJvNwZVDwRXeLdjjN7dxgvey7sClZgiFMX-KCgp_0fjk95aqWjYQESLkObXIuX6EN3oZDD4T_tccj_76PuZTFuXTasmu8v5EI4CoxgXusOQgrTcZPTTgoxb5pMeLvADUAH4vQDY_SOLN6H21cVinzR0AUJRuShRrlCRYoDAcPkNsdaugTpYrOXms8JS-qUrF6GDsVaTT86gSJzdXkqQYVbR2regCfJnQLyFkb4Jtsn54H4QNl08Wr760z_3Yh6eFDkHQ47rWO4V57vsjdJ2lrh2H2e9PULFtYNQD7KBOnXWVhnPDdV-bkUt88SddRRBabd1aAw7riPJRTO29LFBcHtoM_lr95sPWPYgfVvywPpJ-l_V7S6Row9AebA7r1p1njJA0p8vlpgwbrgkySU8yVBjGcR5Croke39vT08XdHc6hOqfzYd5LfmK4l1nfOeJVcVaeH4U0hz9QFubBrOpVMMebKLd5RTA1k02NwRIWa0kITnzCCIOa9cUi9Ty0yjdhdwkU63GixZJWcnHKUokLzo0vRe8YAXRbPtFfTPzMKfPT973rudmBkVBjMk-Xf38aqPdfX9hlsw3ZBYNo31PRuQJOdcx872-V9qonkUUj6NQr3-nx-eFR4rONoRiuuY-byS5AEBRT27qyjIgN-cXC4Zc299bWCNPIeFRaMKtfiQcxZkxd0ZcVuIvje47Rmn96Ooq8iI5_2M5RhmuRng3irygiA_b8m6iK_R8ADQqQ-6780FWW80b0G0JXCZHgi302onYHtMr0wuY54Jj0IwwoalRwcw7szpHaJIuHr9HB8fCsgalQW664qdKFfOadhsLjckA8DtnuCy8jfCZQBlnZX9pkYvsFN_nHif7GpRwUQU0MQaOMd2v61gY8iRzUi--99vUACJY47H-mL6VUpO0SRCex7d6BIPo_MD64vQvxVJT7ubjyawcAbbefRbD54AEAOFXMZXeDV0wwZhsVgz1JANAepJsACaOR_olM3Btf_BaFBYkWbC-LJ_adzgZ0n--ISrxP-d3muMhvFFyRWsYN36xqa5QZ2vhFEJeokinyivLMFVlnpPC3B6fWBK3Wdyfci5HoYOoVbTPwmZhN-t8cCLCdbc5zx1oAxzoG30uglPZGY9e7LHh4pBysO1B7c-h2J728EPkgiLuTryjofcn6FO0ykUiFz0Br-xLaSRO6Cf8wZQQGG1WIOqRXxgFGHP8D0uA2afL0L0wCQbiYih8rRYXUuo2A66YC6mhU7vBPMdqPpJtN6YS-Exd1xfMB5MEBTNgn7qwCx63-we-8Y20YULAY48I5-7OloCPpFrsp8zFtW_xAPirGRg2LsKBxoPpFn-L5hK9j6m8IwENUwsbkXw8ROGbQPN3kHbPlp5BM4-t8YQ2g_e9IYK8dCE1u70YSxHFLnFxUywkLlB8M7iG7x-YcmAUvsHKerFmlwjdVX8PjRKGrg_kYmdzRCnfMbaaWKKvzMNIcfnMvnExUpRm71_ARw_epvEJoxgscxNpoFLVRU6OaYJOXzx4ZA7LuIWSI9ZFa0-FtSyoTAAtrfgQn1eNfCc1XdfWeQeisBoWK2x0kgSmkHVEnY3FuuX-f2DFVR-js0F_TZXHsJQois2OqNUQIYE4rgUnAqhfPLmFDWm4tGfQ5pJS3nNtyynjiHmhWDPK7_GdhWvcy9hpN0m1llMhxpJPV2EEHV2d0BarlL3wPueQVbcMjfpM-GbPFV36TJToQxW202xEJUERCGYvp6Xhd1dyqMP0ClheMbHZO9gEj21AU3HGL0SAyoBt9eH9-mFw1-y9pkedsCmOhzig5RlQGwhjjCvyjKj_qKUuz2Ei5uRcuGMMvZQwMLpDYAMPJY-sKz3QKvlta2LFZulssDfVkoCDzV_qm-eQoAavqQYOHxyjmKOVDddxnr5yHEXpIyW4rLxkzcmcqqRLiTmQQ4lhtGgUz8Hhumb8tCUPHWqhaVssbJQOMBB-0UgxbNYLP9FeDEy6GAr89x8yinQ_QvTic2KKm6q2nOLGcWPMWCU6fC9dOZCqNeKe9AfTL222DEgVfImMtE8ByW66POfMbaePOjjGoSGckn35Yq4EDzQWkr3Ag_qxOnysWkHnsO3hiLta2pIIcCXXVXlfT2hG7obIU6GWBC4pDedJavwd_6vPnqmfpr3W8kCiUUBP63fQB-sKypeuj3kw4V7Ag57C5cCfihtu-_ODyQ5ulqK0Tuzgx3IEhpeMxe-gY-hSmjYHk5ymxh5mlw_t_DC9TzsHemMz7DFAp3CphIImxwnqtmNwnNW-8xt6c4S2bNzIv-jVq5Wdm6aLMqA0A7bkW-M5l3PKWgTgu54zJEnk2QNlMD44E5IFoVTjOZxZQoRkgYckV12mtKvbEz2-Fe_ue5TFG3UnHb0nerllpa10Hfg_kcpU4FYJbXiAfGqdpDlXLNXR1CB3E1pqZZ_1Riye4IBwndHOFYHMyLFcIgSQqQbku9Yk-ILNU0ZsmnpQclYO7ZP8vY0DHYxaZT-J0ft9fpbJqFzpALKiMN2e-2vMELaTUZJsT8jT8eMwPaAxxC79w8IuWowHYmFOlxoVigVFdcj42pvYDQY88Iy7y9ykQaNLr2GU59KKjMtF8fPGnoyxL7OGODzCFjQYNOxmxZEKX-Ya8TOKtpQw2Zb0-diXrMnfkCO4FbpWNDoevOsHHED7fbDdQsM64cT3BuJPMsp-Rxy4GkN_y1zG3pfEQ86KC5sg1EoKQkQ-erAna4q6f30vvL5ZGFcnNr9XpfctOQ96SekfkdtlqOTJ7k-MV5Ncg2Ep8f6gmVyHIAazAcn09JB7uB4D8OSIzFocJA6ZpUj1-zgunIYzradP5ZhPUGw9cMJIm0QMMhokthvJsBoipVDVtE6m6dI63VurcVphDjSa--4HARZG57E3Mh7N55x7sSNGQiWPZPOk6Ndy4kVeEYxoZbj5LGZumNQsclC32Ue7W8aCrxYR6qG7o8XUZMlIDXsc1VS8z5P-3GxQ33-pOVLgPkrz7xrR0aOFHy6mpjTDo16pJdxCKeIrPJKM6iytUpIZt9W_quf-LDl15N63jAnN5yVcAVuE-u9iZjIN_XkgFtukSCHvIfpmz_7xlvecFl14o_iyLNZu8Ua3VUfOkhJXojywdtRPqNexP3Q3yO-PxKyYy07LLgIkXnnJiXXDSP6qJG8wQcjrMz6dSawtp8OI4OSLCMvShflv6QWJBXGWRrf1h4aupU3K4cuhD0sQHp3-a1ETyCUUIL44YyMWgFz08Z8Piyvv9s01ObzQqlCkqU-2YoEgXGT66oqHQ_fKsZMP47nbjV64wSEFG4wdjnlmJv-7tY2b2jeiNlEKpr2WzDcqNNU64knkyl13J2ofGUyPefB72GMAkkp0CPQiw--FdmjtnTvrhKu9sVWixLt9oiDtgVaV1kCZj1ylC-x4glq-iGBz2Wok8xUkO_qKzpuDLrEmpYXQeg9xILjH6UzNv4zzv8MSagHLuBoz0vs_g-0rinpTY_L6t8oTztZSI1uayzAJRE3WLcknjyO8Vy7gAUWE0-nF_jDmPp7ZIvb1BB1PH7cocXNm2M9lX5h0ZsdVQkVqi8QAmf_PxktdnZ5Tu15Q3wL3U48HHqH0UiyUj6D6DTBr0zAUftf4kGRrX7cuBw9mVq-HxCtJVEW7gn-f_-bX7ZwYnUZYOjM4I5egjRT8B606zejDms_RvDS3IoHaOB9TCZ7mUy0aagSm-uV4IFSy6aOE8WCREjBChtU-p7jPByFm8fYqQtq5JDL6adJvhmJt__iO6yH3R_2xfsaIRqR5pEAgVEqwUK-6UsKFYSIG4e_qkTvS5h-Qr1vVH9bJ8HiFKAcP8tthjdv5UqdKx3AeEJIriaWt5LdLqTdbc2z2ErjM0-JjjgWK2gkZRghBprI55H7s6CYxH298aNbkVukHvULrR1YvMu5VnsqP2AsKsysWw0DmWUL9OvZdpeZV13f2grsJHcSPApVIeKB2-PG_4lHlq1BS165ZRQNYj2VfvpcmfwbffP3grpKPUdJRdoI4PvY_gTyBu5mIuLsIeBLTJ418VfzHI91dFRN3ToqbvHjLZ4_ICZ5dx5ViK_Ph22hPEDr6u2gT97d8iKUqzq2qEiedXFUqhLWS1_Q9Cl-WvWCtUMPp1LGzHCQauIu8JOKmxGHzGoAgvmbESbgqGcCcd0-1G6X7l03h14utFXiJ48w0RuY9ALVOmAyT2edPpGvOKYIJXZxJjVgKNVzhOkGU1LW4dRuCFiwBpTvrYfL0P2M7Svz3SM-0FcwPk-4EC-ccnOgDtjJSvtGBIdOw9dOEgPuI33uQT8W5szQDXAqseJSPZVmaxKfWVl3BCUnvg09mb49a-LksJVr3E1WZn0bcIwGMlHUPsJd-vZ3qzBI64H1RzWBoj0y_fIlNUFROwOXXvvO7oK7mt3dtsQRcXuhjQ48DxKFdaSxPxN4WjpCfG3WNGzMjGBVGaeVdq_6478fn1JYDYUDLjBEgZmpqp2NEj9QpFIuf7aIadjce4dlJR_I8IF5jmIIZY6cswdM8jwwTSAP6UHaMMmxj3ehjmVqlWSRjIH8Ytw0tDegJ-SZfAyIbyud7pHUqDmjrqvLQ71mx3X2KVxRLIzaU3ubCisYVgSZqLbUapGG53FRP8TQiVE4oCSRzETt7OWiPKSSwHweHDUTkHXj9STD26P-O1jl3bQPm76eBvXoShHgq7D7OP_38GKT9rnEtkJlReam36qlT7Z0qPml_JoMcT-o6C3GeKYOtaCZgBSXtS_zRxiQPVLYNqBZifQ2nIloFUBIWbAfvtUy5G_F7iZWMu3-9NGg46hriF6mEFmhZWlBiA4BwvhijvjHOV0_wvkJvD3DEyn5QSBQ-a9xPqC7W-mpBSTehddo0i3GCDkY35ik6gSTL-Oy4NzYQxZOAS63SXSz0sLzROXi10hAxoeJBOEfXcFAvGtA0Ub0lom3JgyMzWEzmwCPY-EtMrW0Zqld45L3V0ZnI06bmhx7KWOlv8fB-0jjKHCaXosYXOLnp_oPw5KFuOigJfWk5v04KXyjuEUUgBraU_fmXQQ8E1-vxexXVd7jc5k_WwhQ7PU5aft7QzU-euDR0N28TCLpW1NeRG2ixiYiOPdQn-ssAKEhv3SogbIf4j0lKjY0itOA2HQ8uji9hq5KRDphvGYLo2qNx0T9Tf1PHkLVln6-NHnic4dF2oBS_wPwxUu0qB6K6_xbOwi7zJsNnl0wNRJ9Fjx2yJaWhdlseCpQxZknc39sc124nKgwyNuDoAeKM-SI58QolgK3GXDUyBaQelTZ7f_EQJDIMmOhI37mCG6XRYGVNijrkCe32Gz5zMP-uK83bgJDaDFMubZeetG2ooBiO_0LMU0U4wn3GADTUqLmuBNFzw5HkbnZlrN9swmt4bG8EL1eHbEMtlikywyaNyF9SpVK7CKNJ447OMevEjwOiBg4eZzW7b6wAOZnBYAPwlSv4buPFxtXrNWX_debRBI1HQHmGW0jz0G80Cgnr3pcrcOQybaH0xk6ALEFkRcUykbFzU9ru356nbdeMP0ms5qx1PV8K-EhHSMucGLHdMC3Y2Kxq0PUCSGM9JiW3zNGdg8agon9X6fPKAMHEXgqH1LSwVfUEUz-HHMlCYnAvQdekfItiYU8LxWbm3zXw5G_cVBYKcAkGxxREsL15WkmcQMvmU_sxIgRpmsSQiJocAAiUfLkK5VtZBNCvHPrSX095asIbcmaQ2R6ia1oj5VzW2fM_KWl4vjDPXP83VkToQxVybbRrrJlHQK2JP4wOhbkPbExKQIpnz7LY4k5eQB97isg9m2tn1eee0TSpKQ1Dh9tvFkxFvZmWYDsAs62-kkiQZZa5ssheeQ7qgzg_1wribgq8wJzaan8qUDT_GVS7mqG5KPhI17TvBg2th3CWVrChhijRrE4yNpJgzHbk-dd1h7fEf01C7HdASflTdDZ38LHid1k908d2Iby1fBLkHiSliAv2AxHWpNKIGbeoIiIFjy1tLW_lpRaaDWYSNg_Om4wQGFopoK1OuAJUzjfdWOvv1TBeakZ5UIT4NDf_7yiBxm_Dun7d_lfOgJSpKA1ddZc5VPWkZy5pIHNnthNdQ5mwPx4cn9mT0NHtPVk4Px8Vm14-70sKE0lhDY4B9OkZYZnDjCTqL1xSNwpaIubOzhGRHq41liASUuECEBTgqt-CqwMsG4sRFds3W43vSWpKWbpCDCslkRu_Jmc8r9OyVxaucBf2dM2Rf6RPWX-L4-3KDbTkd4t2hJo4fxyWPbLc4kwPMdQjI_m1Nox_SADJsVXU_nAu7ycyOMRUQxcgiC4E5-njIXxbUlAx4xsBXvM6pB3R4Y1ykgWnMvhLZE1w3S8gb3ab6JyBZYk_Ip4HU-vIbnmkKmK0oAFx30sbCm6cC6_cZJ6SwAFffRHkhyUM38eLaOWoU3i8XwiMBXfNMB_ac2_Mn8HoairI9L0kMPpJZe0Y5LKVKeM6yMxcc_LBw7cZiLYW_S9FNqkBaAwK2ewthB5GXfdkUGkT2JGrG4IeJod-yiRi3gRNcoIFTDgrx_piM6KHVxVjKGh7BgdVonpPz8TL6Y9sV0DxPf57jVwLnlBcZ721C_wul1oLi1aeb_oIBJ2YfQfGAPYx8Fx3id1d3cSVrPvYNm2Rjd2UH2S_dbxbwQcn3bvORR23cKtqx-zHDPPXQlEvAaNzgo70IBrkzUENbHcLcqaUPVfenXu9GNShSNSnRIajLraKiMHwVZtN0AQ2DmfDNR8V4zwPiagXPLoa-4OG5OfUYhByboYR7pCYZmWu9dJVSVnTV1t1PfOGH3Q_6IQfYR6qU5t0TeuKLhvr4TfRzQi7hW9o9kEZM47co8-kb2FPPkZrS7Z3CC4MYtdgZYw5OKCnCOUAkMn4dVGbbUUniK82ffFWuDiGJthJo7n8QwNTlwpjTEF6_yeSMSLX4dBj0e9s1ksQlmgfVjOvsOknDb_DdBW00tyPp1Q_76XpL8r8hvKBI6uaj9ixlKKoaAo8WiLfs23GbtMIzdjce2Ohh53MOHIwpKtUcInhKqRrcVBbn2z_L52DbD-CN99UiyjmPxV12vTw-t8m3n-swRFAtwiAL0XVrV0ZLWJZITSCVcnSZgpzohehcYyFuG_9a2_qYfieOMnR5gJ1kn63PhTEmIougYLBzKt0N1zKv4E2qZKoe3DucE1AIXCKiIVuHwiV2FeiBw3z2L6eWEP5ixSX6XCHlVvZ7MuGL9AUw9TqzPoYxghQ53Z4gCMQqRJefC2H2j5zkJvW0tfVbd6jjBpPMckJrN242s4aBjZLDRmBOKUav3EyruRaloaEAx26RdVTogH13hXJqOAsYwSU2uTqMRXfbyB76jcJs61dSiPMzN-4KNs3qfRkkpuFkLD7u1g8pX2_GQExg04orpchwuHnTwfkNToZgJPWh0vMRZehyAIqVudKMWFPeBo2r4sETmUpZ9U69yuBZCwHJHwE5ebs_-0JFAHXpH4T5HCKIXpJHJIHZ5fJjEFM_8xC8TVtSFBhJGYaqfo28rmPbXeKJqWtXguEUJP_dOC-gJ44cJ3NAL90iIbe44ODAnemwsb0tdXssOoLLK6EpBDMoh5xRXo48kTvpt84NtI5Bbxn0sV9A67l1SFUTgef9EATxi2j22gsNY_o6orQd2YpfhezQ6nDISgBYxzAbI3IvgRL5sWSwoTYl-KIlMhVcvjN3qwFxM9PoG5RaouyVzc_ro0a53C8H9Pg9u65fWxEafiQtMDgJhpcz2AiqbD-t-bCEzDblw6pReUV4s77WbNIE46SwGmUf6tAHXCAheVmPzzAzw7OgtfHyDQxjypvREg03WrvPA_cTO15TA1ss2HXYr45VabRcT5dbhndqqH2e5HgurAOIMh9Bvn57L7imqHn_vaQLirrfj1kVLH6cR_xKpFEknDz6TkN_sSRs9m5qedwRQtadt9wSOOeMwaSVTenxrOYYefSP0N1Iedhw8PTC3AWoBAvksNOyp-W97hm9t-xwKmp3BiP9ZxvPdZHiJHeVjRFb9L0wdZDUOVaiwiwCVfBAef1Ihwt61HLCqx3oM5XBa2YeOpz8yfRaGsC979xK2Yt3vWmkhuffgF5gyZ3cLy7qKHRxQ-g8Fxi6surnyKgY_GusXqDag2Zu0Eh5ecjdekfEWR0uE8TKJuQa0G7YznM3rsK3_0GBfnSR9tQm2ckWJX81Jhv2VpciJws1Hdsf-IMUWgS4PmLaQop6S5-0At5Q_SFqqF-OtT0NxQ3puzX33EQaJlCIafzVvhApjd0uDvY4Ypa7xTH7jAWfVm-7GbZ8tJ1YdQUNMWpe6RVoMTzT52oCRhSRkOCYikg21rHxmVU66XguEuc4rRWnLeWeX-MgjrX_o6GHoBN3PSm-lEGrH56p-7qLRF6uQvTjxapT9Eo0Uau4twKWtOVwg-OUtUYGJJ-U5CSg4R_f7iN6MU1jZclmQH57rjBQpOTUY_m3WsGwhCLg7LTVL-rSL_8y3E7cM4t2dA-aeG1pJ1msed9iNhJmMc4FqrPVyD7QJLsGMGR9UlYeQnt7Cn3AEGx9d3KnsfzQpkOQ_cYFtxah6Vy3RPnufCrNAbhlfn2i8pCnJqH-okDemG4oeoUEH9LPbwTeNNNUSU_jJ5JYyZ3U65-o1w9T9xKP4qRkc1-PGX0BgUeAUj8TTyqxTX4XjO1vbm_elydUu8FQzpAJMYOAQlwsTSVwfQLOslQBafm_t8vSSSCp8WTYG1v7rnmcR77QSC3_q8k_U-K01Cv4QgKf7VhUmxatDeGItPuiyFGcdcb56C7MNbVB0NODAX-0cFxCyZMODKLKHf6q5fRnG4Rt7dTW8IYb8oD5sCHAy0u6rTdVydXi3WqfLtmrRPEJ9iVqU17yyRrHzO7RCkgQtxp3HDUwcbYqwH8geOGVteQeSh8n6646EfmatBGoZr2DwMHbMeFrzJxAVwjXhqaXb-nkvIdgn-kygEfnUclgqdiXQLQqOPwtPGJq3xuoxtkAnwtx1wlXKxN0cSelkvEGxnnkYh9fj74p4m4VC2dEGvv2pCzQN6wpyLHcIt2prhOB7LJiQ5r85Gu3PbCr-EV3MtrXfGHI8FSQejmnuvPXwhXT0Oy60SMS7ZdA-ZA25jxxK-lf7JPFru6mb1zCTqqNd5XOi-SA2Uc3G6ZkBte6NXJZ3nipM8xvnVGnJ2Qrq6hfxSAMQ806_FrIvGF_sXqCKmMb2gU0AAjy_VltkCCepwrPgcaBQ9GT--VmJ1_zDvyhAMXcw9ooYBYA6jufd46YnuNUxULJeJNc0Bj0titdNIZyCjPAj-X7wR6ZfRI1WyHFjKUA1Vj2sQK59BeYkIZUAg90pyKQqsGlG9CAL25CIaTWDQIEntcspPW1_vN8lKtqt8l15jc6WZMiAOlDN25cbQ4L-6uWKxwDLsSa_sgr_3oOkuhPrBLjkeydaLAw0Xbiwiw7wynWvqh5oaF4zQ9Q-jc5e789JreeGgf_ANt4_HzBZHrdq-6FrBZnl3GeUQ7_bW1wLEuPZstI5m8hUJzMrMvLKEOIXt6wn9cFWJDfKqob6SEHti0TdLnlFJUD6kbddrWlNgxF79F2bh7TS5F2gqfyUuBywefeVKtSqqpyrDuqC0MkYGKIBQTio2gpn0rflIGwbGTPjrCHuZ0qvHWN2lCD5HwlLcEmivtkBcPXiIlQ7anomC-pkRU7JjkUGYCMc748-pce1JtpeZY62ZVSIscGaiQGVlguVwpW3NHb36fHJR4GwQRlVCDWtEN-BaSSMaxjJ6flGP-7_KNRgZBQ3zmrI2eP5VKy6ciz-hP6y-uF1olfRhLa4vy4oFKwSRVRhL_9FsKf-tnSyIPeXwCQEg9G138mwVHXxHfhSFqb4Jd_xptoePWcgRpdgtrLdMf5n5_KtWlFom6CMbPn0cZPqDi3pmDcQ6B-zj9vIf2mpoTO58jEPwXy7xOYpv7vWut9BJ0UnkH2hx58hPd6n4Dy7TwARIUw3OLPQKSFpO4OT5IQ62YF8pLgP1vtNOdgjJ2qbOB89AeO1IyqzfHFTq3v5MDYg20SPOtrCPEg1hz5Q8yQ76oLLKpED8Gg5EL7YmZ57sDlYPAsYXb4Z0xoEwEWcsye7H2PSz5mCStIzfAsnrOwlpvmcWSjK9MUS8mIIgzi5kC10VWweMRCAnSe75tA3_OVaKn4MRUSd-UvFGR-kmy743m4znDoACUSiTjjXuRX49K9Vjyc2ld3R0TDaS3JI1dmGYJi0XbGp4xQbNNCLGPwZ7VQ8dsUdQcb705pLV0NEb1u7HmkTMwlDTpLwGW0zPSM7pvxrv2-J-btUMa0GkVKyhnmewdm6C8BEfyxcn0FED0OD7nrFPj46HZ2PgAnSgSwLSOomZ1umqetE9Zm3GPtCzoySWQXnPB9tYyuhH7P6xbrJmACrbwIVwPgDO6cR788yOjaOjzmPNsQJqczjNMclzAK5eyDTA_vE5DSvBpQpEKPU8FRyqu1iN_-mtKDCf4k1vRlAym54Nb1afSgxZfRwJ3xCYAzLfdX3zeB_G53uCBw2u6jRqeD0wJddg0JSshWMiPaCuvJyB7nNF0d74w8FKkyXwol2ocmN-lMjMh9YUi22y-sWpUCXEblCjBh8WqhmZP_djn_1EfBzQEWf8tdxygLq7JSqo4wmt6sdowmX0fXnLXK-_onjZCD7zr-PBg6NJAN-XzVZnc56Z0jlS5XNrpQHYVwU__voal507IUKXK6qYBEu_Qm7R0ueNoRBkioyaDXyyd8XcQ6lhU7_ffQAEhVjvG7n4vCB-I8A_U1cKvnP2DFIsMfi7O1PP5rBVAm3XUG18s8Lp2FURYZetymtqxD0L3lQO9_lHCe6AawYcU44H8_bSXBKySxts0-_cVMTNqNnTj1_Iu7ivCPKBiX2277-3-YPaML-OumXdbc16HjdX95-EmP7bIIrwIvauv3hb3EMH1KrBLSiwGNPIavzPrHf2KoQeW8E2M8_ejFKhSMPDY25xFHJaTjY5935MjeEVyUiH1eGnTTkbEgc46UlLatS1aruBptHkKnUvUnyGhpLRsb20XnZAmcjvvO91WPcYPPky1OybrrfVTRdd0T_kfY5NdRVf9SLfAIsHgJdMiA5Bc8-5e9_Pgc6RSDtXsWmFjWD41_cZjW1jVRTD1DcWsmHPeN6jQddzGXciR9qD6-pyx640UDCAXT7n0R7ad_bwxcGmjzVf3Pu6LwBBfNVmPKBPMi3mkXICkh3rFFHfvPf6NiT2DaIzyYGg-7Gu3B8oOe5_nGgmKUBEDoUFw5PClB04T7S1ixd4uZUYIcyCQeekXpnFw2_GqbEqfn4_Xzj7U76DgCFlq5LgPvVlv5-W_ZiLgvJrBjFx_N0jbllio6BEj6h0NJmMtFzVxiGuf0pj-kM3ujC3xexOEExhpLZcP1VU388r65EgTv5p1LwS_NfHHQ0AUKH7SDewL_vQf3-dE7F8EJRVIHlY5s-uI8lECKNtPnV1TG9j3_20c7M4t9Z_riynnVfTPL9liZqk6Rda2PssqvMkF2Uprzep8NdOU_RAezwKFJFwVHCeiezT8o2YS5YkrJyorVfFu4oXS3qM158oLZdCRLyjseAybMpgI9i-ucySTPGC9lpcDMobEc0evMCx_iQE5gQowrfUOxQfFqtPAsOmwf91IsppDh7GczyXdty-Ptnow769f798eEpapO1GH7tFXCc5Ur96lgq_YGqORUjCrwcNgzHyr63XeHqCbGrpBH_5LIYOcSySZNoohx0yR9VK5sayrQ5J3unrhlOUXUJNJl17aScEDyGAjE9Z54lvPmL9FAahcK3NV_rmLwS2mggnJC3k-PV3APy3G7FLdtDU1sAaTX33cB0CIXG4HgugXtdP3JDyYqNLoLknGdkpn_pfGBuAw-4Y4mPrYWAExCPgnNwV2CP0BIYDVYaPg4dyhmcHl3kYR8S4Hebs7RhtGzcp5l7LTHm3x8o41li69peOfea81BrLXbo8CSP7r3Uigdern81NMjhrfRKARHhrRL1IUrnzdfJPCZ4GF4Tce60X0FrR50lYD46sjR2PdvH5PWb-SmEKFlgf6pFbq9b-TUS9L5MyzFAT-Z7HmruKAZnnpn3taxCjqoBBQN2-R1RQZjWoK0Hip_UetRSZbNJgA4ml9q-r-XpAsxj84yg16ETRbhOdSWd8rmSi_rF4GzhR063FhEaCxKZHbgdopJ7JyRs-Kv2Z_hXrwf5lHmZlaqINIVCbnBGzUoPIV4ElyaR4WEej5yNTLz1ZORz3o6ax4UF1O-cXxpI4h6MKT5BPO-7dvG9g1dqMLsRFUZL4tM_onWtEmbyEjXrc7wQtBdcAsWGvmc1yrCMT5RauHS_4CO24WN1_4NTzo7HZc5aH4TlAijl5cIudwwLVsa5xwgap-5ZPhzV8VWaEGLKR_bf6SW5tVfDN4vYGXMw1h_2GEGqOEh2XOIsxhbpEDKbAzIE2_CLxPvAqLjmMdEJbM4Ivg1VeWHHNi9fmCt_6C-tK6vZNxO4SqIvMJJzsdP25W_TdChEc3N8N9C0X0TuoZ7rZ580TTEb1sKKXg5jiQKg9t_penTqXZNiAnmXsBlGKgRJ_-8yu-zeZ_1BgVwACUI1VSLw3OO3IUAagAWZClMOMI07rfJoHU-1BRAw326B2R3blUGHPAyoCEeQl1rVjFK53BD8lP-dug5ci1I0f6ZSzuFelBdwV6ZZX1g13pO7PwSKqucQF9ogYTDQDp0YijQQdSNzxsRBDZ8X18NXn7kvAwAU1TfVJiwYTJC9QwQPK2KJr_MQhRi-M6rNa2sXcd4WgO3WVxftpBI9J-9LM4hd3zlRGwOP-TIwM7ng3b2ifyza09XD29S7m-Csla44x1YCd-yB7cSHZeaOSxFnWM0eC7H-h93jhoxOlcKpXJm1Z6ZsV7Sq6mlD2W05qC2OydcN9rdPVu7xGH840Ge239FB-zsbep3YE5AxEefd6skbCGEmui5xxfuWJUIDGL30RJKR9lpRALs0dJN9C02jtVOHU03AuxQ1cbZd8irP8ZULgnvw68keDpBXRrYXXyVchj5heav1gdKv3yBuI-6z-_P5o25yTFOm0cpYtnxAaGIbQawAputB7CD8nAz-dasol-nrN-pybJyr2T5ui8S4NzQub80qRSatB9zA-fg18osC46RP6S_YsaxO0XpflWQfu_aFMEYcpAwI7PlrOfw6KljuwUnFW3vnp_NSZNmhXD_vTVYSolLKbMCxfIV5n3xeHYpi92254sXxfssDug7HyZsWysiXYv5yVLUFwWpCJBXN8yviQN_Pl_hrSguwPbCm-eZocxeoESpEh1NZZYjhJVA==",
+    "summary": []
+   },
+   {
+    "id": "msg_040eabcba07ba473006afd66d5b49c87d08a3d39329303a19f",
+    "type": "message",
+    "status": "completed",
+    "content": [
+     {
+      "type": "output_text",
+      "annotations": [
+       {
+        "type": "url_citation",
+        "end_index": 621,
+        "start_index": 489,
+        "title": "How do I create an avatar with Avatar Builder? | Synthesia Knowledge Base",
+        "url": "https://help.synthesia.io/en/articles/8662981-how-do-i-create-an-avatar-with-avatar-builder?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 1178,
+        "start_index": 1046,
+        "title": "How do I create an avatar with Avatar Builder? | Synthesia Knowledge Base",
+        "url": "https://help.synthesia.io/en/articles/8662981-how-do-i-create-an-avatar-with-avatar-builder?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 1694,
+        "start_index": 1606,
+        "title": "Personal Avatars in Synthesia: Create, Customize, and Secure AI Avatars",
+        "url": "https://docs.synthesia.io/docs/personal-avatars?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 2077,
+        "start_index": 1943,
+        "title": "How do I generate a video in D-ID's studio? – D-ID Help Center",
+        "url": "https://help.d-id.com/hc/en-us/articles/30782586495633-How-do-I-generate-a-video-in-D-ID-s-studio?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 2442,
+        "start_index": 2308,
+        "title": "How do I generate a video in D-ID's studio? – D-ID Help Center",
+        "url": "https://help.d-id.com/hc/en-us/articles/30782586495633-How-do-I-generate-a-video-in-D-ID-s-studio?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 2733,
+        "start_index": 2656,
+        "title": "Adding and Editing Media in Synthesia | Synthesia Docs",
+        "url": "https://docs.synthesia.io/docs/media?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 3115,
+        "start_index": 3027,
+        "title": "Personal Avatars in Synthesia: Create, Customize, and Secure AI Avatars",
+        "url": "https://docs.synthesia.io/docs/personal-avatars?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 3502,
+        "start_index": 3370,
+        "title": "How do I create an avatar with Avatar Builder? | Synthesia Knowledge Base",
+        "url": "https://help.synthesia.io/en/articles/8662981-how-do-i-create-an-avatar-with-avatar-builder?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 4048,
+        "start_index": 3916,
+        "title": "How do I create an avatar with Avatar Builder? | Synthesia Knowledge Base",
+        "url": "https://help.synthesia.io/en/articles/8662981-how-do-i-create-an-avatar-with-avatar-builder?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 4202,
+        "start_index": 4112,
+        "title": "Quickstart",
+        "url": "https://docs.d-id.com/docs/v2-photo-avatar-quickstart?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 4389,
+        "start_index": 4301,
+        "title": "9 AI Avatar Generators for Business (2026) - Shopify",
+        "url": "https://www.shopify.com/blog/best-ai-avatar-generator?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 4726,
+        "start_index": 4638,
+        "title": "Personal Avatars in Synthesia: Create, Customize, and Secure AI Avatars",
+        "url": "https://docs.synthesia.io/docs/personal-avatars?utm_source=openai"
+       }
+      ],
+      "logprobs": [],
+      "text": "(Quick note: I pulled up current docs and tool pages to make the recommendations below accurate.)\n\nShort answer\n- Two practical routes: (A) use a hosted AI‑video/avatar platform (fast, no code) or (B) build a custom avatar pipeline with open‑source models (more control, more work). If you want a quick working video, use a hosted tool such as Synthesia or D‑ID; if you want full custom behavior, use an open pipeline (image/video → animation model → lip‑sync → TTS/voice‑clone → editor). ([help.synthesia.io](https://help.synthesia.io/en/articles/8662981-how-do-i-create-an-avatar-with-avatar-builder?utm_source=openai))\n\nStep‑by‑step workflow (one general pipeline you can follow)\n1. Decide style and scope\n   - Photoreal digital twin, stylized 2D/3D character, or simple “talking head” from a photo. That decides the tools and effort.\n\n2. Pick a tool or approach\n   - Hosted, easy: Synthesia (create avatars from video/photo, lots of templates) or D‑ID (image→talking head; also supports interactive agents). These are fastest for production. ([help.synthesia.io](https://help.synthesia.io/en/articles/8662981-how-do-i-create-an-avatar-with-avatar-builder?utm_source=openai))\n   - DIY/open source: combine image/video generation, a motion transfer model (to animate a still), lip‑sync tools, and a TTS/voice‑clone system if you need a matched voice.\n\n3. Prepare assets\n   - For a photoreal avatar: record a short consenting video/selfie per the service guidelines (many services require a live consent video when creating a digital twin). For stylized avatars you may only need a few images or prompts. ([docs.synthesia.io](https://docs.synthesia.io/docs/personal-avatars?utm_source=openai))\n\n4. Create the avatar\n   - Hosted platforms: upload your photo/video or use the builder, pick appearance/expressions and provide the script or audio. For image→video services you usually paste text or upload audio and the system animates the face. ([help.d-id.com](https://help.d-id.com/hc/en-us/articles/30782586495633-How-do-I-generate-a-video-in-D-ID-s-studio?utm_source=openai))\n\n5. Add voice and motion\n   - Use built‑in TTS or upload/clone a voice. Many platforms let you choose voices and tweak pacing/expressions; for pro results you might run a dedicated voice‑cloning or TTS model and import the audio. ([help.d-id.com](https://help.d-id.com/hc/en-us/articles/30782586495633-How-do-I-generate-a-video-in-D-ID-s-studio?utm_source=openai))\n\n6. Edit and polish\n   - Add backgrounds, b‑roll, captions, cuts and color grading in the platform or export and finish in a video editor. Hosted services often include media generation and simple editing panels. ([docs.synthesia.io](https://docs.synthesia.io/docs/media?utm_source=openai))\n\n7. Export, test, and mind the legal/privacy bits\n   - Export in the size/aspect ratio you need. If the avatar uses a real person’s likeness, keep written consent and follow the provider’s rules and local laws. Pricing varies by provider and feature level — compare options before committing. ([docs.synthesia.io](https://docs.synthesia.io/docs/personal-avatars?utm_source=openai))\n\nStarter recipes\n- Easiest (5–30 minutes): Sign up for Synthesia or D‑ID → upload a headshot or record the quick consent clip → paste your script or upload audio → select voice and template → generate → download. Good for business explainers & training. ([help.synthesia.io](https://help.synthesia.io/en/articles/8662981-how-do-i-create-an-avatar-with-avatar-builder?utm_source=openai))\n- More advanced (a few days–weeks): Generate a base avatar image (or 3D model), use motion‑transfer/lip‑sync models to animate, create or clone a voice with a TTS/voice‑cloning model, then composite and edit in Premiere/DaVinci/Blender. This gives the most control but requires model knowledge and compute.\n\nTools and learning resources\n- Synthesia — avatar builder, business‑oriented, templates and media tools. ([help.synthesia.io](https://help.synthesia.io/en/articles/8662981-how-do-i-create-an-avatar-with-avatar-builder?utm_source=openai))\n- D‑ID — strong for image→talking‑head and interactive agents. ([docs.d-id.com](https://docs.d-id.com/docs/v2-photo-avatar-quickstart?utm_source=openai))\n- Comparison lists and roundups — good place to compare pricing/features for multiple generators. ([shopify.com](https://www.shopify.com/blog/best-ai-avatar-generator?utm_source=openai))\n\nPrivacy, safety, and costs (short)\n- Expect subscription pricing for pro features and custom avatars. Read the provider’s consent and personal‑avatar rules before uploading someone else’s likeness. Back up any cloned voice and permission records. ([docs.synthesia.io](https://docs.synthesia.io/docs/personal-avatars?utm_source=openai))\n\nIf you want, I can:\n- Recommend 2–3 exact tools for your target (YouTube explainer, TikTok shorts, training videos) based on your budget; or\n- Walk you through creating a first avatar step‑by‑step (I can give exact prompts, recording specs, or screen‑by‑screen instructions for Synthesia or D‑ID).\n\nWhich do you want — quick/easy (hosted) or custom/DIY? And what style and budget are you aiming for?"
+     }
+    ],
+    "role": "assistant"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "in_memory",
+  "reasoning": {
+   "context": "current_turn",
+   "effort": "medium",
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "store": true,
+  "temperature": 1.0,
+  "text": {
+   "format": {
+    "type": "text"
+   },
+   "verbosity": "medium"
+  },
+  "tool_choice": "required",
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "total_tokens": 0
+   },
+   "web_search": {
+    "num_requests": 1
+   }
+  },
+  "tools": [
+   {
+    "type": "web_search",
+    "return_token_budget": "default",
+    "search_content_types": [
+     "text"
+    ],
+    "search_context_size": "medium",
+    "user_location": {
+     "type": "approximate",
+     "city": null,
+     "country": "US",
+     "region": null,
+     "timezone": null
+    }
+   }
+  ],
+  "top_logprobs": 0,
+  "top_p": 1.0,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 9135,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    },
+    "cached_tokens": 3456
+   },
+   "output_tokens": 2683,
+   "output_tokens_details": {
+    "reasoning_tokens": 1472
+   },
+   "total_tokens": 11818
+  },
+  "user": null,
+  "metadata": {}
+ }
+}

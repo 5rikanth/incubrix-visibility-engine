@@ -1,0 +1,320 @@
+{
+ "meta": {
+  "run_id": "day1",
+  "question_id": "q034",
+  "engine": "openai",
+  "market": "us",
+  "question": "How can I clone my own voice?",
+  "checked_at": "2026-11-18T08:50:48+00:00",
+  "prompt": "How can I clone my own voice?",
+  "location_setting": "user_location.country=US, tool_choice=required",
+  "model": "gpt-5-mini-2025-08-07"
+ },
+ "normalised": {
+  "location_setting": "user_location.country=US, tool_choice=required",
+  "model": "gpt-5-mini-2025-08-07",
+  "answer_text": "Quick answer: yes — you can create a synthetic clone of your own voice. How you do it depends on whether you want an easy web service, a production-grade clone, or an open‑source/offline solution — and you should consider legal, ethical and safety steps before you proceed. Below are practical routes, the typical steps, sample requirements and the main legal/ethical checks to do first.\n\n1) Pick an approach\n- Hosted (easiest): services like ElevenLabs, Descript (Overdub), and several newer voice‑AI platforms let you upload samples and produce a TTS clone you can use in editors, APIs or dubbing workflows. Reviews and comparisons show hosted services are the quickest route. ([elevenlabs.io](https://elevenlabs.io/blog/voice-cloning-deep-dive?utm_source=openai))\n\n- Open‑source / research models (more control, more setup): there are public projects and research models (e.g., “Real‑Time‑Voice‑Cloning”, Microsoft’s VALL‑E family and related implementations) that let you run cloning locally or on your own cloud GPU. These require more technical work but give you control over privacy and storage. ([github.com](https://github.com/fecohi/CorentinJ-Real-Time-Voice-Cloning?utm_source=openai))\n\n2) Typical step‑by‑step (hosted services)\n- Collect recordings: record clear, quiet, single‑speaker audio. Read speech (scripted) is usually best; natural conversational speech can also be used. ([alibabacloud.com](https://www.alibabacloud.com/help/en/model-studio/voice-cloning-user-guide?utm_source=openai))  \n- Check required amount: “instant” clones on some services advertise working from very short clips (seconds), while higher‑quality/professional clones improve with minutes to hours of varied audio. Aim for 1–10+ minutes for usable results; professional-grade replicas often need more diverse minutes/hours. ([elevenlabs.io](https://elevenlabs.io/blog/voice-cloning-deep-dive?utm_source=openai))  \n- Upload / verify identity & consent: create an account, upload the files, and (for many services) confirm you own the voice or have permission. Some providers block high‑risk (celebrity) cloning and require attestations. ([elevenlabs.io](https://elevenlabs.io/blog/voice-cloning-deep-dive?utm_source=openai))  \n- Train / generate: the service will build the voice model (instant or queued), then you can synthesize text, adjust prosody and export audio. ([elevenlabs.io](https://elevenlabs.io/blog/voice-cloning-deep-dive?utm_source=openai))\n\n3) Open‑source route (if you want offline)\n- Clone the repository (e.g., Real‑Time‑Voice‑Cloning) or use implementations of VALL‑E/VALL‑E‑X; install dependencies (Python, CUDA/GPU usually), provide the audio, and run the provided training/inference scripts. Expect more setup, debugging and hardware costs. ([github.com](https://github.com/fecohi/CorentinJ-Real-Time-Voice-Cloning?utm_source=openai))\n\n4) Quality tips\n- Use a good microphone and record in a quiet room.  \n- Supply varied sentences (different pitches, speeds, emotions) to capture voice characteristics.  \n- Longer, cleaner datasets produce more natural clones. ([alibabacloud.com](https://www.alibabacloud.com/help/en/model-studio/voice-cloning-user-guide?utm_source=openai))\n\n5) Legal, ethical and safety points (important)\n- Laws are fragmented: there’s no single federal U.S. ban on voice cloning, but state laws, advertising/right‑of‑publicity rules and industry contracts (e.g., SAG‑AFTRA) can restrict commercial or deceptive uses. Using a cloned voice to defraud or impersonate others can trigger criminal or civil liability. Read and follow terms of service and local laws before you publish or monetize cloned speech. ([recordinglaw.com](https://www.recordinglaw.com/us-laws/deepfake-laws/ai-voice-cloning-laws/?utm_source=openai))  \n- Consent & disclosure: always get explicit consent from the person whose voice is cloned (even if it’s you, confirm your ownership of recordings) and disclose synthetic content where required or advisable. Many vendors require attestations. ([innovation.consumerreports.org](https://innovation.consumerreports.org/AI-Voice-Cloning-Report-.pdf?utm_source=openai))  \n- Detection & watermarking: use services that support forensic watermarking or metadata and avoid deceptive uses. Consumer testing and reports recommend governance controls and watermarking as best practice. ([innovation.consumerreports.org](https://innovation.consumerreports.org/AI-Voice-Cloning-Report-.pdf?utm_source=openai))\n\nWould you like help with any of the following next steps?\n- I can recommend specific hosted providers (price/quality tradeoffs) if you tell me your use (podcast corrections, narration, personal assistant, character for a game, etc.).  \n- I can give a concrete recording script and technical specs (sample rate, format, mic tips) optimized for the service you choose.  \n- Or I can outline how to set up an open‑source tool locally (hardware requirements, commands).\n\nTell me which route you prefer (easy hosted vs. open‑source) and what you plan to use the clone for, and I’ll give tailored next steps.",
+  "citations": [
+   {
+    "url": "https://elevenlabs.io/blog/voice-cloning-deep-dive?utm_source=openai",
+    "title": "ElevenLabs voice cloning: A complete step-by-step guide",
+    "domain": "elevenlabs.io"
+   },
+   {
+    "url": "https://github.com/fecohi/CorentinJ-Real-Time-Voice-Cloning?utm_source=openai",
+    "title": "GitHub - fecohi/CorentinJ-Real-Time-Voice-Cloning: Clone a voice in 5 seconds to generate arbitrary speech in real-time · GitHub",
+    "domain": "github.com"
+   },
+   {
+    "url": "https://www.alibabacloud.com/help/en/model-studio/voice-cloning-user-guide?utm_source=openai",
+    "title": "Voice cloning - Create custom voices from audio samples - Alibaba Cloud Model Studio - Alibaba Cloud Documentation Center",
+    "domain": "alibabacloud.com"
+   },
+   {
+    "url": "https://www.recordinglaw.com/us-laws/deepfake-laws/ai-voice-cloning-laws/?utm_source=openai",
+    "title": "AI Voice Cloning Laws: Is Cloning a Voice Legal? (2027) | Recording Law",
+    "domain": "recordinglaw.com"
+   },
+   {
+    "url": "https://innovation.consumerreports.org/AI-Voice-Cloning-Report-.pdf?utm_source=openai",
+    "title": "AI Voice Cloning Report",
+    "domain": "innovation.consumerreports.org"
+   }
+  ],
+  "web_search_used": true
+ },
+ "score": {
+  "mentioned": false,
+  "cited": false,
+  "google_position": null,
+  "first_mention_rank": null,
+  "competitors": [
+   "Descript",
+   "ElevenLabs"
+  ],
+  "competitors_in_order": [
+   "ElevenLabs",
+   "Descript"
+  ],
+  "competitor_domains": [
+   "ElevenLabs"
+  ],
+  "cited_domains": [
+   "alibabacloud.com",
+   "elevenlabs.io",
+   "github.com",
+   "innovation.consumerreports.org",
+   "recordinglaw.com"
+  ],
+  "answer_box_present": false,
+  "answer_box_domain": null,
+  "aio_present": false,
+  "aio_source_domains": [],
+  "score": 0
+ },
+ "response": {
+  "id": "resp_0c61a9b70724b78e006afd66e96acc87d0bf261a41e1daef9f",
+  "object": "response",
+  "created_at": 1794991849,
+  "status": "completed",
+  "access_programs": null,
+  "background": false,
+  "billing": {
+   "payer": "developer"
+  },
+  "completed_at": 1794991880,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "image": {
+   "context_compression": "disabled"
+  },
+  "incomplete_details": null,
+  "input_transformations": [],
+  "instructions": null,
+  "max_output_tokens": null,
+  "max_tool_calls": null,
+  "model": "gpt-5-mini-2025-08-07",
+  "moderation": null,
+  "output": [
+   {
+    "id": "rs_0c61a9b70724b78e006afd66ea67ec87d085c595c2d740472a",
+    "type": "reasoning",
+    "content": [],
+    "encrypted_content": "gAAAAABq_WcKgWrzPCmK3MZS_8W3CLsQx6sexPH2kezcSZYmR6Go7rG6RI6DfpOCGUlxxOQremy2skLI5GOewwzRvSuHqRVkO2k3haEkw0a158PiqIgSkmHHRfMDYwpiP2fRn0RsZc8GZ_ZfKxE8BF-Z1g1T12M9vIEAa1-JKNN7tqkHLH1n9Y33NWRZIuDHKUT8DFaRafR9bDaDoLmNf35nfDgvEyEsmjnLKevqxGVBQAA4LbuylsmPM3Vt0AMes9-hbVio86Ng1MWCdC64OU9M6c_zHoavr1z3jP_ckBQqTOW_Z1vKkb32JqopQP7sGT0QtGg4t7a2l4sHpDYmGyuUtYSl9mFJi7iAPKmxBYRX1DfhKYcQTjYwuzRywLtXlmMZaNKze8zl2D8C2NJiXTtA2TBxkZ_lxX5xEzBMUAvJcHqE618g_MuqlzChahytyhJEIEpx2xegKbQtNPTFmrskz1-Qwl9z0hU-FIv34zzHuBYmvG6EAITzE1JeVzQ6m5kFXPrdIImMzkg22hXrLxJ3eq3RhBvtt44-oGgVhxYXJ9BwgdhangyJsOJWd_ngvPTNV-RWklq6t3YN3sXymHz9jPaA0Kb-dlt2IVm4vBaX7ddMTnU3gQ1_B_qsjcdoDpmKIA13AiyBD87phSvcGUtgpLVUO5k9XrdYoszShrQtecdNtnYe6aaxiTQlQU0ygl80GmvKFNovEgDVQEiwTucnirLztzwquX7iioRLFREiSDIYK8SPxIgiWkrSYpZgVcNmszHoXIDnJIVr9B5P-b3SVYhPZYZ_nwAB09Ftz3AbdnXROZyfFpnYhTA6MQZQm36eca5xBFJLkJ6N_X-aTj3VF_TI7ynbs5uJATiSrck4tp9qgOUbRDj26wqY3s06413mOt0wFZk0692xdhtjxxfhcSu_JuEjLv3pi4Uvf_i6apqb7av_EbKAgFxeiKSqu-9OpZQXpUpaMHNRAJpneWHGaEgdSM09cVGI8s0lQ4V6X-_A5A82lLLFJuOZhOxS5Mt0P4wbtCQTkIjrS5JOjGdT6dcbz32l2vB_7c_oSQHAS0QCiwhd7ovs_rhRF5Ta2kc_EXrAUX20H_nBCitQvLyYpe_IVtqvrXedIdo0X9BgIYV_c3MbcdzSlJBgiGQnd8KArTXJrAvJaxJS6NhYZ33spBcY8JZJsQu8s7yoeeMEtHE8NkY77T_lgOwnYfnCGIdEuE-oiP37BCYvPEn_ywMruZPLCf3EW5Sk9dlI5sL11BvH-hv0iYvyNH6-ZpwTrW2alpBQChKjuj7D5qQr2LkxOujoUpy6DqhXbvVJdviBmqdKR132lIxXOZ6M28wt0freegzwz3QadCVtiPt4VWn60SpWMVs7aWTD8RVuBvQadcqJDmHkwCmWjnEqwW0RIPvVxKJp2N8XJtsg50txsZq1VVbM-O0AfX7-WN-YzTspiRz_Ea8x9ArkoYHSML7lDciwtcAcm40-g2ajhafqkPkkJli25Uw4eKYWoeKojvWP1R0G8Fcy5lOcqiezH_NPkCgbLw_ltvMxcq-g8oO5pY0tAbTfAiNb5nGQJZhn3TZy-3bgLS9Q6fMgkvLu1MmTi6YUieINaKOt-dFAwW4vubzJpHtKfItpfG_R5rgiWjSgtc7T0xf_L8GBNkWZ-o3EeD-z-VABVEwwd1w90Scj9QsspyvpOmzBXK8KyTzV7nzYGfZ4ZpJ5UbAfA7RarNnFEiX-FUsL78jtKFUCGZWIveU29vC-k0ke9U8lIZNJ-jr-J6H58myULO2-UOlTwY0UBtDcJ_MtK3z1t56zH4-otC-aaZR7bII1Cn-1_jbkHRCnyMJ8Zz63fyPtYvMg1fx2Ye-IFbwaQD-mc6ZtpHUIgpK36Mh6w18YnVJ5UPp4gXfypiZG9cF0k6oTQLZnssluptVq9xDlJkgPTh_EkhrZlIxUvAedwAc-Ajpctndd7qFhdBLE9nbLuNSDU9L4TpbFbJOyg8wZuUfXJEq2DAeiu7g3igW0JNjEEi5Bblub0jo_xgrwG_rrOD6AkwXETTYlbqmPs7LjCAYrCi20Ymg8fOkpUbeuKAHxoVVHbEfRVFKBLVf5YuDTaQfnviAQBUOVaNQsW-nwyKD5PDjrN9hzwLY5LSxnD9LhNP3nj2rDJHnVOdQjeR-EqQDOZWRWVICs6Io722OY73GoQyZLHapchrwKLg8WGNiIF9XUfW-uEd_H-5y2ET5hz57Ew85P5F486roDZl_5_6x9_GrkFbiCD6UxY9UTH-GkZy2jiN40t4cVaAyMV-CHZs4yFuFTJW3QUVsqv3vN0JByoqaK1yQwzV5LJD_YxsQQ04sIihcI0Vnnj5zTOKf852HnOKR9B54hqg0g0IxR98mTjBIdlrzmRVG0u3u9rcx7fZqO9r6lUWbpmeBrOqOdCFjf6Pmzzm1EZI3XneYYuGDnauQauQB29ME8j_DYD0T3KmtzD2_CQGsBWmsbOSKvo5zw9mu0SwyKPITY4nmXUKxgetcziCl1iEXigCP3qsh_i4yqJll7dFx-Hdbk1g9RUYOu-owsaST1oeDnsRLlAZ1WaJADcbluhUd2KCE8WgPwZOo0XwezCbkxw7fd6i13DQGr0VhG2sLT2R96C7dtzMwfPY5zjIcRqjuVOby05INLEFz7hjwxN8HcBuA6-wxKVyRzGzCmiFmwyIXj8ZJLb8CMLFKg0sEs6FRhhwl9NGzpwQjnagcX9CvfvJHH0jzrQvTgixie3tUs2-6cHBjNVYa8riIxy1tUuINQa7SmAAbOue2ZXrxUKYU8_EXbu2UAu0Gx0leT3170qOH9tqhMMPAHhXTFlP6ZXjFEjQUyeCwlJiiZXdNHe8r2A0-ifsTQkOe2Ci2PaJUqZLMScTu8ay76KGkEQwtCr2NxdjQ-llj2OZgJPPk62Wn8nxotR6YPa1_8P-INkgiRHA0S8lxjpJ9QDv_w1_IXXvxI7rfkiEsoxbzbHXOY_Jzk-TuVITPyKgBQNrNK-NQZuniJ59GZQbARGnkUxKSswypDlOsGJQ8dUC6Zbuc73go4psc0MsRiJXBCdHWwNmQaVIJxhQiMg2NiCQS63R1GypGUO28gMCqeiu-Rb0MLQsR1lCecm5MEgsxNXn9wQaYgtswG7BflBLhbJS5xVOhR3XtqrTq3pLOKgnQrZtDSIzULIT9tTifsVntBGttCjzba-lOKyyAREWMZlyPL2mJCMnS59zFAj5p6PlUg3FsN7B3HQISqgFGTQYEhAv-RAVOxerUGVoz8-xoGbbM_tfs4Ph1CnegZlaGB0pR0Irv3AFn9pUVvpb0zHl9MLku_cnTFtcY8aj5jwkgqWQqHVRnw_GXkTKuQ4M9iH2JuF9eOBIJdOyhgcVgddY-9_im4tmb0WfbpgHpQeNLJMRT6ZloGIw2iJ9zhP8gbu_pb-O6MU7nukIoRoZU2UMjd4JxUG6m-8_zE-NvBHTjEA42YPhkYHaEpSe4H5TIvqjVJKqJyXSXWK9diB__94cb9VKQ_qoz__EhF8OP5n3JTk9HSQSxjYteUKpgVSz-ptoKijcwjSVh7KiSwkr3NFyKhrFH_czlRqvkFNAsG6E2xWU31Dwikg-VL73m5VAE8dA5LSxmPwqdUYYytGuT5xUZDRdZ0GPMyb-8vr3hwtpbYoEHmkA_DqAC-3DnVgpgMxdBEYOSf3n_MmGav8Q8dUm3yc8KqoNJPUQyF7nwH9waIrKL21nbFc9KNRzkk-n57z7Qxom0k0rSbWbRkRWpkCjJSQfsXA8UhbL0YZ6yQWriwggNUMQoP4lraI1MwpxvG98LgJsfkbwm4jeR4VEyIbnF1mskKNiQOCx_KEZNE8gq6A4BOy_4Dw91rbx-nI-pkFfEgvhIe0vW9Sr716VOOoVzXPkvtYa8CDLCYdzgZMz0SnsvX7IpimzWJv5ivXdVq9hZk3uZfaajT--YK2ikb7jO5ewwAJzLq20rAgE72aSQOXH1oWiVgM_3x-Ij9Dox3GlaU82ErMyBYLQPwNshlzv9espS2qtB9efgwzyEnhOxajybjQBv-Pvp46Et9pglErgHdSNg15CozTdhcazm-LtQSLAb3Z1FvnRhxg7pEGeVNCSqcEUU3TFKvIKnHhjQdCdGLbcot_kh-JD5eZnB5pALeUEt-ombwKPR0x6ryJeWH-6srRUdS5SJOa3HpGiJXYzH6b51yszosIMoFDFE3ohT8nFz4C2zvpzQz-hwViVUFMqs4kKK2ocHZeTaUhDIxwXOHThuNaIUzTFFCX10PTe63odzmHtABYxReRQz3kH_jzkRvLzlwRioDqyCGFmmjpm3Xqp2BgJuu1sTuFb1wNUXmRvnUvNObkYwFTgFeUl5izPOvIrC-jxigturOGbDIrGepxGLMurdIu12x4olCIJa11oXkIBP-iBt2EEyUPyCxcNOuWnO8BZw-mCmdoUwJNs_nsblfCYzoE_SCzohiOXCXVX7Zprgo00-fHfboaUVSQj7xjSeF0IWFxWEQpPrQL6StvIErWoIAMOHqe0CaBr1FlhOANmftlz1ujCGkkOdXzzJKT3RajMaQgVMa3kDNjnEKZ9gkhcsNqBjWDZoMoaXMV26CnOXsXudwprPPmlIdB4paQaGPv5HX64UH0Xgx2Uk4TiqtSMpqjhqvjoLv5EuVPLCbZ4IkZS6r4j4_oNKNocwmzkFn-kekTkEFK0Kv3ftPn6TFQxgg9JeEcU8Q6bA055zbRt49ja6IblQugC9yTKMElhgYwRenA0W58EOSKVQcXvDriqZBa6Zpzx_-dB6nXd-hgRnP3ohJTDRIGIPWiQmhvFfCt-cgW14GOQGWp30Y9dowPjDkl03Sz4MlJPQEpjeKJDkJ8OiBOUSGpZEsmRUNl-842n6z9Dl_qPZ9zm8ktoDePP2eXyV6hI0UGxZSxmPPfIftHqWElikqtCrmCYt_76n466JWez14AX7UpJa_8D4PofKifIz-PqMg54uSp_kKLttRwAZr8Gfid2ibnixzcEQA0gvatAcIRSSoRW_-0ThkuymW9BZclomyyNgzUi3TPJo4CkvD1tTZpms54Tzrk8t75BUYSqRSa9jZEGcZAIbZjn1Sh2XrCBHJOOZrrddDDMu69vL1ZVYy1AZc1Kz7e423D3XAGVvzsPjLpvBQZ5pPe1BbISUqW-VqDq-vxvnJ2O5675Z5CAEB5H_t5Lm10FVmC_9FOMl0IWfZewO-6rLpILLj8iLt-IiC0JXwtXUQAVrOoAKyBIYn0g7U6YHyf734NpNYd-mfaxM6Zc3F6YdEECV3s3EmxlEcLy9NFIEKihYUfATqToq9JE3_yBlwMcI9QPD3dQZVlnhO1xbv0jg0d0iBx_wnCNhiX1B2-7fU3UDPAvF01M_ajJ9Dy8SeKwTXyDVU-UTg_M1ZfaFFdP68XuoGRsLVPXR0eDBU0ivhv_fP_3NkoMu_nxraKLydag2tUikdiyBoBLnuLQ94HZGRrJpDT37Yq20gmX-jI7ynDjZbqM6q7dbKC_uU-0hoHQ_GiMOIYb4VIT6BCdxuxuXysT3kVc_P62aGdPtKGG7qszP8vZ-pMl-bZPFJqJTbpR5647bIgkIt1ztFJ0lVzw6Pdv7KRZfvTOttiCdRzUi4o57MXrL57IvBzqx-iY4FS1GbvwzMZqZMkVSzn0YNA-NshEm1HRaTlWogjLLGmq--_hBvi0J7-C6U5VDNz-dVf8WR9RduGITM9UaJafKCYcfqnP0WT7zB4Bpxc8Mfqsza4F-8attJJ3UoF0wCrxsxkp1phjqngSW7OTcJXfOihclQgjWU--_GP6Pnpuh1r2BRijmzV-r7-tZAvTBg8n4mWJON5apCNdcOor9yxEKCdCSHUaxpgZMPvz6LFVW4-x6FeGkK_lYj3-XBdhWxt5aM9Qlm9PE1x3huPhX_TKuQLMB-Ig51xJrJ4RhJDgrfnKrX1mF91ZdRwtrj6fApYIvSLiPz_IGAGpjVJTBM35ZfD2mgjTiVBW0IzUlO_Ma2ys2zNlTzMe-nn66VfnhIqLJMJHyAg4LINlhaUpL5cS7by3bFetrCBh9PakDA7ByS21RNiEm6V0PTRj3UwVZZYxVxvpo4XBrhJRb_X3y3s-Ei5l7vRoSTztf7E2U5Kmt7l_i808tEwJex9-XpJLvayYZKe8fS3_TUevR5wCsdz97iONwhAh8PXbRWBnrQa05FijRe_kXja-Yef2UYbwqfUkb7fAxccy2ynWgAnqblHQPdUTI36dxnnypBA3DgbjfPtLf0R9xOEB5m3QHJiY8Y5_LepgCB8WlFFf6bdVvMBWyruKTJ0vI7x7-tEIKb-_ge-peCsiWlogUoaef8V8if3EazSpV-RqoaxEi4Vp4wMn5Trj1sdqCcFljviJnqMiwjwbFSsrvOEBkwMUyE8CH26_K5ozEMRb7a0oEEAcyQsQngNcNoXX8wy-aclQWCU0q4JgcOUq0R7WVomsNxZ3yW55zgOwgJBjuTO5y-7JFi5CEsbdZRUjQB9MKeWx9FkfUW-sqHkkp9ua8eAgmAuDUaih27XirKZ4VcDW1kpgPu-A0EnzSYejptvoSZkKipJwJu-UDWnyhBnmTvI7ul9iQDNKctfSLoEGHg9haATUCryTr37BPyLGzRYJxvUNnDgdOLo5fDS73ykwUhlF6HUsqW6DDZQHudAuNMqxNMSdLkrmisL1Gid4zq9-i8gH7M3Nqxu4F9uRkAwyB-rp0mx81g0ed6YrN0mL5sBm1cdz6lhzBQjqyYfxJq8GxDY0RT9_oPM4VIM3jDUpfLA0CvWFwqdFrsdQnYoyy5Wa7kt2tMT-3JwDQqa7u2WEGIjDDdY4mhiptKKndevQ9hQTp6EZOhc45TRTEXYM_TfBmNdOn1lfXPfLVtEyc-PjZtCHWolXIXG2gWUa4yjhqaDV_2xOEKuITGNMzMcVFIrguTI3WXNWr5DXEAYWUyZupND45tZU8O1k5qdc2Yw6F3nOQNSvuFhVgKlLyDUi3hRoGRg5ULNRsleXvVqcDxMaihyF0lFhFIxZz3yyIih581i8eMp35zT0SMP9-kNlFZuLO4nAErZraoVmE85MNceYkkUNPU5jLDuaPowNNzUkfNATghSFRqvf3SkLKSjnUVGQ_G_MqH7Fu2ybHUU98GQFOk-YZ1b7oc-UP0Bu02xa9Dnp7lLs2fkRieAXIgeB4i0bt7VPvC5YxAn8-pMXE9Bw9SzsolcAD_YNCX0-K5BeyMjPJOhCjCRL32T8b-tu_x2slSx83ad1s4fsSDwV8W9fz6l8k-5Yq-B9yJs3CKDXPiCvE3OMFNxizeO_2UA3E0USRqMlmva_A6-Nu6oHX66plQHMt9n_oV7q8nDSkcPxw2FLEwY7s4jCUZ76Mla3pIjkwk2ur_n-EsU3tGL1uyLEo57CZLeYRe62D-YK9bRMjTMbL6msOMOj8wBwrsMRCdoENaNgkHtRBZH5bzxpkHDA9BaRPALOKOWxUouB-CtmwuJ1Sz4Q0KmFDwkygRQYtETFr0Ec4cZ4w3lmuxuR-RQyINRiVC7oAkENhUnr_ZIM3S27b-p3DUqxu9eup9W1o8P9_sItgmm-olcaF3VB8YB3MIdr4CbgMBpHn-hxIN19umblupcOWTDvFBzm8V7wLgF4wbtdcX5Q29_Wnhlwq5Q4MlgwQswj3w6zfNXKCDtB5kkXW2bLlLYBzwRTUUKqd4M8CE5xMPVMUafrBQ-30HUIPFxOfq8BcBHZmAbv4pmp8Dh4Mlm9YRrdJNaYXGoajSw1wNs5auTvk_INROQ-1q7AxcJ8ruB-7VOAOmUhfP9ZcKKl8Ev6tGtHdijl1NyXSxT1XkS_2keELEYpXK8G9TH6xI64ptxQbc-ftUpRoHgDyG3vLzZZ_I9sTvcT8Lv5aym5m2EoxisCavA_cI2qRW6q10q5xIM4KUoARfGxyNrXcbtYi3mROcliaCS3OPtcl2I-cPW-ZDNWybKqtHeHLQ3HOOkVBzqjQ9OpA46Uh4-Vp6fFqzXpPupovlEY_iUO5UOTz9__B6M21S0oXUexGSTfZI2G2sJzRserKibb2M8_2w-C81WyiFoF29W7hk4EyJc3YQu41LLCR3tglPfF4n1tAIktx7CFF3jMh64Eb2_v_G9p7XmW9P",
+    "summary": []
+   },
+   {
+    "id": "ws_0c61a9b70724b78e006afd66eefd2487d092af43eff62558eb",
+    "type": "web_search_call",
+    "status": "completed",
+    "action": {
+     "type": "search",
+     "queries": [
+      "how to clone my voice step by step guide voice cloning",
+      "best voice cloning services ElevenLabs Resemble AI Descript Overdub Respeecher 2024 2025",
+      "how many recordings needed to clone a voice sample requirements voice cloning",
+      "legal issues voice cloning consent US law deepfake audio laws 2023 2024"
+     ],
+     "query": "how to clone my voice step by step guide voice cloning"
+    }
+   },
+   {
+    "id": "rs_0c61a9b70724b78e006afd66f14bdc87d0bc60006ccf76417d",
+    "type": "reasoning",
+    "content": [],
+    "encrypted_content": "gAAAAABq_WcKlpph_wILpZGRuI_hQ6LiBlsnrLlIvNks7kytSHAACp5N6dL9zL0uQM-LzFC0fnSVoqKavmElxLM1uT2Et5_H-uprwdSZOZKAERvxGtNDdOurSIaxMJ6XERXAJJMatIykDzb6IPLeYYkzTEM_WjcwXYmWNVTVUCFAq8OyLk9gt5NFDji57A6dllu3clBhg9GgaTZF_83c3xmVtF3Im1U_3o1gqevLQw5RM5u-bu5xaI6VY4HVIBJ6Rbpl6o5niTFaZ4DMorfQIjS-tMcrzADtdXEX78KOLLWO_S2-qiCwvJGmgHWZ-G60Y92bZV2_hyzXAKHKMMjGWlp0ZAE9a6afVe4CH70-TrUc9tJl2OWW_ItapBEbK3dkTiO-q1AfOYEcl6Gt0ZN5d93jUmSU1F1eL4nV_KA2KX-ATVSf1x5JX42tYTDurhrw-8SBY9zXNPdAEGpJAXo8qPwwDuFZUZOt0jsNcAfPzlaGupU54F8Xu9VI9Ob0SM9r1g9j2KW3LV9i2Fl7LEh5GSS9wS1atLmNlKVmHQWHCiEkf0ajMV4ic7fLGIq2pjmQ6ZaHeezvuL9epKwOTGUzmohAw3UBXGK9NqFZfO67TL-tGntyCg3pg09oC6eNek_ZK449Jpn9Ja2UQ9kT9cQl2YL8J1agzDdWjO4O35MuX_dvU4UfGOKdPd2MNpexKJ0OQBoJrEUdHGdzTAVeJYth4Un4RLgsaW-vIn5Q2Fv851N6lz1v46g3Wcaia1z69aPDNuZWFgOKgEM2FGJPhua3RYbZtKDD8Hr3mHJzOs_Jml6iNSR04ibZXf4CMGczx7Hse-CXLuRPj6lBO4jh68OnB5ZGGlrcyFdwM-ltjPdWCdTmmB42PDSXQmehIinGpC-Qx545XAysy6f4wkM0cf8DasPKV7Y-jFY3MKftyDYKcxrTvlZOMV86er8-aS3dM00dGmvL-oUhYZritdFKpVFdsUtmPr-P-t_w6lpd4FeuMdW0q4njLYjgvWzjOevAgHsjlomdLJO1fq8xx9hG92GCHE_FvKgnI10Y5FYpn4ANctmVnEYphscXeGn9LN9jq4JKTArbUEja4Rix4qBl4U3SFQOBVdt3UJ0NT3CMEuA4DGUszRnw5WOeFZqb8c_vJ98ptww-kwqxcweEItlHob7z3OlwFoxAwOZRZCemCZ3zoZufV2_mIr017j6zLXRQkP_iR2jj6AvIsEf-8Obd6AzJUKWCluMY0x0w-qekAxLeqMrkNrlEdkf-aopd_sCiI92EPI96Vvo7e6gp0XvvNMLZjUsKx9sJMpl16voKEWtKTX0aAoryjdrvacHO29JFzPjTUBWkAjwl98k8f0_V92dukq3hfzVQ8mDq-M_nej7kFf5kgX8UTw-M52JAgFAcMR_i0Sltst6Y2oFbQ-iJk7Qs_RC8f6OBz-U3t_WPEmCMSrWEf6A8VHmmT8H2lB2YKWSIwGcpR_sY1iFK9kN__cTCGwptWRDHgvriZEYzEzm3Tab8x2ztSfvEwsxllQcpJz0LjHhMZttus76Q4jP6xn49JtFXqLvijMveugJOnofIWmKGkbkBBn_g5IKyqaIILTFiBrwce2aW35myzHSY_rIkXATVd3g-avZQQnz1FJFBaWvmaRGhgVX8DjwawmxakywBr4rhc-wLbFQTpOW6W-mFvCS5CwILJl2YXG-wpk5yOMHrdzS3phmTfW5DNO1fMoNVtkjuiRixPjsIxbLe5bd_Ry0El87TVxvrcMafc6fYqPCwgVWiR4l_s3-c2OCdN2Hc6SWaoODKx61nt1MNGmosdZJgKj4BL0OFfsCIHWvEcAySyWRp0SXENJswOnN2R70jPTsYKLxKilM--VVvQXaKpdeYaTg6dWHuNp2RwonHtiIe8p7V5kmVe9a99n9iZH3qWvFZMPCKREfktQgdSfftruWlKR_kpxFDZxUF8UwOkq9CI-RniWvxFmOpw6Jgf74J5jDKFi4xWHOtooNRws3RXz7zHmWJGPAZ9NCA_ZoVMrgCv1GK_2E6bO8cpqgxDnavGB30Mv9rJYdfo-38cVc_0IKhMY1NH9lQ5Y9q7v3YrIseYjR_0d1cLTWz-sFUK75FidULcPEPW9pLeeU0GDDWeEDErBzdoBmK23n_exZC7q1GvXb-fSuJbI_XowRArbKuaA_1RW5aTd75DX9j9IS_n11VUp0sro-h9URZLT2fTTW99zkY-xgXKB9QM5V5wjP9_mlm2iL6XTNnHtC2wkTuGsiSPuaTrVa8uPPYE4-1QbYX0DsPyc6XLqERRthriXvjMYG8HYQ5GpL_1OWhOqyLUb0hc11bLGrHmDTTiUB7K9Rpc3MRy3y-6IwOJ_Q0jACVeN_8nYUFfpwvUbHHgU0rxxqTPlthHiLSDWFnA9L3YBpQqOadV-TbY2HXPOaKdSxfHiY3eZXYXd9VErudKzADjaRkqJqDrveWbJqyke4q1cS4rl97QD7vCk0nLUQPJGvV7j_64ZHe-Ge4tyCNGXeeEogGn3EFkLew_KxLCdREFQl6Yi6loOjBcFLg4a-TvpT_tMULi0FZqOIRIA1UyCt8GlVPTW--h6-w_z6E6XQpp2rbd93HlEBIpsy2Xlv2n3niZpVivP5SJs8v5oU8YSCOZHTMzoiDoZnJLbdYSCMYtFa09-p63DVzFTOpZavBUlK_mLmJzPxAvurpTXAsmaFuBsZooziBbOkxpLZpx0mHrvOvIH2Z7zFKqOpVzI5NXRzZJb8cmPpj6jynYi6eOHi_SmlwzN-cTPbD2QF43hpBTTs2KfElXlySTU97ECdT1vyA2ad45i_aRWtm7-SX67Lba0eET0JP9qIA6G48tE_0igvvH4QfJQNFISgoORswMZP8fQSX4uBY55WUmhh5JWXaOgH6uhApa1TU3nW14tuv9WrZ4LCfH10QIXT93oG1rbtKriEDO-UP3ZuGkqGjyvl6Xq1wBRMDng356j_sdHJ2iEhJ81UDoXOsn6DkZAdQNd5Un1Xw9zeBtXKKi6Z8qvjCdgpjUfNUwnICfQ5Xoy_z-tVRizF9rOrKP31qQwa-aFQIul2yBF-YnDKvDAGPYqWTSiDeTZia-H2X8TEQ1JIvDuCZALQmiSGr5oLsVBwm3leHmfb-CiQrbQVwN4KdtasYkpy3HFIRPlrlsV1T6oMsjVlcqX_YLq4Nz2UGFWssaA6aGGdCMhMQjQh6_tvZ8pLzj0EXf_AaxXjGONsQkv5USTfCPg5cWDBvg5ymB46CjlMasCuIs43LGRhQJmEuzMMT9YssHTEaOQ2FIaofTI-9PwMVFJ76Sk4fBo6it9Yu9WYqK6gPH_Bxdz9WVfwdISAhwelXCRnNym2SIa6XxoXzBI_iOb6lkif2jz0dY4jQrRmEQK53_isJhJ2XwzdX8FS73f7Gxw_L_-eeS4Z5rNCivJ4m4Bn7xehOEJ5mRvPyh3cy8RsUR6kyR2btHxUsNMHSE0nM4Ro8dQuVm9iltc-qPparaxvk6EPcMXPqpKojfWNRN1zOgvZQcalPY2DfR8yNGgwMqMRDEpHd0iV8FBJBDzz2I80VM68qEb87Zt5x9hQYVL3F1odHRSWACPYkQ9LcwrK5b-SjBxeyVaECtYmh0shUAR6smY4ebOSXu6zxcRrg8QvHd8cdCaCHrnhKX8o71sLlelSyrIhy72kc5eYfrzKOD3Skf9bm6qedjD3qsBuNG4iWmuaHb2Lh-pQLt51QpYuZ2dfL4dfrZ2h0aPdZqLOa2s_Yu3XckiNc2uACRFa9TviIWY-4WRmO_WEDhtYaWP1MDOR2j0_325Sz8M-yjqMUom-OCfXYijp4_y6UFy42X2-P9-3wIpHFB1W8Gnw03T3WFsa7lWNjSQ_U4xdtINJ4lczxQ__1iF-qaY2AYo2YbLM_TghEBOT9AkR5kotyb7Smp6TImxCltGMmU-auxWeGZH5MwSVEZzSiK-v7keClG78fpCGKzx3uc4zLXxqwfKM3FoBe-iJMT5vYEY_Nib7f5oyRhT4JsHZ5faJFjxFBwl9TO-RrSmErOvz0-CqvYGgV1SWM0t1ZoeME_NED91FkDyP4i9TMXoPo_ybQQJsyBehq1es8p-qUtLal3GAlISy170nkhbE_zPG4zLJBKm1aBriN8ZZgG2ll1MXch3ml_XeUSg8OXeofHsQ2jCiGx42-TO8lHy0uEfa2wz2laFbEjE0wXazZZqG3YgPXUlXZ868KV9aVTm-piPfcFIX_PLytK27SJWEVfSSSiudTPtpOCiqj0drO5C7QiofV8__67yuBlou8lLsC3UYqQflX5DMtpqdB43e-D5SmQWUZ7JBXLSH__4sI8k-guL_vI2SP6ecxSbtgkHB-boZGMUxfLDRuz6Og-qnl2Hh2IBiXiEc9dCdCnWn0_b40movMwLIJ7e6KUzMWJuax755r6fdG4tKD1U4B3X-qTSN-kuTFD91DrU6odzE-ZqFT_bfmx9yNRjbOzIV0RSnKtiGWW4QSpKJXKzvQwLMFTaPqMOAKWh-1Z4P8HAR1uNoKi0AlrryjB7PibaBypkYNSynqEGuNbQp046oOcBNLvuROozevRrCc042gkA92St5wAofIV71DijEZST0nHznDn56LWfZAQLsBUKkW9HK_Xlrjl6PApzZffOXaYvJxBmYMoEeP3OsAQARpzkUD1TyZapToHGqR3r5L45M8sRpm6Nhz_E4DNf40sjRVPb1zP1zMuYH2cjr9Zb4VH113EJEy-braPTYcDTDy-zpfmECl4SYUqX4t7dheUIqCLE5rufhGgc_R-PCtGoQXTbarL05mv_wjXIteg39xqQaBGiNSLk6rWaBV9CrqtcdFbk8aAQ6JbOQ3lbynq1TZzNRUTkPnyqHhEPDbgaZp53aP9PwY8W63FCDD9SiPGSTW4l23-vyDeNcZeg0QCXyMgzFaG_Aotqi4thGIbHaXTIvazMEQMSZwGijtza63ArhODry5cEiposbp59WcTLrodHE6KgZ7SBzhFaT4hIvlLDx2MJSja0-P1SYKV4aA4RRQNwUyM8uqQ_dbv1rAuoQifnS0APrqylz8JHnF5zJklWFUr9hfilo5gbuxIdH9hkTlbjK5TweknhdSQfjIGGmIAmwlBpuSPHWj0GOj1_IgZP1pASr7mfRNdfAGlRKnITXR64A8X_9HDRQOcQNvs5kdm1ybk9UCjGq11mnJ9zvJJzuGaIxlNAi8s_F4uh0UhZyML29X4VDi89rk9dJDLo3SQBZCJIRQy2pb6jv4PJf86QsTOWUbk2IirtzB_vg9fkx-fMr8Eo0_VX0xGGlu44lCveNi1A921V0QzxKMTShWZID2A9mqzmXPvEKm4jQiP_qaZX6dP62vOycI2XjDlPEBFxLcY031VzR3FT7oN361SMhhOUZMxOubQU2UCPz8Bac2U_F5dATpN2QqpJwJPqK6208cxVk4O20Z-iKPOtaDnlbhuKGNFuKkfUJ7Rif7fULWlgUWQcbuU6tV1hhKO8TT1zFEw0Gs1Uocgtjl3SEoloZ7V5nFCBS0D4cGvE-4DV8WqLKcbvQgOkoxzHv_ZY9KNxxZdAZjy0J0PI8EITq49gfNGXy_nmQKkeJEJxWlBbqNolkwt1LUyABg8Crrg4TxF6Ov0Evhhq-E-JV5zgPAY9T-s8aMlaRkMKeNUz88gOPCDnSSGlmaOritfzOG54MXgwhdkAytXB6qmaAIHajybhymhL8Wfmx5qBVy1wQ15YyaC416wi_HmKqdt5FZ3f7NJC-Orn-ookOwI9vBRPLK6cdVbSI5wXl9SPjLa66l5UVCFwbNkLNROXKOkiH_UMLPsU_TIY58F2tPCEM4zUyRkqcjUuWs5kmtBeJBxkD8pZ6Zqhj8TRXFzMhM3R7XyrK16JFHbyyle1IOFDQfOzwZYevYmf1R8EtszDVS2Potx9KLVOPNFf-QsCeSz3yY2Ey02cZizXhNptfpIs1fuhbG5bFEXCirsTu6HHqIh0YsoF1lVZxeY6HrYlv3mRx6aMBrvhB7nJbO59UFu2a4KPP_1Tec2BcuIJR7i6i_Mla3q7l8Nfx52BsXZsn8YSgAXIVttS_5kwWcMcjWb85EreXLk0IApSRzyGB5Yf2i6D9QzsKeMum8WTG2YOsNFV3im2ar7uxMPuqBNhsdfu8-bLWFGZpdYlO-HNyHR2n9KlVevYEQoa3Nho4R_V39WHVCWSZZWCBTXig0KVb7lMtWB6PYmVk6ItPwSKJSLhnXeQdR90tyGRgKr-Z0q21bPz59HW7ZHdlxRUqgmJSQ0ifwdxKQWgDybeqkihBIVYy8xQLHdykzS4Yn5dAf_VIyom8wI4FHrwfxiVU3cxJeb0SCBk_wFw5-VeLD3X_aRiG2Z5i9UWy3-Ry1QDD2oqscDFjB5j_7G_ttPy9dWQAP9W-Pls_Pe3p5fZq4Zq-88Z-2m-eWLGnPICjKHV24jZ8GUUozLZsgb9p_UOmzsrZdP7jOinjWdMlIDvFblg2WYiaTbCaY2NFHbtEyr38UhDGijMh49u4JxU_QVBwTlx8v2ugBJccOqUftflWnp6CPzKlN4k97716tQ1KZHHOrX1974lnPjBV2I6gBR-Tfh1RAki9E5YRk2lw0SQnjveYWlAPMt6T2r2nvaX7jlpXq1vlvQrBltmzpcn5y0GB_tg4KWLt_xZiv2A6y9JxGpSYKIXX0HqwDcIp_prpqkLMCQ3AzyT_Zyn-dpAmen07jOEKd0QCiqEnNDwf2aqLLX95AVUg-nIT9Sa-BEXzBf_4SUq-j_GCFtjkfT5-IyWtoFXJ_--OxIlSqIIFAnQ6GIMqB7Ip-6gmi_TpWTzcLT-dMaBFTJtwqh0UHTnGCvbXyWITtsqA5O_T2mQabTmIyHq7Hh1FVhkkC7m0pjqUwRLOGa6TwA4P1axyqzAhZIBGpDfmq1b3aaEfdLNyTVGqm1ZvVxpeOTodaklxKORG15Nyu-O9t-AqTryNWWX-y7l3kxQ_VORWKoBzxQv9irSSSTC6EazQ9ZpIicHHZwX2120eLR2OufJJ8gwck-8jyyD78Z1huU3T-SiHl4ig88OFy601zw0XhL7SsYCZbvoLH61jad04Tf6i3-Im9rWRR7SRDVnYyZK53ViBQ01BXzNYDhDu5_FP9Ag-vzcxEDGUUYLZyBwftoo91c-yAjcel00ySw-UdzunyVy_1wgPCy3iPnWYcAZaVPS0kIUj_c0Qh5rMI-Um1b8yuWwefsDhtY3XzcGeFvXFm5wIVPrrFvoDI--5_ORitlFJX9koKaCH5qzIqtZ1FLecujDJYEfZ2rJpB2JWjK1oHs7qkcNrci_jz242nS9jS1W0-73Q0b7JUG-E5fO51m9w0pfZM7yC3C4bvi13Cgi95Tt2MatNUMG4EYWqItStPS-A_vOdiRIt266YMOqfLPA1Dmndgxyd0PWbVFel6KQhCmNWh_CWwpOQx09dlLAVpxdCi9tVlNpJyFqAAMMLxThmQpU-nUluF1ye4utEOZiTmoWZg0wDH-wujtUwrL80hjcg5o5MyxmiR7XMZ_WIE__QZGXbQq6h0ezdETH_HKoeFiBszO9IJOCocYg5jASJe0p0BWXCIu5bk_907p0tFIM8MOxHTdmEBzUL06xdScYSoMTtJKGKVSnwPNFcW5pzNHgTTWHSYRD355lt3M8xI8qEeAy5hBW30wKY5oA-RYWBgdg5z2Pj1BLYmvV4P6qDbSuAjnxz2LWy0_UU1pY96S4BBAee3GpPTV93VABDxc2E0yTb-Wts9KCp5EcB6QN4iPLwCt2BYO1F_umPEjKIV6pu-Ypu7bX30sQZ1iG6iMc1qovL8CG00zJDjLNOEeXO-b99twExgPXKi9loxcoha1AiFSmaN5GDwuLj-9eig0ju_thsMTNZNe2yJaT9bi0AGgmZcDQDgEYVZtFOZLj8JqkS_-3L8S7nTsX49C9Nc1M2tsI3QuagfEHbsSu-dTA3T_oxWwEkZWpmijn9f9BbEHL6bB3SlIO9VuLnvS94A4-X7inQZEP8oACMtL9Q5X_Uruy8c96TPnjmQyJ1wyTTZ3DqqVuqX5va34xN--l_Pc56WskWhP5eTO5lt7iMiU07kPN4KvEszkGnOEgTL9sk2sFTEpfoE8uGyIIgXG3ICOf7Wq5k6bFSHlXvEiaf1cLsbfKCBv51MzKYqgzfkyLXZ9omjgrP4T_Rk-uSYCDZ_1lDRk09I7VLmRLO7LYLWYSYZ3roEr78XeHAg2OpAILnRLcEc3hSTGw_w0wMi53-iSraC-n2xng21f7ufdE0BKbQaHShx0-e4zzRPcn9gpwmQ1QvHtFJD9WWmznok725tGaW60LYk68rLEJ1R_pnyHId3sOuxZ6F6KsZfUlgbULIeOjRZyAW3rkYEZjvg9wzM4wAJUaad2-fies4AKgv7kcCb2j4WY6OujR15FVtfmTMEGoT4b_k9FwLlw4keQPLjeCT05Z23rzYPAODGUvmq0H05lEkM7uF0YJFLtIAJWB9FpRDyPTEFUcXHkvJYaQ-uOVahCKc4RX3Qgfy9dIq5YFrOvBVD5xp_utbbbg8y8WiO5xLq8nP9-eqxuv5lRyS8WABaOJnAPqdsCL4U4PcPqZad4UixppbdAiH8OnIMLG13CDrN9InJJyOZUtKDqmZ_VhzfA0pSOECSBe376Jgt27Jqzq38kTODZeUe51qNNzA3L_8sCn4pQl5OrWfC0LUkGDVFLX0KiiNwAAqQ5qAO207uo_erw-WyvCrtM2N6aPmRQjcPgw8hgfnDrxCGd2pQCmzYRy0xgjz1HqeLialvmEofv-dhzxLHR1gpiRxL90YXskyeOn_Oqg-iyUMU9qx7bovokXENG80YAmAIxmhLg1iM3Sd8NrKNq-_VRMIUalNYcWpUEfYwyIapaA_y8RMBQkwiU9VvfCrTpkVLW0yIquZU3yMMsF3cNsTp4CyTBZBTIdFgtgDcJOfCiabPfCAnu-TB0UnqecIo69Mb4bll-3ldF4lT1a9--9JXAvMx2p5spabLrrslgg4nvLJOD32XDpbrs-q0xzNylqmyeprLPLu8RfClsrB9DQL2AY93LSmXGwgIWeguMrciEjiww9395pAkdYk_WeVM1q9pbkMbUUViKpm_UE7Smx5ybm_hV-fa1QiXmzTIVOnMK0SXxgIYM9GMUSBr2N-sTZ4QuJ25I6LmMd_ujUn9He7SM4XW9pO52xt-e7GDSV1JNqtOs4PAmWZWR3A4X0RYEHuHu0J4PqivMHBkRgDh__GdWf14HTX6BZ4CVC0hzvPyAYz6Iatnju6bp9eH5iQB9RftY9MOLMAunhTlVeDX8AesliEVMAHorksgJFgtYVOjXdeWcMEiiM2gkQt12vf-9SMFPnzdn4ji5S9dvH2ZiC3iVy1KQ6YuQx88uK1fE3jGatScSdcV9SePAN7ixRG-ZhWwbV_918K8DZKt5z1qdTi7vVbDE7HLcZ8pHoAlSsvcD2Yq4nbgKIgMne6NYLwOCpEt-d2QijOXOTmSoPZ9ejUkKF0sKE8RvfhNH1FQiUIw8hMxMnE833VRf891rvfWVJonPAiO08js6vAk-88LSEe7EhFWfmrHb1Xa05Vq_vf0LI24a0HNZokSQECnCibeCUE-gbW42MbXrFzZGsKoH9EnHnct-Q6FEK6Yp6nSMkfp6RZjU5YPCcp8BYxmDfVRkWZ4a9gpUdZkLarG8AdyartwvJSxDINRK4OwNLI8snI9hj6R10DLXHERRT_58BCiNRLaYO7XUPP_zk2tdbwyQR71BnMcGy_RDve400KHT6i1hooOF32MlGcKBeBk-D1NErp69qr-esGYAQb1595_0f7a4rkAoEk9hiBzfty8aXXmwQyS7dN-o6nOsLqlpuyOXoyoIrxewDwWTCQYqwLj9F2rS04UneSFHcS26vR3HPGajQ34-igo8MqEFTu55gNf-9JHiObx8IROv17x2qL4Jaqm7NbBCpChBM5zPWR1GqkXd4p35gy4BuP8dCV8oVf5D0hg-komxUVw6Oxze144gjNg-lVc5nVJGA08xzPtGkUULOqJrXN9J-QtaVKAyGGoaCe1AZ0X-bq4nY90YO8mZrDk8XCz_jE1mqqWD--TEiqWreFLtZf-VKT_kXuYVaGCiuy6x8OZ56GU9ItIWNYzPdN7CnDqd_E6Dshb_sb3i_xGkss-rC68fULe2OTTCMdGmUBOr2eWrig5VDpjfAAZdIwSOzXYOP3O6r4hQUG9QmlqidOTMasYkaF36lUw4aJf-Ks027dsKiPCP2s3E_antFpC_aud3jjztSkBqQN8ftnHWWazyMb2L42KxH8QRFA_FKMfdQ==",
+    "summary": []
+   },
+   {
+    "id": "ws_0c61a9b70724b78e006afd66f7e79c87d0bbde7c916b05f8d2",
+    "type": "web_search_call",
+    "status": "completed",
+    "action": {
+     "type": "search",
+     "queries": [
+      "Real-Time-Voice-Cloning CorentinJ GitHub",
+      "VALL-E voice cloning Microsoft research paper VALL-E arXiv 2023"
+     ],
+     "query": "Real-Time-Voice-Cloning CorentinJ GitHub"
+    }
+   },
+   {
+    "id": "rs_0c61a9b70724b78e006afd66fa4b8487d0aab3cb4dd2236f8c",
+    "type": "reasoning",
+    "content": [],
+    "encrypted_content": "gAAAAABq_WcKaDd5VbXalgVljyzW633nN7PG_EnZNX9PdFEsccth8ncp57IuCRef5N-seKhpGaTPxI2vFX3dZipn-bd1ftG-aOxP6VQFprHTLH-68hyxA_CIiXFIJHWay0oB0AiHHS_-qKXHFL_1ZJFU_bbjB1Ay_-FceL3T5LOjly54hXKBrAtxid5BSO_v6TpUBfDtmfA9tk7-sKUj35wVOCLSCv8GRUea0LhWBPOWVjCeW8ttDgxDMsY6VVFons158F1B7I8HVUoGp4ZvCFSCaisM8WKh1DAraQ5Jcocw38iVwZ240odSSuvD_iKEgRZCkr40iSchFcFlZLxoUZuaYiSZbnsbB7nvv-0WEj-bixSXR1cRzDd5u7KX2PbQKEvP26j-AOr134s9FQuQXx7cwrzW1T_EX22nxgMjOXl8ExCAeHRVIXdiXT3dWz5nOrbP69XDwPvZRTvdenLXTeq00e8bRyAVYuo7nRtFhrZyz2VFZOLtdRD2KWI5yp31Y3lhUSz-R9W3wHTbGWzWg4Hz5SK54Sg7f9bQQP115BE6kvtwH4_VTzDNfe0Xyt1OC4gvUA26E1i3ZoczSJUyYEMUDwFgAZlB8uoRCN7hsR67HlEngIWr_i9hobq8ZdGHAmVa5V6K55H7Ae1G7SUrNrWkzQCbj1LroQRHMXTgIDU7H3F2yNm2YOhidrC7dvckFZksUgZkhzsWTabMB7c8ecgjwkrn2hlkBuj2ZlbN1mS7LaSpr7xFeOxd_-9ajF1gj5Z6cvBoK__IeZNufGjOeufusENp9aVD0RpNiMTCC8O9opVyBxXBO7zAem4qbAvgq5_tQAy77edmClRQDFkcfKQloqSnbr1j7iia62qHwhbiP42j-NpwaInNqJPcZI7Dn2O2fyqvhkUqTCcdYjvUQS7zHC3OZtY0ZljBPSpkFiIRaXL9IHw5yj1oxNJrchRUIxG98RWsL90WMTBV0STdhdXdgOSWl9Io_MSTnNdsUtk0nJ8cmc2EKWQmH3RV85QEg8O0P9wcWpT7HTeKlGa1n-vQ1P5qCLXuOqvP304w85tBYZtEX5BN_hEYzIJYsgVZIAdTimG3bzdnKDkhlaQQ06f6TFOWFImaLvK_1sgLsEAcw3coxMO1WMSplWSdf-aKi2QcWvnwenUta5tplOrwayNHufLZkR9Hgu1pwoU3ECyxXLBWLNciCx1Y2-ime3nwVJheovbdvLVAdFZRY7CddI5wd9VPBMQXBtndB-sARCNjdhC4fRNnUGyiOgi22vMwOKOOwNAwkaBsWI1BqaBP0uaR3TCRDkDkgR7JrrqrMvE88rCwvZCkkaGGiPy96LG8EfPm1be6kjpQ0RAPWIKre0-UD0u2mEGM-aE00ldD21FU07f5L0ZELHU_MShcyZM-tXxtCLfVDRAWUVViT5w1V4AWTGsKkJI7zp10HX9IwRQvTSWFpuQaLhfT6pOxHUNQ5w5X56HarcafvrJYhE2WDmRsMZ9QkXh1AVBIRiDInY6ayrZ2ebee-5nJ1g2qufhx0aPgZ4oF1OiunbMyCA2_C5sa7lf5_iMETXWvpWAwcbWwY75iXVnKw6hh2Ap1Rvjo3OvMvohNEfK04qvQUNscc3IWyr87iMEBLdsZERSfDmumZwKdtdyxF4xazP8NgtkK1Q08_TJnSvZEG57T4HKSTV0EfF31l6n3WGZ_NelyBRmsE6H7-bw6i6ZKFNCpz3pK3ylJtj1AQDhTrESsyZZmJjlE_jhBTxGGKKsIkYK0HbC8lod-8mNxtuTI1lVswpxMhi52oWebJeZmXbbqQ-rsI6KJ1r49PJ8qs1xTVAKvN1xxwlvSo-YvXXw7I41bCBYSNhD9cBE-XyUUCl0oi97qWPRmowJVA1qvA2OUB6qswR-LUFE2EgVlW9ap9VeqxskxSFDsdb2dnUhro4pE8nuDmCCBRuPBOfJY_Hg-Fb5ocwqIkB598zAci6_jePYqRXzhfzGmqb_PrywKtzph39FRBZAmnV7ZjNuIDiUwb00QSZQJBEQbBJ5H17q3a_CprJEAUzhCydEG4x3SQeMSRVLaDUlLQsHZ7xEH2PsQePaSO4NAF9SpT43Y7dtbFm6-F-3rMCKWSdKVFv_n2QV3ZTvS7VUiaKkwxuIN0dfqeI1t9mq0l8TdCh28ZcRzVXHVwdYBCEE6c3hxZPExNqQVylfn8nFYg6eJtUBcGB2LePpVCb3ASdff2yQMN37Wckaa_UJrQ-GtyP9_4WT1-expv-XD8itTymjKVEawfiUaGpKXXfqi7ylhMZ3YrEVdJ9_sz3WEMhpMEBxhfBkSNguTIZhVogNEo59YupfwQ4RSwFSyLhq1NIQPo3Pg3Hivzm_Zw_32twVAVLFylEmmtHPo4hlCLMTg76DAz7vK9F_gBDqcEu1M2cKFTanlLBYgcrBxCvmeAWfBhKkEGLufvEKzlV5mx60zD1CBsVm31lYAtikacUPDOQuru8_SvwpFXWAXKPlLYnoec9JIMBtpoyvncNmsOAi_decR0P29a4DcjMY297Z7x-mJ1gj8iI-d31odmqJPju2PQ2F0Z1J4GwM9-l6wHHh5X-lslGGrjfBoPsYVY25HhWfi5qm1ocej1oOxXdere3AnjnOtCDGdFeU10TeUuWt5plmX1-Stjfy6ROoHddzpLOp1Q5aOD50RyxWW9is2U7iJlUZnedv0cuzq65c1Fn5zd14_FFha7MrHZrqdmFP-Orsj40xuMu8ZVvvqlKixncdSrqkO7YUxvBGRpQqEx8eySNs05k-XKqXerGnHWSpjKk0KC7_MYhZSpHoa-qWbhD0EdTAs0J1B9p7s1NMizlgbjlE3Y5RARj8VO6FKOkE9X2TOp2IRS0NT89tLPDroRYcUfFXpBAFil3ldHfdF7bzJ5riK3i9Lbc7frGfFeF0U6JFpbyjwU36XpWgP37sR7PPUTVfQ_PnEPB2V5U5ze4qyWA9Qtgdpza1YP99KiGeP4TkIUnav9MmsJKjSGLnRD-cUQYODs5bSuL29XpN7TlNhWIbgxWxadkJGgduCrqQ-hCpdb995T7dYsUJxtdY5OqLBQr5zXyNi0qKgJBg6HeEQTaO8fFt8W0sVilTvW0zXwDft10mituvI_8Qzuj3Gfp4FzLXlYAMZi73AxIY_2uYeJU-c8af-ewgXGiImrQ1Mg9yJN4fWiEFlXQNsZFmnMN6nlmxoxbybAO3AmzUGF1sZi3Lb6X5aslzgECdmSprknSIuDm28bKdJZxNCKx4N77ztTpsDh0KnXtT6CLbzmYfEWefwlQByt1oz6RDSWs9Dnqh3-1Q2miZd9GqZyRddW22PLmzGW4KJ6wZ7coNHjYJ-W1iEKwJzi_zzr8BeGaq2lQ_b44dDTpNO-Odp8E4lBxIUYj3VKRqcHrxwl2eaoS_IeldCdXusXqJgkpfASx-_6WWRESjQy8XwLy0ELwH5Xes_djYA0TvuVE6r804JrTyEcqgYrtKMn_IoPVQ1UAMJyNdCaxQF7W_T32KMmPWEuDP-OV8rsg3X1RcTn3fR7K-qYSmMN3AU976nSZ7GJSAzyogWN1QBae1NonP1nJP8NDoUVFr88lI48NByFkDXQP6mziBzz6egHCC3Bszrnzm2S-wKg-xeNoaJ1vSgzIHBQGlOFzxq7qflFnR587vIK4M2jsJw4nBzscbt1npJhplJ9OwJJ5BOs2bxut3LXOf5-X0gn1NQZSSfl72BQBv4qo9_S1nH6T12_JQsPmGplB0LjPf7zbKdPtZXpvdt5AUm0sluWCoL1P7U5ccieSPbhtoDXTxz7-M6oW6AIGLVPj27kh7KKKbVyjCSJzGvG-3LmFoTwuWVq0lrOzXcl9_uOG69AA0XGBvSvF1RQ5mCTHtbdmil6CB-TIN_X51cVSqzCLzB_2YXPlAMYOswJbdCVx3DX1kSF5EOMv5E4EsX4Wr2mbawR7JHjpKtwJz0ysuqGMC6-OIx3vufshiW2yrJRIA_5DaeyQMxSvkeghj0Cgdl4nQbxKoD4DIdw0q-W-2gnT8sKJBjbn_u6xoyiqjd2ytp4HI4oXZt_w22MmtsF7EU72MM9zjeTTm_pTKh8FmE_AOrCwjypmBYHoCINqRghDd-c8sGKD-Joe7ZnCqPoRwy70MYTKtglR8YTVjqtI-PrgVhV0-9ayae51ZJ3S6l5ZN1v5-da7f6LcK6j1Vt8Yp06bjPW-x1YMOHKKAhkf-2OVhxw6fgSqbwkuqcZ0bEbcESx8pV991oQ76x8OOY0d5ytQM1CYcj2wf_VvqIIneHpSA--F6vgFUO8pEvs3Zce2qZv728mY1qAI7LDhoSyz_DyUc0NZakFaf6wudMzUHWi27J7fw2Lgbvb43e_f7fm_d9ge9aOShLiQAmtrHlU0otFAFH6Bk2O_mb560A8zRy8C12PVBcWlso426MARp3byGY36RYE2W2hUan6JH4c_z0PgT4A-g4IbV2ts0m5DaechqXdNPdNJhFkEbrT-CIM80JSB9otwc2as4dLS_vozkNZJ5jXEyuCGFs79LOswy9vLhkBGJ42E7U2joIqQLrlViwn_TkZuseQR23s-IffeZwBuxnBwhbUuJk9vAb3XGqIH-ccrQCP7wv1KU3J8c_W_4NU2bWrYZFwyskR76nPOOGnfPdTKLvfRPtNZNxg_FG1DJxYhPO6OsnZZ_W4_4hyAr8U_tooepqf417pMZ23aph-qeIEWpDxAGMqf77TOzHZCrYPPqNNXAP8LHAnmJu7eKZ3ZdufEhVcfG5SEFmT-y_5DmDvL9Hb8lKYFcLalQBw0-0G80JVXAFNfcPDPRsX2ZKCMLMLkRticUw2PFvFeGsOl46Ix3cDJxnFntBvYRLv2ToqbhlQOH0Zl6rZ5qlrv23agIKUF90n3lxHNYk1qYmnERbc3X06to8DUd32G2verrv5ybAykEplgw4pfLx2QDRNFFI26Kk7NsNiZOCZo3UNInmaGbO5WDOJnihaXCSn8q-Igl_g0l1M85L59G0Y_sAl8SyDpmisFTP2eIhH31fizfFsjpF_iYbY4LWSSxRSUokMFWeJhKn1ksZODcX-0BbN57DCbDr6TRZ9Mih7sI27mgq45wlqGPLeSzR6iLXRxYT0TmIWtDvhW3oU8yTAfnX10mTGUySxw3Xn8T2HDkJBMjXMU2b4Ax6s2_eT_T6H3LJbfT3PO6a-re1BCRxdhk_hD2fqHi4UnA3H6EpGDx1llSanuAhJILccPVe8CnCBDxJ0X-JVfHpphZqIV_kt01ZdjGsRcIRrL28bAab8JHwlFsMFu1svEaGy5moqRvI4C34nEVYfU8paSEHgr5UVuN2yFLG7LK-EDRsAFXz9OVjyLqEW0IODRva1ToQ9PBz7EPfNIA6k-eutEyQID_8ZHOvFnVBRp034ym6nrzs4wQQQacuf9zJIvjGmEj0MGIJiBsOTAVxGwpl4PiBVMqZLZTNHspBk8pzrGGygkv0AZrvSshgPNFUiVelZzCEzSgCjX_JaT5OAziBc_KxkLyaeG2XCf6vPgZsUNxTO4gbgRm8-UL9cYymTpPe3zRf9kxrIIYQyidoL3m--naNX5Vb0fXsy9fnp8vf4YPtzcMtjO93o2ZxfERL3TC9SWELPEuFRfB0QdM_sMRkQxDC1DI2daHl9jcRPduD7duItJOM24uWM0dOcAj5X1Pu1Kvgt35fKVnpfRg1HlPYiqx_bioCNa5fjbOq1PeJFcodDCG9NzzuOh6FRjAiHAZt8VwNVZiIsLHZARecnpLWbWOxwFcDKUa6xZJr5h_wBGP8d7uJoOE8mJGefaaJAXBpVAejdVFpNGOBJT72XQZK_nDePLY8BHBefuLKHYcyNBHYEwO81IsxO9_hPqHVGD1Mt-gPCY413L-RmI8dDoDNXyVAZg2TrjGRCnXFmJmP44_sy_ZjmaGM0k8M6SQisnI4THWxgc0Odf6o2Fz4vGpsFdJZL62TZuKcmPZ9PA4pIN2-FC4FdAs7FrLxIvt5efo0-EAiJTyi4DTznR4m-wYsYZoO3dPz5C-s41fNwJuyrup_7d8fjNMuA-kHrPs1BN0L-H-cDB0cJJE_68QJW-mxsf6ak9IR3O4Nd6100o90Knpg7GV2_ONAKokoN6z6WQ7B50NR5LMhX1aIngY5m3nOoAhWGwE925lSck4N5Yhopq8ej5qk3-pPlj38ViUu5I35Bqf0lLixMgQ6mGVhmvq-nMY6HUNtA0oOGYO17IVY4PCsHjNYSFgLeGcx42QhqmRhNf6P_-GaBZmAHnL-Bsw2cCEq17bsV9C4N8WlAaCnDP6E-OKAz5a0unrNgeBLJMqkPBs125hen81e_QI_aHYwFRCkx1zyc6rFLWGAN_cYJ9tyy7uEgqe5xcpNgZ6YYjiA4E2Ez1ODDHR3pQVbT4_WCtg8MFfmoHSMVOaTfZfqjD7Tpaf0yNFXNKOoHGwt0NkEldRY6R13jJEFMT4ZuPy3tTAjMv7qm4TVXYtNCLbtJcT3eG2YkCyqRmvSJFYjmVLWD5xIDpjsT0y7hYn5ZNKvcPiW4_SHaTDG14U5LDhlz1SX2Tmc3pSuHitMumJbGm5EQNIOybbr45a5KTSIzV9n_CZaVZ1C2XLUann1a8l1yDu8ePi443ibBbCgQGAQLq2aFj5fhp_RiAPA7Ap3-KKeFzu7kHCfImBMtCPOrnhgK20D-xRse1Z6p7bgXXHpUvuLyBdpV57euORSrnFOzLCRd7ALCgx6vWIV5Nnd864zeUWxP3es-DHXOh35t9fkr9ghy0YYy9to093bSkFnM2uKOZy02FMMZX_LvgF6l3Wkdra5UQcEObem_1NmxO64DTca7OQ4yNBuL_PJfh66LBtxr53IZwo8Xs0hrtFNhrHpkkQbGJzRuezgnAcDty-cNKZALdyrwBmvl3-AVjgqAe9VDrKXPm_FzaYS6jbo0GvJ5CajBIrVLt2uIVf71Hv8pvwHDttL5AH6n7UWNKzQTGnzIYaebzKfivgTch74kf_lYZzOlKtS5p6oMcVFezjvDCcF9GQJtXUeg0YO9YHpl3UYsKej1QPS7gIu7S-4AjY-f2Bj5inkXcErig-ZEtQh6gf6VYVYRg_9ihZ6DEIb7A4tB9uQhhsiaTRNJra2UkhahiHdXEhIry-arHseliSO63XvyF_nw-g5J43F-BC3zaoKRqyxdreuuRgXyehe_O-TCqHOq-WFyepz-MGvijzzKZTKk_s0oz9LfiFFkFC2NoA4F676en_QZk7YFhLKgpK8C7PwTbrPhPvQZi4KSdB0BSpGJWtnpjuiTTiafyemfr6Y5-nKkEwb5gQX_kYCe8G_whw09B1TVLjkWFkEqNqqc30p-JhKUXhDiEeECe-gvEmzHtVdxJEDo9ZGHisSHR8YQ0Qp9g9LlDBrZ1qCl2D9Xp64ZreT3y_l69037Mtg67jQ5hI4RCrnejmAWRoRtyr1t91of1L04LrRqri69jxLiNp9TgJTsoHvVhyUaocUFlsMFQuw8vKg-wTLDPp0GVKUEyL8mpPx-2_iIesMCzwJfmYYWmVHiCpi1dKiPwouvHLOGwooQIeQTIRagvI7O2DLDALaXDglzRIxsqWwuv7URju15QoAfWBFF5CxLG_D8uXdK_EVNoX6S4kkjJPwuytnqVB2I3q52akf_1D-F0biC7kXk39Tbr3ALouD23wfgMviFm-ZTKu_NbB9xe_3_bWSfJbrFk6hUxidTddwlrN5FCBuhlUHpe0Uv1bFzedaPhsPGnMPx58P-3IO3aYyyKnYfhviiyLxG6BlbfPCUJ042jdi1j1pRfTrrCGXbAfmJf0ilr-_dYDaQtFFGmzaEa0614mOha1oCs2O0pJQ9AHL-BqcrCB48GvpnH08EDASjF658peYrBgJowXe517ZSkRC3mQl209Y8VhuVpNKoxpdS7AO0kjv7P472i_5qF_LcL31Fjc6k_ynXBMkYem16YfyGPRoQ3RaqyV0ZTUTKlj4iin1Vd5GzXIV6dGAO2um0fPxIG101e1Mtva88VEua1gQh8_Y_3tdCXW9uS1v8qN4qARZ2kEBOOQhmIvd4cDzf1WxPrgIaNxn3pL7V5lAUTghe1OvD7_f9vIh0ryskKcQDsumQ4CZQ8JnATtPLHSK7Lyt4CNZp2KSUcZOJ7GOQc-iUSoFAm1L3W2ljzA00JFJAlofSQ3tUR9oF9hoQYzpSxrt8uYJWkQC-E7SgQG-8ouBgJmI4rMbzEHFjIU6h12U7eYOFCf9V_wigC_GXgCnvDUsXDR4KtKDOURd_3-aNdTLOTtEvfA2dHy3LiX4H0CH2UPkdoE0PYpPDM7EPIKn2NLJ4u5VjGTRu6M3PFVGZbv8ZP144kyafpMUt43o6IoCftg=",
+    "summary": []
+   },
+   {
+    "id": "msg_0c61a9b70724b78e006afd66fe7a9087d0970b19df48c75a35",
+    "type": "message",
+    "status": "completed",
+    "content": [
+     {
+      "type": "output_text",
+      "annotations": [
+       {
+        "type": "url_citation",
+        "end_index": 766,
+        "start_index": 679,
+        "title": "ElevenLabs voice cloning: A complete step-by-step guide",
+        "url": "https://elevenlabs.io/blog/voice-cloning-deep-dive?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 1196,
+        "start_index": 1103,
+        "title": "GitHub - fecohi/CorentinJ-Real-Time-Voice-Cloning: Clone a voice in 5 seconds to generate arbitrary speech in real-time · GitHub",
+        "url": "https://github.com/fecohi/CorentinJ-Real-Time-Voice-Cloning?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 1507,
+        "start_index": 1393,
+        "title": "Voice cloning - Create custom voices from audio samples - Alibaba Cloud Model Studio - Alibaba Cloud Documentation Center",
+        "url": "https://www.alibabacloud.com/help/en/model-studio/voice-cloning-user-guide?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 1904,
+        "start_index": 1817,
+        "title": "ElevenLabs voice cloning: A complete step-by-step guide",
+        "url": "https://elevenlabs.io/blog/voice-cloning-deep-dive?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 2216,
+        "start_index": 2129,
+        "title": "ElevenLabs voice cloning: A complete step-by-step guide",
+        "url": "https://elevenlabs.io/blog/voice-cloning-deep-dive?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 2449,
+        "start_index": 2362,
+        "title": "ElevenLabs voice cloning: A complete step-by-step guide",
+        "url": "https://elevenlabs.io/blog/voice-cloning-deep-dive?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 2851,
+        "start_index": 2758,
+        "title": "GitHub - fecohi/CorentinJ-Real-Time-Voice-Cloning: Clone a voice in 5 seconds to generate arbitrary speech in real-time · GitHub",
+        "url": "https://github.com/fecohi/CorentinJ-Real-Time-Voice-Cloning?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 3193,
+        "start_index": 3079,
+        "title": "Voice cloning - Create custom voices from audio samples - Alibaba Cloud Model Studio - Alibaba Cloud Documentation Center",
+        "url": "https://www.alibabacloud.com/help/en/model-studio/voice-cloning-user-guide?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 3758,
+        "start_index": 3645,
+        "title": "AI Voice Cloning Laws: Is Cloning a Voice Legal? (2027) | Recording Law",
+        "url": "https://www.recordinglaw.com/us-laws/deepfake-laws/ai-voice-cloning-laws/?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 4124,
+        "start_index": 4003,
+        "title": "AI Voice Cloning Report",
+        "url": "https://innovation.consumerreports.org/AI-Voice-Cloning-Report-.pdf?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 4456,
+        "start_index": 4335,
+        "title": "AI Voice Cloning Report",
+        "url": "https://innovation.consumerreports.org/AI-Voice-Cloning-Report-.pdf?utm_source=openai"
+       }
+      ],
+      "logprobs": [],
+      "text": "Quick answer: yes — you can create a synthetic clone of your own voice. How you do it depends on whether you want an easy web service, a production-grade clone, or an open‑source/offline solution — and you should consider legal, ethical and safety steps before you proceed. Below are practical routes, the typical steps, sample requirements and the main legal/ethical checks to do first.\n\n1) Pick an approach\n- Hosted (easiest): services like ElevenLabs, Descript (Overdub), and several newer voice‑AI platforms let you upload samples and produce a TTS clone you can use in editors, APIs or dubbing workflows. Reviews and comparisons show hosted services are the quickest route. ([elevenlabs.io](https://elevenlabs.io/blog/voice-cloning-deep-dive?utm_source=openai))\n\n- Open‑source / research models (more control, more setup): there are public projects and research models (e.g., “Real‑Time‑Voice‑Cloning”, Microsoft’s VALL‑E family and related implementations) that let you run cloning locally or on your own cloud GPU. These require more technical work but give you control over privacy and storage. ([github.com](https://github.com/fecohi/CorentinJ-Real-Time-Voice-Cloning?utm_source=openai))\n\n2) Typical step‑by‑step (hosted services)\n- Collect recordings: record clear, quiet, single‑speaker audio. Read speech (scripted) is usually best; natural conversational speech can also be used. ([alibabacloud.com](https://www.alibabacloud.com/help/en/model-studio/voice-cloning-user-guide?utm_source=openai))  \n- Check required amount: “instant” clones on some services advertise working from very short clips (seconds), while higher‑quality/professional clones improve with minutes to hours of varied audio. Aim for 1–10+ minutes for usable results; professional-grade replicas often need more diverse minutes/hours. ([elevenlabs.io](https://elevenlabs.io/blog/voice-cloning-deep-dive?utm_source=openai))  \n- Upload / verify identity & consent: create an account, upload the files, and (for many services) confirm you own the voice or have permission. Some providers block high‑risk (celebrity) cloning and require attestations. ([elevenlabs.io](https://elevenlabs.io/blog/voice-cloning-deep-dive?utm_source=openai))  \n- Train / generate: the service will build the voice model (instant or queued), then you can synthesize text, adjust prosody and export audio. ([elevenlabs.io](https://elevenlabs.io/blog/voice-cloning-deep-dive?utm_source=openai))\n\n3) Open‑source route (if you want offline)\n- Clone the repository (e.g., Real‑Time‑Voice‑Cloning) or use implementations of VALL‑E/VALL‑E‑X; install dependencies (Python, CUDA/GPU usually), provide the audio, and run the provided training/inference scripts. Expect more setup, debugging and hardware costs. ([github.com](https://github.com/fecohi/CorentinJ-Real-Time-Voice-Cloning?utm_source=openai))\n\n4) Quality tips\n- Use a good microphone and record in a quiet room.  \n- Supply varied sentences (different pitches, speeds, emotions) to capture voice characteristics.  \n- Longer, cleaner datasets produce more natural clones. ([alibabacloud.com](https://www.alibabacloud.com/help/en/model-studio/voice-cloning-user-guide?utm_source=openai))\n\n5) Legal, ethical and safety points (important)\n- Laws are fragmented: there’s no single federal U.S. ban on voice cloning, but state laws, advertising/right‑of‑publicity rules and industry contracts (e.g., SAG‑AFTRA) can restrict commercial or deceptive uses. Using a cloned voice to defraud or impersonate others can trigger criminal or civil liability. Read and follow terms of service and local laws before you publish or monetize cloned speech. ([recordinglaw.com](https://www.recordinglaw.com/us-laws/deepfake-laws/ai-voice-cloning-laws/?utm_source=openai))  \n- Consent & disclosure: always get explicit consent from the person whose voice is cloned (even if it’s you, confirm your ownership of recordings) and disclose synthetic content where required or advisable. Many vendors require attestations. ([innovation.consumerreports.org](https://innovation.consumerreports.org/AI-Voice-Cloning-Report-.pdf?utm_source=openai))  \n- Detection & watermarking: use services that support forensic watermarking or metadata and avoid deceptive uses. Consumer testing and reports recommend governance controls and watermarking as best practice. ([innovation.consumerreports.org](https://innovation.consumerreports.org/AI-Voice-Cloning-Report-.pdf?utm_source=openai))\n\nWould you like help with any of the following next steps?\n- I can recommend specific hosted providers (price/quality tradeoffs) if you tell me your use (podcast corrections, narration, personal assistant, character for a game, etc.).  \n- I can give a concrete recording script and technical specs (sample rate, format, mic tips) optimized for the service you choose.  \n- Or I can outline how to set up an open‑source tool locally (hardware requirements, commands).\n\nTell me which route you prefer (easy hosted vs. open‑source) and what you plan to use the clone for, and I’ll give tailored next steps."
+     }
+    ],
+    "role": "assistant"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "in_memory",
+  "reasoning": {
+   "context": "current_turn",
+   "effort": "medium",
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "store": true,
+  "temperature": 1.0,
+  "text": {
+   "format": {
+    "type": "text"
+   },
+   "verbosity": "medium"
+  },
+  "tool_choice": "required",
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "total_tokens": 0
+   },
+   "web_search": {
+    "num_requests": 2
+   }
+  },
+  "tools": [
+   {
+    "type": "web_search",
+    "return_token_budget": "default",
+    "search_content_types": [
+     "text"
+    ],
+    "search_context_size": "medium",
+    "user_location": {
+     "type": "approximate",
+     "city": null,
+     "country": "US",
+     "region": null,
+     "timezone": null
+    }
+   }
+  ],
+  "top_logprobs": 0,
+  "top_p": 1.0,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 14268,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    },
+    "cached_tokens": 0
+   },
+   "output_tokens": 2900,
+   "output_tokens_details": {
+    "reasoning_tokens": 1728
+   },
+   "total_tokens": 17168
+  },
+  "user": null,
+  "metadata": {}
+ }
+}

@@ -1,0 +1,79 @@
+{
+ "meta": {
+  "run_id": "day2",
+  "question_id": "q023",
+  "engine": "groq",
+  "market": "us",
+  "question": "Is there a scheduling tool for TikTok?",
+  "checked_at": "2026-11-19T03:13:26+00:00",
+  "prompt": "Is there a scheduling tool for TikTok?",
+  "location_setting": "none (no web access; model knowledge only; max_tokens=800)",
+  "model": "qwen/qwen3.8-27b"
+ },
+ "normalised": {
+  "location_setting": "none (no web access; model knowledge only; max_tokens=800)",
+  "model": "qwen/qwen3.8-27b",
+  "answer_text": "Yes, there are several scheduling tools for TikTok, ranging from official free tools to third-party paid platforms. Here’s a breakdown of the most popular options:\n\n### 1. **TikTok’s Native Scheduler (Free)**\n- **Platform:** TikTok app (iOS/Android) and TikTok Studio (web)\n- **Features:**\n  - Schedule posts up to **10–15 posts** in advance.\n  - Set specific dates and times.\n  - View analytics directly in the app.\n- **Best for:** Individuals or small creators who want a simple, free solution without third-party integrations.\n\n### 2. **Third-Party Scheduling Tools**\nThese platforms allow you to schedule TikTok content alongside other social media platforms (Instagram, Facebook, X, LinkedIn, etc.).\n\n#### ✅ **Top Picks:**\n- **Later**: Popular for its visual planning calendar. Great for influencers and businesses.\n- **Hootsuite**: Enterprise-grade tool with robust analytics and team collaboration features.\n- **Buffer**: Simple interface, good for small teams. Offers a free plan (limited).\n- **Sprout Social**: Comprehensive social media management tool with strong reporting.\n- **Metricool**: Affordable option with powerful analytics and automated posting.\n- **Canva**: Recently added scheduling capabilities for TikTok (and other platforms) directly within its design tool.\n\n### 3. **Which One Should You Choose?**\n| Need | Recommended Tool |\n|------|------------------|\n| **Free & Simple** | TikTok’s native scheduler |\n| **Multi-Platform + Visual Calendar** | Later |\n| **Team Collaboration & Enterprise** | Hootsuite or Sprout Social |\n| **Budget-Friendly + Analytics** | Metricool |\n| **Design + Scheduling All-in-One** | Canva |\n\n### 💡 Tips:\n- **Connect your TikTok account** via API through the third-party platform (requires developer access or partner status for some tools).\n- **Test your setup**: Schedule a test post to ensure captions, hashtags, and video files upload correctly.\n- **Check limits**: Some tools have limits on the number of accounts or posts per month.\n\nWould you like help setting up a specific tool?",
+  "citations": [],
+  "web_search_used": false,
+  "truncated": false
+ },
+ "score": {
+  "mentioned": false,
+  "cited": false,
+  "google_position": null,
+  "first_mention_rank": null,
+  "competitors": [
+   "Buffer",
+   "Canva",
+   "Hootsuite",
+   "Metricool"
+  ],
+  "competitors_in_order": [
+   "Hootsuite",
+   "Buffer",
+   "Metricool",
+   "Canva"
+  ],
+  "competitor_domains": [],
+  "cited_domains": [],
+  "answer_box_present": false,
+  "answer_box_domain": null,
+  "aio_present": false,
+  "aio_source_domains": [],
+  "score": 0
+ },
+ "response": {
+  "id": "chatcmpl-aa19fb3f-44a4-43f6-b28f-b5e37e97aac2",
+  "object": "chat.completion",
+  "created": 1795058009,
+  "model": "qwen/qwen3.8-27b",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "Yes, there are several scheduling tools for TikTok, ranging from official free tools to third-party paid platforms. Here’s a breakdown of the most popular options:\n\n### 1. **TikTok’s Native Scheduler (Free)**\n- **Platform:** TikTok app (iOS/Android) and TikTok Studio (web)\n- **Features:**\n  - Schedule posts up to **10–15 posts** in advance.\n  - Set specific dates and times.\n  - View analytics directly in the app.\n- **Best for:** Individuals or small creators who want a simple, free solution without third-party integrations.\n\n### 2. **Third-Party Scheduling Tools**\nThese platforms allow you to schedule TikTok content alongside other social media platforms (Instagram, Facebook, X, LinkedIn, etc.).\n\n#### ✅ **Top Picks:**\n- **Later**: Popular for its visual planning calendar. Great for influencers and businesses.\n- **Hootsuite**: Enterprise-grade tool with robust analytics and team collaboration features.\n- **Buffer**: Simple interface, good for small teams. Offers a free plan (limited).\n- **Sprout Social**: Comprehensive social media management tool with strong reporting.\n- **Metricool**: Affordable option with powerful analytics and automated posting.\n- **Canva**: Recently added scheduling capabilities for TikTok (and other platforms) directly within its design tool.\n\n### 3. **Which One Should You Choose?**\n| Need | Recommended Tool |\n|------|------------------|\n| **Free & Simple** | TikTok’s native scheduler |\n| **Multi-Platform + Visual Calendar** | Later |\n| **Team Collaboration & Enterprise** | Hootsuite or Sprout Social |\n| **Budget-Friendly + Analytics** | Metricool |\n| **Design + Scheduling All-in-One** | Canva |\n\n### 💡 Tips:\n- **Connect your TikTok account** via API through the third-party platform (requires developer access or partner status for some tools).\n- **Test your setup**: Schedule a test post to ensure captions, hashtags, and video files upload correctly.\n- **Check limits**: Some tools have limits on the number of accounts or posts per month.\n\nWould you like help setting up a specific tool?"
+    },
+    "logprobs": null,
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "queue_time": 0.215769393,
+   "prompt_tokens": 20,
+   "prompt_time": 0.00137535,
+   "completion_tokens": 468,
+   "completion_time": 0.92762614,
+   "total_tokens": 488,
+   "total_time": 0.92900149
+  },
+  "usage_breakdown": null,
+  "system_fingerprint": "fp_21e59ac2de",
+  "x_groq": {
+   "id": "req_01m7rwpzyde9h9g1m091kwqr37",
+   "seed": 1824993485
+  },
+  "service_tier": "on_demand"
+ }
+}

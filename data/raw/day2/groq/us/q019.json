@@ -1,0 +1,81 @@
+{
+ "meta": {
+  "run_id": "day2",
+  "question_id": "q019",
+  "engine": "groq",
+  "market": "us",
+  "question": "How do YouTubers add captions to their videos?",
+  "checked_at": "2026-11-19T03:10:06+00:00",
+  "prompt": "How do YouTubers add captions to their videos?",
+  "location_setting": "none (no web access; model knowledge only; max_tokens=800)",
+  "model": "qwen/qwen3.8-27b"
+ },
+ "normalised": {
+  "location_setting": "none (no web access; model knowledge only; max_tokens=800)",
+  "model": "qwen/qwen3.8-27b",
+  "answer_text": "YouTubers typically use several methods to add captions (also called subtitles or closed captions) to their videos. The choice of method depends on whether they want **automated** or **manual** captions, and whether they want captions that are **toggleable** (like standard YouTube captions) or **burned-in** (hardcoded into the video file).\n\nHere are the most common methods:\n\n### 1. Using YouTube Studio (Official Platform)\nThis is the most common and recommended method for most creators because it integrates directly with YouTube’s native caption system.\n\n#### A. Auto-Generated Captions\n- YouTube automatically generates captions for many videos using AI speech recognition.\n- **How it works**:\n  1. Upload your video to YouTube.\n  2. Go to **YouTube Studio** → **Content** → select your video.\n  3. Click on **Subtitles & CC** in the left sidebar.\n  4. If auto-captions are available, they will appear in the **Availability** section.\n  5. Click the pencil icon to **review and edit** the auto-generated text for accuracy.\n  6. Save. Viewers can then toggle captions on/off using the “CC” button.\n\n#### B. Uploading a Caption File (.srt, .vtt)\nFor more control, creators can upload a pre-made caption file.\n- **How it works**:\n  1. Obtain or create a `.srt` or `.vtt` file with time-stamped text.\n  2. In **YouTube Studio**, go to **Subtitles & CC**.\n  3. Click **Add** → **Upload file**.\n  4. Select your caption file and language.\n  5. After uploading, you can still edit the captions line-by-line in the editor.\n\n#### C. Manual Typing in YouTube Studio\n- You can type captions manually in the **Activity** tab of the **Subtitles & CC** section.\n- This is slow for long videos but useful for short clips or precise syncing.\n\n---\n\n### 2. Editing Software (Burned-In/Hard Subtitles)\nSome creators “burn in” or hardcode captions directly into the video frames so they cannot be turned off. This is common for:\n- Short-form content (YouTube Shorts, TikTok, Instagram Reels).\n- Brands or creators who want consistent visual styling.\n- Languages not supported well by YouTube’s auto-captioning.\n\n#### Common Tools:\n- **Adobe Premiere Pro**: Use the **Graphics > Captions** feature or the **Auto-Transcribe** tool. You can design custom captions and export them as part of the video.\n- **Final Cut Pro**: Supports automatic transcription and caption creation with custom styles.\n- **DaVinci Resolve** (free): Has an **Auto Transcription** feature and allows custom caption styling before rendering.\n- **CapCut** (free, very popular for Shorts): Automatically generates captions with trendy animations and lets you edit each word. Huge among younger creators.\n- **Veed.io** or **Descript** (online tools): Use AI to transcribe and let you edit captions with a text-based interface. You can export the video with burned-in captions.\n\n---\n\n### 3. Third-Party Captioning Services\nFor professional or high-volume channels, creators may use specialized services:\n- **Rev.com** or **GoTranscript**: Professional human transcription for high accuracy.\n- **Happy Scribe**: AI-powered with human editing options.\n- These services produce `.srt` files that can then be uploaded to YouTube Studio.\n\n---\n\n### Key Considerations\n\n| Feature | YouTube Studio (Soft Captions) | Burned-In (Hard Captions) |\n|---------|----------------------------",
+  "citations": [],
+  "web_search_used": false,
+  "truncated": true
+ },
+ "score": {
+  "mentioned": false,
+  "cited": false,
+  "google_position": null,
+  "first_mention_rank": null,
+  "competitors": [
+   "Adobe Premiere",
+   "CapCut",
+   "DaVinci Resolve",
+   "Descript",
+   "VEED"
+  ],
+  "competitors_in_order": [
+   "Adobe Premiere",
+   "DaVinci Resolve",
+   "CapCut",
+   "VEED",
+   "Descript"
+  ],
+  "competitor_domains": [],
+  "cited_domains": [],
+  "answer_box_present": false,
+  "answer_box_domain": null,
+  "aio_present": false,
+  "aio_source_domains": [],
+  "score": 0
+ },
+ "response": {
+  "id": "chatcmpl-7a51cfac-f925-4ea4-a3b5-40ead75708d9",
+  "object": "chat.completion",
+  "created": 1795057809,
+  "model": "qwen/qwen3.8-27b",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "YouTubers typically use several methods to add captions (also called subtitles or closed captions) to their videos. The choice of method depends on whether they want **automated** or **manual** captions, and whether they want captions that are **toggleable** (like standard YouTube captions) or **burned-in** (hardcoded into the video file).\n\nHere are the most common methods:\n\n### 1. Using YouTube Studio (Official Platform)\nThis is the most common and recommended method for most creators because it integrates directly with YouTube’s native caption system.\n\n#### A. Auto-Generated Captions\n- YouTube automatically generates captions for many videos using AI speech recognition.\n- **How it works**:\n  1. Upload your video to YouTube.\n  2. Go to **YouTube Studio** → **Content** → select your video.\n  3. Click on **Subtitles & CC** in the left sidebar.\n  4. If auto-captions are available, they will appear in the **Availability** section.\n  5. Click the pencil icon to **review and edit** the auto-generated text for accuracy.\n  6. Save. Viewers can then toggle captions on/off using the “CC” button.\n\n#### B. Uploading a Caption File (.srt, .vtt)\nFor more control, creators can upload a pre-made caption file.\n- **How it works**:\n  1. Obtain or create a `.srt` or `.vtt` file with time-stamped text.\n  2. In **YouTube Studio**, go to **Subtitles & CC**.\n  3. Click **Add** → **Upload file**.\n  4. Select your caption file and language.\n  5. After uploading, you can still edit the captions line-by-line in the editor.\n\n#### C. Manual Typing in YouTube Studio\n- You can type captions manually in the **Activity** tab of the **Subtitles & CC** section.\n- This is slow for long videos but useful for short clips or precise syncing.\n\n---\n\n### 2. Editing Software (Burned-In/Hard Subtitles)\nSome creators “burn in” or hardcode captions directly into the video frames so they cannot be turned off. This is common for:\n- Short-form content (YouTube Shorts, TikTok, Instagram Reels).\n- Brands or creators who want consistent visual styling.\n- Languages not supported well by YouTube’s auto-captioning.\n\n#### Common Tools:\n- **Adobe Premiere Pro**: Use the **Graphics > Captions** feature or the **Auto-Transcribe** tool. You can design custom captions and export them as part of the video.\n- **Final Cut Pro**: Supports automatic transcription and caption creation with custom styles.\n- **DaVinci Resolve** (free): Has an **Auto Transcription** feature and allows custom caption styling before rendering.\n- **CapCut** (free, very popular for Shorts): Automatically generates captions with trendy animations and lets you edit each word. Huge among younger creators.\n- **Veed.io** or **Descript** (online tools): Use AI to transcribe and let you edit captions with a text-based interface. You can export the video with burned-in captions.\n\n---\n\n### 3. Third-Party Captioning Services\nFor professional or high-volume channels, creators may use specialized services:\n- **Rev.com** or **GoTranscript**: Professional human transcription for high accuracy.\n- **Happy Scribe**: AI-powered with human editing options.\n- These services produce `.srt` files that can then be uploaded to YouTube Studio.\n\n---\n\n### Key Considerations\n\n| Feature | YouTube Studio (Soft Captions) | Burned-In (Hard Captions) |\n|---------|----------------------------"
+    },
+    "logprobs": null,
+    "finish_reason": "length"
+   }
+  ],
+  "usage": {
+   "queue_time": 0.053132832,
+   "prompt_tokens": 24,
+   "prompt_time": 0.001366118,
+   "completion_tokens": 800,
+   "completion_time": 1.575618974,
+   "total_tokens": 824,
+   "total_time": 1.5769850920000001
+  },
+  "usage_breakdown": null,
+  "system_fingerprint": "fp_a1293f40b5",
+  "x_groq": {
+   "id": "req_01m7rwgwm0ej0vsk690bstyskx",
+   "seed": 1323025712
+  },
+  "service_tier": "on_demand"
+ }
+}

@@ -1,0 +1,378 @@
+{
+ "meta": {
+  "run_id": "day2",
+  "question_id": "q060",
+  "engine": "openai",
+  "market": "us",
+  "question": "how to check social media analytics",
+  "checked_at": "2026-11-19T02:42:37+00:00",
+  "prompt": "how to check social media analytics",
+  "location_setting": "user_location.country=US, tool_choice=required",
+  "model": "gpt-5-mini-2025-08-07"
+ },
+ "normalised": {
+  "location_setting": "user_location.country=US, tool_choice=required",
+  "model": "gpt-5-mini-2025-08-07",
+  "answer_text": "Good — here's a concise, practical checklist for checking social‑media analytics, plus recommended tools and quick setup items. Tell me which platforms you use (Instagram, Facebook, X/Twitter, TikTok, YouTube, LinkedIn, etc.) and I’ll make a tailored checklist.\n\n1) Start with goals & KPIs\n- Define what “success” looks like (awareness, traffic, leads, sales) and 2–4 KPIs (reach/impressions, engagement rate, click‑through rate, conversion rate, follower growth). ([worcester.edu](https://www.worcester.edu/about/communications-and-marketing/web-digital-and-social-media/social-media/training-resouces/social-media-analytics-guide/?utm_source=openai))\n\n2) Use each platform’s native analytics (quick wins)\n- Facebook & Instagram: Meta Business Suite / Insights for reach, content, audience and ad performance. ([z-p4-lookaside.fbsbx.com](https://z-p4-lookaside.fbsbx.com/business/help/4185855074991336?utm_source=openai))  \n- YouTube: YouTube Studio (Analytics → Overview/Content/Audience) for views, watch time, retention and traffic sources. ([youtube.com](https://www.youtube.com/watch?v=J1t34uTT0iA&utm_source=openai))  \n- TikTok: Creator/Business account → Analytics for video views, engagement and follower activity. ([assets.visitgrampians.com.au](https://assets.visitgrampians.com.au/8bf8ce0221b23/Workshop-1_-Digital-Marketing-Essentials-Resource-Booklet.docx.pdf?utm_source=openai))  \n- LinkedIn & X: each has an analytics or insights dashboard for post and follower metrics. ([worcester.edu](https://www.worcester.edu/about/communications-and-marketing/web-digital-and-social-media/social-media/training-resouces/social-media-analytics-guide/?utm_source=openai))\n\n3) Add website tracking and campaign tagging\n- Use UTM parameters on links from social so GA4 (Google Analytics 4) shows which posts/campaigns drive sessions and conversions. GA4 will read standard UTM fields and you can view campaign reports there. ([semrush.com](https://www.semrush.com/blog/utm-tracking-codes-google-analytics/?utm_source=openai))\n\n4) Set up conversion tracking / pixels\n- Install the Meta Pixel (and/or Conversions API) on your website to attribute purchases, signups, etc., back to Facebook/Instagram campaigns; verify events fire correctly. ([adwize.ai](https://adwize.ai/blog/meta-pixel-setup?utm_source=openai))\n\n5) Consider a third‑party dashboard for multi‑channel views\n- If you manage multiple platforms or need consolidated reports, use tools like Hootsuite, Sprout Social, Buffer, Later, or Socialinsider. They combine scheduling, cross‑platform reporting and listening. Compare pricing/features for your needs. ([blog.hootsuite.com](https://blog.hootsuite.com/social-media-analytics-tools/?utm_source=openai))\n\n6) What to look at (how to interpret the numbers)\n- Reach / impressions = how many saw the content. Engagement rate = (likes+comments+shares)/impressions or followers (choose one and be consistent). CTR = clicks/impressions. Conversion rate = goal completions / clicks. Watch trends week‑over‑week and vs. similar posts. ([zapier.com](https://zapier.com/blog/instagram-analytics/?utm_source=openai))\n\n7) Reporting cadence & automation\n- Set a cadence (weekly for tactical, monthly for strategy). Export CSVs or schedule automated reports from native tools or third‑party platforms to save time. Use dashboards for executives and a detailed report for the team. ([blog.hootsuite.com](https://blog.hootsuite.com/social-media-analytics-tools/?utm_source=openai))\n\n8) Test, learn, iterate\n- A/B test creatives, captions, post times; track the tests with UTMs or platform experiments and repeat what works. Use audience segmentation and compare cohorts (paid vs organic, campaign A vs B). ([blog.hootsuite.com](https://blog.hootsuite.com/social-media-analytics-tools/?utm_source=openai))\n\nQuick setup checklist (5 minutes)\n- Switch accounts to Business/Creator where needed (to unlock insights). ([instapect.com](https://www.instapect.com/blog/how-to-see-instagram-insights?utm_source=openai))  \n- Connect Instagram + Facebook to Meta Business Suite. ([z-p4-lookaside.fbsbx.com](https://z-p4-lookaside.fbsbx.com/business/help/4185855074991336?utm_source=openai))  \n- Create GA4 property (if not already) and test a UTM‑tagged link. ([utmilo.com](https://utmilo.com/guides/utm-tracking-in-ga4?utm_source=openai))  \n- Install Meta Pixel (or confirm it’s firing) and set at least one conversion (signup/purchase). ([adwize.ai](https://adwize.ai/blog/meta-pixel-setup?utm_source=openai))\n\nIf you want, I can:\n- Produce a one‑page analytics dashboard template (Google Sheets) you can paste raw exports into; or  \n- Walk through how to find a specific metric on Instagram, YouTube, TikTok, X, or LinkedIn step‑by‑step.\n\nWhich platforms do you use and what’s your main goal (awareness, traffic, leads, sales)?",
+  "citations": [
+   {
+    "url": "https://www.worcester.edu/about/communications-and-marketing/web-digital-and-social-media/social-media/training-resouces/social-media-analytics-guide/?utm_source=openai",
+    "title": "Guide to Measuring Social Media Success | Worcester State University",
+    "domain": "worcester.edu"
+   },
+   {
+    "url": "https://z-p4-lookaside.fbsbx.com/business/help/4185855074991336?utm_source=openai",
+    "title": "View Your Insights Overview in Meta Business Suite on Desktop | Meta Business Help Center",
+    "domain": "z-p4-lookaside.fbsbx.com"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=J1t34uTT0iA&utm_source=openai",
+    "title": "Analytics in YouTube Studio - YouTube",
+    "domain": "youtube.com"
+   },
+   {
+    "url": "https://assets.visitgrampians.com.au/8bf8ce0221b23/Workshop-1_-Digital-Marketing-Essentials-Resource-Booklet.docx.pdf?utm_source=openai",
+    "title": "Workshop #1_ Digital Marketing Essentials Resource Booklet.docx",
+    "domain": "assets.visitgrampians.com.au"
+   },
+   {
+    "url": "https://www.semrush.com/blog/utm-tracking-codes-google-analytics/?utm_source=openai",
+    "title": "UTM Codes: How to Create & Track UTM Parameters in GA4",
+    "domain": "semrush.com"
+   },
+   {
+    "url": "https://adwize.ai/blog/meta-pixel-setup?utm_source=openai",
+    "title": "Set up and install the Meta Pixel: the clear guide | Adwize",
+    "domain": "adwize.ai"
+   },
+   {
+    "url": "https://blog.hootsuite.com/social-media-analytics-tools/?utm_source=openai",
+    "title": "Best social media analytics tools for 2026: 21 picks",
+    "domain": "blog.hootsuite.com"
+   },
+   {
+    "url": "https://zapier.com/blog/instagram-analytics/?utm_source=openai",
+    "title": "How to check Instagram analytics (and apply them) | Zapier",
+    "domain": "zapier.com"
+   },
+   {
+    "url": "https://www.instapect.com/blog/how-to-see-instagram-insights?utm_source=openai",
+    "title": "How to See Instagram Insights in 2026 (Every Method)",
+    "domain": "instapect.com"
+   },
+   {
+    "url": "https://utmilo.com/guides/utm-tracking-in-ga4?utm_source=openai",
+    "title": "UTM Tracking in Google Analytics 4 (GA4) | UTMilo",
+    "domain": "utmilo.com"
+   }
+  ],
+  "web_search_used": true
+ },
+ "score": {
+  "mentioned": false,
+  "cited": false,
+  "google_position": null,
+  "first_mention_rank": null,
+  "competitors": [
+   "Buffer",
+   "Hootsuite"
+  ],
+  "competitors_in_order": [
+   "Hootsuite",
+   "Buffer"
+  ],
+  "competitor_domains": [
+   "Hootsuite"
+  ],
+  "cited_domains": [
+   "adwize.ai",
+   "assets.visitgrampians.com.au",
+   "blog.hootsuite.com",
+   "instapect.com",
+   "semrush.com",
+   "utmilo.com",
+   "worcester.edu",
+   "youtube.com",
+   "z-p4-lookaside.fbsbx.com",
+   "zapier.com"
+  ],
+  "answer_box_present": false,
+  "answer_box_domain": null,
+  "aio_present": false,
+  "aio_source_domains": [],
+  "score": 0
+ },
+ "response": {
+  "id": "resp_039f3d3071613b5f006afe621ea27487d088b83233bad61b5d",
+  "object": "response",
+  "created_at": 1795056158,
+  "status": "completed",
+  "access_programs": null,
+  "background": false,
+  "billing": {
+   "payer": "developer"
+  },
+  "completed_at": 1795056196,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "image": {
+   "context_compression": "disabled"
+  },
+  "incomplete_details": null,
+  "input_transformations": [],
+  "instructions": null,
+  "max_output_tokens": null,
+  "max_tool_calls": null,
+  "model": "gpt-5-mini-2025-08-07",
+  "moderation": null,
+  "output": [
+   {
+    "id": "rs_039f3d3071613b5f006afe621f42a887d0804345d36e339929",
+    "type": "reasoning",
+    "content": [],
+    "encrypted_content": "gAAAAABq_mJGW2ZSSwDhYgH4JlUOj_Hq1RsVx1TCFqdUjmKwYeKosfs_gB3wVEDcTkwMHefne0zgEwrUivfisveAELAxqeuft_HlbQupPb1LN3CMdnYPbbzFs54vEYa0d--2I9Nd7X_z-4uS85RBDl2PFXWxnyAHuZDUROM3G2hP8VT4mtKF2OXUyJ3CDi1LPWCFUiE_--HvR5oUZ2NxwbSYrvVnlQlWvsb7ZKFWpEfphBo2edAG2S6EAv9ocTKCQ4Oqv_BI-JeICOHupV7b0T0WCNNwTLydMJ78-pXLOqvJa0ppWP43y6p1mhL5o6t1VZGoRrHaz2z_Lo0gNVEKCYJm-BLJHafr22hIDIVQ8XFLovY-p3HUbLexV0xLFgizAcSP67ga_S5sPedo7YDL6VYsDuTR2utZelJoP2UTThkfkng-Q6hQjwn883lv9t0mahilBHKl32H6ftE3uzkUSV-mmzZ8yNf51D9zUouqqSdCkePh7_cqT65h6aXhI7Y_fbk1-arz_KEm8R89Drv_76xz3zXiKCql122zZQAeG5j3Rf_tUYlCizMUu3Uedd-hcVrCyCxDjoBFzgd-pTTydPSMGkMwmfZplfWA58S9qlqN4QnZvizUEeBRVFYw0n4JU2u9eetNEyK46XMHfHr44lCl7G_FS62_lY8LG3_jGaPZUiZxPEKMdlJCeB1au2eegJTAVqHo3hdWmYRtnV5Qb8HiG5iZyeJCXQOLiQAcpb22AZvhfQYQpDrxxHGniVWUK9cdGfti4Te2VHgLgdcE1UflGp5WIcRamfa00AGt39ATc4Coy2ms_7-jBeh4aEDu2ftECspoukuTKALipPTScyGfZC2xPcL1G2KBlc-O9I3wXSILlGUUFqMGQKftv9Cysx65dqzp0ZDQnCakgenQAoREY49dsY2YReCs_pfiEi8m1nq8DIZ4CuKXpUAj-lRy97_sFOFGLpBR2ywwNET8kypDPTp1WunpLh9nWoARmk_anRNm3gIuyeFhaTQVVgkPXVoJaLyL81yyT2e2zW4_-PfGsDPDfbWs5oTgfXNnO44N-Jw7LXK3LvgTX6EH9ROGh__fuR2e5eXBMOIcFGRTTzOUqVWayWv1F3K2tm8MmyCCUv2DHBeq5VUHxIaq8OH5AXcrnT9hMXUL_AQr_JzNcXANU5d42RpR2bOoJn6ItRoL08XJhjzknx4lHPvVYHNB1Ua1jOx8h4ARNlSS1vMsN6bGm2KTRUfBUYUPoo3OKe8qbri26j7wAWwaoFCOLdz76PLCsRpRnWZ0ACz_1nBxkhnyCMnABAOoh52YAzcTvy-AvSnYGr1wj2zTujWJC5YGRaWEUhpXTx50EJUGmuLV4JHba4fhTXJW_eJYmw3ZWeejckwL1CKRNmYMBERcWlOBNDwggaMZOFntS5Itv94JVbxVJ3l7vRQ-ehnf1RjrM7B3H74bb2K31CJiKpTAdE67e49krmsYNcGA11PGxhqeEoUo7mFeK5JB7yn14o8YLBzuO1tMaJ_AQKOoGXS_WJewVRhgjf_pR1PbGAKN-8jOHuNhMESxKF8iGMOX-35Sp_CDrV-65uyrTsxzrOH_-YSnf5DaKBCQx17GlD8J5LmAnPKutWK-qrnidod9F7osoYx3li4NTqEylvjRONnMayAUCgqz92AoOkjSBS9tn8lKUsc7oh8w-YwjMiiOSKKfumrjlKCdyiEW0UqhoTGcw1pfjcic2x_xyLUSShGmsEYHsSOiytWhzV0rP9Z2kuAA8530PNZpUf5Tzgmsw5B7fZ47b7HkDuOGdUJqKNOC0Rh6NUBo_Ph-xmrn4BwCuWPTaatUB0S0Rg_Qc4woZyzJRbgQ482-6gmxvfRN_odY35rYzooGpFWruggJCmzwlXfWwxy8B37VYHHD0DvigmTf8hTfNFLr5WjA6QLIbi_Qy7TkcHtRg1zyyFwPshOO9Q-edC7_1vvKQn8J3LA3EUyPPtxXPw7b_PgHRhozlewQ6zFaxiGMIJJ0nuzPHBQQEW6lSHpOx2yLOjmvp1lxFJhQI_6cBq_gbDaqFNAVGyqZ00cNG4x3qO7RjgNcxXXM65FUB6VMQvblGulus0-AwrSscmrZjBZMZ8WvjFXP-D1L4-df3TV1GFYXgRRaH4TWm8DHsHk8JCsYMqG5Iwiu6PHR828sn10cYXtNW9MNztu1TZK6n2yrAwk88IDBt3LXqSoeg1k4RYtcB3NyM3F1HcnkeEHPZTpdFnd5n4Wy1gBNQOewlHtDpVQvCut4meTwdBoCJd3ygaWDvM6vR1GhBwuv7hZ0y7RO6Q_mEq5jZaLjArDLxOeJoxU__3TE3OKaHo8oTQFoiy152JnT3CZQwHefJ71jusDA-VOWdS85yuSAzgO5VUH6ZS_E4eXsuGjqnW41bUQXEDSCqfiHHG96jLsxoM5h3VvIrZ6mVZ8mnTpy8-Gk098-CATO3ewTP0pU-Y1LucMaFSsZzfygjR4GlhXYnV83Qqfu_i6tmktjwqPBBOBkCmB3ROVT-sIi_XytJkVQdlWa90uZb-gk6iXEFepmy4Tb8OK3Z9fmyWyer14MkJRwhV--WhvlWIuMDsXjqZkH9eFfwLsXkmqc4E1ggcBlYefSj-wZqRslgvtGCLBUxoh6Z7uxV1uLTTDcm0j_UbLNp5Vj4JeyQZi5mYWWDBplqiMrESg_eEnkozom2NMzYTgEAKvo4UtgDWSsFHaVrYHqJO_CunvkppfCozCBS_sqzIIFvjttLKcXUNgZUqgEDR8Og_DJb4Un0C0LBkjeAyLF1cpHoVe4cJdFp9Epfm2pNI9YjyGST2gy-bUS6XWpixtecsGAxzeMkJwS6WtZnFJ5Tcp67SPcS4JfucRVHGCV1ZvkmNW-H8NQ_txFvh1z5OZNZLWYlzJsr8dxb919b7RxPdcIMAdfPayRLVKTlMx7mERYvhZ5vb-a0jJXL7LnY_s9vBshEVozq-qM6D7yq0hszEGlC6pGXHCahwGwHTgFOByqK4MtErAAWTIelIJBgKeLvZm1oTVjQCeRvtygB90BPWjY4s3CEHuFGrbSWqtzHLLL9N0ZZIypkBDbSRHAlLJB6nR9CauDHwnKDIhefxzr2kcgZUhE0NTJlg4p42BKDsnRcOMuyzo2YxUEfzfOVv2Ln673ztsv6njM1nzflL_MaHh_5VKAOu5D6z6sbg1q339aksmCZUAbp9cLLf9t-3xbafcSEbI6pnwGDvYpoJisTTy_ioY_MaJBrPFCajMabSgQLrPbm3-rA2N1tTMm2NWHsQ1Vkqxil8OB-xYpczwlEenmKqZ9iGCtxfjCZs0h-TkroW8FgWfkLGFKKyoX0-SLM9kiejD4DPi9QOFbgQQmLHorMpaM6R5wr_3_AEO_BOCz950xJPABfRv9Ygi9Z6Hw-Uv1oMNVOM6-YtJX3CWsn4S8UrEb4a4O3Ld8Ib3aJbeaAEO0JWRt8jC92v_3yS0X6jyMOznicuxe2NDXrE0M7u2rHu1FqbYuZRTluYLJYTipagv5tZNzpbnzUr0f07Cz_z8OeVAxN3cqa8Ful6LYqqYR6w0pabHgQMv7U1eN8plcuzkAiQoaMXhgDMBbXHPXkbq2OHyQjIwvrXJMce_FnSUgeHSezO4mvlpvriDtVMWTVVgxcAMobNwOgeCEoeiGMs7IPCuRN1EoL4JKbDcCR2uGgy9oN89x1G1qMb59J4_A5_x4PApaR3gukojvIt9sJdwqRyHWGJUpE7PlLjoTm8bIqxpei_iITIZTCGebW1DDwzeLiAFou2pVLNCh86h96xO9GKHaayjNk8BqycIO3ugoqpMvWH_s1Z8lB4aobl7C8g2VpOqkjBU7HuG3Y3sEHtlxf5MNsV7ZizdKJDo-3a63qetyT7q_3zT0unqK5fA1b_OiUlNApV09WfJZAiNVqqJgmGlhSlWmzx6xYCu-kqor9NHcsgonfgpe96hnqsi5K3R7qjZgGcE7DF5GGwpZL2FQUMM_ve3sdU3fztCmjiCFdkPc2G7aTXGRZ9ILkt9MCmgUFUysjlZ0E0Ygo51zIayDdESaFwuBOpVe3Q3y6TNJlYiMxWDBwatcG0HoNSHHD0K2mZFoBc5z5EYgpG7pgFah2gyr3htJmS01AGF6vKP9pBJ_bJMxq_HtwJRhWxyQUt3MLMWl3kZ3wPxHIB0ImhEoxC6YrhsgbCLSdDVsMci_TnjKZcmoJbVLw7iCD_Gk1o1SKPnRywzgGXRVuZa0F6ci838pReE-swidXQp7XEpLtq24zgpzyMMFipf0DW5tf7V0XllI4Hg-lQUcekvdKGACV42rcFL2AoSddmkwqyOUsB9wEOyDER8M6Zjm8_kpTPKuOIdZVQDqkp9jpDx0C66Qpblg0pCif053T9axGxld58MedH61CyM_HLE_5Onng2ztaKj-ZNdtHulRQW751j9cw_5SIhsCbBMjaazxpUCcQBj7rlvykgYHUggwab0xOEvr3_rzTibjROvzWV8q3z7EKt0X3KDTqe8TNb6vUnVoXgPMfe2z-WI9ImZGcmrW0MaNycM8lyx6PWCAEvnQi39J2GJvM78S2v8LV6vcgKmR_Anxrs5Ucnj6JzuqXpQ9jfXr4sdWA-tFPZRRH4m0pAcU--hoRH593B3eApvnNcnuDseA-q4gV2vZx7k9Z0TlwJR8WNyfzcVFOQUPRBF0C1-lvy1sdAsL0vC5dFMHbYK_qeS6JY8B1fX0ZE06PsZuXltmoT91riqtQmgB9RxC-gLN_B6G2N4nWAN_tBIxtAd_JLWFOdp6-LOwbKLxmxnAYFzKbWzhklIbmxRS46Eu1NfwN9DljVvHhYFLgUGIrPIPS_KFO8LPkUVUbUPhy8xScdNZbbouhytwWDXilGg-dMojZOm43UGGONgkEAmYCnEJ_84RZDaX53zVRsg_xDMbiBYNoVlFkBSay0WCmg52kQ82tDfxRMg-3daleMr620iSdWEU4jG2cuBs3pnFtc9Rxq5Z80-5vpz0_Ce99rnOiZAVcCsH2srFn_rr3GXz9hoJesKM7yMmLALtTSKncZu39ZYnCnZMG9eYcRAUB0gtaSqVd5PIeyuzZmM-3B9sWbXAighyr952f4cRnJvQrZwlREuSa3Mredwb8DaraQHOGFz-VqLeBxtjCsQBLQ-fFQbz-Au9vwF19TOzDo3f88lFvSKZ2Gz2jho21NyAhveGlPOrJ9GvT-P4It1xSe_01InwpTRjryGIzCTazWUuJqXSCKP2I5N7NZIc7xLpD9eIXh9KVRfJWdJfeNEKFEVbgDpFdafdmN-wkaC1Xu9Zb1Xzr9rv3DDttIaz6E9S65EPAUTBG1vPVCydwEAqLk4O4J5wPEnwb2oPhagRbQp6rX_gktPfFgjCbouHb8ApTnEvk6GoO5jvL6U-fEZmF2m_KLO3-ytFYLU1Gpvty2f8vGZRliG838bU0Kv4ra-zk9qkGQNuH1smxvYeksuCYtaurBQsN1bgM2RnDG2xHYtmzAbAqHoemjO61RV2yrd8oL0TpvUnb2bMGff-eSITZ5eQnfiEyGpT6XCwRKRydUA6tGyM6fLyqulmvGQCbETiieaJQ0ydzW2gl5VZS754J0IQjI7YDIn5eJloREKihFRGmCJTm32cWTivUyDHgqi44IdRfRplZ3KqO0Adws4hMI_gOXYeknSYYzvN-ytTSx-XjcFvpLwEo7yRwd0U1_RAN0qtz1gkH8Bx4OIheMsgelsN8P9htiU0lMUfPDTqIf1GzqziB7sHkBwZhPXaQoeEwKobLNhK1LaRYL7_2GgTqUVhMfp9vPcHq2G6m1H4_0BdQqD1wmomPj7sHuGmgU4Tzg1vKjsyq5Vlr86zVMFXBDkGVlDD2VY4L4JA9CC1iNj-zEm6ecqOM7vgaf_SrGi4htJktkBHm9IMsqxG4OMoRwG_05Q0XM5XdzaIV3E_10wFw3oyQ8pnGe4v0lwyHdZhiUdmjsEbiDjuc89oZTFXBx2kaoytrh8wJZD7otFXeMJMlDDZGffIlC9ROH-vHrvNQhcyFxwDR3lEQiSNpmYQKgE2XGoUVojV5g9TmQh-Y2XPJFdBSGddElOMOu0n4oKHpSHOv66-4gwx9uGuFscn7L5z3okdiUK1kGWxeT19Mpp0vnKrxyKlA-WQ9-mXHHnngDJ4YIEfYiGsHVhIIFyVrKNaO-i_JApmc9K7PRQ43oWf6FRDW44-L_6QCQF50Kros2Kn8csmUajc9w4A9Y5mjGA0aJ2yNdH3ulgAlhJBkqXxI0ouowIVEcHN_Mh5TkNZe9GDNjf_thP3OeIqYTna4xBzvsmFRKYI15V1XF7OwT2yozgGWp8mGU8ahbb1K8LA98poc3fQA5oaVwAuA26F782w3gFMP4o3idPCexFA125V0j6e7M5rSZQ6eN1Zv7TkVSg6iLfIV3NvBhWrtn63QauhYkgbmK9ik6I6s2bzCP3_zCPqo8-cNwMvE4GND7eEre0Vw9s47dwFOT_W2ecxilMX92L78szPDUZhW9i3lTsHBQcuup7qMBJNlA41hyTfPmBHsIA3Q39mBUIQZwKRqobwG7cVJoKW8kLkn2DDSCh1uXEJ5r-qTc2bX4tV1A22KuOzFCd9VvaJTu3Y3aO8ffEcIvz8lyGgqrI2NMztATQgJw-rGCq8Us2GNTAJGvid7YeoIV8qSd8RAo2b8tn_S_sW8ZRbeil7auJwQCRyvS0gUYnu7kVQ9AirZOY9E-OQYYKwAO3uKwkhyFLOrNDKqaUIumeanq6oOMaoe-_L4ssXgN9l7VMBfQwb9Tl1gKbieAkSoP4hZhXRY44BjW33Yb7IBiQvpbKs9CtS32YzLyPhD2RIG2BV5c69GfTthwue8_nBuo6YwLLRzNyDmDM3YtFMclDF18PiIL5UnTAp6fnlTDjjxgx33onvkQUgvEug29PyGC_zwQ32LBNmEptzWy_k9yoOyvT-ODmrT_KDzsJJ8NEK46eHnmbnRfJimHG2MCl76pgCyCYusP4N65gcK-irjcu3TIJYHE1R4WoU0HxCreNAKBmxcNVdwlfFAJKwFFJsi0qbSYB-OykaRk9yRy8P6M2gG5JyG4NDzgc-UhGcrXovM-HGjB6XqO1v2JU2PmFDtkB-8-tUcVxEmqLe3V0Hbyr2wzuDKYr4wdgtsb4X6YJ3-LN_ZHTbmzT43k2L5ZzSVtUnAr3WuwmG5jm7xuhOIRtIpP_Dsg0K4i_Iqprme9UJmtHMorKWOQTvaelZo95qo2D7TLXHO1bJCFuSbANEoKtVIlhV9qXEvKOSRWmMw8_Y5BNuYTNf6zzGTPn4QjC_6SWbNv9iaGijKlq4lwT1baVJ8YJdxjSzDakp9y6ACZXbClrfgH9_hQCi7uLjEM1KhUZ7hNYnTCAOHfNaEHmjFpebU32LuMmfIPcOiS0Ecwi08Fs58jFxwUpmRzBJ_-JXbxyLNhUUyGkDvsVJ5lHpRTsHaflGtPBNTHJEecmj1crnBgSlk8yNUZaiYNpFl90uVB3XWEYHQasL1ZD9aK0DnYkri1khtXVaeNiNeT6gUDVBGY5FeVyvtZSmCBlL1rQCePLvT0AQ8eWAEHBrsQ1DXRiuyaS2IsWRBUCBt7xV3ccTJ1ylyJkDkImMS4cNZ4dzBSs_0MVllI_8lMPQSNYtijkJ-qkwfJCQlSJAFP9lNPuJ3ASIL8f6VnWd3pL0Js7q_sRJM46zZOIRiiwvk1JOkog2gGoPmRTZKLQLWArRrKur4z2fsw5HBAzXN2MGVrdioUXK3mVv4KaI9BHxvDY0QsoFcyEgSgorpeC0uKfzluzu_nt1sIVSo1vKmUv72Fd6FhPjAQsSQQMengKSMdI4i-uZN042GokpVhkpdVl2Y7959dR4LuRaD56uRYw9_oE8FUga0nzV1lzuF7_i4YcoGg6WLTzOdfvLhEBsWJNtxBTd6e-tU8FxLtb6St3ZE35KyuHRRk-56TXQkg==",
+    "summary": []
+   },
+   {
+    "id": "ws_039f3d3071613b5f006afe6224c00c87d0b7127e9d91e8a0fe",
+    "type": "web_search_call",
+    "status": "completed",
+    "action": {
+     "type": "search",
+     "queries": [
+      "How to check social media analytics guide Meta Business Suite Instagram Insights Facebook Insights",
+      "YouTube Studio analytics how to check viewers metrics",
+      "Google Analytics 4 social media tracking UTM parameters guide",
+      "best social media analytics tools Hootsuite Sprout Social Buffer 2026"
+     ],
+     "query": "How to check social media analytics guide Meta Business Suite Instagram Insights Facebook Insights"
+    }
+   },
+   {
+    "id": "rs_039f3d3071613b5f006afe622703f087d0871b7f50e2914609",
+    "type": "reasoning",
+    "content": [],
+    "encrypted_content": "gAAAAABq_mJGSPuDV0i81zPMOp-kx814-Ey9WBb4yFjeApbtbTcmPF2uhO_KbZmVPqxZQvMJUyj3c0-DQFtJAnzQsgzpw_NuwCCNIYMKUTKBpntr-DzONsOdigugAI1HSlxZ5of-pQC4632b2x4GVZim7Fgbf3z9yeFpBRw5JjEMCK1cJZ1soIQEz80l1XN2CpPd8yGvzaDz4XT7-5y5tqCpKhk2JnD5UjGSFJsLnHDVhTVkQg2oNLnaBnghGPQ7YXKcfR7FVABucbgZWHmbUt5jGAkPR2Z9OuiYuWr_UCNSum6ddYhOEzUucC7CxI-5uRNYKo6eAuz5ANa3PZhZi2kQWSqQsp0OzVy3wKWMQnU2bMmC4nn4HfyvdXDbs9_9x2jJ7VgYBVVWB91Tzx1jQLcAxB8dHgOulmnOKvK8iIReEnmJ9UK0xF0tkAB7DA5jKVk_fdYS_d2PIt2xWu6TyIw7IFn5dQqWOBL5DWzZT1yLhxaW2J3rAznQ0ywgzBhGtk0HYJsWL2zgLfX6NCrSv6n8dbmwgXrhoAE_266jujFg1bK3P32Ik6oHdIVyukkZS35l6Nm--WqlnfmQKwPaxxPa9IUlgNCSL2NgK-UDHrnOFuIgUQvQ-GhASOFEmBUrTbAfFIOPn1gOVWN0mwjwM3QEfYFKNujmaFhLd0EH5Y_8xam-fR20ANqG89a5olrOx6eCkZLywR-Mj8TK84ldSaajGj9vUDiT0psHDKQ4G9359NaiiHSBp6OzYgCE5gXS4sEFnjD7g9ak1u_B1_menmc-q5UJRlmPpOnjwsQAVrUAz7Tj7RbMELx_6JXEg_5pYt9uOOv7PF5prL875NgRUZk_eYHQPPmUMXSRTQZyrPAE4vzNYfWq9rwjc5TUpyEYa-XRCIVqOcDvQYuXEZCpLDq0SemWbFEvvT8ALq9pVJk0DW9GWzfeHgdhvCEfF9hz4ONoAk7T5yV8YJM1QuoYZDAHkgVySEcp_UcwQPErKeZYi2ypL8wpsrlLUN9ewo3pRPkfVroLEds9O8JqymS36rkYHo0F615YLga-6ObZZXLyjLzs8HnvzXLcwDupOotBYemFn_lO3FiBrs1EL-i7Jva4PFPRCybHdvYgtMDgbCBYJZ_MArozvm9pb2vMYm1VuOYHL6Xish-roQ2mCfdtFGiyNiwQS_6qSnl0xXqtccVk1qk5DGT7c1fIJEGGKL85u219v-xyMI8pytLLoR5iTBbiZwUhBgGKyLQXJpGKyQx7bOcM43VWBDc09DqysYOPR7tEGKKcAcUeIQ362qi0zKnF4tmnKazingkTtiBqyFb1GTwdUIIsdkdyVq78eIN-EyOVUtRP-rOIUMUehi0B5Y_SrHPBlaXGXLPhubBC5usrU9SI1uv4I4BIGB76uBbI--7JJxTbZSHv8U0gfQj9ufrGGWs4GmvOTEs2dUGZL64XjKzJHlA-ZP6IDCvFGAZn2nZjWkWc_pnjyjaIyGc7anKzwXDQ0HHKW7aypH5fiBFiHJT0Q0FLkG160NupoMRUwUO6vY5L1e5qzqS_kBPNGvMHnHVQLR2z3N_Wo9B6OHJeBOQwcD4q3wTSDGiw_PxxPGkC4ZW2E5NpAKmQpk8yZ7pw0bMeT6swyfU_zihzrpP9izxZflZ6_4w7ih6ChYVEr-aHfFxFgTO3bPZuqcoxEgYbo67Fmz-VTBhAqhaAwrxUgb6TtbocZoLHz66UnL0yTlem_QbXEyPtz0YDhcOWIvJk2k3i07ACr8ke60TSz3N7lpdxYwEuEWdodDTVp0oHQYzISuXs-nZ9IVG9DVkT1fwr8Mb7FC1_P99XIR4wtaJLcwUz07BNk7vEBb88KzX_hJ4HZidlklAp3VbrDlQFzycnZ4GImS_S-8wsvo8K55EqDgyieMh20AoEN_p4S_R30EpoRfmQU3Zm1C8q1LoCPuWd7vMiZGm4UFpMnTunXFpCqX6wxaUWJjYQBK4Ab3Nk2sA3eKyGQhWaOvuubcecnrmJPPuT4-JGLBL9E86ntey8IzFsgatULXdPyf0y6pprsUnaZXwdeMSyixAQjj2QXkBfqMdKXu-FEa1KgdqCCr4vWU10juerzTKo1C_TUQHq5zGrQt6SQdfsCQYMVMpkhciCJIno73fCZKqRt6OT3PMwUh0fziFGm439NJBBC4E_L2o5Xll3zdKZ3_tywQxCcR8XejbtnnqaCE72_-05IOcd0v-f0Ho313vCAxsmh8ZS9U0-lYSdIswubOINpN8I_Bm4EKOgUguDGNJjLsO153GRwkx7l7Xkx2Gc80yacJZEYB9KTXTQbE4xsvY466q7ahs-L8mAbIXgrNZFmpJH0lLmjxqxi1Mft4HLh837SzKk2hOu0JMsf3O77ScYXpbx1xM1Fob3v3A_cRmUjRqAGFvhlQ4AuQxaLeRK6MTUiPv2pn2yITDxpn4fvaM50tQy8TfRwTt1A_4NE_v0JwHlVekXrN0bkVuGLijWHr7zRITNIOlhMMDMt7lbX4IX7xUd8SWL3_X2yZ-Vxfotr4vT-opHskQ8bFacPqCFKEvoGvUXU4tcgv7oWgtgSpJIiNDHazq_ZXK09ObzWVq3w3bv58TyHSxI5OI-iGQj_yAszdGLoM9J9aNqF3AqjOhGPyhJ8aQcyEVlhvIlgzUJis8paf1pJbko-rbySL3HsCRMq6xBkU-I-24iaQA49ARfRyXTKScjKj8EfLgyAHcRw9eaxg-1b7E-H31Guf1EW2buHsYFPSLziKNgbPICAoNn0U_tGGgMtuu2jEPsgn5f43MlNwiLq2jfKnoJOZZp3DNsfs7xSxFxitA4nzCJPeiug26oBXLaKFBZFNPjAPR_tVwb9AYva5VaDh2O2oSFidiLL45gU1yXriWyv3F8So_e5dCzAxzlWJtp-VrOVQZjZkHvZRfOnuZIcTsVMAdsnN6OYVcFlmG9NGtniVvsATsC_RFex5fW8KxuSQR-o6ydPo07zCFcy2xSdCsc6Wz6lqcvCl2Ok0qQfn9wyrkyGeaQ6GWFTMG-ZV2SMlJ1PDwTuXwonr0gcWj_plHQfwDeC3oeD0tyW6dUm1Mj2axPFxyFCLUB8R7-LHj70OSl-OuYvo0LSti5ZqFmGkYafLPGLjB8q2axJAL-Jmea_rW9OzqPDbZrjwdtzYID2qJ0Sn_PUVi8O4t8fHFIFXkH-Hh0ijnlBLgAy-fO3RHZcVCFRReaqT09Tkp5Bl98D4A_AAArhWq7LzJoCLRasYU_HU9TOBDhvRPv0fgK-oP-sJL0rB6WbTDgpgUSUCz_Prk9kEYWvPAwESVrtg8y2cmym97nCsO8BaCkzwjvkQn1ezSw7DB6w97ZT5Rau4CtQBFJypS4DeeC5EEEGR3uCbtdzvLzkOTZBmL2vZ5lAY8LG8p48s7Tebnu_5P1ATjf12DDO3WDN80CMwkU97U_LPmcn16Qzij7nprgfldJWbVqa0W134AmikO8EnqF-KDyc8OLD4nJ2eBO18dlN59clbM0iIjM5Y1_X7YUx5YbgtmzHVo87rmXL4RZc2E6aa1i5CAnyO2Negp-mTW84GqO0SGODVraBZ4CBLbdhv8-GOzE9eeKjGyoRMCwVSdyClxw3w-U80wXsd4lLdxV7_wrDrpoyhDOCW_wituG3tSdgOzkxpWS7Pt2rWyiZHtA1p5jxGsDfJT1ciI8gntvlI0K1QvfoE_Xneh3lbT8b67xE-JlnHHC-yIuFAA0mEqZivHOGjq_D5d_ZO3Wh8pcEvnl-z4kn3G-pCXKMUF22gs78dGiPpxUgMnPZziJuBTtcEzQpC4TlY43j2GPOtKCbsp8FZXGK4p-MWhkLbfkxY-m-ygYjUWepY4fU36A6e6E8ZZ5qBND1BJ458ndJhcqcnb-XpP9rHoJmvYNKkh_5oVan7axq4-GkEdUfcuiTISK3DMOmmFSjxJ5BbRYH9W5S_DqAOW6AgElezgw14SeKEh_Y1c6fKr_A7QyV89TyAM5sgEo2e4B1IOx5ZPnfClgUT9U0EpfFnpgXXEGadm4CJlJaiUegEMm3JpDYRH_b7AJWLOdGb6MuaxEkdzXu4SI02f7tbgsjpx1t1JBcjjVDAxHckrkwUiE4bMCy6Mfdmb0nw2onafa2ccgHBW_xQKs7x1LkG0en7yLPePFJbTALAJsuPXgfC9dqVjOUZ02MrH9pFCOuPwxwt9YNyP9PXzAhQCXELB6EfDhvxnKZ66eH3WYdiTeI2YfOZItKThD9S36uDcyHSkSBbFFGs-46EKFU5ADbTRqHekrHxDv8jIKkVW8VBhVlBH3_zubkHF4oMLATUpgyG7szdXX5vQ1OM9VbIYj-nZfAis7BdjgwK62_gjfGfdjpLuVbbe0kYhF57ufghxZPp6Wrq5IHVkl7wWY1kQT4o-5GbaZKDd5D_Xy80ugbjzuW9s6ECNUtOom141l6II74YA_ogxMb2A3TtIi_zFZr9_dedIvJd7DBo1x9Bz3Rwx_4OVFZjGfG0dehqW-ZJ6HsAd1FXBRn4c74lujQN5-PF_bK5EQqBttjIZ_u1c2ry07KXcfAGsLWqPWNOCCFiek5MzKrQYmryUA3BArZMmWFZN5Sd0rHLFsJzf6_Agk5hmLkXk5rXGy0TsbX-gaFwORcDdpfR719GjoQzI7DhvB3OL-zF5uCahcrZDJHx4Q-CK2zpUHh3rZJtXuskTVI6ti9vAxvGClC66ccH0c9FOLUph_25Sxv7vl9wbdRZK4F0x7Ngb31KMDpDVNZh-nYGt77BEV-dnuqDEzjNZWX4ayiY8u0TpmxwPoUKglzV8bY_PmBevF89UM-wSZxGFjJ58xpQaPrjfjXT8Kg4LLwFPr8t8HyPrnZNIV_kmJg1qZ74vm7MdTY-6TGzx1TAFX4UeHpWQ_ihpgvm4F_wypHIpBAws12CmUqp8aGIfebSLsS9nGsAMKMtXvYH3J5Vqt-ButBdt7jpcZyIeD-YVxNwLY7Z30MwMKaRWSix8rEXzJMVnMEFJh7ZSuUIyn_OCrq029lxHR9oXCuFHhy6SKtoKgIUJVn-337OQ4KqKvcRrWJhl1zYx_7OImaNofEOeKomUxn8Pc2pX7os-Tlm_nXLftMfGBCaxVwYhoi2FiXBy2wDB4JZcjZAzx_CDolhXUF0EMHph7G-SlQ4WzqIPhy2Hw3suIyVbOMR0Lmurb0XY5M_gsSKHpL-IcesqR5vhzGHQ3foQ8sUYpndJxSprjbQLkgcJDJ1kxvWNcADw1-pg4TOVsd9LPR-B2t2ZXDErUF9qLOLdcfR1qe_a9S724il5b3q8hgaJZGwMHttBZ9EzdkHrjrBd5Puj8iAHi9axNxuQjmo1VXFPadU-lc8CATCIqneAsBw0Ya5AabTD020XUU4daCcSuwZlNlrPislpZBx7k6DOMrMHRiDoedMWcnkBDqvVlQJeHHA-4shMe7HJVvYNXY8eIdU92C5UjVAN4HOeQI4pn6UICiXK_gLtVMEh7TKXIpEYbSpy2cjePpqKaaEvg5yfGCbxCyHRSCX2ZIfODfzf4y7SE45WEAu0wVgq-QeCNrPW86urIckRNyOvKlP_VB3dNW5oze-iVEQ-x_eHq1kc_kQGfBzv9avwtYqT2ktq34J30ld2zUEACvVgcFm_qustjPPVvktQJm9TYjUJ-NXQMY9oPYgGFo97YYW5fJJuOgudCCQ1m63fMWwqAKBSGvjPw4kXhhf9J2Jg-NIou6UO0IZT4MrZSZAXtgxJDS_aJVlCu-XoSjmYtQrICIcwYDLppXKJGgilqz9YNRFFb7BLaCvzgfMhZ1NesZNotZ9i7u8cap5lRw8T9URXVn1BTEDrysxck88GS7QmXdr4lIkagL_bAR3BF9F3ekUC-DBSGx0IvVVBvThbgWMAnZSFUshdXgsSIuCf79HpSUUj4PcgW5aQoxfNvQf_pAm4JDf7OtSTUVCKf-GL70WuvEcm1XuH_MNm5lpg90zw0CIthOBObNTZtR38-228VV7y6pCgtJBLPvHen4LAd2FlvzPFaYp_tgadhu6zkEneheIHqEIlw91lCm-oQx3yq5k4ZXrKNMldGhTdt3hVouaumOP8vBQcahMiRBDIV29EoaRfMkIvI2U3sv0CbPlJk2fGx5-9ctuo_7fzTpYPNown3Tqf1wf7hUTr0pnIzmaPWgxyoir3SxH3Jvz0xMYhZ9dj47PhdWfn0Vqc0bA6wVifBZ4NJHcc7CjMS6Cf1b-tTC7OOBe4CWCkJaiHxWX0x6FAOVLPImgHqx-bdmAzeH_91vCClXz--rMWcSVg7zjoLIqmsXasf8HHhLbHn9Mqx4Y3wjfHdPRr1j9RnMpCfFrKu6w8DFjnFpJwiH03MtkI1G3tqoRQ4SdDqH_J7tocu-J4JVnBJr6grFMljpwBtRCCiIPESy_4sTrA2adXoBJut_3dtS44N8dlWFTDy0F1OOYBzZzu3m9g=",
+    "summary": []
+   },
+   {
+    "id": "ws_039f3d3071613b5f006afe622b635087d0807336093789ec60",
+    "type": "web_search_call",
+    "status": "completed",
+    "action": {
+     "type": "search",
+     "queries": [
+      "GA4 UTM parameters how to use guide Google Analytics 4 UTM",
+      "Meta Pixel setup guide Facebook Pixel Meta Pixel setup"
+     ],
+     "query": "GA4 UTM parameters how to use guide Google Analytics 4 UTM"
+    }
+   },
+   {
+    "id": "rs_039f3d3071613b5f006afe622da00c87d08be37bcca769682b",
+    "type": "reasoning",
+    "content": [],
+    "encrypted_content": "gAAAAABq_mJGveKB49xFkpcuc8UqpNfJJRrsLxMRDw66E8xWmcwb2LVeZuTg90A6fycu_9wnQJvK043GCRaQJy6MYc30Edc-XeaZYhn5247qpQXUILlqHqcHlKRKInwOAyZL0W9bfq_AoYwWSDjh-Tv8KO-ycum-DSqrvCkjbEK1owPatuCGqP2CA-b1wXZK8_T0McS545gKoXbWYI0bVsWZNFHkje_KMS3byEJXa6mZ0CEhgpwwVsJ37y0NXLLXdlK4jvzN88TWxYHeqjbhiKCjTtIui2ClrKRDLZQd1xg4ZnEcVU9l3dXk3w5NV9znEa-5PvuUAdfdioIyHV9SHyPNwvF174y4qmlAOLKsi0CRQBwA2TTXZ_jehxxeXQIX_FAMQci6rv6jqQ-nCUa2Nfyt7RTZfSwDNAyTNN8ZNdKo4j0wESiLoyBwJQgZ19jldocOVVEh2-BmvmJOX-uoH6oh3elrtQT_Ih5E60xW2x6y1WEw8JFNk_vXWrnY3jUYS-s6Xodfx29Z5qwcoq5xVEC30pCxGMYWypRLrdDm6JcLEYr-7HMhV1KT5zDFLGmjG1PFCBucNUzULmU3nwURAxG177zvo9SYt0EFhBpP9j5J4MW3S2rarUBlT8OW4_DVPNmkylq_2JOLDkN2EmWLwddsOy5yIYzyxcNBs5BwjrMt-MCGXfSmmD2dUINMb73c_GahqYVNdNOmMXmUL5ET6O2OGis4Dhn0a1jR1lGgBwZobh1HZJU0pUmjxsWFVHMi4YRYHdAQApiYcy93hDyOgLjrZdD-rTW5RrAC-l5pMq5gI2nHvyo0zTmRxnoKS8FjX4MLJEq3g1gZeDr77J0Q9JEcyaYIe_8Vpg1JFVyLesKkZ4suuh7oBQQsinp3b_H6NkowoCqcZvC-2gVmYdM2mPW8NWJWT1vRuXafN0n47i61nYw-A8bocgkHGtyB_n_eMstbaU64NZrIhePQ6nDxn0OHMW2C_jjo9icrSoeUpcgJksfJto-Y5WXmbT9gIzDrC5wXeCJcbFxTde6KtNnr0hjVMSLIbIvlAPtMKeq_LWHij-2Hc6OiPxtSinEyERqaGA2gzk7gLi9Mhe4QhTpuyLBJXijCcW8O0_23x26YefndL7hdIisl3ucEuQRT9W251fhOG1edUlFTI7EfkMR5KrcvCBjaVZ2V0IsdQjf3CPqglHOwSlG8dMxYHNrsE6vOvXh1U6AOfJZNCldfayTZ0EqIlFzT4O_9ok443viQakgdme0R9iZHNoNlWf-ic_xIkKyLU1Ra-yTW30U-3CoHc03xCMmWk313_T7mo4P2m-ujBgrK8MVGgK9GmoVfgLWmBsCvWdbi9929QumVPgRe5CMCxVTglzKlg9WKc6o3uYXJPnBPLDF7bcmU4XhGrqp_Ga4K5vyWqIJosN3AkjWuaagYqQ74nq8vdn4obZpvY9fz89nRvTxeBcFBZ6k3_1Ks-DoYEXh9uLrYizLgt12MvjrBKZpvp_Az5jdwJYaPpE8IdGO6jZ-cT12k7gKXmtnMifodklNd8Bf2xjOUykhKGTRW5JjkdsKFSKjK5o8Mn0HHM8EjzsuolwCF-_yAaXPK0DSNevobQnKyudeWUL04vOgxgXzMrpnVYrTK4I00QlilGCSKxgCDJu48lOFFFu-OgDGZd8nN7uoiru6XHIJVQeQOUEbf7Nrtu9b2Tprv4MgGT0dFm5BzA5Ku8UVKTXGRl0VU3zNMliqmH10bx97JjVfBxcjRNikWI7M376l85RN3D6tm2SYcpKM1kXzrXKpNflpi6ajdMbMUuu7MXL23xD1XN5DW85UNRfhrLjBeWzVBUs2dHCZJPIYsxmnE3h9MN6pwbh-50MJCmxj1IuB23FRFO8hd_fj90lFaIcl88neA7-wn8uPm72W9FoeX__mJrgdCtz4dkCRUHpF_t18rc7vaCXFZJLbYGTLlbTfP6IzE7C_vJ2qxdH_m1v_cYSHkeWuegttbRHlFf9DsTEN13dnRif19clkcKmSVDSM21Tln-5IWWB8C2Yqeb3FIpMWfaRnOsOmTouZYoe0myc1T0BHXity21IIgDWzibwaDHaTmiuzHvEjoSral4M90xYsFqIgKUTfEeeBYXsmc8BRPmJEUJJmAnh40kG9Ree-DdnHzYm5HAmcERjOp9OZwbBLusT5I7V1URWn7N1cDFDJReIMam2ixinkWkcN4_CfbbE8k4LFvxTQiABtiuTwpesMipimVA7iBUojwTGd4z_dZegW4-maKtvrOj0K4ZWibetqTuLrBgF2xr7wSIFx-ewqohlAthEp4dhR3fetf_vj61RWtyUCYZFkx8B3d5oNfCxvYEULcs2dW9NBGPEOfRTyfXTuKoQs9P9jHm1MH4XjNi6-9DjFYTUkMup2UPj7h3wtYWa7eIWb1l-jeaky68f1LOgJffRVs22BhZJ2RAk4IUB19V5dXi5fFgI1VUtQZizhSfh64oYYA8SidMdzMUNZOVg56HSuJwwzuZVD95pZk6jNvXvQ2T2IXgXo-1FSShJuCEi4fn5P7Qnjow0GT-VK4oj4GmS29nns6K62yJBpjWVyc1uRpfkG9GLqM0JkqtzjBoz9uiUVz3DgOzTiBMWX1hl0fpNXizDq6PtLV5Swc9enE_Pf22rst792j3zB__hKjEKH5yamqfLdWWGIQ3MaDIB6XJ6VYB2Raf4IXTSXZIRQoADgcEileh_JfVqtmByNESWFj3i38pzwR6AsxzhlyWKw5KVBYMV8CgoTkyjAv1sD4zX6DfAFNaEFPDEFLZMjoRWhzfF0POHTGDQ7_8ZkhsUa7X9yNB-LvzXa724sNO9GTe5IWiG7VVnqXaJ_bTE_7tLBnMsTWaWTw5dY3pNFGs0TFJld52dOBfeGY1V3yQvHcRYIC33dcvxCVMKEJG0c8PSaDy5HLLCdRDljR5lHuT5CtlaytYOEiFE-gz6QQzPxf0uCNcSc0fFv869cjg5RJrkyWqys2HkaqQpwSMzk5k6H7ZOfE6jWiXT12x3-43VLVjz60Cat4WKt0yTCWyfz8Qr1Rssys3vjMycAp9NdIPNp_eTW2bSyUmDJce7TPzVG3qbU4kRduNUzXSUxM_5-ilPcGTVPQ0RrIkU5zvjN5ESS_1Oqg-VL7Mb41yH3iVr81_V_8F0us5M93xoQA8zND6wJbaPR2EBQjwxYljt9wY1FW7d95W4at1gUfMGcSjB2omCe7j2stQLznjKZgUMSriB-Rr1sYSH4zIGuS-1LfvtoeNAjp62EVjt9PF97wuQbP04F7_NbDsWXAc5UbgYy2ZiuSmDgx6PA1d6qcOn-zt89iNwh2IfYTDCkkIDKrmNOs3m3ITXt633o7KQ6tKZm7PDjfhf81PDTdTCAzPHQjPPCnp_li2lUZc9SgzEYfI6ORwWLtdePC17aaX2H3LWBhDd3QK0f1vjoYQm7s68lzqxnO1FesYAPTjsf3lVFYwj3bf0v4KvdBJeVVfoNvQNmpiZ0Jenb0o8gktjOPBmo-9m9ybX73dbOvB6jzaVUlCJT2CiUCWCSDNJep3sWjBL8ymr75VHGqY43c_pgyTIY9CqNecG59PbbgA-7nVZVWBvuutUPEV0xXi0_Gw--mU8fYEbvpoyDcw_LrjS8JZonwZaRO59OnOUS3NDSimV3dsplw-90V-Uno65CW7RTzRhx3YFue-Ks2bq2VQKR_2RDQ40R7BoMQfq7wSsCsbu-YDF7BrpZ6hLOc2X4fZkW95zPiyK1Srd7dKIuEoJZCQ6SrAr6CWxCDZiWJnpf8FiBTKOtwEJXeiBpdyeWmqvHYlBW9Vekgw4KZsm01wdPt-ByDlX01hmMFZf1yqfSJwFTWtGj3UvTgdqk2DwdDsInrDX3XGS_nIG2aJtIRVUGhwghGHtXOBeaw0BhdRuTCwCcE9P4H2U20aX8LjCAo9pJF6SxQT1X8HjXkWW0YZkW8fT6qyYVRdu02yd8RtOACypwagtHuqcTmFH2cfqVlTEO189rZyHMBqzFC4lqzTKqlJgZaoJN_NgaVnWBdtf5-JoXBciKID8RRbJemEDP21rTAabP5Ukxy1jIF1u9VbPAQ3H0RD1ZvlvCOQ72uK0u7FIwtHJVBIYrqJwLclN2YTU1FyoVX2yBEtu5-UIpJXpgb0rJ40iT51aLiRapYgLaO99qHbtBKIE6fefg0sqRYJFxirc5_QkGxbC8yp2Cbvz0qK03_PuSPaq6fdZi8OQ9e8ymn6VuBFWAIGk_ALMvoGAZAX0TwOxRigSCIyd8LNZPJcEZSFUj3intmGRKbrSrxXb3vtPj9FxbnoQF2q8lxo5kmYMEPvrG69z-IwADJlqpi1HWjYbYOBwuUMJfgVFULgtStemZ-wbB62b31h_7hdb6OfseBF1noxcsiKtNNfXH50RDbADL5TA_JtZmIS_sxEoowRfP0MFIyNJT-ptIZIa-SNo2pokXLK7D8WJuiJCZEldgFdr0vxPDTX_TukcpRJZAxSnOBBnnP9pGe9qXHGimXuR1A6dS3xFmSwl7ShFLsPUlZIHuxzWeQ4x4YVOFi7HQouHEcNppTgxe_JsNrzLEgGl11dJjlBRRn-brVfDH2hhSlssQDBYfy6HHTCz68UCzWeBg1x8sGps8cZnKhmfmJ28Xc4MqQYzvceoQeDdSxBMwBo5PRuinHaXpvJ1jlO_r2t1Ste_f6jdm0Js-vnW38UWzKoP_S-TMYk-PRtpGomCgEaXdec18W5bTESN9higSuxBpMKV5hE2LtRISHBPGu8Jjg0L0OiTEx-IFUYZb8bB14J5BhuoiolZbZvj2urJQcHra5V4FpXjyJX8GHgeJKef-Wxu3wdfxbcawwQJ4ceREBIdKWIfSeKf54W4ppbTgNIDKwdvX9FCiAPvwvJXKC_eGz7j-VoRiufV3F0od1xeX6O5fqQVPGekWOQjZX_NKMKi_Iszy7b0IQJ1m1KxB5KI2JOyXLOm2KZEnKL5hWRW9DcR7Wg-p-VnhHGO35z915SHhBI4yKcYu-_Cf7mzPJqndgr_q0rokucs_0zQsQY9WV1alLR3d_x-u_7HdaJEGQkVvu_mYjJPjeFcOXjFUyBmouXCLsAUBDJx6IXIYeaHUk49OZpvHKIadBYkzFEJ3Fy_937GIRfI8PxXJqKGGzsMKbTO4VQXBmBXdJdM9d1H6lBcfl7hVPEDeJ5DAwisvNZ8C06USA7NB2T8WWWZl5eX4mM85FQaVw8B5IRrYRDHfKhVQCFAB7kVnIQqCH2ykSiHTNUnw2q9bVB6AUuDoT0Fl5cttYneaAT8aOQMmtmC0e03g_ze2_KYhNrnx7tf1_2KEDUKSOJtydjPdeavr31RxAHcGPDoU_00DxjkoXNFTTyxgguNdAHP0_ALLieeMQPHEhFyDMnbpS70wN1A8uD-NnrLIkeF7UCQRcmHqp-CVzOfQdfH1ePjuHo9fq4Mxnb1m_gLcQX3-9h8lZ8s8vE6byDjKr7QiEeBFujB6aXDtG28Q-NG3ZkczpxiM42ZQo1DnoZJaBPkjWDhDU12gUnT9P-YHmm3H2xIKbuiDM45kGDLtAzrEJOb5tIuv-sgItak84-SPWLWfQMf4Gs_s2sazzh5lcCGQuXNRhM5lAAIVBBcpglLINHjkpimDPd4bQ1vWkpYA5TowwMnbaOpa5W8umOywLh3oKCARoYKjXqF0JALRSuxH7KsPP_8SUZkEv7Y4JeZ2GCT0H9_3eE2zodU9ilX-tlmTQ7zPls0PQP9L2P5F3KDopWCLIXRFYv-kSebInwUi_29NIDF9HCOPvQxMsuY9kNiO7OnYKyFGlUsT9lwPDfe_Hhz0hpWlBIzaW-dOEpnF0K9J5XhWtcCtywR6FIBrHSQJ9NawaEqf-BMdmZuNCdYHdVVrjXjQBIyhUxzzOmJ1ZWefKDkxj2P00MylZbkHlf7GXKUcC-RoWjvdhL00lwfS8CMlnm2AiqEUNhqC-9hk81drZOs5-U3UcJH87NmA7RNMoTy2J348ArdMaw_pkkfaNZ96cNHPsRmwgVmfI7OA66BDnsi3xDygZElmnKwhDHl0j5SxTzQuWLfTodWtvGiAUc6-pGL6NwN9PncxVEgXfylEG53oj-rrsOQ3YPSwyZWuvxHiNnVOGju89joVKvZkf17MSsVIdG-zOBSsG1uyC3gC1lm55jFFICb69Zp3fq87WI3YWX-LzwVo9FDK2wJGtLRINTgDmKAUJ-QhJQyI0W30QfpQ6FC2yfTEC5-AMyf2tg9SXNXYXv3ZjTqqncg_BkFhBBkOzB65wRz9wJu6iVg9qY015qPIlxrG62SvJ42S6WKIraJQM1odUMwDjNa7Q4745O-21nVetEMcIioE7S14_33Brdh_B_pmc3rG1uoPUMZsCt0AwtKNqZ7OjFh8rgo9gtXOfb8SudTsm_-o54ZpIWkp-Ol2i4JxJo1MYaGVypzCCHf1SiH-vjnJJC_9vPHoTWdE1VDAJxvqrLXzpgaYZHqmwkCVj2uwPrxUo-MHRuUZI5wAEFy21juzzjsJKqBHP6AcAA6TXLWoxaul70x5QQGWEmIVCek6lyHeQ5SukWIm07iEr0_gcFMjvYI9BKMYstoJGSKUsR4KpbzUzfISX6OspibFxT4mhDGTE7ZNdny35nwW-FPLyELp3PHaB2KY95sCHn97kppSVmaVkByCt4AD1r2RvCCbtmKZvAxrhfv79RQA40GShDL0RUYnJ-HWcgnqdFcMk7B1HB36zeCVwOrKJOnuQIlmP4cdZSq1j_7q80O6ZJbavzMOFsHv7ZMFQPgntFRWW0b236EkQpXo_8u2jIRN9-T6jNJVVCQg7R5mp_ZRJAm1SoksI55hDJ5fq",
+    "summary": []
+   },
+   {
+    "id": "msg_039f3d3071613b5f006afe62340a5087d0bc4e1cde5566014c",
+    "type": "message",
+    "status": "completed",
+    "content": [
+     {
+      "type": "output_text",
+      "annotations": [
+       {
+        "type": "url_citation",
+        "end_index": 652,
+        "start_index": 465,
+        "title": "Guide to Measuring Social Media Success | Worcester State University",
+        "url": "https://www.worcester.edu/about/communications-and-marketing/web-digital-and-social-media/social-media/training-resouces/social-media-analytics-guide/?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 922,
+        "start_index": 811,
+        "title": "View Your Insights Overview in Meta Business Suite on Desktop | Meta Business Help Center",
+        "url": "https://z-p4-lookaside.fbsbx.com/business/help/4185855074991336?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 1123,
+        "start_index": 1045,
+        "title": "Analytics in YouTube Studio - YouTube",
+        "url": "https://www.youtube.com/watch?v=J1t34uTT0iA&utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 1393,
+        "start_index": 1224,
+        "title": "Workshop #1_ Digital Marketing Essentials Resource Booklet.docx",
+        "url": "https://assets.visitgrampians.com.au/8bf8ce0221b23/Workshop-1_-Digital-Marketing-Essentials-Resource-Booklet.docx.pdf?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 1674,
+        "start_index": 1487,
+        "title": "Guide to Measuring Social Media Success | Worcester State University",
+        "url": "https://www.worcester.edu/about/communications-and-marketing/web-digital-and-social-media/social-media/training-resouces/social-media-analytics-guide/?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 2026,
+        "start_index": 1926,
+        "title": "UTM Codes: How to Create & Track UTM Parameters in GA4",
+        "url": "https://www.semrush.com/blog/utm-tracking-codes-google-analytics/?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 2312,
+        "start_index": 2240,
+        "title": "Set up and install the Meta Pixel: the clear guide | Adwize",
+        "url": "https://adwize.ai/blog/meta-pixel-setup?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 2717,
+        "start_index": 2619,
+        "title": "Best social media analytics tools for 2026: 21 picks",
+        "url": "https://blog.hootsuite.com/social-media-analytics-tools/?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 3118,
+        "start_index": 3040,
+        "title": "How to check Instagram analytics (and apply them) | Zapier",
+        "url": "https://zapier.com/blog/instagram-analytics/?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 3478,
+        "start_index": 3380,
+        "title": "Best social media analytics tools for 2026: 21 picks",
+        "url": "https://blog.hootsuite.com/social-media-analytics-tools/?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 3801,
+        "start_index": 3703,
+        "title": "Best social media analytics tools for 2026: 21 picks",
+        "url": "https://blog.hootsuite.com/social-media-analytics-tools/?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 4007,
+        "start_index": 3910,
+        "title": "How to See Instagram Insights in 2026 (Every Method)",
+        "url": "https://www.instapect.com/blog/how-to-see-instagram-insights?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 4176,
+        "start_index": 4065,
+        "title": "View Your Insights Overview in Meta Business Suite on Desktop | Meta Business Help Center",
+        "url": "https://z-p4-lookaside.fbsbx.com/business/help/4185855074991336?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 4325,
+        "start_index": 4246,
+        "title": "UTM Tracking in Google Analytics 4 (GA4) | UTMilo",
+        "url": "https://utmilo.com/guides/utm-tracking-in-ga4?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 4497,
+        "start_index": 4425,
+        "title": "Set up and install the Meta Pixel: the clear guide | Adwize",
+        "url": "https://adwize.ai/blog/meta-pixel-setup?utm_source=openai"
+       }
+      ],
+      "logprobs": [],
+      "text": "Good — here's a concise, practical checklist for checking social‑media analytics, plus recommended tools and quick setup items. Tell me which platforms you use (Instagram, Facebook, X/Twitter, TikTok, YouTube, LinkedIn, etc.) and I’ll make a tailored checklist.\n\n1) Start with goals & KPIs\n- Define what “success” looks like (awareness, traffic, leads, sales) and 2–4 KPIs (reach/impressions, engagement rate, click‑through rate, conversion rate, follower growth). ([worcester.edu](https://www.worcester.edu/about/communications-and-marketing/web-digital-and-social-media/social-media/training-resouces/social-media-analytics-guide/?utm_source=openai))\n\n2) Use each platform’s native analytics (quick wins)\n- Facebook & Instagram: Meta Business Suite / Insights for reach, content, audience and ad performance. ([z-p4-lookaside.fbsbx.com](https://z-p4-lookaside.fbsbx.com/business/help/4185855074991336?utm_source=openai))  \n- YouTube: YouTube Studio (Analytics → Overview/Content/Audience) for views, watch time, retention and traffic sources. ([youtube.com](https://www.youtube.com/watch?v=J1t34uTT0iA&utm_source=openai))  \n- TikTok: Creator/Business account → Analytics for video views, engagement and follower activity. ([assets.visitgrampians.com.au](https://assets.visitgrampians.com.au/8bf8ce0221b23/Workshop-1_-Digital-Marketing-Essentials-Resource-Booklet.docx.pdf?utm_source=openai))  \n- LinkedIn & X: each has an analytics or insights dashboard for post and follower metrics. ([worcester.edu](https://www.worcester.edu/about/communications-and-marketing/web-digital-and-social-media/social-media/training-resouces/social-media-analytics-guide/?utm_source=openai))\n\n3) Add website tracking and campaign tagging\n- Use UTM parameters on links from social so GA4 (Google Analytics 4) shows which posts/campaigns drive sessions and conversions. GA4 will read standard UTM fields and you can view campaign reports there. ([semrush.com](https://www.semrush.com/blog/utm-tracking-codes-google-analytics/?utm_source=openai))\n\n4) Set up conversion tracking / pixels\n- Install the Meta Pixel (and/or Conversions API) on your website to attribute purchases, signups, etc., back to Facebook/Instagram campaigns; verify events fire correctly. ([adwize.ai](https://adwize.ai/blog/meta-pixel-setup?utm_source=openai))\n\n5) Consider a third‑party dashboard for multi‑channel views\n- If you manage multiple platforms or need consolidated reports, use tools like Hootsuite, Sprout Social, Buffer, Later, or Socialinsider. They combine scheduling, cross‑platform reporting and listening. Compare pricing/features for your needs. ([blog.hootsuite.com](https://blog.hootsuite.com/social-media-analytics-tools/?utm_source=openai))\n\n6) What to look at (how to interpret the numbers)\n- Reach / impressions = how many saw the content. Engagement rate = (likes+comments+shares)/impressions or followers (choose one and be consistent). CTR = clicks/impressions. Conversion rate = goal completions / clicks. Watch trends week‑over‑week and vs. similar posts. ([zapier.com](https://zapier.com/blog/instagram-analytics/?utm_source=openai))\n\n7) Reporting cadence & automation\n- Set a cadence (weekly for tactical, monthly for strategy). Export CSVs or schedule automated reports from native tools or third‑party platforms to save time. Use dashboards for executives and a detailed report for the team. ([blog.hootsuite.com](https://blog.hootsuite.com/social-media-analytics-tools/?utm_source=openai))\n\n8) Test, learn, iterate\n- A/B test creatives, captions, post times; track the tests with UTMs or platform experiments and repeat what works. Use audience segmentation and compare cohorts (paid vs organic, campaign A vs B). ([blog.hootsuite.com](https://blog.hootsuite.com/social-media-analytics-tools/?utm_source=openai))\n\nQuick setup checklist (5 minutes)\n- Switch accounts to Business/Creator where needed (to unlock insights). ([instapect.com](https://www.instapect.com/blog/how-to-see-instagram-insights?utm_source=openai))  \n- Connect Instagram + Facebook to Meta Business Suite. ([z-p4-lookaside.fbsbx.com](https://z-p4-lookaside.fbsbx.com/business/help/4185855074991336?utm_source=openai))  \n- Create GA4 property (if not already) and test a UTM‑tagged link. ([utmilo.com](https://utmilo.com/guides/utm-tracking-in-ga4?utm_source=openai))  \n- Install Meta Pixel (or confirm it’s firing) and set at least one conversion (signup/purchase). ([adwize.ai](https://adwize.ai/blog/meta-pixel-setup?utm_source=openai))\n\nIf you want, I can:\n- Produce a one‑page analytics dashboard template (Google Sheets) you can paste raw exports into; or  \n- Walk through how to find a specific metric on Instagram, YouTube, TikTok, X, or LinkedIn step‑by‑step.\n\nWhich platforms do you use and what’s your main goal (awareness, traffic, leads, sales)?"
+     }
+    ],
+    "role": "assistant"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "in_memory",
+  "reasoning": {
+   "context": "current_turn",
+   "effort": "medium",
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "store": true,
+  "temperature": 1.0,
+  "text": {
+   "format": {
+    "type": "text"
+   },
+   "verbosity": "medium"
+  },
+  "tool_choice": "required",
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "total_tokens": 0
+   },
+   "web_search": {
+    "num_requests": 2
+   }
+  },
+  "tools": [
+   {
+    "type": "web_search",
+    "return_token_budget": "default",
+    "search_content_types": [
+     "text"
+    ],
+    "search_context_size": "medium",
+    "user_location": {
+     "type": "approximate",
+     "city": null,
+     "country": "US",
+     "region": null,
+     "timezone": null
+    }
+   }
+  ],
+  "top_logprobs": 0,
+  "top_p": 1.0,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 13807,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    },
+    "cached_tokens": 3456
+   },
+   "output_tokens": 2349,
+   "output_tokens_details": {
+    "reasoning_tokens": 1216
+   },
+   "total_tokens": 16156
+  },
+  "user": null,
+  "metadata": {}
+ }
+}

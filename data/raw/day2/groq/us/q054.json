@@ -1,0 +1,73 @@
+{
+ "meta": {
+  "run_id": "day2",
+  "question_id": "q054",
+  "engine": "groq",
+  "market": "us",
+  "question": "How do I clone my voice from a video?",
+  "checked_at": "2026-11-19T03:39:16+00:00",
+  "prompt": "How do I clone my voice from a video?",
+  "location_setting": "none (no web access; model knowledge only; max_tokens=800)",
+  "model": "qwen/qwen3.8-27b"
+ },
+ "normalised": {
+  "location_setting": "none (no web access; model knowledge only; max_tokens=800)",
+  "model": "qwen/qwen3.8-27b",
+  "answer_text": "Cloning a voice from a video is possible and involves a two-step process: **audio extraction** and **voice cloning**. Here’s a clear, ethical, and practical guide:\n\n### ⚠️ Important Ethical & Legal Note\n- **Never clone someone’s voice without their explicit permission.** This is illegal in many jurisdictions and a violation of privacy, copyright, and right of publicity laws.\n- Use this technology only for:\n  - Yourself (for personal projects, backups, or creative work).\n  - Public domain or royalty-free audio where permissions are clear.\n  - Explicitly consensual professional use (e.g., actor approval for dubbing).\n\n---\n\n### 🛠️ Step-by-Step Guide\n\n#### **Step 1: Extract Audio from the Video**\nYou need a high-quality audio track (16-bit PCM WAV, 44.1 or 48 kHz) of the speaker.\n\n**Tools:**\n- **FFmpeg** (free, command-line):\n  ```bash\n  ffmpeg -i input_video.mp4 -vn -acodec pcm_s16le -ar 44100 -ac 1 output.wav\n  ```\n  *(This removes video, outputs mono 16-bit WAV at 44.1 kHz—ideal for voice cloning.)*\n\n- ** VLC Media Player** (GUI):\n  1. Open the video → **Media** → **Save Audio/Video**.\n  2. Choose **WAV** as the format.\n  3. Save the file.\n\n- **Online Tools** (for short clips, no install):\n  - [CloudConvert.com](https://cloudconvert.com/)\n  - [OnlineAudioConverter.com](https://online-audio-converter.com/)\n\n> ✅ **Best Practice:** Isolate the speaker’s voice clearly. Remove background music/noise if possible (use tools like **Adobe Podcast Enhance** or **Audacity** with noise reduction).\n\n---\n\n#### **Step 2: Clone the Voice**\nUse a voice cloning tool trained on a sample of the extracted audio.\n\n**Top Tools (as of 2024–2025):**\n\n| Tool | Best For | Sample Needed | Cost |\n|------|----------|---------------|------|\n| **ElevenLabs** | Realistic, multilingual, low-latency | 1–10 min clean audio | Free tier (limited); Paid from $5/mo |\n| **Resemble AI** | Enterprise-grade, secure | 5+ min | Free trial; Paid |\n| **Amazon Polly** | Pre-built neural voices + Voice Studio | Varies | AWS pay-per-use |\n| **OpenAI TTS** (via API) | Simple, high-quality | 1+ min | Pay-per-token |\n| **Local/Open-Source** (e.g., **Tortoise TTS**, **Coqui XTTS**, **VITS**) | Privacy, customization | 1–5 min | Free (DIY) |\n\n**Example with ElevenLabs (Easiest for Beginners):**\n1. Go to [elevenlabs.io](https://elevenlabs.io) → Sign up.\n2. Go to **Voice Library** → **Add Pre-Trained Voice**.\n3. Upload your `.wav` or `.mp3` file (1–10 min of clear speech).\n4. Name the voice and note where it was used.\n5. Once processed, use **Text-to-Speech** with the cloned voice.\n\n**For Developers (Open-Source, Local):**\n- **Coqui XTTS**: Requires Python, GPU recommended.\n  ```bash\n  pip install x-transformers\n  # Follow Coqui’s GitHub README for setup\n",
+  "citations": [],
+  "web_search_used": false,
+  "truncated": true
+ },
+ "score": {
+  "mentioned": false,
+  "cited": false,
+  "google_position": null,
+  "first_mention_rank": null,
+  "competitors": [
+   "ElevenLabs"
+  ],
+  "competitors_in_order": [
+   "ElevenLabs"
+  ],
+  "competitor_domains": [],
+  "cited_domains": [],
+  "answer_box_present": false,
+  "answer_box_domain": null,
+  "aio_present": false,
+  "aio_source_domains": [],
+  "score": 0
+ },
+ "response": {
+  "id": "chatcmpl-9d2f6267-83ea-4326-83b2-0d6c7c60581b",
+  "object": "chat.completion",
+  "created": 1795059559,
+  "model": "qwen/qwen3.8-27b",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "Cloning a voice from a video is possible and involves a two-step process: **audio extraction** and **voice cloning**. Here’s a clear, ethical, and practical guide:\n\n### ⚠️ Important Ethical & Legal Note\n- **Never clone someone’s voice without their explicit permission.** This is illegal in many jurisdictions and a violation of privacy, copyright, and right of publicity laws.\n- Use this technology only for:\n  - Yourself (for personal projects, backups, or creative work).\n  - Public domain or royalty-free audio where permissions are clear.\n  - Explicitly consensual professional use (e.g., actor approval for dubbing).\n\n---\n\n### 🛠️ Step-by-Step Guide\n\n#### **Step 1: Extract Audio from the Video**\nYou need a high-quality audio track (16-bit PCM WAV, 44.1 or 48 kHz) of the speaker.\n\n**Tools:**\n- **FFmpeg** (free, command-line):\n  ```bash\n  ffmpeg -i input_video.mp4 -vn -acodec pcm_s16le -ar 44100 -ac 1 output.wav\n  ```\n  *(This removes video, outputs mono 16-bit WAV at 44.1 kHz—ideal for voice cloning.)*\n\n- ** VLC Media Player** (GUI):\n  1. Open the video → **Media** → **Save Audio/Video**.\n  2. Choose **WAV** as the format.\n  3. Save the file.\n\n- **Online Tools** (for short clips, no install):\n  - [CloudConvert.com](https://cloudconvert.com/)\n  - [OnlineAudioConverter.com](https://online-audio-converter.com/)\n\n> ✅ **Best Practice:** Isolate the speaker’s voice clearly. Remove background music/noise if possible (use tools like **Adobe Podcast Enhance** or **Audacity** with noise reduction).\n\n---\n\n#### **Step 2: Clone the Voice**\nUse a voice cloning tool trained on a sample of the extracted audio.\n\n**Top Tools (as of 2024–2025):**\n\n| Tool | Best For | Sample Needed | Cost |\n|------|----------|---------------|------|\n| **ElevenLabs** | Realistic, multilingual, low-latency | 1–10 min clean audio | Free tier (limited); Paid from $5/mo |\n| **Resemble AI** | Enterprise-grade, secure | 5+ min | Free trial; Paid |\n| **Amazon Polly** | Pre-built neural voices + Voice Studio | Varies | AWS pay-per-use |\n| **OpenAI TTS** (via API) | Simple, high-quality | 1+ min | Pay-per-token |\n| **Local/Open-Source** (e.g., **Tortoise TTS**, **Coqui XTTS**, **VITS**) | Privacy, customization | 1–5 min | Free (DIY) |\n\n**Example with ElevenLabs (Easiest for Beginners):**\n1. Go to [elevenlabs.io](https://elevenlabs.io) → Sign up.\n2. Go to **Voice Library** → **Add Pre-Trained Voice**.\n3. Upload your `.wav` or `.mp3` file (1–10 min of clear speech).\n4. Name the voice and note where it was used.\n5. Once processed, use **Text-to-Speech** with the cloned voice.\n\n**For Developers (Open-Source, Local):**\n- **Coqui XTTS**: Requires Python, GPU recommended.\n  ```bash\n  pip install x-transformers\n  # Follow Coqui’s GitHub README for setup\n"
+    },
+    "logprobs": null,
+    "finish_reason": "length"
+   }
+  ],
+  "usage": {
+   "queue_time": 0.047529294,
+   "prompt_tokens": 22,
+   "prompt_time": 0.001358386,
+   "completion_tokens": 800,
+   "completion_time": 1.543731204,
+   "total_tokens": 822,
+   "total_time": 1.54508959
+  },
+  "usage_breakdown": null,
+  "system_fingerprint": "fp_424cb89518",
+  "x_groq": {
+   "id": "req_01m7ry69kves18cv7qt70xejnb",
+   "seed": 1438991378
+  },
+  "service_tier": "on_demand"
+ }
+}

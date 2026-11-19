@@ -1,0 +1,89 @@
+{
+ "meta": {
+  "run_id": "day2",
+  "question_id": "q016",
+  "engine": "groq",
+  "market": "us",
+  "question": "How do you use AI to edit your videos?",
+  "checked_at": "2026-11-19T03:07:36+00:00",
+  "prompt": "How do you use AI to edit your videos?",
+  "location_setting": "none (no web access; model knowledge only; max_tokens=800)",
+  "model": "qwen/qwen3.8-27b"
+ },
+ "normalised": {
+  "location_setting": "none (no web access; model knowledge only; max_tokens=800)",
+  "model": "qwen/qwen3.8-27b",
+  "answer_text": "Using AI to edit videos has moved from a niche experimental tool to a core part of the workflow for many creators. The specific way I (or any assistant) can help depends on whether you have **direct API access to video models** or if we are working **conceptually** through code and best practices.\n\nHere’s how I can help you use AI for video editing, broken down by **direct assistance** and **common AI tools I can guide you through**:\n\n### 1. How I Can Directly Help (If You Have Code/API Access)\nIf you’re using Python or another language with access to AI video APIs (like Runway, Pika, Luma, or local models like Stable Video Diffusion), I can:\n- **Write code scripts** to automate workflows (e.g., batch processing, frame interpolation, or object detection using OpenCV + AI models).\n- **Suggest model architectures** for specific tasks (e.g., using a YOLO model for auto-scene detection).\n- **Help debug** your AI video pipeline.\n\n### 2. Guiding You Through Popular AI Video Editing Tools\nMost consumers and creators use off-the-shelf tools. I can explain how to use them effectively:\n\n#### A. **AI-Assisted Traditional Editing** (Captions, B-roll, Highlights)\n- **Adobe Premiere Pro / Resolve**: Use AI-powered tools like **Auto Transcription**, **Scene Edit Detection**, or **Voice Isolation**.\n- **Descript**: A text-based video editor. You edit the video by editing the transcript. AI can:\n  - Remove filler words (“um,” “uh”) automatically.\n  - Clone your voice for missing takes.\n  - Create B-roll visual suggestions based on spoken keywords.\n- **Veed.io / Capcut**: Great for short-form content (TikTok/Reels). Auto-captions, background removal, and auto-beat sync.\n\n#### B. **Generative AI for Video** (Creating or Modifying Footage)\n- **Runway Gen-2 / Gen-3 Alpha**: \n  - **Image-to-Video**: Turn a still image into a 5-second video clip.\n  - **Inpainting/Outpainting**: Extend the frame beyond the original video bounds or remove unwanted objects.\n  - **Motion Brush**: Direct the movement of specific parts of the video.\n- **Pika Labs**: Excellent for stylized animations and modifying video elements (e.g., changing a person’s clothing with a prompt).\n- **Luma Dream Machine**: High-quality video generation and frame interpolation.\n\n#### C. **AI for Specific Tasks**\n- **Video Upscaling**: Use **Topaz Video AI** or **DaVinci Resolve’s Super Scale** to upscale low-res footage to 4K/8K.\n- **Stabilization & Restore**: AI can smooth out shaky cam footage and correct color/exposure inconsistencies across clips.\n- **Voice Cloning & Dubbing**: **ElevenLabs** or **HeyGen** can translate your video into other languages with matched voice expressions.\n- **Auto-Trimming**: Tools like **Vizard.ai** or **Opus Clip** take long videos and cut them into viral-worthy short clips with captions and highlights.\n\n### 3. Best Practices for AI Video Editing\n1. **Start with a Clear Prompt**: If using generative AI, be specific. Instead of “make it cool,” try “cinematic lighting, slow zoom, shallow depth of field.”\n2. **Combine AI with Manual Edits**: AI is great for speeding up repetitive tasks (captions, removing silences) but human judgment is still needed for narrative flow and emotional pacing.\n3. **Check for Artifacts**: AI can introduce glitches (flickering, distorted faces). Always review each AI",
+  "citations": [],
+  "web_search_used": false,
+  "truncated": true
+ },
+ "score": {
+  "mentioned": false,
+  "cited": false,
+  "google_position": null,
+  "first_mention_rank": null,
+  "competitors": [
+   "Adobe Premiere",
+   "CapCut",
+   "DaVinci Resolve",
+   "Descript",
+   "ElevenLabs",
+   "HeyGen",
+   "OpusClip",
+   "VEED",
+   "Vizard"
+  ],
+  "competitors_in_order": [
+   "Adobe Premiere",
+   "Descript",
+   "VEED",
+   "CapCut",
+   "DaVinci Resolve",
+   "ElevenLabs",
+   "HeyGen",
+   "Vizard",
+   "OpusClip"
+  ],
+  "competitor_domains": [],
+  "cited_domains": [],
+  "answer_box_present": false,
+  "answer_box_domain": null,
+  "aio_present": false,
+  "aio_source_domains": [],
+  "score": 0
+ },
+ "response": {
+  "id": "chatcmpl-c7098c6c-844e-44a8-9b03-7f885407de18",
+  "object": "chat.completion",
+  "created": 1795057659,
+  "model": "qwen/qwen3.8-27b",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "Using AI to edit videos has moved from a niche experimental tool to a core part of the workflow for many creators. The specific way I (or any assistant) can help depends on whether you have **direct API access to video models** or if we are working **conceptually** through code and best practices.\n\nHere’s how I can help you use AI for video editing, broken down by **direct assistance** and **common AI tools I can guide you through**:\n\n### 1. How I Can Directly Help (If You Have Code/API Access)\nIf you’re using Python or another language with access to AI video APIs (like Runway, Pika, Luma, or local models like Stable Video Diffusion), I can:\n- **Write code scripts** to automate workflows (e.g., batch processing, frame interpolation, or object detection using OpenCV + AI models).\n- **Suggest model architectures** for specific tasks (e.g., using a YOLO model for auto-scene detection).\n- **Help debug** your AI video pipeline.\n\n### 2. Guiding You Through Popular AI Video Editing Tools\nMost consumers and creators use off-the-shelf tools. I can explain how to use them effectively:\n\n#### A. **AI-Assisted Traditional Editing** (Captions, B-roll, Highlights)\n- **Adobe Premiere Pro / Resolve**: Use AI-powered tools like **Auto Transcription**, **Scene Edit Detection**, or **Voice Isolation**.\n- **Descript**: A text-based video editor. You edit the video by editing the transcript. AI can:\n  - Remove filler words (“um,” “uh”) automatically.\n  - Clone your voice for missing takes.\n  - Create B-roll visual suggestions based on spoken keywords.\n- **Veed.io / Capcut**: Great for short-form content (TikTok/Reels). Auto-captions, background removal, and auto-beat sync.\n\n#### B. **Generative AI for Video** (Creating or Modifying Footage)\n- **Runway Gen-2 / Gen-3 Alpha**: \n  - **Image-to-Video**: Turn a still image into a 5-second video clip.\n  - **Inpainting/Outpainting**: Extend the frame beyond the original video bounds or remove unwanted objects.\n  - **Motion Brush**: Direct the movement of specific parts of the video.\n- **Pika Labs**: Excellent for stylized animations and modifying video elements (e.g., changing a person’s clothing with a prompt).\n- **Luma Dream Machine**: High-quality video generation and frame interpolation.\n\n#### C. **AI for Specific Tasks**\n- **Video Upscaling**: Use **Topaz Video AI** or **DaVinci Resolve’s Super Scale** to upscale low-res footage to 4K/8K.\n- **Stabilization & Restore**: AI can smooth out shaky cam footage and correct color/exposure inconsistencies across clips.\n- **Voice Cloning & Dubbing**: **ElevenLabs** or **HeyGen** can translate your video into other languages with matched voice expressions.\n- **Auto-Trimming**: Tools like **Vizard.ai** or **Opus Clip** take long videos and cut them into viral-worthy short clips with captions and highlights.\n\n### 3. Best Practices for AI Video Editing\n1. **Start with a Clear Prompt**: If using generative AI, be specific. Instead of “make it cool,” try “cinematic lighting, slow zoom, shallow depth of field.”\n2. **Combine AI with Manual Edits**: AI is great for speeding up repetitive tasks (captions, removing silences) but human judgment is still needed for narrative flow and emotional pacing.\n3. **Check for Artifacts**: AI can introduce glitches (flickering, distorted faces). Always review each AI"
+    },
+    "logprobs": null,
+    "finish_reason": "length"
+   }
+  ],
+  "usage": {
+   "queue_time": 0.04757394,
+   "prompt_tokens": 22,
+   "prompt_time": 0.001218299,
+   "completion_tokens": 800,
+   "completion_time": 1.621238577,
+   "total_tokens": 822,
+   "total_time": 1.622456876
+  },
+  "usage_breakdown": null,
+  "system_fingerprint": "fp_424cb89518",
+  "x_groq": {
+   "id": "req_01m7rwca50ebgbgkhc543z3drr",
+   "seed": 1673823590
+  },
+  "service_tier": "on_demand"
+ }
+}

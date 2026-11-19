@@ -1,0 +1,83 @@
+{
+ "meta": {
+  "run_id": "day1",
+  "question_id": "q078",
+  "engine": "groq",
+  "market": "us",
+  "question": "how to create subtitles automatically",
+  "checked_at": "2026-11-18T10:11:09+00:00",
+  "prompt": "how to create subtitles automatically",
+  "location_setting": "none (no web access; model knowledge only; max_tokens=800)",
+  "model": "qwen/qwen3.8-27b"
+ },
+ "normalised": {
+  "location_setting": "none (no web access; model knowledge only; max_tokens=800)",
+  "model": "qwen/qwen3.8-27b",
+  "answer_text": "Creating automatic subtitles depends heavily on the device or software you are using. Here are the most common and effective methods, categorized by platform:\n\n### 1. Using YouTube (Easiest for Online Content)\nYouTube has a built-in auto-captioning system.\n- **For your own videos:** Upload your video → Click on the video in YouTube Studio → Go to \"Subtitles\" → If English is selected, YouTube will automatically generate captions within minutes. You can then edit them manually for accuracy.\n- **For others’ videos:** Click the **CC** (Closed Captions) button on the video player. To download these subtitles:\n  - Use a browser extension like **\"YouTube Subtitle Downloader.\"**\n  - Or use an online service like youtubetotranscript.com.\n\n### 2. Using Social Media Apps (Instagram, TikTok, LinkedIn)\n- **Instagram Reels:**\n  1. Tap **+** to create a new Reel.\n  2. Record or upload your video.\n  3. Tap the **Text** icon (or scroll to effects) and search for \"Subtitles\" or \"Captions.\"\n  4. Instagram will auto-generate animated captions. You can customize style, color, and position.\n- **TikTok:**\n  1. Record your video.\n  2. Go to **Text** → Tap **Auto-Subtitle** (or use a built-in caption template).\n  3. TikTok generates captions instantly and lets you edit them.\n- **LinkedIn:**\n  When uploading a video, LinkedIn automatically generates captions. You can review and edit them before publishing under the \"Add subtitles\" section.\n\n### 3. Using Video Editing Software (Desktop)\nMost major video editors now have AI-powered auto-captioning:\n- **Adobe Premiere Pro:**\n  - Go to `Sequence` → `Text` → `Transcribe Sequence` → `Create Captions`.\n  - Requires internet connection. Very accurate and customizable.\n- **Final Cut Pro [Mac]:**\n  - Go to `Audio` → `Automatic Speech Recognize Language` → `Generate Subtitles`.\n- **DaVinci Resolve [Free & Paid]:**\n  - Go to `Edit` tab → `Deliver` or use the **Text** tool → `Speech to Text` → `Create Texts`.\n  - Free for basic use; very powerful.\n- **CapCut [Desktop & Mobile]:**\n  - Mobile: Import video → Tap **Text** → **Auto Captions** → Choose language/style.\n  - Desktop: Import → Click **Text** → **Auto Captions** → Process.\n\n### 4. Using Free Online Tools\nIf you have an MP4 file and don’t want to edit software:\n- **CapCut Online (capcut.com):**\n  1. Sign up (free).\n  2. Import your video.\n  3. Click **Text** → **Auto Calculate** → Choose language → Generate.\n  4. Download the video with burned-in subtitles.\n- **Veed.io / Submagic / Kapwing:**\n  - Upload your video → Click **Auto Subtitles** → Edit text if needed → Download.\n  - *Note: Free tiers often add a watermark or limit video length.*\n\n### 5. Using Command Line (For Developers/Power Users)\n- **Whisper (by OpenAI):**\n  - Install via Python: `pip install openai-whisper`\n  - Run: `whisper video.mp4 --language English`\n  - Outputs `.srt` or `.vtt` subtitle files that you can burn into your video using FFmpeg.\n- **FFmpeg:**\n  - Once you have a",
+  "citations": [],
+  "web_search_used": false,
+  "truncated": true
+ },
+ "score": {
+  "mentioned": false,
+  "cited": false,
+  "google_position": null,
+  "first_mention_rank": null,
+  "competitors": [
+   "Adobe Premiere",
+   "CapCut",
+   "DaVinci Resolve",
+   "Kapwing",
+   "Submagic",
+   "VEED"
+  ],
+  "competitors_in_order": [
+   "Adobe Premiere",
+   "DaVinci Resolve",
+   "CapCut",
+   "VEED",
+   "Submagic",
+   "Kapwing"
+  ],
+  "competitor_domains": [],
+  "cited_domains": [],
+  "answer_box_present": false,
+  "answer_box_domain": null,
+  "aio_present": false,
+  "aio_source_domains": [],
+  "score": 0
+ },
+ "response": {
+  "id": "chatcmpl-db94f397-e715-4d8b-b514-e5031528ad0b",
+  "object": "chat.completion",
+  "created": 1794996672,
+  "model": "qwen/qwen3.8-27b",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "Creating automatic subtitles depends heavily on the device or software you are using. Here are the most common and effective methods, categorized by platform:\n\n### 1. Using YouTube (Easiest for Online Content)\nYouTube has a built-in auto-captioning system.\n- **For your own videos:** Upload your video → Click on the video in YouTube Studio → Go to \"Subtitles\" → If English is selected, YouTube will automatically generate captions within minutes. You can then edit them manually for accuracy.\n- **For others’ videos:** Click the **CC** (Closed Captions) button on the video player. To download these subtitles:\n  - Use a browser extension like **\"YouTube Subtitle Downloader.\"**\n  - Or use an online service like youtubetotranscript.com.\n\n### 2. Using Social Media Apps (Instagram, TikTok, LinkedIn)\n- **Instagram Reels:**\n  1. Tap **+** to create a new Reel.\n  2. Record or upload your video.\n  3. Tap the **Text** icon (or scroll to effects) and search for \"Subtitles\" or \"Captions.\"\n  4. Instagram will auto-generate animated captions. You can customize style, color, and position.\n- **TikTok:**\n  1. Record your video.\n  2. Go to **Text** → Tap **Auto-Subtitle** (or use a built-in caption template).\n  3. TikTok generates captions instantly and lets you edit them.\n- **LinkedIn:**\n  When uploading a video, LinkedIn automatically generates captions. You can review and edit them before publishing under the \"Add subtitles\" section.\n\n### 3. Using Video Editing Software (Desktop)\nMost major video editors now have AI-powered auto-captioning:\n- **Adobe Premiere Pro:**\n  - Go to `Sequence` → `Text` → `Transcribe Sequence` → `Create Captions`.\n  - Requires internet connection. Very accurate and customizable.\n- **Final Cut Pro [Mac]:**\n  - Go to `Audio` → `Automatic Speech Recognize Language` → `Generate Subtitles`.\n- **DaVinci Resolve [Free & Paid]:**\n  - Go to `Edit` tab → `Deliver` or use the **Text** tool → `Speech to Text` → `Create Texts`.\n  - Free for basic use; very powerful.\n- **CapCut [Desktop & Mobile]:**\n  - Mobile: Import video → Tap **Text** → **Auto Captions** → Choose language/style.\n  - Desktop: Import → Click **Text** → **Auto Captions** → Process.\n\n### 4. Using Free Online Tools\nIf you have an MP4 file and don’t want to edit software:\n- **CapCut Online (capcut.com):**\n  1. Sign up (free).\n  2. Import your video.\n  3. Click **Text** → **Auto Calculate** → Choose language → Generate.\n  4. Download the video with burned-in subtitles.\n- **Veed.io / Submagic / Kapwing:**\n  - Upload your video → Click **Auto Subtitles** → Edit text if needed → Download.\n  - *Note: Free tiers often add a watermark or limit video length.*\n\n### 5. Using Command Line (For Developers/Power Users)\n- **Whisper (by OpenAI):**\n  - Install via Python: `pip install openai-whisper`\n  - Run: `whisper video.mp4 --language English`\n  - Outputs `.srt` or `.vtt` subtitle files that you can burn into your video using FFmpeg.\n- **FFmpeg:**\n  - Once you have a"
+    },
+    "logprobs": null,
+    "finish_reason": "length"
+   }
+  ],
+  "usage": {
+   "queue_time": 0.197060597,
+   "prompt_tokens": 17,
+   "prompt_time": 0.001247373,
+   "completion_tokens": 800,
+   "completion_time": 1.706173878,
+   "total_tokens": 817,
+   "total_time": 1.707421251
+  },
+  "usage_breakdown": null,
+  "system_fingerprint": "fp_21e59ac2de",
+  "x_groq": {
+   "id": "req_01m7q2743we6wtkd2hedzwvtm6",
+   "seed": 143081556
+  },
+  "service_tier": "on_demand"
+ }
+}

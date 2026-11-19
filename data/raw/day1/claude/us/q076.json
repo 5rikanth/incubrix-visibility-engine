@@ -1,0 +1,381 @@
+{
+ "meta": {
+  "run_id": "day1",
+  "question_id": "q076",
+  "engine": "claude",
+  "market": "us",
+  "question": "how to turn on podcast video spotify",
+  "checked_at": "2026-11-18T08:54:44+00:00",
+  "prompt": "how to turn on podcast video spotify",
+  "location_setting": "user_location.country=US, tool_choice=any (search required)",
+  "model": "claude-haiku-5-5"
+ },
+ "normalised": {
+  "location_setting": "user_location.country=US, tool_choice=any (search required)",
+  "model": "claude-haiku-5-5",
+  "answer_text": "To watch a video podcast on Spotify, first make sure the app isn't set to audio only, then open the episode in the full player.\n\n1. **Check your settings.** On iOS, open the \"Data Saver\" section and make sure the \"Download audio only\" and \"Stream audio only\" settings under \"Video Podcasts\" are toggled off. On some versions, the path is Settings and privacy -> Data-saving and offline -> under Downloads and streaming, where the \"Auto-only streaming for video podcasts\" option should be off.\n2. **Open the episode in the full player.** Videos can be turned on from the bigger Now Playing View on the mobile app. You can find Now Playing just above the menu bar, and then simply just tap it for a bigger view.\n3. **Switch to video.** If the episode has a video, the Switch to video option should appear just underneath the cover photo.\n4. **On desktop,** you need to open the Now Playing View in order to access the video.\n\nIf you don't see the option, the episode may not have a video. Not all podcasts and episodes have videos available. So, if the option doesn't appear when listening to a specific podcast, most likely this episode doesn't have a video.\n\nIf the video still won't play, try toggling the audio-only setting. One community suggestion was to turn On Stream Audio Only under Settings > Video Podcasts, restart the app, and then turn the setting back Off. Also, check that Battery Saver is disabled for the Spotify app, since that can also disable video and high quality music streaming.\n\nMenu names vary by app version and device, so if you can't find a setting, look for similar names like \"Video Podcasts\" or \"Data Saver.\"",
+  "citations": [
+   {
+    "url": "https://async.com/blog/how-to-find-and-watch-spotify-video-podcasts/",
+    "title": "How To Find and Watch Video Podcasts on Spotify",
+    "domain": "async.com"
+   },
+   {
+    "url": "https://community.spotify.com/t5/Content-Questions/How-can-I-watch-podcasts-on-Spotify-Not-listen/td-p/6711195",
+    "title": "How can I watch podcasts on Spotify? Not listen. - Spotify Community",
+    "domain": "community.spotify.com"
+   },
+   {
+    "url": "https://community.spotify.com/t5/Other-Podcasts-Partners-etc/Podcast-video-not-working/td-p/5577181",
+    "title": "Podcast video not working - Spotify Community",
+    "domain": "community.spotify.com"
+   },
+   {
+    "url": "https://community.spotify.com/t5/Content-Questions/Spotify-is-unable-to-play-video-podcasts/td-p/5583024",
+    "title": "Solved: Spotify is unable to play video podcasts - The Spotify Community",
+    "domain": "community.spotify.com"
+   }
+  ],
+  "sources_consulted": [
+   {
+    "url": "https://www.capcut.com/resource/spotify-video-podcasts",
+    "title": "How to Watch Spotify Video Podcasts: Guide & Top Podcasts",
+    "domain": "capcut.com"
+   },
+   {
+    "url": "https://community.spotify.com/t5/Other-Podcasts-Partners-etc/Podcast-video-not-working/td-p/5577181",
+    "title": "Podcast video not working - Spotify Community",
+    "domain": "community.spotify.com"
+   },
+   {
+    "url": "https://community.spotify.com/t5/Content-Questions/Spotify-is-unable-to-play-video-podcasts/td-p/5583024",
+    "title": "Solved: Spotify is unable to play video podcasts - The Spotify Community",
+    "domain": "community.spotify.com"
+   },
+   {
+    "url": "https://maestra.ai/blogs/how-to-watch-video-podcasts-on-spotify",
+    "title": "How to Watch Video Podcasts on Spotify (Desktop, Mobile, TV)",
+    "domain": "maestra.ai"
+   },
+   {
+    "url": "https://community.spotify.com/t5/Content-Questions/How-can-I-watch-podcasts-on-Spotify-Not-listen/td-p/6711195",
+    "title": "How can I watch podcasts on Spotify? Not listen. - Spotify Community",
+    "domain": "community.spotify.com"
+   },
+   {
+    "url": "https://async.com/blog/how-to-find-and-watch-spotify-video-podcasts/",
+    "title": "How To Find and Watch Video Podcasts on Spotify",
+    "domain": "async.com"
+   },
+   {
+    "url": "https://www.tunefab.com/spotify/watch-spotify-podcast-video.html",
+    "title": "How to Watch Spotify Podcast Video on Phone/Computer/TV",
+    "domain": "tunefab.com"
+   },
+   {
+    "url": "https://cultivatingcuriosity.caes.uga.edu/help/209-video-on-spotify",
+    "title": "Help › Directories",
+    "domain": "cultivatingcuriosity.caes.uga.edu"
+   },
+   {
+    "url": "https://work.ilr.cornell.edu/help/209-video-on-spotify",
+    "title": "Help › Directories",
+    "domain": "work.ilr.cornell.edu"
+   }
+  ],
+  "web_search_used": true
+ },
+ "score": {
+  "mentioned": false,
+  "cited": false,
+  "google_position": null,
+  "first_mention_rank": null,
+  "competitors": [],
+  "competitors_in_order": [],
+  "competitor_domains": [],
+  "cited_domains": [
+   "async.com",
+   "community.spotify.com"
+  ],
+  "answer_box_present": false,
+  "answer_box_domain": null,
+  "aio_present": false,
+  "aio_source_domains": [],
+  "score": 0
+ },
+ "response": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011ChA7VGmrT2KHVVp7ro3w4",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "server_tool_use",
+    "id": "srvtoolu_018THucB9Rb3RViSX7uRMcU9",
+    "name": "web_search",
+    "input": {
+     "query": "how to turn on video podcasts Spotify"
+    }
+   },
+   {
+    "type": "web_search_tool_result",
+    "tool_use_id": "srvtoolu_018THucB9Rb3RViSX7uRMcU9",
+    "content": [
+     {
+      "type": "web_search_result",
+      "title": "How to Watch Spotify Video Podcasts: Guide & Top Podcasts",
+      "url": "https://www.capcut.com/resource/spotify-video-podcasts",
+      "encrypted_content": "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",
+      "page_age": "279 days ago"
+     },
+     {
+      "type": "web_search_result",
+      "title": "Podcast video not working - Spotify Community",
+      "url": "https://community.spotify.com/t5/Other-Podcasts-Partners-etc/Podcast-video-not-working/td-p/5577181",
+      "encrypted_content": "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",
+      "page_age": "148 days ago"
+     },
+     {
+      "type": "web_search_result",
+      "title": "Solved: Spotify is unable to play video podcasts - The Spotify Community",
+      "url": "https://community.spotify.com/t5/Content-Questions/Spotify-is-unable-to-play-video-podcasts/td-p/5583024",
+      "encrypted_content": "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",
+      "page_age": "633 days ago"
+     },
+     {
+      "type": "web_search_result",
+      "title": "How to Watch Video Podcasts on Spotify (Desktop, Mobile, TV)",
+      "url": "https://maestra.ai/blogs/how-to-watch-video-podcasts-on-spotify",
+      "encrypted_content": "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",
+      "page_age": "803 days ago"
+     },
+     {
+      "type": "web_search_result",
+      "title": "How can I watch podcasts on Spotify? Not listen. - Spotify Community",
+      "url": "https://community.spotify.com/t5/Content-Questions/How-can-I-watch-podcasts-on-Spotify-Not-listen/td-p/6711195",
+      "encrypted_content": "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",
+      "page_age": "89 days ago"
+     },
+     {
+      "type": "web_search_result",
+      "title": "How To Find and Watch Video Podcasts on Spotify",
+      "url": "https://async.com/blog/how-to-find-and-watch-spotify-video-podcasts/",
+      "encrypted_content": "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",
+      "page_age": "404 days ago"
+     },
+     {
+      "type": "web_search_result",
+      "title": "How to Watch Spotify Podcast Video on Phone/Computer/TV",
+      "url": "https://www.tunefab.com/spotify/watch-spotify-podcast-video.html",
+      "encrypted_content": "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",
+      "page_age": "932 days ago"
+     },
+     {
+      "type": "web_search_result",
+      "title": "Help › Directories",
+      "url": "https://cultivatingcuriosity.caes.uga.edu/help/209-video-on-spotify",
+      "encrypted_content": "EtcNCioIFRgCIiRiMjZiZmU3NS1iZTU5LTQxZDctYTE0Yi1lNDNhMzAwNWM2MTkSDJlQEQStdaVfL4f7IRoMmWBcm0+bzyVeLx2UIjCIuGqW0kFRsxVdhFRSyIJcy3AhEJkilPb5aVuPgxOUM/qr0uUOTG2QSPQOyMhOEQYq2gxU24TVDb4AIk75DJopOFl7Mj+T+QI47gfMbG10BwgQcjrL2ggaohplBPC9uoKr4UA9MiWrIR8XM6cXbVm1qFmroRjH5qWS31Z40Buy9W9EzwENKSPQokujwXLs4c1Bu3xseQYmhZFobRIrRvvePns31SlPc0UL+VuXzPz/xbMiMQMOGlF4fOT45/5StSNOBbP6yent5gxO6ySt9R0AB5qDmZU9juatA8PrZ1dDA6DKMp4b9RxvFhh37N2vwhdSBzuG8HxsTCOdqGI1HeZbosv8AvZU6mIPAjOO3CVR2AmIaph8k+1JiAtcncAXGgoLmApcICmwwebSPB86MN03T/xFHa9Re0cnrFdW6l1ea6A1BsYM4ZmqJM+XT1mQ014+361ocEdZwYJF1dPVPWZfP7y0VwIFT5o+KXGO4/OjESO9uj60EDm4gHUIMJYavAlOwWNfB9VF7WIs+OPTk7lYabmFkCA+cx64Lnt3aizl71/jAv6xyUgd2/BiDBTIvBI6zCcpnRv+h2UiWgVRDXbM08qOoNRuF27gjHJQOOcRAM4oHuY3YrZLAxsdHwEPGrGFrW7uiGYEPRWb7znwa++mKbubgz8a/Jkx3GLeczVuTdSarT8wrfZBOWhTegsOp65dODjEdFpaKmPK5a997MzHZDHPLGR3oIh3xr6Iz0jqqMvQN4Qp9QXcs5CWHKQ5yOiQplBTP+LcwQA0jXFaV3ybrHd4RXdn7syKymRUC4rKwcYYIcuKbkZ15Iim1/zXV+kUHF2SIyV2vbXcqAhNMimjo34KFh++dBhjkD/VJbiwiRxwXUbQnnTJVG3iI03i1k9EKLCG/7mqGabbjiUWy9YXz+mgG0kxbl4dFag+rIUibNUAhDOIl8dKkjquazC6N07Pg6+B8r1YJw0bVnFDUqU+NERychakII3EKnnyaX6E3p7QVhlli55JDH6X19GLY+MwGMEvGaMksi+OzHtchl8gnBEdia8c6NESHHde7jdZFCSx4Lnzzo0xhcweNqFwqDH9Wk87PXkvgyiS/Mc2jS1MDGwOpeoASQsfepnsvbIT+vd18zRTPEjpMlHA2ZD4pjMHMAb9g0MY1Ckzp0Qar5oKguy/rWkG0kx8NmXJG3ojguZFqwm3Grri0DtCp0FJP8mKKblbWiAp76kGajJsY2xEgs/dnmBqlrCAh5fRY99OBXBa3ODkoZum1xuQCPOyS2tsPCTSXLM0mzy0iMFJFMENYe7+YHLkjIhu/LmiY20sXUR0IPQ03vFJilhfk8lV3jxIx/FDIURLC9QcXjNdaCVdi60nR/i83XdrNYA03HmbTOPeqcEOg/5eIOIrBhHBOvH4QGbPxWX3Yoislvk5No7WYAS8ZkzdB1rDKPBhWglXWhPsAtGvpfS6eK33AZMVGvVa3PTZvfjdXsfjCW6PIZ5KkyuEda0ECMn7ehj3601nnwxRjcdSFsO2RkOL+bcEm1Jif++oS39yzARmQOvWcj8k+4HmeBHpJjrLCgaPLM9WZL2vFdnjmKAJNn5vFlX9+VksxbVEAwl405q/x+/wYwtIbpn9aBBb79ldzpxeMTAjvtd3Sjux9JFNWznEQucCNc+5WcCH4V0AOhvIJJ4/65DXmh1CxGP2BxYfwi2/qjq5e2g3qwDgtgQ9sDLLPHUBFnprq2N1eGy9bCo9igCdeKxPCSTvsX9gka9KLWbnamvKwmzJj2GHqzb3jnd/63AR4FcRoxa/AeQTfJY6/8G9QeTaqUfaLx8vkLnKmwdFYZ/bKGM7v+2iSOA8Byz4JTpoNas+lYiGYB7IFAV5Ppu9T07H6G1ji8TNIQgvi24y26rXHQtystMrYdgCf8jkruL2Rm93aoSLFa8BLpuHjdwwygJUBhjkA6yR6wiGS8aEqW9zngmH0acgMdmsD6DKItmHQX5UEQXgTcZNTv5STgQpyDm83TDZnKY0O7/lfr7sJsJNLGS0tp/R43ofJHu/PmIyg022xWCMXark5rZKSqcHui7dOAexYFYOgErRI4IAkmQtUbcDHy6im23p02hztpOJikIbbsqsFFGDkPRmvuUDfcRPdFQCcQHPihu7Ds34qOr0ADNtYOtWM29S8tp5jr6nrjwBLbpl+qEqCJcjiZo35By2wo67jsMylGmLz9TTayeLbLnaxQW6dQvsMeXigRAYAw==",
+      "page_age": null
+     },
+     {
+      "type": "web_search_result",
+      "title": "Help › Directories",
+      "url": "https://work.ilr.cornell.edu/help/209-video-on-spotify",
+      "encrypted_content": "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",
+      "page_age": null
+     }
+    ],
+    "caller": {
+     "type": "direct"
+    }
+   },
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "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"
+   },
+   {
+    "type": "text",
+    "text": "To watch a video podcast on Spotify, first make sure the app isn't set to audio only, then open the episode in the full player.\n\n1. **Check your settings.** "
+   },
+   {
+    "citations": [
+     {
+      "type": "web_search_result_location",
+      "cited_text": "**For iOS users**, open the \"Data Server\" section and make sure you've toggled to \"off\" the \"Download audio only\" and \"Stream audio only\" settings und...",
+      "url": "https://async.com/blog/how-to-find-and-watch-spotify-video-podcasts/",
+      "title": "How To Find and Watch Video Podcasts on Spotify",
+      "encrypted_index": "Eo8BCioIFRgCIiRiMjZiZmU3NS1iZTU5LTQxZDctYTE0Yi1lNDNhMzAwNWM2MTkSDNh8C059llOsHj67eBoMHHU91oDSWVtIKEEMIjA3vBzNdsV+4qa4/CYQcbaOIUPH5366HpLvKSt6J5PQxSZjRMc5zNHMfS8HTEgoMhQqE9hL6sOaJ45FHiRngAfelM0U9RoYBA=="
+     }
+    ],
+    "type": "text",
+    "text": "On iOS, open the \"Data Saver\" section and make sure the \"Download audio only\" and \"Stream audio only\" settings under \"Video Podcasts\" are toggled off."
+   },
+   {
+    "type": "text",
+    "text": " On some versions, the path is "
+   },
+   {
+    "citations": [
+     {
+      "type": "web_search_result_location",
+      "cited_text": "Since you're using the mobile app, you should be able to find the option to enable videos by clicking on **Settings and privacy** -> **Data-saving and...",
+      "url": "https://community.spotify.com/t5/Content-Questions/How-can-I-watch-podcasts-on-Spotify-Not-listen/td-p/6711195",
+      "title": "How can I watch podcasts on Spotify? Not listen. - Spotify Community",
+      "encrypted_index": "EpABCioIFRgCIiRiMjZiZmU3NS1iZTU5LTQxZDctYTE0Yi1lNDNhMzAwNWM2MTkSDLimSyANaArxAs01EBoMsoayzMlHAAsf2AeqIjAf8cEX2pIljdoyENowzwv2Rf79fT52or9wAcWr1q1rOkTlnpGtJLUQwcUwUSERnLoqFMr3CYb9LG/Pzj8MOCAbNeBESsQBGAQ="
+     }
+    ],
+    "type": "text",
+    "text": "Settings and privacy -> Data-saving and offline -> under Downloads and streaming"
+   },
+   {
+    "type": "text",
+    "text": ", where the \"Auto-only streaming for video podcasts\" option should be off.\n2. **Open the episode in the full player.** "
+   },
+   {
+    "citations": [
+     {
+      "type": "web_search_result_location",
+      "cited_text": "When playing a podcast episode, **videos can be turned on from the bigger Now Playing View on the mobile app**. You can find Now Playing just above th...",
+      "url": "https://community.spotify.com/t5/Content-Questions/How-can-I-watch-podcasts-on-Spotify-Not-listen/td-p/6711195",
+      "title": "How can I watch podcasts on Spotify? Not listen. - Spotify Community",
+      "encrypted_index": "EpEBCioIFRgCIiRiMjZiZmU3NS1iZTU5LTQxZDctYTE0Yi1lNDNhMzAwNWM2MTkSDE/sMDi3L7BCtf+ArhoMy3eT+vvroB6q5gapIjCwHXOm1HO1Sm2j1yGR3hPr/pnpoLN3rCx1rY6WlNVLRnEfSAEYkh48QBCm6IXZUqcqFQZZVZJCBEhLxBlrMhssLO65OphwmRgE"
+     }
+    ],
+    "type": "text",
+    "text": "Videos can be turned on from the bigger Now Playing View on the mobile app. You can find Now Playing just above the menu bar, and then simply just tap it for a bigger view."
+   },
+   {
+    "type": "text",
+    "text": "\n3. **Switch to video.** "
+   },
+   {
+    "citations": [
+     {
+      "type": "web_search_result_location",
+      "cited_text": "If the episode has a video, the **Switch to video** option should appear just underneath the cover photo.\n\n",
+      "url": "https://community.spotify.com/t5/Content-Questions/How-can-I-watch-podcasts-on-Spotify-Not-listen/td-p/6711195",
+      "title": "How can I watch podcasts on Spotify? Not listen. - Spotify Community",
+      "encrypted_index": "Eo8BCioIFRgCIiRiMjZiZmU3NS1iZTU5LTQxZDctYTE0Yi1lNDNhMzAwNWM2MTkSDJ9H8MRuilYp6eE9iRoM7WFrITiJByvBo9d7IjBU/IuQjwJyUUfCD0htTVdF+Cxdw4Ipmq1T1PL6kjjka5HUVWmRoagojKIPbSqe6/sqE1W7X+53HQvaauDEto8ftqJcb0YYBA=="
+     }
+    ],
+    "type": "text",
+    "text": "If the episode has a video, the Switch to video option should appear just underneath the cover photo."
+   },
+   {
+    "type": "text",
+    "text": "\n4. **On desktop,** "
+   },
+   {
+    "citations": [
+     {
+      "type": "web_search_result_location",
+      "cited_text": "Note that on the desktop app you need to open the Now Playing View in order to access the video.",
+      "url": "https://community.spotify.com/t5/Other-Podcasts-Partners-etc/Podcast-video-not-working/td-p/5577181",
+      "title": "Podcast video not working - Spotify Community",
+      "encrypted_index": "EpABCioIFRgCIiRiMjZiZmU3NS1iZTU5LTQxZDctYTE0Yi1lNDNhMzAwNWM2MTkSDFWt+GiwIf3ThX7+lhoMUmET06SKul0eCcVnIjCyL/a8+/nraQy4VpNDwJkrsKiOoZdM5bnejFRMxIbtxz4YZmZrh+ovG3kMGAfbI58qFH/wAgRXLoY8vgFwu6AKiF1ylJP1GAQ="
+     }
+    ],
+    "type": "text",
+    "text": "you need to open the Now Playing View in order to access the video."
+   },
+   {
+    "type": "text",
+    "text": "\n\nIf you don't see the option, the episode may not have a video. "
+   },
+   {
+    "citations": [
+     {
+      "type": "web_search_result_location",
+      "cited_text": "It's also worth noting that not all podcasts and episodes have videos available. So, if the option doesn't appear when listening to a specific podcast...",
+      "url": "https://community.spotify.com/t5/Content-Questions/How-can-I-watch-podcasts-on-Spotify-Not-listen/td-p/6711195",
+      "title": "How can I watch podcasts on Spotify? Not listen. - Spotify Community",
+      "encrypted_index": "EpMBCioIFRgCIiRiMjZiZmU3NS1iZTU5LTQxZDctYTE0Yi1lNDNhMzAwNWM2MTkSDOIwDA5A4Sk+qhSS6RoMNZbRUjj7hyarRXhYIjBC2MGy+RrwOlvFxzXNh7MDIfMpmJPJBXnFVtiV/XcOM7TKL53BthakGfApknQKcv0qF3B7QpGUgd9gSdizH9B9ysdCmbgEO1+jGAQ="
+     }
+    ],
+    "type": "text",
+    "text": "Not all podcasts and episodes have videos available. So, if the option doesn't appear when listening to a specific podcast, most likely this episode doesn't have a video."
+   },
+   {
+    "type": "text",
+    "text": "\n\nIf the video still won't play, try toggling the audio-only setting. One community suggestion was to "
+   },
+   {
+    "citations": [
+     {
+      "type": "web_search_result_location",
+      "cited_text": "Can you go into your Spotify app **settings > Video Podcasts > turn On Stream Audio Only**. Restart the app and turn this setting to Off again and che...",
+      "url": "https://community.spotify.com/t5/Other-Podcasts-Partners-etc/Podcast-video-not-working/td-p/5577181",
+      "title": "Podcast video not working - Spotify Community",
+      "encrypted_index": "EpEBCioIFRgCIiRiMjZiZmU3NS1iZTU5LTQxZDctYTE0Yi1lNDNhMzAwNWM2MTkSDCezo2w5JgY/LdnnfhoMF6fjq1d9ef7q57kHIjBam7MbAQlJzTZ593KjcgK05LGDCOhcUJvXmXnZYFCjhuhp7NFfrGYu5ETN+Z00kJIqFTrsg1KdZmaowcFKpHDsZEAHs2d1LRgE"
+     }
+    ],
+    "type": "text",
+    "text": "turn On Stream Audio Only under Settings > Video Podcasts, restart the app, and then turn the setting back Off."
+   },
+   {
+    "type": "text",
+    "text": " Also, "
+   },
+   {
+    "citations": [
+     {
+      "type": "web_search_result_location",
+      "cited_text": "- In your phone's app settings check that Battery Saver is disabled for the Spotify app. ",
+      "url": "https://community.spotify.com/t5/Content-Questions/Spotify-is-unable-to-play-video-podcasts/td-p/5583024",
+      "title": "Solved: Spotify is unable to play video podcasts - The Spotify Community",
+      "encrypted_index": "EpABCioIFRgCIiRiMjZiZmU3NS1iZTU5LTQxZDctYTE0Yi1lNDNhMzAwNWM2MTkSDOUhWHOLXs7tdBKuSxoMmgIsTg85zm+7nVaiIjC4kxRjS4VeTvzufo0hBOoJtXw4AHIq/g+8VG/iUvsQoVqad45Y5B10PSKSkBAk9iwqFDg/134Ojjo6W4+QReT/fWsU6U3LGAQ="
+     }
+    ],
+    "type": "text",
+    "text": "check that Battery Saver is disabled for the Spotify app"
+   },
+   {
+    "type": "text",
+    "text": ", since that "
+   },
+   {
+    "citations": [
+     {
+      "type": "web_search_result_location",
+      "cited_text": "This can also disable video and high quality music streaming.\n\n",
+      "url": "https://community.spotify.com/t5/Content-Questions/Spotify-is-unable-to-play-video-podcasts/td-p/5583024",
+      "title": "Solved: Spotify is unable to play video podcasts - The Spotify Community",
+      "encrypted_index": "EpABCioIFRgCIiRiMjZiZmU3NS1iZTU5LTQxZDctYTE0Yi1lNDNhMzAwNWM2MTkSDBoL+ui1ACHl8q9EzBoMppRZPT3kG82Zn1tZIjAMkE/tGuA0EIM7x4k4e/BFchwJK3Vxlytu5FG540k7ruISfm768FNFvXnndug5JlkqFJ2TWtuhXYVfm2Nr4KCS/OQJH5cJGAQ="
+     }
+    ],
+    "type": "text",
+    "text": "can also disable video and high quality music streaming."
+   },
+   {
+    "type": "text",
+    "text": "\n\nMenu names vary by app version and device, so if you can't find a setting, look for similar names like \"Video Podcasts\" or \"Data Saver.\""
+   }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 14442,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 1153,
+   "output_tokens_details": {
+    "thinking_tokens": 391
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard",
+   "server_tool_use": {
+    "web_search_requests": 1,
+    "web_fetch_requests": 0
+   }
+  },
+  "diagnostics": null
+ }
+}

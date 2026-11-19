@@ -1,0 +1,959 @@
+{
+ "meta": {
+  "run_id": "day1",
+  "question_id": "q084",
+  "engine": "aio",
+  "market": "us",
+  "question": "how to get an ai to write a script",
+  "checked_at": "2026-11-18T08:50:12+00:00",
+  "prompt": "how to get an ai to write a script",
+  "location_setting": "serpapi gl=us hl=en location=United States",
+  "model": "google-ai-overview"
+ },
+ "normalised": {
+  "location_setting": "serpapi gl=us hl=en location=United States",
+  "model": "google-ai-overview",
+  "aio": {
+   "present": true,
+   "text": "To get an AI to write a good script, do not ask it to generate the final product in a single prompt. Instead, use a step-by-step strategy to keep the AI focused, preserve your voice, and prevent generic or hallucinated dialogue.\nStep 1: Lay the Foundation (The \"Skeleton\" Phase)\nBefore writing any dialogue, give the AI your core parameters.\n-  Define the format and genre: Tell it whether you are writing a 30-second TikTok, a YouTube video essay, a short film, or a multi-act screenplay. Mention the tone (e.g., comedic, dark, fast-paced).\n-  Use the two-step or skeleton method: Instead of a generic prompt, ask the AI to interview you first. For instance: \"Ask me 3 to 5 deep questions about my characters, theme, and personal angle so you can write a better script. Wait for my answers before drafting anything.\"\n-  Lock in a structural spine: Have the AI output a beat sheet, outline, or four-act structure before writing scene text.\nStep 2: Feed the AI Reference Material\nAI performs significantly better when grounded in context rather than working from scratch:\n-  Upload style examples: Paste a sample of a script or dialogue style you love and instruct the AI: \"Analyze the cadence, humor style, and sentence length of this sample, and apply it to my project.\"\n-  Use project notebooks: Tools like Claude Projects or Google NotebookLM let you upload character bibles, historical facts, or source documents so the AI doesn't break continuity or hallucinate plot points.\nStep 3: Write in Small, Controlled Blocks\nDo not let the AI write a 10-page scene or a 15-minute video in one go—it will rush the ending or flatten the voice.\n-  Generate one section at a time (e.g., just the cold-open hook, just Scene 1, or the setup).\n-  Review and edit immediately. If the dialogue sounds wooden, give specific feedback: \"Make Character A sound more defensive and shorten their lines.\"\nStep 4: Polish and Format Manually\n-  Run a pass for \"AIisms\": Strip out overused words or overly neat, robotic transitions the AI tends to lean on.\n-  Check the pacing: Read the dialogue out loud to make sure it sounds natural for a human tongue.\n-  Use specialized tools: If you are writing a formal screenplay or video project, you can use dedicated scriptwriting assistants like Squibler or platforms like Canva for short-form visual content.\nWhat kind of script are you trying to write (e.g., YouTube video, short film, podcast, or fiction), and what is your general concept?",
+   "sources": [
+    {
+     "url": "https://www.google.com/goto?url=CAESngEBxCJF1xoTA5WBexpsSZE3wp1l2ZcNoL1bPnrYRLYMH1KoorN4Wn3MX3tdjJvyCfZyKm_LRWKn0WBg9V09ge0L95EfelNyVlIz0lfb3DXQ4BCmTpqfbLEbA172DxGmvhCghKUa-rukPMctuD7WpLSIALRMGlvdFrF8zXcQPeP0IVkAjn5F__CjWxolG20HL0iQe2jf4cdLOAmpYT7c5Q",
+     "title": "Scriptwriting with ai : what best tools or tips ? : r/aitubers - Reddit",
+     "domain": "reddit.com",
+     "source_name": "Reddit"
+    },
+    {
+     "url": "https://www.google.com/goto?url=CAESjAEBxCJF13WaSosJw0FRNSiXIL59bTC8NmGwZb2OibVirETq0bPmRUS15k2-55_P082IX9VDPIEWKske_aja1BQUU7tWK2ZvL_ovSxfgaHwT7kl9KH1TQ9ZqgQK09la-PyCBn3YeB_6OXsaaY_evd8Zm3PkL8M35lLp9cvGfMfefFcwrVaN75jhwzawFKw",
+     "title": "I Used AI to Write a Screenplay. Here's What I Got | PCMag",
+     "domain": "pcmag.com",
+     "source_name": "PCMag"
+    },
+    {
+     "url": "https://www.google.com/goto?url=CAESZwHEIkXX949c3RvFWZF8Kz_vvhBqYUSer0ox0pKvw2cx_xmL2uVoOO8CWGLGr4C8c3n0CCtckzouejkUsbHEFk3s6APZb5XsLkknHJ0Ybt8OQ8Tv-ItCCBofw_2iGUstiAr3c3sEwD8",
+     "title": "Stop Asking AI to Write Your Scripts. Do This Instead",
+     "domain": "youtube.com",
+     "source_name": "YouTube"
+    },
+    {
+     "url": "https://www.google.com/goto?url=CAESdgHEIkXXK8WqfSSlmh6bc2rnLSWV8pGAr3TZfvw3HtLY6BREvKn73PI7xbfRmjUpGrlKy2am7hJZcRawWM9J4Lb1Fqio7Yvv5OJ0Mtd6Xsit54y-yWPE2-FdGIRjJC327iebellntV3wGsJ5NWsfo55kvSAcqdc",
+     "title": "Free AI Script Generator - Quillbot AI",
+     "domain": "quillbot.com",
+     "source_name": "QuillBot"
+    },
+    {
+     "url": "https://www.google.com/goto?url=CAESaQHEIkXXfV2SOOdfY6xVXQ1T1WrEpEd8ERY-sJ5VgbA3Ej-kvNkVdbVjkIN-iZuWY0wcF3fVKcLuASr-4K6M-mLpIovsMw0DK4zObruOeWDcfVmtxK7jJ1dilgNjcx7fjjIax440aVvb1A",
+     "title": "Free AI Script Generator (No Sign-Up, Unlimited) - Squibler",
+     "domain": "squibler.io",
+     "source_name": "Squibler"
+    },
+    {
+     "url": "https://www.google.com/goto?url=CAEScAHEIkXXFYP0au8lqUmJa4vHkaojUtH6jtZtbhO0EnRqbXoECIcahksV7MhCXYU0hKpClB9g_CAyfGIY8Qs42N02U4YuPjv4HA2G8vKiX3sChzNcc_vliLTrQMb-gb0JllVGnlU_QiRWv1XKh1TK5Sg",
+     "title": "AI Script Generator",
+     "domain": "canva.com",
+     "source_name": "Canva"
+    },
+    {
+     "url": "https://www.google.com/goto?url=CAESbQHEIkXXFCxqymuLvc79bRmF8i-CGmObOnQ5c_29bGIDmz8ZbvkDLx8AL4cC7htB3ZZFlLWPeU7h4DU4W3zsRYu0WUU_H9AuogllQDCeuL1xmFs76e_7oneizRVeF1GaqHTJJyQH-sAl_3mYF9I",
+     "title": "I Wrote a Full Movie Script Using AI (AI Screenplay Writer) 🚀",
+     "domain": "youtube.com",
+     "source_name": "YouTube"
+    },
+    {
+     "url": "https://www.google.com/goto?url=CAESaAHEIkXXFZk-zLDZjLsutRXev-yVWw6rsdcYFkwsFvcquj_jAuUQMolra74IieY4JYzp9knmig3kRtnu1jmILfEyDc-YSmoy5uiuBjai4fryvuLiD1sx3eG5qUKNjcwnxlnhA_yEc067",
+     "title": "This AI Writes Better Scripts than 99% of YouTubers",
+     "domain": "youtube.com",
+     "source_name": "YouTube"
+    },
+    {
+     "url": "https://www.google.com/goto?url=CAESaAHEIkXX6uQEJuIgCdJWM1q8_g7N6WOtAhT2wClu5KEwQfjTkIzutl1qez5CBEBxIpHx6qw6l0ihuuqvjjHsujqqcd_vZj8IMxN-IM0JKbY6R9S_bSvwlSh1giSX6VtufADJ5ag5ya6w",
+     "title": "Goodbye Scriptwriting! This AI Script Generator Does it ALL!",
+     "domain": "youtube.com",
+     "source_name": "YouTube"
+    },
+    {
+     "url": "https://www.google.com/goto?url=CAESjQEBxCJF12T_b_BQgkwed4eXCP0JNWmz-p3doiTME_BTzkVdWBJNWR1NrJpH3DPfAokc3w2XBTgtJap48SXlqXTwA85irH7QNt3VlY7q6VuX1OUYowphRvfCZawwZisjkLLevdS2ckBWmGZtnl0jKMdI7D0Lxz0-ghOhmDHYzlPwVCoy0fecWZ9Jhh84bV0",
+     "title": "What AI tools do you use for script writing assistance? - Facebook",
+     "domain": "facebook.com",
+     "source_name": "Facebook"
+    },
+    {
+     "url": "https://www.google.com/goto?url=CAESaAHEIkXXI8JOXJrymmAsLkHYPwW0-j0L7d02S-dstx79cIiYmjkNzwv8kuhrfZfUqGie9Qec1TPpxlFEZeP7RDbjlGkCpH9cohWoTF49Z3IxsEC1fl9T47srdkfP5odgj5zjvQ7OwlEQ",
+     "title": "AI Screenwriting Software for Film & Movie Production | Write Your ...",
+     "domain": "google.com",
+     "source_name": "YouTube"
+    }
+   ],
+   "followup_call": false
+  },
+  "answer_box": {
+   "present": false
+  },
+  "answer_text": "To get an AI to write a good script, do not ask it to generate the final product in a single prompt. Instead, use a step-by-step strategy to keep the AI focused, preserve your voice, and prevent generic or hallucinated dialogue.\nStep 1: Lay the Foundation (The \"Skeleton\" Phase)\nBefore writing any dialogue, give the AI your core parameters.\n-  Define the format and genre: Tell it whether you are writing a 30-second TikTok, a YouTube video essay, a short film, or a multi-act screenplay. Mention the tone (e.g., comedic, dark, fast-paced).\n-  Use the two-step or skeleton method: Instead of a generic prompt, ask the AI to interview you first. For instance: \"Ask me 3 to 5 deep questions about my characters, theme, and personal angle so you can write a better script. Wait for my answers before drafting anything.\"\n-  Lock in a structural spine: Have the AI output a beat sheet, outline, or four-act structure before writing scene text.\nStep 2: Feed the AI Reference Material\nAI performs significantly better when grounded in context rather than working from scratch:\n-  Upload style examples: Paste a sample of a script or dialogue style you love and instruct the AI: \"Analyze the cadence, humor style, and sentence length of this sample, and apply it to my project.\"\n-  Use project notebooks: Tools like Claude Projects or Google NotebookLM let you upload character bibles, historical facts, or source documents so the AI doesn't break continuity or hallucinate plot points.\nStep 3: Write in Small, Controlled Blocks\nDo not let the AI write a 10-page scene or a 15-minute video in one go—it will rush the ending or flatten the voice.\n-  Generate one section at a time (e.g., just the cold-open hook, just Scene 1, or the setup).\n-  Review and edit immediately. If the dialogue sounds wooden, give specific feedback: \"Make Character A sound more defensive and shorten their lines.\"\nStep 4: Polish and Format Manually\n-  Run a pass for \"AIisms\": Strip out overused words or overly neat, robotic transitions the AI tends to lean on.\n-  Check the pacing: Read the dialogue out loud to make sure it sounds natural for a human tongue.\n-  Use specialized tools: If you are writing a formal screenplay or video project, you can use dedicated scriptwriting assistants like Squibler or platforms like Canva for short-form visual content.\nWhat kind of script are you trying to write (e.g., YouTube video, short film, podcast, or fiction), and what is your general concept?",
+  "citations": [
+   {
+    "url": "https://www.google.com/goto?url=CAESngEBxCJF1xoTA5WBexpsSZE3wp1l2ZcNoL1bPnrYRLYMH1KoorN4Wn3MX3tdjJvyCfZyKm_LRWKn0WBg9V09ge0L95EfelNyVlIz0lfb3DXQ4BCmTpqfbLEbA172DxGmvhCghKUa-rukPMctuD7WpLSIALRMGlvdFrF8zXcQPeP0IVkAjn5F__CjWxolG20HL0iQe2jf4cdLOAmpYT7c5Q",
+    "title": "Scriptwriting with ai : what best tools or tips ? : r/aitubers - Reddit",
+    "domain": "reddit.com",
+    "source_name": "Reddit"
+   },
+   {
+    "url": "https://www.google.com/goto?url=CAESjAEBxCJF13WaSosJw0FRNSiXIL59bTC8NmGwZb2OibVirETq0bPmRUS15k2-55_P082IX9VDPIEWKske_aja1BQUU7tWK2ZvL_ovSxfgaHwT7kl9KH1TQ9ZqgQK09la-PyCBn3YeB_6OXsaaY_evd8Zm3PkL8M35lLp9cvGfMfefFcwrVaN75jhwzawFKw",
+    "title": "I Used AI to Write a Screenplay. Here's What I Got | PCMag",
+    "domain": "pcmag.com",
+    "source_name": "PCMag"
+   },
+   {
+    "url": "https://www.google.com/goto?url=CAESZwHEIkXX949c3RvFWZF8Kz_vvhBqYUSer0ox0pKvw2cx_xmL2uVoOO8CWGLGr4C8c3n0CCtckzouejkUsbHEFk3s6APZb5XsLkknHJ0Ybt8OQ8Tv-ItCCBofw_2iGUstiAr3c3sEwD8",
+    "title": "Stop Asking AI to Write Your Scripts. Do This Instead",
+    "domain": "youtube.com",
+    "source_name": "YouTube"
+   },
+   {
+    "url": "https://www.google.com/goto?url=CAESdgHEIkXXK8WqfSSlmh6bc2rnLSWV8pGAr3TZfvw3HtLY6BREvKn73PI7xbfRmjUpGrlKy2am7hJZcRawWM9J4Lb1Fqio7Yvv5OJ0Mtd6Xsit54y-yWPE2-FdGIRjJC327iebellntV3wGsJ5NWsfo55kvSAcqdc",
+    "title": "Free AI Script Generator - Quillbot AI",
+    "domain": "quillbot.com",
+    "source_name": "QuillBot"
+   },
+   {
+    "url": "https://www.google.com/goto?url=CAESaQHEIkXXfV2SOOdfY6xVXQ1T1WrEpEd8ERY-sJ5VgbA3Ej-kvNkVdbVjkIN-iZuWY0wcF3fVKcLuASr-4K6M-mLpIovsMw0DK4zObruOeWDcfVmtxK7jJ1dilgNjcx7fjjIax440aVvb1A",
+    "title": "Free AI Script Generator (No Sign-Up, Unlimited) - Squibler",
+    "domain": "squibler.io",
+    "source_name": "Squibler"
+   },
+   {
+    "url": "https://www.google.com/goto?url=CAEScAHEIkXXFYP0au8lqUmJa4vHkaojUtH6jtZtbhO0EnRqbXoECIcahksV7MhCXYU0hKpClB9g_CAyfGIY8Qs42N02U4YuPjv4HA2G8vKiX3sChzNcc_vliLTrQMb-gb0JllVGnlU_QiRWv1XKh1TK5Sg",
+    "title": "AI Script Generator",
+    "domain": "canva.com",
+    "source_name": "Canva"
+   },
+   {
+    "url": "https://www.google.com/goto?url=CAESbQHEIkXXFCxqymuLvc79bRmF8i-CGmObOnQ5c_29bGIDmz8ZbvkDLx8AL4cC7htB3ZZFlLWPeU7h4DU4W3zsRYu0WUU_H9AuogllQDCeuL1xmFs76e_7oneizRVeF1GaqHTJJyQH-sAl_3mYF9I",
+    "title": "I Wrote a Full Movie Script Using AI (AI Screenplay Writer) 🚀",
+    "domain": "youtube.com",
+    "source_name": "YouTube"
+   },
+   {
+    "url": "https://www.google.com/goto?url=CAESaAHEIkXXFZk-zLDZjLsutRXev-yVWw6rsdcYFkwsFvcquj_jAuUQMolra74IieY4JYzp9knmig3kRtnu1jmILfEyDc-YSmoy5uiuBjai4fryvuLiD1sx3eG5qUKNjcwnxlnhA_yEc067",
+    "title": "This AI Writes Better Scripts than 99% of YouTubers",
+    "domain": "youtube.com",
+    "source_name": "YouTube"
+   },
+   {
+    "url": "https://www.google.com/goto?url=CAESaAHEIkXX6uQEJuIgCdJWM1q8_g7N6WOtAhT2wClu5KEwQfjTkIzutl1qez5CBEBxIpHx6qw6l0ihuuqvjjHsujqqcd_vZj8IMxN-IM0JKbY6R9S_bSvwlSh1giSX6VtufADJ5ag5ya6w",
+    "title": "Goodbye Scriptwriting! This AI Script Generator Does it ALL!",
+    "domain": "youtube.com",
+    "source_name": "YouTube"
+   },
+   {
+    "url": "https://www.google.com/goto?url=CAESjQEBxCJF12T_b_BQgkwed4eXCP0JNWmz-p3doiTME_BTzkVdWBJNWR1NrJpH3DPfAokc3w2XBTgtJap48SXlqXTwA85irH7QNt3VlY7q6VuX1OUYowphRvfCZawwZisjkLLevdS2ckBWmGZtnl0jKMdI7D0Lxz0-ghOhmDHYzlPwVCoy0fecWZ9Jhh84bV0",
+    "title": "What AI tools do you use for script writing assistance? - Facebook",
+    "domain": "facebook.com",
+    "source_name": "Facebook"
+   },
+   {
+    "url": "https://www.google.com/goto?url=CAESaAHEIkXXI8JOXJrymmAsLkHYPwW0-j0L7d02S-dstx79cIiYmjkNzwv8kuhrfZfUqGie9Qec1TPpxlFEZeP7RDbjlGkCpH9cohWoTF49Z3IxsEC1fl9T47srdkfP5odgj5zjvQ7OwlEQ",
+    "title": "AI Screenwriting Software for Film & Movie Production | Write Your ...",
+    "domain": "google.com",
+    "source_name": "YouTube"
+   }
+  ],
+  "extra_calls": 0
+ },
+ "score": {
+  "mentioned": false,
+  "cited": false,
+  "google_position": null,
+  "first_mention_rank": null,
+  "competitors": [
+   "Canva"
+  ],
+  "competitors_in_order": [
+   "Canva"
+  ],
+  "competitor_domains": [
+   "Canva"
+  ],
+  "cited_domains": [
+   "canva.com",
+   "facebook.com",
+   "google.com",
+   "pcmag.com",
+   "quillbot.com",
+   "reddit.com",
+   "squibler.io",
+   "youtube.com"
+  ],
+  "answer_box_present": false,
+  "answer_box_domain": null,
+  "aio_present": true,
+  "aio_source_domains": [
+   "canva.com",
+   "facebook.com",
+   "google.com",
+   "pcmag.com",
+   "quillbot.com",
+   "reddit.com",
+   "squibler.io",
+   "youtube.com"
+  ],
+  "score": 0
+ },
+ "response": {
+  "search_metadata": {
+   "id": "6afd66c6c2adc77da93eaa8f",
+   "status": "Success",
+   "json_endpoint": "https://serpapi.com/searches/CckoN5Us_gOWOV-_zO-sMVtJzq0wh9xoJisoziYDkdA/6afd66c6c2adc77da93eaa8f.json",
+   "markdown_endpoint": "https://serpapi.com/searches/CckoN5Us_gOWOV-_zO-sMVtJzq0wh9xoJisoziYDkdA/6afd66c6c2adc77da93eaa8f.md",
+   "pixel_position_endpoint": "https://serpapi.com/searches/CckoN5Us_gOWOV-_zO-sMVtJzq0wh9xoJisoziYDkdA/6afd66c6c2adc77da93eaa8f.json_with_pixel_position",
+   "created_at": "2026-11-18 08:50:14 UTC",
+   "processed_at": "2026-11-18 08:50:14 UTC",
+   "google_url": "https://www.google.com/search?q=how+to+get+an+ai+to+write+a+script&oq=how+to+get+an+ai+to+write+a+script&hl=en&gl=us&sourceid=chrome&ie=UTF-8&uule=w+CAIQICINVW5pdGVkIFN0YXRlcw",
+   "raw_html_file": "https://serpapi.com/searches/CckoN5Us_gOWOV-_zO-sMVtJzq0wh9xoJisoziYDkdA/6afd66c6c2adc77da93eaa8f.html",
+   "total_time_taken": 0.74
+  },
+  "search_parameters": {
+   "engine": "google",
+   "q": "how to get an ai to write a script",
+   "location_requested": "United States",
+   "location_used": "United States",
+   "google_domain": "google.com",
+   "hl": "en",
+   "gl": "us",
+   "device": "desktop"
+  },
+  "search_information": {
+   "query_displayed": "how to get an ai to write a script",
+   "total_results": 120,
+   "time_taken_displayed": 0.26,
+   "organic_results_state": "Results for exact spelling"
+  },
+  "inline_videos": [
+   {
+    "position": 1,
+    "title": "Three AI Tools to Help You Write Your Script Faster",
+    "link": "https://www.google.com/goto?url=CAESaAHEIkXX8Wb9OyB9TjI4euOAbLSWrmoLs6ZVYmNtxDx-uh6TIlWjmER8-SgVSamy0ZmTXmFn9DX0RDLq3dXQkFCV-l3vCsQZMjuRhZCMxFBLYx9WBp51vZaTXe9j0F58RMcXyvTPpfnK&gsessionid=DiyXPambZi6_7STxtH-WxjHT8TFA6oNsXFya56MZnafdZ3RwlxTKDg",
+    "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTEZuqN-GVUBwqOdbf6pqnn-cAk8kdNb4aw_D6g8y0DiiwFOPIehZdfQg&s",
+    "channel": "Merle Becker",
+    "duration": "4:36",
+    "platform": "YouTube",
+    "date": "1 month ago",
+    "snippet": "ChatGPT can help scriptwriters by creating outlines, organizing existing scripts, and generating checklists for video content.",
+    "short_clip": "https://encrypted-vtbn0.gstatic.com/video?q=tbn:ANd9GcQY726R9on7X8T9FZCoPAbDUML_aryOieZ6pQ"
+   },
+   {
+    "position": 2,
+    "title": "This AI Writes Better Scripts than 99% of YouTubers",
+    "link": "https://www.google.com/goto?url=CAESaAHEIkXXXG7t6tUpUoYA4ruiegXNbLInvwhEZoZYlgStu5l5LPK6oD8F_6A6dSDuq0NNseDS-Y4pVXTZqEsiwOYiZx9vqulEpb8jY_iX_WFwoTEeqHhTUAuY7ddMsdDUXWyWWAr_bwx2&gsessionid=DiyXPambZi6_7STxtH-WxjHT8TFA6oNsXFya56MZnafdZ3RwlxTKDg",
+    "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS3RQu7ibmZfdXeNlK8wgtfyMbr47F4jZPoLEVw13Yr-auATUb97eoNjA&s",
+    "channel": "Youri van Hofwegen",
+    "duration": "20:49",
+    "platform": "YouTube",
+    "date": "Jun 5, 2025",
+    "snippet": "Use AI to write YouTube scripts that hook viewers in the first 15 seconds, maintain engagement, and get recommended by the algorithm.",
+    "short_clip": "https://encrypted-vtbn0.gstatic.com/video?q=tbn:ANd9GcRm5yB2URsIpuQEWjT3-7UQlrv2ZGwyB_AagA"
+   },
+   {
+    "position": 3,
+    "title": "How to Get AI to Write Scripts That Sound Human",
+    "link": "https://www.google.com/goto?url=CAESbgHEIkXX1lxwG-KOtB4yb63vrSvHxBzc4l3XPhloL63AW5tiJ-XbZ3R1mdmwod9GlfSEa03nn6_6urw7EYcpW0i4Uunzr2L2Gj0eD7J9d4J955Ff4Ge_TD0NCMcnbTIeRxRx2lfZcIwB4yUdUofp&gsessionid=DiyXPambZi6_7STxtH-WxjHT8TFA6oNsXFya56MZnafdZ3RwlxTKDg",
+    "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTiI1yXFDzSSJVmP0DBuoXJ7hHPt2eArvraQQh--qPgDsWPIpYvEakg0Q&s",
+    "channel": "Product Creation Formula",
+    "duration": "10:24",
+    "platform": "YouTube",
+    "date": "Jul 8, 2025",
+    "snippet": "Make AI scripts sound human by using specific prompts, contractions, full paragraphs, and avoiding generic phrases and cliches.",
+    "short_clip": "https://encrypted-vtbn0.gstatic.com/video?q=tbn:ANd9GcRgUDHYVzU8DSqj0L7nOPgd4n3ODvSeBLkliA"
+   }
+  ],
+  "related_questions": [
+   {
+    "question": "Is there an AI that can write scripts?",
+    "type": "ai_overview",
+    "page_token": "CurqknicHVNLkqM4FFzMWbo2VdGF-LgLR1RMgJGMKSPMR5LRxoERBvO3jQfs3dxljjEnmdMM1fEiX2ZGbjP__qc-t9V_f_xbDEN_W76_j-P4M--6vM5-pl3zntwebfp-6urz6c-svqafq0tnuWsoE6swxdofoxYN4XrYMIRXaTWpouKLjAz3-Omc_FJMWcR9AYR9lD8kTgspkbUrabSakb5yGZDc0hlFiUfMtMBDyAxsLm2pkEIFJUIOFhmiF95IDyJzh1V4FTYOnDOQyLq5l_CCQQrS1qzDNSizRlMFGSfRFldm4YgTFO0B1lg1lELBWoacMSJUIQSscQX6ODJjAQovgVrLmQtS6HRHu5iE4iBB6ZWVwvIlDAWiLab1LoPjSGW9cJvBC6mAR8u5x1W9CFqkCQncUzZdxFOUHNKBMqJm1VDTMp0SyzmJsn6Q2tm5FJ-CyFFFuVG8FYg4xZbf8s59ovao4K0gw4BL_MVQfxcV5hgGfSoBKYEqIErRBJXThJK-Dwi4JZX-V0iCJ4_QOZanhYB6v6VYjauidKOiJ2299aAEKMNJQNIphJONpbrjoJI9Nu0D6th8TSsMig2ptBOmuYIjcRN2sIuoL3Goe7GC3BRhlpVIZXVwyQhXOeRnt6bP1M5Vl6aKX1HPI8GDA35JaY9EI7q4CYCg-tW1nRNndRxL3ISFUI9so8V7KMcVd325GAVCvrdHi8gyTTF12xQJlZVmF677Z2L5L5fPze11KLJr9pq0r8Zm1snwms56vJ6H7PWWXs_9cPuhoJfmu57GRtVGxzeYYSSGORobwzR4bhpfM3_NvJ1525lGvoGjAc3HDCmHTbh3c7Eu6rQheczU3CfVty_Eyiy__VyJXqxJnsr4kexNKX0eYsO3csO3uxnjDNXw4cvvvXweTs2wbBJRvx3m3y0z8XY4i-XvGR2m5qgnl8URbVdFP_g7_fLcSsZ4AG-H6XY9LQ179-t-0uyWfwXirh18NWRaqbeWxfxkNOf7oRjgl67qOvgA6kL--B-QkUIx",
+    "serpapi_ai_overview_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=CurqknicHVNLkqM4FFzMWbo2VdGF-LgLR1RMgJGMKSPMR5LRxoERBvO3jQfs3dxljjEnmdMM1fEiX2ZGbjP__qc-t9V_f_xbDEN_W76_j-P4M--6vM5-pl3zntwebfp-6urz6c-svqafq0tnuWsoE6swxdofoxYN4XrYMIRXaTWpouKLjAz3-Omc_FJMWcR9AYR9lD8kTgspkbUrabSakb5yGZDc0hlFiUfMtMBDyAxsLm2pkEIFJUIOFhmiF95IDyJzh1V4FTYOnDOQyLq5l_CCQQrS1qzDNSizRlMFGSfRFldm4YgTFO0B1lg1lELBWoacMSJUIQSscQX6ODJjAQovgVrLmQtS6HRHu5iE4iBB6ZWVwvIlDAWiLab1LoPjSGW9cJvBC6mAR8u5x1W9CFqkCQncUzZdxFOUHNKBMqJm1VDTMp0SyzmJsn6Q2tm5FJ-CyFFFuVG8FYg4xZbf8s59ovao4K0gw4BL_MVQfxcV5hgGfSoBKYEqIErRBJXThJK-Dwi4JZX-V0iCJ4_QOZanhYB6v6VYjauidKOiJ2299aAEKMNJQNIphJONpbrjoJI9Nu0D6th8TSsMig2ptBOmuYIjcRN2sIuoL3Goe7GC3BRhlpVIZXVwyQhXOeRnt6bP1M5Vl6aKX1HPI8GDA35JaY9EI7q4CYCg-tW1nRNndRxL3ISFUI9so8V7KMcVd325GAVCvrdHi8gyTTF12xQJlZVmF677Z2L5L5fPze11KLJr9pq0r8Zm1snwms56vJ6H7PWWXs_9cPuhoJfmu57GRtVGxzeYYSSGORobwzR4bhpfM3_NvJ1525lGvoGjAc3HDCmHTbh3c7Eu6rQheczU3CfVty_Eyiy__VyJXqxJnsr4kexNKX0eYsO3csO3uxnjDNXw4cvvvXweTs2wbBJRvx3m3y0z8XY4i-XvGR2m5qgnl8URbVdFP_g7_fLcSsZ4AG-H6XY9LQ179-t-0uyWfwXirh18NWRaqbeWxfxkNOf7oRjgl67qOvgA6kL--B-QkUIx",
+    "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWaVVVRlRPRGc0ZG00NFRrUmhjbWxGTldsdlExUjJVVzlFVUZCdVZ6VkxUbnBhT1VOS1NFVk5jMlpNV2tSUmFYWmxUMmgzYUhsV2FGWlBabU5FWkZOaWNXbFVaVlZUUjFGc2NtcGhWbkptVVRsalZGY3pUMEp5VDIxNFFSSVhlRzFpT1dGeE5tSkdURU5vY0hSUlVEbHhla3d3UVhjYUlrRklUakJGTjBWd1RGSk9hRWhXTkdJeVVXbFZUMjgyTjJkbVZXbHRPVk10VW1jIiwiZmN2IjoiMyIsImVpIjoieG1iOWFxNmJGTENocHRRUDlxekwwQXciLCJxYyI6IkNpSm9iM2NnZEc4Z1oyVjBJR0Z1SUdGcElIUnZJSGR5YVhSbElHRWdjMk55YVhCMEVBQjlpSzBYUHciLCJxdWVzdGlvbiI6IklzIHRoZXJlIGFuIEFJIHRoYXQgY2FuIHdyaXRlIHNjcmlwdHM/IiwibGsiOiJHaFpoYVNCMGFHRjBJSGR5YVhSbGN5QnpZM0pwY0hSeiIsImJzIjoiYzJXUHNRckNNQkJBY2IzSlNUUXVOOWpxM00ycGFBWHBvb0wtUUtocERVcFNraFAxNzczVUZyUnVCLV9kNHc3V0VPY2U2YUtjUW1sd2xmTXNDUXVlSDA2VFFsODRYWk5QazdFWVNmMmhEZkVkZ2lXSWpQMk0wZlp3NnU5TnhTVFVDcVpWVGI4VTloQnRMS2QyaXNxYmZ1TGRxLVlHMjZfRVluWU9vdmtTd3prOUVZNnc0SDgwb2IzS1Y4QnRzYlN1ZFpvRmJhbzBtWXRJdDI1bmN2TGZIQTdlIiwiaWQiOiJmY194bWI5YXE2YkZMQ2hwdFFQOXF6TDBBd180In0=",
+    "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWaVVVRlRPRGc0ZG00NFRrUmhjbWxGTldsdlExUjJVVzlFVUZCdVZ6VkxUbnBhT1VOS1NFVk5jMlpNV2tSUmFYWmxUMmgzYUhsV2FGWlBabU5FWkZOaWNXbFVaVlZUUjFGc2NtcGhWbkptVVRsalZGY3pUMEp5VDIxNFFSSVhlRzFpT1dGeE5tSkdURU5vY0hSUlVEbHhla3d3UVhjYUlrRklUakJGTjBWd1RGSk9hRWhXTkdJeVVXbFZUMjgyTjJkbVZXbHRPVk10VW1jIiwiZmN2IjoiMyIsImVpIjoieG1iOWFxNmJGTENocHRRUDlxekwwQXciLCJxYyI6IkNpSm9iM2NnZEc4Z1oyVjBJR0Z1SUdGcElIUnZJSGR5YVhSbElHRWdjMk55YVhCMEVBQjlpSzBYUHciLCJxdWVzdGlvbiI6IklzIHRoZXJlIGFuIEFJIHRoYXQgY2FuIHdyaXRlIHNjcmlwdHM%2FIiwibGsiOiJHaFpoYVNCMGFHRjBJSGR5YVhSbGN5QnpZM0pwY0hSeiIsImJzIjoiYzJXUHNRckNNQkJBY2IzSlNUUXVOOWpxM00ycGFBWHBvb0wtUUtocERVcFNraFAxNzczVUZyUnVCLV9kNHc3V0VPY2U2YUtjUW1sd2xmTXNDUXVlSDA2VFFsODRYWk5QazdFWVNmMmhEZkVkZ2lXSWpQMk0wZlp3NnU5TnhTVFVDcVpWVGI4VTloQnRMS2QyaXNxYmZ1TGRxLVlHMjZfRVluWU9vdmtTd3prOUVZNnc0SDgwb2IzS1Y4QnRzYlN1ZFpvRmJhbzBtWXRJdDI1bmN2TGZIQTdlIiwiaWQiOiJmY194bWI5YXE2YkZMQ2hwdFFQOXF6TDBBd180In0%3D"
+   },
+   {
+    "question": "Can ChatGPT write scripts?",
+    "type": "ai_overview",
+    "page_token": "O_-lHnicHZPNkqJIFIUX8yxdm6roykzBLo2omAAEFCWtTEj-NkaaiSIkiIoNupt3mX6pfpphOm6cexZ3892Ic_75V52a6vdfv4qua2_z9_e-778fz-ejyr-Lc_3Ob49GvB_O6nT4O1dX8WldtIXv2oiVhSkduw8b1QVud4gdbIlq0GSVTXPW3dOndyClHPIwIxLK5R59gCwqAEf6ldW6illb-TEEfun1ssQ9jnW6dRyTLjOwiSQIJg6XiE5zJ7pkNXgwlHlxha2g9uzxBvnEaxKAp7EdQVHPRgZYJkjXJOsH2RTXeGG2EVBWynyY1t6ao5mOGdDCCmoEYb51lJ3HesJOsN4ufcigPPhhdvAbecieDHAYTfauLFiddsIdrhK2ZTpZaQJmwSam2h46d4lsKNzODuwuoXYEQjT0GOIybIo2gAqnqlUc0iF7erZ4CkQriPcW7Gi5gvyJ_Th0WIjgmo5v41obWAAXQa2e-bIAUeVZBHVFoCgQQH8yGPWRrVcEfUyCUp4wjG6y8gdcyySNsUlivcpQdBELSUit4yyatT5TfliBIUIUBIzqIokyXHcP3mQsPcGURioTiupbV0cplFygHuxh0e6Rl26dSotrqNJYMV6OgGE2JaX3M49aOwzth4AFycAwjSK5ogusYZeehJ2CrTuk-4m8puCGcCO7vas9M4cmflTQtFExoaskd-FpGzsju-eGNj6LJaVsoYa86nuSCG4BHW8ZQCNbQxppvlw-Ld68WgXv3K_wtb-euvz1Jq6ntrt9mzgv9f-5NFaa3nvEiA2DG2ZvrAzTyI6msR59Pfpm9M3ZNI4ruzds8zEKHG1OkHNfjQxpQpfMIUc58VrpsqNA-METE4jnLjXI4miQ5XlUP0oziP3ypxifu0PdzWsu1dtu3Od5Lt92Jzn_05fdUO9n_DLdOxuraDvyNbs8N8Dod5O33XC7HubG8uvH_aAvm2xN5V3fES2I9XLWLBYx4b05zreJAX_MtNkMfkBtij7-A6IENvo",
+    "serpapi_ai_overview_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=O_-lHnicHZPNkqJIFIUX8yxdm6roykzBLo2omAAEFCWtTEj-NkaaiSIkiIoNupt3mX6pfpphOm6cexZ3892Ic_75V52a6vdfv4qua2_z9_e-778fz-ejyr-Lc_3Ob49GvB_O6nT4O1dX8WldtIXv2oiVhSkduw8b1QVud4gdbIlq0GSVTXPW3dOndyClHPIwIxLK5R59gCwqAEf6ldW6illb-TEEfun1ssQ9jnW6dRyTLjOwiSQIJg6XiE5zJ7pkNXgwlHlxha2g9uzxBvnEaxKAp7EdQVHPRgZYJkjXJOsH2RTXeGG2EVBWynyY1t6ao5mOGdDCCmoEYb51lJ3HesJOsN4ufcigPPhhdvAbecieDHAYTfauLFiddsIdrhK2ZTpZaQJmwSam2h46d4lsKNzODuwuoXYEQjT0GOIybIo2gAqnqlUc0iF7erZ4CkQriPcW7Gi5gvyJ_Th0WIjgmo5v41obWAAXQa2e-bIAUeVZBHVFoCgQQH8yGPWRrVcEfUyCUp4wjG6y8gdcyySNsUlivcpQdBELSUit4yyatT5TfliBIUIUBIzqIokyXHcP3mQsPcGURioTiupbV0cplFygHuxh0e6Rl26dSotrqNJYMV6OgGE2JaX3M49aOwzth4AFycAwjSK5ogusYZeehJ2CrTuk-4m8puCGcCO7vas9M4cmflTQtFExoaskd-FpGzsju-eGNj6LJaVsoYa86nuSCG4BHW8ZQCNbQxppvlw-Ld68WgXv3K_wtb-euvz1Jq6ntrt9mzgv9f-5NFaa3nvEiA2DG2ZvrAzTyI6msR59Pfpm9M3ZNI4ruzds8zEKHG1OkHNfjQxpQpfMIUc58VrpsqNA-METE4jnLjXI4miQ5XlUP0oziP3ypxifu0PdzWsu1dtu3Od5Lt92Jzn_05fdUO9n_DLdOxuraDvyNbs8N8Dod5O33XC7HubG8uvH_aAvm2xN5V3fES2I9XLWLBYx4b05zreJAX_MtNkMfkBtij7-A6IENvo",
+    "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWaVVVRlRPRGc0ZG00NFRrUmhjbWxGTldsdlExUjJVVzlFVUZCdVZ6VkxUbnBhT1VOS1NFVk5jMlpNV2tSUmFYWmxUMmgzYUhsV2FGWlBabU5FWkZOaWNXbFVaVlZUUjFGc2NtcGhWbkptVVRsalZGY3pUMEp5VDIxNFFSSVhlRzFpT1dGeE5tSkdURU5vY0hSUlVEbHhla3d3UVhjYUlrRklUakJGTjBWd1RGSk9hRWhXTkdJeVVXbFZUMjgyTjJkbVZXbHRPVk10VW1jIiwiZmN2IjoiMyIsImVpIjoieG1iOWFxNmJGTENocHRRUDlxekwwQXciLCJxYyI6IkNpSm9iM2NnZEc4Z1oyVjBJR0Z1SUdGcElIUnZJSGR5YVhSbElHRWdjMk55YVhCMEVBQjlpSzBYUHciLCJxdWVzdGlvbiI6IkNhbiBDaGF0R1BUIHdyaXRlIHNjcmlwdHM/IiwibGsiOiJHaGxqWVc0Z1kyaGhkR2R3ZENCM2NtbDBaU0J6WTNKcGNIUnoiLCJicyI6ImMyV1BzUXJDTUJCQWNiM0pTVFF1TjlqcTNNMnBhQVhwb29MLVFLaHBEVXBTa2hQMTc3M1VGclJ1Qi1fZDR3N1dFT2NlNmFLY1FtbHdsZk1zQ1F1ZUgwNlRRbDg0WFpOUGs3RVlTZjJoRGZFZGdpV0lqUDJNMGZadzZ1OU54U1RVQ3FaVlRiOFU5aEJ0TEtkMmlzcWJmdUxkcS1ZRzI2X0VZbllPb3ZrU3d6azlFWTZ3NEg4MG9iM0tWOEJ0c2JTdWRab0ZiYW8wbVl0SXQyNW5jdkxmSEE3ZSIsImlkIjoiZmNfeG1iOWFxNmJGTENocHRRUDlxekwwQXdfNCJ9",
+    "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWaVVVRlRPRGc0ZG00NFRrUmhjbWxGTldsdlExUjJVVzlFVUZCdVZ6VkxUbnBhT1VOS1NFVk5jMlpNV2tSUmFYWmxUMmgzYUhsV2FGWlBabU5FWkZOaWNXbFVaVlZUUjFGc2NtcGhWbkptVVRsalZGY3pUMEp5VDIxNFFSSVhlRzFpT1dGeE5tSkdURU5vY0hSUlVEbHhla3d3UVhjYUlrRklUakJGTjBWd1RGSk9hRWhXTkdJeVVXbFZUMjgyTjJkbVZXbHRPVk10VW1jIiwiZmN2IjoiMyIsImVpIjoieG1iOWFxNmJGTENocHRRUDlxekwwQXciLCJxYyI6IkNpSm9iM2NnZEc4Z1oyVjBJR0Z1SUdGcElIUnZJSGR5YVhSbElHRWdjMk55YVhCMEVBQjlpSzBYUHciLCJxdWVzdGlvbiI6IkNhbiBDaGF0R1BUIHdyaXRlIHNjcmlwdHM%2FIiwibGsiOiJHaGxqWVc0Z1kyaGhkR2R3ZENCM2NtbDBaU0J6WTNKcGNIUnoiLCJicyI6ImMyV1BzUXJDTUJCQWNiM0pTVFF1TjlqcTNNMnBhQVhwb29MLVFLaHBEVXBTa2hQMTc3M1VGclJ1Qi1fZDR3N1dFT2NlNmFLY1FtbHdsZk1zQ1F1ZUgwNlRRbDg0WFpOUGs3RVlTZjJoRGZFZGdpV0lqUDJNMGZadzZ1OU54U1RVQ3FaVlRiOFU5aEJ0TEtkMmlzcWJmdUxkcS1ZRzI2X0VZbllPb3ZrU3d6azlFWTZ3NEg4MG9iM0tWOEJ0c2JTdWRab0ZiYW8wbVl0SXQyNW5jdkxmSEE3ZSIsImlkIjoiZmNfeG1iOWFxNmJGTENocHRRUDlxekwwQXdfNCJ9"
+   },
+   {
+    "question": "Does Netflix use AI to write scripts?",
+    "type": "ai_overview",
+    "page_token": "NKWGmHicHZPBjqNIDIYP-yzTl_ROA4F001JrRSUUgQmVUEBVqEsEFAmBqkASshBu-y7zBPM4-zTLzsH-ZNmy_Mv2Pz_F-VL_-8evsuva--fbW9_3309NcxLF97yRb-n9ecnfjo04H_8qxC3_Wl6Dle_YGqlKwO2-DxXUhU6nUYiWeT3ovGaLIu4eyegdg4oPRcQCrvJ1pn0ojJRKqhm3WBqCxm3tU1XxK6_nFeoRNfAWQoDXTNkQroRzmHINLwpIrkwqz1hjHq3RMpSePeXUdA4vewUtqE3UXH48Q0etI8fQedzV_FLe6IobocJtLiwtiXiaauY1FN4QEvuJI1GhWESJ7JLCMYKt4-u0HqS_Aj0bAeMU63GsXqk03WLPnGnOW2wbz0iiFsWei2AwEIIfW5goDLb3eGRuOuIdq3Utq7iKLzzGdufzmHhBjCBZN5q_x89AMEQmbbhCYVHBktA2ziteE-np4ZosM02AbO6B1PYYcpKR1wNjlCzzOVqimAdcwmUhzTldKmN6KSkZEc4U757EnRFWwuHaSWN2NybipOOIG9m69KNatKG09VwImNUm4w5eoYhcMTRBuiKA2UGfXnIN2WIXSe-2oe1qqlOpfe-oROfk4l2nvVThCl3jCj-CEYNQ69xYsJFW7uA_VYQJHClBWwRZG2l8g2zSJKJVE2J2aeV2dsn1jLpGsre1pGZ-oJU9hzDY7uEiWgHAh2aTT3ryqtz6I4MpqV-uX6umuM9Q0R3FeZg97sXMcmddM-tv566Y3fPbue3u3-bwRf5_lZarG70XWNSyUgv0lmsBi52A9WPij4mbiZsGWCfX7i0bPCdTTrbAjinyJ9iyPZaZI3R3TUYWAhCGQMmeYJ5LoUzxmMy9Nl_jcWdOvbZTr2LiceJxYvDy-0u-DkfZfcqUi9fD5JvPgr8ezvzz9_McBpmZ6XWRwc2ybLtgZ17HjWL1B-31MNxvx09rvXt_HBf1x_CQwFmh_ftBfVzmf5Ll37XRDDf19G1uqe-mbprqh6ovNPM_a8FAFw",
+    "serpapi_ai_overview_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=NKWGmHicHZPBjqNIDIYP-yzTl_ROA4F001JrRSUUgQmVUEBVqEsEFAmBqkASshBu-y7zBPM4-zTLzsH-ZNmy_Mv2Pz_F-VL_-8evsuva--fbW9_3309NcxLF97yRb-n9ecnfjo04H_8qxC3_Wl6Dle_YGqlKwO2-DxXUhU6nUYiWeT3ovGaLIu4eyegdg4oPRcQCrvJ1pn0ojJRKqhm3WBqCxm3tU1XxK6_nFeoRNfAWQoDXTNkQroRzmHINLwpIrkwqz1hjHq3RMpSePeXUdA4vewUtqE3UXH48Q0etI8fQedzV_FLe6IobocJtLiwtiXiaauY1FN4QEvuJI1GhWESJ7JLCMYKt4-u0HqS_Aj0bAeMU63GsXqk03WLPnGnOW2wbz0iiFsWei2AwEIIfW5goDLb3eGRuOuIdq3Utq7iKLzzGdufzmHhBjCBZN5q_x89AMEQmbbhCYVHBktA2ziteE-np4ZosM02AbO6B1PYYcpKR1wNjlCzzOVqimAdcwmUhzTldKmN6KSkZEc4U757EnRFWwuHaSWN2NybipOOIG9m69KNatKG09VwImNUm4w5eoYhcMTRBuiKA2UGfXnIN2WIXSe-2oe1qqlOpfe-oROfk4l2nvVThCl3jCj-CEYNQ69xYsJFW7uA_VYQJHClBWwRZG2l8g2zSJKJVE2J2aeV2dsn1jLpGsre1pGZ-oJU9hzDY7uEiWgHAh2aTT3ryqtz6I4MpqV-uX6umuM9Q0R3FeZg97sXMcmddM-tv566Y3fPbue3u3-bwRf5_lZarG70XWNSyUgv0lmsBi52A9WPij4mbiZsGWCfX7i0bPCdTTrbAjinyJ9iyPZaZI3R3TUYWAhCGQMmeYJ5LoUzxmMy9Nl_jcWdOvbZTr2LiceJxYvDy-0u-DkfZfcqUi9fD5JvPgr8ezvzz9_McBpmZ6XWRwc2ybLtgZ17HjWL1B-31MNxvx09rvXt_HBf1x_CQwFmh_ftBfVzmf5Ll37XRDDf19G1uqe-mbprqh6ovNPM_a8FAFw",
+    "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWaVVVRlRPRGc0ZG00NFRrUmhjbWxGTldsdlExUjJVVzlFVUZCdVZ6VkxUbnBhT1VOS1NFVk5jMlpNV2tSUmFYWmxUMmgzYUhsV2FGWlBabU5FWkZOaWNXbFVaVlZUUjFGc2NtcGhWbkptVVRsalZGY3pUMEp5VDIxNFFSSVhlRzFpT1dGeE5tSkdURU5vY0hSUlVEbHhla3d3UVhjYUlrRklUakJGTjBWd1RGSk9hRWhXTkdJeVVXbFZUMjgyTjJkbVZXbHRPVk10VW1jIiwiZmN2IjoiMyIsImVpIjoieG1iOWFxNmJGTENocHRRUDlxekwwQXciLCJxYyI6IkNpSm9iM2NnZEc4Z1oyVjBJR0Z1SUdGcElIUnZJSGR5YVhSbElHRWdjMk55YVhCMEVBQjlpSzBYUHciLCJxdWVzdGlvbiI6IkRvZXMgTmV0ZmxpeCB1c2UgQUkgdG8gd3JpdGUgc2NyaXB0cz8iLCJsayI6IkdpUmtiMlZ6SUc1bGRHWnNhWGdnZFhObElHRnBJSFJ2SUhkeWFYUmxJSE5qY21sd2RITSIsImJzIjoiYzJXUHNRckNNQkJBY2IzSlNUUXVOOWpxM00ycGFBWHBvb0wtUUtocERVcFNraFAxNzczVUZyUnVCLV9kNHc3V0VPY2U2YUtjUW1sd2xmTXNDUXVlSDA2VFFsODRYWk5QazdFWVNmMmhEZkVkZ2lXSWpQMk0wZlp3NnU5TnhTVFVDcVpWVGI4VTloQnRMS2QyaXNxYmZ1TGRxLVlHMjZfRVluWU9vdmtTd3prOUVZNnc0SDgwb2IzS1Y4QnRzYlN1ZFpvRmJhbzBtWXRJdDI1bmN2TGZIQTdlIiwiaWQiOiJmY194bWI5YXE2YkZMQ2hwdFFQOXF6TDBBd180In0=",
+    "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWaVVVRlRPRGc0ZG00NFRrUmhjbWxGTldsdlExUjJVVzlFVUZCdVZ6VkxUbnBhT1VOS1NFVk5jMlpNV2tSUmFYWmxUMmgzYUhsV2FGWlBabU5FWkZOaWNXbFVaVlZUUjFGc2NtcGhWbkptVVRsalZGY3pUMEp5VDIxNFFSSVhlRzFpT1dGeE5tSkdURU5vY0hSUlVEbHhla3d3UVhjYUlrRklUakJGTjBWd1RGSk9hRWhXTkdJeVVXbFZUMjgyTjJkbVZXbHRPVk10VW1jIiwiZmN2IjoiMyIsImVpIjoieG1iOWFxNmJGTENocHRRUDlxekwwQXciLCJxYyI6IkNpSm9iM2NnZEc4Z1oyVjBJR0Z1SUdGcElIUnZJSGR5YVhSbElHRWdjMk55YVhCMEVBQjlpSzBYUHciLCJxdWVzdGlvbiI6IkRvZXMgTmV0ZmxpeCB1c2UgQUkgdG8gd3JpdGUgc2NyaXB0cz8iLCJsayI6IkdpUmtiMlZ6SUc1bGRHWnNhWGdnZFhObElHRnBJSFJ2SUhkeWFYUmxJSE5qY21sd2RITSIsImJzIjoiYzJXUHNRckNNQkJBY2IzSlNUUXVOOWpxM00ycGFBWHBvb0wtUUtocERVcFNraFAxNzczVUZyUnVCLV9kNHc3V0VPY2U2YUtjUW1sd2xmTXNDUXVlSDA2VFFsODRYWk5QazdFWVNmMmhEZkVkZ2lXSWpQMk0wZlp3NnU5TnhTVFVDcVpWVGI4VTloQnRMS2QyaXNxYmZ1TGRxLVlHMjZfRVluWU9vdmtTd3prOUVZNnc0SDgwb2IzS1Y4QnRzYlN1ZFpvRmJhbzBtWXRJdDI1bmN2TGZIQTdlIiwiaWQiOiJmY194bWI5YXE2YkZMQ2hwdFFQOXF6TDBBd180In0%3D"
+   },
+   {
+    "question": "Is it okay to use AI for script writing?",
+    "type": "ai_overview",
+    "page_token": "cqSrhnicHZPJcqNIEIYP8yztizxtCoRsHOHoAIlFmMVsVaIuClSFQKpiEUJTSLd5l3mqiXmYwX3I_A65RP4ZmX__w08t-_eP_-px7K_vLy9CiJ9V11W8_Em65qW43lvycuz46fir5AP5WA_LjW-bMtnUBjUlkVrBmNi8QVawJmxaUoZXZTbe8od7jM50KlMcUUCdg_wmYVhLhawOWaNylPXMR0Dyz66g50AESI1DyzJiB0sepFKiWAWV41VpwQtupHsmYxexYJ00rjnHQKHUbcmCFTIhIC12YgRYZqtLmomJtvWANrT3kJV6CIC5Zhk84IZY1TJlUIl4_xmY485DPIlgHIUokiIJfBU2UbNmxBTFXcrEI2WcR1Kw3smdlPBcipnWJSjmB6mSfEBzBJmaonjIgQF8y-1payqJpa2gzVcJ47hIDQ_L4BaabPR2wVeI4tCHREQZRaHTezCF-U7hYQS14SBfpyCN0_xBVwel-94rSp0-yxlN_JQmJctBADCPIWYZwjvMgL0DZMrPTMUoiA7ypCCmtbjlylzTzjOwPMMJRIGX2a5CeN8TqLGUdyIA_ejb4w2h-JSfqVrMM0JQCyzP-pqlQhzLJywIsxa6mJExhJaUbGIFMtzGjIm4mbjP6hqh-uEr_JKZFSgzDohjgMyhwkfjGlo0KJAplakbooY8DhkRie0m9Duv4Xef9xva4EueGgw5JLGUeszPvCYpPsVs2hSOIWVQV8mu933TUuxqBBTieVduHDe-oOLp8rG9Lk7jomPFfTF2i9u1XOjbxbEbFlcynPpxIYbTeGqrH4r11Hzfrr5dqsKNdKTrhW4IfasbOq4M_XPm50xvptcZerU1hW4a99mkyuySnV8Vu6g6yGNdJoZ0uBuAyFkVZazCjXbfOsF51iTo2lBmSgVS2y9t7hfO_cqZx5nHmdHT73_62B-b8b0pKH_ez757L-nz_kTff7_ZfmoOWnFZHSxvXfdj9KVdHp6ki_3yeT9dh-O77ny93o4r9jbdGsPeBLvXPbi1yp9w_RdTu2kAs14dvGpLTQNvYLmStf8BZzRO-Q",
+    "serpapi_ai_overview_link": "https://serpapi.com/search.json?engine=google_ai_overview&page_token=cqSrhnicHZPJcqNIEIYP8yztizxtCoRsHOHoAIlFmMVsVaIuClSFQKpiEUJTSLd5l3mqiXmYwX3I_A65RP4ZmX__w08t-_eP_-px7K_vLy9CiJ9V11W8_Em65qW43lvycuz46fir5AP5WA_LjW-bMtnUBjUlkVrBmNi8QVawJmxaUoZXZTbe8od7jM50KlMcUUCdg_wmYVhLhawOWaNylPXMR0Dyz66g50AESI1DyzJiB0sepFKiWAWV41VpwQtupHsmYxexYJ00rjnHQKHUbcmCFTIhIC12YgRYZqtLmomJtvWANrT3kJV6CIC5Zhk84IZY1TJlUIl4_xmY485DPIlgHIUokiIJfBU2UbNmxBTFXcrEI2WcR1Kw3smdlPBcipnWJSjmB6mSfEBzBJmaonjIgQF8y-1payqJpa2gzVcJ47hIDQ_L4BaabPR2wVeI4tCHREQZRaHTezCF-U7hYQS14SBfpyCN0_xBVwel-94rSp0-yxlN_JQmJctBADCPIWYZwjvMgL0DZMrPTMUoiA7ypCCmtbjlylzTzjOwPMMJRIGX2a5CeN8TqLGUdyIA_ejb4w2h-JSfqVrMM0JQCyzP-pqlQhzLJywIsxa6mJExhJaUbGIFMtzGjIm4mbjP6hqh-uEr_JKZFSgzDohjgMyhwkfjGlo0KJAplakbooY8DhkRie0m9Duv4Xef9xva4EueGgw5JLGUeszPvCYpPsVs2hSOIWVQV8mu933TUuxqBBTieVduHDe-oOLp8rG9Lk7jomPFfTF2i9u1XOjbxbEbFlcynPpxIYbTeGqrH4r11Hzfrr5dqsKNdKTrhW4IfasbOq4M_XPm50xvptcZerU1hW4a99mkyuySnV8Vu6g6yGNdJoZ0uBuAyFkVZazCjXbfOsF51iTo2lBmSgVS2y9t7hfO_cqZx5nHmdHT73_62B-b8b0pKH_ez757L-nz_kTff7_ZfmoOWnFZHSxvXfdj9KVdHp6ki_3yeT9dh-O77ny93o4r9jbdGsPeBLvXPbi1yp9w_RdTu2kAs14dvGpLTQNvYLmStf8BZzRO-Q",
+    "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWaVVVRlRPRGc0ZG00NFRrUmhjbWxGTldsdlExUjJVVzlFVUZCdVZ6VkxUbnBhT1VOS1NFVk5jMlpNV2tSUmFYWmxUMmgzYUhsV2FGWlBabU5FWkZOaWNXbFVaVlZUUjFGc2NtcGhWbkptVVRsalZGY3pUMEp5VDIxNFFSSVhlRzFpT1dGeE5tSkdURU5vY0hSUlVEbHhla3d3UVhjYUlrRklUakJGTjBWd1RGSk9hRWhXTkdJeVVXbFZUMjgyTjJkbVZXbHRPVk10VW1jIiwiZmN2IjoiMyIsImVpIjoieG1iOWFxNmJGTENocHRRUDlxekwwQXciLCJxYyI6IkNpSm9iM2NnZEc4Z1oyVjBJR0Z1SUdGcElIUnZJSGR5YVhSbElHRWdjMk55YVhCMEVBQjlpSzBYUHciLCJxdWVzdGlvbiI6IklzIGl0IG9rYXkgdG8gdXNlIEFJIGZvciBzY3JpcHQgd3JpdGluZz8iLCJsayI6IkdpVnBjeUJwZENCdmF5QjBieUIxYzJVZ1lXa2dabTl5SUhOamNtbHdkQ0IzY21sMGFXNW4iLCJicyI6ImMyV1BzUXJDTUJCQWNiM0pTVFF1TjlqcTNNMnBhQVhwb29MLVFLaHBEVXBTa2hQMTc3M1VGclJ1Qi1fZDR3N1dFT2NlNmFLY1FtbHdsZk1zQ1F1ZUgwNlRRbDg0WFpOUGs3RVlTZjJoRGZFZGdpV0lqUDJNMGZadzZ1OU54U1RVQ3FaVlRiOFU5aEJ0TEtkMmlzcWJmdUxkcS1ZRzI2X0VZbllPb3ZrU3d6azlFWTZ3NEg4MG9iM0tWOEJ0c2JTdWRab0ZiYW8wbVl0SXQyNW5jdkxmSEE3ZSIsImlkIjoiZmNfeG1iOWFxNmJGTENocHRRUDlxekwwQXdfNCJ9",
+    "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJSRVJpVjJWaVVVRlRPRGc0ZG00NFRrUmhjbWxGTldsdlExUjJVVzlFVUZCdVZ6VkxUbnBhT1VOS1NFVk5jMlpNV2tSUmFYWmxUMmgzYUhsV2FGWlBabU5FWkZOaWNXbFVaVlZUUjFGc2NtcGhWbkptVVRsalZGY3pUMEp5VDIxNFFSSVhlRzFpT1dGeE5tSkdURU5vY0hSUlVEbHhla3d3UVhjYUlrRklUakJGTjBWd1RGSk9hRWhXTkdJeVVXbFZUMjgyTjJkbVZXbHRPVk10VW1jIiwiZmN2IjoiMyIsImVpIjoieG1iOWFxNmJGTENocHRRUDlxekwwQXciLCJxYyI6IkNpSm9iM2NnZEc4Z1oyVjBJR0Z1SUdGcElIUnZJSGR5YVhSbElHRWdjMk55YVhCMEVBQjlpSzBYUHciLCJxdWVzdGlvbiI6IklzIGl0IG9rYXkgdG8gdXNlIEFJIGZvciBzY3JpcHQgd3JpdGluZz8iLCJsayI6IkdpVnBjeUJwZENCdmF5QjBieUIxYzJVZ1lXa2dabTl5SUhOamNtbHdkQ0IzY21sMGFXNW4iLCJicyI6ImMyV1BzUXJDTUJCQWNiM0pTVFF1TjlqcTNNMnBhQVhwb29MLVFLaHBEVXBTa2hQMTc3M1VGclJ1Qi1fZDR3N1dFT2NlNmFLY1FtbHdsZk1zQ1F1ZUgwNlRRbDg0WFpOUGs3RVlTZjJoRGZFZGdpV0lqUDJNMGZadzZ1OU54U1RVQ3FaVlRiOFU5aEJ0TEtkMmlzcWJmdUxkcS1ZRzI2X0VZbllPb3ZrU3d6azlFWTZ3NEg4MG9iM0tWOEJ0c2JTdWRab0ZiYW8wbVl0SXQyNW5jdkxmSEE3ZSIsImlkIjoiZmNfeG1iOWFxNmJGTENocHRRUDlxekwwQXdfNCJ9"
+   }
+  ],
+  "ai_overview": {
+   "text_blocks": [
+    {
+     "type": "paragraph",
+     "snippet": "To get an AI to write a good script, do not ask it to generate the final product in a single prompt. Instead, use a step-by-step strategy to keep the AI focused, preserve your voice, and prevent generic or hallucinated dialogue.",
+     "snippet_highlighted_words": [
+      "use a step-by-step strategy to keep the AI focused, preserve your voice, and prevent generic or hallucinated dialogue"
+     ],
+     "reference_indexes": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "type": "heading",
+     "snippet": "Step 1: Lay the Foundation (The \"Skeleton\" Phase)"
+    },
+    {
+     "type": "paragraph",
+     "snippet": "Before writing any dialogue, give the AI your core parameters."
+    },
+    {
+     "type": "list",
+     "list": [
+      {
+       "snippet": "Define the format and genre: Tell it whether you are writing a 30-second TikTok, a YouTube video essay, a short film, or a multi-act screenplay. Mention the tone (e.g., comedic, dark, fast-paced).",
+       "reference_indexes": [
+        3,
+        4,
+        5
+       ]
+      },
+      {
+       "snippet": "Use the two-step or skeleton method: Instead of a generic prompt, ask the AI to interview you first. For instance: \"Ask me 3 to 5 deep questions about my characters, theme, and personal angle so you can write a better script. Wait for my answers before drafting anything.\"",
+       "reference_indexes": [
+        2
+       ]
+      },
+      {
+       "snippet": "Lock in a structural spine: Have the AI output a beat sheet, outline, or four-act structure before writing scene text.",
+       "reference_indexes": [
+        0,
+        6
+       ]
+      }
+     ]
+    },
+    {
+     "type": "heading",
+     "snippet": "Step 2: Feed the AI Reference Material"
+    },
+    {
+     "type": "paragraph",
+     "snippet": "AI performs significantly better when grounded in context rather than working from scratch:",
+     "reference_indexes": [
+      7,
+      8
+     ]
+    },
+    {
+     "type": "list",
+     "list": [
+      {
+       "snippet": "Upload style examples: Paste a sample of a script or dialogue style you love and instruct the AI: \"Analyze the cadence, humor style, and sentence length of this sample, and apply it to my project.\"",
+       "reference_indexes": [
+        7,
+        8
+       ]
+      },
+      {
+       "snippet": "Use project notebooks: Tools like Claude Projects or Google NotebookLM let you upload character bibles, historical facts, or source documents so the AI doesn't break continuity or hallucinate plot points.",
+       "reference_indexes": [
+        9
+       ]
+      }
+     ]
+    },
+    {
+     "type": "heading",
+     "snippet": "Step 3: Write in Small, Controlled Blocks"
+    },
+    {
+     "type": "paragraph",
+     "snippet": "Do not let the AI write a 10-page scene or a 15-minute video in one go—it will rush the ending or flatten the voice.",
+     "reference_indexes": [
+      0
+     ]
+    },
+    {
+     "type": "list",
+     "list": [
+      {
+       "snippet": "Generate one section at a time (e.g., just the cold-open hook, just Scene 1, or the setup)."
+      },
+      {
+       "snippet": "Review and edit immediately. If the dialogue sounds wooden, give specific feedback: \"Make Character A sound more defensive and shorten their lines.\"",
+       "reference_indexes": [
+        0,
+        3,
+        6,
+        10
+       ]
+      }
+     ]
+    },
+    {
+     "type": "heading",
+     "snippet": "Step 4: Polish and Format Manually"
+    },
+    {
+     "type": "list",
+     "list": [
+      {
+       "snippet": "Run a pass for \"AIisms\": Strip out overused words or overly neat, robotic transitions the AI tends to lean on."
+      },
+      {
+       "snippet": "Check the pacing: Read the dialogue out loud to make sure it sounds natural for a human tongue."
+      },
+      {
+       "snippet": "Use specialized tools: If you are writing a formal screenplay or video project, you can use dedicated scriptwriting assistants like Squibler or platforms like Canva for short-form visual content.",
+       "snippet_links": [
+        {
+         "text": "Squibler",
+         "link": "https://www.google.com/goto?url=CAESaQHEIkXXfV2SOOdfY6xVXQ1T1WrEpEd8ERY-sJ5VgbA3Ej-kvNkVdbVjkIN-iZuWY0wcF3fVKcLuASr-4K6M-mLpIovsMw0DK4zObruOeWDcfVmtxK7jJ1dilgNjcx7fjjIax440aVvb1A"
+        },
+        {
+         "text": "Canva",
+         "link": "https://www.google.com/goto?url=CAEScAHEIkXXFYP0au8lqUmJa4vHkaojUtH6jtZtbhO0EnRqbXoECIcahksV7MhCXYU0hKpClB9g_CAyfGIY8Qs42N02U4YuPjv4HA2G8vKiX3sChzNcc_vliLTrQMb-gb0JllVGnlU_QiRWv1XKh1TK5Sg"
+        }
+       ],
+       "reference_indexes": [
+        3,
+        4,
+        5,
+        8
+       ]
+      }
+     ]
+    },
+    {
+     "type": "paragraph",
+     "snippet": "What kind of script are you trying to write (e.g., YouTube video, short film, podcast, or fiction), and what is your general concept?"
+    }
+   ],
+   "references": [
+    {
+     "index": 0,
+     "title": "Scriptwriting with ai : what best tools or tips ? : r/aitubers - Reddit",
+     "link": "https://www.google.com/goto?url=CAESngEBxCJF1xoTA5WBexpsSZE3wp1l2ZcNoL1bPnrYRLYMH1KoorN4Wn3MX3tdjJvyCfZyKm_LRWKn0WBg9V09ge0L95EfelNyVlIz0lfb3DXQ4BCmTpqfbLEbA172DxGmvhCghKUa-rukPMctuD7WpLSIALRMGlvdFrF8zXcQPeP0IVkAjn5F__CjWxolG20HL0iQe2jf4cdLOAmpYT7c5Q",
+     "snippet": "AI Script Generation Strategy: To effectively use AI for long-form scripts, users should break down the process by first asking the AI to generate a structural spi...",
+     "source": "Reddit",
+     "source_icon": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://www.reddit.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL"
+    },
+    {
+     "index": 1,
+     "title": "I Used AI to Write a Screenplay. Here's What I Got | PCMag",
+     "link": "https://www.google.com/goto?url=CAESjAEBxCJF13WaSosJw0FRNSiXIL59bTC8NmGwZb2OibVirETq0bPmRUS15k2-55_P082IX9VDPIEWKske_aja1BQUU7tWK2ZvL_ovSxfgaHwT7kl9KH1TQ9ZqgQK09la-PyCBn3YeB_6OXsaaY_evd8Zm3PkL8M35lLp9cvGfMfefFcwrVaN75jhwzawFKw",
+     "snippet": "ChatGPT: ChatGPT is probably the most widely known large language chatbot. However, it's not always the best tool for long-form text because it can sometimes hallu...",
+     "source": "PCMag",
+     "source_icon": "https://encrypted-tbn0.gstatic.com/faviconV2?url=https://www.pcmag.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+     "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTZMaZ3y8HJ531u030LHJ3GbR3TQcYwYHcAqW3uPO256ElHrYqbZdoGhstl9cX4n8Qs5E-sRn7Bwwd_Igr46gXzc4_rGszrmIkQW5Ed9tavJlW-LARGP1dxvfNt6WJKyLrg6Ccav89pruGrcWrcqkcs_wM"
+    },
+    {
+     "index": 2,
+     "title": "Stop Asking AI to Write Your Scripts. Do This Instead",
+     "link": "https://www.google.com/goto?url=CAESZwHEIkXX949c3RvFWZF8Kz_vvhBqYUSer0ox0pKvw2cx_xmL2uVoOO8CWGLGr4C8c3n0CCtckzouejkUsbHEFk3s6APZb5XsLkknHJ0Ybt8OQ8Tv-ItCCBofw_2iGUstiAr3c3sEwD8",
+     "snippet": "Stop Asking AI to Write Your Scripts. Do This Instead stop asking KI to write scripts do this prompt. instead instead of asking for a finished script use a two-ste",
+     "source": "YouTube",
+     "source_icon": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://www.youtube.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+     "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR9b5Hyhvk0jguO8hU5cV-Le6I16TChMBePq0CB5tKs6QnNxd2rs5Op3OACW7mKUVY6CXKxNWlC5zChth6TQ8n_ZPA1IEyAvDhIOYRENZjxoYl0lWEsMe1HhbuQc9XK10m-TyjJSdD3OZ6mbx7jMMwKn-3r"
+    },
+    {
+     "index": 3,
+     "title": "Free AI Script Generator - Quillbot AI",
+     "link": "https://www.google.com/goto?url=CAESdgHEIkXXK8WqfSSlmh6bc2rnLSWV8pGAr3TZfvw3HtLY6BREvKn73PI7xbfRmjUpGrlKy2am7hJZcRawWM9J4Lb1Fqio7Yvv5OJ0Mtd6Xsit54y-yWPE2-FdGIRjJC327iebellntV3wGsJ5NWsfo55kvSAcqdc",
+     "snippet": "Try AI script generator Working with industry leaders We're a proud partner of these globally recognized brands. How to use Quillbot's AI script generator Describe...",
+     "source": "QuillBot",
+     "source_icon": "https://encrypted-tbn0.gstatic.com/faviconV2?url=https://quillbot.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL"
+    },
+    {
+     "index": 4,
+     "title": "Free AI Script Generator (No Sign-Up, Unlimited) - Squibler",
+     "link": "https://www.google.com/goto?url=CAESaQHEIkXXfV2SOOdfY6xVXQ1T1WrEpEd8ERY-sJ5VgbA3Ej-kvNkVdbVjkIN-iZuWY0wcF3fVKcLuASr-4K6M-mLpIovsMw0DK4zObruOeWDcfVmtxK7jJ1dilgNjcx7fjjIax440aVvb1A",
+     "snippet": "Explore capabilities that set this AI script generator apart from others: * Customize Script Elements with AI Define your characters, setting, and plot to shape sc...",
+     "source": "Squibler",
+     "source_icon": "https://encrypted-tbn0.gstatic.com/faviconV2?url=https://www.squibler.io&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL"
+    },
+    {
+     "index": 5,
+     "title": "AI Script Generator",
+     "link": "https://www.google.com/goto?url=CAEScAHEIkXXFYP0au8lqUmJa4vHkaojUtH6jtZtbhO0EnRqbXoECIcahksV7MhCXYU0hKpClB9g_CAyfGIY8Qs42N02U4YuPjv4HA2G8vKiX3sChzNcc_vliLTrQMb-gb0JllVGnlU_QiRWv1XKh1TK5Sg",
+     "snippet": "# AI Script Generator * Build stronger narratives on the go Effortlessly refine your script with Canva's built-in AI tools to better suit your style, purpose, and ...",
+     "source": "Canva",
+     "source_icon": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://www.canva.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+     "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSU1obn81kMHnds1Ny3GWVNq6mPq8VL6Ajh4pvLlJl7d1YiMP09dc65Bhwuq8pKXe7JtuB8Qw7Qxs7-FXRNg-AXpUgEI8fYZ-fNfBveLGUoD6QFHjDEwu8ojV4Ed3szKux4ju8EBz_QAQaF9kVUAoLHDis"
+    },
+    {
+     "index": 6,
+     "title": "I Wrote a Full Movie Script Using AI (AI Screenplay Writer) 🚀",
+     "link": "https://www.google.com/goto?url=CAESbQHEIkXXFCxqymuLvc79bRmF8i-CGmObOnQ5c_29bGIDmz8ZbvkDLx8AL4cC7htB3ZZFlLWPeU7h4DU4W3zsRYu0WUU_H9AuogllQDCeuL1xmFs76e_7oneizRVeF1GaqHTJJyQH-sAl_3mYF9I",
+     "snippet": "so I just wrote a screenplay for a complete feature film using the secret AI tool in less than a day and the best part it's Not just like typing some prompt into c",
+     "source": "YouTube",
+     "source_icon": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://www.youtube.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+     "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRZIOknDn9xz5PZTarGYZhRdr_NsIzJrVGnhBavOt5Y7ldSzw1KU2M1obFJ6h1-_QuyaWZxiutzP1W2cYAJLb9M_GSHcRA7OjsvO7Zq1q5UwbE2WUWUmE34kQTgxlWXCBVQIzaPCKGcrpxOEz37kFyYS0mQ"
+    },
+    {
+     "index": 7,
+     "title": "This AI Writes Better Scripts than 99% of YouTubers",
+     "link": "https://www.google.com/goto?url=CAESaAHEIkXXFZk-zLDZjLsutRXev-yVWw6rsdcYFkwsFvcquj_jAuUQMolra74IieY4JYzp9knmig3kRtnu1jmILfEyDc-YSmoy5uiuBjai4fryvuLiD1sx3eG5qUKNjcwnxlnhA_yEc067",
+     "snippet": "did you know that 91% of YouTube videos never even reach 1,000 views well it's because your scripts fail to hook viewers in the first 15 seconds causing them to cl",
+     "source": "YouTube",
+     "source_icon": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://www.youtube.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+     "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQTikNZuJcBfs1YZYTJP_YMOl0rZS2NM1p6ZYh4aURq-1cVgDb5jj7IsjMfiEN5lJiPYhdgsyHnli4hUUcRgn22B-vasxW3F6z_YDgWWDzTEciV5lwmPbmZ-9Ig-KCLntiis-VZiackye3vlnO2xyyrXeGY"
+    },
+    {
+     "index": 8,
+     "title": "Goodbye Scriptwriting! This AI Script Generator Does it ALL!",
+     "link": "https://www.google.com/goto?url=CAESaAHEIkXX6uQEJuIgCdJWM1q8_g7N6WOtAhT2wClu5KEwQfjTkIzutl1qez5CBEBxIpHx6qw6l0ihuuqvjjHsujqqcd_vZj8IMxN-IM0JKbY6R9S_bSvwlSh1giSX6VtufADJ5ag5ya6w",
+     "snippet": "but by a new AI script generator that allows you to make viral scripts in any niche in just 30 minutes for example building this content board within the script ge",
+     "source": "YouTube",
+     "source_icon": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://www.youtube.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+     "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSvqnQ68dLuf1j7iFBKm4GA7f1qAoxzNP59xFcQKMC7AQCb9CH1S3CmMhW35dNnHCoNkm5UtfoITT_CMb5WbabPBmGeX4tpax_z6tzlaim9ccLm4ENjJTNmvWun7BX_VfPjHGU3x7sano70x6gfsYFIPxK9"
+    },
+    {
+     "index": 9,
+     "title": "What AI tools do you use for script writing assistance? - Facebook",
+     "link": "https://www.google.com/goto?url=CAESjQEBxCJF12T_b_BQgkwed4eXCP0JNWmz-p3doiTME_BTzkVdWBJNWR1NrJpH3DPfAokc3w2XBTgtJap48SXlqXTwA85irH7QNt3VlY7q6VuX1OUYowphRvfCZawwZisjkLLevdS2ckBWmGZtnl0jKMdI7D0Lxz0-ghOhmDHYzlPwVCoy0fecWZ9Jhh84bV0",
+     "snippet": "The best AI tools for scriptwriting include ChatGPT, Sudowrite, and Script AI, which can help generate characters, dialogues, and story-like scripts. These tools a...",
+     "source": "Facebook",
+     "source_icon": "https://encrypted-tbn2.gstatic.com/faviconV2?url=https://www.facebook.com&client=AIM&size=32&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+     "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTS6HBsIB0nzF3yekrq4fynLJ6wlqrJbJnUq4_gTfFbiase9-Flm1sd5pig_JZXFPOnwpegQmOUbgzYt-mD2ETw1pQRUr_tiey5kEcV096vMA6wv0z-d-QmlmUjIErq6--OVrc0H2sDo2DLpSSzKO2-UDE"
+    },
+    {
+     "index": 10,
+     "title": "AI Screenwriting Software for Film & Movie Production | Write Your ...",
+     "link": "https://www.google.com/goto?url=CAESaAHEIkXXI8JOXJrymmAsLkHYPwW0-j0L7d02S-dstx79cIiYmjkNzwv8kuhrfZfUqGie9Qec1TPpxlFEZeP7RDbjlGkCpH9cohWoTF49Z3IxsEC1fl9T47srdkfP5odgj5zjvQ7OwlEQ",
+     "snippet": "open AI dialogue doctoring rewrite a line for tone clarity or character voice in one. click. use speech to text to dictate dialogue and drop it straight into the s",
+     "source": "YouTube",
+     "source_icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8_9hAAAAhUlEQVR4AWNwL_ChCFPHgP8MxqxA7ArEKVBcCcUNIAznI-RdQXrABgAZpv8ZjP6Tg0F6QQbsosCAXSADHmGVVPIC0jKEDHgAMuAbmgRE445D___feYzXIJBeBigH04BVW_9DAcgwqEGYaik2gGIvUByIlEbjDooTEiwps5GRlNmolpkowgBVP9wMSzSKGAAAAABJRU5ErkJggg.png",
+     "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQRRCAsyc8WvDsH85AgtQ2eV0onOEhjkNxnZg3Bg5rreALMrkyc5VGYXcnzL7kp7Jn8wK-Sl1a6diJhC7yNMeZbunI9WWsEWz8kFgveTFO3nz7ArFPndTDUh4xm6VDDnjMVFSJxdW-JbKlOXxEN-Z1t_52K"
+    }
+   ]
+  },
+  "organic_results": [
+   {
+    "position": 1,
+    "title": "Free AI Script Generator",
+    "link": "https://quillbot.com/ai-writing-tools/ai-script-generator",
+    "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=CAESdgHEIkXX3qWYFbcakLpeoe7cer95eXhWz1_sOsNsMXIzcRgnSO_g_32giA1u3s3d-0orHA-a6WVR72AZoYk4bF7FaBcaxfTD4KWPmuhRjP7c6XOCK4DtDIralRXXJafJSd4KEYe8J87u65d7pCV8KZY-nmiur4s&ved=2ahUKEwiult_LkZGYAxWwkIkEHXbWEsoQFnoECB0QAQ&uoh=1",
+    "displayed_link": "https://quillbot.com › ai-writing-tools › ai-script-generator",
+    "favicon": "https://serpapi.com/searches/6afd66c6c2adc77da93eaa8f/images/H5FCKnmQ7OjgrEnRy-QxaTHkyJnLb317HjL9vzin6zY.png",
+    "snippet": "Need a script for YouTube, Reels, or TikTok? Quillbot's AI Script Generator crafts high-performing content in seconds. Fast, free, and tailored to your ...",
+    "snippet_highlighted_words": [
+     "Quillbot's AI Script Generator"
+    ],
+    "rich_snippet": {
+     "top": {
+      "detected_extensions": {
+       "rating": 4.8,
+       "reviews": 14438
+      },
+      "extensions": [
+       "4.8(14,438)",
+       "Free",
+       "Business/Productivity"
+      ]
+     }
+    },
+    "about_this_result": {
+     "source": {
+      "description": "Need a script for YouTube, Reels, or TikTok? Quillbot's AI Script Generator crafts high-performing content in seconds. Fast, free, and tailored to your ...",
+      "source_info_link": "https://quillbot.com/ai-writing-tools/ai-script-generator",
+      "icon": "https://serpapi.com/searches/6afd66c6c2adc77da93eaa8f/images/H5FCKnmQ7OjgrEnRy-QxaSe_1cu3GxbvENwGR65uUsHGNGTo0UjMVu8aPu629PHg.png"
+     },
+     "languages": [
+      "en"
+     ],
+     "regions": [
+      "US"
+     ]
+    },
+    "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=Cq0BL2dvdG8_dXJsPUNBRVNkZ0hFSWtYWEVmTWFQMUxGQ3RJdDlwRnB3UDZhQjBKcm90NnBWNllwcUlpYTNQOUx3VTdBQ09TWktrZDZETmdBR2hJNndfRWQ3T0wzNVpKUVY2UnlhNHREQUJFRjZyMEVHZHpTN055Z0JTOXVMSWZsaklDWEl3VmoweG9IaV8tSzRTTW9YNmQxWUQ4UFNkNDFXS1VUeUpHTll3SmU5VGsSBBoCCAAamwYSAggBGgAiACoAMgYIAxICdXM6AEIECAEQAEoAWgByAHoAgkD1BQgAEAAYACAAKgoKA2hvdxVoDLM_KgkKAnRvFQAAAAAqawoDZ2V0FUA8rj8aBmFjY2VzcxoHYWNoaWV2ZRoGYmVjb21lGgljYWxjdWxhdGUaB2NvbGxlY3QaB2dldHRpbmcaAmdvGgRoYXZlGgRtYWtlGgZvYnRhaW4aCG9idGFpbiBhGgdyZWNlaXZlKgkKAmFuFQAAAAAqIgoCYWkV2pS2QBoXYXJ0aWZpY2lhbCBpbnRlbGxpZ2VuY2UqCQoCdG8VAAAAACo-CgV3cml0ZRWQtN0_GgVkcmFmdBoLZm9yIHdyaXRpbmcaBG1ha2UaBndyaXRlchoHd3JpdGluZxoFd3JvdGUqCAoBYRUAAAAAKjoKBnNjcmlwdBXydbhAGgpzY3JlZW5wbGF5GglzY3JpcHRpbmcaB3NjcmlwdHMaC2l2O3A7c2NyaXB0Mq0BL2dvdG8_dXJsPUNBRVNkZ0hFSWtYWEVmTWFQMUxGQ3RJdDlwRnB3UDZhQjBKcm90NnBWNllwcUlpYTNQOUx3VTdBQ09TWktrZDZETmdBR2hJNndfRWQ3T0wzNVpKUVY2UnlhNHREQUJFRjZyMEVHZHpTN055Z0JTOXVMSWZsaklDWEl3VmoweG9IaV8tSzRTTW9YNmQxWUQ4UFNkNDFXS1VUeUpHTll3SmU5VGs6NEZyZWUgPGI-QUkgU2NyaXB0PC9iPiBHZW5lcmF0b3IgLSBRdWlsbGJvdCA8Yj5BSTwvYj5CqwFOZWVkIGEgc2NyaXB0IGZvciBZb3VUdWJlLCBSZWVscywgb3IgVGlrVG9rPyA8Yj5RdWlsbGJvdCYjMzk7cyBBSSBTY3JpcHQgR2VuZXJhdG9yPC9iPiBjcmFmdHMgaGlnaC1wZXJmb3JtaW5nIGNvbnRlbnQgaW4gc2Vjb25kcy4gRmFzdCwgZnJlZSwgYW5kIHRhaWxvcmVkIHRvIHlvdXImbmJzcDsuLi5KAWFKAnRvSgJhblICZ29SBGhhdmUiAhABSABYAGgA",
+    "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=Cq0BL2dvdG8_dXJsPUNBRVNkZ0hFSWtYWEVmTWFQMUxGQ3RJdDlwRnB3UDZhQjBKcm90NnBWNllwcUlpYTNQOUx3VTdBQ09TWktrZDZETmdBR2hJNndfRWQ3T0wzNVpKUVY2UnlhNHREQUJFRjZyMEVHZHpTN055Z0JTOXVMSWZsaklDWEl3VmoweG9IaV8tSzRTTW9YNmQxWUQ4UFNkNDFXS1VUeUpHTll3SmU5VGsSBBoCCAAamwYSAggBGgAiACoAMgYIAxICdXM6AEIECAEQAEoAWgByAHoAgkD1BQgAEAAYACAAKgoKA2hvdxVoDLM_KgkKAnRvFQAAAAAqawoDZ2V0FUA8rj8aBmFjY2VzcxoHYWNoaWV2ZRoGYmVjb21lGgljYWxjdWxhdGUaB2NvbGxlY3QaB2dldHRpbmcaAmdvGgRoYXZlGgRtYWtlGgZvYnRhaW4aCG9idGFpbiBhGgdyZWNlaXZlKgkKAmFuFQAAAAAqIgoCYWkV2pS2QBoXYXJ0aWZpY2lhbCBpbnRlbGxpZ2VuY2UqCQoCdG8VAAAAACo-CgV3cml0ZRWQtN0_GgVkcmFmdBoLZm9yIHdyaXRpbmcaBG1ha2UaBndyaXRlchoHd3JpdGluZxoFd3JvdGUqCAoBYRUAAAAAKjoKBnNjcmlwdBXydbhAGgpzY3JlZW5wbGF5GglzY3JpcHRpbmcaB3NjcmlwdHMaC2l2O3A7c2NyaXB0Mq0BL2dvdG8_dXJsPUNBRVNkZ0hFSWtYWEVmTWFQMUxGQ3RJdDlwRnB3UDZhQjBKcm90NnBWNllwcUlpYTNQOUx3VTdBQ09TWktrZDZETmdBR2hJNndfRWQ3T0wzNVpKUVY2UnlhNHREQUJFRjZyMEVHZHpTN055Z0JTOXVMSWZsaklDWEl3VmoweG9IaV8tSzRTTW9YNmQxWUQ4UFNkNDFXS1VUeUpHTll3SmU5VGs6NEZyZWUgPGI-QUkgU2NyaXB0PC9iPiBHZW5lcmF0b3IgLSBRdWlsbGJvdCA8Yj5BSTwvYj5CqwFOZWVkIGEgc2NyaXB0IGZvciBZb3VUdWJlLCBSZWVscywgb3IgVGlrVG9rPyA8Yj5RdWlsbGJvdCYjMzk7cyBBSSBTY3JpcHQgR2VuZXJhdG9yPC9iPiBjcmFmdHMgaGlnaC1wZXJmb3JtaW5nIGNvbnRlbnQgaW4gc2Vjb25kcy4gRmFzdCwgZnJlZSwgYW5kIHRhaWxvcmVkIHRvIHlvdXImbmJzcDsuLi5KAWFKAnRvSgJhblICZ29SBGhhdmUiAhABSABYAGgA",
+    "source": "QuillBot"
+   },
+   {
+    "position": 2,
+    "title": "Scriptwriting with ai : what best tools or tips ? : r/aitubers",
+    "link": "https://www.reddit.com/r/aitubers/comments/1nlwp6f/scriptwriting_with_ai_what_best_tools_or_tips/",
+    "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=CAESngEBxCJF1wqwdJPudoWV6HhA3RsmKmQsq_N2i0ggzhR9hkwH9pdJlaUXeAd4sPEQsTSG1wDqoSAtHob2z3kA3Hitqfd6m11GalsypfWW7EhqY-9XtBCj4rTwtr5SRp5skcbh4fh_sq4AZTdeB00IrPAhmfLO2WHHrTDOhHKyntPlyZmGFv_URr7EX558lb9aQRWCxCw97uneJnbSdbmWJQ&ved=2ahUKEwiult_LkZGYAxWwkIkEHXbWEsoQFnoECDAQAQ&uoh=1",
+    "displayed_link": "20+ comments",
+    "date": "1 year ago",
+    "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAqFBMVEVHcEz_RQD_RQD_RQD_RQD_RQD_RQD_RQD_RQD_RQD_RQD_RQD_PAD_____RQD_PAD_QAD_MQDS4Of_RAD_NwD6-vv4_v_K2N_z-fra5uzm7_H72NLq9vkCCAvweWDol4r_hm3-mYX9YTj-cFDW7PP45uP4qJjbUTNBR0rRtbD_wLO-MgW1vsHfzc_gFQDUqKf_WAb_UgAxODwAHilxLR1scnTHa13kHQCLRbHLAAAADHRSTlMA_kAZ4YjF7WQ0GH3klhKFAAABhUlEQVQokW2T53aDMAyFoSGQpMfyJmaEnb1X-_5vVttkkDT3BxJ8xyBdCce5a9j3A9cN_P7QedcggIeCwQvqeU8EhIA3erKvDgJa1ZTD10cmVghNxYOOugzWY4RQiQF6Fna_tz5fNigMDfRsnd1z5zleNs0Yc52bmh89ECzWF4FpllkGge5dB0wpxrQqV_vlqqyoMPf68dDp6-KLJCmLKbppWpRJUlCAvuODmKEPmgnwnYCTTwwhwgPHJXVocrlv3xtO98rGmriOyyFVEqE5zaR9-Fv96KtKgbu6E5w3UsrdAScGJvSwU6Fscqx78XW1M6XC-RHsSQnHeajUTFfrm1ZIlaZKJbItRCZKpWlFTCvGBMriOFWbxeJ0Wiw2YRrHEbUmGPtIFkVxHE-sdBI1GbH2WeNFzsYsYtfJ5KoDY7m4GW9HJrKxFosiZmJmmNcukBkBJvnWnGHRNifGdbitkakJOBZQF0UNoh3YfYm-bwPlRIu3-TvryOvd1_kf6iz1C3z9Hf4AClYvY_ay9KgAAAAASUVORK5CYII.png",
+    "snippet": "Or just write your script from scratch and ask AI to refine it to make it more compelling and intriguing. You can even ask to write in a certain ...",
+    "snippet_highlighted_words": [
+     "write your script from scratch and ask AI to refine it"
+    ],
+    "sitelinks": {
+     "list": [
+      {
+       "title": "Which AI you use for script writing? : r/NewTubers",
+       "link": "https://www.google.com/goto?url=CAESlQEBxCJF1yOQd4sC9o3jhnQYivJeSP6neUMf6Q7oWTplwG_zMzPapkQwDc4FvMzll33Sd7nt7jjkFnrRwBuqF33Pi6djOArzmwGwL7fhBfXiSdnSAJ11M-1eEnXkw33dOgodLCE-JZA6pQnYnAi9Jcwt4UYdCon-DPienSOnGs1gBa03kP5Sl4rOy2qD6HezIAS5rtg0aA&gsessionid=DiyXPambZi6_7STxtH-WxjHT8TFA6oNsXFya56MZnafdZ3RwlxTKDg",
+       "answer_count": 66,
+       "date": "Aug 20, 2025"
+      },
+      {
+       "title": "Best AI for TV/Film Screenwriting? (Claude ...",
+       "link": "https://www.google.com/goto?url=CAESpQEBxCJF1xUSV2ahLdO4pgMdX1p3dIN9PnN3Nd2ysCY5tePB3REjQ_Wzgx4xaAF8_f-qnhiY6K0qPwEbhOba-v59QAr_mW-YbqbrEVaN6qyy1eFRbgDdU9IJ39NeBMF7MlyuVKvw3yBtiqyr14Lf487JBE0G4UUQDNiGVfeHMAETsxAyaQVJ_sjZ8u46-TA6MOWcAF-KJB96vH3s2-BZ0sijqB4JxNE&gsessionid=DiyXPambZi6_7STxtH-WxjHT8TFA6oNsXFya56MZnafdZ3RwlxTKDg",
+       "answer_count": 64,
+       "date": "Apr 25, 2024"
+      }
+     ]
+    },
+    "about_this_result": {
+     "source": {
+      "description": "Or just write your script from scratch and ask AI to refine it to make it more compelling and intriguing. You can even ask to write in a certain ...",
+      "source_info_link": "https://www.reddit.com/r/aitubers/comments/1nlwp6f/scriptwriting_with_ai_what_best_tools_or_tips/",
+      "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAqFBMVEVHcEz_RQD_RQD_RQD_RQD_RQD_RQD_RQD_RQD_RQD_RQD_RQD_PAD_____RQD_PAD_QAD_MQDS4Of_RAD_NwD6-vv4_v_K2N_z-fra5uzm7_H72NLq9vkCCAvweWDol4r_hm3-mYX9YTj-cFDW7PP45uP4qJjbUTNBR0rRtbD_wLO-MgW1vsHfzc_gFQDUqKf_WAb_UgAxODwAHilxLR1scnTHa13kHQCLRbHLAAAADHRSTlMA_kAZ4YjF7WQ0GH3klhKFAAABhUlEQVQokW2T53aDMAyFoSGQpMfyJmaEnb1X-_5vVttkkDT3BxJ8xyBdCce5a9j3A9cN_P7QedcggIeCwQvqeU8EhIA3erKvDgJa1ZTD10cmVghNxYOOugzWY4RQiQF6Fna_tz5fNigMDfRsnd1z5zleNs0Yc52bmh89ECzWF4FpllkGge5dB0wpxrQqV_vlqqyoMPf68dDp6-KLJCmLKbppWpRJUlCAvuODmKEPmgnwnYCTTwwhwgPHJXVocrlv3xtO98rGmriOyyFVEqE5zaR9-Fv96KtKgbu6E5w3UsrdAScGJvSwU6Fscqx78XW1M6XC-RHsSQnHeajUTFfrm1ZIlaZKJbItRCZKpWlFTCvGBMriOFWbxeJ0Wiw2YRrHEbUmGPtIFkVxHE-sdBI1GbH2WeNFzsYsYtfJ5KoDY7m4GW9HJrKxFosiZmJmmNcukBkBJvnWnGHRNifGdbitkakJOBZQF0UNoh3YfYm-bwPlRIu3-TvryOvd1_kf6iz1C3z9Hf4AClYvY_ay9KgAAAAASUVORK5CYII.png"
+     },
+     "languages": [
+      "en"
+     ],
+     "regions": [
+      "US"
+     ]
+    },
+    "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CuQBL2dvdG8_dXJsPUNBRVNuZ0VCeENKRjE1OEplZ1hzSG9TdTRnSkZFYm9qVlJUUGFNZHVuTjVYcU41SERhRk9FS05QX3hVQWYxNzRTSzQxTlBfY3R0ZjF3T09UX3ZhZzFaNUJudlgwVXR3dnZjX0VfX0dwT3htY3d3dWhvNTl2TXJNMlRjNGxJMFZHSlAyOUlZYjB0T19zR0RNeENVMGJEVi1FMU5jTlhxQlM1dVJwWVlQMDM0c2NjeGxOS3Bfc3FMaC1kZlRMT0x0emJMUF9uanJkTW85eGlQN3NzN25KMFZYRnpnEgQaAggAGuYGEgAaACIAKgAyBggDEgJ1czoAQgQIARAASgBaAHIAegCCQMIGCAAQABgAIAAqCgoDaG93FS3gIUAqCQoCdG8VAAAAACprCgNnZXQVSPE-PxoGYWNjZXNzGgdhY2hpZXZlGgZiZWNvbWUaCWNhbGN1bGF0ZRoHY29sbGVjdBoHZ2V0dGluZxoCZ28aBGhhdmUaBG1ha2UaBm9idGFpbhoIb2J0YWluIGEaB3JlY2VpdmUqCQoCYW4VAAAAACoiCgJhaRUu5KZAGhdhcnRpZmljaWFsIGludGVsbGlnZW5jZSoJCgJ0bxUAAAAAKj4KBXdyaXRlFTUypD8aBWRyYWZ0Ggtmb3Igd3JpdGluZxoEbWFrZRoGd3JpdGVyGgd3cml0aW5nGgV3cm90ZSoICgFhFQAAAAAqOgoGc2NyaXB0FRjHPEAaCnNjcmVlbnBsYXkaCXNjcmlwdGluZxoHc2NyaXB0cxoLaXY7cDtzY3JpcHQy5AEvZ290bz91cmw9Q0FFU25nRUJ4Q0pGMTU4SmVnWHNIb1N1NGdKRkVib2pWUlRQYU1kdW5ONVhxTjVIRGFGT0VLTlBfeFVBZjE3NFNLNDFOUF9jdHRmMXdPT1RfdmFnMVo1Qm52WDBVdHd2dmNfRV9fR3BPeG1jd3d1aG81OXZNck0yVGM0bEkwVkdKUDI5SVliMHRPX3NHRE14Q1UwYkRWLUUxTmNOWHFCUzV1UnBZWVAwMzRzY2N4bE5LcF9zcUxoLWRmVExPTHR6YkxQX25qcmRNbzl4aVA3c3M3bkowVlhGemc6VTxiPlNjcmlwdHdyaXRpbmc8L2I-IHdpdGggPGI-YWk8L2I-IDogd2hhdCBiZXN0IHRvb2xzIG9yIHRpcHMgPyA6IHIvYWl0dWJlcnMgLSBSZWRkaXRCoAFPciBqdXN0IDxiPndyaXRlIHlvdXIgc2NyaXB0IGZyb20gc2NyYXRjaCBhbmQgYXNrIEFJIHRvIHJlZmluZSBpdDwvYj4gdG8gbWFrZSBpdCBtb3JlIGNvbXBlbGxpbmcgYW5kIGludHJpZ3VpbmcuIFlvdSBjYW4gZXZlbiBhc2sgdG8gd3JpdGUgaW4gYSBjZXJ0YWluJm5ic3A7Li4uSgFhSgJ0b0oCYW5SAmdvUgRoYXZlIgIQAUgAWABoAA",
+    "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CuQBL2dvdG8_dXJsPUNBRVNuZ0VCeENKRjE1OEplZ1hzSG9TdTRnSkZFYm9qVlJUUGFNZHVuTjVYcU41SERhRk9FS05QX3hVQWYxNzRTSzQxTlBfY3R0ZjF3T09UX3ZhZzFaNUJudlgwVXR3dnZjX0VfX0dwT3htY3d3dWhvNTl2TXJNMlRjNGxJMFZHSlAyOUlZYjB0T19zR0RNeENVMGJEVi1FMU5jTlhxQlM1dVJwWVlQMDM0c2NjeGxOS3Bfc3FMaC1kZlRMT0x0emJMUF9uanJkTW85eGlQN3NzN25KMFZYRnpnEgQaAggAGuYGEgAaACIAKgAyBggDEgJ1czoAQgQIARAASgBaAHIAegCCQMIGCAAQABgAIAAqCgoDaG93FS3gIUAqCQoCdG8VAAAAACprCgNnZXQVSPE-PxoGYWNjZXNzGgdhY2hpZXZlGgZiZWNvbWUaCWNhbGN1bGF0ZRoHY29sbGVjdBoHZ2V0dGluZxoCZ28aBGhhdmUaBG1ha2UaBm9idGFpbhoIb2J0YWluIGEaB3JlY2VpdmUqCQoCYW4VAAAAACoiCgJhaRUu5KZAGhdhcnRpZmljaWFsIGludGVsbGlnZW5jZSoJCgJ0bxUAAAAAKj4KBXdyaXRlFTUypD8aBWRyYWZ0Ggtmb3Igd3JpdGluZxoEbWFrZRoGd3JpdGVyGgd3cml0aW5nGgV3cm90ZSoICgFhFQAAAAAqOgoGc2NyaXB0FRjHPEAaCnNjcmVlbnBsYXkaCXNjcmlwdGluZxoHc2NyaXB0cxoLaXY7cDtzY3JpcHQy5AEvZ290bz91cmw9Q0FFU25nRUJ4Q0pGMTU4SmVnWHNIb1N1NGdKRkVib2pWUlRQYU1kdW5ONVhxTjVIRGFGT0VLTlBfeFVBZjE3NFNLNDFOUF9jdHRmMXdPT1RfdmFnMVo1Qm52WDBVdHd2dmNfRV9fR3BPeG1jd3d1aG81OXZNck0yVGM0bEkwVkdKUDI5SVliMHRPX3NHRE14Q1UwYkRWLUUxTmNOWHFCUzV1UnBZWVAwMzRzY2N4bE5LcF9zcUxoLWRmVExPTHR6YkxQX25qcmRNbzl4aVA3c3M3bkowVlhGemc6VTxiPlNjcmlwdHdyaXRpbmc8L2I-IHdpdGggPGI-YWk8L2I-IDogd2hhdCBiZXN0IHRvb2xzIG9yIHRpcHMgPyA6IHIvYWl0dWJlcnMgLSBSZWRkaXRCoAFPciBqdXN0IDxiPndyaXRlIHlvdXIgc2NyaXB0IGZyb20gc2NyYXRjaCBhbmQgYXNrIEFJIHRvIHJlZmluZSBpdDwvYj4gdG8gbWFrZSBpdCBtb3JlIGNvbXBlbGxpbmcgYW5kIGludHJpZ3VpbmcuIFlvdSBjYW4gZXZlbiBhc2sgdG8gd3JpdGUgaW4gYSBjZXJ0YWluJm5ic3A7Li4uSgFhSgJ0b0oCYW5SAmdvUgRoYXZlIgIQAUgAWABoAA",
+    "source": "Reddit · r/aitubers",
+    "read_more_link": "https://www.google.com/goto?url=CAES8AEBxCJF1ykiNEBETWsqIM09ow7leplhqRac3eBvddEQq_g2P9zQceoA9f9YSNPQOIqoCl8VjhYzPHzpOAeRgZUvFHKUaSNQxQ_aYtvL0pbt6axC-qKePxfZcX-HzOJLjy_CBhLokaqzuwOB9p4XZaAQBIFcGVx2r6gBh2nW9eqkmvr40_WZenmJvSjkrknfrS67AJXZ9I1V4uV0wiK5xacs7VnSI6O-YTVX3Thlxarz2zpWWb2WrNj_IMlbyy3EKTopklNlRf3lq-0R7MIhhQh73Lek2glUt_pYg0kb7rbiuAPlzeEDxk54brSYyC5sH40&gsessionid=DiyXPambZi6_7STxtH-WxjHT8TFA6oNsXFya56MZnafdZ3RwlxTKDg"
+   },
+   {
+    "position": 3,
+    "title": "Free AI Script Generator (No Sign-Up, Unlimited)",
+    "link": "https://www.squibler.io/ai-script-generator/",
+    "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=CAESaQHEIkXXlGy-U5qwQid-pz6gQzIW2xiNk-Ekz1sdzkVfD4EOYTdnqDaQ9rTVZEU74W7TQGiyMp-zGZRnyGrw9rwcpQ86AlX-BDrDop98WzVpf8ERezc-jvaM_5-6dvanjFwWRawQBI5CAQ&ved=2ahUKEwiult_LkZGYAxWwkIkEHXbWEsoQFnoECCYQAQ&uoh=1",
+    "displayed_link": "https://www.squibler.io › ai-script-generator",
+    "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABgAAAAgCAMAAAA_gEgKAAAA81BMVEVHcExdXqT1QkbwUEVbOn5jXKFjWZ1SW4_wTEgbpZ4fpZzvPlZgTZAho7Eho6z0TUJlYahYL3VhU5ecRmj3MjJYL3QNqZVZNHf4UDdJnobvSE_wUUP3LjXvOVpcP4FgTZFeRYjvOVpjYqkho7Afo64iob8eob_vQFZiU5cA8OVWKHJWKW9XLHBYMHSlgWb2KllcO33vOFteRIcLdMVhTpJfR4pkYafzLVpkXaKfVJQgo7EhorggoMQgoMNhTFBkXaNhUZXwTEvvR1DyVD3wUUVjWJwgpZkhpKVkYqnvQVXvPFhgSo1aNXhdP4Ego7HuN1zuMV5h1ut5AAAAPnRSTlMAPVG9LHX1ETt2meCf3iQsWjolBxVpxqV-dLmXIZZl0-OfufW8o_7zkQJL8NmyW2DFb8ksd1LogIF7UV1Eig_7HOsAAAEOSURBVCiRddHndoMgGIDhz0SNK2mzd5rdpnvvHlDcM_d_NdX-Koj8fN4P0AMAd33vuPy13f9wuNXcbfatEh-0jZqmzfK4u1U9L_1k_dbVVNfzShumZKy6rus1GK_bo9p4MNAOrJtThZDRrHdC-8Sa9EzbJoQolK8CHSyzKHXKH8IQdOuvdP_7k57N5kFQFPog_-NNycKi1Chf-2s4HrMwPKe_SECoIcHdak6PA8joXUCvArBLcuS8Id_3T-mAsSA5DkJIov0ZnwF28sLMQxR1DIwducP4S5RvwPiidPVjJBqRwT4BQDdZwrLMAItkIXIY4D7hMkA85LsYt_mhH1ecNLypCNf9inB12RZ5f_EL6JUmc12xeOQAAAAASUVORK5CYII.png",
+    "snippet": "Create and revise scripts with AI. Describe your idea, generate a structured draft, and edit scenes, dialogue, and pacing.",
+    "snippet_highlighted_words": [
+     "Create and revise scripts with AI"
+    ],
+    "about_this_result": {
+     "source": {
+      "description": "Create and revise scripts with AI. Describe your idea, generate a structured draft, and edit scenes, dialogue, and pacing.",
+      "source_info_link": "https://www.squibler.io/ai-script-generator/",
+      "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABgAAAAgCAMAAAA_gEgKAAAA81BMVEVHcExdXqT1QkbwUEVbOn5jXKFjWZ1SW4_wTEgbpZ4fpZzvPlZgTZAho7Eho6z0TUJlYahYL3VhU5ecRmj3MjJYL3QNqZVZNHf4UDdJnobvSE_wUUP3LjXvOVpcP4FgTZFeRYjvOVpjYqkho7Afo64iob8eob_vQFZiU5cA8OVWKHJWKW9XLHBYMHSlgWb2KllcO33vOFteRIcLdMVhTpJfR4pkYafzLVpkXaKfVJQgo7EhorggoMQgoMNhTFBkXaNhUZXwTEvvR1DyVD3wUUVjWJwgpZkhpKVkYqnvQVXvPFhgSo1aNXhdP4Ego7HuN1zuMV5h1ut5AAAAPnRSTlMAPVG9LHX1ETt2meCf3iQsWjolBxVpxqV-dLmXIZZl0-OfufW8o_7zkQJL8NmyW2DFb8ksd1LogIF7UV1Eig_7HOsAAAEOSURBVCiRddHndoMgGIDhz0SNK2mzd5rdpnvvHlDcM_d_NdX-Koj8fN4P0AMAd33vuPy13f9wuNXcbfatEh-0jZqmzfK4u1U9L_1k_dbVVNfzShumZKy6rus1GK_bo9p4MNAOrJtThZDRrHdC-8Sa9EzbJoQolK8CHSyzKHXKH8IQdOuvdP_7k57N5kFQFPog_-NNycKi1Chf-2s4HrMwPKe_SECoIcHdak6PA8joXUCvArBLcuS8Id_3T-mAsSA5DkJIov0ZnwF28sLMQxR1DIwducP4S5RvwPiidPVjJBqRwT4BQDdZwrLMAItkIXIY4D7hMkA85LsYt_mhH1ecNLypCNf9inB12RZ5f_EL6JUmc12xeOQAAAAASUVORK5CYII.png"
+     },
+     "languages": [
+      "en"
+     ],
+     "regions": [
+      "US"
+     ]
+    },
+    "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CpwBL2dvdG8_dXJsPUNBRVNhUUhFSWtYWEw2TUZPaFRGakplZUZfQkExR21ZQU03dWZTajhRSmJ5ZENhcXFnUlZWNXN0ZmNONTBJeFM1SHRXLUNCZlFYM1dJcHEzTHFiRFlEYk0zUTNCc3N3TUxPeVNFbnF4ZFNpLWJkTVZnMHp3NEVqLVVzbmY4Zk9CYjZvcjNHT2FqTGN4aVpWZW1BEgQaAggAGu4FEgIIABoAIgAqADIGCAMSAnVzOgBCBAgBEABKAFoAcgB6AIJAyAUIABAAGAAgACoKCgNob3cVmjZ9PyoJCgJ0bxUAAAAAKmsKA2dldBXQLcg-GgZhY2Nlc3MaB2FjaGlldmUaBmJlY29tZRoJY2FsY3VsYXRlGgdjb2xsZWN0GgdnZXR0aW5nGgJnbxoEaGF2ZRoEbWFrZRoGb2J0YWluGghvYnRhaW4gYRoHcmVjZWl2ZSoJCgJhbhUAAAAAKiIKAmFpFcDxuEAaF2FydGlmaWNpYWwgaW50ZWxsaWdlbmNlKgkKAnRvFQAAAAAqPgoFd3JpdGUVjpKEPxoFZHJhZnQaC2ZvciB3cml0aW5nGgRtYWtlGgZ3cml0ZXIaB3dyaXRpbmcaBXdyb3RlKggKAWEVAAAAACo6CgZzY3JpcHQVfJGmQBoKc2NyZWVucGxheRoJc2NyaXB0aW5nGgdzY3JpcHRzGgtpdjtwO3NjcmlwdDKcAS9nb3RvP3VybD1DQUVTYVFIRUlrWFhMNk1GT2hURmpKZWVGX0JBMUdtWUFNN3VmU2o4UUpieWRDYXFxZ1JWVjVzdGZjTjUwSXhTNUh0Vy1DQmZRWDNXSXBxM0xxYkRZRGJNM1EzQnNzd01MT3lTRW5xeGRTaS1iZE1WZzB6dzRFai1Vc25mOGZPQmI2b3IzR09hakxjeGlaVmVtQTpCRnJlZSA8Yj5BSSBTY3JpcHQ8L2I-IEdlbmVyYXRvciAoTm8gU2lnbi1VcCwgVW5saW1pdGVkKSAtIFNxdWlibGVyQoEBPGI-Q3JlYXRlIGFuZCByZXZpc2Ugc2NyaXB0cyB3aXRoIEFJPC9iPi4gRGVzY3JpYmUgeW91ciBpZGVhLCBnZW5lcmF0ZSBhIHN0cnVjdHVyZWQgZHJhZnQsIGFuZCBlZGl0IHNjZW5lcywgZGlhbG9ndWUsIGFuZCBwYWNpbmcuSgFhSgJ0b0oCYW5SBGhhdmVSAmdvIgIQAUgAWABoAA",
+    "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CpwBL2dvdG8_dXJsPUNBRVNhUUhFSWtYWEw2TUZPaFRGakplZUZfQkExR21ZQU03dWZTajhRSmJ5ZENhcXFnUlZWNXN0ZmNONTBJeFM1SHRXLUNCZlFYM1dJcHEzTHFiRFlEYk0zUTNCc3N3TUxPeVNFbnF4ZFNpLWJkTVZnMHp3NEVqLVVzbmY4Zk9CYjZvcjNHT2FqTGN4aVpWZW1BEgQaAggAGu4FEgIIABoAIgAqADIGCAMSAnVzOgBCBAgBEABKAFoAcgB6AIJAyAUIABAAGAAgACoKCgNob3cVmjZ9PyoJCgJ0bxUAAAAAKmsKA2dldBXQLcg-GgZhY2Nlc3MaB2FjaGlldmUaBmJlY29tZRoJY2FsY3VsYXRlGgdjb2xsZWN0GgdnZXR0aW5nGgJnbxoEaGF2ZRoEbWFrZRoGb2J0YWluGghvYnRhaW4gYRoHcmVjZWl2ZSoJCgJhbhUAAAAAKiIKAmFpFcDxuEAaF2FydGlmaWNpYWwgaW50ZWxsaWdlbmNlKgkKAnRvFQAAAAAqPgoFd3JpdGUVjpKEPxoFZHJhZnQaC2ZvciB3cml0aW5nGgRtYWtlGgZ3cml0ZXIaB3dyaXRpbmcaBXdyb3RlKggKAWEVAAAAACo6CgZzY3JpcHQVfJGmQBoKc2NyZWVucGxheRoJc2NyaXB0aW5nGgdzY3JpcHRzGgtpdjtwO3NjcmlwdDKcAS9nb3RvP3VybD1DQUVTYVFIRUlrWFhMNk1GT2hURmpKZWVGX0JBMUdtWUFNN3VmU2o4UUpieWRDYXFxZ1JWVjVzdGZjTjUwSXhTNUh0Vy1DQmZRWDNXSXBxM0xxYkRZRGJNM1EzQnNzd01MT3lTRW5xeGRTaS1iZE1WZzB6dzRFai1Vc25mOGZPQmI2b3IzR09hakxjeGlaVmVtQTpCRnJlZSA8Yj5BSSBTY3JpcHQ8L2I-IEdlbmVyYXRvciAoTm8gU2lnbi1VcCwgVW5saW1pdGVkKSAtIFNxdWlibGVyQoEBPGI-Q3JlYXRlIGFuZCByZXZpc2Ugc2NyaXB0cyB3aXRoIEFJPC9iPi4gRGVzY3JpYmUgeW91ciBpZGVhLCBnZW5lcmF0ZSBhIHN0cnVjdHVyZWQgZHJhZnQsIGFuZCBlZGl0IHNjZW5lcywgZGlhbG9ndWUsIGFuZCBwYWNpbmcuSgFhSgJ0b0oCYW5SBGhhdmVSAmdvIgIQAUgAWABoAA",
+    "source": "Squibler"
+   },
+   {
+    "position": 4,
+    "title": "Free AI Screenwriting Software & AI Script Writer | Laper",
+    "link": "https://www.google.com/goto?url=CAESTgHEIkXXSJXg_Xs0sZRHpixL4POjjykz0_OwTA6InBo4MEtz8wGNyldPZvIuskeDWuoeTZeyG_GXiZTcSCy-KUZ5Ey2WDlYZbCZ38EcAiw",
+    "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=CAESTgHEIkXXB38hUrux3TXJX7guQpKeCV1iOPRKpi3paTOaG_8gI2cBhEn6tNAsaeHzR_b_1w6IDLulXqtCr2vX-FlrluuEneR_mA1Jg3PEzQ&ved=2ahUKEwiult_LkZGYAxWwkIkEHXbWEsoQFnoECCQQAQ&uoh=1",
+    "displayed_link": "https://laper.ai",
+    "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAIAAAD9b0jDAAAA50lEQVR4AWP4TwNAd0Pvv7pz5fEFrAgoRaahk_Z2JC0OwIqAUmQaOuNAX8ay8JwVMWgIKAiUGlBDrzfXHbcxPG5vBkRnnWzrS8zjWkwTmxEoe2kkWYbam51wswUiZENHDR01dNRQoHFAlLIkiBxDIeigozUy2qev8eXDR7hicgw9Zm_ztNX9_UwfZPT_chd2dG8NsYa-7Pf8sswPGf07VvD_dNH_06XICCRycx6FhpYOAkOvVJUe1pI5YqQGQWiGfl7oSY6hP549RUZ_zk8CmgJHCBMJG4obAJWiRQvVDCWIMA0dOi0UABhuQxysz-1DAAAAAElFTkSuQmCC.png",
+    "snippet": "Laper is free AI screenwriting software and an AI script writer with automatic screenplay formatting, structured AI tools, collaboration, ...",
+    "snippet_highlighted_words": [
+     "Laper is free AI screenwriting software"
+    ],
+    "about_this_result": {
+     "source": {
+      "description": "Laper is free AI screenwriting software and an AI script writer with automatic screenplay formatting, structured AI tools, collaboration, ...",
+      "source_info_link": "https://www.google.com/goto?url=CAESTgHEIkXXSJXg_Xs0sZRHpixL4POjjykz0_OwTA6InBo4MEtz8wGNyldPZvIuskeDWuoeTZeyG_GXiZTcSCy-KUZ5Ey2WDlYZbCZ38EcAiw",
+      "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAIAAAD9b0jDAAAA50lEQVR4AWP4TwNAd0Pvv7pz5fEFrAgoRaahk_Z2JC0OwIqAUmQaOuNAX8ay8JwVMWgIKAiUGlBDrzfXHbcxPG5vBkRnnWzrS8zjWkwTmxEoe2kkWYbam51wswUiZENHDR01dNRQoHFAlLIkiBxDIeigozUy2qev8eXDR7hicgw9Zm_ztNX9_UwfZPT_chd2dG8NsYa-7Pf8sswPGf07VvD_dNH_06XICCRycx6FhpYOAkOvVJUe1pI5YqQGQWiGfl7oSY6hP549RUZ_zk8CmgJHCBMJG4obAJWiRQvVDCWIMA0dOi0UABhuQxysz-1DAAAAAElFTkSuQmCC.png"
+     },
+     "languages": [
+      "en"
+     ],
+     "regions": [
+      "US"
+     ]
+    },
+    "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CngvZ290bz91cmw9Q0FFU1RnSEVJa1hYU0pYZ19YczBzWlJIcGl4TDRQT2pqeWt6MF9Pd1RBNkluQm80TUV0ejh3R055bGRQWnZJdXNrZURXdW9lVFpleUdfR1hpWlRjU0N5LUtVWjVFeTJXRGxZWmJDWjM4RWNBaXcSBBoCCAAa6gUSAggBGgAiACoAMgYIAxICdXM6AEIECAEQAEoAWgByAHoAgkDEBQgAEAAYACAAKgoKA2hvdxXa4AI_KgkKAnRvFQAAAAAqawoDZ2V0Fc4i1T4aBmFjY2VzcxoHYWNoaWV2ZRoGYmVjb21lGgljYWxjdWxhdGUaB2NvbGxlY3QaB2dldHRpbmcaAmdvGgRoYXZlGgRtYWtlGgZvYnRhaW4aCG9idGFpbiBhGgdyZWNlaXZlKgkKAmFuFQAAAAAqIgoCYWkV6Dq_QBoXYXJ0aWZpY2lhbCBpbnRlbGxpZ2VuY2UqCQoCdG8VAAAAACo-CgV3cml0ZRUQJJk_GgVkcmFmdBoLZm9yIHdyaXRpbmcaBG1ha2UaBndyaXRlchoHd3JpdGluZxoFd3JvdGUqCAoBYRUAAAAAKjoKBnNjcmlwdBUaK6dAGgpzY3JlZW5wbGF5GglzY3JpcHRpbmcaB3NjcmlwdHMaC2l2O3A7c2NyaXB0MngvZ290bz91cmw9Q0FFU1RnSEVJa1hYU0pYZ19YczBzWlJIcGl4TDRQT2pqeWt6MF9Pd1RBNkluQm80TUV0ejh3R055bGRQWnZJdXNrZURXdW9lVFpleUdfR1hpWlRjU0N5LUtVWjVFeTJXRGxZWmJDWjM4RWNBaXc6S0ZyZWUgPGI-QUk8L2I-IFNjcmVlbndyaXRpbmcgU29mdHdhcmUgJmFtcDsgPGI-QUkgU2NyaXB0IFdyaXRlcjwvYj4gfCBMYXBlckKZATxiPkxhcGVyIGlzIGZyZWUgQUkgc2NyZWVud3JpdGluZyBzb2Z0d2FyZTwvYj4gYW5kIGFuIEFJIHNjcmlwdCB3cml0ZXIgd2l0aCBhdXRvbWF0aWMgc2NyZWVucGxheSBmb3JtYXR0aW5nLCBzdHJ1Y3R1cmVkIEFJIHRvb2xzLCBjb2xsYWJvcmF0aW9uLCZuYnNwOy4uLkoCYW5KAnRvSgFhUgJnb1IEaGF2ZSICEAFIAFgAaAA",
+    "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CngvZ290bz91cmw9Q0FFU1RnSEVJa1hYU0pYZ19YczBzWlJIcGl4TDRQT2pqeWt6MF9Pd1RBNkluQm80TUV0ejh3R055bGRQWnZJdXNrZURXdW9lVFpleUdfR1hpWlRjU0N5LUtVWjVFeTJXRGxZWmJDWjM4RWNBaXcSBBoCCAAa6gUSAggBGgAiACoAMgYIAxICdXM6AEIECAEQAEoAWgByAHoAgkDEBQgAEAAYACAAKgoKA2hvdxXa4AI_KgkKAnRvFQAAAAAqawoDZ2V0Fc4i1T4aBmFjY2VzcxoHYWNoaWV2ZRoGYmVjb21lGgljYWxjdWxhdGUaB2NvbGxlY3QaB2dldHRpbmcaAmdvGgRoYXZlGgRtYWtlGgZvYnRhaW4aCG9idGFpbiBhGgdyZWNlaXZlKgkKAmFuFQAAAAAqIgoCYWkV6Dq_QBoXYXJ0aWZpY2lhbCBpbnRlbGxpZ2VuY2UqCQoCdG8VAAAAACo-CgV3cml0ZRUQJJk_GgVkcmFmdBoLZm9yIHdyaXRpbmcaBG1ha2UaBndyaXRlchoHd3JpdGluZxoFd3JvdGUqCAoBYRUAAAAAKjoKBnNjcmlwdBUaK6dAGgpzY3JlZW5wbGF5GglzY3JpcHRpbmcaB3NjcmlwdHMaC2l2O3A7c2NyaXB0MngvZ290bz91cmw9Q0FFU1RnSEVJa1hYU0pYZ19YczBzWlJIcGl4TDRQT2pqeWt6MF9Pd1RBNkluQm80TUV0ejh3R055bGRQWnZJdXNrZURXdW9lVFpleUdfR1hpWlRjU0N5LUtVWjVFeTJXRGxZWmJDWjM4RWNBaXc6S0ZyZWUgPGI-QUk8L2I-IFNjcmVlbndyaXRpbmcgU29mdHdhcmUgJmFtcDsgPGI-QUkgU2NyaXB0IFdyaXRlcjwvYj4gfCBMYXBlckKZATxiPkxhcGVyIGlzIGZyZWUgQUkgc2NyZWVud3JpdGluZyBzb2Z0d2FyZTwvYj4gYW5kIGFuIEFJIHNjcmlwdCB3cml0ZXIgd2l0aCBhdXRvbWF0aWMgc2NyZWVucGxheSBmb3JtYXR0aW5nLCBzdHJ1Y3R1cmVkIEFJIHRvb2xzLCBjb2xsYWJvcmF0aW9uLCZuYnNwOy4uLkoCYW5KAnRvSgFhUgJnb1IEaGF2ZSICEAFIAFgAaAA",
+    "source": "Laper"
+   },
+   {
+    "position": 5,
+    "title": "I Wrote a Full Movie Script Using AI (AI Screenplay Writer)",
+    "link": "https://www.google.com/goto?url=CAESaAHEIkXX9f7H5mJbH7et8S1x7wL66y3NvqVtcYf3NTlcN6N_G8ufZr3w-Fi4W3CiGQkg-VOWVWVsMRAl1vSMGp4zlj61_4nq0pyFJi8rS_voZYj4V2mrpQrcgPFv9vxThsXOG7cPtbXT&gsessionid=DiyXPambZi6_7STxtH-WxjHT8TFA6oNsXFya56MZnafdZ3RwlxTKDg",
+    "displayed_link": "56K+ views",
+    "date": "1 year ago",
+    "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSIfdkC2T-XXXAThMUHKmTXRKGpiP9pWesRxPNdJ5OLd-KMryuqV3Y-xg&s",
+    "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8_9hAAAAhUlEQVR4AWNwL_ChCFPHgP8MxqxA7ArEKVBcCcUNIAznI-RdQXrABgAZpv8ZjP6Tg0F6QQbsosCAXSADHmGVVPIC0jKEDHgAMuAbmgRE445D___feYzXIJBeBigH04BVW_9DAcgwqEGYaik2gGIvUByIlEbjDooTEiwps5GRlNmolpkowgBVP9wMSzSKGAAAAABJRU5ErkJggg.png",
+    "snippet": "Need scripts for tutorials? Just record your screen. I Wrote a Full Movie Script Using AI (AI Screenplay Writer) How To Write ENTIRE Movie ...",
+    "duration": "14:12",
+    "key_moments": [
+     {
+      "time": "00:00",
+      "title": "intro",
+      "link": "https://www.google.com/goto?url=CAESbAHEIkXXYiwDpDxI1K0wR-2YHD8e9u4t7qQ2HGVSCdpquJV1Gsc8Y0exdgTSWS-QsHb_Hq3ntS2ufiDbKtWo8E12k_v2EQOc7NQHb25t-7N8c5sM_0fqtew3HPlAA8CyG5Xl-7K6foJVhGkT9Q&gsessionid=DiyXPambZi6_7STxtH-WxjHT8TFA6oNsXFya56MZnafdZ3RwlxTKDg"
+     },
+     {
+      "time": "01:46",
+      "title": "Crafting a Compelling Logline",
+      "link": "https://www.google.com/goto?url=CAESbgHEIkXX6-zum0mRQC6_4sagQFspiDlgdgiaHxUvFTwKnyyZ5nsaHFUmfuEAs7lZUFTRm9Ew9eLRWJF9UlQy2ZyCa8M28MOrm69Jq2HP-eME9BgfIvnpkiMo5lgY3PkFWsjqlgUqkbJ-VgCu5jxc&gsessionid=DiyXPambZi6_7STxtH-WxjHT8TFA6oNsXFya56MZnafdZ3RwlxTKDg"
+     },
+     {
+      "time": "03:17",
+      "title": "Creating the Theme of Your Story",
+      "link": "https://www.google.com/goto?url=CAESbgHEIkXXAr5TNXvHYqSbEgl2xBrAG1Gsb6ec7YGxgC5RWGXipBKs-cg91sO71ZDLDajivCToD0w4rioOHVM2E9urSZRlDW-VqnUOvjK1GLNW1A2vcPnp1QO95rfP3OJW67x4uRYYywCYJv1pKssW&gsessionid=DiyXPambZi6_7STxtH-WxjHT8TFA6oNsXFya56MZnafdZ3RwlxTKDg"
+     },
+     {
+      "time": "04:36",
+      "title": "Developing Engaging Character Descriptions",
+      "link": "https://www.google.com/goto?url=CAESbgHEIkXXmf1LPU9eIZZO_POykpOgtuHjrN4Fb51YYI3gs2S_85HI5wE1KrUEHQSCnHqecGksxiabY8cMf-MXR273XoL4CgkHFKkp03jskRArwm-xgjp5I-qOpxvCoIdEQCjYGnxZOYWCDUZJbop-&gsessionid=DiyXPambZi6_7STxtH-WxjHT8TFA6oNsXFya56MZnafdZ3RwlxTKDg"
+     },
+     {
+      "time": "06:11",
+      "title": "Writing a Concise Story Synopsis",
+      "link": "https://www.google.com/goto?url=CAESbgHEIkXXJETXyIVJ9mdShUnKIpgfYvXZso0hSSjbLl4n5xLj6hvZhFtFFri7tyNSgHHPZWDF_nd2_83w4__lv-sjIG9ssJ9QWhq3zKv9tsWUJWov6rYBT73bt8ee-Alfc-b2FKag4mRaVm7R4F8d&gsessionid=DiyXPambZi6_7STxtH-WxjHT8TFA6oNsXFya56MZnafdZ3RwlxTKDg"
+     },
+     {
+      "time": "07:00",
+      "title": "Structuring Your Story into Acts",
+      "link": "https://www.google.com/goto?url=CAESbgHEIkXXtDrHr28XbT4Csfip26o9dZBqBwoRq-ckNCJgG79iNpVu8youd8LlAkbRsNuTQJclJE2-czl6x4SvbXQC-v6y6mGgJAxorKdTehXVVhtPyN8uez2C2XmQSwC6ZGC8GZLMia_CvuTOy6Wv&gsessionid=DiyXPambZi6_7STxtH-WxjHT8TFA6oNsXFya56MZnafdZ3RwlxTKDg"
+     },
+     {
+      "time": "08:58",
+      "title": "Deepening Character Development",
+      "link": "https://www.google.com/goto?url=CAESbgHEIkXXdv2LkNN2WtCL5RenJxkak3Q_Orvbfj7nNQgfTjFtCc4VL9SJaIF4YpsmqQB7GsLhGA2DrxKmYUZJsRHd61N5mscbTs13dEp61KVjPK1rcoZXcpdjw7F-QuinBBD_t332o0UEg4C-FemC&gsessionid=DiyXPambZi6_7STxtH-WxjHT8TFA6oNsXFya56MZnafdZ3RwlxTKDg"
+     },
+     {
+      "time": "09:52",
+      "title": "Identifying Key Story Moments",
+      "link": "https://www.google.com/goto?url=CAESbgHEIkXXAqY8JbpvMMiT_zjvBhCdJz2F2rcDrm4kF2imLYnHacEXZ4NB7TJ8EUZW-jI_yTknh_7jkwWhMwlFfpaji_ARlgcrdd4K88Aq_Vh_CTqhHjgcFTfpgLBOGMajF6llRsbZ7uO5Y2kup08i&gsessionid=DiyXPambZi6_7STxtH-WxjHT8TFA6oNsXFya56MZnafdZ3RwlxTKDg"
+     },
+     {
+      "time": "10:48",
+      "title": "Listing All Story Scenes",
+      "link": "https://www.google.com/goto?url=CAESbgHEIkXXNsOAmlx36nDqOycO8XC2Ga0oa7le7OqETDaDHj0yypvjUh20qn53s2mAcbl9286QiyRaunpYubmzqQA4qVd8lrlmVU2gsJdZ2qjtdW15uswdFafk6z1bdcpRrveMFf9vFORKsxvs9h7V&gsessionid=DiyXPambZi6_7STxtH-WxjHT8TFA6oNsXFya56MZnafdZ3RwlxTKDg"
+     },
+     {
+      "time": "11:28",
+      "title": "Writing the Final Script",
+      "link": "https://www.google.com/goto?url=CAESbgHEIkXXHdgjWFDWYadWj9QZAqykOOxFU1wm8oyFWaCDPanfYAPJoxg9tymtZ28m25dmlJxnfvjx4EdxFJNnZytExyOwPEiKfnP2WkFeGbNHxWiIX4TROi1j5z2ZeDmm45ZbLukTdN78Q-_WXFPr&gsessionid=DiyXPambZi6_7STxtH-WxjHT8TFA6oNsXFya56MZnafdZ3RwlxTKDg"
+     }
+    ],
+    "about_this_result": {
+     "source": {
+      "description": "Need scripts for tutorials? Just record your screen. I Wrote a Full Movie Script Using AI (AI Screenplay Writer) How To Write ENTIRE Movie  ...",
+      "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8_9hAAAAhUlEQVR4AWNwL_ChCFPHgP8MxqxA7ArEKVBcCcUNIAznI-RdQXrABgAZpv8ZjP6Tg0F6QQbsosCAXSADHmGVVPIC0jKEDHgAMuAbmgRE445D___feYzXIJBeBigH04BVW_9DAcgwqEGYaik2gGIvUByIlEbjDooTEiwps5GRlNmolpkowgBVP9wMSzSKGAAAAABJRU5ErkJggg.png"
+     }
+    },
+    "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CpoBL2dvdG8_dXJsPUNBRVNhQUhFSWtYWDlmN0g1bUpiSDdldDhTMXg3d0w2NnkzTnZxVnRjWWYzTlRsY042Tl9HOHVmWnIzdy1GaTRXM0NpR1FrZy1WT1dWV1ZzTVJBbDF2U01HcDR6bGo2MV80bnEwcHlGSmk4clNfdm9aWWo0VjJtcnBRcmNnUEZ2OXZ4VGhzWE9HN2NQdGJYVBIWChAKBAgwSAIKBAhISAIKAgg_GgIIABoWEgAaACIAKgAyADoAQgBKAFoAcgB6ACICEAFIAFgAaAA",
+    "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CpoBL2dvdG8_dXJsPUNBRVNhQUhFSWtYWDlmN0g1bUpiSDdldDhTMXg3d0w2NnkzTnZxVnRjWWYzTlRsY042Tl9HOHVmWnIzdy1GaTRXM0NpR1FrZy1WT1dWV1ZzTVJBbDF2U01HcDR6bGo2MV80bnEwcHlGSmk4clNfdm9aWWo0VjJtcnBRcmNnUEZ2OXZ4VGhzWE9HN2NQdGJYVBIWChAKBAgwSAIKBAhISAIKAgg_GgIIABoWEgAaACIAKgAyADoAQgBKAFoAcgB6ACICEAFIAFgAaAA",
+    "video_link": "https://encrypted-vtbn0.gstatic.com/video?q=tbn:ANd9GcQsNtYUZ_F4Q5orgL-9T2h-zoGLdoLSml_gYw",
+    "source": "YouTube · Website Learners"
+   },
+   {
+    "position": 6,
+    "title": "AI Script Generator",
+    "link": "https://www.google.com/goto?url=CAEScAHEIkXXNI4ghU9asC-Uk7FaNK4zc4j5myerGcgALFn2PNdQ_RVdZWJth2U9v9paF4SrE6nxhp4aUv5FB3OcIopUpJ-xO4AZliCh4xU_hb7rtvX_lHqjVUSUs1ESkpHByvan3aWAOzCdWG32TAN56B0",
+    "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=CAEScAHEIkXXViVJ-9nMItYSYA1d5ME8A49Fq0IofnOOAZK63_V0EUbnpqeXhBlDErLOxPpDCbWFoEjrCTI40Wt4CG8C33l6GBpgdV6cu1yg6nBGyiSh_Kg5LAVcfeBGTCC5_Wx9rloi80srg8OhRolb8lw&ved=2ahUKEwiult_LkZGYAxWwkIkEHXbWEsoQFnoECCIQAQ&uoh=1",
+    "displayed_link": "https://www.canva.com › Magic Write",
+    "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAY1BMVEUBw8wDv80Gu80Jt88MstARq9EVpNMcm9Uik9cqi9kuxNEzgtuY2ub____w9v1zy9_V5Pc6d95AbOJZsdxSXt9gS-RsOugifOA5Xul4hemUmPJGS-56KeqxuPRUNvRyJvJjKPrWjzNIAAABIklEQVR4AZXPBZbDMBADUIfTNuMw4_1PubKmz8ukcv-T4pgPCYIwjKI4SdIsv_0HoYrpt80YmHn0Yu5B5Fcf77AQxJYsEgNfA1XlvRQpnsUaU4G3IgzDuBCL03h0HpRqUYwvQGdEBheLeBOFVOw96saECM7vRkE4p0gLQ1ERiawIKU2qNs9zWmciDVYTkDsKSK0zMSR2p6jSV1IDIkkCLLLMk1pvEq45zBEQa7Te6Biwuj3F22AyrmXA8TGODqZqVhuMjo1WhHOwxa4g2GbcGCo7qhNkWmeZVxBsMwCMYQvarGu3y-4MBOT10XAqFuvLwRqRgLX1WCordu8PJSKFOZjhGE4loP4PYa7jdNnoRP0Xz-u6PBEJF0N618RfnvB413wBF2gp0D7Hjh8AAAAASUVORK5CYII.png",
+    "snippet": "To use an AI to write a script, access our AI script generator and input your prompt, like “Write a three-minute video script for a book review podcast.”",
+    "snippet_highlighted_words": [
+     "access our AI script generator"
+    ],
+    "about_this_result": {
+     "source": {
+      "description": "To use an AI to write a script, access our AI script generator and input your prompt, like “Write a three-minute video script for a book review podcast.”",
+      "source_info_link": "https://www.google.com/goto?url=CAEScAHEIkXXNI4ghU9asC-Uk7FaNK4zc4j5myerGcgALFn2PNdQ_RVdZWJth2U9v9paF4SrE6nxhp4aUv5FB3OcIopUpJ-xO4AZliCh4xU_hb7rtvX_lHqjVUSUs1ESkpHByvan3aWAOzCdWG32TAN56B0",
+      "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAY1BMVEUBw8wDv80Gu80Jt88MstARq9EVpNMcm9Uik9cqi9kuxNEzgtuY2ub____w9v1zy9_V5Pc6d95AbOJZsdxSXt9gS-RsOugifOA5Xul4hemUmPJGS-56KeqxuPRUNvRyJvJjKPrWjzNIAAABIklEQVR4AZXPBZbDMBADUIfTNuMw4_1PubKmz8ukcv-T4pgPCYIwjKI4SdIsv_0HoYrpt80YmHn0Yu5B5Fcf77AQxJYsEgNfA1XlvRQpnsUaU4G3IgzDuBCL03h0HpRqUYwvQGdEBheLeBOFVOw96saECM7vRkE4p0gLQ1ERiawIKU2qNs9zWmciDVYTkDsKSK0zMSR2p6jSV1IDIkkCLLLMk1pvEq45zBEQa7Te6Biwuj3F22AyrmXA8TGODqZqVhuMjo1WhHOwxa4g2GbcGCo7qhNkWmeZVxBsMwCMYQvarGu3y-4MBOT10XAqFuvLwRqRgLX1WCordu8PJSKFOZjhGE4loP4PYa7jdNnoRP0Xz-u6PBEJF0N618RfnvB413wBF2gp0D7Hjh8AAAAASUVORK5CYII.png"
+     },
+     "languages": [
+      "en"
+     ],
+     "regions": [
+      "US"
+     ]
+    },
+    "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CqUBL2dvdG8_dXJsPUNBRVNjQUhFSWtYWE5JNGdoVTlhc0MtVWs3RmFOSzR6YzRqNW15ZXJHY2dBTEZuMlBOZFFfUlZkWldKdGgyVTl2OXBhRjRTckU2bnhocDRhVXY1RkIzT2NJb3BVcEoteE80QVpsaUNoNHhVX2hiN3J0dlhfbEhxalZVU1VzMUVTa3BIQnl2YW4zYVdBT3pDZFdHMzJUQU41NkIwEgQaAggAGvoFEgIIABoAIgAqADIGCAMSAnVzOgBCBAgBEABKAFoAcgB6AIJA1AUIABAAGAAgACoKCgNob3cVqCqWPioJCgJ0bxUAAAAAKmsKA2dldBXCu7E-GgZhY2Nlc3MaB2FjaGlldmUaBmJlY29tZRoJY2FsY3VsYXRlGgdjb2xsZWN0GgdnZXR0aW5nGgJnbxoEaGF2ZRoEbWFrZRoGb2J0YWluGghvYnRhaW4gYRoHcmVjZWl2ZSoJCgJhbhUAAAAAKiIKAmFpFfHPo0AaF2FydGlmaWNpYWwgaW50ZWxsaWdlbmNlKgkKAnRvFQAAAAAqPgoFd3JpdGUV9HEOQBoFZHJhZnQaC2ZvciB3cml0aW5nGgRtYWtlGgZ3cml0ZXIaB3dyaXRpbmcaBXdyb3RlKggKAWEVAAAAACo6CgZzY3JpcHQVyLCwQBoKc2NyZWVucGxheRoJc2NyaXB0aW5nGgdzY3JpcHRzGgtpdjtwO3NjcmlwdDKlAS9nb3RvP3VybD1DQUVTY0FIRUlrWFhOSTRnaFU5YXNDLVVrN0ZhTks0emM0ajVteWVyR2NnQUxGbjJQTmRRX1JWZFpXSnRoMlU5djlwYUY0U3JFNm54aHA0YVV2NUZCM09jSW9wVXBKLXhPNEFabGlDaDR4VV9oYjdydHZYX2xIcWpWVVNVczFFU2twSEJ5dmFuM2FXQU96Q2RXRzMyVEFONTZCMDoiPGI-QUkgU2NyaXB0PC9iPiBHZW5lcmF0b3IgLSBDYW52YUKkAVRvIHVzZSBhbiBBSSB0byB3cml0ZSBhIHNjcmlwdCwgPGI-YWNjZXNzIG91ciBBSSBzY3JpcHQgZ2VuZXJhdG9yPC9iPiBhbmQgaW5wdXQgeW91ciBwcm9tcHQsIGxpa2Ug4oCcV3JpdGUgYSB0aHJlZS1taW51dGUgdmlkZW8gc2NyaXB0IGZvciBhIGJvb2sgcmV2aWV3IHBvZGNhc3Qu4oCdSgJhbkoCdG9KAWFSAmdvUgRoYXZlIgIQAUgAWABoAA",
+    "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CqUBL2dvdG8_dXJsPUNBRVNjQUhFSWtYWE5JNGdoVTlhc0MtVWs3RmFOSzR6YzRqNW15ZXJHY2dBTEZuMlBOZFFfUlZkWldKdGgyVTl2OXBhRjRTckU2bnhocDRhVXY1RkIzT2NJb3BVcEoteE80QVpsaUNoNHhVX2hiN3J0dlhfbEhxalZVU1VzMUVTa3BIQnl2YW4zYVdBT3pDZFdHMzJUQU41NkIwEgQaAggAGvoFEgIIABoAIgAqADIGCAMSAnVzOgBCBAgBEABKAFoAcgB6AIJA1AUIABAAGAAgACoKCgNob3cVqCqWPioJCgJ0bxUAAAAAKmsKA2dldBXCu7E-GgZhY2Nlc3MaB2FjaGlldmUaBmJlY29tZRoJY2FsY3VsYXRlGgdjb2xsZWN0GgdnZXR0aW5nGgJnbxoEaGF2ZRoEbWFrZRoGb2J0YWluGghvYnRhaW4gYRoHcmVjZWl2ZSoJCgJhbhUAAAAAKiIKAmFpFfHPo0AaF2FydGlmaWNpYWwgaW50ZWxsaWdlbmNlKgkKAnRvFQAAAAAqPgoFd3JpdGUV9HEOQBoFZHJhZnQaC2ZvciB3cml0aW5nGgRtYWtlGgZ3cml0ZXIaB3dyaXRpbmcaBXdyb3RlKggKAWEVAAAAACo6CgZzY3JpcHQVyLCwQBoKc2NyZWVucGxheRoJc2NyaXB0aW5nGgdzY3JpcHRzGgtpdjtwO3NjcmlwdDKlAS9nb3RvP3VybD1DQUVTY0FIRUlrWFhOSTRnaFU5YXNDLVVrN0ZhTks0emM0ajVteWVyR2NnQUxGbjJQTmRRX1JWZFpXSnRoMlU5djlwYUY0U3JFNm54aHA0YVV2NUZCM09jSW9wVXBKLXhPNEFabGlDaDR4VV9oYjdydHZYX2xIcWpWVVNVczFFU2twSEJ5dmFuM2FXQU96Q2RXRzMyVEFONTZCMDoiPGI-QUkgU2NyaXB0PC9iPiBHZW5lcmF0b3IgLSBDYW52YUKkAVRvIHVzZSBhbiBBSSB0byB3cml0ZSBhIHNjcmlwdCwgPGI-YWNjZXNzIG91ciBBSSBzY3JpcHQgZ2VuZXJhdG9yPC9iPiBhbmQgaW5wdXQgeW91ciBwcm9tcHQsIGxpa2Ug4oCcV3JpdGUgYSB0aHJlZS1taW51dGUgdmlkZW8gc2NyaXB0IGZvciBhIGJvb2sgcmV2aWV3IHBvZGNhc3Qu4oCdSgJhbkoCdG9KAWFSAmdvUgRoYXZlIgIQAUgAWABoAA",
+    "source": "Canva"
+   },
+   {
+    "position": 7,
+    "title": "AI Writer",
+    "link": "https://www.google.com/goto?url=CAESWwHEIkXXaDYoBjJs23sqIsTW4MlhMfl_iAORPNj3kJvv-kviA9M3hx-iiQr9Sbk8Sy3_9YMLrUj1049DOptA80PTvyOJdjOqAeSdTSq9ULogt_FvA1do3L_4woE",
+    "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=CAESWwHEIkXXbhiBzbkaBIOm27k4GYfAFrma-BMOHbMmAPg75fdU-OjHhSoZ0UiFiKqM8EJ4QYVvr6hpjqi73XHcdQvtR_BRtwCtlle-mnhhLKiUKE-qsKCTTTVCT6w&ved=2ahUKEwiult_LkZGYAxWwkIkEHXbWEsoQFnoECCUQAQ&uoh=1",
+    "displayed_link": "https://deepai.org › chat › writer",
+    "favicon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAclBMVEVHcEz9_f3-_v79_f3-_v79_f3-_v79_f3-_v79_f39_f3-_v7____9_f39_f38_Pz9_f0BBPn___8BAC0MBDj39_k7OVMAAA5ST2fS0drKyNOpp7fl5Oq-vMljYXfw7_Pc2-IvLExwbYQjHUaLiZ6YlqlXruIQAAAAEXRSTlMAXLHShQxkOt7vvecDE74U0FtfbNoAAAFHSURBVCiRfVPZkoMgEESjgkncpEBuAY_k_39xuWQ1tZWuwodpaLqHEYCMFjZX1Pfo2sAWnDF0T1zw7B5HDtb4hBoW6l4h_AFU3TNZ3VKFSmOUc8rMGN-qrJnPGcuWhQnBFvZyGEXlR7qPvkdCSFj-w4XD9eDJLp3TnIwZZNSSYtz5fCkDXQrn2SmULi2A2cwYSBJVR8JoqEHQZFKE-9i6ii2wOtQa8JOTKU9pOblZrX6bDaUfsOc33Mos8iJEhFsR6PeKjS6w0y-6chY29jtZMAtONMmkl_UNc4WcLCHblmW9Icm4-TvJgttsyEeZ7aYKqWPeHMU3gc6SFlVxbEJ7Sa915HgUerZ749VqKJ7esT08iobGgyE9mVy4R-jtktzVj8NjU20FY8y-UywEz2OCJ6XmbG0fk-8D9nU0wyCdh3r4mPn_fodf72EwYML5O6IAAAAASUVORK5CYII.png",
+    "snippet": "With unparalleled creativity and intelligence, this powerful tool will help you craft scripts that are not only compelling but also meaningful.",
+    "snippet_highlighted_words": [
+     "scripts"
+    ],
+    "about_this_result": {
+     "source": {
+      "description": "With unparalleled creativity and intelligence, this powerful tool will help you craft scripts that are not only compelling but also meaningful.",
+      "source_info_link": "https://www.google.com/goto?url=CAESWwHEIkXXaDYoBjJs23sqIsTW4MlhMfl_iAORPNj3kJvv-kviA9M3hx-iiQr9Sbk8Sy3_9YMLrUj1049DOptA80PTvyOJdjOqAeSdTSq9ULogt_FvA1do3L_4woE",
+      "icon": "https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAclBMVEVHcEz9_f3-_v79_f3-_v79_f3-_v79_f3-_v79_f39_f3-_v7____9_f39_f38_Pz9_f0BBPn___8BAC0MBDj39_k7OVMAAA5ST2fS0drKyNOpp7fl5Oq-vMljYXfw7_Pc2-IvLExwbYQjHUaLiZ6YlqlXruIQAAAAEXRSTlMAXLHShQxkOt7vvecDE74U0FtfbNoAAAFHSURBVCiRfVPZkoMgEESjgkncpEBuAY_k_39xuWQ1tZWuwodpaLqHEYCMFjZX1Pfo2sAWnDF0T1zw7B5HDtb4hBoW6l4h_AFU3TNZ3VKFSmOUc8rMGN-qrJnPGcuWhQnBFvZyGEXlR7qPvkdCSFj-w4XD9eDJLp3TnIwZZNSSYtz5fCkDXQrn2SmULi2A2cwYSBJVR8JoqEHQZFKE-9i6ii2wOtQa8JOTKU9pOblZrX6bDaUfsOc33Mos8iJEhFsR6PeKjS6w0y-6chY29jtZMAtONMmkl_UNc4WcLCHblmW9Icm4-TvJgttsyEeZ7aYKqWPeHMU3gc6SFlVxbEJ7Sa915HgUerZ749VqKJ7esT08iobGgyE9mVy4R-jtktzVj8NjU20FY8y-UywEz2OCJ6XmbG0fk-8D9nU0wyCdh3r4mPn_fodf72EwYML5O6IAAAAASUVORK5CYII.png"
+     },
+     "languages": [
+      "en"
+     ],
+     "regions": [
+      "US"
+     ]
+    },
+    "about_page_link": "https://www.google.com/search/about-this-result?origin=www.google.com&req=CokBL2dvdG8_dXJsPUNBRVNXd0hFSWtYWGFEWW9CakpzMjNzcUlzVFc0TWxoTWZsX2lBT1JQTmoza0p2di1rdmlBOU0zaHgtaWlRcjlTYms4U3kzXzlZTUxyVWoxMDQ5RE9wdEE4MFBUdnlPSmRqT3FBZVNkVFNxOVVMb2d0X0Z2QTFkbzNMXzR3b0USBBoCCAAaxwUSAggBGgAiACoAMgYIAxICdXM6AEIECAEQAEoAWgByAHoAgkChBQgAEAAYACAAKgoKA2hvdxUAAAAAKgkKAnRvFQAAAAAqawoDZ2V0FQAAAAAaBmFjY2VzcxoHYWNoaWV2ZRoGYmVjb21lGgljYWxjdWxhdGUaB2NvbGxlY3QaB2dldHRpbmcaAmdvGgRoYXZlGgRtYWtlGgZvYnRhaW4aCG9idGFpbiBhGgdyZWNlaXZlKgkKAmFuFQAAAAAqIgoCYWkVcEq2QBoXYXJ0aWZpY2lhbCBpbnRlbGxpZ2VuY2UqCQoCdG8VAAAAACo-CgV3cml0ZRUAAAAAGgVkcmFmdBoLZm9yIHdyaXRpbmcaBG1ha2UaBndyaXRlchoHd3JpdGluZxoFd3JvdGUqCAoBYRUAAAAAKjoKBnNjcmlwdBUAAAAAGgpzY3JlZW5wbGF5GglzY3JpcHRpbmcaB3NjcmlwdHMaC2l2O3A7c2NyaXB0MokBL2dvdG8_dXJsPUNBRVNXd0hFSWtYWGFEWW9CakpzMjNzcUlzVFc0TWxoTWZsX2lBT1JQTmoza0p2di1rdmlBOU0zaHgtaWlRcjlTYms4U3kzXzlZTUxyVWoxMDQ5RE9wdEE4MFBUdnlPSmRqT3FBZVNkVFNxOVVMb2d0X0Z2QTFkbzNMXzR3b0U6GTxiPkFJIFdyaXRlcjwvYj4gLSBEZWVwQUlClgFXaXRoIHVucGFyYWxsZWxlZCBjcmVhdGl2aXR5IGFuZCBpbnRlbGxpZ2VuY2UsIHRoaXMgcG93ZXJmdWwgdG9vbCB3aWxsIGhlbHAgeW91IGNyYWZ0IDxiPnNjcmlwdHM8L2I-IHRoYXQgYXJlIG5vdCBvbmx5IGNvbXBlbGxpbmcgYnV0IGFsc28gbWVhbmluZ2Z1bC5KAmFuSgJ0b0oBYVICZ29SBGhhdmUiAhABSABYAGgA",
+    "about_page_serpapi_link": "https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&req_token=CokBL2dvdG8_dXJsPUNBRVNXd0hFSWtYWGFEWW9CakpzMjNzcUlzVFc0TWxoTWZsX2lBT1JQTmoza0p2di1rdmlBOU0zaHgtaWlRcjlTYms4U3kzXzlZTUxyVWoxMDQ5RE9wdEE4MFBUdnlPSmRqT3FBZVNkVFNxOVVMb2d0X0Z2QTFkbzNMXzR3b0USBBoCCAAaxwUSAggBGgAiACoAMgYIAxICdXM6AEIECAEQAEoAWgByAHoAgkChBQgAEAAYACAAKgoKA2hvdxUAAAAAKgkKAnRvFQAAAAAqawoDZ2V0FQAAAAAaBmFjY2VzcxoHYWNoaWV2ZRoGYmVjb21lGgljYWxjdWxhdGUaB2NvbGxlY3QaB2dldHRpbmcaAmdvGgRoYXZlGgRtYWtlGgZvYnRhaW4aCG9idGFpbiBhGgdyZWNlaXZlKgkKAmFuFQAAAAAqIgoCYWkVcEq2QBoXYXJ0aWZpY2lhbCBpbnRlbGxpZ2VuY2UqCQoCdG8VAAAAACo-CgV3cml0ZRUAAAAAGgVkcmFmdBoLZm9yIHdyaXRpbmcaBG1ha2UaBndyaXRlchoHd3JpdGluZxoFd3JvdGUqCAoBYRUAAAAAKjoKBnNjcmlwdBUAAAAAGgpzY3JlZW5wbGF5GglzY3JpcHRpbmcaB3NjcmlwdHMaC2l2O3A7c2NyaXB0MokBL2dvdG8_dXJsPUNBRVNXd0hFSWtYWGFEWW9CakpzMjNzcUlzVFc0TWxoTWZsX2lBT1JQTmoza0p2di1rdmlBOU0zaHgtaWlRcjlTYms4U3kzXzlZTUxyVWoxMDQ5RE9wdEE4MFBUdnlPSmRqT3FBZVNkVFNxOVVMb2d0X0Z2QTFkbzNMXzR3b0U6GTxiPkFJIFdyaXRlcjwvYj4gLSBEZWVwQUlClgFXaXRoIHVucGFyYWxsZWxlZCBjcmVhdGl2aXR5IGFuZCBpbnRlbGxpZ2VuY2UsIHRoaXMgcG93ZXJmdWwgdG9vbCB3aWxsIGhlbHAgeW91IGNyYWZ0IDxiPnNjcmlwdHM8L2I-IHRoYXQgYXJlIG5vdCBvbmx5IGNvbXBlbGxpbmcgYnV0IGFsc28gbWVhbmluZ2Z1bC5KAmFuSgJ0b0oBYVICZ29SBGhhdmUiAhABSABYAGgA",
+    "source": "DeepAI",
+    "read_more_link": "https://www.google.com/goto?url=CAESygEBxCJF1xqs1nySGgFLmjNEBwFqWxtNEWiGlz9-YeSyPKenmiWGRDjBZbKPGTdPLKsGPyVSP5fOin16TbSuq8Yx7f1ioB5C0Xy2QbtezvuoRYxbDPeelh8Qcuj4mh3H5YfXAe0aNKAI-W22W1sOOZ_ZQkc9udWN8z-OtOF10jCEkbvpiHYQAUs9W6GpYJxJVEH8gouAmk60gDg8LyRL6b2TuilaIsKWNAk02qKJCmjyhhvws1SPRHVe7FPAcAl1rfiNnggNXlaJcewM&gsessionid=DiyXPambZi6_7STxtH-WxjHT8TFA6oNsXFya56MZnafdZ3RwlxTKDg"
+   }
+  ],
+  "related_searches": [
+   {
+    "block_position": 1,
+    "query": "How to get an ai to write a script reddit",
+    "link": "https://www.google.com/search?sca_esv=ed9548b45829def7&hl=en&gl=us&sxsrf=AKL5yDhleERsdtspu9VuynAN_J5sCqriww:1794991814337&q=How+to+get+an+ai+to+write+a+script+reddit&sa=X&ved=2ahUKEwiult_LkZGYAxWwkIkEHXbWEsoQ1QJ6BAg9EAE",
+    "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=United+States&q=How+to+get+an+ai+to+write+a+script+reddit"
+   },
+   {
+    "block_position": 1,
+    "query": "How to get an ai to write a script for free",
+    "link": "https://www.google.com/search?sca_esv=ed9548b45829def7&hl=en&gl=us&sxsrf=AKL5yDhleERsdtspu9VuynAN_J5sCqriww:1794991814337&q=How+to+get+an+ai+to+write+a+script+for+free&sa=X&ved=2ahUKEwiult_LkZGYAxWwkIkEHXbWEsoQ1QJ6BAhLEAE",
+    "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=United+States&q=How+to+get+an+ai+to+write+a+script+for+free"
+   },
+   {
+    "block_position": 1,
+    "query": "How to get an ai to write a script online",
+    "link": "https://www.google.com/search?sca_esv=ed9548b45829def7&hl=en&gl=us&sxsrf=AKL5yDhleERsdtspu9VuynAN_J5sCqriww:1794991814337&q=How+to+get+an+ai+to+write+a+script+online&sa=X&ved=2ahUKEwiult_LkZGYAxWwkIkEHXbWEsoQ1QJ6BAhKEAE",
+    "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=United+States&q=How+to+get+an+ai+to+write+a+script+online"
+   },
+   {
+    "block_position": 1,
+    "query": "Script writing AI free",
+    "link": "https://www.google.com/search?sca_esv=ed9548b45829def7&hl=en&gl=us&sxsrf=AKL5yDhleERsdtspu9VuynAN_J5sCqriww:1794991814337&q=Script+writing+AI+free&sa=X&ved=2ahUKEwiult_LkZGYAxWwkIkEHXbWEsoQ1QJ6BAhJEAE",
+    "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=United+States&q=Script+writing+AI+free"
+   },
+   {
+    "block_position": 1,
+    "query": "AI script generator",
+    "link": "https://www.google.com/search?sca_esv=ed9548b45829def7&hl=en&gl=us&sxsrf=AKL5yDhleERsdtspu9VuynAN_J5sCqriww:1794991814337&q=AI+script+generator&sa=X&ved=2ahUKEwiult_LkZGYAxWwkIkEHXbWEsoQ1QJ6BAhHEAE",
+    "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=United+States&q=AI+script+generator"
+   },
+   {
+    "block_position": 1,
+    "query": "AI script generator online free",
+    "link": "https://www.google.com/search?sca_esv=ed9548b45829def7&hl=en&gl=us&sxsrf=AKL5yDhleERsdtspu9VuynAN_J5sCqriww:1794991814337&q=AI+script+generator+online+free&sa=X&ved=2ahUKEwiult_LkZGYAxWwkIkEHXbWEsoQ1QJ6BAhEEAE",
+    "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=United+States&q=AI+script+generator+online+free"
+   },
+   {
+    "block_position": 1,
+    "query": "AI drama script generator",
+    "link": "https://www.google.com/search?sca_esv=ed9548b45829def7&hl=en&gl=us&sxsrf=AKL5yDhleERsdtspu9VuynAN_J5sCqriww:1794991814337&q=AI+drama+script+generator&sa=X&ved=2ahUKEwiult_LkZGYAxWwkIkEHXbWEsoQ1QJ6BAhCEAE",
+    "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=United+States&q=AI+drama+script+generator"
+   },
+   {
+    "block_position": 1,
+    "query": "AI game script generator",
+    "link": "https://www.google.com/search?sca_esv=ed9548b45829def7&hl=en&gl=us&sxsrf=AKL5yDhleERsdtspu9VuynAN_J5sCqriww:1794991814337&q=AI+game+script+generator&sa=X&ved=2ahUKEwiult_LkZGYAxWwkIkEHXbWEsoQ1QJ6BAg_EAE",
+    "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=United+States&q=AI+game+script+generator"
+   }
+  ],
+  "discussions_and_forums": [
+   {
+    "title": "What AI do you guys use to help with Script writing?",
+    "link": "https://www.google.com/goto?url=CAESpAEBxCJF174Hvsp9IrgNpO6Tf7hk7cz78hyO6u6xLoS5GA47LfhTyKTnbUG-CG-cypIljng6-_TQrS408v2j_zdBtO5h2Met3_QaUQ3Env0X30_UmHLcbZosKKtCSK2k8Xy-ooiouh9qa7znM8ivdjb0d7yRMH_PkgbUEoiafarLleIFsGmsoNcEy1wuxVEdCPV6UFNdNb8MIqYKS3B9Id_2kJdbyA&gsessionid=DiyXPambZi6_7STxtH-WxjHT8TFA6oNsXFya56MZnafdZ3RwlxTKDg",
+    "date": "9 months ago",
+    "extensions": [
+     "r/PartneredYoutube",
+     "20+ comments"
+    ],
+    "source": "Reddit",
+    "answers": [
+     {
+      "link": "https://www.google.com/goto?url=CAESpAEBxCJF174Hvsp9IrgNpO6Tf7hk7cz78hyO6u6xLoS5GA47LfhTyKTnbUG-CG-cypIljng6-_TQrS408v2j_zdBtO5h2Met3_QaUQ3Env0X30_UmHLcbZosKKtCSK2k8Xy-ooiouh9qa7znM8ivdjb0d7yRMH_PkgbUEoiafarLleIFsGmsoNcEy1wuxVEdCPV6UFNdNb8MIqYKS3B9Id_2kJdbyA&gsessionid=DiyXPambZi6_7STxtH-WxjHT8TFA6oNsXFya56MZnafdZ3RwlxTKDg"
+     }
+    ]
+   },
+   {
+    "title": "What AI tools do you use for script writing assistance?",
+    "link": "https://www.google.com/goto?url=CAESjQEBxCJF16JUQ-_N6jku0NBJ14KzIeiS_HvXELuTIS9dN1vlaP42JMIFo5twK6mkYpMvFhubjFpfUr4Mz7kRY9wVnle1XgPnkCinzhSKM4_wsGyBmDq_BgFds8OKifm5TFUdQWyAPiI8eY4mjFvjTzduhO6ukZ-h_1MY6ghXYdxfkWpGZM1_U7j2jvJYDl4&gsessionid=DiyXPambZi6_7STxtH-WxjHT8TFA6oNsXFya56MZnafdZ3RwlxTKDg",
+    "date": "2 years ago",
+    "extensions": [
+     "Detroit Writers Collective",
+     "1 comment"
+    ],
+    "source": "Facebook",
+    "answers": [
+     {
+      "link": "https://www.google.com/goto?url=CAESjQEBxCJF16JUQ-_N6jku0NBJ14KzIeiS_HvXELuTIS9dN1vlaP42JMIFo5twK6mkYpMvFhubjFpfUr4Mz7kRY9wVnle1XgPnkCinzhSKM4_wsGyBmDq_BgFds8OKifm5TFUdQWyAPiI8eY4mjFvjTzduhO6ukZ-h_1MY6ghXYdxfkWpGZM1_U7j2jvJYDl4&gsessionid=DiyXPambZi6_7STxtH-WxjHT8TFA6oNsXFya56MZnafdZ3RwlxTKDg"
+     }
+    ]
+   },
+   {
+    "title": "What is the process for writing an AI script?",
+    "link": "https://www.google.com/goto?url=CAESfwHEIkXXN-QSZa1IreUtxByPhNBqVku0Rafu0NmgJQNqlVKFuEGcbcAF9e9m0AiKxRSYA8Oc0xecm23yQy971-VlO8vnPWz1XEzP_pFbtL_2tbHUgv-ji6N1BvRb8Qdbiayye7AjQW08kq3cIlzddCTWixHm35KvvxejD2Pp7rM&gsessionid=DiyXPambZi6_7STxtH-WxjHT8TFA6oNsXFya56MZnafdZ3RwlxTKDg",
+    "date": "2 years ago",
+    "extensions": [
+     "30+ answers"
+    ],
+    "source": "Quora",
+    "answers": [
+     {
+      "link": "https://www.google.com/goto?url=CAESkAEBxCJF1-sAk93RAjdbBcPAL3bdIYyDMEQP8SE80FXG8Z_XShe5H294iRLzzvXwCbNYI0-9hxdCKCv8sibnV6rivl3TYWQzKnh6zlXyAkyvoltTStxlp4cQqzCY1QRkiiB0HibXty5u65zrELAXTFhl7f5wvEKmKm7qOBs0cYbtK-GuEDARd5x0uAhKsf3vdxc&gsessionid=DiyXPambZi6_7STxtH-WxjHT8TFA6oNsXFya56MZnafdZ3RwlxTKDg",
+      "extensions": [
+       "Top answer",
+       "4 votes",
+       "8 years ago"
+      ]
+     },
+     {
+      "link": "https://www.google.com/goto?url=CAESmAEBxCJF16N9Wvxt6hmK9KtZlK2t4MOj-fY5dQ0yiEJ4JFP5t1sa6PE6cWSdIjI-ep4HVV4mq8CxRAre_6auY_V8ydwWXPPjodLIO28t0YeQTAaHT26U6CUfNEmwqctFnK4elZ8qMyYgnTbua1dCpbbONhtLD6VcgZo_l8MibO6yuJ3jYtMg6rIx7dtzkFCBdsfHLnpoeQb1Nw&gsessionid=DiyXPambZi6_7STxtH-WxjHT8TFA6oNsXFya56MZnafdZ3RwlxTKDg",
+      "extensions": [
+       "2 years ago"
+      ]
+     }
+    ]
+   }
+  ],
+  "pagination": {
+   "current": 1,
+   "next": "https://www.google.com/search?q=how+to+get+an+ai+to+write+a+script&sca_esv=ed9548b45829def7&hl=en&gl=us&sxsrf=AKL5yDhleERsdtspu9VuynAN_J5sCqriww:1794991814337&ei=xmb9aq6bFLChptQP9qzL0Aw&start=10&sa=N&sstk=AYl2yk8XCZE2bWzuB8wi7IDatMesJ53p6PwY0ToKEpFWIfi_dL9AX1-mxUco--J2IvNju0fHTx0zALt_80_Bwa25kV7pJj6FtMdOZA&ved=2ahUKEwiult_LkZGYAxWwkIkEHXbWEsoQ8NMDegQITBAU",
+   "other_pages": {
+    "2": "https://www.google.com/search?q=how+to+get+an+ai+to+write+a+script&sca_esv=ed9548b45829def7&hl=en&gl=us&sxsrf=AKL5yDhleERsdtspu9VuynAN_J5sCqriww:1794991814337&ei=xmb9aq6bFLChptQP9qzL0Aw&start=10&sa=N&sstk=AYl2yk8XCZE2bWzuB8wi7IDatMesJ53p6PwY0ToKEpFWIfi_dL9AX1-mxUco--J2IvNju0fHTx0zALt_80_Bwa25kV7pJj6FtMdOZA&ved=2ahUKEwiult_LkZGYAxWwkIkEHXbWEsoQ8tMDegQITBAE",
+    "3": "https://www.google.com/search?q=how+to+get+an+ai+to+write+a+script&sca_esv=ed9548b45829def7&hl=en&gl=us&sxsrf=AKL5yDhleERsdtspu9VuynAN_J5sCqriww:1794991814337&ei=xmb9aq6bFLChptQP9qzL0Aw&start=20&sa=N&sstk=AYl2yk8XCZE2bWzuB8wi7IDatMesJ53p6PwY0ToKEpFWIfi_dL9AX1-mxUco--J2IvNju0fHTx0zALt_80_Bwa25kV7pJj6FtMdOZA&ved=2ahUKEwiult_LkZGYAxWwkIkEHXbWEsoQ8tMDegQITBAG",
+    "4": "https://www.google.com/search?q=how+to+get+an+ai+to+write+a+script&sca_esv=ed9548b45829def7&hl=en&gl=us&sxsrf=AKL5yDhleERsdtspu9VuynAN_J5sCqriww:1794991814337&ei=xmb9aq6bFLChptQP9qzL0Aw&start=30&sa=N&sstk=AYl2yk8XCZE2bWzuB8wi7IDatMesJ53p6PwY0ToKEpFWIfi_dL9AX1-mxUco--J2IvNju0fHTx0zALt_80_Bwa25kV7pJj6FtMdOZA&ved=2ahUKEwiult_LkZGYAxWwkIkEHXbWEsoQ8tMDegQITBAI",
+    "5": "https://www.google.com/search?q=how+to+get+an+ai+to+write+a+script&sca_esv=ed9548b45829def7&hl=en&gl=us&sxsrf=AKL5yDhleERsdtspu9VuynAN_J5sCqriww:1794991814337&ei=xmb9aq6bFLChptQP9qzL0Aw&start=40&sa=N&sstk=AYl2yk8XCZE2bWzuB8wi7IDatMesJ53p6PwY0ToKEpFWIfi_dL9AX1-mxUco--J2IvNju0fHTx0zALt_80_Bwa25kV7pJj6FtMdOZA&ved=2ahUKEwiult_LkZGYAxWwkIkEHXbWEsoQ8tMDegQITBAK",
+    "6": "https://www.google.com/search?q=how+to+get+an+ai+to+write+a+script&sca_esv=ed9548b45829def7&hl=en&gl=us&sxsrf=AKL5yDhleERsdtspu9VuynAN_J5sCqriww:1794991814337&ei=xmb9aq6bFLChptQP9qzL0Aw&start=50&sa=N&sstk=AYl2yk8XCZE2bWzuB8wi7IDatMesJ53p6PwY0ToKEpFWIfi_dL9AX1-mxUco--J2IvNju0fHTx0zALt_80_Bwa25kV7pJj6FtMdOZA&ved=2ahUKEwiult_LkZGYAxWwkIkEHXbWEsoQ8tMDegQITBAM",
+    "7": "https://www.google.com/search?q=how+to+get+an+ai+to+write+a+script&sca_esv=ed9548b45829def7&hl=en&gl=us&sxsrf=AKL5yDhleERsdtspu9VuynAN_J5sCqriww:1794991814337&ei=xmb9aq6bFLChptQP9qzL0Aw&start=60&sa=N&sstk=AYl2yk8XCZE2bWzuB8wi7IDatMesJ53p6PwY0ToKEpFWIfi_dL9AX1-mxUco--J2IvNju0fHTx0zALt_80_Bwa25kV7pJj6FtMdOZA&ved=2ahUKEwiult_LkZGYAxWwkIkEHXbWEsoQ8tMDegQITBAO",
+    "8": "https://www.google.com/search?q=how+to+get+an+ai+to+write+a+script&sca_esv=ed9548b45829def7&hl=en&gl=us&sxsrf=AKL5yDhleERsdtspu9VuynAN_J5sCqriww:1794991814337&ei=xmb9aq6bFLChptQP9qzL0Aw&start=70&sa=N&sstk=AYl2yk8XCZE2bWzuB8wi7IDatMesJ53p6PwY0ToKEpFWIfi_dL9AX1-mxUco--J2IvNju0fHTx0zALt_80_Bwa25kV7pJj6FtMdOZA&ved=2ahUKEwiult_LkZGYAxWwkIkEHXbWEsoQ8tMDegQITBAQ",
+    "9": "https://www.google.com/search?q=how+to+get+an+ai+to+write+a+script&sca_esv=ed9548b45829def7&hl=en&gl=us&sxsrf=AKL5yDhleERsdtspu9VuynAN_J5sCqriww:1794991814337&ei=xmb9aq6bFLChptQP9qzL0Aw&start=80&sa=N&sstk=AYl2yk8XCZE2bWzuB8wi7IDatMesJ53p6PwY0ToKEpFWIfi_dL9AX1-mxUco--J2IvNju0fHTx0zALt_80_Bwa25kV7pJj6FtMdOZA&ved=2ahUKEwiult_LkZGYAxWwkIkEHXbWEsoQ8tMDegQITBAS"
+   }
+  },
+  "serpapi_pagination": {
+   "current": 1,
+   "next_link": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=United+States&q=how+to+get+an+ai+to+write+a+script&start=10",
+   "next": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=United+States&q=how+to+get+an+ai+to+write+a+script&start=10",
+   "other_pages": {
+    "2": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=United+States&q=how+to+get+an+ai+to+write+a+script&start=10",
+    "3": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=United+States&q=how+to+get+an+ai+to+write+a+script&start=20",
+    "4": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=United+States&q=how+to+get+an+ai+to+write+a+script&start=30",
+    "5": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=United+States&q=how+to+get+an+ai+to+write+a+script&start=40",
+    "6": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=United+States&q=how+to+get+an+ai+to+write+a+script&start=50",
+    "7": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=United+States&q=how+to+get+an+ai+to+write+a+script&start=60",
+    "8": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=United+States&q=how+to+get+an+ai+to+write+a+script&start=70",
+    "9": "https://serpapi.com/search.json?device=desktop&engine=google&gl=us&google_domain=google.com&hl=en&location=United+States&q=how+to+get+an+ai+to+write+a+script&start=80"
+   }
+  }
+ }
+}

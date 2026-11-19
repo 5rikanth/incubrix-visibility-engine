@@ -1,0 +1,241 @@
+{
+ "meta": {
+  "run_id": "day2",
+  "question_id": "q024",
+  "engine": "claude",
+  "market": "us",
+  "question": "How to put an AI voice over a video on YouTube?",
+  "checked_at": "2026-11-19T02:44:16+00:00",
+  "prompt": "How to put an AI voice over a video on YouTube?",
+  "location_setting": "user_location.country=US, tool_choice=any (search required)",
+  "model": "claude-haiku-5-5"
+ },
+ "normalised": {
+  "location_setting": "user_location.country=US, tool_choice=any (search required)",
+  "model": "claude-haiku-5-5",
+  "answer_text": "YouTube has no built-in voiceover tool, so you create the AI narration elsewhere and then combine it with your video before uploading. YouTube currently does not feature a built-in voiceover tool.\n\nThere are two main ways to do it:\n\n**Option 1: Use an online editor (easiest)**\n1. Upload your video to a browser-based tool such as VEED, Flixier, or Murf. VEED's workflow starts with uploading your video to its editor.\n2. Pick an AI voice, preview it, and add it to the timeline. Some tools also let you keep the original audio and translate it into another language.\n3. Export the video, or in Flixier's case, fine-tune it and share it straight to YouTube.\n4. Upload the exported file to YouTube as usual.\n\n**Option 2: Generate the audio, then edit it yourself**\n1. Write your script. Short sentences and deliberate punctuation help the voice sound natural. Splitting the script by scene makes timing easier.\n2. Generate the narration with a text-to-speech tool. Many let you download an MP3, such as AnySpeech and VocalLab.\n3. Import the audio into your editor (Premiere, DaVinci Resolve, CapCut, etc.) and line it up with the video on the timeline.\n4. Optionally add background music at a lower volume so it sits under the voice.\n5. Export the video (MP4 with AAC audio is a common choice) and upload it to YouTube.\n\nTip: If the narration is longer or shorter than the footage, you can generate it in chunks, one per scene, and place each clip where it belongs, rather than trying to fit one long track.",
+  "citations": [
+   {
+    "url": "https://www.veed.io/tools/voice-dubber/youtube-voice-over",
+    "title": "YouTube Voice Over - Convert Text to Voice - VEED.IO",
+    "domain": "veed.io"
+   }
+  ],
+  "sources_consulted": [
+   {
+    "url": "https://www.veed.io/tools/voice-dubber/youtube-voice-over",
+    "title": "YouTube Voice Over - Convert Text to Voice - VEED.IO",
+    "domain": "veed.io"
+   },
+   {
+    "url": "https://murf.ai/voiceover/youtube-videos",
+    "title": "Voice Over Youtube Video - Quick and Easy Way to Create Voiceovers",
+    "domain": "murf.ai"
+   },
+   {
+    "url": "https://async.com/tools/youtube-video-voiceover",
+    "title": "Create AI Voiceovers for YouTube with Async",
+    "domain": "async.com"
+   },
+   {
+    "url": "https://creatify.ai/blog/how-to-use-ai-voice-for-youtube-videos",
+    "title": "How To Use AI Voice for YouTube Videos: A Complete Guide",
+    "domain": "creatify.ai"
+   },
+   {
+    "url": "https://flixier.com/tools/voice-over-maker/youtube-voice-over",
+    "title": "YouTube Voice Over Generator",
+    "domain": "flixier.com"
+   },
+   {
+    "url": "https://anyspeech.io/youtube-voiceover-generator",
+    "title": "YouTube Voiceover Generator - AI Voice for YouTube Videos",
+    "domain": "anyspeech.io"
+   },
+   {
+    "url": "https://www.vocallab.ai/ai-tools/add-ai-narration-to-youtube-videos",
+    "title": "Add AI Narration to YouTube Videos — Free Voiceover",
+    "domain": "vocallab.ai"
+   },
+   {
+    "url": "https://charavox.com/voices/en/learn/how-to-add-voiceover-to-youtube-videos",
+    "title": "How to Add AI Voiceover to YouTube Videos: Complete.",
+    "domain": "charavox.com"
+   },
+   {
+    "url": "https://www.vidnoz.com/ai-solutions/how-to-use-ai-voice-for-youtube-videos.html",
+    "title": "How To Use AI Voice for YouTube Videos [100% Free]",
+    "domain": "vidnoz.com"
+   }
+  ],
+  "web_search_used": true
+ },
+ "score": {
+  "mentioned": false,
+  "cited": false,
+  "google_position": null,
+  "first_mention_rank": null,
+  "competitors": [
+   "Adobe Premiere",
+   "CapCut",
+   "DaVinci Resolve",
+   "VEED"
+  ],
+  "competitors_in_order": [
+   "VEED",
+   "Adobe Premiere",
+   "DaVinci Resolve",
+   "CapCut"
+  ],
+  "competitor_domains": [
+   "VEED"
+  ],
+  "cited_domains": [
+   "veed.io"
+  ],
+  "answer_box_present": false,
+  "answer_box_domain": null,
+  "aio_present": false,
+  "aio_source_domains": [],
+  "score": 0
+ },
+ "response": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011ChBX3iBtj8hNd7K3UcGc9",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "server_tool_use",
+    "id": "srvtoolu_01KTc2kPMmPMNVPsG6VFEkKY",
+    "name": "web_search",
+    "input": {
+     "query": "add AI voiceover to YouTube video"
+    }
+   },
+   {
+    "type": "web_search_tool_result",
+    "tool_use_id": "srvtoolu_01KTc2kPMmPMNVPsG6VFEkKY",
+    "content": [
+     {
+      "type": "web_search_result",
+      "title": "YouTube Voice Over - Convert Text to Voice - VEED.IO",
+      "url": "https://www.veed.io/tools/voice-dubber/youtube-voice-over",
+      "encrypted_content": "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",
+      "page_age": "485 days ago"
+     },
+     {
+      "type": "web_search_result",
+      "title": "Voice Over Youtube Video - Quick and Easy Way to Create Voiceovers",
+      "url": "https://murf.ai/voiceover/youtube-videos",
+      "encrypted_content": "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",
+      "page_age": null
+     },
+     {
+      "type": "web_search_result",
+      "title": "Create AI Voiceovers for YouTube with Async",
+      "url": "https://async.com/tools/youtube-video-voiceover",
+      "encrypted_content": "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",
+      "page_age": null
+     },
+     {
+      "type": "web_search_result",
+      "title": "How To Use AI Voice for YouTube Videos: A Complete Guide",
+      "url": "https://creatify.ai/blog/how-to-use-ai-voice-for-youtube-videos",
+      "encrypted_content": "EuINCioIFhgCIiRiMjZiZmU3NS1iZTU5LTQxZDctYTE0Yi1lNDNhMzAwNWM2MTkSDBXnGw4Owh1TrPSNlxoM5PXoLnlJiSLJYKvbIjAulNnxTu3cpc9N+4qOAdMsb3O0JuEvroKoA196OSrZtQUYvL1YF1CTed32wxCNQWYq5QwnXA70MTQGHdSOgOZdxiJqPbD37jF/DoppksRUqvW7x8P7j/KEd/6OGY+wr96KDN2NOxBmwOPnSbtmJF0im/2Ogjh0yxw5tHHOkVfiGA1XNz5rIB8jLdhyek8Q7OVw2sEN1WO9qV3GNSF276ozrAJACnZ3n4IG9bUgNmy6Hlij5ZPjlWEHn848WGf/OWq+Y9aFbDienwNnbnS32t09yyrKbUyy1A+HQF/pQXQlwkXiVQ1k2qBhLDgLlx6wLDpnW6qHZaDSk6Ajs61HHHmOSR64ulZXVvDfhZ2qH5TS7NaZIS6hhZ9/V1lw+W78/e9CwBgkvySJ+uuaMWpjL/BntAIwJUdVG2Sv8eCb1QQZVKm0REqPMOp7GxzbsY0DKGJWKZeuFdv5FcHTbuqUXGx/GExQ9NxLWB8PjzcEG5Lje3CF96qde54ipxjrpIoB/Koi3RzRtjxd+mdwan9Sm/7Gv0Mb+H8b2yjdpQyojvDjLAiRwEUuQWjbdzGFUf0HrSzCOnUSYHRwHFNVrjnml20bUs2BK+sf1upt6BjFNTm0qwvnB4okgp3dHvXa/BeWjJiylz6kVVLPRKmV0rvB/zUuJrC8hmRAoTjldyQAWprNZAlthKgSWEtLsLiTKj+O/94xst4X736fEE93jf6DTJFD3j2kUXiy1w0GBrHpQDXCvlyz26Pcdtj7GGj3a96ppGT1VFJkCFFOEl3rP3GFiJZtzSK2WmWOrTNHHRW0H2emP0gUmKgPCuq4MOV95O3/ivCPXsGQHAlOa/SER1z/4bBDzTDfmrlpJQv/3kUpOim2vKUE+xRsN4MzcyQyNrwVkFKgeggY8CCGjgnow+Du3l4sY8ErFlDOiohDUdgQAf3hjXSPHzeE/rIioeDvfOVJjU1S6XWsIMROpPoZsmopfcLfal+Iu7FruR75YfC49lPybMOtrfSoxGtA6KxSQYqlKP3N+guwyQ2BgZ678/AZlTtQI8Ygi+4EyM16RRdsCEZP903VOOSnsOLH4/jk4yE6vC2qXyp6bNdn0MtLrfpvWxYPBKkDW/G3+MHCJLw6aF7qPxlhqJUs1Z3WTb34CfGiYhXQ3qtUJupAy2OoKxvV9VbaiatVAoGmnFyRMhRGErZojGzCwCt8OWj7msrMzcZ0ek4G0WydxD8enDZww3VzEusA/HKPIAaxpvQZOKHbMnW12bvapPHBgS/Eoho4PqyXsw4lvXnG9lwZ9lLfgdFstPmhVO9mEpjhBpzQHRbrkuHyC3uvvVcZZo/bMGJRNMyvOd+D+0c4SC2myAv52WoAaP97comzUT8dBY0sk40PhSjCYQAKy0/pO2uOz3ZZILY8168jZBdd5eKOszn+/RM18xBh6Y257wFGcTU9zKuMylbmLsJOd5RjlWj0CTmx0FzFOOUFqJCdkYktw8/soib7GfVIFe+15RFrfD8qMDYGVLJlHsR5antN9Hyep7J6b/PAuHUT8LpI8Dk66FoxYR7NJaw2Gyem9UxiF/iw3eoFAhW4d3OUhIFvjYddaO+TzJi78Ukks3+9guFWCviwsr23i1u7MGOL3o/Lh46mupMxIzgOR0MaqsCLe/5CBag+B30OG4va4fBPmlZCoGIXFOtadfXszmgZUJ6f7KRWR1UA/+6lVSZFOQpx7Mvykzk/cYoFpRPEWzLTk8HhYPLn3vHSQYneFzoZ2t4A4YrsYrOpGQCkHjHqmLfjQh6a6DEeYXZeTB5LcaxEVtl9fdzeaVl87RQESfnYVCYu6HyDDCEzfsDnOxynqoplREz1HkBbk7Wztyw9eLmHHbGdchkEc28ZDcBlwI96+XgpSWlSZPZPoIbuaI3gQUIhaVl5+feC0XlcpaKkq0+UXk0dlBJBbs8pLrEyBBaeU0+fotcWKLs4zw702mmvhH32AdZAI5wxjiKywbrpKwelZmP93xgumQEie721qctLBeMLHaI8CJ549rNz10eGLn27jBD2yefwlyypQsDbtQRqJF2ZkEP0Zi2LAmQ9YFesEfp/0q8Hv+in7b58cjO8TxCrxT1nC8gELRfw9h95RwFiUcN9kY5HyX+lA9/jL0JWTZc5e7E0ayr6T9dBTuW4x+KIY44pBeOMjDted6VbQDAbWmKN6W+pX2YmhjFHQasWyPDeMfbh1QFHm/Bs3L9pm6KaH8oUxFUHFXsNmgbsUGaE21tS2RgD",
+      "page_age": "26 days ago"
+     },
+     {
+      "type": "web_search_result",
+      "title": "YouTube Voice Over Generator",
+      "url": "https://flixier.com/tools/voice-over-maker/youtube-voice-over",
+      "encrypted_content": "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",
+      "page_age": "5 days ago"
+     },
+     {
+      "type": "web_search_result",
+      "title": "YouTube Voiceover Generator - AI Voice for YouTube Videos",
+      "url": "https://anyspeech.io/youtube-voiceover-generator",
+      "encrypted_content": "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",
+      "page_age": null
+     },
+     {
+      "type": "web_search_result",
+      "title": "Add AI Narration to YouTube Videos — Free Voiceover",
+      "url": "https://www.vocallab.ai/ai-tools/add-ai-narration-to-youtube-videos",
+      "encrypted_content": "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",
+      "page_age": null
+     },
+     {
+      "type": "web_search_result",
+      "title": "How to Add AI Voiceover to YouTube Videos: Complete.",
+      "url": "https://charavox.com/voices/en/learn/how-to-add-voiceover-to-youtube-videos",
+      "encrypted_content": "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",
+      "page_age": "159 days ago"
+     },
+     {
+      "type": "web_search_result",
+      "title": "How To Use AI Voice for YouTube Videos [100% Free]",
+      "url": "https://www.vidnoz.com/ai-solutions/how-to-use-ai-voice-for-youtube-videos.html",
+      "encrypted_content": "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",
+      "page_age": "736 days ago"
+     }
+    ],
+    "caller": {
+     "type": "direct"
+    }
+   },
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQSqwoKEAgUGAI4AUIIdGhpbmtpbmcSDPEk5Ml2M96wrwEDBRoMI9BgLMARNqyB5YdhIjDkfPCkOUjPA0vYbGdwPHPWOLd5vzebR/WQOOBmFW/3+aWU+ulftc0qSB0FxG2033QqyAmNzNIfmCJztSDr60XGnir8VR2OKXZ4XsVX+G+7OZfbiiNjqgqkUjl3b8l5LkC18uriZR+vNIFEYZJ/AAA3PUTAQVY3KHZe38AoMaXKJBTM/1ieiVpigfXuCFaJO+Xqv+8zwQzFvwjzTJlSIFM3Sly+Rcf7Etn6xHQ0CuxoNp/XSBBAf9PFn70d/M46Y6uEWM92mXmu15eoHJivenDoTwHdKLFcnq0SJezxx/XXKoAiufjEk2A0PZa4NLNzxAdxv6O7RgrRfRkaDeU94nrgZYv3u5CXBt3Xo6fzxK07VvOKOc9+0/J4DVmAYFhLuhi6McD9vcPwh+0oKDxmwzTd+1c9Z4vIw90Mz1PYPf0vqBO583s0eEy1dVaEOECk5e66hSm67UOzi2+r56+MISoHM9B/ZJKkMbjAVHscRxVefnjy8oDrIY99m9KZ4hbR0mx1avDnHnKzjtRqOes57oOR/C/v0SMCRWl4tH7ERlLq1L6icz02xZsv4tMpanDhDtxUXi1rD1u5ZHO3xKrq97rNjxcfHSKvXjyW78UPogK31vqzwkKEBwfcHlrNOEnyVy82hLKuBoyMu9mQD9bKHHvmhHTKFUBdR4Z5cQDLryHGpzBaANzml0VbocsCfqYfSA9T9KhuQZMugwGszEmsvLaGeP7eW/QTIzxpZ5pDr+IdTfswSbOKktYQnNN36t/I83ZAgkcFkpIlPqBgmkTy+uw85uQqsEyaQEkCn9aBsALctVyxR9shg+vKLMCaOkewUt6Ek7ZVJM92bJb7URX+dvd0qV7envmVGn9hVC8WkfOAL/9pOdQe/uTMtCLhH7h12Zo8t6O/EKfi5H4WVYD+W/PvlUG9X7suoHWnEdDPDyKrCJkBy0gnaNQx7/2ef9PKGYKE0jNJyUi166seZ4IICywMhitUC276rnyFRqTyQSuTLkRXvGUPb8BP2WaJKsjl06Ib6JPvtPARxphI9wRMjNfdAAIfEsuFQS1dWJ0aghY44rw7r5bdrCo7I44lcDbiYW/lrKPtYe+6skt+IjlrvElo5v6tHt/X+hMWRirw3irUIvVf1hNMabUyOTy+Rkf2M13JIhUuHDwX8qSRYG3ljwMi+xS0dLJmt3y7tfjJnAyHm8fQndMGut/tWzvSBMUrRfIbaVmoI9D0J7GFzixh+tRE+11JEVGot+zF/nvErYWKge46f5xNwPvayuqJiw4n5yUS/FRSBofG1Vhgy4dZdZ97djoMoT7YOEKjV7tlrhUotNG6sOfn6vvgvRvCF8rfYax/mz5dg8rSKzqXcUc4TSiVvdt/VuFlj9czsZRgfixXcMG2ZLyWaFEAwioAW727d+brigbQgjgDhRQY5AesTElSQICe68+XVWnH9OwGZyw3Mb8LlyBAuWgVIgaExOF2HZ4yzoQNe4mloensmjPk39ZOF1DX6fqXNsEo9cYZcvGjb8exlwXC/BkKY7bg1VqjQakOxxovbrQy0RY+GPmGVXDcNx91afNbKCW/wBp5pwtAKx9rw5cA97VYY3o2Ou95HEEmUzTyO85wHzFDf84kjfGkR0TZEYFhznfHEx8oBIXacpZw9fXe0YY8+MbyJF5oDsvw0vPRcDJ5UOff5igEphtGCbI3EVW6WNUaVj0YAQ=="
+   },
+   {
+    "type": "text",
+    "text": "YouTube has no built-in voiceover tool, so you create the AI narration elsewhere and then combine it with your video before uploading. "
+   },
+   {
+    "citations": [
+     {
+      "type": "web_search_result_location",
+      "cited_text": "- YouTube currently does not feature a built-in voiceover tool.\n\n",
+      "url": "https://www.veed.io/tools/voice-dubber/youtube-voice-over",
+      "title": "YouTube Voice Over - Convert Text to Voice - VEED.IO",
+      "encrypted_index": "EpABCioIFhgCIiRiMjZiZmU3NS1iZTU5LTQxZDctYTE0Yi1lNDNhMzAwNWM2MTkSDAGsYxKirzXrPHe5mRoMg0UhJvhlS99MZIj9IjCIfeatv4hyWpaZW98CRDA+AuwCp1ZfXFozK1HDDJZRmeaHzRJtpD7kB/9Owi0RXWkqFFqCQexfvTzw0PBf9QeGafsGc4I1GAQ="
+     }
+    ],
+    "type": "text",
+    "text": "YouTube currently does not feature a built-in voiceover tool."
+   },
+   {
+    "type": "text",
+    "text": "\n\nThere are two main ways to do it:\n\n**Option 1: Use an online editor (easiest)**\n1. Upload your video to a browser-based tool such as VEED, Flixier, or Murf. VEED's workflow starts with uploading your video to its editor.\n2. Pick an AI voice, preview it, and add it to the timeline. Some tools also let you keep the original audio and translate it into another language.\n3. Export the video, or in Flixier's case, fine-tune it and share it straight to YouTube.\n4. Upload the exported file to YouTube as usual.\n\n**Option 2: Generate the audio, then edit it yourself**\n1. Write your script. Short sentences and deliberate punctuation help the voice sound natural. Splitting the script by scene makes timing easier.\n2. Generate the narration with a text-to-speech tool. Many let you download an MP3, such as AnySpeech and VocalLab.\n3. Import the audio into your editor (Premiere, DaVinci Resolve, CapCut, etc.) and line it up with the video on the timeline.\n4. Optionally add background music at a lower volume so it sits under the voice.\n5. Export the video (MP4 with AAC audio is a common choice) and upload it to YouTube.\n\nTip: If the narration is longer or shorter than the footage, you can generate it in chunks, one per scene, and place each clip where it belongs, rather than trying to fit one long track."
+   }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 14178,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 844,
+   "output_tokens_details": {
+    "thinking_tokens": 248
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard",
+   "server_tool_use": {
+    "web_search_requests": 1,
+    "web_fetch_requests": 0
+   }
+  },
+  "diagnostics": null
+ }
+}

@@ -1,0 +1,69 @@
+{
+ "meta": {
+  "run_id": "day1",
+  "question_id": "q056",
+  "engine": "groq",
+  "market": "us",
+  "question": "How to use AI to write a YouTube script?",
+  "checked_at": "2026-11-18T09:52:49+00:00",
+  "prompt": "How to use AI to write a YouTube script?",
+  "location_setting": "none (no web access; model knowledge only; max_tokens=800)",
+  "model": "qwen/qwen3.8-27b"
+ },
+ "normalised": {
+  "location_setting": "none (no web access; model knowledge only; max_tokens=800)",
+  "model": "qwen/qwen3.8-27b",
+  "answer_text": "Using AI to write a YouTube script is a powerful way to speed up the creative process, but it requires a strategic approach to avoid generic, robotic outputs. The key is to treat the AI as a **collaborative co-writer**, not a \"one-click magic button.\"\n\nHere is a step-by-step workflow to effectively use AI for YouTube scripting:\n\n### 1. Define Your Core Concept (Do This Manually)\nBefore you even open the AI tool, you need to know:\n*   **Topic:** What is the video about?\n*   **Target Audience:** Who is watching? (Beginners, experts, hobbyists?)\n*   **Goal:** Entertain, educate, or inspire?\n*   **Key Points:** What 3–5 main ideas must be covered?\n*   **Tone:** Funny, serious, casual, or urgent?\n\n### 2. Craft a Strategic Prompt\nThe quality of the output depends entirely on the quality of your prompt. Use this structure:\n\n> **Role:** \"Act as an expert YouTube scriptwriter for [niche, e.g., tech reviewers].\"\n>\n> **Task:** \"Write a [length, e.g., 8-minute] YouTube script about [topic].\"\n>\n> **Requirements:**\n> 1. **Hook:** Start with a strong, curiosity-driven hook in the first 15 seconds.\n> 2. **Structure:** Include an Intro, 3 Main Points, and a Clear Call to Action (CTA).\n> 3. **Tone:** [e.g., Conversational, energetic, and slightly humorous].\n> 4. **Style:** Write for the ear, not the eye. Use short sentences. Avoid jargon unless defined.\n> 5. **Visual Cues:** Add [B-ROLL] and [VISUAL] notes to suggest what should be on screen.\n\n**Example Prompt:**\n> \"Act as a high-energy YouTube scriptwriter for a beauty channel. Write a 5-minute script titled '5 Skincare Mistakes That Are Aging You.' \n> - Hook: Start with a shocking statistic or common mistake.\n> - Tone: Friendly sisterly advice.\n> - Include visual cues for product close-ups.\n> - End with a soft CTA to subscribe for more tips.\"\n\n### 3. Generate & Iterate (The Multi-Prompt Approach)\nDon’t ask for the whole script in one go. Break it down:\n\n#### A. The Hook & Intro\nPrompt: *\"Write 5 different hook options for a video about [topic]. Make them punchy and under 15 seconds long. Focus on curiosity gaps.\"*\n*   **Why?** You can mix and match the best elements.\n\n#### B. The Body\nPrompt: *\"Write a detailed section on [Point 1]. Explain it simply, using an analogy. Add a [B-ROLL] suggestion for each key sentence.\"*\n*   **Why?** This ensures depth rather than surface-level fluff.\n\n#### C. The Outro & CTA\nPrompt: *\"Write a short outro that encourages viewers to comment with their own experience and subscribe. Keep it under 20 seconds.\"*\n\n### 4. Humanize and Edit (Crucial Step)\nAI scripts often sound generic. You must edit to make it feel human:\n*   **Add Personal Stories:** Insert anecdotes only you know.\n*   **Inject Personality:** Add slang, inside jokes, or your speaking quirks.\n*   **Cut Fluff:** Remove repetitive sentences or overly formal words (e.g., change \"utilize\" to \"use\").\n*   **Check Flow:** Read it aloud. If you stumble, rewrite that sentence.\n\n### 5. Add Visual & Audio Directions\nAI is great at suggesting visuals, but",
+  "citations": [],
+  "web_search_used": false,
+  "truncated": true
+ },
+ "score": {
+  "mentioned": false,
+  "cited": false,
+  "google_position": null,
+  "first_mention_rank": null,
+  "competitors": [],
+  "competitors_in_order": [],
+  "competitor_domains": [],
+  "cited_domains": [],
+  "answer_box_present": false,
+  "answer_box_domain": null,
+  "aio_present": false,
+  "aio_source_domains": [],
+  "score": 0
+ },
+ "response": {
+  "id": "chatcmpl-1d749890-ba68-464b-994a-2e2b70f00aa6",
+  "object": "chat.completion",
+  "created": 1794995572,
+  "model": "qwen/qwen3.8-27b",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "Using AI to write a YouTube script is a powerful way to speed up the creative process, but it requires a strategic approach to avoid generic, robotic outputs. The key is to treat the AI as a **collaborative co-writer**, not a \"one-click magic button.\"\n\nHere is a step-by-step workflow to effectively use AI for YouTube scripting:\n\n### 1. Define Your Core Concept (Do This Manually)\nBefore you even open the AI tool, you need to know:\n*   **Topic:** What is the video about?\n*   **Target Audience:** Who is watching? (Beginners, experts, hobbyists?)\n*   **Goal:** Entertain, educate, or inspire?\n*   **Key Points:** What 3–5 main ideas must be covered?\n*   **Tone:** Funny, serious, casual, or urgent?\n\n### 2. Craft a Strategic Prompt\nThe quality of the output depends entirely on the quality of your prompt. Use this structure:\n\n> **Role:** \"Act as an expert YouTube scriptwriter for [niche, e.g., tech reviewers].\"\n>\n> **Task:** \"Write a [length, e.g., 8-minute] YouTube script about [topic].\"\n>\n> **Requirements:**\n> 1. **Hook:** Start with a strong, curiosity-driven hook in the first 15 seconds.\n> 2. **Structure:** Include an Intro, 3 Main Points, and a Clear Call to Action (CTA).\n> 3. **Tone:** [e.g., Conversational, energetic, and slightly humorous].\n> 4. **Style:** Write for the ear, not the eye. Use short sentences. Avoid jargon unless defined.\n> 5. **Visual Cues:** Add [B-ROLL] and [VISUAL] notes to suggest what should be on screen.\n\n**Example Prompt:**\n> \"Act as a high-energy YouTube scriptwriter for a beauty channel. Write a 5-minute script titled '5 Skincare Mistakes That Are Aging You.' \n> - Hook: Start with a shocking statistic or common mistake.\n> - Tone: Friendly sisterly advice.\n> - Include visual cues for product close-ups.\n> - End with a soft CTA to subscribe for more tips.\"\n\n### 3. Generate & Iterate (The Multi-Prompt Approach)\nDon’t ask for the whole script in one go. Break it down:\n\n#### A. The Hook & Intro\nPrompt: *\"Write 5 different hook options for a video about [topic]. Make them punchy and under 15 seconds long. Focus on curiosity gaps.\"*\n*   **Why?** You can mix and match the best elements.\n\n#### B. The Body\nPrompt: *\"Write a detailed section on [Point 1]. Explain it simply, using an analogy. Add a [B-ROLL] suggestion for each key sentence.\"*\n*   **Why?** This ensures depth rather than surface-level fluff.\n\n#### C. The Outro & CTA\nPrompt: *\"Write a short outro that encourages viewers to comment with their own experience and subscribe. Keep it under 20 seconds.\"*\n\n### 4. Humanize and Edit (Crucial Step)\nAI scripts often sound generic. You must edit to make it feel human:\n*   **Add Personal Stories:** Insert anecdotes only you know.\n*   **Inject Personality:** Add slang, inside jokes, or your speaking quirks.\n*   **Cut Fluff:** Remove repetitive sentences or overly formal words (e.g., change \"utilize\" to \"use\").\n*   **Check Flow:** Read it aloud. If you stumble, rewrite that sentence.\n\n### 5. Add Visual & Audio Directions\nAI is great at suggesting visuals, but"
+    },
+    "logprobs": null,
+    "finish_reason": "length"
+   }
+  ],
+  "usage": {
+   "queue_time": 0.047290731,
+   "prompt_tokens": 22,
+   "prompt_time": 0.001353209,
+   "completion_tokens": 800,
+   "completion_time": 1.695219223,
+   "total_tokens": 822,
+   "total_time": 1.696572432
+  },
+  "usage_breakdown": null,
+  "system_fingerprint": "fp_a1293f40b5",
+  "x_groq": {
+   "id": "req_01m7q15hwre9299ddh28pde0bk",
+   "seed": 1457582160
+  },
+  "service_tier": "on_demand"
+ }
+}

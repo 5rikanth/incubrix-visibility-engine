@@ -1,0 +1,290 @@
+{
+ "meta": {
+  "run_id": "day1",
+  "question_id": "q084",
+  "engine": "openai",
+  "market": "us",
+  "question": "how to get an ai to write a script",
+  "checked_at": "2026-11-18T08:51:54+00:00",
+  "prompt": "how to get an ai to write a script",
+  "location_setting": "user_location.country=US, tool_choice=required",
+  "model": "gpt-5-mini-2025-08-07"
+ },
+ "normalised": {
+  "location_setting": "user_location.country=US, tool_choice=required",
+  "model": "gpt-5-mini-2025-08-07",
+  "answer_text": "I looked up best practices and wrote a short, practical workflow you can use right away. If you want, tell me genre, length, and one-line idea and I’ll draft a sample.\n\nQuick workflow (6 steps)\n1) Pick your scope and constraints first — format (short film, 90-min feature, 60–90s social clip), genre, target audience, tone and runtime. This prevents the AI from guessing these variables. ([flick.art](https://flick.art/blog/how-to-write-a-screenplay?utm_source=openai))\n\n2) Start with a tight logline and beat sheet (one-sentence logline, then 6–12 beats or scene headings). Use the beat sheet as the AI’s roadmap so it doesn’t wander. Many creators recommend breaking the job into these stages rather than asking for a full script in one prompt. ([secertstaging.storyflow.so](https://secertstaging.storyflow.so/blog/how-to-write-a-screenplay-with-ai?utm_source=openai))\n\n3) Use a structured prompt (role + task + inputs + rules + output format). Give examples (few-shot) of the tone/format you want and tell the model how long each scene should be. OpenAI’s prompt guidance and prompt-engineering primers show this structure gets a much more useful result. ([developers.openai.com](https://developers.openai.com/cookbook/examples/chatgpt/chatgpt_prompt_guide/chatgpt_prompt_guide?utm_source=openai))\n\n4) Ask for proper screenplay formatting and shot-ready wording when you need production-ready pages (sluglines, action, dialogue; or Fountain/Final Draft/FDX export). Prompt the model explicitly to avoid internal monologues or “on-the-nose” telling and to favor show-don’t-tell. ([montagea.com](https://montagea.com/blog/ai-script-writing-production-guide/?utm_source=openai))\n\n5) Iterate in passes: outline → scene-by-scene draft → revise dialogue/subtext → tighten pacing and transitions → produce a production draft. Use the AI for alternatives (3 variations of a scene), scene polish, or turning exposition into visual action. Human review and rewriting remain essential. ([zerotell.com](https://zerotell.com/blog/writing/ai-scriptwriting-guide?utm_source=openai))\n\n6) Verify rights & safety: if you supply copyrighted text or ask for imitation of living authors’ style, be careful about copyright and attribution. Also review for factual errors and sensitive content. ([shortgenius.com](https://shortgenius.com/blog/how-to-get-an-ai-to-write-a-script?utm_source=openai))\n\nSimple prompt template you can copy\nYou can paste this into ChatGPT (or another model) and adapt:\nYou are an experienced screenwriter. Task: write [FORMAT: e.g., 10-page short / 3-minute commercial / 90-min feature] in the [GENRE] genre with [TONE]. Input: logline — “[your logline here]”. Structure: follow this beat list — [paste beat list]. Rules: use standard screenplay format (INT/EXT sluglines, action lines, character names, dialogue); keep each scene to ~[X] pages/minutes; avoid internal monologue and bluntly stating feelings; show subtext in action and dialogue. Output: return scene 1 now in screenplay format. If you finish scene 1, stop and ask whether to continue. Provide 3 alternative opening lines for character A at the end.  \n\nExample (short)\nLogline: “A shy barista discovers a lost letter that could change one customer’s life.”  \nPrompt start: You are an experienced screenwriter. Task: write a 3–4 minute short scene in a warm, bittersweet tone. Input: logline — “A shy barista discovers a lost letter…” Structure: only write Scene 1 (INT. COFFEE SHOP – DAY). Rules: standard screenplay format, show vs tell, max 1.5 pages. Output: Scene 1 now.\n\nPractical tips for better results\n- Few-shot: give 1–2 short example lines or a brief sample scene to show your preferred voice. ([developers.openai.com](https://developers.openai.com/cookbook/examples/chatgpt/chatgpt_prompt_guide/chatgpt_prompt_guide?utm_source=openai))  \n- Chunk large work: ask for one scene at a time and keep the conversation context so the model remembers earlier beats. ([secertstaging.storyflow.so](https://secertstaging.storyflow.so/blog/how-to-write-a-screenplay-with-ai?utm_source=openai))  \n- Ask for alternatives and “tighten” passes (e.g., “make this 30% punchier; remove any exposition that could be shown visually”). ([zerotell.com](https://zerotell.com/blog/writing/ai-scriptwriting-guide?utm_source=openai))  \n- Use roleplay for specialist notes (e.g., “Now act as a line producer and list possible production issues for this scene”). ([developers.openai.com](https://developers.openai.com/cookbook/examples/chatgpt/chatgpt_prompt_guide/chatgpt_prompt_guide?utm_source=openai))\n\nIf you want, I can:\n- Draft a logline and beat sheet from a one-line idea you give, or  \n- Generate Scene 1 in screenplay format right now (tell me genre, tone, format and the one-line idea), or  \n- Produce three variations of an opening scene for you to compare.\n\nWhich would you like me to do next?",
+  "citations": [
+   {
+    "url": "https://flick.art/blog/how-to-write-a-screenplay?utm_source=openai",
+    "title": "How to Write a Screenplay With AI in 7 Steps | Flick",
+    "domain": "flick.art"
+   },
+   {
+    "url": "https://secertstaging.storyflow.so/blog/how-to-write-a-screenplay-with-ai?utm_source=openai",
+    "title": "How to Write a Screenplay with AI: A Complete 2026 Workflow | Storyflow",
+    "domain": "secertstaging.storyflow.so"
+   },
+   {
+    "url": "https://developers.openai.com/cookbook/examples/chatgpt/chatgpt_prompt_guide/chatgpt_prompt_guide?utm_source=openai",
+    "title": "ChatGPT Enterprise Prompting Guide",
+    "domain": "developers.openai.com"
+   },
+   {
+    "url": "https://montagea.com/blog/ai-script-writing-production-guide/?utm_source=openai",
+    "title": "AI Script Writing for Production: Prompts & Formatting",
+    "domain": "montagea.com"
+   },
+   {
+    "url": "https://zerotell.com/blog/writing/ai-scriptwriting-guide?utm_source=openai",
+    "title": "AI Scriptwriting Guide: Videos, Podcasts and Short Films",
+    "domain": "zerotell.com"
+   },
+   {
+    "url": "https://shortgenius.com/blog/how-to-get-an-ai-to-write-a-script?utm_source=openai",
+    "title": "How to Get an AI to Write a Script That Works",
+    "domain": "shortgenius.com"
+   }
+  ],
+  "web_search_used": true
+ },
+ "score": {
+  "mentioned": false,
+  "cited": false,
+  "google_position": null,
+  "first_mention_rank": null,
+  "competitors": [],
+  "competitors_in_order": [],
+  "competitor_domains": [],
+  "cited_domains": [
+   "developers.openai.com",
+   "flick.art",
+   "montagea.com",
+   "secertstaging.storyflow.so",
+   "shortgenius.com",
+   "zerotell.com"
+  ],
+  "answer_box_present": false,
+  "answer_box_domain": null,
+  "aio_present": false,
+  "aio_source_domains": [],
+  "score": 0
+ },
+ "response": {
+  "id": "resp_01f0125d44b5e8fa006afd672bb99487d099d6c09d71307697",
+  "object": "response",
+  "created_at": 1794991915,
+  "status": "completed",
+  "access_programs": null,
+  "background": false,
+  "billing": {
+   "payer": "developer"
+  },
+  "completed_at": 1794991937,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "image": {
+   "context_compression": "disabled"
+  },
+  "incomplete_details": null,
+  "input_transformations": [],
+  "instructions": null,
+  "max_output_tokens": null,
+  "max_tool_calls": null,
+  "model": "gpt-5-mini-2025-08-07",
+  "moderation": null,
+  "output": [
+   {
+    "id": "rs_01f0125d44b5e8fa006afd672cb20487d0b8bd43619950e932",
+    "type": "reasoning",
+    "content": [],
+    "encrypted_content": "gAAAAABq_WdDSn56NqQIBNLFpyX6HN6fvZgAO_skLYedfYHPUh-7WhC84YXIX3pXnD1U_mKWuc8Q2Fb6MOC8Jbs4h7rvI4RIUEovu13lVfwd8B-T-PlzCtnQr4K3Qq4NirmOL3Z4feeKpxC_le6YVeYMdflop8BW7qL67mtcP8InNQj_63G9KsNPDfBiBgR04-xZu_SrUGf29TTCrvVvduhLt_tB6qefU_EuLcE6kA0n9r6woFLUaOolz0smyoiPV7m7nwtskdqylfJcUtBTNSr2SIiK44GgtQ45W5ZE0r-zWLZPCyjCE5hXXLnwYDShVsN_glXEDDA329nEBA6e8myd8pG9huD0FFG3CjNT6teUdu56LMDJbCdwh1as5nb7gO2MqPdyRQgaFW98Wq7xY7tW9REV0m-yOuAtvsImCkf5l1MPXmDXiOOscUlewf_xuVsozhx0HqZQcZJXoz6pnGH_l4ji_kjckTwFKWOhaqT6hA_gquEENaIZbrDW551sXi5Iu-B8azOxXGrJCfuD2EV6SXzEuo8q-ePKO9NnBZAPuunCUvar6WO8FsNw0NQ88iGq3tgXF4ymv3-SreG94alsxr1Kj2OiBkWtzxPpfZrolixIuZiKfwMR04TYkLf23fFrPZUZofbfHGPaqdR_GMEbkQ0SYdktaLN_4OdLhWs2jSY48nKGJAqTnz7t00lZem3PPsXrKu7nSAoZLGPjvpnsIEU19D9mwTt4Lz7lfay0ytvU7OtW4b81pNcu5wQRxf0xF5MR7T2PKawTNZ_PDGeFx8vP4KzQG5m9syEFoHdknlW8J0PNAvCX8BAkDfAxDjrEAfpZFSsQBPtiHGf5YWQqhmIEolVV9kWawWm-4tk4BLT9MeofKMZWK05oPnaqVgiem3sPqKpkD_Oe7HfCSNBmsYttBa2hDRqQHcXM7emP0T_Snh7GVi-eiqMOyRJfFmiqJjn9kXs6M-V_4XRTE_DAB_h4wa65G8LOe71w7D5boKvn9NV4CzS9rkrJPqwMbnhvmHiKwAgKSqNGv1vOoIXfBHH6HcmvY50C-pW3nIkQbOW0biI9RrhgpdTU7_-YPr8tILBn1JFqw8C4twS1aTNPv6w2GThDd-R3_-8xxtR-uXgy-LPxmTo6imUKSE-9svImhO2J-c3KcqZt2QsDKvoxrkBpP1cLvmGqRB_7uEg6mRIL2mE1Yfq1wAwu6svrsiSNiePhE4B1p8DEncpu71Zr5v7gaXNC9eYiOOQZBePoZT3CRVLdv8Geh50gljs8zPLe2OSivXnJXoqgx0FbhmCnHwMay-4gJA_EOu-XgfGqSg4E6Bq6Rs9dQRRfpzk-tGvU7yLMO40auolgnvlReAB3CyDF1PsvC6_L24xWwELBiJyo9A-MrfNBYiVHhC9a1wnRLr1ZB4MGHxSRIDjZdq684Vil8dKdDuz6lD3GTjHkUDywP4AAc3paSJjbskKayR_2fTZVA7mJxFVKjo4jZb_9yvPeCELemD13H85H1yGDaWDK2fVrOVHgxdCUkwsXRbYDymS4b_L9_Ik53_OEiL4wySCDTnpxCTavwADv7b7P75sA9E1ZdWqm2cSdyKnPQqdLIMcBR2zkt8n7Bn-X1HCrkrTxoCTgjZ4jpHOWpwRYwKy1fmjc2wKvcdLfYaiH-aXJK_h4Rxpj4elsvrbCrdlBZjQ5jq8D1G3sCvGjREMKgHDeUlcxG7ykdctuHFbJx2UTVpLgvoAb8vgw1FxtE-nWY8b2VrFaHgAmuMZGP2rRGhv3IAxapOpB6IPzRyhH9ldBEzCF8U0q_BfzEeR8Z6dqB8Ey3sTpTQp5FqBFN86ao08ZNiyAv89StcnIjE78NHuQhTXdqeADLj__pRzAAMPlU2xB93X3WzDGhAWuEhopN3yocPgt_jLHNfHVagWckJiVSyO8_hkdvTfFEzka4uPgSaMu1UZoOcfbjg4yLcPl_EcPsA0rssuGjxkxEJOvrWS3irEyXQ2YD14feMc6lqpietot4FhG9D979MM12PSiCYrOUl5W3TaDvTYxjVIUxIt4vWOril91YgQGsbD63WVI3EXNM27I37T-XJqxsroEUwlM29igJhO_R7x7YK9ISiPJ1U3YpnnpGrkktGopykgkszuWju2IcaO-7qIWOh_TsMAZ3kn3Y2iUZa1fhmw3v3GcFEXMPZ6fcWesx8X2BvOclr-Pzf6wwXREjEg9FgxVO4BBz3WlsYXkTGVYfBLSLLZpeTMEFx78-gpeEgjrVtnp6fiHr47aT4EOsvTQ-AN-KGAMr0M0_XHFNkHW_f5W-2bhklEDPENQH0N9JYeAejnnx4OuYOkGLaHd7Zx1kLY_3E70sblQVGV6fzjsNZja8piPeYHWv-MuX-rtEraL2XyiNKoj4K-y_YhxmSHQUEWvPU3J4fmnzJM0mjdAg3Gi6qb8AIiLx71qAPXc-mTgyMPmsjTDn9eVC_b38dkmFOnAqQAG6brrigYI-yCtMflIdbakZug1GOvo_3LRH8ojn8RRXqfmDUeHGXluXbDNT94c2s8bfyp6cPZpCCq1tJsTg23ZKbegPRohxrqFZnBRti50h8YOFmCaYPMgav2V63oOd6Ln9vlF_-NIlTMyFM9sBDBgQauID_wtWgz6QoFv3uEWJ10YDG6gMnCk2HZtxJ9GPRnD8lHtmM6jSdJpjB_-Sq_MdK29AesJcBJn4HMEiPpjxWlN-rUuZmMYS77tJmnHvbI3ooMVcqrQvFSnpdYKa7hCnvKIyML91VVB_uf-ffywvNZ7y88Hbzbw3Zq1-Z8quYMyaqEsyMeeSl6_wBCYTGSsJ4xxr4jv1leBeb1VYg6ed6SBGSluBWoo-lAgSJ5NAbyDfeijuKamfR07A8LN7HdT0pNCkOOpLhExHoGQ-eLdbZccgmCoNm4KoQUHELMPerjjUbYLXUkjrtPk2OMAPkovEJcx7n7Ulo50krHUuVuV_bSa3wU1Nu6sApgPUI6gp0gMnwJ_HkWzhmrN44cuinBkjKgl-epxOEIYudktcQgCIbUfC0qy3XyZTjqJT4kD2DJzwCNApu2sB5MjgkWJ15RnQiEG5lIpo0bvVpzIIHB9pkZe1Fo8GKNo1dmqFVRNxJsQPEKuAtYK4rPFkjl99n2uQWRDA3y2NQH4StLcwLp2VWclsyZi7QwSiVLVBanlnpf0D8tXmPOsWHWr_epbqKnXg9byhehLk0U3B-sGtSQW5R60xiOFULYDIANggdeIQ15vjGqOJMoS1ft1urzhT8qxzEes_X745ptm-SDgVz0kyz1kLN2tjOQk4IO6oR1Xc7qoFRBWJOGtHByV-DaNppke0En0u4GEGl1MtoqqZdTdNcV2dmd5U_7jMRzGo7JzrmVoTpcwTKUTgiEauvPmzuOzspfLsNAVX92xWVu4Q9hcln6RvVRXaPUlRqf_GxdP-wyYhs5PRK7UVCIg5vqIyT2sL0hPrlwcNIbezdSKxsSvY_Wk1waXCjVp-NoNV8pVl5LJrOl9B7D5YQHfqkzGFzjNpvlOYnVpFNY8nGfG5iPbFDpPmexzXQ0XWVWLFpmL1rDZfvkeuRu9EUXkITh95xnpjaWC406jRSEZfHtt8dJyEWEcHcmKeJip9m-3rANakMlVOhh2qIvAFdlOgJuCFDf8ysWs-Igxx5wsIhi7l6SwGpQRDwkqqIwJXhKWJfRtbSoTk7hmWdGBiIJTZ27ueuvPOE1PtEuCFwEvvnBLeHUUCptfO8OcP5wuVNpymZoGR7Z_DtWLKLZNOIT_SL7_mY4Z6h7hOvuJUSpvQ3wTLU36oQnfJFa5yPezbRSoMZUYT1qtSIfG9a-b4EQV7xXpHW1bfyUfM0SLpamazDnsk65dRRksYtKzGPbTpd_tnTBN-D4peOUpKs-wLIA4YpeMtQVaUZwwChArQlcdPmZVChtcZH7VUTHWMr-Jr9rj40z0ZmRdCc34SrVQe7r9jjP_Pmj9hlPndy53U9AUh5IeoX2GbxeB8sj9Cxa-9zYkT3P_GSGzBb-xql2v0XNc7_Aap4zuRB-oTe2HGOPwfZpeutmG1UEAoUPAEaCuqbOvEkqYWX7zpwDvicMpGtgg8hCza16GVIA2p0Yxd-WPyvP0KkGvlK9I7yI2Zj4JCfTWEDvtnlST5lxYFzvt5wQXEh_kBWRNNtqbvzfcXRQVbmlPbKMTuOMuGe0YDMV84QrF8tFn8lerftw_GnajlUa7EJwi2VGOCrx8JaROsS3Qe67VIeRzVnfLHVxAL6a2oXjzqE-APM12BB14iGsbWa-rqQFlh6pwncDwmVtgSvV58RR6uo-8VQ5zapLw-bz62FWtdGbyOVrnUPxJzEVrj9XBbtUGrHPZ1ycKlnT5JQVqZaCRKnyEAap1ofwGW9iAaWKL1Xjgm6Px2qCqgBkjVkSOlAIqffa1aO6ZcJPbr7RA2IdsrP615-SY6fwa_3gszMakhhNCn_fG3L139FYk1yuvBvMZ5kdG-RNG4mZTJPiXSg5u_53ZCBHMlp8pPq0wfmuWHAQgIZuK-GMARfdYEVXu4UHYDG_DxPNo_D4NHiWiHZwxnnVQyhNn4Ag-waHmWEPqwZ61qwgP-D5IlDZTSw4v-PBsYJPo5vkkd7JmNzlNJZ09_Y_21iVtVbQyfloPS2vujwGb5uVW1MliOh5P-vUSO2saUcsaGquyG_uuRGh6Zfyt4Lel0FXK5amTNZv6FLEmD9H3bXVq8PD5Ax1wtmTwbSWzAnCIMQn-TeDqPF4V9oLfm934KrFezM6sQwA51UTJa0Z2x94pBxGKfrwnI7Wj8QHCgmgAvThokDCJAX-87dCn6df7wPwOlU8FdEk-BqFnD_LueFB3DChEaacSXZw37Pym-IjOKgN4sWhEfqOA4qm7pwOH06OR7i9A4Qv_FCg9V6aIz9MBKThQyIJKzEmysnMiNpQG9LJLIOLm73JnH7IZ7bZXXltR4BmoYQxUrjuv6JoCJh-qNnCrYtZD969HSZABrfi5aZEVD-CGq2enVFhuBFehMNwGmG7WZ4oNt4saRh2E18fwapahDv7KbmhREAlTNxWwO_3CsXsQDuk9ynj5vZq51Nzkk1XJkr-r70u5rvxwj4DGG3-kEaIdyPC45MOdtSoozBg2JtYIy4a9oNqrQv_wlNgo6gg3liLD_BVnseLVMJEfpbknbgOnkupgisV7rZNlPGvMP82sb6OvM9Vhpybg_fMkMnX8Phn-oxY1RLDFXcJ18owUAISCMrI7s0uGH46r50jwdZw7zT35Rzlpi7Yv6OjYUME1yKwFFCUjUTTIcLfbVMgBwi1-jMKWMVJCaeqyy9LIahh14jOs49AfMyjMirxFAXdRWbUpnL22DkYDhvcDshn3mkFsyw90HvYX_QQnlKNpWFm8qRK8WXzCSJS9HSJLAM1g8sT3MRfhL40qv2oqotjEnIGInaujBn7X-XQQaC4BwFr5XVe_Awm-1dRtqG8lBC0QZRsUeJIHfFjNcun7uObgNLXPPfz4FIwbeCtTL46YWbAt224qSiCJeMypJDP9DCPzzZjck3OXoXa3JS2voUrld5UundcujlIil5jqLbKstKlFmgZ9rre29X0QjAa2bXBUxUDUZxdam1TgfWTBrZq1OSKwVAmLcwPqhNzhP-czlJMXlqQCNW7e-_Trh8AwdXMALUQeJzPNpg2FDW5su8CDQbQcLW4XBG0Z0Ovl4UFf-J6Omsx21zUfFG8o_ubovMlZ4HlcE0_xxMgEFK602EuY4Rv0pFlV3CxdW4Cx1cA5twY8IYSpGoqoIVPmmV8jRh_RItgELTROgssDRXk8hNCOTjJtW83KE-p72_gNNpBP_Hrh1SADxbDc6aSFboCCqsdbQw==",
+    "summary": []
+   },
+   {
+    "id": "ws_01f0125d44b5e8fa006afd672f7f6087d09136fb1745c533f6",
+    "type": "web_search_call",
+    "status": "completed",
+    "action": {
+     "type": "search",
+     "queries": [
+      "how to get AI to write a script prompt engineering guide",
+      "how to get AI to write a screenplay example prompt",
+      "best practices for using ChatGPT to write scripts"
+     ],
+     "query": "how to get AI to write a script prompt engineering guide"
+    }
+   },
+   {
+    "id": "rs_01f0125d44b5e8fa006afd67312e7c87d088c5de60ded39b00",
+    "type": "reasoning",
+    "content": [],
+    "encrypted_content": "gAAAAABq_WdDkqzcHCGuXi5fLChUZjwxD_zjUBdqrwnN3y-1klcdv1y-6yIRAJYFniVvB4-Ojvb5MMlXNGHY3mVjLggt7bLJvBoHPP1MrSaKFNUkO9pWREkrJbRbPMgLh2hLRziPDImrguapBPOi7ZuAeLTGZ0za5SYOFj7o7c8Q6nHjyOGFZCO1p5lbDxAA1PeB3sjxGt5-ouqORkw_YmuOGbsglwfoBLE3ykPlR7zGYmNM2EvETLm1zKhkWD1L4749-tf-ZnvLQgsG2b383KziP-dQB_0a63jBGOm2pvkWvWwolUksqwXcZOMvEksaL00UpLYi73JvVTL_ev9k4BYcYcqwNiHldD4cbGlv89OwquEEMhHC5gRBS5B606WlB6uN46oGOCuFyZ9ppcNKDILXak_aXN5digSy6glyYCafN6MP7hb8zrDMLKX7PHO46IX0F8-ycmYuXCSWxPS5yGXEN1zEgAci50w3qRanVfQdQfoxGycYovUSOPm_KD0Kx4hPgqOZfnjzYXs_QutAMkR530XIGdu7W2dhLhu19aZ4w_2I5uEYQPAB_tilUXQYr90Ft_kSquAszdjygdZOf7kfAuCCVRv25AqDzpSEzPy0DSCxRzg3RVodgKJNnHnvGUfnFo9qN92wr12UD4cwlHx8qbapKrqKHXZE3XltgujLpD5HlqX7XLfRHYFWmUAUP67W2rP2TUElYQIIici7iCNJr8s03w_pKEGU2slc3jNHICfEaO4uL_He1H64uccPHzg2u2YK0WRwX0u8oxHxxwUTQbweBK8i5v4jjLd78sZGqVrdvJejkdRltcAtyY4d9Zi87BG_NyvPXwglLyzBKMlVRqOF6PZpU233yrcp8Id4euWSYdGzZBRa_0rhF3_f0h-ICVBJaOi11dlxXGb8gkb1NkBOYQXwL3dTR8oWK8xtEj6wz51QKI_DnDdhg87uBQT8EUbMFKDj5oL9MDhtuyLSEdc8usGRwzExHX9jKMlrV1dr6moGHc7Cg0Rkhk1qbtzZIV83_x9IfxH53OWOrY4qId9Aaa1zLveOUMomPiTEj4chvh_CPiuVnQxum0PIQ6xHN-nM4IvSscfnmm9vVGmTXIJKyN6jimIidlt2drk-X2HS_9RuDvzAdpF1AaPBtWpjejCg-pKjTE6zlHZK3RlcZDR6AVRC-WrQ9NprOnJkvKcZ0FaQlA8KKgNxChiuyqGpyUhYsujAVD5dIhX9lwhQ-QAJhqVYMPdfH5OCT0CLe63dnigEhwNrR5uhsL0QVK_vVrt2qNbmpNHoMg64w2BMvm2ah-RYV8YyfybobgiEH36PGGY_WbFg-_Xdmeg7eK2WqgRfTz0Y7geXhOC7RK3ButTCzMoCydn41oH5oO6NJtf__6zEAAfsbYYDQQRX8PGaHbsduy9zY_XK6KADxrkrGSf9Lu7GJSeIU9bD4hR9H9dxR0Rr3oxwXk_bOHWVkUysD32uVeouRc9xu7zwQgsnq7UocBZzVHeL08dtUSJJ4wmPD-SqNYK81kjQs-6XThQcjzOLKn-1nzjqNQDYbSfu7-l16_yupK8CPahVeZkANcLuAPp_m6NbBvoiWBTZL7wGaMk5oxUrr8dNS4eHEwuq8j_2IIsZN7QnxSvdtQaDyQvXlgeMHP59BbrjMhbWgcgZsVefGETZ34gSkVzvoJXAZNr1gtw82LhKqCKrrBwHphoNgflgb20T4cExgAhvxUawzQb3U2U_26sA69ZzTdme2tlPccfxRV5fQHJ-J2vS8zgabyVTHunaVWhspDyBoMl1Iw21hg892j1Y7cpxDw4yOXo1GQwkLJ6zPVnwHowP5cfiTJcsS3IS4YRJ9i8TAV1giXSWzndu4GRzlH9CHx-oMkzZMrc7FnJ5Ibjcd1gVz6iuDxKQnMDG88HcY2W3ubztMOpwDX_5M-v0kOhN4yv7QCnBzsvOOlKQGj9-aD757wT7MSXI4Bc_PubyxotjwqyrMvBe4_8U9SXQZl0rsJ_p6wgjqNkNBm9wQMII6Ec8mYXZuW46hBLCQO02OZrUSFHN5hdWtFBht5HjO1PmAiuTQoqDzGtJeZeWfLKQwujGGeM4pfj8p9mTdNHuc770CK_AOyQeXn2iL4X2V6B94G5E6NCMFnlc92b_fHCopTkED3KprziNjRyK7i_u6ES---04i-yHqOi7L48a_uk8ZjUl4JoOdPwST_I_YS8IRYoaJvNtAVlar5BJju-kEuWbWjmbtTMfjPBRaAu9jAeblKjE2IM0HucaMvQQtSjXFsN71XrHqQrHWzrtqfW6ofI_cI6wjp6YMQr9Vte42fUyN_hrDqqcrluJbET2Th5Fr9eLptaNe6MvRPnngsrfQAYWrTR42o-jz_yYq_MX3_qvqIpnVUHU9A6pSZKINkt_5sDn3qCvgzbmMYSV6tACEgzk05Z5lecdVmVCVBROc8MhV-6bbvZIFlwVCAV3qfAazmrAEHWK7dI3w0sBam04zBylNXmdFmEZQBD8FhdfqVje0RQ5n9uR9xH11tloJ4PKhdXzmOG4ftISJFxc5WjkRhsDWWCbDK-9QQONArA8fwIoMlActSdqKfQLsF9ZgReB1zBD2XNtolrtzHy-KaFv5BCvLDM-SecfZcTc5tlGw2Ku1FBOZGwffido_EXB6gs8wikxYEuxaJ2jmZQhO0w9d-CbFn27sObMOXEgSRgfGqgUgp_ai9-yVnkuPBgagGSzK_q9-iP_-Ta8uqojlPTB6E5vm74OKdeRUlGw3NIBcCbsMt03_KQaRzdlSJ6jZyFMWQQtj_5k_wlmov-uKc-kb-t1RWN4Q5ZMn4Qz4kxClZ4SCQT1gx0DrwcYkVfUoM3ipBrqaf5YXRp-px4xhYtqOzmUjOg9mWvv8iVGhpx5XkwCdZpQfCV8j6Re3hj8Xs8LhQBw5r93l_uNGMtHIX_0EO95-Rl0YIFtobvEzMM_ZhDS1D72pURAUSyRJHXt9rS_3le3UUdsK7th_tWa8klaP73wEMar3Gygxqez6ZbIbin1aLYYeE5e7lzwejCqVTwKW4bcoQNEJ8wS5Rl3lzCjTMwdaiyDML9AlpS7W1IwdFhTiY1lqKQQqH0H1vufHuOetbsSqKo7VKkXjsGcYQsZHYphZzKrFY_HLHZyDI5wWvXIXA6sDa-ObRY9kCLHp--yu7nhKuOSfmolxR09RMyB4ONlR-mRnsyh_WmL8Zv7u1ZZylFUvoZTuaIczueB8NKyArhP2B-HkjDWnybfds4XUpiHyxtZNZQ19ySvu0CdqouNw6Jv2mii4LoLuSWz9yc7_zVUFAXYhbR_f8lHDB8hdFDmxtf5u8Oo7DjwrTcjFvUlqTGNBVWY6p8lpiLRxoNpqRmvcSIX4OqOwDfYq-hwb3OsCKv5G5-tsfgH2VpkAcWmsZgVmp-6mRi-7UZ_hUM7MZtdoqeclr1DhZtMiF1eEkzrgG83HWmVtQLMkZCT_3JQ-YMQDgG0GGABtzVOkgZKsZQkW4fNNlyWqdyLaS7BW-K12_9rWjwNLykkjI1RALTTVFi59pRz_i8BjokmlToa6HcJ09kxFc42fPUZ8k-5wt4ITOUOKMcJEbKNut3uub5eMcdy4RgXwSOpY32LdzZGM_DN4_BisNNcEUKan4y1-8VlJhAiiBGW0BhvXN-NtWI9FbWHnFrGTE7xpiRz3q6dkIdrmnjFrwPlVjF5Fsr5sNKmqrXNbG8aYbiFtBVwCARRyqLXCDWpPnxEDjGW0nAa3iuG34e0ICwqGB36t_Ap9r2kezM6dClZwofiYkVPpAVg_KN0fzFke0Fcd3NYfguOWFt8XaQBjj-4miYWcZXiDo3CoLb6pShJyqiv4p0sl0VrzL4Eqe3ZotT_J3s-V-ymnFfxbpfXHlzlrbv4AyDysHc66AajFZOVOodjkV4UWxgBCSItcMI06XeiMK58_B4yD-j2djruoeu0yzaIfFV0Tb74-eC55lbxXKda0BwA6ahTceDoaHJ6uEqS0yPCZvEdcLGc37hO-rvnuoMpKTol5mPl9iFyXH1X4jMOrhLv5lxUDJySusFUqcONDl_Me5HGkIFVBlgYyH3h-5eRIhrXoW1FH9lfPx4R3vS2LB-aBwdSm9p9Z4TEjNjlyKsfhp7cR8Sx0lKZjpYcwzyOX_THYB4eDFvPnUyp8SNVin5Zx-fQHbiXiZxYM41s2RfMkqU5CmH1hbEBZfVlcC47IwlCyBWXFraNCnf9XVb4-BlOs6Cbqtk8QzSGg-9cAT0mShAkUQP94b5IJe4kNDBjR5k92Phv9Ly8bO8T7o346Sf3l64cgi_qmjjw9yh-qTyqtAzK3ERuW1SyEp-W2iR67gnQdOdWfVEX-MB7_VU-PtgifauC9AttjW0owX9Elw1AdS4lz94Xi6oLPPdhLThMYOZUFfKT_hwdii_L5PBM-eQ7ZMRP0YCd_2gXyG5OpD3bCa7qB9unx2lglrFy7L07BRHIaBBycrQ6KRmzq2D4cHMwgZfaIZtwRpBmWqsskbpzoHfBQOS6PAZlnuiNXXrYpHmY_46nTImeTS94Kg3z_GnMExO4Iyt53WA5dLh4dQwmEven1-zgXRvUMFO9RTE8mrUGF8VNdLT_9InwKtEzS1D3OT_k0jb3opjuVqlTDXoky-QV2cY8HXaGDmjVIvSh9QMg8keOsBoVc9I--FioIk0URxR9qde0DPsLxPBgTX9AATOOR8ytQktqYpC8SD2QgdvVXIyysC1mif8lRxMPF14ypxxJe1qzn3qD2Men8BgmPHe6xd7O5ueUVZ7T-YP224-K5_yMHa8i90cJs_SU8qxfvoC1STta_adoXVdTRg1PFquQCUcPKF6xcCv7MJipBH7u8S5Cg2XAY-Bix0GD6nOtjxNrW2v89p3mwadd_oYotSE08cOHeDbMfLzH3D_9Kh1hhc9mfKP3_YJodJa8aJAdbUHpXPt8pFrvxd3RBZCUSIHY9l12Bi1sz4JnGjfk98NZXEaGXlibXvJO0O1hBdxpJXKoRpQ9aOC63FVeGq_BKVmku21WKDoJ5SNHFNy3bAnDC9Qm-66eZL5dEr4EsJqYTQQzPfhD1Eo6l8yb4pGwId5xsxEqDKV_N111kfMlmcKLJwh30CIhoPH43yh91vBWawP87inOA6F69GHzA8m_J0_lGdJcXh2lkjLFB7uh7ml3-Nob9slMPBJ-pSrHkHeN_iTy0j03J-3X20i2tqpJ3uCl9jM9kM9wGQNpd2gcEb4kGov1rAOD1aTVmmqrV6xWI1iRCkWKR_vzruO2x1qWIJnwROiE7oVEAlvC8cRmPvxIbONoaJetsKgthgiriIS40_DnEfKd7WZ4qn4dP6_SrV33g8td_D6WWqepkhZ1Z1TSNrBqanOg-WQZwi_rrMnhRNIaloNAHApSQTXF3flcm5WBavpthNFwNsnIwHUqzWtyLwMQGoW5p-x8TmA0O04_zoE52fM4LxKGXXJ_FCwKLyBbovDAbNSLyr9lSLocPtNknsmABg3o18r6mKq7yzeKEuK8VAijpl9ztbRBCNYyUNfYCxsBYMjuXD5idVvMFqdCU1-ylsmP5FscwwmVltntwOuXSBpdwYoXmcQfoXS9vgRa_vdrp1ufNqDRG7vEI9AF24Suk55Rxbrs9svUdoLTLGmjn--kWciXfF6l4DOTUYyiN1tkGnxP6rl79tSEJXIkgOxyNMou6Z11yNYNNNmO-SYTHEg4ilr4XG4Ip06e-kezh7aisMjlAmqe6fEsyAaXvlqhkeBvpv8l9KzEUi5k3ZTTTWEX7nrgY-WVgda-t-4c8Vu_wq0L0LF6FxCbWwRZJ22ZKoTXC61WLMYxphbZ_wGA5QzK_8ro4lmX6sqeje3NQxkL1e4pVnbdlAyxz5cU54KziA89pyIg5X6WV4zd4tYgV_r3qqSs4w6T9-JFg5Q7-0NvLqFyUpw6tHwWy49Gu_c2cuUumUAlGnHKLj3Qksr3QvnkFNaxUvV8QPxkO8eiuIl2BRTDakgJq7vEgM4j2Ng-5doDrhMRmIbBXf7Ac88W2CXAQdkr3-09AnbPU3dsCS6JMkw_u4lROIFwm_jqdSMqCKPm39GqErsHnCLmrdtXphjaNTHBlvWY3oBu0HH95ZjVeInI2ZoQ8j9hBivFWw4t6wYsnB8B3z4QbIAS5UWy_7bhbl7rhVThl336g3iSmZjcc_lT0RAJBXNQKtg9--dAJOwajav5dvhIpSzsTy_2CbrxHXcjKje2YoP6s86Kl6siv7i3Cm36UEe-iWeZbt1ZphevYDCzZSFPA76arSItibH6EXNXRmkQFgmJ6gbZg_NVBEOMVgBqZaiW_iJBlJDO1xW2dZ_7DCDftIKmDUjZ84RYxijDAmZTr7Tcz7HZKpTviA7qiU2BfEXbL2mY9oBJVhgRKFEOpstrQkBtgQPDryrKgbZHYV4ASdtkxBeC2Kx7XlkJ3a8Uc6_XcdJaee6YW3xdcUMZzcYHsD40QCdvaqX9SjPhbpujBY5c91PXrDIrz8hK6Fnjme6pzkAcIHcKTd_gndwIyno4vDJ9R_Z75Y23ipy2zMOPyDIPo6CvrSKj20DF4_oVyrsY3EFvTBrUpRq4TTaBOHddiNW0snyOCEOHeeW9CTSGl-C-NNI08ZZjWEy6LsSNhTqF3MnpDJytY5Gdwu9f8B53-8pxPPew5aq3mZ2trLPjKNPR9C-omh51JgWBPcLOaCtVCgzS-eWxtGAFLFUXg9YuwRFyPEO7yYVS6BWfOpGtw2mnMac38vrOy4kMkYGcGvA_1H6Ig9UPYg4DTaBFSlqIr5G-VKF5bXtjTC_TN0u_BAGT2BvT5jBk46iHLqIerP6FM-SOXsR1LKRQsQFzO4nIpIBerycqemMau65gLVtyZnbAbfeN_StbQC-TwtUBj2rO6LNL55-VIZeXQnItAkcICyumEOpZ12MhCF4bHZ_GnYrKYI-kbI_hFWf3lnuoLBKt-jzmpklVt9rdge7cvWvqBpZSPDzpMSNwjcWikst7yH52gJ80qTHXBeirwZkZK9yYfBaeFnXyD-9SeW-AX8THWwdQnev5Q0mBuL9LdfOZ5QzqvWECBTSOafp7MNiyo-Hiu-wUivFYde3XTmXxyd3OMOALLcGZtbwha6p4Imqpcuep2ENAUI9knrCsHP70LSlWZmGvmCJrMcnnvrkSqJdMzlqt5v7GMgPIRk4T2Ty-1jKSV4QobHEGLP3G2LSkpOcmxydv1-ddWY00UYLu7JEjMSyjztR61CEPCv_hYYBiBbRiRtuxp4ZX_2hzWPpWBgbZr9kgK3fiLq_kfBKMul07Y62r598_T4zVE-XIFVhsS9N6xG-UlRh-umiIos-EBy4Pn11erCmHfz6BeokdVbFqDUetykp0j3U4Cu5XBoCg9CI5TlqV3YZg47s8SjxDknFarhe6-L5qeB_7Fv6HvyOCAAbQvnQ8r5hVG5jrdHWWUVNhnMLUcLX4TIVOqqfUWjbv-QNl1lZTcZ45_FyoIfVt14kBOeJysKn48r2diNWm49IXEk9L7wb3OVXyh4hKWBHbHPwqDWP2v__4FjcsMxytomNtfb3zNkFpIyW5N9NEYq_uVaogErjMpvGyC81vuop-VGGcBnK5hvLiTrr6K_8hy-RSZsYJeGp3em9prrWXeHZxhBYurxBDhAJpzHsJSXT_tbaR2HhUQMg8m-R-flNEuj5d1hIWWFcZkh2wQAk1qOtKyMOp08_q5VbpEWuOesVhD7NleDJn72aHlQZa1SJBRIRyG-WGyeHD7ACMAjZQBMQtJ1o-vEGyZDL63fPIfuUfHvbo_qUrg_Ah3Evaxb-NEEm_-WMGXAa0gb7S_vJ_TqzlV85t7jDUL7fgjG5J74tTzUBsF_ZGQuUHki1ole6G18cJ2bmVtBx5u3zCrbq4jx_qPmw4thvjn_g-Sz7dFqyXAOZzH1XE3byJigM6txkcrEATHAeLM_WPehGmm9lne3N-hDz3pq4k-mVBPip0UIv9hBIJXLnLNQ0gODgF1rdmSM3RroZdGAamKrwoG1J_Xf5MBc9lFkuJo-Aa0v4sNjgXStuh55-Dnu46dsonrb_fySiW9IIa1Rud0xqnRHJnCGqcqPkmJCHKS0Dpn6V_6pVRy-DFlDwr5je6kv2m4Q-l1fifNpHNQVXZgzqWDbG9B4vw8RlRTeNK38UlUjtSD5FQdElKGxdASu2xeiwJC19yYQzzisj0JNKTggdA_JBbSuuQ_TIwnnWLI1XihpqaUp7xIsg0ppeyasYQHDsSuah0C1H6eKXGwUQKL1FCGqFAAkYL47PkBqCocqyW61_eZDzacQ-tGHV4bph_t0Qwk-ysPk8K_2izNzPwRyQPSMjPdMDFZQNw0YYnfE5NIQPDq7O33xhjg7ZVXXP8qX7tfXvZFLHm7Cc-efynelx8tt0sHv8ImgshCUffwYgFtHtVTKJtW-CKX_0ngMAPa0IyH-eVijs4YhXcDZNVi9-bjak83tpETLWc_jCSwBSIqkz3drnb7dB1yd2AFMglNaGvp6jYgL0wTHwmdb1amhiJWR0Zf5-bPpXHxidb_L1OPOSac0g8mgR9F5uDTTVpDlNIwY0jLRRHIYdv64wA5c-ZKvdrHPX7dzkbloLxCAAPGEa3i0PzXOLzjVYiVBiiSIM7bsbmL8CKK-sGcx2_gr7TJG5cFvcIDaUk5EGPV87oe6Rxo6UvvQJeoWfWIJ5YF0_0JmS59uQgcIUOYgKah3k1tCQWJqH1MBJInB7zBKHHL0lyejOGQ3YqTgZNz74TddZe-ReXxwFxmWoeA5D1TxPfsqiLG2LCDYdWfPq_eOM5eFYe0zgB9mVCyAh9JZqaSQiWY7lSpxv9aUPHyk7-qLNmtuk1R5DXdEQNah9Yrc8Kl9ORic7CjoacOd20L3jEoW_zL952-KZ_cOUmk3boDtFtqnyMl-NOqvHjjGDeLKKhxNFmxm8G9Mkv7W0hfnXfr4iIUu8KOn-VTSLXSBOxK-DtdVsjoCZTKTMJRVaRjisOGwJ8zumQFPzs5p_5C-yy6iJ7-JCceofuSmzZqWLXHCUxB-IyzB_pvTIzoqmIcCXXkIMagkyn7wMlNabau-DgFsw5SVeVr3Kc1NvbgSX0AtHaYhyPxhursPYAegQY7B-fb_ghWxf2PsJiloupCmVfJ6mlsfccPibaIHH7Ttime6XVnhUltPXroIfVe-Q_KoMvCYB-OfyK70xPHOQTUm9RlpJMFA7DIdIILwQ8Rj8BSWwN5Rhvz21lf3gk3nDWmSyL2RXUQBIowgSxLW2OMJR3GCKcRYEgjarN4NuOHJ-_L2eGhS19ztE6wNqR_jkvZ5WdNlsnJ7itYqmVVGfPRtf0jVuJGBffxyIpXGkmBg0GN8nKUItQBn60UQRxiA9xkqUTwXeXjCw=",
+    "summary": []
+   },
+   {
+    "id": "msg_01f0125d44b5e8fa006afd673699a487d0b8c138166b81dfa7",
+    "type": "message",
+    "status": "completed",
+    "content": [
+     {
+      "type": "output_text",
+      "annotations": [
+       {
+        "type": "url_citation",
+        "end_index": 469,
+        "start_index": 388,
+        "title": "How to Write a Screenplay With AI in 7 Steps | Flick",
+        "url": "https://flick.art/blog/how-to-write-a-screenplay?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 870,
+        "start_index": 747,
+        "title": "How to Write a Screenplay with AI: A Complete 2026 Workflow | Storyflow",
+        "url": "https://secertstaging.storyflow.so/blog/how-to-write-a-screenplay-with-ai?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 1300,
+        "start_index": 1158,
+        "title": "ChatGPT Enterprise Prompting Guide",
+        "url": "https://developers.openai.com/cookbook/examples/chatgpt/chatgpt_prompt_guide/chatgpt_prompt_guide?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 1678,
+        "start_index": 1581,
+        "title": "AI Script Writing for Production: Prompts & Formatting",
+        "url": "https://montagea.com/blog/ai-script-writing-production-guide/?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 2070,
+        "start_index": 1978,
+        "title": "AI Scriptwriting Guide: Videos, Podcasts and Short Films",
+        "url": "https://zerotell.com/blog/writing/ai-scriptwriting-guide?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 2377,
+        "start_index": 2275,
+        "title": "How to Get an AI to Write a Script That Works",
+        "url": "https://shortgenius.com/blog/how-to-get-an-ai-to-write-a-script?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 3821,
+        "start_index": 3679,
+        "title": "ChatGPT Enterprise Prompting Guide",
+        "url": "https://developers.openai.com/cookbook/examples/chatgpt/chatgpt_prompt_guide/chatgpt_prompt_guide?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 4067,
+        "start_index": 3944,
+        "title": "How to Write a Screenplay with AI: A Complete 2026 Workflow | Storyflow",
+        "url": "https://secertstaging.storyflow.so/blog/how-to-write-a-screenplay-with-ai?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 4292,
+        "start_index": 4200,
+        "title": "AI Scriptwriting Guide: Videos, Podcasts and Short Films",
+        "url": "https://zerotell.com/blog/writing/ai-scriptwriting-guide?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 4562,
+        "start_index": 4420,
+        "title": "ChatGPT Enterprise Prompting Guide",
+        "url": "https://developers.openai.com/cookbook/examples/chatgpt/chatgpt_prompt_guide/chatgpt_prompt_guide?utm_source=openai"
+       }
+      ],
+      "logprobs": [],
+      "text": "I looked up best practices and wrote a short, practical workflow you can use right away. If you want, tell me genre, length, and one-line idea and I’ll draft a sample.\n\nQuick workflow (6 steps)\n1) Pick your scope and constraints first — format (short film, 90-min feature, 60–90s social clip), genre, target audience, tone and runtime. This prevents the AI from guessing these variables. ([flick.art](https://flick.art/blog/how-to-write-a-screenplay?utm_source=openai))\n\n2) Start with a tight logline and beat sheet (one-sentence logline, then 6–12 beats or scene headings). Use the beat sheet as the AI’s roadmap so it doesn’t wander. Many creators recommend breaking the job into these stages rather than asking for a full script in one prompt. ([secertstaging.storyflow.so](https://secertstaging.storyflow.so/blog/how-to-write-a-screenplay-with-ai?utm_source=openai))\n\n3) Use a structured prompt (role + task + inputs + rules + output format). Give examples (few-shot) of the tone/format you want and tell the model how long each scene should be. OpenAI’s prompt guidance and prompt-engineering primers show this structure gets a much more useful result. ([developers.openai.com](https://developers.openai.com/cookbook/examples/chatgpt/chatgpt_prompt_guide/chatgpt_prompt_guide?utm_source=openai))\n\n4) Ask for proper screenplay formatting and shot-ready wording when you need production-ready pages (sluglines, action, dialogue; or Fountain/Final Draft/FDX export). Prompt the model explicitly to avoid internal monologues or “on-the-nose” telling and to favor show-don’t-tell. ([montagea.com](https://montagea.com/blog/ai-script-writing-production-guide/?utm_source=openai))\n\n5) Iterate in passes: outline → scene-by-scene draft → revise dialogue/subtext → tighten pacing and transitions → produce a production draft. Use the AI for alternatives (3 variations of a scene), scene polish, or turning exposition into visual action. Human review and rewriting remain essential. ([zerotell.com](https://zerotell.com/blog/writing/ai-scriptwriting-guide?utm_source=openai))\n\n6) Verify rights & safety: if you supply copyrighted text or ask for imitation of living authors’ style, be careful about copyright and attribution. Also review for factual errors and sensitive content. ([shortgenius.com](https://shortgenius.com/blog/how-to-get-an-ai-to-write-a-script?utm_source=openai))\n\nSimple prompt template you can copy\nYou can paste this into ChatGPT (or another model) and adapt:\nYou are an experienced screenwriter. Task: write [FORMAT: e.g., 10-page short / 3-minute commercial / 90-min feature] in the [GENRE] genre with [TONE]. Input: logline — “[your logline here]”. Structure: follow this beat list — [paste beat list]. Rules: use standard screenplay format (INT/EXT sluglines, action lines, character names, dialogue); keep each scene to ~[X] pages/minutes; avoid internal monologue and bluntly stating feelings; show subtext in action and dialogue. Output: return scene 1 now in screenplay format. If you finish scene 1, stop and ask whether to continue. Provide 3 alternative opening lines for character A at the end.  \n\nExample (short)\nLogline: “A shy barista discovers a lost letter that could change one customer’s life.”  \nPrompt start: You are an experienced screenwriter. Task: write a 3–4 minute short scene in a warm, bittersweet tone. Input: logline — “A shy barista discovers a lost letter…” Structure: only write Scene 1 (INT. COFFEE SHOP – DAY). Rules: standard screenplay format, show vs tell, max 1.5 pages. Output: Scene 1 now.\n\nPractical tips for better results\n- Few-shot: give 1–2 short example lines or a brief sample scene to show your preferred voice. ([developers.openai.com](https://developers.openai.com/cookbook/examples/chatgpt/chatgpt_prompt_guide/chatgpt_prompt_guide?utm_source=openai))  \n- Chunk large work: ask for one scene at a time and keep the conversation context so the model remembers earlier beats. ([secertstaging.storyflow.so](https://secertstaging.storyflow.so/blog/how-to-write-a-screenplay-with-ai?utm_source=openai))  \n- Ask for alternatives and “tighten” passes (e.g., “make this 30% punchier; remove any exposition that could be shown visually”). ([zerotell.com](https://zerotell.com/blog/writing/ai-scriptwriting-guide?utm_source=openai))  \n- Use roleplay for specialist notes (e.g., “Now act as a line producer and list possible production issues for this scene”). ([developers.openai.com](https://developers.openai.com/cookbook/examples/chatgpt/chatgpt_prompt_guide/chatgpt_prompt_guide?utm_source=openai))\n\nIf you want, I can:\n- Draft a logline and beat sheet from a one-line idea you give, or  \n- Generate Scene 1 in screenplay format right now (tell me genre, tone, format and the one-line idea), or  \n- Produce three variations of an opening scene for you to compare.\n\nWhich would you like me to do next?"
+     }
+    ],
+    "role": "assistant"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "in_memory",
+  "reasoning": {
+   "context": "current_turn",
+   "effort": "medium",
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "store": true,
+  "temperature": 1.0,
+  "text": {
+   "format": {
+    "type": "text"
+   },
+   "verbosity": "medium"
+  },
+  "tool_choice": "required",
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "total_tokens": 0
+   },
+   "web_search": {
+    "num_requests": 1
+   }
+  },
+  "tools": [
+   {
+    "type": "web_search",
+    "return_token_budget": "default",
+    "search_content_types": [
+     "text"
+    ],
+    "search_context_size": "medium",
+    "user_location": {
+     "type": "approximate",
+     "city": null,
+     "country": "US",
+     "region": null,
+     "timezone": null
+    }
+   }
+  ],
+  "top_logprobs": 0,
+  "top_p": 1.0,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 9027,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    },
+    "cached_tokens": 3456
+   },
+   "output_tokens": 2055,
+   "output_tokens_details": {
+    "reasoning_tokens": 896
+   },
+   "total_tokens": 11082
+  },
+  "user": null,
+  "metadata": {}
+ }
+}

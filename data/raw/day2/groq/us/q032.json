@@ -1,0 +1,75 @@
+{
+ "meta": {
+  "run_id": "day2",
+  "question_id": "q032",
+  "engine": "groq",
+  "market": "us",
+  "question": "Which AI video generator is the best?",
+  "checked_at": "2026-11-19T03:20:56+00:00",
+  "prompt": "Which AI video generator is the best?",
+  "location_setting": "none (no web access; model knowledge only; max_tokens=800)",
+  "model": "qwen/qwen3.8-27b"
+ },
+ "normalised": {
+  "location_setting": "none (no web access; model knowledge only; max_tokens=800)",
+  "model": "qwen/qwen3.8-27b",
+  "answer_text": "There is no single \"best\" AI video generator because the right choice depends entirely on what you are trying to create. Different tools excel in different areas, such as realism, animation, text-to-video coherence, or editing capabilities.\n\nHere’s a breakdown of the top contenders as of 2024–2025, categorized by their strengths:\n\n### 🏆 Top All-Rounder: **Runway (Gen-3 Alpha / Gen-4)**\n*   **Best for:** Professional filmmakers, commercials, and high-quality text-to-video.\n*   **Strengths:** Exceptional realism, strong adherence to prompts, excellent camera control, and a robust UI with editing tools (inpainting, motion brush).\n*   **Weaknesses:** Can be expensive; sometimes struggles with complex narrative consistency over long periods.\n\n### 🎬 Best for Editorial/Film Style: **Luma Dream Machine**\n*   **Best for:** Cinematic shots, realistic physics, and high-quality image-to-video.\n*   **Strengths:** Very realistic motion, excellent handling of human movement and physics, and a free tier that is surprisingly generous.\n*   **Weaknesses:** Can sometimes produce overly dramatic or \"dreamlike\" distortions if not prompted carefully.\n\n### 🎨 Best for Animation & Stylization: **Pika**\n*   **Best for:** Animated styles, specific motions, and social media content.\n*   **Strengths:** User-friendly, great for adding specific effects (like squishing, blowing, or melting), and popular for viral social media clips.\n*   **Weaknesses:** Less realistic than Runway or Luma for live-action footage.\n\n### 🖼️ Best for Artistic/Short Clips: **Kling AI**\n*   **Best for:** High-fidelity, longer clips (up to 2 minutes), and realistic humans.\n*   **Strengths:** Recently challenged Runway and Luma in realism, especially with human faces and complex actions. Offers longer generation times than competitors.\n*   **Weaknesses:** Availability can be region-limited or behind waitlists; newer ecosystem, so fewer third-party integrations.\n\n### 🎥 Best for Editing & Script-to-Video: **InVideo AI / Pictory**\n*   **Best for:** Marketers, content creators, and businesses making explainer videos, podcasts, or social media recaps.\n*   **Strengths:** These are not \"pure\" generative tools. They use AI to compile stock footage, voiceovers, and captions from a text prompt. Ideal for quick, polished informational videos.\n*   **Weaknesses:** Less artistic control; you’re working with existing assets, not generating new pixels from scratch.\n\n### 🧪 Honorable Mentions:\n*   **Open-Sora / PixVerse:** Open-source or community-driven models that are improving rapidly. Great for tech enthusiasts who want to run models locally.\n*   **Sora (OpenAI):** Technically impressive but not yet widely available to the public. When it launches broadly, it will likely redefine the benchmark.\n\n## How to Choose:\n1.  **For maximum realism:** Try **Kling AI** or **Runway Gen-3**.\n2.  **For cinematic shots:** **Luma Dream Machine** is hard to beat.\n3.  **For quick social media clips & fun effects:** **Pika** is the most accessible.\n4.  **For business/marketing videos:** Use **InVideo AI** or **Pictory**.\n\n### 💡 Pro Tip:\nMost professionals use **multiple tools** in a workflow. For example, they might generate a base clip in **Luma**, refine it with **Runway’s** editing tools, and then finalize it in a traditional editor like Adobe",
+  "citations": [],
+  "web_search_used": false,
+  "truncated": true
+ },
+ "score": {
+  "mentioned": false,
+  "cited": false,
+  "google_position": null,
+  "first_mention_rank": null,
+  "competitors": [
+   "InVideo",
+   "Pictory"
+  ],
+  "competitors_in_order": [
+   "InVideo",
+   "Pictory"
+  ],
+  "competitor_domains": [],
+  "cited_domains": [],
+  "answer_box_present": false,
+  "answer_box_domain": null,
+  "aio_present": false,
+  "aio_source_domains": [],
+  "score": 0
+ },
+ "response": {
+  "id": "chatcmpl-1d6c49e2-791d-4afb-b92d-c71f6e30186a",
+  "object": "chat.completion",
+  "created": 1795058460,
+  "model": "qwen/qwen3.8-27b",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "There is no single \"best\" AI video generator because the right choice depends entirely on what you are trying to create. Different tools excel in different areas, such as realism, animation, text-to-video coherence, or editing capabilities.\n\nHere’s a breakdown of the top contenders as of 2024–2025, categorized by their strengths:\n\n### 🏆 Top All-Rounder: **Runway (Gen-3 Alpha / Gen-4)**\n*   **Best for:** Professional filmmakers, commercials, and high-quality text-to-video.\n*   **Strengths:** Exceptional realism, strong adherence to prompts, excellent camera control, and a robust UI with editing tools (inpainting, motion brush).\n*   **Weaknesses:** Can be expensive; sometimes struggles with complex narrative consistency over long periods.\n\n### 🎬 Best for Editorial/Film Style: **Luma Dream Machine**\n*   **Best for:** Cinematic shots, realistic physics, and high-quality image-to-video.\n*   **Strengths:** Very realistic motion, excellent handling of human movement and physics, and a free tier that is surprisingly generous.\n*   **Weaknesses:** Can sometimes produce overly dramatic or \"dreamlike\" distortions if not prompted carefully.\n\n### 🎨 Best for Animation & Stylization: **Pika**\n*   **Best for:** Animated styles, specific motions, and social media content.\n*   **Strengths:** User-friendly, great for adding specific effects (like squishing, blowing, or melting), and popular for viral social media clips.\n*   **Weaknesses:** Less realistic than Runway or Luma for live-action footage.\n\n### 🖼️ Best for Artistic/Short Clips: **Kling AI**\n*   **Best for:** High-fidelity, longer clips (up to 2 minutes), and realistic humans.\n*   **Strengths:** Recently challenged Runway and Luma in realism, especially with human faces and complex actions. Offers longer generation times than competitors.\n*   **Weaknesses:** Availability can be region-limited or behind waitlists; newer ecosystem, so fewer third-party integrations.\n\n### 🎥 Best for Editing & Script-to-Video: **InVideo AI / Pictory**\n*   **Best for:** Marketers, content creators, and businesses making explainer videos, podcasts, or social media recaps.\n*   **Strengths:** These are not \"pure\" generative tools. They use AI to compile stock footage, voiceovers, and captions from a text prompt. Ideal for quick, polished informational videos.\n*   **Weaknesses:** Less artistic control; you’re working with existing assets, not generating new pixels from scratch.\n\n### 🧪 Honorable Mentions:\n*   **Open-Sora / PixVerse:** Open-source or community-driven models that are improving rapidly. Great for tech enthusiasts who want to run models locally.\n*   **Sora (OpenAI):** Technically impressive but not yet widely available to the public. When it launches broadly, it will likely redefine the benchmark.\n\n## How to Choose:\n1.  **For maximum realism:** Try **Kling AI** or **Runway Gen-3**.\n2.  **For cinematic shots:** **Luma Dream Machine** is hard to beat.\n3.  **For quick social media clips & fun effects:** **Pika** is the most accessible.\n4.  **For business/marketing videos:** Use **InVideo AI** or **Pictory**.\n\n### 💡 Pro Tip:\nMost professionals use **multiple tools** in a workflow. For example, they might generate a base clip in **Luma**, refine it with **Runway’s** editing tools, and then finalize it in a traditional editor like Adobe"
+    },
+    "logprobs": null,
+    "finish_reason": "length"
+   }
+  ],
+  "usage": {
+   "queue_time": 0.049999586,
+   "prompt_tokens": 20,
+   "prompt_time": 0.005597383,
+   "completion_tokens": 800,
+   "completion_time": 2.725793964,
+   "total_tokens": 820,
+   "total_time": 2.7313913469999997
+  },
+  "usage_breakdown": null,
+  "system_fingerprint": "fp_424cb89518",
+  "x_groq": {
+   "id": "req_01m7rx4q87ep1bhzf7yk8p2pmf",
+   "seed": 817859087
+  },
+  "service_tier": "on_demand"
+ }
+}

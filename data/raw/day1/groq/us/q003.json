@@ -1,0 +1,74 @@
+{
+ "meta": {
+  "run_id": "day1",
+  "question_id": "q003",
+  "engine": "groq",
+  "market": "us",
+  "question": "Does TikTok have a schedule post feature?",
+  "checked_at": "2026-11-18T09:03:56+00:00",
+  "prompt": "Does TikTok have a schedule post feature?",
+  "location_setting": "none (no web access; model knowledge only)",
+  "model": "qwen/qwen3.8-27b"
+ },
+ "normalised": {
+  "location_setting": "none (no web access; model knowledge only)",
+  "model": "qwen/qwen3.8-27b",
+  "answer_text": "Yes, TikTok does have a scheduling feature, but availability depends on the type of account you have.\n\n- **For Business and Creator Accounts**: TikTok natively supports scheduling posts. Users can schedule videos up to **10–30 days in advance** (the exact limit may vary by region or platform updates). This feature is accessed directly in the mobile app when finalizing a post by selecting “Schedule video” instead of “Post now.”\n\n- **For Personal (Private) Accounts**: Native scheduling is **not available**. However, users can work around this by:\n  - Upgrading to a **Business** or **Creator** account (free, switchable in settings).\n  - Using **third-party social media management tools** that integrate with TikTok (e.g., Buffer, Hootsuite, Later), which allow scheduling even for personal accounts via API access (note: API access for personal accounts has become restricted in recent years).\n\n**Key Requirements for Native Scheduling:**\n1. Switch to a **Business** or **Creator** account.\n2. Use the official TikTok mobile app (iOS/Android).\n3. Ensure your account is in good standing and not restricted.\n\n**How to Schedule (in-app):**\n1. Record or upload your video.\n2. Add captions, music, etc., as usual.\n3. Instead of tapping **“Post now,”** tap **“Schedule video.”**\n4. Select the desired date and time.\n5. Confirm the schedule.\n\nYou can manage or cancel scheduled posts before they air by going to **Profile → Menu → Settings → Creator Tools → Scheduled videos**.\n\n*Note: TikTok’s features are frequently updated, so exact limits and availability may change. If you don’t see the option, updating the app or verifying your account type is recommended.*",
+  "citations": [],
+  "web_search_used": false
+ },
+ "score": {
+  "mentioned": false,
+  "cited": false,
+  "google_position": null,
+  "first_mention_rank": null,
+  "competitors": [
+   "Buffer",
+   "Hootsuite"
+  ],
+  "competitors_in_order": [
+   "Buffer",
+   "Hootsuite"
+  ],
+  "competitor_domains": [],
+  "cited_domains": [],
+  "answer_box_present": false,
+  "answer_box_domain": null,
+  "aio_present": false,
+  "aio_source_domains": [],
+  "score": 0
+ },
+ "response": {
+  "id": "chatcmpl-ae749488-c8f0-4a4b-9eb5-503cb297c5a5",
+  "object": "chat.completion",
+  "created": 1794992646,
+  "model": "qwen/qwen3.8-27b",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "Yes, TikTok does have a scheduling feature, but availability depends on the type of account you have.\n\n- **For Business and Creator Accounts**: TikTok natively supports scheduling posts. Users can schedule videos up to **10–30 days in advance** (the exact limit may vary by region or platform updates). This feature is accessed directly in the mobile app when finalizing a post by selecting “Schedule video” instead of “Post now.”\n\n- **For Personal (Private) Accounts**: Native scheduling is **not available**. However, users can work around this by:\n  - Upgrading to a **Business** or **Creator** account (free, switchable in settings).\n  - Using **third-party social media management tools** that integrate with TikTok (e.g., Buffer, Hootsuite, Later), which allow scheduling even for personal accounts via API access (note: API access for personal accounts has become restricted in recent years).\n\n**Key Requirements for Native Scheduling:**\n1. Switch to a **Business** or **Creator** account.\n2. Use the official TikTok mobile app (iOS/Android).\n3. Ensure your account is in good standing and not restricted.\n\n**How to Schedule (in-app):**\n1. Record or upload your video.\n2. Add captions, music, etc., as usual.\n3. Instead of tapping **“Post now,”** tap **“Schedule video.”**\n4. Select the desired date and time.\n5. Confirm the schedule.\n\nYou can manage or cancel scheduled posts before they air by going to **Profile → Menu → Settings → Creator Tools → Scheduled videos**.\n\n*Note: TikTok’s features are frequently updated, so exact limits and availability may change. If you don’t see the option, updating the app or verifying your account type is recommended.*"
+    },
+    "logprobs": null,
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "queue_time": 0.048374018,
+   "prompt_tokens": 20,
+   "prompt_time": 0.001082051,
+   "completion_tokens": 375,
+   "completion_time": 0.749892564,
+   "total_tokens": 395,
+   "total_time": 0.750974615
+  },
+  "usage_breakdown": null,
+  "system_fingerprint": "fp_424cb89518",
+  "x_groq": {
+   "id": "req_01m7pyc972ed2t949xt177wmsn",
+   "seed": 541677132
+  },
+  "service_tier": "on_demand"
+ }
+}

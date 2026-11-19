@@ -1,0 +1,69 @@
+{
+ "meta": {
+  "run_id": "day2",
+  "question_id": "q027",
+  "engine": "groq",
+  "market": "us",
+  "question": "Can AI generate a video from text?",
+  "checked_at": "2026-11-19T03:16:46+00:00",
+  "prompt": "Can AI generate a video from text?",
+  "location_setting": "none (no web access; model knowledge only; max_tokens=800)",
+  "model": "qwen/qwen3.8-27b"
+ },
+ "normalised": {
+  "location_setting": "none (no web access; model knowledge only; max_tokens=800)",
+  "model": "qwen/qwen3.8-27b",
+  "answer_text": "Yes, AI can generate videos from text. This technology, known as **text-to-video AI**, has advanced significantly in recent years.\n\n### How It Works:\n1. **Text Prompt Input**: You provide a detailed description of the scene, characters, actions, style, and mood you want.\n2. **AI Processing**: The model interprets the prompt and generates corresponding visual frames.\n3. **Video Synthesis**: Frames are combined into a coherent, temporally consistent video, often with motion, lighting, and camera effects.\n\n### Popular Text-to-Video AI Tools:\n- **Runway Gen-2**: Allows generation of 4–10 second clips from text prompts, with controls for motion and style.\n- **Pika Labs**: Generates short, high-quality videos from text or images, popular for social media content.\n- **Luma Dream Machine**: Known for realistic motion and dynamic scenes.\n- **Kling AI**: Offers longer, more cohesive video generation with good temporal consistency.\n- **Sora (by OpenAI)**: One of the most advanced models (primarily access-limited), capable of generating highly realistic and coherent videos up to 1 minute long.\n- **Stable Video Diffusion (by Stability AI)**: An open-source model that can generate short video clips from text or images.\n\n### Current Limitations:\n- **Length**: Most models generate clips under 10–16 seconds; longer videos require stitching multiple segments together.\n- **Consistency**: Characters or objects may change appearance between frames.\n- **Precision**: Complex actions or specific instructions (e.g., “the red car turns left while birds fly right”) can be difficult for AI to follow accurately.\n- **Artifacts**: Glitches, unnatural motion, or visual distortions may occur.\n- **Cost & Access**: High-quality models often require paid subscriptions or waitlists.\n\n### Use Cases:\n- Storyboarding and concept art\n- Social media content creation\n- Advertising and marketing\n- Game development (prototyping)\n- Education and visualization\n\n### Future Outlook:\nAs models improve, text-to-video AI is expected to become more accurate, longer in duration, and easier to control—potentially transforming film, animation, and content creation industries.\n\nWould you like help crafting a text prompt for video generation?",
+  "citations": [],
+  "web_search_used": false,
+  "truncated": false
+ },
+ "score": {
+  "mentioned": false,
+  "cited": false,
+  "google_position": null,
+  "first_mention_rank": null,
+  "competitors": [],
+  "competitors_in_order": [],
+  "competitor_domains": [],
+  "cited_domains": [],
+  "answer_box_present": false,
+  "answer_box_domain": null,
+  "aio_present": false,
+  "aio_source_domains": [],
+  "score": 0
+ },
+ "response": {
+  "id": "chatcmpl-50f74bd3-55b7-4f88-9a6e-03796a8e7a06",
+  "object": "chat.completion",
+  "created": 1795058209,
+  "model": "qwen/qwen3.8-27b",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "Yes, AI can generate videos from text. This technology, known as **text-to-video AI**, has advanced significantly in recent years.\n\n### How It Works:\n1. **Text Prompt Input**: You provide a detailed description of the scene, characters, actions, style, and mood you want.\n2. **AI Processing**: The model interprets the prompt and generates corresponding visual frames.\n3. **Video Synthesis**: Frames are combined into a coherent, temporally consistent video, often with motion, lighting, and camera effects.\n\n### Popular Text-to-Video AI Tools:\n- **Runway Gen-2**: Allows generation of 4–10 second clips from text prompts, with controls for motion and style.\n- **Pika Labs**: Generates short, high-quality videos from text or images, popular for social media content.\n- **Luma Dream Machine**: Known for realistic motion and dynamic scenes.\n- **Kling AI**: Offers longer, more cohesive video generation with good temporal consistency.\n- **Sora (by OpenAI)**: One of the most advanced models (primarily access-limited), capable of generating highly realistic and coherent videos up to 1 minute long.\n- **Stable Video Diffusion (by Stability AI)**: An open-source model that can generate short video clips from text or images.\n\n### Current Limitations:\n- **Length**: Most models generate clips under 10–16 seconds; longer videos require stitching multiple segments together.\n- **Consistency**: Characters or objects may change appearance between frames.\n- **Precision**: Complex actions or specific instructions (e.g., “the red car turns left while birds fly right”) can be difficult for AI to follow accurately.\n- **Artifacts**: Glitches, unnatural motion, or visual distortions may occur.\n- **Cost & Access**: High-quality models often require paid subscriptions or waitlists.\n\n### Use Cases:\n- Storyboarding and concept art\n- Social media content creation\n- Advertising and marketing\n- Game development (prototyping)\n- Education and visualization\n\n### Future Outlook:\nAs models improve, text-to-video AI is expected to become more accurate, longer in duration, and easier to control—potentially transforming film, animation, and content creation industries.\n\nWould you like help crafting a text prompt for video generation?"
+    },
+    "logprobs": null,
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "queue_time": 0.049590501,
+   "prompt_tokens": 20,
+   "prompt_time": 0.001230618,
+   "completion_tokens": 487,
+   "completion_time": 0.997524504,
+   "total_tokens": 507,
+   "total_time": 0.998755122
+  },
+  "usage_breakdown": null,
+  "system_fingerprint": "fp_424cb89518",
+  "x_groq": {
+   "id": "req_01m7rwx3d1e6382asas0apd5ca",
+   "seed": 1132657171
+  },
+  "service_tier": "on_demand"
+ }
+}

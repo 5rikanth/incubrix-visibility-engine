@@ -1,0 +1,75 @@
+{
+ "meta": {
+  "run_id": "day1",
+  "question_id": "q057",
+  "engine": "groq",
+  "market": "us",
+  "question": "how to make ai video",
+  "checked_at": "2026-11-18T09:53:39+00:00",
+  "prompt": "how to make ai video",
+  "location_setting": "none (no web access; model knowledge only; max_tokens=800)",
+  "model": "qwen/qwen3.8-27b"
+ },
+ "normalised": {
+  "location_setting": "none (no web access; model knowledge only; max_tokens=800)",
+  "model": "qwen/qwen3.8-27b",
+  "answer_text": "Creating AI video has become surprisingly accessible, but the right tool depends on whether you are starting from a text prompt, an existing image, or a performance of your own.\n\nHere is a step-by-step guide to making AI video, broken down by the type of content you want to create.\n\n### 1. Choose Your Method\n\n#### A. Text-to-Video (From Scratch)\nYou type a description, and the AI generates the video.\n*   **Best for:** Conceptual clips, B-roll, atmospheric scenes, and art.\n*   **Top Tools:**\n    *   **Runway Gen-2/Gen-3:** Excellent for artistic control and consistency.\n    *   **Luma Dream Machine:** High realism and physics.\n    *   **Kling AI:** Very strong motion and longer duration (up to 10s+).\n    *   **Pika:** Great for specific styles and stylistic modifications.\n*   **Steps:**\n    1.  Write a detailed prompt (e.g., \"Cinematic shot of a cyberpunk city in rain, neon lights, 4k, slow motion\").\n    2.  Select an aspect ratio (16:9 for YouTube, 9:16 for TikTok).\n    3.  Generate multiple options (AI is rarely perfect on the first try).\n    4.  Use \"Extend\" features to lengthen the clip.\n\n#### B. Image-to-Video (Animating a Still)\nYou upload a still image (photo or AI-generated), and the AI animates it.\n*   **Best for:** Making photos move, consistent characters, or precise composition.\n*   **Top Tools:**\n    *   **Runway Gen-2** (with Image input)\n    *   **Luma Dream Machine**\n    *   **Kling AI**\n    *   **Runway Act-One** (for lip-syncing and facial animation)\n*   **Steps:**\n    1.  Upload a high-quality image.\n    2.  Use a motion brush (if available) to tell the AI *what* should move (e.g., only the water, not the background).\n    3.  Add a text prompt to guide the motion style.\n\n#### C. AI Avatars & Presenters (Talking Head)\nYou upload a script, and an AI avatar speaks it with realistic lip-sync.\n*   **Best for:** Educational content, news updates, marketing, e-learning.\n*   **Top Tools:**\n    *   **HeyGen:** Industry leader in realistic lip-sync and voice cloning.\n    *   **Synthesia:** Huge library of corporate-style avatars.\n    *   **D-ID:** Great for animating any still photo of a person.\n*   **Steps:**\n    1.  Write or paste your script.\n    2.  Choose an avatar (pre-made or upload your own photo).\n    3.  Select a voice (AI-generated or upload your own recording).\n    4.  Generate and download.\n\n---\n\n### 2. The General Workflow\n\n#### Step 1: Planning & Prompting\n*   **Be Specific:** Include camera angles (wide shot, close-up), lighting (cinematic, bright), and style (realistic, animation, 3D).\n*   **Negative Prompts:** If the tool allows it, specify what you *don’t* want (e.g., \"no blurry faces, no extra limbs\").\n\n#### Step 2: Generation & Iteration\n*   AI is probabilistic. You will need to generate 5–10 clips to find one that is clean and matches your vision.\n*   **Key-Framing:** For complex shots,",
+  "citations": [],
+  "web_search_used": false,
+  "truncated": true
+ },
+ "score": {
+  "mentioned": false,
+  "cited": false,
+  "google_position": null,
+  "first_mention_rank": null,
+  "competitors": [
+   "HeyGen",
+   "Synthesia"
+  ],
+  "competitors_in_order": [
+   "HeyGen",
+   "Synthesia"
+  ],
+  "competitor_domains": [],
+  "cited_domains": [],
+  "answer_box_present": false,
+  "answer_box_domain": null,
+  "aio_present": false,
+  "aio_source_domains": [],
+  "score": 0
+ },
+ "response": {
+  "id": "chatcmpl-ac58d7aa-3c0a-4102-b40d-ad8cf55ae91a",
+  "object": "chat.completion",
+  "created": 1794995622,
+  "model": "qwen/qwen3.8-27b",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "Creating AI video has become surprisingly accessible, but the right tool depends on whether you are starting from a text prompt, an existing image, or a performance of your own.\n\nHere is a step-by-step guide to making AI video, broken down by the type of content you want to create.\n\n### 1. Choose Your Method\n\n#### A. Text-to-Video (From Scratch)\nYou type a description, and the AI generates the video.\n*   **Best for:** Conceptual clips, B-roll, atmospheric scenes, and art.\n*   **Top Tools:**\n    *   **Runway Gen-2/Gen-3:** Excellent for artistic control and consistency.\n    *   **Luma Dream Machine:** High realism and physics.\n    *   **Kling AI:** Very strong motion and longer duration (up to 10s+).\n    *   **Pika:** Great for specific styles and stylistic modifications.\n*   **Steps:**\n    1.  Write a detailed prompt (e.g., \"Cinematic shot of a cyberpunk city in rain, neon lights, 4k, slow motion\").\n    2.  Select an aspect ratio (16:9 for YouTube, 9:16 for TikTok).\n    3.  Generate multiple options (AI is rarely perfect on the first try).\n    4.  Use \"Extend\" features to lengthen the clip.\n\n#### B. Image-to-Video (Animating a Still)\nYou upload a still image (photo or AI-generated), and the AI animates it.\n*   **Best for:** Making photos move, consistent characters, or precise composition.\n*   **Top Tools:**\n    *   **Runway Gen-2** (with Image input)\n    *   **Luma Dream Machine**\n    *   **Kling AI**\n    *   **Runway Act-One** (for lip-syncing and facial animation)\n*   **Steps:**\n    1.  Upload a high-quality image.\n    2.  Use a motion brush (if available) to tell the AI *what* should move (e.g., only the water, not the background).\n    3.  Add a text prompt to guide the motion style.\n\n#### C. AI Avatars & Presenters (Talking Head)\nYou upload a script, and an AI avatar speaks it with realistic lip-sync.\n*   **Best for:** Educational content, news updates, marketing, e-learning.\n*   **Top Tools:**\n    *   **HeyGen:** Industry leader in realistic lip-sync and voice cloning.\n    *   **Synthesia:** Huge library of corporate-style avatars.\n    *   **D-ID:** Great for animating any still photo of a person.\n*   **Steps:**\n    1.  Write or paste your script.\n    2.  Choose an avatar (pre-made or upload your own photo).\n    3.  Select a voice (AI-generated or upload your own recording).\n    4.  Generate and download.\n\n---\n\n### 2. The General Workflow\n\n#### Step 1: Planning & Prompting\n*   **Be Specific:** Include camera angles (wide shot, close-up), lighting (cinematic, bright), and style (realistic, animation, 3D).\n*   **Negative Prompts:** If the tool allows it, specify what you *don’t* want (e.g., \"no blurry faces, no extra limbs\").\n\n#### Step 2: Generation & Iteration\n*   AI is probabilistic. You will need to generate 5–10 clips to find one that is clean and matches your vision.\n*   **Key-Framing:** For complex shots,"
+    },
+    "logprobs": null,
+    "finish_reason": "length"
+   }
+  ],
+  "usage": {
+   "queue_time": 0.048422164,
+   "prompt_tokens": 17,
+   "prompt_time": 0.000877896,
+   "completion_tokens": 800,
+   "completion_time": 1.6053871709999998,
+   "total_tokens": 817,
+   "total_time": 1.606265067
+  },
+  "usage_breakdown": null,
+  "system_fingerprint": "fp_424cb89518",
+  "x_groq": {
+   "id": "req_01m7q172pgegcbyv1wme3j6pcz",
+   "seed": 132181749
+  },
+  "service_tier": "on_demand"
+ }
+}

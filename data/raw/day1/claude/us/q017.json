@@ -1,0 +1,361 @@
+{
+ "meta": {
+  "run_id": "day1",
+  "question_id": "q017",
+  "engine": "claude",
+  "market": "us",
+  "question": "Is there an AI narrator available for YouTube videos?",
+  "checked_at": "2026-11-18T08:52:46+00:00",
+  "prompt": "Is there an AI narrator available for YouTube videos?",
+  "location_setting": "user_location.country=US, tool_choice=any (search required)",
+  "model": "claude-haiku-5-5"
+ },
+ "normalised": {
+  "location_setting": "user_location.country=US, tool_choice=any (search required)",
+  "model": "claude-haiku-5-5",
+  "answer_text": "Yes. Several tools generate AI voiceovers designed for YouTube, and they vary in what they do best.\n\n- **ElevenLabs** is the most frequently recommended. One guide calls it the best overall pick for most YouTube channels because it combines strong voice realism with long-form stability and repeatable voice presets. It's also suited to a recurring channel narrator, since it is a good choice when the narrator must carry tension, warmth, authority, or a recognizable recurring identity.\n- **Murf** is better if you want fine control. Its controls cover pitch, speed, pauses, emphasis, and pronunciation.\n- **Speechify Studio** offers 1,000+ voices and 20+ languages, and it's aimed at long educational scripts.\n- **TTSMaker** has a no-cost option. It's listed with free commercial use, 20,000 characters weekly.\n- **Descript** lets you edit narration from a transcript, which helps if you often change scripts late.\n\nOn YouTube's rules, one source says AI-generated voiceovers are allowed and monetizable, provided you disclose synthetic media when it depicts a \"realistic\" version of an identifiable real person. Another warns that mass-produced or generic AI voiceover content may not be eligible for monetization.\n\nMost of these sources are vendor-affiliated blogs, and pricing changes often, so check each tool's current plans and license terms before committing. Also check YouTube's current disclosure guidance directly.",
+  "citations": [
+   {
+    "url": "https://www.therankmasters.com/insights/ai-voice/best-ai-voice-for-youtube-videos",
+    "title": "Best AI Voice for YouTube Videos (2026 Picks)",
+    "domain": "therankmasters.com"
+   },
+   {
+    "url": "https://www.gofaceless.ai/en/blog/ai-voiceover-for-youtube",
+    "title": "Best AI Voiceover for YouTube Videos in 2026",
+    "domain": "gofaceless.ai"
+   },
+   {
+    "url": "https://www.anangsha.me/best-ai-voice-generators-for-youtube-narration/",
+    "title": "Best AI Voice Generators for YouTube Narration",
+    "domain": "anangsha.me"
+   },
+   {
+    "url": "https://www.techbloat.com/best-ai-voice-generators-for-youtube-narration-a-buyers-guide.html",
+    "title": "AI Voice Generators for YouTube Narration: Plans, Rights and Workflow (2026)",
+    "domain": "techbloat.com"
+   },
+   {
+    "url": "https://oakgen.ai/blog/ai-voice-youtube-narration-2026",
+    "title": "AI Voice for YouTube Narration That Sounds Human",
+    "domain": "oakgen.ai"
+   }
+  ],
+  "sources_consulted": [
+   {
+    "url": "https://narrationbox.com/blog/best-ai-voice-generator-for-youtube-videos-2026",
+    "title": "Best AI Voice Generator for YouTube Videos in 2026",
+    "domain": "narrationbox.com"
+   },
+   {
+    "url": "https://www.gofaceless.ai/en/blog/ai-voiceover-for-youtube",
+    "title": "Best AI Voiceover for YouTube Videos in 2026",
+    "domain": "gofaceless.ai"
+   },
+   {
+    "url": "https://oakgen.ai/blog/ai-voice-youtube-narration-2026",
+    "title": "AI Voice for YouTube Narration That Sounds Human",
+    "domain": "oakgen.ai"
+   },
+   {
+    "url": "https://scenith.in/tools/youtube-narration-ai-voice",
+    "title": "YouTube Narration AI Voice Generator — Free Text to Speech for YouTube 2026",
+    "domain": "scenith.in"
+   },
+   {
+    "url": "https://leadde.ai/blog/best-ai-narrator",
+    "title": "Best AI Narrator in 2026: 10 Tools for Natural Voiceovers - Leadde Blog",
+    "domain": "leadde.ai"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/NotebookLM",
+    "title": "NotebookLM",
+    "domain": "en.wikipedia.org"
+   },
+   {
+    "url": "https://www.therankmasters.com/insights/ai-voice/best-ai-voice-for-youtube-videos",
+    "title": "Best AI Voice for YouTube Videos (2026 Picks)",
+    "domain": "therankmasters.com"
+   },
+   {
+    "url": "https://www.anangsha.me/best-ai-voice-generators-for-youtube-narration/",
+    "title": "Best AI Voice Generators for YouTube Narration",
+    "domain": "anangsha.me"
+   },
+   {
+    "url": "https://www.techbloat.com/best-ai-voice-generators-for-youtube-narration-a-buyers-guide.html",
+    "title": "AI Voice Generators for YouTube Narration: Plans, Rights and Workflow (2026)",
+    "domain": "techbloat.com"
+   }
+  ],
+  "web_search_used": true
+ },
+ "score": {
+  "mentioned": false,
+  "cited": false,
+  "google_position": null,
+  "first_mention_rank": null,
+  "competitors": [
+   "Descript",
+   "ElevenLabs"
+  ],
+  "competitors_in_order": [
+   "ElevenLabs",
+   "Descript"
+  ],
+  "competitor_domains": [],
+  "cited_domains": [
+   "anangsha.me",
+   "gofaceless.ai",
+   "oakgen.ai",
+   "techbloat.com",
+   "therankmasters.com"
+  ],
+  "answer_box_present": false,
+  "answer_box_domain": null,
+  "aio_present": false,
+  "aio_source_domains": [],
+  "score": 0
+ },
+ "response": {
+  "model": "claude-haiku-5-5",
+  "id": "msg_011ChA7LaSjW628Tn8QZbyTK",
+  "type": "message",
+  "role": "assistant",
+  "content": [
+   {
+    "type": "server_tool_use",
+    "id": "srvtoolu_01TLiqqzG88HSA8FCEk5ENQj",
+    "name": "web_search",
+    "input": {
+     "query": "AI narrator voiceover for YouTube videos 2026"
+    }
+   },
+   {
+    "type": "web_search_tool_result",
+    "tool_use_id": "srvtoolu_01TLiqqzG88HSA8FCEk5ENQj",
+    "content": [
+     {
+      "type": "web_search_result",
+      "title": "Best AI Voice Generator for YouTube Videos in 2026",
+      "url": "https://narrationbox.com/blog/best-ai-voice-generator-for-youtube-videos-2026",
+      "encrypted_content": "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",
+      "page_age": "180 days ago"
+     },
+     {
+      "type": "web_search_result",
+      "title": "Best AI Voiceover for YouTube Videos in 2026",
+      "url": "https://www.gofaceless.ai/en/blog/ai-voiceover-for-youtube",
+      "encrypted_content": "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",
+      "page_age": "114 days ago"
+     },
+     {
+      "type": "web_search_result",
+      "title": "AI Voice for YouTube Narration That Sounds Human",
+      "url": "https://oakgen.ai/blog/ai-voice-youtube-narration-2026",
+      "encrypted_content": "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",
+      "page_age": "24 days ago"
+     },
+     {
+      "type": "web_search_result",
+      "title": "YouTube Narration AI Voice Generator — Free Text to Speech for YouTube 2026",
+      "url": "https://scenith.in/tools/youtube-narration-ai-voice",
+      "encrypted_content": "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",
+      "page_age": "230 days ago"
+     },
+     {
+      "type": "web_search_result",
+      "title": "Best AI Narrator in 2026: 10 Tools for Natural Voiceovers - Leadde Blog",
+      "url": "https://leadde.ai/blog/best-ai-narrator",
+      "encrypted_content": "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",
+      "page_age": "19 days ago"
+     },
+     {
+      "type": "web_search_result",
+      "title": "NotebookLM",
+      "url": "https://en.wikipedia.org/wiki/NotebookLM",
+      "encrypted_content": "Et4NCioIFRgCIiRiMjZiZmU3NS1iZTU5LTQxZDctYTE0Yi1lNDNhMzAwNWM2MTkSDFASv4uwS9npA4Bs2xoMUiL/u1I0vNJe/A0QIjA3HjIKZH88073694wtYaA2xbH6OyZWY98AZEvwiPCTL1v7DC2UddcqogGudOLat7Eq4QxFU6qOkNQmnYArK7Qyz1idp+BlCxfi9VDrbFd9Man/fWBnjnTb6jSbK2rDTFLrvXlEuO3YkSlXVrp0rFPBHyRtipKRxUM+AUuAj0Mj96BwLKyZp/KGt/a+ObndIQXFxMcy/tfeVTwLImFQF/cMec/78DFUVddjFDe0CCXUTnhSnQeP6twoX34/dCJu1Oiw3oM3NyMnTStL7OXBve7ojbD3LNcTUUNwZC2Z617vP5xpHQg2mxieoOvcDay9bPnLr8l80oBoq4L8QiWlZ8r8rMeZTjQSLZwA+GTdj106Nn3nAGydkg7l1tEZaBfZnpFDxcb2cjllsCISzijfNWjCJm1AoJEhhlD2L2z+j3S+l/d1NSB+u7B+fdkD2ZLSyt1S8OkYgFWaC74s/3FSVbEKrD5LMf4hPJbdj/Yj/ujK6iyZl9hPBbE0aT9vJEFlj+wJ0CoclpiHWqxVPCitV1Q80qLnyy/6q9nxaCwGXEVdB2EPoxv9Xxe6Xu/6YcRKGBL5VHXno72UINQ3f19dVKy7nDK+B0ShaiSNBoXJx9avO9/d1qEaqvcN5eG9b+J9Zo8vztFsRv5VSzlws2pzdeOFSFs48K+TnHQp7sYHdUvDRY+K9QbQSAd6GChFpEMFDS9HeNGYckKX+ZvvjjHD1rv7woAH+H6yC2MfQN4Suz7MuzzRwFM86mj/5sNyDVGZkfuTuVsiP3tQbfvS9ENAsLgfsPoVTP4Re9X8KZ3qpYjyB8bhKuVsCNoysUlagZzCztqXx4mkhSCDIRA89RlfbpAIfb5Qm8sHhvpyE86QgYMa5v/++IIAHySo7v4rYEbSBPQsVQeXPmHrQlkLH0IO8IqOGqeJlyWeNbM4DtWzbVnzPZIzt8TE02TzEcbX+4SdFERoRdaPcZYBnJ3rUwAkAftqm9mZV+u977sknlFG58d2jZErK4nzcNFlOMHvBj3z1xPQcdKjI03AADVebhf7+WHLzBIHzTxjLS6eBZSvQ55a0id+EmZxRr9k+yrsxwQKy0DyXPXAn0D6vcIe98poGjSG0wmY1TuDTSXyI5vvnn33gLg++gAPsURzP1gRNVxTAc0V6dPEXd67vDbuQGDoEb4I3Yuph0iNoD309YTXETQqYBEjTWw+1/XvyYJ4dJ3jt6QSSzvpABloP92s3dU4kM1R4pT8QneYP+PjUEq5/zMnYJohBcEMppI3kNEXwKTWwrchVk51GrPxquBsOcgja7Sqe6dk6/oQHo8OsMv8oM/TbvmLTtgBKa5pDN4aS+LFccDJFosbAQmxjl4cMytLwC9u7vnc1YVlsoi2CeYXIx9IwUY5eZTHsxMx3hulzyr3mpX0QJ9FFu/JiYbSV1FvCM7xc6nem+GBLbXulAvJBFXW/Xif66zcyFhmiGD+yqR2L64wNERoIHptLeK/B1LC1ZTXkzkMZQy5S/SglCPVY36NBd5IRtrUJ4WYXmvQxkgfXHUKWitIEofJlTlW/tFyQdD0tdIMRLNPUo09t4ZOBBvx0WU3ya3eH2usQq/mlG7OtJJdblHIVqCJGI40FICGNh2TqI8tUKbmvCuhP51q6o/eE/Xp0k13PKfviyOlrNXdsV/Oqm8dAD/F00Bl9RA6yeYLTW9BlaFM+l6v1oB1C2NIHVW+4KfZdqaB2a/1HyT22gYhBdhh/iCaCceLTy1OM0826lOqSyxcIOOy53qOsXVXXTNsuqRXLoxTseU+zOvNHGL8k4lDAFz8pX2cga17Dk15sW2ZxF5LNSdfJuS3pMfejx/zrcF0dZliETse+tNZ2R4GFbjdHq9m4dgb32+1P7rLAXeFrYfNPujrbNrqVLBuVqCqZcX8vrt/QcKuOit4tfiY/wtjS2dwEKqUAQqygg1B9AhBxgOtdfEmPheFXbAUluCPpKzhjjLCVpmDw0ZOHd9m9qrohPz/YuYX9qg0w7fIGj8p/Lu6nlfU4EmDi7Y9ZJBiHCb1ULR7nlB/4BCkwaczOEzlaLFK7iv9AzwDpkp4q9cXG9tBYbfOmw63wvMUjcL9hy7lxFCjLla+neNDAV612K+fcJz4uzhZOv0pyqeBPh6ImEDPXxIV1pdgjjBxWl/413ntJW9rZF3wMDc07/Vk1YnPvRygy8SDQ7XpYmXmRo4BgyzzHlbL7yLCMoOygNQKWE7RFqj/GBdqAiP8Y8rOdUFjGAM=",
+      "page_age": null
+     },
+     {
+      "type": "web_search_result",
+      "title": "Best AI Voice for YouTube Videos (2026 Picks)",
+      "url": "https://www.therankmasters.com/insights/ai-voice/best-ai-voice-for-youtube-videos",
+      "encrypted_content": "EscNCioIFRgCIiRiMjZiZmU3NS1iZTU5LTQxZDctYTE0Yi1lNDNhMzAwNWM2MTkSDBiiCvOJWZXcgjvGDhoM2c3WiqHHB3QSWaUOIjA/s/B16FThsFKeHwhJHLd8y24BLTebcy5ESOi1XpLo/XyJ6Q+7H7gf+JYRUS9rVEcqygystC5ptHAlzFOrKb5qs2dQ52O3QaJKlABgIk5spiEgjq4i68/4cRFUuoIhWJWNUnwamA6SvXZzUtmKVoqGgFKFXL0uepvjzVZ2WEuprLbwfG2OioZtxhc0EKmp2EMUhxtSrByl7+HayxB4NctZLivhyOVN+4RqWO6qANl77zDO5tQ+HHcL3zqAfW3HGXty4kkK6e57BG5C0l1aJF54NLLxTqj2ZJsp+8JgbXC+LSeGWtJSJlXPqlsLroW80vXT6sYJBYoOfxEEf9P4tQT6Arvx8MqcGkMiL25Bole68sYJFxyzW3Rm9mRAYNVdIhA926/fdPV8LwewElL8kpqXtjECSXx16oCpzDNkHQmuOMDU1ZfW4pUhrweEA1d48CGKSolu+SKOpWNkZvJivnLh21l/OyXCMnHBT9YkRXwJtlVLI6UbKXpZhswdtZmR47Valen9GFyRkn1XOFSxYTAR4pPFssK9Wc3fMW8JrMOvx7zC1NsZG/vm9tboMd/N2fZj4fp0StljSyCfiN7oWXfUuOK7VBQD87uL8IRVwitX9ztg/WoxjkQZUOeV+sMRXjpg5OcZY51hML3/cj3zvogbw2FlsL8ABlmnZ3lF1ai8fFyXXOdYNlPxQaPItpPy+l4ztZ1Y24122zPluuqV96TxrVu3fiyX95NKcu1deufOCzgDOxuRXoNbeEvVr1pTtYMHWf1upUE6BpGpuDb88ttQx5EbJDqYMobQ7uHkiHG1R17UPxmmAnwkO0kVWE/k1VRgxLC0YOf0yqQDkJdRM38YzgkKEvMG00gxFjtzYGmd14rNlhgPJgQ0JpdYsHvqMZqd1n1+Ny+Nb/bOkt0r0eXFu6BuRGRrvd49+dbfNYcGHdqdRRqHl6SPCi+AJZGlIHv5S8yEUpUQ8IxiYU5Dkp6s33Vtmi3c6aOh5E/ZDI/yG/sIsPpuLron6ep6RGloRHwOYV5+zjCGBb/Rzlm1Y/DJM3+xfYDsVEYebaq+obyt2KApl1wPBreMgWn2yBltQQEHhMoJAnSyx85Q/GyzU3vU06GCYvsnRZ/BSaBeF6FxpVe/du/NDWS0zr9XN6s23GP7rbZZE8pwWspQWZN92IhKukWjdblutG5d5baVmGwpVp5cZmz2fmTyzkqbvzpHVRV7LQwUxlAPT6KVZPmGP5p2rMTG1Zr9p2AuqjoMOt4NeoKjPmmuSRdSI5+0hqqfy/52OyHL34j/v8BEGmComUaPfte15aIkxcaci+/z4FD55d2AVOmXK2ozyYrzci6qNaoY68/moiNld1UnOyuBWSge3eP9JeiqR9EhEJ0LBri3ZWahG+HHzQBZJ+Ed9LjccQxlL6C4AqNIB3kO88xzrgX/9wcyfjpfCbz6rg3FBwAE1WDrNJyMWAEgWdU3i1zG5TSxG5Ks+KfFWLG9OMph4/6bnmpm5UK6H0748owg2BqSCjFIbco4HGzigyByXQr8nTqkHMvCgixIznptDF4shbvRwMgxP28Cn6HxHLToVVDwoYILj9gqaYol0PamxO95sX772EPVAIzgrf+GxWH7gFiXPXRQMjMPiapmb3YlaKA6tvEMDIRSL4ncvuXa4B519yie7COfLCFhwQov+vNTKq1KrAsa9VaYeRf/VImlb0oKKSJXKUpoR3R1S0W9h4DQiHXdYDc/wFzCqj//cT2sqClHxf3w/wmS+93q2Mi6+37enkZKcp9xEQRUXDr3a2OC7ZvxfVq9+6xetSfQMZL2K9r91MtiSwzvNGTrS9aiNDN55VkO19cbWhAX1ZSysZfrnw9qAe+rdUnvtvp9hHpIiY+40UGKU4sQJh3WIbJWLprBaZ8I7CyyBWrQXGtNF34zOyqPtejCrCloqiZ5ozNHyILebM1eaPgvxoKPizMF4+DraYz63ildhDrFy5+L1QPFP6w3/ataVT4fcHVjUxnHlz9KajzUGGBJrDq/eMh45QgJ0xblP2XXCV+gyJpkTh1NC+KLAy89QxKWqrk+OF4Rv05aRcwCu4QG918EiP9ux0RdZoqXKhDsJh8Ts/qbBqKDCT2JnTDxXaQ4rWt627cYtfEJ0s2gQFlsmxqu04SLdiC6mW9Ek8ROBfU2100h8D+8zk6kc24/f/hltuf+rDJARz6obMGmpj4nGjy1eC86tBgD",
+      "page_age": "81 days ago"
+     },
+     {
+      "type": "web_search_result",
+      "title": "Best AI Voice Generators for YouTube Narration",
+      "url": "https://www.anangsha.me/best-ai-voice-generators-for-youtube-narration/",
+      "encrypted_content": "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",
+      "page_age": "257 days ago"
+     },
+     {
+      "type": "web_search_result",
+      "title": "AI Voice Generators for YouTube Narration: Plans, Rights and Workflow (2026)",
+      "url": "https://www.techbloat.com/best-ai-voice-generators-for-youtube-narration-a-buyers-guide.html",
+      "encrypted_content": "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",
+      "page_age": "0 days ago"
+     }
+    ],
+    "caller": {
+     "type": "direct"
+    }
+   },
+   {
+    "type": "thinking",
+    "thinking": "",
+    "signature": "CAQSigoKEAgTGAI4AUIIdGhpbmtpbmcSDAddrO99E7hJs2gpyBoMriVDOhlrFS/ho1JyIjBf32rGrVISV9En9dSXRuftJehrPC1pGdTL2AT6za0ldKlt34i+f1eyT3cCkPqEGtAqpwnZ8p7nfgquoUfDoME712Obnfg7CL961RREmIFOuyiDP/6pb4uv9zmwDlVpQdYg/p88c8xnJMh6rnsO4o/wocJJU58Rgx9h5NHARMYG/vf3inn1ENTB8EVCOIU8yaroQFMeCxAYxN2JAXtSY31zNJ2CkN90yysWV2/52D9UKlGyAhfaEvscSV55mWuOjW1qqsbY3zkDmh/NLjKzeGUEj0xuwUagKO1beyyiK7e5nKg/AbJsPIFuGnX5rwxOaaBY+v1dwo9QdXvawQi2dkKMDEJAJ3vS0saVf92AsPF5Ty5aws+lo1bAfINGw5Ad3wFLAw8WC8vQrxd31EBoLa6gnODMycxKx+/AO4CgOXRrQYkFnFOKVUzYaUcVDAC8Edz56XhR0TGK/1L/xoCRuo9Wp1WkXMEA45K7ib4f7ZUQGuVxVMjNfDcrX2pPMlpvgV3uIMTKbNfz5DwacDCJbqgYb9aDMKS9i6XKnIMw+X4fuLL44nB2GpO+mH//IQ5ArmwxkCKeua7N/Jubidjl5Z/iVBT1DZHJp5cJ1/S2q4HUS6TpNlkBZDO/Lx3nWH1aUw/QYCndzanHBr0qoiRRs3ldCSXe3BsMShQJtXiPK4f1sgiX+m+WzOeW64ipAuOYqx2yITCGLnIv+sEzWwmLaQ0jCkHJlT3HVIk4wr5MWzOLa9+Pc63ni0LkNA2Gl8OG3t7wE/DQcRLBBQMc8AkLn49qMNKIOcssX7fSAEV/wLZw55xLLKuqF/yvYz4V9BoTZ6Bjof6H/vAwDiYAfP+Vciep37qg+qE/PnED2fiR6gyxSc+5JUSRjptynyNPiVWn3SPGUFnQoNF17qoFX/xVpdZq03TlF1meboDnHRq3K1pOYIhI06rDuDH/a94rXHzd4AOjC+jBA+0kfHzAd8uKx3UfVGWxF7jmCBwxnAbJsTi3AuaBbYk0E0Biww8fjnkmajN4fsgV1ER+SR7kOMV41MJLXzVC+r1pHKbk02B2dd5mU4AN3jMuSWUJF42WNH8F/KFBsnvuugVsU3g/K2fffltDpFagp8a81oqv8JelivXVkh0+xEtUfzbpyUvM8vj9s3qqBZsgJ5m2+o7juEtv02g/sZFh3V9Sp/FRmQ9UDO/qm53QHGYOHMpFL6jJTJbFk8Dv/dW8IUjBMzI/V/0xEnAazTC5LTqyyV30zxsDiPL+C9pK9v78hsa/mUq8u6nxgJmaSxtSYtzHYED2HupEXKM8mx6ycGea3HAyvhxv3Bqp9Mw/jpZqEReV+Pbwv8xqp8bCbFM9OecF4DTLV2isSKlwZVKcwu8w/F2i3ov/eCTCrAR3F3UkJ3sepLfKW5jusZQiXnejMDnaAz+9hlXIM5IdAve9E4XCcZcgahAp6uMpuFvbZT+AgvvQWlDZ9DsbF6C81tW/Ns46TiKnCOgElsz1zF7+sOzJo3Y6dAcViOb7tk17RB79WuQdirxwJOGrJ4N9dT3dbw/3FpBauE1GAOsThnKwJxtP6SoWFg3u0p+CbiEKkSvExjXr+hCdcw1Umf3wZWjmxH+KClt7B3WBSL9M59X92AmOfdxLxd7mmm0eAp1IigDgwEgK7lwYAQ=="
+   },
+   {
+    "type": "text",
+    "text": "Yes. Several tools generate AI voiceovers designed for YouTube, and they vary in what they do best.\n\n- **ElevenLabs** is the most frequently recommended. One guide calls it "
+   },
+   {
+    "citations": [
+     {
+      "type": "web_search_result_location",
+      "cited_text": "# Best AI Voice Tools for YouTube Videos (Quick Comparison)\n## TL;DR\nFor most YouTube channels, **ElevenLabs** is the best overall pick because it com...",
+      "url": "https://www.therankmasters.com/insights/ai-voice/best-ai-voice-for-youtube-videos",
+      "title": "Best AI Voice for YouTube Videos (2026 Picks)",
+      "encrypted_index": "Eo8BCioIFRgCIiRiMjZiZmU3NS1iZTU5LTQxZDctYTE0Yi1lNDNhMzAwNWM2MTkSDCNErtIzv3Ue9zLSABoMKyH6Vrr/2QWdy63OIjAVFHtL08b8A0mDlppyeW3axs3Z5xeXq/VX5dLJFzEdI5SEuvvuYiBWplGpG+mmvaEqE+kFBFLo44PKcGJWKvrqcJ78wKkYBA=="
+     }
+    ],
+    "type": "text",
+    "text": "the best overall pick for most YouTube channels because it combines strong voice realism with long-form stability and repeatable voice presets."
+   },
+   {
+    "type": "text",
+    "text": " It's also suited to a recurring channel narrator, since it "
+   },
+   {
+    "citations": [
+     {
+      "type": "web_search_result_location",
+      "cited_text": "Choose ElevenLabs when the narrator must carry tension, warmth, authority, or a recognizable recurring identity.\n\n",
+      "url": "https://www.gofaceless.ai/en/blog/ai-voiceover-for-youtube",
+      "title": "Best AI Voiceover for YouTube Videos in 2026",
+      "encrypted_index": "Eo8BCioIFRgCIiRiMjZiZmU3NS1iZTU5LTQxZDctYTE0Yi1lNDNhMzAwNWM2MTkSDJTX3U7Z5VhxGBaaiBoM72TwyVy6O6c8Zv7IIjDbBh68AxvmlVKvro4z3n5A2esBbW5dMoVbFCHthF1lDAS5rXj92myft9MronJIsT0qEylSHzFJAt4Weea8dXVYhijCzW0YBA=="
+     }
+    ],
+    "type": "text",
+    "text": "is a good choice when the narrator must carry tension, warmth, authority, or a recognizable recurring identity."
+   },
+   {
+    "type": "text",
+    "text": "\n- **Murf** is better if you want fine control. Its controls cover "
+   },
+   {
+    "citations": [
+     {
+      "type": "web_search_result_location",
+      "cited_text": "The platform allows you to customize voiceovers with controls for:\n\n- Pitch\n- Speed\n- Pauses\n- Emphasis\n- Pronunciation\n\n## Choosing the Right AI Voic...",
+      "url": "https://www.anangsha.me/best-ai-voice-generators-for-youtube-narration/",
+      "title": "Best AI Voice Generators for YouTube Narration",
+      "encrypted_index": "EpABCioIFRgCIiRiMjZiZmU3NS1iZTU5LTQxZDctYTE0Yi1lNDNhMzAwNWM2MTkSDBNGljlG8AVVNtdJExoMqnzAfpkMsfds6s2jIjC0x5k7LQx+a7cC3tNM9zukqv5ezs6JSIW/uQGnSMdAZ6gx8ZTR2fP7pNfYfVZAfWIqFLzt7Pze429tsNLOTbsnrW2bUmShGAQ="
+     }
+    ],
+    "type": "text",
+    "text": "pitch, speed, pauses, emphasis, and pronunciation."
+   },
+   {
+    "type": "text",
+    "text": "\n- **Speechify Studio** offers "
+   },
+   {
+    "citations": [
+     {
+      "type": "web_search_result_location",
+      "cited_text": "| Descript | Creators who edit narration and video from a transcript | AI Speech, custom voice clones and video regenerate | Hobbyist $16/month with a...",
+      "url": "https://www.techbloat.com/best-ai-voice-generators-for-youtube-narration-a-buyers-guide.html",
+      "title": "AI Voice Generators for YouTube Narration: Plans, Rights and Workflow (2026)",
+      "encrypted_index": "Eo8BCioIFRgCIiRiMjZiZmU3NS1iZTU5LTQxZDctYTE0Yi1lNDNhMzAwNWM2MTkSDG+XLtqHW34JzcsNmRoMcCglczMHuLIaPV/nIjB7iWY4MFigNtuLP16jzDVXYYx8NRTLIFV9LggsdhuucoXuhD7Nlrjkm5gRch66cJQqE1nr8/VuuWrZdTV/trUTAjEKCDQYBA=="
+     }
+    ],
+    "type": "text",
+    "text": "1,000+ voices and 20+ languages"
+   },
+   {
+    "type": "text",
+    "text": ", and it's aimed at long educational scripts.\n- **TTSMaker** has a no-cost option. It's listed with "
+   },
+   {
+    "citations": [
+     {
+      "type": "web_search_result_location",
+      "cited_text": "| Descript | Creators who edit narration and video from a transcript | AI Speech, custom voice clones and video regenerate | Hobbyist $16/month with a...",
+      "url": "https://www.techbloat.com/best-ai-voice-generators-for-youtube-narration-a-buyers-guide.html",
+      "title": "AI Voice Generators for YouTube Narration: Plans, Rights and Workflow (2026)",
+      "encrypted_index": "Eo8BCioIFRgCIiRiMjZiZmU3NS1iZTU5LTQxZDctYTE0Yi1lNDNhMzAwNWM2MTkSDNzutCahySo/urULphoMzFJTTfyEYN/ycFgYIjBcnaV827IDsSsafczlRj24f1CcN8QlhIMTsuruAdziUSv++q8zzD2LphC2hETqTN4qE2reMOkFThLzjZ1u0x0WkugdvrEYBA=="
+     }
+    ],
+    "type": "text",
+    "text": "free commercial use, 20,000 characters weekly"
+   },
+   {
+    "type": "text",
+    "text": ".\n- **Descript** lets you edit narration from a transcript, which helps if you often change scripts late.\n\nOn YouTube's rules, one source says "
+   },
+   {
+    "citations": [
+     {
+      "type": "web_search_result_location",
+      "cited_text": "YouTube's policy as of early 2026 is that AI-generated voiceovers are allowed and monetizable, provided you disclose synthetic media when it depicts a...",
+      "url": "https://oakgen.ai/blog/ai-voice-youtube-narration-2026",
+      "title": "AI Voice for YouTube Narration That Sounds Human",
+      "encrypted_index": "EpABCioIFRgCIiRiMjZiZmU3NS1iZTU5LTQxZDctYTE0Yi1lNDNhMzAwNWM2MTkSDDrxfDWKjFih9g7OAxoMNhFh5Y3b1ZnAHI6dIjBZiwCe4sUWHdvexQlEdJpy9JqAun0ALdxLUBYtmbjS3AM+N25+bNUwcu5s3iWFYhEqFMIRZfc5CzvZS9NWZcZcOveviidsGAQ="
+     }
+    ],
+    "type": "text",
+    "text": "AI-generated voiceovers are allowed and monetizable, provided you disclose synthetic media when it depicts a \"realistic\" version of an identifiable real person."
+   },
+   {
+    "type": "text",
+    "text": " Another warns that "
+   },
+   {
+    "citations": [
+     {
+      "type": "web_search_result_location",
+      "cited_text": "The supplied vidIQ reused-content guide warns that mass-produced or generic AI voiceover content may not be eligible for monetization.",
+      "url": "https://www.gofaceless.ai/en/blog/ai-voiceover-for-youtube",
+      "title": "Best AI Voiceover for YouTube Videos in 2026",
+      "encrypted_index": "EpABCioIFRgCIiRiMjZiZmU3NS1iZTU5LTQxZDctYTE0Yi1lNDNhMzAwNWM2MTkSDPcl9u7Q8bwHGES0RBoMKGgTbIu/IBhz2HnLIjBvTYlxLr93HKAU7z/erI+GF30Rq8lmccLCuSabUhwKmWL2zq4Dy136/4xsCtq9kCAqFJR/Y59PAz+jqpZ8dwfTv+hT3kalGAQ="
+     }
+    ],
+    "type": "text",
+    "text": "mass-produced or generic AI voiceover content may not be eligible for monetization."
+   },
+   {
+    "type": "text",
+    "text": "\n\nMost of these sources are vendor-affiliated blogs, and pricing changes often, so check each tool's current plans and license terms before committing. Also check YouTube's current disclosure guidance directly."
+   }
+  ],
+  "container": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "stop_details": null,
+  "usage": {
+   "input_tokens": 14301,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 917,
+   "output_tokens_details": {
+    "thinking_tokens": 253
+   },
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard",
+   "server_tool_use": {
+    "web_search_requests": 1,
+    "web_fetch_requests": 0
+   }
+  },
+  "diagnostics": null
+ }
+}

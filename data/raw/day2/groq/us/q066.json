@@ -1,0 +1,79 @@
+{
+ "meta": {
+  "run_id": "day2",
+  "question_id": "q066",
+  "engine": "groq",
+  "market": "us",
+  "question": "video edit text editor",
+  "checked_at": "2026-11-19T03:49:16+00:00",
+  "prompt": "video edit text editor",
+  "location_setting": "none (no web access; model knowledge only; max_tokens=800)",
+  "model": "qwen/qwen3.8-27b"
+ },
+ "normalised": {
+  "location_setting": "none (no web access; model knowledge only; max_tokens=800)",
+  "model": "qwen/qwen3.8-27b",
+  "answer_text": "It depends on which type of \"text editor\" you need for video editing. Here are the main categories:\n\n### 1. **For Editing Video Files (Video Non-Linear Editors)**\nIf you want to **cut, trim, and assemble video clips**, you need a video editor, not a text editor:\n- **Free**: DaVinci Resolve, Shotcut, Kdenlive, Clipchamp (Web)\n- **Paid**: Adobe Premiere Pro, Final Cut Pro (Mac), Avid Media Composer\n\n### 2. **For Editing Text Overlaid on Videos**\nIf you want to add **titles, subtitles, or on-screen text** to your video:\n- Most video editors (listed above) have built-in text/title tools.\n- **Canva** or **CapCut** (mobile/desktop) are great for quick text overlays.\n- **Subtitle editors**: Aegisub (free, for .srt/.ass files), Subtitle Edit, or built-in subtitle tools in Premiere/Final Cut.\n\n### 3. **For Editing Code or Scripts (e.g., for Automation/Rendering)**\nIf you’re programming a video editor or using a text-based scripting language (like Python for ffmpeg, or Lua for OBS):\n- **Code Text Editors**: VS Code, Sublime Text, Atom, Notepad++, Nano (Linux), Vim.\n- **Why?** These are better than basic Notepad for syntax highlighting, error checking, and plugin support.\n\n### 4. **For Editing Metadata or Project Files**\nSome video projects use XML-based project files (.prproj for Premiere, .fcpxml for Final Cut). You *can* edit these in a text editor, but it’s risky and not recommended for beginners:\n- Use **Notepad++**, **VS Code**, or **Sublime Text** for safe text-based XML editing.\n\n---\n\n**Please clarify:**\n- Do you want to **edit video clips**?\n- Do you want to **add subtitles/text** to a video?\n- Do you want to **write code/scripts** to automate video tasks?\n\nLet me know, and I’ll give you more specific recommendations! 🎬⌨️",
+  "citations": [],
+  "web_search_used": false,
+  "truncated": false
+ },
+ "score": {
+  "mentioned": false,
+  "cited": false,
+  "google_position": null,
+  "first_mention_rank": null,
+  "competitors": [
+   "Adobe Premiere",
+   "Canva",
+   "CapCut",
+   "DaVinci Resolve"
+  ],
+  "competitors_in_order": [
+   "DaVinci Resolve",
+   "Adobe Premiere",
+   "Canva",
+   "CapCut"
+  ],
+  "competitor_domains": [],
+  "cited_domains": [],
+  "answer_box_present": false,
+  "answer_box_domain": null,
+  "aio_present": false,
+  "aio_source_domains": [],
+  "score": 0
+ },
+ "response": {
+  "id": "chatcmpl-b45b33c3-971a-4929-b36c-ed80ac094b1b",
+  "object": "chat.completion",
+  "created": 1795060158,
+  "model": "qwen/qwen3.8-27b",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "It depends on which type of \"text editor\" you need for video editing. Here are the main categories:\n\n### 1. **For Editing Video Files (Video Non-Linear Editors)**\nIf you want to **cut, trim, and assemble video clips**, you need a video editor, not a text editor:\n- **Free**: DaVinci Resolve, Shotcut, Kdenlive, Clipchamp (Web)\n- **Paid**: Adobe Premiere Pro, Final Cut Pro (Mac), Avid Media Composer\n\n### 2. **For Editing Text Overlaid on Videos**\nIf you want to add **titles, subtitles, or on-screen text** to your video:\n- Most video editors (listed above) have built-in text/title tools.\n- **Canva** or **CapCut** (mobile/desktop) are great for quick text overlays.\n- **Subtitle editors**: Aegisub (free, for .srt/.ass files), Subtitle Edit, or built-in subtitle tools in Premiere/Final Cut.\n\n### 3. **For Editing Code or Scripts (e.g., for Automation/Rendering)**\nIf you’re programming a video editor or using a text-based scripting language (like Python for ffmpeg, or Lua for OBS):\n- **Code Text Editors**: VS Code, Sublime Text, Atom, Notepad++, Nano (Linux), Vim.\n- **Why?** These are better than basic Notepad for syntax highlighting, error checking, and plugin support.\n\n### 4. **For Editing Metadata or Project Files**\nSome video projects use XML-based project files (.prproj for Premiere, .fcpxml for Final Cut). You *can* edit these in a text editor, but it’s risky and not recommended for beginners:\n- Use **Notepad++**, **VS Code**, or **Sublime Text** for safe text-based XML editing.\n\n---\n\n**Please clarify:**\n- Do you want to **edit video clips**?\n- Do you want to **add subtitles/text** to a video?\n- Do you want to **write code/scripts** to automate video tasks?\n\nLet me know, and I’ll give you more specific recommendations! 🎬⌨️"
+    },
+    "logprobs": null,
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "queue_time": 0.0517131,
+   "prompt_tokens": 16,
+   "prompt_time": 0.000799659,
+   "completion_tokens": 460,
+   "completion_time": 0.873965902,
+   "total_tokens": 476,
+   "total_time": 0.874765561
+  },
+  "usage_breakdown": null,
+  "system_fingerprint": "fp_21e59ac2de",
+  "x_groq": {
+   "id": "req_01m7ryrkdnehmtxsh9g3qmcq23",
+   "seed": 1029313191
+  },
+  "service_tier": "on_demand"
+ }
+}

@@ -1,0 +1,420 @@
+{
+ "meta": {
+  "run_id": "day2",
+  "question_id": "q097",
+  "engine": "openai",
+  "market": "us",
+  "question": "how to schedule posts to youtube and instagram",
+  "checked_at": "2026-11-19T02:43:26+00:00",
+  "prompt": "how to schedule posts to youtube and instagram",
+  "location_setting": "user_location.country=US, tool_choice=required",
+  "model": "gpt-5-mini-2025-08-07"
+ },
+ "normalised": {
+  "location_setting": "user_location.country=US, tool_choice=required",
+  "model": "gpt-5-mini-2025-08-07",
+  "answer_text": "I looked up the current official flows and common tools — here’s a concise how-to for both platforms plus tips and limits.\n\nYouTube — native scheduling (YouTube Studio)\n- On desktop: Sign in to YouTube Studio → Create (Upload videos) → fill in title/description/thumbnail/etc → under Visibility choose “Schedule” (set date, time, timezone) → Schedule. You can edit the scheduled time later from Content. ([support.google.com](https://support.google.com/youtube/answer/1270709?hl=en))  \n- On mobile: open the YouTube app → upload via Create → choose Schedule on the visibility step and pick date/time. ([support.google.com](https://support.google.com/youtube/answer/1270709?hl=en))\n\nInstagram — native options\n- In-app (quick method): In the Instagram composer, prepare your photo/carousel or Reel, go to More/Advanced options on the final share screen, toggle “Schedule this post” (or “Schedule this reel”), then pick date & time. This in-app scheduler is generally available to public/professional accounts (Business or Creator) and behavior/limits can vary by account/region. ([theappguides.com](https://theappguides.com/instagram/how-to-schedule-instagram-posts/?utm_source=openai))  \n- Meta Business Suite (recommended for reliability, desktop planner & cross-posting): Connect your Instagram profile to a Facebook Page and open Meta Business Suite → Content / Create post (or Planner) → choose Instagram (and Facebook if you want cross-post) → add media/caption → “Schedule for later” → pick date/time → Schedule. Use Planner to view/reschedule/cancel queued posts. ([alongrail.com](https://www.alongrail.com/guides/schedule-post-meta-business-suite?utm_source=openai))\n\nThird‑party schedulers (useful for cross‑platform or bulk scheduling)\n- Tools such as Hootsuite, Buffer, Later, Sprout, etc., can compose and auto-post to YouTube and Instagram (they use the official APIs; you’ll need to connect/grant access to your accounts). Good for multi‑platform calendars, analytics and bulk uploads. (Confirm which post types each tool supports — e.g., Reels, Stories, product tags may be restricted). ([help.hootsuite.com](https://help.hootsuite.com/s/article/get-started-hs?utm_source=openai))\n\nImportant notes & limits to watch for\n- Account type: native scheduling (and many third‑party API posts) generally require a public account and/or a professional (Business or Creator) Instagram account; make sure your Instagram is properly connected in Meta Business Suite. ([blog.hootsuite.com](https://blog.hootsuite.com/how-to-schedule-instagram-posts/?utm_source=openai))  \n- Limits and windows vary by platform, account type and region: Instagram’s documented daily/advance limits have changed over time (reports commonly cite up to 25 posts/day and advance windows around 30–75 days depending on source and rollout); Meta Business Suite’s planner is the most reliable place to confirm what your connected accounts can schedule. If exact limits matter for your calendar, check Instagram’s Help Center or the Meta Business Suite planner for your account. ([aisocialmedianow.com](https://www.aisocialmedianow.com/blog/cant-schedule-instagram-posts?utm_source=openai))  \n- Creator Studio (old desktop tool) was folded into Meta Business Suite — use Business Suite for Instagram/Facebook scheduling now. ([socialmediaexaminer.com](https://www.socialmediaexaminer.com/how-to-manage-facebook-and-instagram-accounts-after-creator-studio-sunsets/?utm_source=openai))  \n- YouTube specifics: scheduled videos remain private until the scheduled publish time; the publish date shown on the watch page is based on Pacific Time (PST). Also check copyright/music/monetization settings before scheduling. ([support.google.com](https://support.google.com/youtube/answer/1270709?hl=en))\n\nQuick checklist before scheduling\n- Connect accounts and grant required permissions (Instagram ↔ Facebook Page for Business Suite; connect via each third‑party tool). ([zolyp.com](https://www.zolyp.com/blog/meta-business-suite-guide?utm_source=openai))  \n- Prepare final captions, hashtags, thumbnail (YouTube), and subtitles/metadata.  \n- Choose timezone and confirm scheduled time in your target audience’s timezone.  \n- Test one scheduled post first to confirm flow (important because some accounts experience rollout glitches). ([schedulesocialmedia.com](https://schedulesocialmedia.com/guides/how-to-schedule-instagram-posts/?utm_source=openai))\n\nIf you want, I can:\n- Walk you step‑by‑step through scheduling a sample YouTube video or Instagram post (tell me whether you prefer desktop or mobile and whether you use Meta Business Suite or a third‑party tool), or  \n- Recommend the best scheduler for cross‑posting (budget, platforms, and needs: e.g., bulk upload, analytics, team access).  \n\nWhich would you like to do next?",
+  "citations": [
+   {
+    "url": "https://support.google.com/youtube/answer/1270709?hl=en",
+    "title": "Schedule video publish time - YouTube Help",
+    "domain": "support.google.com"
+   },
+   {
+    "url": "https://theappguides.com/instagram/how-to-schedule-instagram-posts/?utm_source=openai",
+    "title": "How to Schedule Instagram Posts in the App",
+    "domain": "theappguides.com"
+   },
+   {
+    "url": "https://www.alongrail.com/guides/schedule-post-meta-business-suite?utm_source=openai",
+    "title": "Schedule a Facebook and Instagram post in Meta Business Suite (2026)",
+    "domain": "alongrail.com"
+   },
+   {
+    "url": "https://help.hootsuite.com/s/article/get-started-hs?utm_source=openai",
+    "title": "Get started with Hootsuite",
+    "domain": "help.hootsuite.com"
+   },
+   {
+    "url": "https://blog.hootsuite.com/how-to-schedule-instagram-posts/?utm_source=openai",
+    "title": "How to schedule Instagram posts: 3 best ways for 2025",
+    "domain": "blog.hootsuite.com"
+   },
+   {
+    "url": "https://www.aisocialmedianow.com/blog/cant-schedule-instagram-posts?utm_source=openai",
+    "title": "Can't schedule Instagram posts? Why the option is missing · AI Social Media Now",
+    "domain": "aisocialmedianow.com"
+   },
+   {
+    "url": "https://www.socialmediaexaminer.com/how-to-manage-facebook-and-instagram-accounts-after-creator-studio-sunsets/?utm_source=openai",
+    "title": "How to Manage Facebook and Instagram Accounts After Creator Studio Sunsets : Social Media Examiner",
+    "domain": "socialmediaexaminer.com"
+   },
+   {
+    "url": "https://www.zolyp.com/blog/meta-business-suite-guide?utm_source=openai",
+    "title": "Meta Business Suite: A Small Business Guide (2026)",
+    "domain": "zolyp.com"
+   },
+   {
+    "url": "https://schedulesocialmedia.com/guides/how-to-schedule-instagram-posts/?utm_source=openai",
+    "title": "How to schedule Instagram posts for free in the app",
+    "domain": "schedulesocialmedia.com"
+   }
+  ],
+  "web_search_used": true
+ },
+ "score": {
+  "mentioned": false,
+  "cited": false,
+  "google_position": null,
+  "first_mention_rank": null,
+  "competitors": [
+   "Buffer",
+   "Hootsuite"
+  ],
+  "competitors_in_order": [
+   "Hootsuite",
+   "Buffer"
+  ],
+  "competitor_domains": [
+   "Hootsuite"
+  ],
+  "cited_domains": [
+   "aisocialmedianow.com",
+   "alongrail.com",
+   "blog.hootsuite.com",
+   "help.hootsuite.com",
+   "schedulesocialmedia.com",
+   "socialmediaexaminer.com",
+   "support.google.com",
+   "theappguides.com",
+   "zolyp.com"
+  ],
+  "answer_box_present": false,
+  "answer_box_domain": null,
+  "aio_present": false,
+  "aio_source_domains": [],
+  "score": 0
+ },
+ "response": {
+  "id": "resp_028659ac865411d8006afe624ff7ac87d09a62d1e6329b88cf",
+  "object": "response",
+  "created_at": 1795056207,
+  "status": "completed",
+  "access_programs": null,
+  "background": false,
+  "billing": {
+   "payer": "developer"
+  },
+  "completed_at": 1795056264,
+  "error": null,
+  "frequency_penalty": 0.0,
+  "image": {
+   "context_compression": "disabled"
+  },
+  "incomplete_details": null,
+  "input_transformations": [],
+  "instructions": null,
+  "max_output_tokens": null,
+  "max_tool_calls": null,
+  "model": "gpt-5-mini-2025-08-07",
+  "moderation": null,
+  "output": [
+   {
+    "id": "rs_028659ac865411d8006afe6250762887d0ba73689348309251",
+    "type": "reasoning",
+    "content": [],
+    "encrypted_content": "gAAAAABq_mKM2p9mtPkCzNbKpG8gqAn-oLerlFqrWGZsznF4ZVaN2mO33KLDZJL3NQPRqIAccSBTSiLg_NWOhSn0E38UXR8Kwl_nKYMOD2KPw4vBdTnoU_HrX4jeFY2agN1oKYKCOuVMRlZ_oeTo0m0s63CkJcWFsmtqLYS9loc4PUuGb36WlqHqae2wqIaYMnsWw-e-1qJtQbS8oX5nwA60hcgqn0uvr0ldB1uRorVPHd96e-CQAPMGn8EnnEDX3VAoUI_WK-B_hTrnR9RlNvb1tIVonEpIlhlsN5w-5x8KndtoGJKcve1SP5bMG_3li69uIAJ2uhSeVuXTag8U8qWy8SEQRRRqpltFOI0iCDCQKYSX4gzybEFAnB97kzz-YP7HVCU0hRit9Is2bu5Qen6gDDvfZvTvO5Zdbpk9ymoj0d2aPRQOtpgP3alHElbkN7JSRDx8reghdUKJsEq7ZFxhaqB_UfC_1GtQ1LRc5-1s_nSv8KQ_XKcdu2AwAPp25hhH9v_0BBGFHNY3OE0tUksSVdBpThhGvNI5CRY1FOy0vHyS-UiFABWXd9Gj14LVpM4D3ZMp7eRp0YAf0buUKmZIt0bDfZsrBhEnH_melRVU4DWM8sgH8p1BCIivH0aGbKyT3VK4k0XJp5QnffhDOBfvPHo-mmHbUaG9PKvjii92uFFYvPnczcdSPlGyuzRbprN86-D1DejKfl63oOK0X7e8nhAptoWp6qb7RtNIg69xvLCHMbLPA-JhPApRLHZ_3SlaFbVhdBmCS30X9xmx1zJNk-Jssc7_aVGiDQNoTWBlmm5sJ3SrvZrX48eduYfXg0MFXQaE4bVFBtFl2V0DUkFAU974PBdt5gvwuPbuUKzAFXxOVBB9J_8GFi7hxDkASyzL53-UbdrOweMIbSzm0xEQTh9xo32CwFkB8lGq-CbFedb6ipapPYVoQ-v1QLeWeTBSDA11wnjKZUPoT64voUyQ0uNi3Xx6UqEMvqHxH2ST9uIqP8i8-u8_154FqYkoNjaFJqH8a5fbTR503TuV0MS9BPd8MmpqQO_mIgjJQhWmxStlmrdujUAPdzJVOX8tX5cTGrVUcDIBqo316Hdc6wC7YpAw3iZG7qM255UYFCoEK1gPDMvKHT0yvTNDiEWTVEuY2z34JyWiFwkAGZbjSHiOY36YzN-ux3kfT5x-aYvwu6DwDbUutkKDOzn1PVD4Ka3gL9RNDSZUy79J_dv6YOGNh7JAeetJebpT76TN2y46ZNLOmM1AwvcmARotbfATi1SKBBr2k1b5OwFrmxHWr0qzAagz2LavCM5-n6bNBEMdpVCLrOoJeDcBM4OJLqMx4SU5rbLeYVTNNLDNaY3VIWcXYvehTiy3I2cpJCGCxjVFkgnitn_58v5ZQxSP5xTWGcpVkrfMiq0flK8K2uUCfHQ4XOspwq5jfzYvnMerBnwy3zl5BQJPV8wdTR9VuUkdOOtJdnciAHxK-ziE9pXw2jVLXSvp9GGCaTFaFlGU8cjkQM60aAdGeM0Xnv8LslsuzR-d0oyWq5R0aIK88Ff0USysWAvAkSByTyb-bI_SrGexuPfwAJb3djYeBvtHEntLcCtKoBzQEk9CBWoaIiz7Wi9k1G4AtFln37yQ4lG2_kwsZWPawwA9BnSqPaK7hgVteozZPKm-Gkj3MKT60QZWms9Fd3djDml398Aur2-HEOtIe_zJNdGiWpz57PA9qztkctXwtxnHlz5M-b_UF6xh0spfTI8HcFYu2ZsqbrkpvFKxH-OJZyo_BEoYXMuV_6M8w1hEuwgc7Y-MMrpLhdwYHUg2mLlJd9AIDthrkAsjqnncID34jxwY5Q0KNq1km1AEVjC1AUj7-cRoEfost2_tMnMrtyw4WtMxTipf6NTr4ud1ig7T12cqxDV6auTnCKyKvmfDJ5Paj3SZnCKg8UBIxZtPdGl6TtrI4HiN_03QhhNa3WHa3gbHcSrEunhEf0cSyLzvdWEBP-xXE7njz0ltYtJ7Ags3NlLrAPkBgkSdhz9A8eadywL4el6PiIfiE2X3z7Y5DZrBsJ5NJH9zK_4TcgmMuvXIOCmhc7zXJJIM227biRpUGx-D5qN_ZRJXw4DT-oGfJQDndNQHhJef1yQ_hbyfNI8pETUWyMEZScqAxyDCxDRfP3LR-vUhl2DHlua35ftfNjjw1PQgzNOAI6Qcx9DtoZSmkBFBkJFj9REAKdKJtlEaexHS3EmrJzUoAtDI8cFYz7RvvML4mgbfPvuNmE2pqhyQYFGZMWQgv2oUYcLSCrGU8OKFpHNtoQgDQNf1Qab0WfMYzJ3rg5r39RLk2u7KjXehcffD818iMC42LOSAMpTF5LhSy1tE6crG-DnWhn3UqNFMHEhXkFXwI5QGcZ6bge5UIxLDtoYYwTT4ZtDIq2VC6-GlvQfd7QFTDpkDxL99S3fApSrD04s4Y5fUmibDq1VH9FfFDjs3PWiMKAsKz3flbUf6KWbpVEM2wvfwwFoK-M4HIWjjZfGHv0bNQEkJORJWU08hVJB_rLbOlxHh7P7GwhFcFOZDYBb9iDThQVgi7Xu3OzfHDpvQqgTPc8i3mw1xSXYWp0SrHblf_4M94BqNLpB58SASvxRg8ipAnELDpJKNTvVkDpTEWekEOIow-AydREaUpgThvgP1kNbKYqoZ8Jzd8ffzDQv-9SVSanYEfpE9plY2HLUTy-z1n4W-ewZYpPWupLmJgSyet5xzQrPhfZD9jEQPHh5ZNmzZAun6_8-9lvXWKZrKaEbSJQHbAUww-stIHprcy_NemR54oD8iYkg2seGsL4HC08AmQS2I0BMjs1uAqV-vc51GGGCICDAOkUdSinMidG9HbuPen4cBpoBQPbEDm3csRW2BNfRLH_mxCzhiXYthA3nzyYANgfjq3Rw-4EBjjHnvGhQ_IMwVDUcstEd8-GJjo1H6JWOyN-I3f6LYmRDcZ3ZXRt-znPTttWfDmGV2Xjr3FxXCtd9A3FpIhFSKazSgxUXtcjYgGBOBcFYT5fmb-DQpJZ7773y7ZsxJYC8eNGwr_Rd-hPPqjLgo0Fi9b6PxyhpWkdX5UYf7G8wl9CJGeXfNPHGc1u5Exff-alRX4RlrExl0dPkZYI-jByeg2zUnxQTOkcCAPSF9Qo5TMQJjJFRM_qBaTXXZNmHfvJu0B19CnSjOnIasbBrJ1e0CdiKN77wrOzSPi76KGH-ruJpcRNiX_Q7AkelnnH-oSLGKSjLKXbjbSB816DeU3TyKIJ5LjIRm8Fo9ooraEfcrkbA8-VWtg83QYVdr1RC_0FaaU5Fx_AHeFKpDLEJtQ7UQPX3uGRtplpZX4K-VCouclrZU2TWf7PvklM28InkBqnhdgsKqHFJpajA4R6yLDUeh0OC1eqWDNpHFGnVfdo1ol5Nv3FHhQaOKbeR12VvxOB-1DA2LrNVQ1p8ZmqTBDsVJeVMHGBUjBGyV9I2jfJQ3wOhoFWDyznaaBme_0b-PuiFKP9gyRrldvEzCkmBg6cBQlKXamao87BnF-zxuHjryblBaZJUFGDGEO9n5XJg7-G2E0gCQRDk1OsLUvJULSEkf1_OI6gBtBbui5GYn_SOGz1o0Z0Qx1fz7flL6Hvfojzw7FmqZt-slTTDZn2g1_Tb_bx3dxGAH8kPJHhHZaSk6suNmLtVydECdJBRo8W9hZLKw6B9OTrG68uyZdLcCH_Hq1nw4GI94z9MbmAN8wT8KutICUPEVhpB5Nv-RfGbdsrdAmHcZLjM-_vLyNUN0h3i5BfwqHS0nW4B6y5a9wfbctsT8D_AsrhDSjaUx66i9rMa1-A8fHZIpDyVJdBG0qTmhiUqD8QSA-5jOMnZD11wjyGTEsgwpxGABlzraL-W-cd07XRNad8Uj2I11GXQnJv3rCQf39asc6ZcIpJ0LQjUw4_h7kiloLriA3wQvpS15baHMpSrWYMSZrRnL5QoWVv4UdZcqVSEZMCie5ajQDjAdzZdVnrTl3qCxIEd2wVKMdf3yLXmdwW_7HJw9MkgBAPvl-gyAPwxmdY5z5BEhT_XIR0NRR95n7xQjLYsFDxue4LUHZ-7m_yJOoFY_8rFQe4bgezx9bpG9KpCJRlOySxXW5TgiWcypSozovgeqlHON_lOOwa9MVHM3KQznmeFvyEi0TrznA4BuknvtT1JmgmdkrGZGrxTI-DXu1OQJu6TLjBuxLz2cvuM9-cfXkRiVrVP8HQBST5uihVqJVEngf7bJIKnF33XAbJ8n6x74pxDoGutjo_GSbnFUBAURDDwpnR5nZ2wuOZqFfpSdQSoRXPJePuaeeGqBS6-P8oSJTvKYebgD9qXLVMSzl2r0Zq1o4QLzrvsX1hbRMhtvNSs9UXDSfNl6gR2OdQuxQ-oQgTbB5XvXX9hy1oXozyvIb_U5wvtQym5HKO7xko-41yyK_-rtSovaK3AJsLDBrCvuTDljvaUbC8wM_j-NF0CuDpEF9Fke71Ee7t5lqJTyErRzykc_YWd6LyML-8BJS_p2zrtTAYjRnEB720ml6P9w9oIJCELDGBwbrz5-532OdQmiHHTjT-8VSGKzgHp9HBXjSl5VknHyAn96a9QFDR5KWCW4NJGU7c3FR0qUDP-eFh_MqfTIB0OyQCODq0Gop1p0bUcCGbitEuct5o3O7U6bwGzAPG25hyirWheRE9ZbiNnKRPLD_fKOsRYzTDl4eUj8APAYkM78aexIMCve-U-8-WRQRbbasRhRX-exV6g30OavtlJyaU6gh9HjubY8_U0uNm-8bn5RkI30SyEP3Jvqg_luCwwRTyo_Zs0Zmb28QaEnsGseXXnh_M-naFciNoGBN8K6sG34oLfIEfGBkyMB6hi6Yv5Rr3w7y37zk4rmRLf6NBXC3qtHQHzgHIaShuzqvnmXZIRC8AbxYUJnQPwQRAElVLIMRENlrTXddlQi44VSTouofJN2wl1TkqPzEboUX1DzU1s834VRL7K5Rex9mY_UQ7rKCIxs3saAk4yuJjFDDFZTPnuWiEc-8WtVAxh9c6XYopBB2Te1EuM0Wa5m8Xfv0YTVkehLV8fpI1pgCn0kwwLP2G3fkpNtQI8F9zoGTyHlfiyDNWv6FXiNTDKa2GVf5kQ49fbUfNhdRlzWPC5HntfPBhZb4nu2bhu_TjBSXb4gdiYsFTQREEPKA9rBy-2JGUJnCS2LBbS_HzwxGI5b1ZaQFMxwtBGa6T29iXKKmX8pE9k0sSGEMBhFKif2BInA630gjiuUupdqUrqG2iO7tPjzXxj5CmTIlG9-syCy6HMj0rRW47GkQDxj1ztbrRDcBVFY5wfgHcMueFLZFkMlGhtTHt2e0NaX4nDYtEBKB85Lry5WUG69hFuOLy8jq0S_yh_hw95e4hUwyAYpz_yO9mLlrynpbe0p99I6PMf6Rb75iJGf3JgSUpPnyLXz9cUloeoxaRhjnuOpZIOmV31eGGfG8X-8Tbj_GHUi5ZpZTvvlEsoAxL-bHTDNz5M5JiJ7tlEYUrX8zBSr0Ri577XuVhDHCFY1Vis7jfsop1j0Kb-xauIdklxxqdhOv2_st6oJFr_HpT5ohRLp_JqvdwyfcRpUXMs38go7qGrisHF-w2zNRaA-WY2RPWKCA7OUKenoLiwdJqBiKwRUAKUmjGWjd9Jku62BhjVmTEqy7nU5TDfX6UuPvQOgCD6BmHayLXR_okhwXfcGsPcRgcZlRkBsRM5rG3G7EmqZ06tHvcKYIS5fbYo71_2L-KgInYSWITfsruAvLq0B5mqE2ZUmU6-dPDaAcEcXjOHcz9-l4BvxliSAmEOO9Os0sLqfMd3h9r5xfqifYGlGlgV2HTh6Pozh_Iv13-AUKO1lBgIprahuobreDpScVNfUg0aKeLkl7QR1kRTHBQHsmjW3bK1wLf-cpFwzu5OPxvNMDXSgXUE48x7ivRwPwGQmfylY85uOHDcBkTDmeDIw7WI1f99gZA5JMzBOFob8Z6QYpmQXtjEbjt_JVecgWf25M6Vhf144C-i5sZHKret9KvcZoAqk3dhefj2EuciGZ2zUiJbO8Wo21zOwkB3kTQbS2WQ94dGZ3ky3491VpCiTHDCuHd6s_RKRLsn9naDBG1lm4FhdPzX_UHHC9K275JjnTj38ma-dEiRK5hqr1738cjVciNsGwZVSZTx8MloMixwkT0L0t5RuhlMTdw2TKQnk-SvL3QuJvTkP8tI8cFg_nqQ4D--M9DHcT32UWqID7GbB3nY3bKNKaQ8VMvTE3WtoJ3UfN9GY80dWkbthfhJqoCYkgt1U0x8kqXgYnkQoCad1GDwjRpVXVcTJ3V5WAPIvxqZsrZl3Ud1ZF1inUZNmvhHzdHSx6z7LVfGxoBgAKaoZrP9Nggf1BR3Y3263yjNfXzPo9EemlSFqHZIXulhePMPDXXEFzYb2e3TmEVkuYe6R7vS1Aw-mRy8aQojKkH9TGxhp61Mhpj7i8fE2oXmZG9p86hwSlB-0jqia6yp2OUaAduCnOM0nLvULA8j6uMycxc2MnAqTMkaBxZg=",
+    "summary": []
+   },
+   {
+    "id": "ws_028659ac865411d8006afe625406cc87d0908d7205d45b1439",
+    "type": "web_search_call",
+    "status": "completed",
+    "action": {
+     "type": "search",
+     "queries": [
+      "How to schedule a video on YouTube Studio schedule video YouTube help",
+      "How to schedule Instagram posts Meta Business Suite schedule Instagram post guide",
+      "Can you schedule Instagram posts natively on Instagram app 2026",
+      "Schedule YouTube and Instagram posts using Hootsuite Buffer Later instructions"
+     ],
+     "query": "How to schedule a video on YouTube Studio schedule video YouTube help"
+    }
+   },
+   {
+    "id": "rs_028659ac865411d8006afe62564de887d08d9e1a604e680bd2",
+    "type": "reasoning",
+    "content": [],
+    "encrypted_content": "gAAAAABq_mKMEdqrm9l2a80Ke9h1ZSyROBMn0UwDvLg-yBR79h0oHBLeP4J983z3_Zm2eZGSC2et3xNNt88YxA9XCv98C_xIMJ0NeEX5nFjiHoFg-epoUD38ojR1z1Q7qZAPU3L_ndtaFtPMCrSaLiMCjWvwd_cqikdhDAsZrZKDtx5uIrCbDiBDUqxjS2COSJlBySb1KdelEmmU3g04QnU92k4aRNZnLq8-_bLuVXcWnG0KnR1iQYFthQxJD8WET3Ifm3aRCUX9r93cKxBf7XSWRtZ3IcZhzsW3Nj2fMU-H10QBeaxSdZ1VEixfcbyyfUNhhv-dAdKRPY1wNz8RFlfXWezHivNVSHm0YpFrP5BlfgPy-GkbEVEvjKc1PakzLLkFMK7ZmvPSHeEIIfDUKnO7_G_tPB6OP-w09UME-kz0VwIlMNZuXBoJ1yVXep56BPQvTZI5bf1i6y0PZsi-E2rS399AiuNEI69cmgm5ZK8qMeN8ES71noXlZK8jdQJOvBzm2exnSmOUby_KuwROH7DUHCdjNIhSaQgOI9Ss9_AZWXR_ggUzvp8erYLxfMBG0Z8l9Mply4KqH0pLPSvzMsATR2W7yFsTSSHt-1s8dugMmCllW9EFP9QNHIfVV0ORgIWklaWJbFPYBDgbnjhcngMKUZfEIlJAKxfTK1tweFsn7M5vZglV5Y_QZSVbVCpDjXsTjlUyi5dXKFBSba4mvbStYN8CzpvqM4T0GwuQFNQhCCP01-OzQPd3eycg6OZRULSpvXpoPz1-fKublaU8zR3isJQUmh2GkrYMYfLb9ph87OcdX_FSp7rH-0ljI6DYXnmEZka8HPvmC95g7tFMVzFbJVVn56gFs0nMk0Xv85iXxE3xrEMkNs5SLHmISfNmab8xg7HAekUd-qedv6J3vhrpW-yPVEquQYsI7AGgC1PdPaLXiEJUCQxoaA-cJ6oqArNUA82y8wTvXDQrTh4oQV4_LzFNjM5HCPDhIdm6LKjsgYy-TfRJaXZ94TdHz82AZiZ73sXeMSUMNRXKNQK0S0__lfc8wBksqDtwn02m_8vHjhP8NZ447HJrHAci97XJDSXeFNHd_qA9wX6jnxCVUWJJDaB8jKFYc1dXo4IHBn35q90ZrOyBvlBxk_PAMLXVau4H9E3JtKeLkm0iJXTCo5nAaljcL1uT3XOViIf-Uk_ozzNORuDTuBSOHIlCjh_RJwCL5C0GHskDXCQv6Wzcw0mzKV0swqL7f6WJe8yLnrqzRFAboBufDGTVdPte2zIPv5Z-ayS9vDPImAzZBPppdbi89Mg8U_90uGgs6EkU6k8uVMIcG0XB_u-RlH7sWtrfl5yVnagmX4Grx-qY41xHULhbkovCdY7zhQeKiJ47iDuQthNgT_AjSl6cgEObtRYQf8GPwy8e7-mq0rTTEJJNhHrG7TAR-pRVws7XegdjUawRWApRyXgcChEM5l2F2xlM8Olyz9iNxAqBiNUg-mENcW5rJOxrPIhsKas4-L6dy_IMxv06eRb9tsHsjblAuNVXiPqDQbRrScVusVVi0w2wW0B0GG4Nr-lKtlzBHlq6t_Js15GsHGDtFou-_TckHDYk6iMWOUEfkmgpDbBOpT374iuVCVeRzd7xMFEGWEl-NOioBvYSNerrYgGl0q9auT2pmGkzvyq-LGxxuw43U-yvcVJ5cAMlaqfkYJ314fH8z8u7_dg8A0q6MdmUTQ5qkge3-BluC37ZB9LOhWBcLWBrpNnXl2B3_sN5seEZdCYgkmEv66RItZFURohZ_akTqy2befgVRwBonBeQnZbrFfl_1sdybmi8Fr2CYjBTRh83Ki3NM_LAyvAFKc-4UKM5eGlH-Vi45CG0oCkdkhPE9n41sT2Qb_8m8k6ZCCPIByVLXJyL3tUpbYouLtTbOcrSdDvHdtFER7hdnSBgV0XjhbwkvI3hWSwMdUAkV5eLlnPdagtwJGFT1o8NlZ4dd6OHwoFAc-cL8q-WNdfl4mydUPuLUOJjAFL3OUGFI8JjCZ_cfBEvOjo4W2Q7JcEA2vW0hfyc8mnJzGp1rZbWDDFFHrSf-2YhSCk0aIQWDNCZniKnR3zMeeH6oWHemTzpI7JNlFfRRwXO0gPZC4nV299ojk8qvgZjpWJJb8j8-f_qr_RRjaeaLe0Ovprg2eD0VmQhaHV9k3GCCkBNjiftywjicMYxgiHiRfbQebGvglHK2QyGl5VHFD6DMPoZeW-3FVLYp2LXkSJ3a11OrFca5lKDlPVrgdK70_LoYPQdRueHyzS2Xr9TJL5K-931-AMJpbMlJfxeV9Vb5rRcLUIvKswuLv8xiW2SrTmTvFZfEXmGZPsYiuUlHeapbiZWk3c74BoqziQm2kh_wACGqL0FeMZMnpIx5ku8cDz6gn5TdkMEIEqnu29HdBImWnGe1og2mNDE-FHUQP2l-CqxgVD6lUfeOijLb8V83_jFTpLAgJqwUrQQrk6QUKr-7JpEo2aoGVeIw3g6idav_LEKIq6wCy3E9CedSAZHOZqDk8gLHFpzbdwSBcvEtXjWV1WKVzzjZbbH4pMfzj6dSArWCeXVAb4amZHVf10wFYzFuOJ9wlt6RbtVavClOuYM488o9_vGGdWsp-uINtPfZdUhK7fRzgmkh8v_kTj2IHyRyAe4PbM6AfBwf7-NuKJ3I4QPzgeet6obp_fvp0bQf0TEEhqDlqsWH5waCin_Bg_2luilURCG205s-KQrvBGaovgjUMpOThHJP8ju05fYDakiR8HuDKVRr_W6X6wWy29EhfWHMkdRMMKzvf2BgA8ad-d-_5ED2PaFRliOyMxfRCrQ0Do5ixLkgYK0hdUOJlfMvsbRMXOd_StST2j06ZgHRjayHeVLoWYDBsQbgqHQYSUL4aR9Vs7Qi79yP4OQTHl9k3QM3jtQ_2udD0yYTZJT1mdcIWk3RoDmR9ylzQJmP7LF6xfQ2rPK9RYzbl1e6mm8f-jfAH1sZF_9XjJz3OBCvxqKX6SVsMZipi6ERHpLdj_32ojCejKFwD4ypezrieXzmo869WmxrtCrdVgEXMMdX2Y7BP99agub2aEO_It1nsomLORBbCY737uyFmuU5VnzaomCOtRF5yBgZkNziI6DN2v_MmD8mXH93lMUL-x8Xf9sN9HyM8EJmSYqssS9t3JFXU7znpjqTBxUMlExwEmJH2yj12dC6wmRx2PfyWykYg2Ac1IDMn5g7VY7077V9gWsfF5SJ42nw10xdW4SwSnTHEX09wlzI5B2UpqGM2pAwLtDZzf7abDmiEPzc8eVepnkSNvKeHb4et5TSHhVRf6O3ZQlhI3jvCGbw-dgpXY0x-yG4wNCT2QDNIjHxEc800t6ZHRse9EJ3UTM4kjK2sK8UEBogyPLk-3dLrEpmLw0BANjWLQ5JZk7K8bAw78f204KjxDTUZ2uE-PvvCd8S2c8CHY8haNpgkl04gKEZWCQZ039A7Rdmi8lZRZtZWl9DOgwsGCnvsg09WzthqT_LKkaVPh77FpYXg_tig13L6Vzj29T2ctXPHgU3wWQF4Wy_7N3fMNhYaxoz6HoKhWp8BuZpTDOHl6N4BndabV20UIivz7X_Xb79IS4AhFie1tqULsR-OmEyWtWjBl1LTDy2dFOP3HIFQWfnmUpb8W3-9FfYywm62t2HhOBL9JCa3dV2YTxTzSpERL1I6QfBIHzrlFFlB6k3x-6bBjDpbWW7QhB-q2bGIlg5qMbyuOrHgwiXnzunTHbSvgQqmgdrfaPQW45ZKFRZP4g4-IfmrrX4WRqc8PrFEN0SZRmFNjd331QR8fsSaNt-N8I2hKdxu2zm5fKa3SrSzh6ZcSKKpHjufu8IYkuhI3dSASp6yST3KyM0Q6TgrZLfVTvPPd4Fk8gz9CSaBfy9Lbq7XKW5TChJEI3AWGvo-B-_6uH0DnCvSn14rMmV6_2sOKUKH4fQWTrJGlowW1JeLD7aD7N6iIZD63d0cCxOyiP5P0AWvYxxEwyg1FHq2HJLDyTJtMxcrqIM6Myjpu3rUoAxNjfgMaYXNeJvWDqU1CYqwR52B2fga7PYDY12QjD3bOPekiStm1VcgiWkLRQeN0Ktb7huukhQjjHO96I4DWxXrpHYhSTOK-7UdZ_frLJZ4GyTe8rIu9KE8CtNOoweIFsiciftRBvnLPtKgJxvrzFp63EvlqZ4Bntp9xJy9lDTblZP6vvhODF0UgZV234YsKf81XQZbxN_d5Lq4Io7864-qH1jqdjopz-xYzZiqIgWvr8CtMsdXiXmPenvEP8AItefajsoOSiQUyQIgdaTRvFjnsiAGbWfzrwQ9i60x_JE4j3Vh7LpzfnLaFmboukzsO7I-hvdyFKaVzA_eLTAVjp3kFiMwMiCHbKBh6p5psUDV0h5IK8UKLuaiEvIxNhNw-oiHq71pkZvSuN1bidtLsD3WeeDjdgQr5oj5MfRslamGk6CQWso_z2CezPRwQzujdW1r4RTnjRnia6V2auDlbc3W0nI57P2QtWAMbiaLr5zubQBw46vLfGMIcg_aYJDUsK_YXmlWgIjJRyiTYxieUq8xmnq3XjXHBIgmffyJhMfzuiRtWJ0NsFy2wbijtbxTSC2s324w5VABSDnoJtKQNJYR0gnRszKc9IwgGuskD24pGFDGNrKql4fMxKi78jbkDPo3ETEEGLzTcJHGbaNDyrysXKMRl46tAajpyb0qMdMiPRCZ3bna6wo9wUyAHHxhS9ioQHtrI7N0p2SryPhVnRCnIh8Ux8AVko8utxS5HHEiOoBekvlx1-EolmOSQYeod_sNK7Ae6paTnVJL7zw1MtNshSbXNPVnxNDieFHrvPmMD3BcF7GplIM1T-AAjqWvTH6iW0d3HR9BwxuQMqf8A9Y6C1NNA6l4MnYs3rm1XQL8YeDi9WfUVa2BS_wussg0-1E8eUQPYKkQ21TWsC1aW7G8pSsMO9JOg8ultaxOTkuzicFEGuBCHwUctMrQYY3jovGecGon5TcxcHzoyRBViB",
+    "summary": []
+   },
+   {
+    "id": "ws_028659ac865411d8006afe625912e487d0a3976358a3fe7933",
+    "type": "web_search_call",
+    "status": "completed",
+    "action": {
+     "type": "search",
+     "queries": [
+      "Creator Studio retired 2024 Meta Creator Studio retired announcement",
+      "Meta Business Suite replace Creator Studio Creator Studio retired official"
+     ],
+     "query": "Creator Studio retired 2024 Meta Creator Studio retired announcement"
+    }
+   },
+   {
+    "id": "rs_028659ac865411d8006afe625b296487d098007b460747238e",
+    "type": "reasoning",
+    "content": [],
+    "encrypted_content": "gAAAAABq_mKMHaI1W6KVSQL0QZ3Sfb62leSkkuNwsAm-1Cvxjgvciyz67in1a-ijldiXa5mnB9-dQC__1bor6ehWBazEauxWIuRGTTlHyaVHnR6FRMXvysgvgX4rOrOWPMxnp-FVBsfGmXTwzZXUFGaiXGokzZd1rrTxcpC5ODfc61JnUm8NKbCbKBpb9GV6qJkGpdsfJa-IxvVloA-6kpr2cS01BIDDmGmBIeL6kyHPApVO5MzUHgSIWUA3no4rQK-qdgkqCD3XiOD9D8GFTQP0oKcWevi_64Dg8w7nCqHPqIWxY5vAk7wm-9Ii-_Xh-AFZ19U9EOs4ljGnsbDw9Ut9h9QcMbeO_JDcP08pdHrq6GpdTd-13vy_1AP-IFncY8qLWCH8JV-1Kgsevzs92NTi_EH9ar9Ul7xb4xG7igeTmwi75ahcOxPbjxuDgSbUJb0zTRAuYFEibM3QZ8B1At4CKNVaJqWqi9bnhYjkIPgbrzSSiq20MJ4IRSwlifpL8kxRtQ2plBpq91ZIT_MSF1RC5kfBJ31iMWZK15Z7ffj9KMCVAGdWqisgQrd35Er83sGKFM1TfCdR-gNzGNLB6dvWHalA8QC-D7V9eecTuTY-w8HyiWC0ZdMjlAymbacAeYpxmHBapgNkuSypiAGI1Vyte6eEaKW8Dis8LEiRC_iqzJMKI7FUTbWZwEQ59qj59r4iG5r19l0OrRP9zrw3BT5KwIiBPTHC90W5sbjw31VApM3H-B5X3J0edTaHZ_1H0cczFU51TmbESPcIXiOkDu7HdToOSM2_Mk47bZu2ecBhPIJWUv9s8KQEOQ2X5ye18hpRHFkL_UjqgJc_lWQYwtY9cGQuy8OD9dAttLDRQ6I1w-MVIhvnuVDPobcnHfREG2PD3TC1aGoEROe6BhuXMI0YCbePLZQl3qcOak6uwMJyXrLQMcN8sennhmkTJCKcyYgvOblB6SJruzvfUEHRxIs_M_2xy5rF_6bv6CEmwckehwXlKYca81CeEfVjDXNr8loMvXS66f5nGhukl4PQ4rxrcRxRaTuI7ZijKFyGK0dVBOqxCx_6umBVDqJU1sM6EILWX8qzIXUDNl5sEf_i-ZBqYudCGi_mnbc7SfR0255jI0AvtWClFPcWaRFI0_lRo7orowMUxnQ2zOIEEywXlZZYmySExmZSCWQD4yzlFa-hSb7Gb9tql2omzrVGbV1F0eSG3abjRQ9TqCDA7IkPYQtoN4zjF0GbYJlTF5m8B6RDNR71kz89h1z4mcOudDdD0ql7SwQ3HXlpApdujFchOVkchlyACYUgypJoO7p1h170J7HKniMpdlCHq-997oGSNNpE1hU7S4uDxueeybVjbV3IzO0RyfmVnGv5v5xs9d62lLrTNCShQL3kuYeLwOwti7GEeKys-sFjtQKeIqCFTdK6YB0xM-IK0niE6vg-Cjj8fDmHuGl3cJN7F3TO4GW-EQv1KD4QC0P2me6FA61FUEw2Y5HwQe4aFuAp9PI5Au1vYpjVlcEkzAPsKoy1FUMWjz4E4sMQci_Jm95SB_JO5szQ7lyW7RjY89BfAhBu-ZH905wGs9a1oP-NCh3sNLGj8PHol_py80zwbEEubPpks0l808WJfM2lSJfGqXqDNzi759W0MaFB_euGrcaLlgi0yfZWzSzsR_0LYA7s2uRU3HuPRTXMTJENXM8a4mOBkm90O2eN2mOBPvZvLqAtsqzNu9Q2z1SQouBQXCpcDEoEqhEgBXXaVttRspqWHiMZeQoEMPHB-rzu6EqR2l759xUPuHt7Sw6W2Kce-c9GPAQ_2BgUi6PgL9ehHxSqUNxDUb2BrVISVwXmZmuROGm0dOovWTWUfaqrcbthkVw_jXm8XhrLURPPcofIXi6dFNFkfzCG1t3gWMVJXBgMueIhHwdXAe-peltyzxrkBQXafEOzLDJq80Sa5qD-Nmqf-0eeopy7i8CoWs-eItZva7xmcmWU42L_D5y8cSd3CjCEejXrTdVueHTHTRNTFnmKercLzW-1bp2s_frfiyvpO0aK4yn0H6_WIAVtrhitgFbtd3zojxI1soV6oY_q3FKg3UTGJpIgDqlrWJ5gCSPIvZnTee5xWG3A4iuvLPupsuLbe5cAZ0s-jSRqgHtz2ZEwwuLpQ0SaF_kQGgvPuBrIETCt54j7P9cP17_lXcOBU3I-jrBZFBJfKOV9JAi6QaO8BIayPCM8fLROaxlY1bNskc9gFhBWr--GsHBWdxN9HVOMtJ95UoOOuuQggab7Kj0pm5fxeHypn-uaOljVoy1hQmSdUG9fwUlfhWgymG_gTNxQ5rMDAi4G-CpyZn-BqU2e5IBWcQmxzp2ujwRyBjV_S3_KJj2AY8oW2ozC-35_cgrLHGytPc_5mdyza4BC0445jDj417oaL-bAHShyLyWH4w2J1eznpOf-4OyewZmTFuykNtm_1roo7JReJgb8oNQH8qcNPt8SxlUPTiXW1WJBxxtxn8N5t5bKiJYgzfFYGs-Q3odLlbX_lZnMR8_4mljs9h_h-S1Q3kHqzfPwYnDQJ4EM9GyHYNl-l7AKsRXNToe3ZRm1EXehrpsx02ESVEjE4MxajKxxuWqC-E-GzrMlwaLHbLPF51LOJuYBPY-MpwMTN9vdRa6iKVpxu0Odmlw3R7W7QRZJOA7GIDGDPXjbO67lTu0kWxEDN9igue5EuQHQ-webUlcaGxB5hgZtKPwguO3gSe8RVwcbi5RN6c-aPGEDaPUL8lbxT779mWTXekrWyr5orBHfT7lecw1l-DgvOQ9S7pj8O3NRxUOHTAS-vEQEZeZQsju6F_3yopM9ThF67KF-eVQbYbNyGHZMpVtaxDIhyne_52grzh1ZmWOd_2AAux96yCd2MB_q0r7bzDt-gNBdU4ZjX7or8Ks3Dd50_thUduU5EI0nlCnepvpMBHMX3BVVan8oDd3GDnnRCedf3aTeU7Rrrii7ENEiqfcnMGIfnYo9o0m72UCbuQmIbmQcdvd7uo_-SzXpBjyMOPlGdoKYosEU6UXHsbypwpzcrBJxZb_uGeJFMm_v2mTc4unqVnR5_949g4TVwlcUUfB0zmFkutVb2fZp-VOGqwHVJTXkTQDDkorStraC_pEyt_n26yKzB6TmJ62_Kwg7JnGncP-mRQre-Lpycfbwwn53peGnnJsMfVZhen5DeNHVePFMYZ0CYqFTdmC9HI1CRT4tjPtqOvDR9zE800YCh84YOskEKWfdcuDi-X_ku1QOMpDLyPgWiYLFN0JuYM9EcgkKb1q19rolSkrRXPyiWj2elVQttg8DdzMoTkDzG-FhcQdub0fdrkIXyIkWr8IBBw5wI6Q1RisH-NDfVwGepe2rGKczACYh5j7k_Ma_8-EIxud7M8JU01HzEM_TWZF3m9qrC4DZyzepP8Cxzac_B25Zc9q3SyGx5hGjiYJ5B6v9uKEyc2CsmrHDhTYhwLIVIrKzKTshtGaBk212sQcip_jVU0vDuzSDsv8nujjPIGiMjaDnCST6rrh2sUli7mvggl__QDDPj7N2bSwPchKuSvSTdnlrsRAhyijvKTeZglAq5KANTefmqXkg495Ek7hBm0hrHLNqjM1VwFJ2bIEseEE8Tc9YYYeCQyQoGkR6tGU=",
+    "summary": []
+   },
+   {
+    "id": "ws_028659ac865411d8006afe625cf34887d0b6d89bb7c4df44d8",
+    "type": "web_search_call",
+    "status": "completed",
+    "action": {
+     "type": "search",
+     "queries": [
+      "Schedule Instagram post in Instagram app professional account requirement 'professional account' schedule post Instagram help",
+      "Instagram schedule reels professional account requirement Meta Business Suite schedule reel professional account"
+     ],
+     "query": "Schedule Instagram post in Instagram app professional account requirement 'professional account' schedule post Instagram help"
+    }
+   },
+   {
+    "id": "rs_028659ac865411d8006afe625fd11087d08e4a9cec1b9da409",
+    "type": "reasoning",
+    "content": [],
+    "encrypted_content": "gAAAAABq_mKMvWAnvhPX7js5nweO2ykd_qkRsMsXDHfvF5BbXQrnZkOCpaJhlg9Cdk9caMAHerdDAFUwdU8FVggperiGP46cbMkeoaFQ8db3k3uNaPJAo-biDKnHbhDsu3ICdyuYMyBb5iqt_hFXjjlnVrmU4GDauNY9IItUCtp6dkLrVJ2-_KCbXBerPPG808Oj5EZMRJiuYrRP0rX-gQYcDn8mmjLIyI12vlLL1Ks-pAZRHrr4RisuPeE4yOYcgfjR5JLbDEag6qd1ve37REzwa6VykBsR94YZ0T9JVOOMk7tOuEcHaz4mhwdAKIj0WGZnD11drxfM0iYll9ABAJmfR9NFAYo8KBIFht9Tz_7v2XPpLFQ_8Zcdbo5Pr2pl3D7rCQE8Zh6F1s9CyFjMyq_Uu4jiX-Pun8DWw066dh58AJbMwbt8uxM8O_BZMyIG9FYW8L8RNbXQNQnp_xDXX_rpKTBRR8i-6jI3b4P6DVRR5TD6yDCalEYWfSEp_7FArT_3_el7aYbCtrgRGaU6XOO0bl8adJs7o4x3bKkp-L76p3yYl91iLtSGOECx-PWTpBJj7Jl2zNqFNg2bdHpA_RDl7nlvLb-s_2w7duFwjClryzByieCcdDVWlj_9Wfafq07Pphy9HQyc0OCsuEb9xcAuLhlQ4WUPoE8IVADji4bHjmIbNe5DWV8F0IVqOum3wDsv6MKcU3GWs2NQ6kmZhQmRlDWfERz-3fW9jp8aDsYO4hSV4UHmGRVZTFY3hU3X30sy63aEV2UZCoN9CgDvbJsZD_YfMY0w96piVjloLrJjkKVfJpuhGMA10uEhDREb2u-hw4IlcYRxI8lvFUZJ0q18hgPVPHnF2W_CLRARIWJjhGuCgqKhOWi_dE3DJqumBVd27k7PySCz_0sL9QuXxMlswMj4acPy2_tIxFLNsUze-ft1XsEQ8-uzazsCdVsCwbiDvmDXAGyZ1gInAwEVtUAivdsRQIWWY0luHi7wO8aqDM2Td2d7-Cdr3eYW8BrKb1-j_GkL-OPx7RCcGUcMULKjzukkg5NMF9PzWsPasRPMgS3wKOsIGP6nu0Tc_2xbWSvwQrV2t7NRoCA5gxXAIASf3SmltJ1WkjZ0Qq3AD6BbPVjqCQNgUTGBhNmBYV3D7lUxmVu8qpQNAaRCz-2hFoFLLpG-0VZpp_OAdhJ-n6jQ-7Ix34C2MokqP751gECgGQ1nbMjFUYvWlsvvi0ZmrS9D4PH0_BbKw5VGpFNt5_X_f03iwikmL8RZfCal_bYGlnSqV1ihcRmivBDHJC7afk5kLG9gumGKmb6zzL7t4V7w4ey_7i_pK69Ndbz413kTYBkUZAslQnELSRECrGZY3DszmokQgueHaihApVQqYcZ48jKI8CulPGdQzfzX-uK1KY2CO4jIbPGCI8FsJUIzo5rx0YSpGj6ePUBhAqYWNcb1sxSBxQ8OCW5zVLvnZRR9LNbNgUssdaw4B7kZrSv7y8yQ5T4uapXdIfIETGUruRIIlyH_tVl3zdk-zPsdtSgM354VaJnwUvs7ZW3rdPV0m_aj_rvcIjkeQUiDPykSObOjw4D9iL05x_TL6guwnfJLbuO0uwT6ZPYv0zIUrvsMGAx5o27qE4p7PJPaeuHi36R2kFZGGA73LbXsV5TbtPjJf9YAOPI0hBOIO7EjQyjDj2_ETWANA8S9WT5jY4wzfmZmaWSWoGOQt4MlVpn-BPNZr59Ng24okDeMHp_us4CPY-L2c5yMEsMtcsJfZGioMAnlzi1xCqe4bVT_1k_xMyMZEnjbJ4yrsPKudqU2-ldIWhGisG9-l1tWa9VmH9_O27k1eM6cmNWeZWSAUQjwZABcWcOX_buHncRgnDhMzEKNNEUQqGp8yrZ-lyYuqHy-q42rgEAdPNtXNMoCyJakx2kglgfwWtF1Z5qopeVXiuU7y58Vdd3_UkmM1fIMUvsBOGWGPdDHgyQ6gGamXCSjUZeb5eHlZTO_b-6NneiOKoZo14SsNahVADIK21bdxhcpOdAlNA6W1ymQvGDMt4QyqUOrlimzWlTuh2K7bCuV2yGG-jTVNP9mS_h0QcXQYj-RJHACVAH3W3j7Elyw3s2BAxe7CFW44DKAm5F2iUIHciWzkI0Qt4tE3IfvkscRvgwjXAhO-hogyLEUYqm1KK1MVa5EpHs2WdMbVB0G40-30PjSgFTz2cpU7W9RXX0EQ29SCDrSYmflRUtG3o_xuJxyfL8uvgA3gSMh-UY1sj9PfYEmJepBDLujsjxrztzQz4JOvQ0jsSZi9AA17BNUAT3FP8JNq3K6W7CCkuIKq-s-lTZppJvsVnEWXgmAYHNINkValXUKrW_MSPqoR7CyvdpyNgu1rSEAnYpuaM6Wd8y_CpwxVLNXTlggrjrgkMpghGnp0XvmpZn2RpK_6oTbUOMB7Atp9D_GKSG1XrGcbxo7jtZBni16MUg-G4ofG5iDjitIkSibxHnvFLLK6LYf8Y7ffxlBgUBeFTvrMP6kVMFg15ZlrHNPsm5iSTY0o3Irp4V5wi_dsqpTSMlQ4rLeJBnNuaRbxe3F3F7vZCfr_bUOIlkVKRx9MKaDhl4EFMPOTb9v7djjBGsckf9WlKG9xX9ONyo54lt7zfKxn35ygpYb0zC8FwFM-FdPkpSxrX6JG1OuA6wKsZTTEPFU0huXgr8zGmLFFUbZzJREOf1E5GDCK6_7vEB-yL8suhA-nkJX28BFj3TKsqUjmowC22bDB1fGDuXNPwLt2PrgrfyTRkkH2PXrEmm7f8Pt2CFU-AcQSzVZ5eDvGE8uArPbtq0YXHT8TfHrI8zryfY-x17h38JHnhFQL_sTM2IbeN-F3PcXyFRJV1TNKLVpSjvkw5VVypjv95leyaE86OM2-NEsT3_vn5nhjOwrIL_bBRTV8Ei92QlSb1cqiojxreYn7Gq99zKgIBEfgzQp3vWDFKDpc2-AFdJI1VO7drLuOkYTOQTjkf13SlxWjrvVCSjoDRhMbIUnTE6klsrmQkNOTtugZ-uAz4JAFVHwC0e_CjHDTMtN0ecfn5vDSZyUSNttWV4FHi8QhaB-mwr7iYqGSJepFPUynVnb80QcUsCpkcI9XxV1OudQGN8oeIU_ItqTCE9bUTWCl2dwk4e2do9JOtQI03UC0HxuzhncEhTfgB-ggSG6Gux7z-QDzBPHagL4PzXRIM2GW25_ov01n3mlOJvQ-fiUlskUiAnfc_XZy5jKuBq38n5YnaDbvaHUN1P4GJBkdNhdcZI1CZ5wzpKn6Nq5IQLf58xpPAFJl5CswVRqJn7o__WuJ6jeaUta7T6hYmHFh2Un6J4X1l3hjGMrx1tMnGCun8PRJ9o4JeE2w_Z6YhhaWbitOCy9DcEsrqnp9c-nH2lQLy9EdoNtW9sqqTgTP-idKiWurFMrtV4_wweUhyb0WlgaQapJ1gTcxQv4Bky0WbPL3X_r9tlHK0tmI1IufJNHS2zzymjJPh9BD2cHw9pxkzD13SLQ77LgvUdiH-oXeBukli1MkD96ehcJ8YBBNRKCzmRIDbc9IJWr5nkYsgKwZqpKFEtugcOYkx9jBec7v4VPObSao8ABE_HV65zfNiavVBymDNGsXWo5eHKAegzuvlPNPj9-oXeX4lJ0f8vWyh9j6sbGFjHLhLcoION-Ipwv6iI-tZKipxyfo-7tyGNLLdjcHHdcDDks8-tMxzQ5nVriT60kcGteqdLq1E92LK1dUEq9VNHz2mvMXhnJMOjhOSOYwdtBh5E2d9VbEtU__daon7DkhNNjc-Tz3JjPTeG8uz4gKHbGxIDoyWyYVCbO1DsJusiYonQSiRDfLmATpqvMwzahXBhr1T4-BTLXQhmfp4ZtNkEUWIxiTWuKK_oRP_Qi4-Ylk-0OJqbE-ooeyaEmBATsUvoBgbWHs0EtumM0sdKTqrTiZfiexjBlvrk6tIqdkdNBI0kwMJNue8EbN9WjE1gyCst2dx8OANURtgOlm6LB-4DFRBID25qUdYlN6kf7I39e_Pd8kp8UsaoXKZnNyltym8dZFAOBHtOpSVQ_aCKXCPBbbdcw8o-SORrINyDjhJBOsmwh-wMHpGsTJUTvLJwhywIsVkbNK8KSBr3f0h3fgJ03hGzhV3_vnOhIlPmq9zdEpkFLxPUaw0ZrLKCdOy9303AQcW8CMiMcWk8yyxeMeOyGUgAiddVMFQ==",
+    "summary": []
+   },
+   {
+    "id": "ws_028659ac865411d8006afe6261ef8887d0973710fccc2fe83e",
+    "type": "web_search_call",
+    "status": "completed",
+    "action": {
+     "type": "search",
+     "queries": [
+      "Meta Business Suite schedule posts how far in advance 'schedule up to' Meta Help Center",
+      "Instagram schedule post how far in advance 'schedule up to' Instagram Help Center schedule post limit"
+     ],
+     "query": "Meta Business Suite schedule posts how far in advance 'schedule up to' Meta Help Center"
+    }
+   },
+   {
+    "id": "rs_028659ac865411d8006afe626480d887d08acfe839c4caa49a",
+    "type": "reasoning",
+    "content": [],
+    "encrypted_content": "gAAAAABq_mKMnD_5waas8dgH190FvbmBFc_Z4gRUBrD2tJsHifyp-HzntwVq69LnHAexbz2yaxU78jtBJml_BQc0NKIlgg1hsczp1Ab6_xbrFbPkZlZKfDQUdX-sYQnVkHt2DS9MpwkjF0uhz2npNLrrXWoMwfKMjdpFB8QTq2EzAKmb2FAIqC2q46SHsq2LptXPDxHrNTvy-PeWJ0uZiHzPKku0tUdibDkIAjg1OQMK92ZIfoHtPEjT3kpcumeGq-9UvtMEAidQqqb4CveE8yLuEiCafDVVNtD-8VdIm3Rj6AY2hq2XvPT4nY98FKmfT3eal00b08YHS5n64gKCdUqor2ZeCLVyc2Ey5N-PympWP6aarrMsa0ydRUF5wmsNQMolv_2C9fwJbMppMVDJcMMYdJiKJTJ-42qA0FhUhRni5Hj6AvT0oLAVvd8a7OGZ2g_sBGxfyUc6GjUtoxaUPu4KSaTkLrD-g_7UC1PP7K4hLpIijzcOlcSmeXGNwoths5HE1WdfZfaCstE-U9zeClG2zDG_4rJcTXiPxcKeCX1PuH3SJ1a6B5xfoHGxPdGA2bdG_w0G7EVWOKX_oSFfIaYfD_HvQh0X-h9hHTOAk4WYDoIUCm3sm9K336IUypiBAypeQTVsoYBq5qBXjMAoLF1yiQAzEIwfzTWwmMHa0bD8nj2gIEzGTEzv9EnPzGFyZMVQnzjO_SxU79Qm0jNYRl_j_Up9dUwTuMEPeIP4bjpqqFSzxWJnwOK6DRyS8qpUz0yDXyzLbG-i4fPf0qfoAQPLz5-PZVTlHcN11VY9XVhZ1l53sRZQaymxYv6628GpFkA8uRvsgXcmyKXot1GpA7pCY0qdlMWxPDvAfHCw2MF-wynIl1QqhqLllilJYdFoR0msOTitbqNzU64Nx46nvMwFkcdgmcnhZOLzkG0UZ9zW8ci0CG_ZgLrvrlPv7VgMVFegR23CJj-Tdwd6YZBsgmYoUoKAb0bK5VQqALJXXG8uod-Hf5RMS2XyrZAn6Ob7-_Zjy9FzXQnQoNQjnDhrircZZ8nmHE2-8bkapCjLMkHU05bzBTkDNvTk6U2cdQFi3xgNWsWL8NtMqeyvLqzohR65B7JhFOc38K-kEfZXypVj3r1dzZqsIqk1uKZyD-YdnAJmF-J_oW9Vj42aJogLYDJC2fmt0pQJuLtIHVr57bU8Qrrnvm03-isZ8sNVJRFIQBwONcWee2Ihevo9AlqacHdp6WQTxsxIYS0O6lbqLcHmdk1n-fE9HCA_N4yNYTMdaFImd8IaozfgsbKF6H_CSaBiQlBAA_RENX4fW8nbxD_wRM6riKMIHyGucWbGBUEyB2PGCSuO8vuKCzznTCzMdiWz_zV8SMfUxWPKbd1jmtXequIx17QSuo9PfMLEbRhSREc8Wi2sIY5bWP9WWARbCa-x4Pcd0nrhX99GURGnKd9MuMf9jXfe6_zTvLyOPO4EmW6SmGcXBuXOlNHwee6gHYJ-sdN2XyAowLa9I_VAuOB9EROiJpESTLCqtcfDW9mDPLcTIK2awPkEI3zJEzi4dgKtRtPi2CjR4nJD3WPenEgoxq-I2jKqJ8IdW_hlxjPQ6v2tBoMhhPNMz9wxwz9nfmltgIbc_AvJdK2fdXohyVbw9MsXrtkSCPpIdv1Gy_n0kMpyxg1hZgL1mp7TXG7piQgeKKrHgoxcQhOlsQXDWgCkM3Zu-8XjuNcYaiLzShDGgJqnXtm62bD00xRZ9c0qaAvDQClKIQwnKGCM0qyYOt2uwzXvWQzaeVEFr1JpYFDN4JCxRncYYV4KCulXrY5buuXJacrXeSBxE1-HqwiS25SO9Lpfa0k__Nc26XgX3Jo6fGWFQv4xFSv-QW63RI27BmE5EpQdiYlzEH6mx9mElYfAVYE7LouAYxae1PTB5jK04QNx9eq1OfpO5j7pmMK67ehN-ln5QU8avS_TKF3tiRxpD8ms4orwVuzaelKruA-1BWR-Z5Cjc7IGNnc_c36Y4QaERmcyFqIvkXse3pdfALCbWV4wFWIioMSzSAlzqmRB1yvcW9fVRuPgyGdG1fNP8t45i77WYNDseeEMFYBeQMaoAVZLYmGDqw4S0rNUa8Uk1QnHqepb1q-8TZI7lkI-SpX4k1Ek8XoLIZNa5XSNUeQ9u8m9zCJKv744E9_8PNSj1snu8EtFmymoIscaX-cPqbIg9F8DqVlgKojGtLQxlv8qMFvB7XRZJ9kcCNtGWpTGIWYRYdRdzgKAGfGTfDJ4Onra7LPXkC1zccjGjiFnwhosyI2vHxsdUqAq3nNPh3AV-V-zRHneXe-kil2FYT9L_5belLw7lOkrZBQlIMltXfUct_T2bcbZIrF88HZr8m7XHpW1uCXuN0YimTRRyPaP3J37exCKcgBvjCOWnjMkl60HicS2S8gdmujEYHcWx7y-Nd1RZh9TpVdGiVnOdjIEzHfVjquD6SkiuVphdvF9g1lzj_QyIouWsEHK0-qp5oyjyXvUK5ImzFu19cg5lPRSlX9bcqCcSwwniZgaE3LUxbS2endAC4QBh8hRIhhNW__whSssRZpmXMZ4POFkWLSrQEDd5S7oM0Tcw9JudiXkFdhBVsLO7NWzblaR97kA7CD9-rwm4M1Il0GEQUXjGaBsD6GsnkfFyAyMJATNYH_rXlxRq1Or7DHSbO70aRGVUddHDfv_S_PyeNcr5QnB6TM_bO1Oy9aIOXEJo6fEFu1vfhnYuXEztHPdjDENRNK19UrpXzTk1PLD1aOXBwHdeFG72ExS_V2dfpzaRNSZ3S0XffMvTF2RY7j83voIiK5VDcBvyGdGsIXGnILnnotMrhPkoqGA_CPeDLNDjXT4uYyXwBGV5FyXM0DZIUpbL2YAzLGgL31bXjfP82XhKOb8IBpyv6ePSdZFnU-SkkLiQLn3v2q1qcuMzDU58FL_l10iNgfuke2EDfw6HzPIhxRIuNPMHr2xAiHGX16JptoSbGNPS8oJeQposgo-AjIYGh92keD9XjM6PMSSgbozGV97KYSofP4-RnZONZm3cxkdX0JpKc97ZFFs7JhWAu3-AHCZrA6hofrVDbzyY1sw0K19UUWsEyDZiOOTXFE6Up-F8x65__HXP4PCTpHvdh8h2KbY2mF4dgg9_isLM9aADPnhsoP82K7ANDBunYSSuZfZQl4BSg8npDj4ZgxUpK15t24JNLnly90FRQKH8n5BVUhqNNqGNpMgchAKDIQO4mZWITMbq6uWiFKI3mjd01uxDpu17Wz8WQNNRXSFM_VIGNg31-jNVisVAQ09Qa89lZatth9T3ooTbKqt08qOMfNcV4TqC-0JRvI7j9CvkZFVxMo2eZc335r-zS3csfM0-TJjUVzTBSf5s4yrKRmEg1dots-vm-uweIvPsxRjhWRTlnlobZ0nNeicUrxcii_D1GyBx6qzeeZJu-Y3m0I_shbEVS7rdGjMvmgkItR9EJbINVEQZKsMUQUE-ZbqW2vLwb5uGErZG5uis9yJyYVfiab8AnRGDW1QR93SP4MMJeNVXnR3-Ico_eOcJAmRE7EEGgnpLCcdwrO4MB5KutpjfK08uvIq7LDQLeXRHVvDrniVP7xE849ZZ5pEyjciRtK9L7lmULuAiKvJcBSa-bt2iaa3mkFYpn0SLG7QKSX5DX9ThxKMTn5_v3-zvqn-qmRtwNrYSndrHvT2vbVwaKozXdcvmfbMmLYFwUkjdCtMflh2YZO9yRphfjwwEZctRqSBqJAu93RsEITzv4obP9OG6RcBDWpvL-64xXZsLQUrT0vt0NG35fkOlqVf26cz2aZuBXmuPFpeIEz_QA5ljFCba9tv9ckuZ3qO-lXKNBLFJoyjEJQbTIP4gyjbo-oi_wsMM1EXBuO80ZLlAkOczw2WktnCzobg_275Do-peFaWyai0kXe8YruWapnbuVxzmWdrtSQssrw4wudXLUkO5JIK3LE=",
+    "summary": []
+   },
+   {
+    "id": "ws_028659ac865411d8006afe62673e3087d0bb728a1104379b6e",
+    "type": "web_search_call",
+    "status": "completed",
+    "action": {
+     "type": "search",
+     "queries": [
+      "Instagram Help schedule post 'Schedule this post' 'Help Center' Instagram",
+      "Meta Business Help Center 'Schedule Facebook and Instagram content on Meta Business Suite' Meta Business Help schedule"
+     ],
+     "query": "Instagram Help schedule post 'Schedule this post' 'Help Center' Instagram"
+    }
+   },
+   {
+    "id": "rs_028659ac865411d8006afe6269bd5487d0880fc96dd843b9a2",
+    "type": "reasoning",
+    "content": [],
+    "encrypted_content": "gAAAAABq_mKM-aVVoWxNs4ygW6JR71FEOUEyfgGw9QFY5a2khWym6Kfzy2JBueaG6RVYKmvJXVcMyODp4kxVm-Fmtdc63p0l0Ka_nCbGO0AQOdhEa4ZL5qSEY11g2DImporXhe5Z-vQ45u-mgtXKFRbYaNem7zj_XUVgdtED1JLyIfbzy2xh5QERlORj_DPf5fkmS7yKS8SzC5ybeD2VTX3j8P_mNpWAQKzfeU6ZO1MW1rYbIvtj3PPlT4vPTUr-AT1iJ756dDdlLXmrzoPzklPsfR7u6Tibr2ERP3XJ3acmEemK5nmx6uV7g8qNmBEHcJo1q6cFoROqzN23qI2rKJvnP5DdOqtjemb8B8qy4mhSzo9qeXjOo7MuTBExERHZTQo4cPEksOTmq66Wn4EqW9K5G1p8GVRRmxSGjUotcU49pUFfunaOUm6JSWgma0k2CcBaykKkb_Q1cU0MnwQour6vT9H7--4HrVuSALF4-rJCbxGqHv6NgjTr969hHV9NON7BB76R2oMCxknW95TAZ-LukUzyUbFjD9LK66QM1esgKU4U97FgSXFLNEZPa-SVJ4QfNacsU3qZLYwl856ClMj2zFIqRJjGWgm_V8uWzXz1Fdm4mNwI32rciK145G4keZsJTVRtojRJiN4-udnXEivDw4Q9AWmWey9sm_Qtp8xMSS3SRFW0S0k0z8_3eBDYUax1lyvXANVwPYXa24fmO2O0scyxT2Phd0hJj45qovAzC0-834p0rHlfHEESuElhK45gmDDDycUYe8Md45qfOuygYjxLcBsiq3NhwpwtDkMA5YuI53j8AfOLcLPKhiZtCzB4hRrS-qExpTaX7HbbExdhQM4rztEe0cNx5Cq7tb6tc6XEv2kqFXHpQClxMF-QcJP-YNoLplv6Ztxn3ZRe7QdMq7u6IwR7yplWCj5FekCIRZ14FQCbXHSsnn644Mxv1juzeLzclFsLQOqkUZiabao9pz6DitSQfcxJMGAmEDh2UIW3xDvf9_GYOmN54QESSADxhQ5o8c68Zdi03tonGh5gMzCFRqEf8epm7I0C1E-wNst6yJaoG6vUeCLI6JhLfi2UE3eFbxIhFDeCfb6mflM3RPYfWZFVjQh98Worxf2G2lUc2P3OWdiO36RKtqnNwedou-teA42Rq4dfz9HQYxX6x6shA9wkkMJh8XqCTXvcVFtBXe8XOx2s3EqC5ZaD3hNxuoHYPUzAuF1yA5dhjXCgAsrIPeA1NMAARvnYXxvNugwL4eqSwhSFA4KrsjkOFoLI_dZZiDMydcSvDsZgzGmraQJKsy1FwakPTXkYImayzyQ7Kn_CxBZ-vnbpAJSVGNBdmN6JuZkfIIutOUxYSfRN_Yyqn27SUwlACbhK9Z-ESVDRhpB3ko_pDjdjNud9t9ZuFR41FmwpxQXWwBwp0IQy4mSnqUY_Pr6yhxJWuzeNolt6AowUoJtBy2OzAmPZjfF6c-N-PyixjWha3qvWFMuCvhig80_btajX66J6IJcOyfn0pEF1uAagcDY6AyMMF4hDlb5al80atBh9cye9UjRtC28R7VI-gOM80bLwcaJXapjVCk7FTDOulktKOkTwcXUVeWKoVRSlurt6eE6p9EPeQavn8lET2o1cWWv0-Ww1l9VTn3iHFGpi-73FPDHXBus4bnPY_H5jFP7N4B9BF46V6RqCEqIyo79tKA-7vF3DojUV2yDNJxA608CBnWKLwylEOnVL7_-buNauL9U4yDm3WcwXEQ1VwJPbArKSGWvXDGU4-9dpdxHh5c3jM6JZeZQ-J_pfADgQIJXyIc-re46dB458J8ymBwtj2EYL3OHYu9mS-ihov98BC_As5RscGgULe4eudg9mUVX2FQ9mGg97lyBRWwj_0Y0Z8yDfuc0obtk1LvNrLCN-JukwKRAx8cVi17dguwJ59xwKx4hDPWCj1Qu6X7tefQCPOG3PLxYOwx2Jly452z1c14JVt7e-QHL8KhZE9C9xkhN1R2E9IbKnmYSlEAay0mNyCt2kUpNGwqc10C_WXb18_vF8IEb5ssTDz8SkpIYkabjJYuR6LQUlWFt7BCvNdiEVOPvfWJsjl_Jp6jfF8Ytg4hi_4oyLhjclj0c6J0bifhu_CfDpkZilCmW8d2ySqr5jv5YXcKaGrJasIzdO2494OT5mIlLhkT2MrW9RnXy5fTZyrKysYRvj9G940Nd4V6VHVYU29gK8tBlVZt2j-3iXJtLn7JNtg7bc62G-6kyc5iBGoFdG0QAsxVex4wW_ldsYVdp4mqTH0-XvYGdAPQS6PjtYZ6Ssihukp0mBXWoDHLrWEA2uD1EOZGKNSYQtACV4cmSoPaN_WVHWkg-LTl5XjS3Xg8OQMs0ZMuDMfx8jjJ5E8Uvbek7xw7fnwA9f1Q==",
+    "summary": []
+   },
+   {
+    "id": "ws_028659ac865411d8006afe626aa14087d08762950c1da71266",
+    "type": "web_search_call",
+    "status": "completed",
+    "action": {
+     "type": "open_page",
+     "url": "https://www.facebook.com/business/help/609176706604372"
+    }
+   },
+   {
+    "id": "rs_028659ac865411d8006afe626c9ad087d09aad3fc19cd8cbfb",
+    "type": "reasoning",
+    "content": [],
+    "encrypted_content": "gAAAAABq_mKM_rQqV_bASrgAEYOjOWONeDjBaYHaMmmvQOjQ9UWt8SHsv51dBLk9S-oCLr0noszTlGE3tpwpoShJRYTHO1dFA0J9K5GhioWvLUOWy5N7VTIaCt_CxBlUnk8DeP7cH9QY-QJS3qZIgztQOvwx71EDYdJpkiwwGssZGsiW1T_15Ccl7moWWN5Z-DWXF7C4xWBdyT6Q3MJsLa9t23-hgJS0rmO-RCe2rrJml6q32fUuDvMEFljzJvOKwY-74eywnNMuFGERfKH3JZd4dTGxWpGlT6lUQmJ5t6yb2AEetypSzsx1a7WtYP7gbDn23nXFR_kSLQWWNHEAV3JvUilHTh8fOVuGmuKqRuPayK6K7cZUwl-0kq-Ulh6lUcipDn1XCH1Tyor6Y91fyz2847jN-LJbwWvfRLsO-7wRMujWOQtLDO9GzVcvvQnpX5Fj02AsGhIuKkqwdGotjCTl7fNpkLBLX_4ES6VjnikwZJpNcge46iceAGIu-Dk-_WRoCfMpa_LFo1-2qtPdyQZEm0UChDn3NoNaRlebEQyJaRZtFb-774g01rh-T0Tl1cOjeKMR1Dy7KpvJWGuGjbUWiyXXZ4ba4yUw4Ogc0wgRtZeSc_sEzRyy_YKQTAbz0qr2d4prFO-N5JBR_iHlfyTw1XgQtKNhH-GYKCR8W4Ht6ob-x1eDRcz8VTMr_lTuRjSq8JG8NuyvUqIe-W_AMXYW5XQ9yX_HPT90mqHxnQZ2pg0z-CQJ8FASEx2dyEpa8J44kPWIhUyD0Nn08S84igCDxHpDh1tsz3_CXB_rQgd9oevsE9XX4UJfYFiPNjGHyYCOSwn1SG_XJ3GgBN4CHM-5lh-KvY4t6yZsL1jrKhKB2u_VoHBHIuGDuBt_iPZb32UZ8vjoWfU5HBEOSVGRPsraxH_cpx0IXrJGrd0SHuWqZnnakzX5LS5HHq4UpQi_uTORvWuYaSRWv8oxv3dqEehzCfk-ZcdYN7VpWUTgSeygwt1sjxNa-Rxv1KBE5Pu_eoijav5xHijkW7hA6ugwEmFwh5bxhzGr6Ry_fc6ioz9MWed6yDshzE6WIOsKW3uQnlr3C4M-DiUKczXELh_DYT7ZUhFoMKAavWrxFVFLEWB3sZHzBaNk_jrgkVc5HTloktpFWv1Dyv_jlZxWGHN53N9vG14A560j3XsXbiyOdxsyQVskWcH12ZwSarwnAeSJ6Zimf45XmBiEOSFm0ueEZa-7I0hw44BYrkFqL8EmW7RsaD988GVRwCMQXfbEzM8mMgIvQrRCcErSRJXS-Bn6UGeL7JSwW7qXRsRJnU2k86uQbCdDegWir3g4tSPbgqDbU2ru3sUObKy9DZ8NBZ7oYLzRnccEZGbMTqVsIthfKRKkbhSE7aCX4z1oxyMbw1LCFxtgoxMCSZPY8E4G8Z4HubbJNCsimHh9JY4JtBKWivuRQ7sucPU_Wvkd8_16yEy1dUAkNiWjmaALMg20kh2t8cRR-xlJGA4M06zkwjjZQxPFDLUMejziWQXA5_WPlbZKMdUMABQNP7FzHpjBv0cwCauAMEvm6isDZKyPe1HvuNZyetcGSIsr-_9UAXoK2-_-gJzSGpwcSQvSHb6sFAETRcj19E4Nm36H5HjBzqA2UNyOmaMz8nj5FgrTF9vOAPlHB7cwI0O3OYgi6QiQUknwDsWePKA9zMZFLXsaRAXW7P3-0Dd4IafcGBCG60R8cHjyCIW2K6lSuhFk69DRqU8UxknHHEjPeFCZksa5WfSldIGmG6dxiPaJ9zjTH9RUOKhPeeYffGbDzRGJ_JoMer0_zF_Vl45Sa__E8tF3RO2eqvZxTqQpkWL6QS0kH4JRIKobLtLiWhy8rcD0cnkeR9vgtgkjIxvDGldnWqlzNjGUGimvGyF34eLx5pC_py1lLwgYM6qo0gH6HCFBqcm4fmV2q2v1xqW3X72VOrZdLZSh4iDsN7H841EmTwbC5C0jcU-VjhDn56s_4H4bfoM50PH0YcWnBOMyndp-yQhhiwx7WvEhrqveITE6NTsC40PqndX8gvN0vLE4E7CDFxMnDzliLKAA-skxK1dMtkt_4yaxyX4TNwzARNb_CtWrAhID7oOVHqM2KUqC4lfCrjkId1JJojL4PEFmZScdncD7BeS9oGWOA6BtvMYpbX60ynio0b0C4tYoWnwuWxjgrCfd-AMyXElEL8maNegOCDIvsNpGULAdoqfIi-d0rCgLkpBSobAE5MBt_bBogz5oefbPhed6mdF6H8N4ZZpmTs_0FGlE6OtW3tJ5iN7EXsqY2Y-fEqvGf08lUnKzDDw0zdurS1gdNSwE_yETVodq1up_xLO0Cu44fyYXvfU450W4bQmDUefDnAkCRCEOsZQTsaimMQHskT0LVf-ipy9ZGfGlhQnHV306OeD2vjNAjIjvEcBQ6h9qceJVcPMbdTYbjqwPbKsIk3ZTAFNkryObaSug8IsOaenG2WSkNY7VFmEcms2FMla-mnI494rp_RjeyLN0UhEtaQHcx57lpBwrDF85unONfXGLVU-J1-GP1sMucrCgVGBjCKTVbXBpK4-YwPPHgUfX5oOAX62y1AVocHb45IYyvcJtQiIMj5Xz7EizchtZku0RZF5vrVtE5DyhYehiBOVNqkg19GUpli-rkT9F-OwS9OvyqF9AfRAEMYwkMROASj82Gn0nrqUCQectkI8Iwm1yu20g9LhW98Kxb6b7qgT3_SSyDJWCYZHvUABS9su1n-l_jjBXMI7u_Ns59VWh7yXqDWYDscEjIMYexLoCwa-sPmjPHvO7sq2HiGadkQdP0JWhGOgiQ-4D_vEKcFv2n7w1j67MRuPlq78szrtQ_CPjQwMpZEy7tLQVSkseYfMTOmQ5t1N9LFKh_er4DDWfRhe3nfgF23Cii8tjfA3wIwwuZc1FFjUeRPxs1w-Fs-rqyaVYLGW-4Nildz4xHPHzkKDaHK0_KD892Os7DS_hhFhNzvW0_OdU8MsnP_8lZVgBDd2leMu5AjVDGK6IpJ7E7mc2HfKZjvKNVuEjRch3RoYeHS0mMo_GPB_E6FKVb8IEHIgMPGN5MtdVWGheWPw47tqPFF8khV2ywMfC2XgjzHLJVPzxAQW2zDl0AsA1GP8ZQrlmhz5FN14eEGXcYpDVHjNNXOAlFsAveJ0tTTNgJ54MxwkjOD8_RNmS7m4OwdgRekCPUMR6HbbBJecwPgzCo_1KuJph8Y5Eka9mhrkZsX6iAKTQV_1wSPP6QBDczjJ2lMIAKG45CpV2biquflGAjenF9kMq9BP9dFQZCBCDCfKUCbe-32L_2PaJmQLj3h8lKFTMACdtlx-EH3hBo8c95KFSh0dkFdI6YdAKssUUSVAWE4PHK0mhafjCc_xnwNDZXeCbPQ8IU9vHlFvQ3gLljBsadKPsEHGA-nCdgqNwDLX1C4PAkriPmDKBMSChzbvW4vn3keIEW7X8bErlahYsvqHRcVM5PrDTgHKd5YwCNYmJkkZgIjmWYrdg5LXsFVuYyEguRgA5lRRNl5pYvliv0OXqcLccRm8ACZ3KkFlkn-qBMztOkawrdhjCO0L2t1KzPy_wc3jNdnT63XOpWaYrIuMnkU9ocpUkfnT5YkZ8rctPtxQg5v4PzXGqygdAYkJ8H5L9_ClI6xa1e0FIIpRNvKmlKhI828808S6WNMqDmr-RB3a_Sm9GM-5AOEQioHUJtpvG_Dw-NNJK_DmEi7l0Ykr4rBw2TLnzXBPEAg2zw8oCyHQp61QI2hCXHGw1vqbq9p_d75k7GQuCdByNoJyC75GlEBnw2mzdf7fo_rIzw6eYiGGICDVdHYeyAkZGxxfsw6lL06X9WRkUpnwFeUq59J0u3FAEiW1xhBPGjWmlM32X03dOaWKqG_lZ2Mm1IfbS0N_7D6Z2FfXbHZQz2TRK-3W3nxkMPsjsjAe1IwEktvGN1ybkJg3Q39Jd1JdfF62rG78J1-SCHeuEM-hZ2_ZNcaqx_j0xlFtAN1_0n4MyusKiPEe7Gr-zMlyd7PoA7DwcN9jJkMCPrnTxnwlftQkExo5XpJ-jeWyptIUDNI87UrBpEJEkPzv1G0BoBYbG7mSB7EfOreNlKdgdXPmzllGOq7a7me-dBNr36JtswqEChUz3LBVl3Jqcm8Dd8MVnxcUlnt0vlzQ_g46HjRvd1Y_HKhHtX7gZijFWtVTOzpeG3LKSTFketMwgdwIWqrMuN6XJZdQKW6oVT6Vbwj-WrhncOVrZIOEPJJ7JMWXKXDhVqYdEenrjdaO81M91i3sP-WD4ezqsBqBlOZMUwQ6MS6GoqX_sQd0noKYH04UXfYONsKMX450yF1XaVUgA4Ldx5cngKmKNM-vM3hgrgBpo7YsDbV0H5kPofheunR142hv7J5psQ4yzWOIwJFGDKWDWP6HRt17mO2LQ_aXgjkHF0csK4R9RiTEjkwQZ-NglZC6WWinDL6rrs2CcaIER3UyXj85q6K3t2G1PwUfpInuHh_2F_0Rv6OEJkNHp6zIF0PX4bWaQlm7tGM4qvL_4JN09jlRQT_SzKtzebAdvmHRazVgXnPRdECN_BtP6IYkMpSdrEJmD1gyPVeF3LIMMg5OLmT_fm7TSW8irNVLYWO6N0-ikSJRlKuPNw6_ouHgW48S8xtPTg3VdDfgw7CPfRaSxByN6w5Pwm3jkUopJ_7Ki0c8TQmOrTXOf7EkvKDgLt7_WczBmFDMoGeQXoGZYzRkCUTyeiPVpCDJExDHsZtz-y9D8nqnpbs9mxUkCzw-Wnh7zJeXye_KI5BnAA_DFSMI--etEY5abOh_dxRfUyQhHQxTwBVRrtAZZYVQuTmJFIxqoCOMdI9p2SwN4MThP_XmEImlynxWOhN5aJFq_-KEhkoxykwAS9UmhVYcDfh0N0Y_3eVzvwdxnqex1MIJmTfBwfCYSP-XWIcW2q4iDiO8UQ05C7tsKQysYj52Kgexedbrk2ioTb8GIQtiBogqKrfyEsgiVwUsxRBnR4_Rk5zzEQJKYpKFvYxaQLwkamwAF7fjj5JN1mk_IpgrOL0bnI7qV5jwfCBPABeANWnU_-_riX0Av3oiq1IIalPSRm02HhTIK3dM-siIoX7GmllLZMEowxQuzODueoe8iwvhYIeQIHJR9R_5NqAdmTUWtm8WzWu3KbyXjkpwxQ_1YeDyR1Lw2W_lHxKNUCr9VKVWv5NrV7NC9ySt5kQLlk4FdC9BGzWGSg9pwuK_8qoz7cnCg16N2059rrm4fio70-5JtkYqGVnAsdeuM2afdI5xInJyO9oIXuorvP1R_LUpLn4R5MOENTj7CtMvjZC3DAEbtF2Pmx5sFCj74oc1THojPZeoE9HtwFno-eooWVfkh-07GU-Kd2IprKzb-MZd8wrzJGx05TKy2dNfx5BbRrMfvvIlXK53-plDaFBZOJNRN9KVj1kLSWGuBzAGEVKdGsP2xD3ZFCZHGNRJvC9y63OWbQiJhOB_I-uAAzbkXNBuCKpSrPr7PE6B46pKm_AJ_p28Dpa0-1bkp9rSoijHSMrFL5k42SLnljDH69TBjjqyaFVh_bqrqh3pcQ3eukaFw859K8lLA8zh3Ivo-F7JNDGQGEE5m7UBK0WiEo-rUWe0dIboc9UMwsjYwz9k19fXOnqpx5hGQGieCoJYpxT6VfJo5kl429lZ9O37aK7TvXFf_sXNLOJMouWaud42XjK0eTXJkcGAafKcdVFX1GyIUJu11mdIgWp6L4GIRbb1oljgKgKHCnN4x0jtvdp2ugxDFBz_ymmAIVq3V-kT7tkBiu2cboPlaHsGgSf_wpugXlzEwMBztAHuzgJPDyuLHERRdjAYCUdOQcEMGYpSyGtk5eItImPoYrd0o8I3YQsM8qO1iDyUjdg4_eu8NEahDx2ouyyx6DQHB40UBNw0nPfkL95GPYsgF7lpu-ZMom5uyRVrv51vuynUScevo3eayAQkiHQGCYST5YN_88zIwWyCCTgXhpJEYA9sYuJYwhaSzfGVZHu_b70_Nu2w8gRL8_Ftc8WuyvN0byTXxy33_mheH8KFGH1Gp7YD56Xvj8VuXjwbDZH1OsKDMHY285Xgru_QFrhAPlfPpSf3K7ejosqfQR-ew-ZYVjFvxzN4jE-5QB5rMiuQKhzirZXazJmYXPxMGt-KjtpYW-Gkh_esPxtk6VpfVbRN5Uz52aRkX3TICP9SQ37Ak-7zMbHkf8EuTME4HGuKN2POhkCbI3nT6ikAOISpL_dEN-sa9KsA1wvIRVLP58D6AAitlBJ9QlZgCFNGLQGxzFpFwFo41vtyQSU3Ey1r5CVxcYJtnLHjAOYMxrOOydSOUwpU8PQEiVEdkmlgnK_ILTJxey3r-Sz0BlKchaL9EZo6jSmOp9F6_VLppBloX2jsbaEhqQdvJfxgBtTsHX_LIeozx3ua80n8ZzKZHN_wpZkqgoYnJbYl5rgObSHOYd8UinZnwdKP2Y3hcbcDFdovZvTRWJ6cUTqhois-omUtou2iPwi464qyjL1VtiJgaku3PYBtG-jYiSP-X4wQJ7aS2pPf_4KL36vCxyvI85AR2J_1DKTMmx6fPiDajGRK_ZtY1Gou68r817AMlGbLCE_RBcP-LISA7ZVhqzzYZKqwu1OuiT2iMi5gN6x8O6qABsCuVhJ4r_2IGLXhNMU7xbWP7V3oiRkBSnHJo6mOFSCoRmIZoGbWHZA0cOdN8pq6GznYmKjnuNYB4d_Dgu4XUaF7zItZu5pbmJkQJCg3CEK8pe69mAlAW6Xs-DtMT9jgZjbhxL4nuLbaMxfdTsEDd0IkeoxV2vX_DoLrtybde8eppX6EMADRCIEuaZxWB7riK5Zln3qYAFmTNXE9EOh1jjMpsR_jfaEVY2GsX8X922hxUh_di_Es0j5q-A5RGUt6TBsqZFjnndc1HHDovFfu3WZJdpBz2oSin8DlIPHHzVQA3yri1yfhH_Shiur0mj6kmUWQnpZgvOG8z4IAGmONS4sbtGz1MLXiDS1U106X4inae6g_rmQBe-dRUo2dRmO8R3rJpknaHfnngQniJV6n_W8iLv2KUKzocUw6jy3ZM3f4Lgt3S6Cn_nCtQ0OGDd8mpEpHS5_p1c3OXIc4eOt2pWAJEkLb2JrzftrsoDlFtS6YrrbIIX0XxDbVXyJBSNxVAZnSYdlsNQvz07tAZHLu01vgkrLNeu0TWd-MkJgaWsLT7PB3VxkHlDTDlevv8RxoALl7UHMXQU9VkX9Q06wOaa1LgQuzqA4hH776Lbghzjve3TXFlXc6ZoIyP2GrjXwYw3cD0CbMDOtIjteRqwPdP6wWyYF_DZ8GjKaL3MSl01TEyhcCtXt7vG4Aq4qNK0MN0dNooiYpnhU2GLwb8kyZ8KH-cwxWnyh1Py1YdSaDLrPjHBd41ApZsuqt5TFOF7gyBfwLKzxHyhZTorDMpg6a1PUwTvrZxUmuLw7sCKnGE61EYcznrwrpFLGz60UI3pL3_MT7eFb3-WKotQWu-WLU0AsQZYpwusbdf23ZKt6VB8Vg4CB70nRH2NQ-TtA1A-hlttNkQHw2s4Tuui_zsziQ0oyJ6ZJtrANXXmrxYoUsNX8o14FqFmtBFoplbds4FOqClBNw6e9gkw2ocEAj58VAuLSchzN04IZfCJveSyu7-XnBknZ3VO4f38K9xzBv4NAUj3N5k-sbNy9zx7A-abV4XtvFKUiCuxMTyCsXfVhv-eZn3LQrVPJdPliW_mdoep7LNQp3b9ZwbTzelnZKo4PekoGUHXlm5YyKb7OEusqMsPFIHbKjZkIH4g6B2Dr0m_gXexMovwnBbbIWOBd-4o-6Io8QOJ37uBoMHnKWhfiKubjeVvF2ej305Rw0njE1IIjzx7A4z08N7gYYiOxDTa83f3nwlIUpkprVu7M4-OzgjeCsi7bQkuotmUVgUp63bClq-YrkSp9qProRpDrJg_2F2qjlYdcyqPmRXzRK4HMrcNwdVr0meZKeecBM8R29N0ybvqdZcilX49AdujWqgLO6aG0wiyz0m5ZgI7qHtlg-GaQ4J06-Y3U6vteGdIZPZjpybHrmqOfwm_1JxkWR04r6VGBgG0FFQfj72onEZNeItfHYgBYgh_d9e9wvaXng2F9FwmQDooHZIu9AP9WXAucVSrSAJf16PNAUerp7h5vU3Mbqi9t8IIiD7INM9EtOpK0SUUgrY4jmRDxFd4ybjJFZaDlOoXwZ1JqMLLcxu-2lNuNMyTvnd0-XcQGucLLVa3aiI_dAq-WcvFh28j6xbokJRPRRo7NYXt6QN-7YoFT6wAwWYc-1iCiQH0R6n5tKI_yfB0QhCUxphtzVlClRMnLcfapeN0e7bugA9_FGo6n3YH4qLGl0dTQQWvtNgt3k_pAx5glt3dbDHVRjhxJMnSPjbdg_ifCFV8cgcxF1aoAVi-PlAaxGCQdBhlLOAKisCg78y0_TtFmWz0jLBesg6ynKw96lCvdBv0WsEv_ynnt2XHaeCJQDJoIqXzvghmwie_yrq0zE6LQpH2pVL7U0kJAZN97zJYIy8sEbZYVEtg1s5wesrdr5cSVyINZ9kIxxqLWx3Jvu7Cdkpl_ZBAHCXEF7QxOqhMTE5VgI5fXFfcfSiPG8c1g4NtfX9fWnSnbDZucpTt-jw1aY1ANj-JcjpnLTRJkY_F1ns52NiUjIuyDT9n3VFzfLXoNMQWLOqxwTwNUKQFEbAw_ZEm-O47hTuGaoMFqwNSkNK92dvDda5rpM2dF6EawXWSrP5IwhdUl-nzNWnIlV87OCFx7ZRmgzEdpP2JnLSorxLeKwF_RBDJxUNXAiRLctzuGXoOuh7mZlOx0yg_BvJFXgb4wfgXwi1uLw0CzQajSG7Kcyfq0knRObVFqCFM-64Md6iDfjwLacNTqOue0_XgyPNItaXIutT7pGft_Ln-TcbWmPFJqyDAbynrM9SCkfTZuTyXFhDJUBDp2az3pExVOdrB_NeJmaHaxoOOJgazkIXxEC2y1p5NOeD9R3cK6IiO34ELNy4fS6u2OKzW8rvi1xsypWo_TNyQZonFch4x7PYU5xFxgv43Gfp8EibbtvEhKoU7CbFxaCJXb9jIe6RdJkvAR72CEi8d32dBZTtxp8efadD6_hpS0M3hLwzz8WKX9FA-jWPLo7cW5dl0b6FqS4Ok05QqMMy7IGYWabn6uGRQKZUPjHPO3Nd-Aqmaeg3XD2tuEZL1HMGQlI2lhwNNfYypaA-fq5fMWOxuaGxmu9r83m0ZKJdGnoDovjMH09WCCVKqFPMqiLKT9qq9qrCZ2hidAFOSC8m3NjRcJLBFlce4iBKjAgHiHPBkWdp0y__iQ==",
+    "summary": []
+   },
+   {
+    "id": "msg_028659ac865411d8006afe6276b87487d0811063bb44ddcdbd",
+    "type": "message",
+    "status": "completed",
+    "content": [
+     {
+      "type": "output_text",
+      "annotations": [
+       {
+        "type": "url_citation",
+        "end_index": 483,
+        "start_index": 404,
+        "title": "Schedule video publish time - YouTube Help",
+        "url": "https://support.google.com/youtube/answer/1270709?hl=en"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 680,
+        "start_index": 601,
+        "title": "Schedule video publish time - YouTube Help",
+        "url": "https://support.google.com/youtube/answer/1270709?hl=en"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 1185,
+        "start_index": 1078,
+        "title": "How to Schedule Instagram Posts in the App",
+        "url": "https://theappguides.com/instagram/how-to-schedule-instagram-posts/?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 1674,
+        "start_index": 1571,
+        "title": "Schedule a Facebook and Instagram post in Meta Business Suite (2026)",
+        "url": "https://www.alongrail.com/guides/schedule-post-meta-business-suite?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 2195,
+        "start_index": 2102,
+        "title": "Get started with Hootsuite",
+        "url": "https://help.hootsuite.com/s/article/get-started-hs?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 2572,
+        "start_index": 2471,
+        "title": "How to schedule Instagram posts: 3 best ways for 2025",
+        "url": "https://blog.hootsuite.com/how-to-schedule-instagram-posts/?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 3167,
+        "start_index": 3056,
+        "title": "Can't schedule Instagram posts? Why the option is missing · AI Social Media Now",
+        "url": "https://www.aisocialmedianow.com/blog/cant-schedule-instagram-posts?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 3460,
+        "start_index": 3302,
+        "title": "How to Manage Facebook and Instagram Accounts After Creator Studio Sunsets : Social Media Examiner",
+        "url": "https://www.socialmediaexaminer.com/how-to-manage-facebook-and-instagram-accounts-after-creator-studio-sunsets/?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 3770,
+        "start_index": 3691,
+        "title": "Schedule video publish time - YouTube Help",
+        "url": "https://support.google.com/youtube/answer/1270709?hl=en"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 4024,
+        "start_index": 3939,
+        "title": "Meta Business Suite: A Small Business Guide (2026)",
+        "url": "https://www.zolyp.com/blog/meta-business-suite-guide?utm_source=openai"
+       },
+       {
+        "type": "url_citation",
+        "end_index": 4422,
+        "start_index": 4304,
+        "title": "How to schedule Instagram posts for free in the app",
+        "url": "https://schedulesocialmedia.com/guides/how-to-schedule-instagram-posts/?utm_source=openai"
+       }
+      ],
+      "logprobs": [],
+      "text": "I looked up the current official flows and common tools — here’s a concise how-to for both platforms plus tips and limits.\n\nYouTube — native scheduling (YouTube Studio)\n- On desktop: Sign in to YouTube Studio → Create (Upload videos) → fill in title/description/thumbnail/etc → under Visibility choose “Schedule” (set date, time, timezone) → Schedule. You can edit the scheduled time later from Content. ([support.google.com](https://support.google.com/youtube/answer/1270709?hl=en))  \n- On mobile: open the YouTube app → upload via Create → choose Schedule on the visibility step and pick date/time. ([support.google.com](https://support.google.com/youtube/answer/1270709?hl=en))\n\nInstagram — native options\n- In-app (quick method): In the Instagram composer, prepare your photo/carousel or Reel, go to More/Advanced options on the final share screen, toggle “Schedule this post” (or “Schedule this reel”), then pick date & time. This in-app scheduler is generally available to public/professional accounts (Business or Creator) and behavior/limits can vary by account/region. ([theappguides.com](https://theappguides.com/instagram/how-to-schedule-instagram-posts/?utm_source=openai))  \n- Meta Business Suite (recommended for reliability, desktop planner & cross-posting): Connect your Instagram profile to a Facebook Page and open Meta Business Suite → Content / Create post (or Planner) → choose Instagram (and Facebook if you want cross-post) → add media/caption → “Schedule for later” → pick date/time → Schedule. Use Planner to view/reschedule/cancel queued posts. ([alongrail.com](https://www.alongrail.com/guides/schedule-post-meta-business-suite?utm_source=openai))\n\nThird‑party schedulers (useful for cross‑platform or bulk scheduling)\n- Tools such as Hootsuite, Buffer, Later, Sprout, etc., can compose and auto-post to YouTube and Instagram (they use the official APIs; you’ll need to connect/grant access to your accounts). Good for multi‑platform calendars, analytics and bulk uploads. (Confirm which post types each tool supports — e.g., Reels, Stories, product tags may be restricted). ([help.hootsuite.com](https://help.hootsuite.com/s/article/get-started-hs?utm_source=openai))\n\nImportant notes & limits to watch for\n- Account type: native scheduling (and many third‑party API posts) generally require a public account and/or a professional (Business or Creator) Instagram account; make sure your Instagram is properly connected in Meta Business Suite. ([blog.hootsuite.com](https://blog.hootsuite.com/how-to-schedule-instagram-posts/?utm_source=openai))  \n- Limits and windows vary by platform, account type and region: Instagram’s documented daily/advance limits have changed over time (reports commonly cite up to 25 posts/day and advance windows around 30–75 days depending on source and rollout); Meta Business Suite’s planner is the most reliable place to confirm what your connected accounts can schedule. If exact limits matter for your calendar, check Instagram’s Help Center or the Meta Business Suite planner for your account. ([aisocialmedianow.com](https://www.aisocialmedianow.com/blog/cant-schedule-instagram-posts?utm_source=openai))  \n- Creator Studio (old desktop tool) was folded into Meta Business Suite — use Business Suite for Instagram/Facebook scheduling now. ([socialmediaexaminer.com](https://www.socialmediaexaminer.com/how-to-manage-facebook-and-instagram-accounts-after-creator-studio-sunsets/?utm_source=openai))  \n- YouTube specifics: scheduled videos remain private until the scheduled publish time; the publish date shown on the watch page is based on Pacific Time (PST). Also check copyright/music/monetization settings before scheduling. ([support.google.com](https://support.google.com/youtube/answer/1270709?hl=en))\n\nQuick checklist before scheduling\n- Connect accounts and grant required permissions (Instagram ↔ Facebook Page for Business Suite; connect via each third‑party tool). ([zolyp.com](https://www.zolyp.com/blog/meta-business-suite-guide?utm_source=openai))  \n- Prepare final captions, hashtags, thumbnail (YouTube), and subtitles/metadata.  \n- Choose timezone and confirm scheduled time in your target audience’s timezone.  \n- Test one scheduled post first to confirm flow (important because some accounts experience rollout glitches). ([schedulesocialmedia.com](https://schedulesocialmedia.com/guides/how-to-schedule-instagram-posts/?utm_source=openai))\n\nIf you want, I can:\n- Walk you step‑by‑step through scheduling a sample YouTube video or Instagram post (tell me whether you prefer desktop or mobile and whether you use Meta Business Suite or a third‑party tool), or  \n- Recommend the best scheduler for cross‑posting (budget, platforms, and needs: e.g., bulk upload, analytics, team access).  \n\nWhich would you like to do next?"
+     }
+    ],
+    "role": "assistant"
+   }
+  ],
+  "parallel_tool_calls": true,
+  "presence_penalty": 0.0,
+  "previous_response_id": null,
+  "prompt_cache_key": null,
+  "prompt_cache_retention": "in_memory",
+  "reasoning": {
+   "context": "current_turn",
+   "effort": "medium",
+   "mode": "standard",
+   "summary": null
+  },
+  "safety_identifier": null,
+  "service_tier": "default",
+  "store": true,
+  "temperature": 1.0,
+  "text": {
+   "format": {
+    "type": "text"
+   },
+   "verbosity": "medium"
+  },
+  "tool_choice": "required",
+  "tool_usage": {
+   "image_gen": {
+    "input_tokens": 0,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "output_tokens": 0,
+    "output_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 0
+    },
+    "total_tokens": 0
+   },
+   "web_search": {
+    "num_requests": 5
+   }
+  },
+  "tools": [
+   {
+    "type": "web_search",
+    "return_token_budget": "default",
+    "search_content_types": [
+     "text"
+    ],
+    "search_context_size": "medium",
+    "user_location": {
+     "type": "approximate",
+     "city": null,
+     "country": "US",
+     "region": null,
+     "timezone": null
+    }
+   }
+  ],
+  "top_logprobs": 0,
+  "top_p": 1.0,
+  "truncation": "disabled",
+  "usage": {
+   "input_tokens": 28509,
+   "input_tokens_details": {
+    "cache_write_tokens": 0,
+    "cache_write_tokens_details": {
+     "ttl_12h_tokens": 0,
+     "ttl_30m_tokens": 0
+    },
+    "cached_tokens": 3456
+   },
+   "output_tokens": 3005,
+   "output_tokens_details": {
+    "reasoning_tokens": 1792
+   },
+   "total_tokens": 31514
+  },
+  "user": null,
+  "metadata": {}
+ }
+}

@@ -1,0 +1,69 @@
+{
+ "meta": {
+  "run_id": "day1",
+  "question_id": "q027",
+  "engine": "groq",
+  "market": "us",
+  "question": "Can AI generate a video from text?",
+  "checked_at": "2026-11-18T09:28:39+00:00",
+  "prompt": "Can AI generate a video from text?",
+  "location_setting": "none (no web access; model knowledge only; max_tokens=800)",
+  "model": "qwen/qwen3.8-27b"
+ },
+ "normalised": {
+  "location_setting": "none (no web access; model knowledge only; max_tokens=800)",
+  "model": "qwen/qwen3.8-27b",
+  "answer_text": "Yes, AI can currently generate videos from text, though the technology is relatively new and still evolving. This field is known as **text-to-video generation**.\n\n### How It Works:\n1. **Text Encoding**: The AI model interprets your written prompt (e.g., \"a golden retriever running through a field in slow motion\").\n2. **Latent Representation**: It maps the text into a mathematical (latent) space.\n3. **Video Synthesis**: Using a generative model (often based on Diffusion Models or Autoregressive Transformers), it generates a sequence of frames that visually match the prompt, ensuring temporal coherence (i.e., the video looks smooth and logical over time).\n\n### Leading AI Tools for Text-to-Video:\n- **Runway Gen-2 / Gen-3**: One of the most well-known platforms, allowing users to generate short videos from text or images.\n- **Luma Dream Machine**: Known for producing high-quality, coherent short video clips.\n- **Kling AI**: A powerful model that generates longer, more consistent videos.\n- **Pika Labs**: Popular for creating short, stylized videos and animations.\n- **Sora (by OpenAI)**: A highly advanced model (not currently widely available to the public) that demonstrates significant breakthroughs in long-form, coherent video generation.\n- **Stable Video Diffusion (by Stability AI)**: An open-source model that can generate short video clips from images or text.\n\n### Current Limitations:\n- **Duration**: Most publicly available tools generate clips that are 4–10 seconds long.\n- **Consistency**: Characters or objects may change appearance between frames.\n- **Physical Accuracy**: AI can struggle with realistic physics (e.g., fluids, gravity, complex interactions).\n- **Coherence**: Longer videos may lose narrative or visual consistency.\n\n### In Summary:\n✅ **Yes**, AI can generate videos from text today.  \n⏳ The quality is improving rapidly, but it is still in a “beta” stage compared to text or image generation.  \n🎥 You can try platforms like **Runway**, **Luma**, **Kling**, or **Pika** to experiment with text-to-video generation.\n\nIf you’d like, I can help you craft an effective prompt for a specific video idea!",
+  "citations": [],
+  "web_search_used": false,
+  "truncated": false
+ },
+ "score": {
+  "mentioned": false,
+  "cited": false,
+  "google_position": null,
+  "first_mention_rank": null,
+  "competitors": [],
+  "competitors_in_order": [],
+  "competitor_domains": [],
+  "cited_domains": [],
+  "answer_box_present": false,
+  "answer_box_domain": null,
+  "aio_present": false,
+  "aio_source_domains": [],
+  "score": 0
+ },
+ "response": {
+  "id": "chatcmpl-72366e92-5b2f-405c-8732-c2447908c417",
+  "object": "chat.completion",
+  "created": 1794994121,
+  "model": "qwen/qwen3.8-27b",
+  "choices": [
+   {
+    "index": 0,
+    "message": {
+     "role": "assistant",
+     "content": "Yes, AI can currently generate videos from text, though the technology is relatively new and still evolving. This field is known as **text-to-video generation**.\n\n### How It Works:\n1. **Text Encoding**: The AI model interprets your written prompt (e.g., \"a golden retriever running through a field in slow motion\").\n2. **Latent Representation**: It maps the text into a mathematical (latent) space.\n3. **Video Synthesis**: Using a generative model (often based on Diffusion Models or Autoregressive Transformers), it generates a sequence of frames that visually match the prompt, ensuring temporal coherence (i.e., the video looks smooth and logical over time).\n\n### Leading AI Tools for Text-to-Video:\n- **Runway Gen-2 / Gen-3**: One of the most well-known platforms, allowing users to generate short videos from text or images.\n- **Luma Dream Machine**: Known for producing high-quality, coherent short video clips.\n- **Kling AI**: A powerful model that generates longer, more consistent videos.\n- **Pika Labs**: Popular for creating short, stylized videos and animations.\n- **Sora (by OpenAI)**: A highly advanced model (not currently widely available to the public) that demonstrates significant breakthroughs in long-form, coherent video generation.\n- **Stable Video Diffusion (by Stability AI)**: An open-source model that can generate short video clips from images or text.\n\n### Current Limitations:\n- **Duration**: Most publicly available tools generate clips that are 4–10 seconds long.\n- **Consistency**: Characters or objects may change appearance between frames.\n- **Physical Accuracy**: AI can struggle with realistic physics (e.g., fluids, gravity, complex interactions).\n- **Coherence**: Longer videos may lose narrative or visual consistency.\n\n### In Summary:\n✅ **Yes**, AI can generate videos from text today.  \n⏳ The quality is improving rapidly, but it is still in a “beta” stage compared to text or image generation.  \n🎥 You can try platforms like **Runway**, **Luma**, **Kling**, or **Pika** to experiment with text-to-video generation.\n\nIf you’d like, I can help you craft an effective prompt for a specific video idea!"
+    },
+    "logprobs": null,
+    "finish_reason": "stop"
+   }
+  ],
+  "usage": {
+   "queue_time": 0.106281573,
+   "prompt_tokens": 20,
+   "prompt_time": 0.001382396,
+   "completion_tokens": 486,
+   "completion_time": 0.992363981,
+   "total_tokens": 506,
+   "total_time": 0.993746377
+  },
+  "usage_breakdown": null,
+  "system_fingerprint": "fp_424cb89518",
+  "x_groq": {
+   "id": "req_01m7pzs9vrem6tft86asxryr6g",
+   "seed": 1858143105
+  },
+  "service_tier": "on_demand"
+ }
+}
